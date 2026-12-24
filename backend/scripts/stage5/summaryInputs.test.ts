@@ -96,6 +96,19 @@ describe('writer prompt', () => {
 });
 
 describe('checker prompt', () => {
+  // Chris, 2026-12-23: a placed person's summary names the evidence that could point to another rung and says why it
+  // weighed less. Rule 3 used to fail exactly that sentence. A mention with no true reason still fails.
+  it('rule 3 wants evidence for another position with its reason, and still fails it without one', () => {
+    const T = join(__dirname, '../../../.claude/skills/season-topic-prep/templates');
+    const flat = (f: string) => readFileSync(join(T, f), 'utf8').replace(/\s+/g, ' ');
+    const checker = flat('stage5-summary-checker.md'); const writer = flat('stage5-summary-writer.md');
+    for (const t of [checker, writer]) expect(t).not.toContain('nothing may point to the other side');
+    expect(checker).toContain('could point to another position, and says why it weighed less');
+    expect(checker).toContain('With no reason, or with a reason the findings contradict or do not show, it fails');
+    expect(writer).toContain('say in the same sentence why it weighed less');
+    expect(seatLine({ outcome: 'seated', value: 3 }, '1,2,3/4,5')).toContain('only with the reason it weighed less');
+  });
+
   it("contains the summary, every cited finding's full note and URL, the outcome and the sides", () => {
     const fs = [finding(1, { note: 'A long note about HB 1 that must appear whole, including its last words.' }),
       finding(2, { kind: 'own-words', act: undefined, instrument_id: undefined, motion: undefined, passage: 'I back red flag laws.', url: 'https://example.com/speech' }),
@@ -227,6 +240,13 @@ describe('checker prompt', () => {
     expect(checkerFacts([[], ms.filter((m) => !m.gatedOnly)])).not.toContain('Opening line:');
     expect(markersOf([finding(6, { act: 'sponsor', motion: 'prime sponsor' })], () => 1)[0].line).toBe('[1] PA-HB-6-2024: sponsorship (prime sponsor). No vote finding.');
     expect(markersOf([finding(7, { against_bill: true } as never)], () => 1)[0].line).toContain('vote (yea, against_bill: a vote AGAINST the bill)');
+  });
+
+  it('does not gate an act from an earlier office, except on a judicial topic (codebook 0.7, V5)', () => {
+    const at = (topic: string) => markersOf([finding(8, { gate_by_topic: { [topic]: 'pre-seating' } } as never)], () => 1)[0];
+    expect(at(TOPIC).line).not.toContain('GATED');
+    expect(at(TOPIC).gatedOnly).toBe(false);
+    expect(at('judicial-interpretation').line).toContain('GATED: pre-seating');
   });
 
   it("puts the bill reading's subject lines before the stored excerpt, and drops a line that names a rung", () => {

@@ -1,6 +1,27 @@
 {
   "politician_id": "df37d167-dda6-442e-84bb-41cadfba48d4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "14fd8ff18cbad1bff4262a85818045ca2a6d303cad2472a3fbc3f77dfac3c093",
+      "kind": "own-words",
+      "url": "https://www.therip.com/features/2018/05/02/kern-town-hall-uncensored-presents-republican-and-democrat-candidates-discussing-gun-control-mental-health-universal-healthcare-and-more/",
+      "date": "2018-05-02",
+      "date_precision": "day",
+      "passage": "I live and breathe the Second Amendment.",
+      "note": "Kern Town Hall answer on gun regulation",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -18,6 +39,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Donny Youngblood\" Kern County California asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Donny Youngblood\" Kern County California guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

@@ -234,6 +234,15 @@ describe('verifyLegiscanLine', () => {
     expect(verifyLegiscanLine(lozano, BILL_URL, rec, { fullName: 'Jose Lozano', lastName: 'Lozano' }).verdict).toBe('name_not_present');
     expect(verifyLegiscanLine(lozano, BILL_URL, rec, { fullName: 'Juan Carlos Lozano', lastName: 'Lozano' }).verdict).toBe('name_not_present');
   });
+  it('matches our dotted initials to a record that prints the first name in full and the middle initial, and nothing looser', async () => {
+    // AZ records, 2026-12-24: our "J.D. Mesnard" is printed "Javan Mesnard", middle name "D.".
+    const rec = await record(BILL_URL);
+    const line = 'LegiScan TX 89th Legislature Regular Session HB5337: Ronnie Alting is listed as a cosponsor.'; // middle name "J."
+    const fit = (fullName: string) => verifyLegiscanLine(line, BILL_URL, rec, { fullName, lastName: 'Alting' }).verdict;
+    expect(fit('R.J. Alting')).toBe('verified');
+    expect(fit('R. J. Alting')).toBe('verified');
+    for (const no of ['J.R. Alting', 'R.D. Alting', 'R. Alting', 'T.J. Alting']) expect(fit(no)).toBe('name_not_present');
+  });
   it('matches Josh, Sal and Cynthia to the record\'s Joshua, Salvatore and Cindy', async () => {
     const rec = await record(BILL_URL);
     const line = (n: string) => `LegiScan TX 89th Legislature Regular Session HB5337: ${n} is listed as a cosponsor.`;

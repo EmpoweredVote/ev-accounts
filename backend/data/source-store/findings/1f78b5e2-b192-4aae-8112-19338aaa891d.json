@@ -2101,6 +2101,305 @@
           "sha256": "032906f8dd47637f8e4eda93a4295571e95a246cd28ea51390b93d95dd02a707"
         }
       }
+    },
+    {
+      "id": "3be368a071862910fbe7cf2c128b2905e857e2267e9013e97b751218644acd85",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1325?ys=2017RS",
+      "date": "2017-03-10",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1325-2017",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MD House, Third Reading, 2017-03-10: yea (tally 97–40); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil or natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MD-HB-1325-2017.introduced.txt",
+          "sha256": "0ab518fbb1e49579d194b24c24ec6f072fb55833a0e412d8053d1b1a77fca2a2"
+        }
+      }
+    },
+    {
+      "id": "c3bb2a6f11481b06ac6573e7704dd1101749ed9af1fc460be093ce558fd55de7",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1325?ys=2017RS",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1325-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MD-HB-1325-2017 (Open States sponsor list): Oil and Natural Gas - Hydraulic Fracturing - Prohibition.",
+      "subjects": [
+        "Bans fracking for oil or natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MD-HB-1325-2017.introduced.txt",
+          "sha256": "0ab518fbb1e49579d194b24c24ec6f072fb55833a0e412d8053d1b1a77fca2a2"
+        }
+      }
+    },
+    {
+      "id": "8b36440a5965d95e5182da08a0c54ee0e58bd0e7a98bc05d62dd12c1b64d52af",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0919?ys=2020RS&search=True",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-919-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-HB-919-2020 (Open States sponsor list): Coal - Tax Credits and Exemption - Repeal.",
+      "subjects": [
+        "Repeals tax credits for buying Maryland-mined coal",
+        "Ends the sales tax exemption for coal used in homes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:46:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MD-HB-919-2020.introduced.txt",
+          "sha256": "e09344e2f8710737cffd0fd13c3c54eaf5de3d8787bf3858f2ef178bc5dc8d4b"
+        }
+      }
+    },
+    {
+      "id": "f52e9ba6cd9f745cd540352efb8d66f67bb1b4c6236a1bf60f4d1e1646a0d4e8",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1171?ys=2022RS&search=True",
+      "date": "2022-03-05",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1171-2022",
+      "act": "yea",
+      "motion": "On Third Reading (Const)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading (Const), 2022-03-05: yea (tally 93–42); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MD-HB-1171-2022/MD-HB-1171-2022.introduced.txt",
+          "sha256": "898fda99ef84083ab2002a35ebea83505ec144822984ab04fd5337a715377b1c"
+        }
+      }
+    },
+    {
+      "id": "4a4a0d0c93891f48072d744eff7ef314fcb9bcf64232e87e1cc669b67d5b24bb",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0930?ys=2025RS&search=True",
+      "date": "2025-03-15",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-930-2025",
+      "act": "yea",
+      "motion": "Bill is on Third Reading for Final Passage.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, Bill is on Third Reading for Final Passage., 2025-03-15: yea (tally 31–15); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f5d7bf3df470e28eff13fa30aa4afcd4f0345b284bc2f64f563ba5fe9808f4b3",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0169?ys=2026RS",
+      "date": "2026-02-09",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-169-2026",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, On Third Reading, 2026-02-09: yea (tally 32–11); census gate: none.",
+      "subjects": [
+        "emergency abortion care duty for hospitals"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "064abe43ab39d90280afc70764ab6be8b56f452ce4c06b5481da76e1dea044d5",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0848?ys=2025RS&search=True",
+      "date": "2025-02-28",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-848-2025",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, On Third Reading, 2025-02-28: yea (tally 29–15); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "89d3da2c76cd0c6a455ed32e169d3401085d60ff3c33f0c60f3e33dc0219b7d6",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0975?ys=2024RS&search=True",
+      "date": "2024-03-27",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-975-2024",
+      "act": "yea",
+      "motion": "Bill is on Third Reading for Final Passage.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, Bill is on Third Reading for Final Passage., 2024-03-27: yea (tally 33–12); census gate: none.",
+      "subjects": [
+        "security grants for abortion-providing clinics"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5e48b4605409652efb02926aa9b8a81ccd80388bc1d73a4b275a91d9b6f61e30",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0798?ys=2023RS&search=True",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-798-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-SB-798-2023 (Open States sponsor list): SB 798 (Chapter 244 of 2023); cross-filed HB 705 (2023 Regular) — Declaration of Rights, Right to Reproductive Freedom: proposes new Article 48 declaring a fundamental right to reproductive freedom.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a9d5add979a5df78c7482a7204d9f388bdaec5ff3d38a6734334fa396f8ee503",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0975?ys=2024RS&search=True",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-975-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-SB-975-2024 (Open States sponsor list): Maryland Department of Health - Reproductive Health Care Clinic Security Grant Program - Establishment (Supporting Reproductive Health Care Clinics Act).",
+      "subjects": [
+        "security grants for abortion-providing clinics"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "16cd8ca287404a306b7305f0d4b233e665df1cf0eafb975595e7ccb40555f9d1",
+      "kind": "record",
+      "url": "https://www.theseventhstate.com/?p=14499",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "You have for months joined in cynical, politically motivated attempts to undermine the legitimate, free, and fair election that selected Joe Biden as the next President of the United States.",
+      "act": "signed",
+      "motion": "Signed: letter of Maryland legislators to Representative Andy Harris, January 11, 2021",
+      "note": "Letter of 84 members of the Maryland General Assembly to U.S. Representative Andy Harris, printed in full with all names on this page. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:27.993Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5835d76ade6ba51ba16162b0723d82067983055a9916f7adcaa7877b52609e83",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0962f.pdf",
+      "date": "2026-02-13",
+      "date_precision": "day",
+      "passage": "On January 6, 2021, a violent mob, incited by false claims of a stolen election, attacked the United States Capitol in an attempt to disrupt the peaceful transfer of presidential power guaranteed by the United States Constitution",
+      "act": "sponsor",
+      "motion": "MD SB 962 (2026): people convicted over January 6 may not serve in certain state roles",
+      "note": "The measure this person sponsored or cosponsored, from the legislature's list of sponsors. A cosponsor may have joined after the first day. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:27.993Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2170,6 +2469,34 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.theseventhstate.com/?p=14499",
+        "opened by script: https://mgaleg.maryland.gov/2026RS/bills/sb/sb0962f.pdf"
+      ],
+      "found": 2,
+      "at": "2026-12-24T04:20:27.993Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Karen Lewis Young\" Maryland state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

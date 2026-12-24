@@ -539,6 +539,81 @@
           "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
         }
       }
+    },
+    {
+      "id": "530f8a5768b382cfdfa4ab1d1cb8ffbdfa1aacb6b6e78d47839f99195b867fc7",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "yea",
+      "motion": "Veto override (Roll Call #380)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC House, Veto override (Roll Call #380), 2023-05-16: yea (tally 72–48); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6139f6cab5ee1424423cb5cef66ccef52c66a4052110cc4cc0fff51f37f13f94",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=H297&votesToView=all",
+      "date": "2015-09-28",
+      "date_precision": "day",
+      "instrument_id": "NC-H-297-2016",
+      "act": "nay",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, M11 Concur, 2015-09-28: nay (tally 79–29); census gate: none.",
+      "subjects": [
+        "fetal remains sale ban and provider contract exclusion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c35d9be4620c4425898cd1639ecf4202144131842e12298cbb80da3b89022668",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H716&votesToView=all",
+      "date": "2013-05-07",
+      "date_precision": "day",
+      "instrument_id": "NC-H-716-2014",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Second Reading, 2013-05-07: nay (tally 79–40); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex selection)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -593,6 +668,20 @@
       "found": 1,
       "at": "2026-10-27T14:26:11.661Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tricia Ann Cotham\" North Carolina state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

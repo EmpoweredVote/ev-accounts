@@ -621,6 +621,234 @@
           "sha256": "0325751207ef1ec0a3c2db92fdfd095cf589ed4bfd8ddc4447e6724ce49bf08b"
         }
       }
+    },
+    {
+      "id": "6de0a5ce2b337939de9c6d134cf209025d13f0d258f23be508e4a3044d9be0a2",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R",
+      "date": "2019-05-15",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-126-2019",
+      "act": "yea",
+      "motion": "SS for SCS for HB 126 read the 3rd time and passed (final Senate passage); emergency clause then adopted 24-10",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO Senate, SS for SCS for HB 126 read the 3rd time and passed (final Senate passage); emergency clause then adopted 24-10, 2019-05-15: yea (tally 24–10); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "88d81159565ba3a93cc672b631413d6fd36ce886a646a63c8f0a48ef5464ac43",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 32–1); census gate: near-unanimous.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bda5e37068600ec3ab1bf1fc5310153f8637d5fbe95326404479c02dda204101",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB6&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-6-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 32–1); census gate: near-unanimous.",
+      "subjects": [
+        "abortion clinic licensing and inspection standards"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f32406c934a127fa95a94b842ca7e2f47e8a69887f836104b53c44dc94555797",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB7&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-7-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 29–4); census gate: none.",
+      "subjects": [
+        "fetal tissue pathology reporting and tracking"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6d8c4d10f2204741d8e8b0c417af86b27c719504fd588963af382c555860e1c9",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/19info/BTS_Web/Bill.aspx?SessionType=R&BillID=1926664",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-279-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-279-2019 (LegiScan sponsor list): Modifies several provisions relating to abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MO-SB-279-2019.txt",
+          "sha256": "d1057b5d6ab46963fb15a76780c41ef6d31516d0d13c7866d5229356a347cb45"
+        }
+      }
+    },
+    {
+      "id": "0cbee58aa8186866a9cd4e89b923dc1fa39081892ff58228e8fba1e39d45cd14",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/19info/BTS_Web/Bill.aspx?SessionType=R&BillID=2950013",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-345-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MO-SB-345-2019 (LegiScan sponsor list): Makes the performance or inducement of an abortion, except in a medical emergency, a criminal offense.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MO-SB-345-2019.txt",
+          "sha256": "cac131796287f931760124f600c985c1276fe689cfe361e8c6c8833f9f1394dc"
+        }
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ffa6de62b056c220c3abbba85efc2465c2631988fb467696d3716328aaeb8a5b",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=59490285",
+      "date": "2021-04-20",
+      "date_precision": "day",
+      "instrument_id": "MO-SCR-16-2021",
+      "act": "yea",
+      "motion": "Senate: Adoption",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MO Senate, Senate: Adoption, 2021-04-20: yea (tally 23–9); census gate: none.",
+      "subjects": [
+        "Asks the president to support and ease permitting for oil production off northern Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T03:42:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/MO-SCR-16-2021.introduced.txt",
+          "sha256": "32d0237a35e9c3d43a04da837935306e6db0feea0ee5e1674d82cd5a54302269"
+        }
+      }
     }
   ],
   "searches": [

@@ -892,6 +892,53 @@
           "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
         }
       }
+    },
+    {
+      "id": "c197cab2b5eedabcf8eb637a66a4075f227863e80b63548f6287c164321eb7ac",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2020/pdf/HB/1200-1299/HB1295SG.pdf",
+      "date": "2020-03-12",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1295-2020",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Passage as Amended, 2020-03-12: yea (tally 79–33); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "66ef82d1fcc33718690c8b52c41e19e2991a6d2fdffd547e3931226dcb50e845",
+      "kind": "record",
+      "url": "https://magnoliatribune.com/2020/12/19/thirty-ms-house-republicans-call-for-investigation-into-election-fraud/",
+      "date": "2020-12-18",
+      "date_precision": "day",
+      "passage": "The alleged Biden victory margin in Nevada is 33,596 votes yet the number of ballots in question is more than three times that.",
+      "act": "signed",
+      "motion": "Signed: letter of Mississippi House members to their members of Congress, December 18, 2020",
+      "note": "Letter of members of the Mississippi House to their members of Congress. This page lists every signer in text and shows the letter itself as pictures; the passage was read from the pictures. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.003Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1053,6 +1100,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://magnoliatribune.com/2020/12/19/thirty-ms-house-republicans-call-for-investigation-into-election-fraud/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.003Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brent Anderson\" Mississippi state representative asylum seekers border immigration: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

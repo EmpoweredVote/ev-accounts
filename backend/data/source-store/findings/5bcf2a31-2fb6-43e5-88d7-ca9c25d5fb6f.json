@@ -1,6 +1,170 @@
 {
   "politician_id": "5bcf2a31-2fb6-43e5-88d7-ca9c25d5fb6f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ed48bde845531853c94f821c2ded29954e774b909759775cf67acd8976b6c585",
+      "kind": "own-words",
+      "url": "https://www.youtube.com/watch?v=1wbrjc25WP8",
+      "date": "2026-04-06",
+      "date_precision": "day",
+      "passage": "We have to allow drilling to occur. We have to stop importing 80% of our oil.",
+      "note": "CBS interview, asked how to bring gas prices down and keep refineries. From our own meeting transcript; check the words against the video before a quote is shown.",
+      "subjects": [
+        "more oil drilling in California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "unrecorded"
+      }
+    },
+    {
+      "id": "4e1e23e0ccc1a634d43f24622d0ad0299fd0ea31ba742300ede9c6803836802b",
+      "kind": "own-words",
+      "url": "https://www.youtube.com/watch?v=1wbrjc25WP8",
+      "date": "2026-04-06",
+      "date_precision": "day",
+      "passage": "We take away the regulations. We allow the drilling to happen here.",
+      "note": "CBS interview. From our own meeting transcript; check the words against the video before a quote is shown.",
+      "subjects": [
+        "more oil drilling in California",
+        "looser rules on drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "unrecorded"
+      }
+    },
+    {
+      "id": "f0e1d804f52c3f58d89bc490ce33e7ad32451c6e81781689d0c7c43c49d82eb9",
+      "kind": "own-words",
+      "url": "https://www.youtube.com/watch?v=UUOsiG5tkDU",
+      "date": "2026-05-07",
+      "date_precision": "day",
+      "passage": "Absolutely.",
+      "note": "Governor debate. The question: a bill to seek an increase in oil production in Kern County, sign it or veto it. A later debate (2026-05-15, https://www.youtube.com/watch?v=-_LHkpd7PcM, about 58:09) asked about more drilling off the California coast; our transcript puts a \"Yes\" after this person's name is called but labels it as another speaker. Watch that part before coding: it decides between rungs. From our own meeting transcript; check the words against the video before a quote is shown.",
+      "subjects": [
+        "more oil production in Kern County"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "unrecorded"
+      }
+    },
+    {
+      "id": "585714ac5de576890dc2c4d7d91ea0d83aa1cf7cd916691f6a44f3c8efe21b62",
+      "kind": "own-words",
+      "url": "https://www.youtube.com/watch?v=qRNZ0kuA49k",
+      "date": "2026-04-23",
+      "date_precision": "day",
+      "passage": "forcing our refineries out of the state, forcing our oil companies from drilling in our state.",
+      "note": "Governor debate. Blames state policy for less drilling. From our own meeting transcript; check the words against the video before a quote is shown.",
+      "subjects": [
+        "state limits on oil drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "unrecorded"
+      }
+    },
+    {
+      "id": "7c5e365dc2fd7e7712c4c6250f6a80e01c1bb195d4b5f7f1518d041c52a30598",
+      "kind": "own-words",
+      "url": "https://FOXLA.COM/news/california-newsom-gun-control-law-2024",
+      "date": "2024-01-12",
+      "date_precision": "day",
+      "passage": "They took the exact opposite stance for law-abiding residents here who have gone through background checks, who have proven over their lifetime that they're good, law-abiding residents, to say that somehow or imply somehow that they're a danger to the public when they have a gun out in public.",
+      "note": "Fox News interview on concealed carry permit holders",
+      "subjects": [
+        "carrying a gun",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dbd2519f7be70c474f5fa4992727c9d5a647db3295e833608995a3a0c86cac6b",
+      "kind": "own-words",
+      "url": "https://FOXLA.COM/news/california-newsom-gun-control-law-2024",
+      "date": "2024-01-12",
+      "date_precision": "day",
+      "passage": "It's very dishonest, and I think he needs to drop his gun agenda, his anti-2A agenda. And he needs to concentrate on the skyrocketing crime in California and the quality of life issues for the residents of California that are being destroyed by the policies that he is promoting.",
+      "note": "Fox News interview on the governor's gun legislation",
+      "subjects": [
+        "Second Amendment",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "847df6df9da7b9bc012f010cf4eeda16ac5de9b312abf52a3c9593736de8914a",
+      "kind": "own-words",
+      "url": "https://FOXLA.COM/news/california-newsom-gun-control-law-2024",
+      "date": "2024-01-12",
+      "date_precision": "day",
+      "passage": "It was definitely a relief because having that go into effect and the potential of what was going to possibly happen to law-abiding residents was really unacceptable",
+      "note": "Fox News interview on court blocking concealed carry location limits",
+      "subjects": [
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c36bdeb344aca27c67849a4cc0897854997a69510b9e30def3ea1e94ae9dc30f",
+      "kind": "own-words",
+      "url": "https://FOXLA.COM/news/california-newsom-gun-control-law-2024",
+      "date": "2024-01-12",
+      "date_precision": "day",
+      "passage": "And yet he refuses to allow residents to protect themselves or to have the tools to protect themselves.",
+      "note": "Fox News interview on the governor and residents' gun rights",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -39,6 +203,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Chad Bianco\" Riverside County California asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Chad Bianco\" Riverside County California guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

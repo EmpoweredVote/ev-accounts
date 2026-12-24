@@ -610,6 +610,165 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1915b28650d12169efb6a4ae554db1340bd4bf037c5e3526288c16a0d57a5397",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0467.html",
+      "date": "2023-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-467-2023",
+      "act": "yea",
+      "motion": "Senate passed 2nd & 3rd readings/suspension",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT Senate, Senate passed 2nd & 3rd readings/suspension, 2023-03-02: yea (tally 22–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/UT-HB-467-2023/UT-HB-467-2023.enrolled.txt",
+          "sha256": "5db45e1d9bd91a9911ccaa7daa447ffdc8af111cab13a372af066ee5879eb049"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9179423dfe274820099e8c293062f61d964b7b15b49a9b14648f397627e2a6b6",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2017/bills/static/HB0141.html",
+      "date": "2017-02-24",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-141-2017",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2017-02-24: yea (tally 56–13); census gate: none.",
+      "subjects": [
+        "informed consent: medication abortion reversal information"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4900b7d005839f700b8ce07ce2c41cf06cd6e9584b70776bf8e6600090597c7b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2018/bills/static/SB0118.html",
+      "date": "2018-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-118-2018",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2018-03-06: yea (tally 59–10); census gate: none.",
+      "subjects": [
+        "informed consent information module and enforcement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5947e49b7708e830ebb2c10cc1e5f0862ce0477fb0b051c14cf0ba0d10533929",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/722/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-722-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-722-2025 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-722-2025/US-HR-722-2025.introduced.txt",
+          "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
+        }
+      }
+    },
+    {
+      "id": "946935c371eaaaae50358de53a32f08db61e8fc64be4cb524571ed0a2a6168aa",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2021/bills/static/SCR008.html",
+      "date": "2021-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-SCR-8-2021",
+      "act": "yea",
+      "motion": "Senate passed 2nd & 3rd readings/suspension",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "UT Senate, Senate passed 2nd & 3rd readings/suspension, 2021-03-02: yea (tally 25–2); census gate: near-unanimous.",
+      "subjects": [
+        "Presses the federal government to hold the lease sales the law requires"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:18:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SCR-8-2021.enrolled.txt",
+          "sha256": "173a70a2ed79a5c6a44b92147b524b5bf0b6d9b01387be9f6ff3842dfcb22d10"
+        }
+      }
     }
   ],
   "searches": [

@@ -489,6 +489,175 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b6aa00c851bf69c4b3f40dee1a27d02b00a032da2df1f5d427435db7102088f1",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4949",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4949-2023",
+      "act": "yea",
+      "motion": "Third reading, passed (immediate passage and immediate effect)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed (immediate passage and immediate effect), 2023-11-01: yea (tally 56–54); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6947f8a8a25993b39a98cb2bf31697ea08f8573ef27f1fb972cb8e6e77cffd13",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4955",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4955-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 464",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 464, 2023-11-01: yea (tally 56–54); census gate: none.",
+      "subjects": [
+        "conforming amendments after abortion ban repeal"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "614cb92096a752e381f6d8e64327d2b93f41611049c7a951e8f488a25736e9d0",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HR-0072",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "MI-HR-72-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Roll Call # 58",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 58, 2023-04-13: yea (tally 56–51); census gate: none.",
+      "subjects": [
+        "resolution condemning medication abortion court ruling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c6e01ff76279dd6c9bc0b839951e5dad67db9d0e15435db64d309f85f16f133d",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0474",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-474-2023",
+      "act": "yea",
+      "motion": "Third reading, passed with substitute H-1",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed with substitute H-1, 2023-11-01: yea (tally 56–54); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4d67636ce476875092d36b846008a91d15cbff6a13d9dd725105ecc8a9bd1432",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0477",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-477-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 468",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 468, 2023-11-01: yea (tally 56–54); census gate: none.",
+      "subjects": [
+        "repeal of abortion referral ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.258Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1c501014e313733b788576fdc80840cef6a9a1509d78c9cda52a1eb7fa770eed",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2021-2022/concurrentresolutionintroduced/House/pdf/2021-HICR-0010.pdf",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "duly assembled for the purpose of counting the electoral ballots cast in the 2020 presidential election",
+      "act": "sponsor",
+      "motion": "MI HCR 10 (2021): asks for a committee on the part Michigan residents had in the January 6 attack",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.258Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -583,6 +752,34 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Karen Whitsett\" Michigan state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+        "opened by script: https://www.legislature.mi.gov/documents/2021-2022/concurrentresolutionintroduced/House/pdf/2021-HICR-0010.pdf"
+      ],
+      "found": 2,
+      "at": "2026-12-24T06:20:34.258Z",
+      "by": "stage5-step25"
     }
   ]
 }

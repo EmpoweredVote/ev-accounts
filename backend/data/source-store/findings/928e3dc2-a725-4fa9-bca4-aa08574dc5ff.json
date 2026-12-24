@@ -1,6 +1,131 @@
 {
   "politician_id": "928e3dc2-a725-4fa9-bca4-aa08574dc5ff",
-  "findings": [],
+  "findings": [
+    {
+      "id": "099b8da2724cfb453df123047bde6add4ca301c217b1474d07d981734d1a190c",
+      "kind": "own-words",
+      "url": "https://fullertonobserver.com/2024/06/28/oc-supervisor-katrina-foley-releases-statement-following-progress-on-gun-safety-proposal-and-adoption-of-e-bike-safety-ordinance/",
+      "date": "2024-06",
+      "date_precision": "month",
+      "passage": "This ordinance will provide gun owners much-needed clarity on safe gun storage requirements to prevent gun thefts and accidental gun deaths. With the rise of home burglaries and retail theft by international crime rings in many of our communities, we must prevent easy access to guns by thieves. Orange County residents agree that we can protect the Second Amendment while simultaneously supporting responsible gun ownership and storage.",
+      "note": "Statement on her proposed county secure gun storage ordinance",
+      "subjects": [
+        "safe storage",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ed56a7b3fefea469207cca7b3ec72e1cab0bf7dbc4e5572b2ca31f3d953da9cd",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2024/06/oc-supervisors-consider-gun-storage-law-spark-constitutional-questions/",
+      "date": "2024-06-26",
+      "date_precision": "day",
+      "passage": "The ordinance would not restrict the right for a gun owner to buy or own a gun nor does it impact the ability of an owner to carry or bear these arms; rather it simply seeks to regulate safe gun storage",
+      "note": "Board meeting remarks on her gun storage ordinance proposal",
+      "subjects": [
+        "safe storage",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d2dd4fe9e240638d2b154a01ba6ade5c6b3e5bf32d3d6dee6e960f3f1cc12088",
+      "kind": "record",
+      "url": "https://voiceofoc.org/2024/06/oc-supervisors-consider-gun-storage-law-spark-constitutional-questions/",
+      "date": "2024-06-26",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "requested board direction to draft a safe gun storage ordinance",
+      "local_record": true,
+      "note": "requested board direction to draft a safe gun storage ordinance The page says: At their Tuesday meeting, Supervisors voted 3-2 along party lines to draft and bring back a safe gun storage law proposal at the request of Democratic Supervisor Katrina Foley.",
+      "subjects": [
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f81cebbb66b6593a958205b36f515a88a211fc75836e75fa5f01d4fcb0296da5",
+      "kind": "own-words",
+      "url": "https://bos5.oc.gov/Cooks-Corner-Shooting",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We must do more to prevent senseless acts of gun violence and protect survivors of domestic violence and stalking. Fortunately, California’s red flag laws are intended to protect victims from abusers and safely remove guns where potential threats exist. We must ensure enforcement.",
+      "note": "Office statement after the Cook's Corner shooting, on red flag laws",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "74be6e02cc9090c287ec0cfc72f0c23da0856f691e525afba8f3fe0adfe77930",
+      "kind": "own-words",
+      "url": "https://bos5.oc.gov/pr-national-gun-violence-awareness-month",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Firearms are used in 74% of homicides. While we may differ on the best remedy, we must come together and use the month of June to thoughtfully and seriously consider the best way to end the surge in gun violence. Hate and harm through guns needs to stop, and together we can commit to and take this first step.",
+      "note": "Office release on her Gun Violence Awareness Month proclamation",
+      "subjects": [
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "85c27cc6fb63a086b85a10ebe573bf60191bb0fb00f12236dd74dc9d6d5d930e",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2022/10/voters-in-costa-mesa-irvine-dana-point-and-much-of-south-oc-are-picking-a-new-county-rep-what-do-the-candidates-say/",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "“No.”",
+      "note": "The question was: \"Do you believe the last presidential election was stolen?\" Written answer to a Voice of OC candidate questionnaire of 2022, so the last presidential election is that of 2020. County supervisor and candidate. The same answer stands in the questionnaire of June 2022.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T12:54:47.809Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +142,48 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Katrina Foley\" Orange County California asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Katrina Foley\" Orange County California guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and from a candidate questionnaire"
+      ],
+      "places": [
+        "opened by script: https://voiceofoc.org/2022/10/voters-in-costa-mesa-irvine-dana-point-and-much-of-south-oc-are-picking-a-new-county-rep-what-do-the-candidates-say/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:54:47.809Z",
+      "by": "source-collector"
     }
   ]
 }

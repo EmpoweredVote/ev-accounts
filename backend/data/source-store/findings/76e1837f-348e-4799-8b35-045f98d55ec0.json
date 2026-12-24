@@ -1641,6 +1641,53 @@
           "sha256": "d64a8f307bbe9c3ded90a9f786d9be53ad330a30bc0ff25c9b3c7f73af668857"
         }
       }
+    },
+    {
+      "id": "0c86eac105cdc2a227dd4b96c0544060df2e8d798a70a83a65461544b1a1c285",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2150.html",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2150-2023",
+      "act": "yea",
+      "motion": "Concurrence in House amendments / final passage (23.0137.07000), emergency clause carried",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ND Senate, Concurrence in House amendments / final passage (23.0137.07000), emergency clause carried, 2023-04-19: yea (tally 42–5); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.206Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1736,6 +1783,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tim Mathern\" North Dakota state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.206Z",
+      "by": "source-collector"
     }
   ]
 }

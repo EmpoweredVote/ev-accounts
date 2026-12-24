@@ -403,6 +403,226 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f2a503d8d1c405e2b772da95c81d8a1ce5cba66c01e41bbb923051817dcb554b",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB781",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-781-2026",
+      "act": "yea",
+      "motion": "Read third time and passed House (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Read third time and passed House (64-Y 35-N 0-A), 2026-01-29: yea (tally 64–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-HB-781-2026/VA-HB-781-2026.chaptered.txt",
+          "sha256": "0bd9feab5a8e34ad348d3ccea1829c78cf7235c11a95e29a92b9a7df800b2674"
+        }
+      }
+    },
+    {
+      "id": "de23f2985f5b9d09dd2e46c6c9e2f18cb4ea7e23b55d004e518bbe456a4fdb3e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB449",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-449-2026",
+      "act": "yea",
+      "motion": "Passed House (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Passed House (64-Y 35-N 0-A), 2026-02-02: yea (tally 64–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SB-449-2026/VA-SB-449-2026.chaptered.txt",
+          "sha256": "1362f9daa5533e78d9527f75b5785fec4e021ca5b476a2eec43f439cc16fb4e7"
+        }
+      }
+    },
+    {
+      "id": "f0c90a3b388a49aa88c7671957a3950663884b0995b47758922b42e89165be7d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB519",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-519-2024",
+      "act": "yea",
+      "motion": "House: VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, House: VOTE: Passage (54-Y 45-N), 2024-02-13: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2bd5930aa8f772b9796436b87e93dfa753c31be734f1d3fc1a2981faf22afe8a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB137",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-137-2026",
+      "act": "yea",
+      "motion": "Passed House with substitute (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Passed House with substitute (64-Y 35-N 0-A), 2026-03-04: yea (tally 64–35); census gate: none.",
+      "subjects": [
+        "clinic access protection (obstruction offense)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2ff68dc0a658bdb22e9766b67d13ec9b1ea0e131806ab438d140e51cad9ddf6c",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB716",
+      "date": "2024-02-20",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-716-2024",
+      "act": "yea",
+      "motion": "House: VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, House: VOTE: Passage (54-Y 45-N), 2024-02-20: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "84b4ee6277a321b5c7a77e8df148d06cc238cd18503375e2d970a3f40597d8be",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+SB1470",
+      "date": "2017-02-15",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1470-2017",
+      "act": "nay",
+      "motion": "House: VOTE: PASSAGE (68-Y 29-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE (68-Y 29-N 1-A), 2017-02-15: nay (tally 68–29); census gate: none.",
+      "subjects": [
+        "Renews the per-ton Virginia coal credit that can be allocated to and redeemed by coal producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:03:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-1470-2017.engrossed.txt",
+          "sha256": "43572eda65b6d13f26ed39c87186d3fa7cf49507de7e17bee43514a1311ee1c1"
+        }
+      }
+    },
+    {
+      "id": "411d7249d8c5a1684552a2bc2659dbb65953f689c1de1356076d8e798a6c06d3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?181+sum+SB378",
+      "date": "2018-02-28",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-378-2018",
+      "act": "nay",
+      "motion": "House: VOTE: PASSAGE (58-Y 41-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE (58-Y 41-N), 2018-02-28: nay (tally 58–41); census gate: none.",
+      "subjects": [
+        "Amends and reenacts the coalfield employment enhancement tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:03:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-378-2018.comm-sub.txt",
+          "sha256": "5133aafdfc6ce6a1559a168d24bd0589dc2efc44d67b1d6d889fa18def11c335"
+        }
+      }
+    },
+    {
+      "id": "3df1c2befff7728fed464a021fad946c7a318667a6878efee23682fda8fcf4f8",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+SB1165",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1165-2019",
+      "act": "yea",
+      "motion": "House: VOTE: PASSAGE (81-Y 17-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE (81-Y 17-N), 2019-02-13: yea (tally 81–17); census gate: none.",
+      "subjects": [
+        "Extends the end date of the local gas severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:03:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-1165-2019.introduced.txt",
+          "sha256": "72df96ae1f3cf1681eeded64568703e552a16ce70c6a94aa90b8f3e08b68163b"
+        }
+      }
     }
   ],
   "searches": [
@@ -451,6 +671,20 @@
       "found": 3,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"C. Hayes\" Virginia state representative asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

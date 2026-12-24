@@ -1,6 +1,27 @@
 {
   "politician_id": "62a46752-d04c-4774-9051-0143d9e55c68",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3504957d82a650156c3bf04a82cbd9c2134184efd7b7813cebe2ec722e227487",
+      "kind": "own-words",
+      "url": "https://www.wvpe.org/wvpe-news/2022-06-13/south-bend-council-passes-resolution-calling-for-common-sense-gun-reform",
+      "date": "2022-06-13",
+      "date_precision": "day",
+      "passage": "I think it’s very important that we do take a stand on behalf of our citizens and… to encourage our citizens to reach out to our state representatives to encourage them to look at these issues from a different perspective",
+      "note": "White, council vice president, on the resolution the council passed that asks residents to press state and federal lawmakers for gun reform",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +37,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Karen White\" South Bend Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Karen White\" South Bend Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

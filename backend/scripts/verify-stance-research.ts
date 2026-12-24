@@ -29,6 +29,9 @@
  *     --apply rewrites the context row and its evidence in one transaction per pair, never the value, after writing
  *     the old content to <dir>/refresh-undo-<batch>.jsonl. A row holding a written position summary or a pending
  *     review row is left `unchanged` and says why. Not queued for review: the batch's yes covers the new wording.
+ *     --text-only (2026-12-23): rewrite the reasoning and keep the stored sources and evidence, only when the new text
+ *     quotes the same passages as the stored one (stanceRefresh.textOnlyPlan). Use it for a wording pass:
+ *     without it, a page that fails to load during the run drops that source from the stored row, or queues the seat.
  *
  *   REVIEW-ALL IS THE DEFAULT. Without --auto-push, a row that passes every check
  *     goes to the review queue with reason `review-all-mode` instead of being
@@ -39,7 +42,7 @@
  *
  * Usage:
  *   npx tsx scripts/verify-stance-research.ts --dir data/stance-research/<batch> \
- *     [--threshold 2] [--batch-id <id>] [--apply] [--auto-push] [--re-researched] [--editor-id <uuid>]
+ *     [--threshold 2] [--batch-id <id>] [--apply] [--auto-push] [--re-researched] [--text-only] [--editor-id <uuid>]
  * Requires <dir>/gate-findings.json from scripts/stance-gate.ts, and <dir>/topics.json
  * from scripts/build-stance-topic-bundle.ts: every scored row's ladder must still be the open
  * season's — the same pin AND the same served revision (ADR 0006; a clarifying publish moves the
@@ -63,6 +66,9 @@
  *   with --auto-push, or on --season open. After the season is read, --auto needs it to be the draft one
  *   (assertDraftSeason), and a draft season named by uuid needs --yes or --auto too. The output prints
  *   `ALLOWED BY: yes "<words>"` or `ALLOWED BY: auto: <set> <sha256 of the log>`. The open season is unchanged.
+ * --hand-opened <manifest.json> (ruling 2026-12-24; DRAFT season only, else exit 2): a blank's old-rung sources that a
+ *   person opened and saved by hand are taken as examined and never requested (scripts/lib/handOpenedPages.ts). A bad
+ *   entry, or a listed address that the batch itself cites, exits 2. Rungs are checked as always.
  * Exit: 0 ok, 1 --apply finished with row errors, 2 usage / unreadable / refused batch.
  *
  * Idempotent: re-running the same batch is safe. Stance writes are season-aware
@@ -97,11 +103,12 @@ import {
   type PoliticianNames,
   type VerifiedRow,
 } from '../src/lib/researchVerifier.js';
-import { createVerificationFetchSession, fetchRawHtml, htmlToText } from '../src/lib/verificationFetch.js';
+import { createVerificationFetchSession, fetchRawHtml, htmlToText, isChallengePage } from '../src/lib/verificationFetch.js';
 import { createHeadingCheck } from '../src/lib/headingAttribution.js';
 import { createRevisorAuthorCheck } from '../src/lib/mnRevisorAuthors.js';
 import { markHumanSaved } from '../src/lib/humanSavedCopy.js';
 import { loadHumanSavedCopies } from './lib/humanSavedCopies.js';
+import { examineOldSources, handOpenedCited, loadHandOpenedPages } from './lib/handOpenedPages.js';
 import { withOtrTranscripts } from '../src/lib/otrTranscript.js';
 import { createLegiscanRecordFetcher, withLegiscanRecords } from '../src/lib/legiscanEvidence.js';
 import { loadGovernorTerms } from '../src/lib/governorTerms.js';
@@ -126,7 +133,7 @@ import {
   resolveSeasonTarget, seasonSpecFromArgv, assertBundleSeason, SeasonTargetError, type SeasonTarget,
 } from './lib/seasonTarget.js';
 import { decidePublish, type Decision, type StoredContextState } from './lib/stancePublishPolicy.js';
-import { planRefresh, applyRefresh, type RefreshPlan, type StoredEvidence } from './lib/stanceRefresh.js';
+import { planRefresh, textOnlyPlan, applyRefresh, type RefreshPlan, type StoredEvidence } from './lib/stanceRefresh.js';
 import { GATE_CHECK_IDS, checkBlankExaminedFallback, type GateFinding } from './lib/stanceGate.js';
 import { buildLedgerFile, politicianIdsInBatch, type LedgerRow } from './lib/writtenLedger.js';
 import { refuseWriteInSlimSession } from './lib/noWriteGuard.js';
@@ -179,6 +186,9 @@ const AUTO_PUSH = flag('--auto-push');
 // Stamps re_research_attempted on queued rows that are actually below-threshold re-research
 // attempts — not on every queued row (R7; see the queued-rows loop below).
 const RE_RESEARCHED = flag('--re-researched');
+// Reword stored reasoning only: a row whose sources or evidence would change, or that would be queued, is left alone.
+const TEXT_ONLY = flag('--text-only');
+if (TEXT_ONLY && AUTO_PUSH) { console.error('ERROR: --text-only never publishes a seat; drop --auto-push'); process.exit(2); }
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const EDITOR_ID = opt('--editor-id', process.env.EV_EDITOR_ID) ?? null;
@@ -214,6 +224,13 @@ if (!existsSync(topicsPath)) {
   process.exit(2);
 }
 
+// Old source pages a person opened by hand (draft blanks only); the season's status is checked once it is read.
+let handOpened: ReturnType<typeof loadHandOpenedPages> = new Map();
+if (flag('--hand-opened')) {
+  if (SEASON_SPEC === 'open') { console.error('ERROR: --hand-opened is for blanks in a draft season only'); process.exit(2); }
+  try { handOpened = loadHandOpenedPages(opt('--hand-opened') ?? ''); } catch (e) { console.error(`ERROR: ${(e as Error).message}`); process.exit(2); }
+}
+
 // ---------------------------------------------------------------- load CSVs
 const stancesPath = join(DIR, 'stances.csv');
 const evidencePath = join(DIR, 'evidence.csv');
@@ -246,6 +263,11 @@ if (existsSync(evidencePath)) {
 if (allStances.some((s) => s.source_urls === undefined)) {
   console.error(`ERROR: ${stancesPath} has no source_urls column — it was written by an older stance-gate. Re-run scripts/stance-gate.ts --dir ${DIR}`);
   process.exit(2);
+}
+
+{
+  const cited = handOpenedCited(handOpened, [...allStances.flatMap((s) => s.source_urls ?? []), ...evidenceRows.map((e) => e.source_url)]);
+  if (cited.length) { console.error(`ERROR: --hand-opened lists address(es) this batch cites, which would be requested: ${cited.join(' ')}`); process.exit(2); }
 }
 
 // value=null rows are an explicit "insufficient evidence" signal: skip verification,
@@ -453,6 +475,9 @@ try {
   if (ALLOWANCE.auto) { // --auto writes the draft season only
     try { assertDraftSeason(season); } catch (e) { throw new SeasonTargetError(`--auto: ${(e as Error).message}`); }
   }
+  if (handOpened.size) {
+    try { assertDraftSeason(season); } catch (e) { throw new SeasonTargetError(`--hand-opened: ${(e as Error).message}`); }
+  }
   if (APPLY && season.status === 'draft' && !ALLOWANCE.recorded) {
     throw new SeasonTargetError(`season ${season.number} is a draft: --apply needs the runner's --yes "<words>" or --auto <auto_yes.py log>; nothing written`);
   }
@@ -627,6 +652,7 @@ const displayed = new Map<string, { value: number; season: number }>();
 // row already cites was fetched above and is not fetched again.
 const isBlankRow = (s: StanceRow) => s.value === 0 && Boolean(s.blank_reason);
 let fallbackFindings = 0;
+const checkedByHand = new Map<VerifiedRow, Awaited<ReturnType<typeof examineOldSources>>['byHand']>();
 for (const row of [...pushable, ...needsReResearch].filter((r) => isBlankRow(r.stance))) {
   const pid = idByName.get(row.stance.full_name) ?? null;
   const tid = topicIdByKey.get(normTopic(row.stance.topic_key)) ?? null;
@@ -642,8 +668,15 @@ for (const row of [...pushable, ...needsReResearch].filter((r) => isBlankRow(r.s
     [pid, tid, shown.season],
   );
   const fallbackSources = ctx[0]?.sources ?? [];
-  const live = new Map<string, boolean>();
-  for (const u of fallbackSources) live.set(u, (await fetcher(u)).ok);
+  // A bot check is not the page: nobody can examine it, so it is not required. The blank stays pending all the same.
+  const { live, byHand } = await examineOldSources(fallbackSources, handOpened, async (u) => {
+    const p = await fetcher(u);
+    return p.ok && !isChallengePage(p.text);
+  });
+  if (byHand.length) {
+    checkedByHand.set(row, byHand);
+    for (const h of byHand) console.log(`  CHECKED BY HAND (${h.opened_on})  ${row.stance.full_name}  ${h.url}`);
+  }
   const finding = checkBlankExaminedFallback({
     row: { full_name: row.stance.full_name, topic_key: row.stance.topic_key, source_urls: row.stance.source_urls ?? [] },
     displayedValue: shown.value, fallbackSources, fetchable: (u) => live.get(u) ?? false,
@@ -660,6 +693,8 @@ await fetchSession.close();
 // For a pair whose target-season value already equals the proposed one, read the stored context row, its evidence and
 // any pending review row, and plan what a refresh would rewrite (scripts/lib/stanceRefresh.ts). decidePublish turns a
 // non-empty plan into `refresh`, unless a written position summary (summary_sha256 set) or a pending review owns it.
+const LADDER_TEXTS = (bundleTopicsRaw as { stances?: { text?: string }[] }[])
+  .flatMap((b) => (b.stances ?? []).map((s) => s.text ?? '')).filter(Boolean);
 const refreshPlans = new Map<VerifiedRow, RefreshPlan>();
 const storedState = new Map<VerifiedRow, StoredContextState>();
 {
@@ -687,12 +722,13 @@ const storedState = new Map<VerifiedRow, StoredContextState>();
     const reasoning = isBlankRow(row.stance)
       ? blankContextReasoning(season.number, row.stance.blank_reason as string, today, row.stance.reasoning)
       : row.stance.reasoning;
-    const plan = planRefresh({ ...ctx[0], evidence: ev }, {
+    const planned = planRefresh({ ...ctx[0], evidence: ev }, {
       reasoning,
       sources: row.verifiedSources.map((s) => s.url),
       evidence: buildEvidenceRowsForInsert({ row, politicianId: pid, topicId: tid, batchId: BATCH_ID })
         .map((e) => ({ source_url: e.source_url, snippet_index: e.snippet_index, snippet: e.snippet })),
     });
+    const plan = TEXT_ONLY ? textOnlyPlan(planned, LADDER_TEXTS) : planned;
     refreshPlans.set(row, plan);
     storedState.set(row, { changed: plan.changed, summaryWritten: ctx[0].summary_sha256 !== null, pendingReview: pend.length > 0 });
   }
@@ -715,6 +751,7 @@ const decided: Decided[] = [...pushable, ...needsReResearch].map((row) => {
     autoPushEnabled: AUTO_PUSH,
     humanSavedSourceCount: humanSavedCount.get(row) ?? 0,
     storedContext: storedState.get(row) ?? null,
+    textOnly: TEXT_ONLY,
   });
   return { row, pid, tid, decision };
 });
@@ -770,6 +807,7 @@ writeFileSync(join(DIR, 'publish-report.json'), JSON.stringify(decided.map((d) =
   ...(isBlankRow(d.row.stance) ? { blank_reason: d.row.stance.blank_reason } : {}),
   action: d.decision.action, reasons: reasonsOf(d),
   ...(fallbackFindingFor(d) ? { blank_unexamined_fallback: fallbackFindingFor(d) } : {}),
+  ...(checkedByHand.has(d.row) ? { checked_by_hand: checkedByHand.get(d.row) } : {}),
   displayed_value: (d.pid && d.tid ? displayed.get(`${d.pid} ${d.tid}`) : undefined) ?? null,
   verified_sources: d.row.verifiedSources.map((s) => s.url), failed_urls: failedUrls(d.row),
   // Only on rows that go to inform.stance_research_review: true = a `pending` row the admin
@@ -968,6 +1006,7 @@ if (!APPLY) {
         servedRevisionId: bundleServedByKey.get(normTopic(row.stance.topic_key)) ?? null,
         // I2: why this row is in the queue, so the reviewer can see it.
         queueReasons: reasonsOf(d),
+        handOpened: checkedByHand.get(row),
       }), { columns: reviewColumns });
       if (!wrote) {
         // I1: this batch's row for the pair was already resolved or rejected by a person.

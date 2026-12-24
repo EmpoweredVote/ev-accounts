@@ -1494,6 +1494,31 @@
           "sha256": "001469df766cc501df7434e3eeebb8791c84f8fdd3436fc77bc1c2647e529190"
         }
       }
+    },
+    {
+      "id": "f2c56411912dfe9ea927e04f0346e6e71ca806e1d514092c2ffaff78b4852a2b",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2150.html",
+      "date": "2023-04-17",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2150-2023",
+      "act": "yea",
+      "motion": "Final passage SB 2150 as amended (23.0137.07000), emergency clause carried",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ND House, Final passage SB 2150 as amended (23.0137.07000), emergency clause carried, 2023-04-17: yea (tally 76–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1553,6 +1578,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Michelle Strinden\" North Dakota Lieutenant Governor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

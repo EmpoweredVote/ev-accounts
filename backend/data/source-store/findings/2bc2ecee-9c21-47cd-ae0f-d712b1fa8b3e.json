@@ -2932,6 +2932,383 @@
           "sha256": "3cce4d3c2bd26ae1cd2ea8dd89cd8c684ae1c3ef5667a002a76b846044544d84"
         }
       }
+    },
+    {
+      "id": "5e1119543963a60360736538e171a8e5b56ca375354b7bbaa3062c2b1699d2d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: yea (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8225ab6c5378d979098917c4b82c9781034522fd99c80c73b31752f60e3e3aa3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: yea (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2a5dea28ab656b544924efe1cfdf27e17f43751c648078d0a91e942ddc44b318",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: nay (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b714be66b40f75969b858b6a784a5f9f919e517785c1894542af7111e1dd152",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: yea (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "de0e717d8385dc79536572ec88ba042ddc813a7da79972d39e56de04650897f6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/12/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2023/US-HR-12-2023.introduced.txt",
+          "sha256": "b7e8fcac57663f8a4eb5447cde74b610cd565f979b3f82d4502f0ef111492f57"
+        }
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "f2842ccc8f73c1dbbf6fb10855cbd19243e080005606d7ce012a414400bceefd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2975/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2975-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-2975-2019 (LegiScan sponsor list): Women’s Health Protection Act of 2019.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-2975-2019/US-HR-2975-2019.introduced.txt",
+          "sha256": "54fd063e168ac98c4fecd049b770d8277ee00716c49c3864be2c95f91ad1fe52"
+        }
+      }
+    },
+    {
+      "id": "8e3dc128582acb5ae102201850d21af02f8160bc7ee729fc208fd12adfb1b66c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-3755-2021 (LegiScan sponsor list): H.R. 3755 (Women's Health Protection Act of 2021) (117th Congress, 2021) — Creates a statutory right for providers and patients to provide/receive abortion services, bars pre-viability prohibitions, and bars post-viability prohibitions where life or health is at risk.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9be800aa4f44847738184051100460cd607a6a83bd17257ec2d78cd97cc808f8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-H-R-8297-2022 (LegiScan sponsor list): H.R. 8297 (Ensuring Access to Abortion Act of 2022; printed short title 'Ensuring Women's Right to Reproductive Freedom Act') (117th Congress, 2022) — Bars State-law interference with interstate travel for, providers of, and movement of FDA-approved drugs for, lawful abortion services; sets no gesta.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3b2c11d2be70292188fa2f95bbeaec4557932c4cc7facb098b824f81f2953228",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2184",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2184-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-06-04",
+      "note": "co sponsor of US-HR-2184-2021 (cosponsor 2021-06-04): HR 2184 (117th Congress): End Oil and Gas Tax Subsidies Act of 2021.",
+      "subjects": [
+        "Ends the deduction for intangible drilling costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:58:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-2184-2021.introduced.txt",
+          "sha256": "dace13ca8c77696febc891a1b48ffa5a4c69fce21b58ffb3124a3c0940fe5617"
+        }
+      }
+    },
+    {
+      "id": "408bf5d60f7756d174fd8058510bdd61f957d4377958481d944eef3393f8b413",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2102",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2102-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-02-11",
+      "note": "co sponsor of US-HR-2102-2021 (cosponsor 2022-02-11): HR 2102 (117th Congress): End Polluter Welfare Act of 2021.",
+      "subjects": [
+        "Ends the tax credit for oil and gas from marginal wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:58:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-2102-2021.introduced.txt",
+          "sha256": "9852660ecf1d6ea5dee6d7f11e2b83a83f81e7e2961d245613a00da267f99977"
+        }
+      }
+    },
+    {
+      "id": "f9fa0d0552a71bdc8979064184f2b1bce4eaf1adbfb837ea659db83e84e14f40",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/7700",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7700-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-07-21",
+      "note": "co sponsor of US-HR-7700-2020 (cosponsor 2020-07-21): HR 7700 (116th Congress): COVID–19 Mine Worker Protection Act.",
+      "subjects": [
+        "Mine operators, coal included, must adopt an infectious disease control plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:59:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-7700-2020.introduced.txt",
+          "sha256": "b1911c0c9b2c2a2d426966d4b7f6d3f8af52542934b1821a10c54c3f91ed4cc7"
+        }
+      }
+    },
+    {
+      "id": "5d676ae8d9fd590a81e388a9a6f9318f289a6cabba6913bfd9a16747c291369d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/646",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-646-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-01",
+      "note": "co sponsor of US-HR-646-2021 (cosponsor 2021-02-01): HR 646 (117th Congress): COVID–19 Mine Worker Protection Act.",
+      "subjects": [
+        "Mine operators, coal included, must adopt an infectious disease control plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:59:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-646-2021.introduced.txt",
+          "sha256": "d3cc3fe04570e97a4fb37a956ad8085f7bf8fb52cadaa73aa193495a2256eff3"
+        }
+      }
+    },
+    {
+      "id": "8d19adc688db46bbe8f95a6581b9cbe89287600a5e30022bf85a6e42d714b0b4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/6289",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6289-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-04-10",
+      "note": "co sponsor of US-HR-6289-2020 (cosponsor 2020-04-10): HR 6289 (116th Congress): STOP Act of 2020.",
+      "subjects": [
+        "Repeals Interior's power to waive or cut rents and royalties on onshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-6289-2020.introduced.txt",
+          "sha256": "f31bab9e8d4a1df86cbbc27f5fc61a4cee021b96fe5bd40a200cd27e8313ccd6"
+        }
+      }
     }
   ],
   "searches": [

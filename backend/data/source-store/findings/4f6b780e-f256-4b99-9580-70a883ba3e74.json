@@ -361,6 +361,121 @@
           "sha256": "81e215730caabb91ab869faf628f55e388d9b7bad76c9b770dddef7d010b7060"
         }
       }
+    },
+    {
+      "id": "015eea5bfcbf9a238419e7cbec9e11a1d4b9e7f6ce1419ecf5fd40caa192f9f9",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2264/",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2264-2023",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Motion to override veto prevailed;, 2023-04-26: yea (tally 84–40); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cc09a0ecbf8705f9958e5be8750a46e7a259ebd1469f64fad0ed9e1ce08c83e3",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2439/",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2439-2023",
+      "act": "yea",
+      "motion": "Final Action - Passed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Passed;, 2023-03-29: yea (tally 85–39); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7d26549656652c0e29d908c892bbc24cf96763906a506b8b8d422ee2695c6ff2",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2635/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2635-2025",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Motion to override veto prevailed, 2026-03-27: yea (tally 87–35); census gate: none.",
+      "subjects": [
+        "pregnancy-centre protection from abortion mandates"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f824ff9e0e9ee935adf37afb36895af430f21388cb250edfa9e131d81b5730e0",
+      "kind": "own-words",
+      "url": "https://salinapost.com/posts/33c904d2-daa4-4be1-9579-7144c08488a5",
+      "date": "2024-01-06",
+      "date_precision": "day",
+      "passage": "I was lied to. You were lied to. America was lied to. The election was not stolen or rigged. While the outcome was not what many Republicans hoped for - the facts do not support the repeated claims of the election being stolen or rigged.",
+      "note": "Own column, headed \"By STEVEN HOWE, Kansas State Rep.\", about the 2020 election and January 6, 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.675Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f54a72304709715649356127cb1b6d930deb329bf491c0a5dfe0db9fbd35aedc",
+      "kind": "own-words",
+      "url": "https://salinapost.com/posts/eadd4e4e-bed9-4d2c-81d5-f67355e1840f",
+      "date": "2024-10-26",
+      "date_precision": "day",
+      "passage": "In my column I took the former President to task for his repeated and false claims that the 2020 election was “stolen” and the events leading up to January 6.",
+      "note": "Own later column, on having voted for Trump in 2024; \"my column\" is the one of January 2024.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.675Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -501,6 +616,34 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Steven Howe\" Kansas state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://salinapost.com/posts/33c904d2-daa4-4be1-9579-7144c08488a5",
+        "opened by script: https://salinapost.com/posts/eadd4e4e-bed9-4d2c-81d5-f67355e1840f"
+      ],
+      "found": 2,
+      "at": "2026-12-24T08:33:59.675Z",
+      "by": "source-collector"
     }
   ]
 }

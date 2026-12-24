@@ -1043,6 +1043,134 @@
           "sha256": "c12af6479f50907a044ca1ac13942ca3f5c616d708999c6b85f6b1c7641b3680"
         }
       }
+    },
+    {
+      "id": "530f8a5768b382cfdfa4ab1d1cb8ffbdfa1aacb6b6e78d47839f99195b867fc7",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "yea",
+      "motion": "Veto override (Roll Call #380)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC House, Veto override (Roll Call #380), 2023-05-16: yea (tally 72–48); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4afd6c172b926d10f1dd324526f4561367476266af51065e56cb2e6ad02f4a2a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "NC-S-359-2019",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Veto Override, 2019-06-05: yea (tally 67–53); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4dc0bb7c339ddf96e90d4d562ae6e841c13637e2cb814a3c211f7918d3e3d16e",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/H28",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-H-28-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-28-2019 (LegiScan sponsor list): Prohibit Abortions After 13 Weeks.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-28-2019/NC-H-28-2019.amended.txt",
+          "sha256": "ae20e1881eb0ce7cfa89462f608b823b60d7845e67e35312a0b6b7794c413138"
+        }
+      }
+    },
+    {
+      "id": "9a358b0c4adde6cf1265f9c82a50d108a5aeb3a3b936bba3bc9eddbcb815840a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H31",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-31-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-31-2021 (LegiScan sponsor list): Detected Heartbeat/Prohibit Abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-31-2021/NC-H-31-2021.amended.txt",
+          "sha256": "54c00d4200a225c3cd61d3e4282d50ad4b3751c7e4db17cc051531cbe69588fb"
+        }
+      }
+    },
+    {
+      "id": "b641eefcdd295acea781a66aec0c063f30daf6891adf5fc95edd1456d0c327ed",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/H603",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-H-603-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-603-2019 (LegiScan sponsor list): Pain Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-603-2019/NC-H-603-2019.amended.txt",
+          "sha256": "27813b280d4f6e8c9b4ca2727c11386e8a1f4bd1998c80ff641879f41d90554a"
+        }
+      }
     }
   ],
   "searches": [
@@ -1095,6 +1223,20 @@
       "found": 3,
       "at": "2026-11-06T00:01:42.900Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kyle Hall\" North Carolina state representative asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

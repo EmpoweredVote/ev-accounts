@@ -858,6 +858,526 @@
           "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
         }
       }
+    },
+    {
+      "id": "811b7a0aa2c2518fa0294628f439d0b023ba52d0b72353248b44544a48c73664",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1280",
+      "date": "2021-05-06",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-1280-2021",
+      "act": "yea",
+      "motion": "passage on third reading, Record 793",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, passage on third reading, Record 793, 2021-05-06: yea (tally 81–61); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e3dd7d1bd268d10e0e9917bf5df7848b443ccadb787afba38c34e87e80cadb12",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB8",
+      "date": "2021-05-06",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-8-2021",
+      "act": "yea",
+      "motion": "passage on third reading, Record 784 (House journal; passed with amendments)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, passage on third reading, Record 784 (House journal; passed with amendments), 2021-05-06: yea (tally 83–64); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0d440a441ec23d6f2f1dae05f58162683bc76027d690cdb9faba1cba0b86a8f7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB3058",
+      "date": "2023-05-26",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3058-2023",
+      "act": "yea",
+      "motion": "concur in Senate amendments, Record 2177 (final vote)",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, concur in Senate amendments, Record 2177 (final vote), 2023-05-26: yea (tally 128–12); census gate: near-unanimous.",
+      "subjects": [
+        "exception clarification: ectopic and PPROM treatment"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "34fedb4ca52bb981f4dcdf840bdbe094b9c9c0913142c6ef05d7662bfb81b0c0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB22",
+      "date": "2019-05-17",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-22-2019",
+      "act": "yea",
+      "motion": "Read 3rd time RV#1508",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#1508, 2019-05-17: yea (tally 146–0); census gate: near-unanimous.",
+      "subjects": [
+        "public funding ban: no government dealings with providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0b0800631e057a9afe8a51399d8646a81178a0b06a47fd556bfaee61955a9d5f",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB24",
+      "date": "2019-05-21",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-24-2019",
+      "act": "yea",
+      "motion": "Read 3rd time RV#1531",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, Read 3rd time RV#1531, 2019-05-21: yea (tally 88–54); census gate: none.",
+      "subjects": [
+        "waiting period and counselling: in-person delivery"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "241fda109f3638ac1d4edbc698c1cebc362b259644642e1eb7e8fc9955a2b115",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3194",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#3194, 2025-05-22: yea (tally 134–4); census gate: near-unanimous.",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37d80df44c1c5dc80df18cca2f5c278448da7670e6cbb878cb0c2c6a1cc9cd3c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3195",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, Read 3rd time RV#3195, 2025-05-22: yea (tally 87–58); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5b343d08a851e652cc2a7eb8fafedafd2b1b6a3186a68b25063a5ba0cc67ff9",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1165",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1165-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-1165-2021 (LegiScan sponsor list): Relating to prohibiting abortions after detection of an unborn child's heartbeat; authorizing an administrative penalty..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HB-1165-2021/TX-HB-1165-2021.introduced.txt",
+          "sha256": "901105525d56197bcbf05724d387f28c60edd4a4135940a1e3c9c68450809dea"
+        }
+      }
+    },
+    {
+      "id": "9f017baf1667e42e14ae8ed0b7962b9356720ed1d7c0ef68f20eceb48fa6bb81",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1280",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1280-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-1280-2021 (LegiScan sponsor list): HB 1280 (Human Life Protection Act of 2021, trigger ban) (87(R) 2021) — Total ban on abortion (trigger), felony and civil penalty; only exception is a licensed physician acting on a life-threatening physical condition..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "160888b3276938693f9396fd4c6b79dea3e4a9c7a14b15dff7d98ef3319e0479",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB1500",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1500-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-1500-2019 (LegiScan sponsor list): Relating to prohibiting abortions after detection of an unborn child's heartbeat and to requirements for performing or inducing an abortion; authorizing an administrative penalty; creating a criminal offense..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HB-1500-2019/TX-HB-1500-2019.introduced.txt",
+          "sha256": "a0131f67a50206af4b42f720f8800099553c9b56a2725febedc2325771f7dbf5"
+        }
+      }
+    },
+    {
+      "id": "8af2fddf7a16fb8216dcff69ee0a01806127d6310be1d10e558cad6244887b44",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1515",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1515-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-1515-2021 (LegiScan sponsor list): Relating to abortion, including abortions after detection of an unborn child's heartbeat; authorizing a private civil right of action..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HB-1515-2021/TX-HB-1515-2021.introduced.txt",
+          "sha256": "5f0cd2bf558c875b935815a41f9a8bb0a74d59980f117cae6364f6f873322d75"
+        }
+      }
+    },
+    {
+      "id": "04fc73a6593f36dd8caaae48b8d934e02697eaaf3671c434cc94ef26eb9395f6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB2350",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-2350-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-2350-2019 (LegiScan sponsor list): Relating to prohibition of abortion; creating a civil penalty offense; providing for a civil cause of action..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HB-2350-2019/TX-HB-2350-2019.introduced.txt",
+          "sha256": "34b1c5a5acb70780e8ffd06f34f701d1146645691b5b0f13a7351e78da91f5f9"
+        }
+      }
+    },
+    {
+      "id": "d4a114aa40d823161a9ad4dfae991b463a6c68603b8bbfa2cf6e9736e15c7013",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB8",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-8-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-8-2021 (LegiScan sponsor list): SB 8 (Texas Heartbeat Act) (87(R) 2021) — Bans abortion once a fetal heartbeat is detected (or no heartbeat test was done), enforced only by private civil suits; medical-emergency exception only..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "18e3d78ce2fe971334180310e86304aff26453a9d98eb1a89b76ba9a797db667",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB22",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-22-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-22-2019 (LegiScan sponsor list): Relating to prohibiting certain transactions between a governmental entity and an abortion provider or affiliate of the provider..",
+      "subjects": [
+        "public funding ban: no government dealings with providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "62d16c1354d7d148d30a4cd5ef096196c5d653a93af30ce413673847b9b52f1a",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-31-2025 (LegiScan sponsor list): Relating to exceptions to otherwise prohibited abortions based on a physician's reasonable medical judgment..",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "597ce5751ab49bc3f0ccfa5a5c8bce7862c153ceb7e6d1177f506e6e0f283fe5",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-33-2025 (LegiScan sponsor list): Relating to certain prohibited transactions and logistical support between a governmental entity and an abortion assistance entity or abortion provider for the procurement of an abortion or related services..",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0b33ebddc2ffd86493caf4032ebc19ee9c54501c53cacd4c988641b20ad75ab8",
+      "kind": "record",
+      "url": "http://capitol.texas.gov/tlodocs/871/billtext/pdf/HB00241I.PDF",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "The governor, lieutenant governor, and speaker of the house of representatives shall appoint an independent third party to conduct a forensic audit of the general election that took place on November 3, 2020.",
+      "act": "sponsor",
+      "motion": "TX HB 241 (2021): forensic audit of 2020 election results in certain counties",
+      "note": "The measure this person sponsored or cosponsored, from the legislature's list of sponsors. A cosponsor may have joined after the first day. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.007Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a27a390548dd0d474e4a5b5014db4ea43d43aaeff6d6e777fc91220665b10534",
+      "kind": "record",
+      "url": "http://capitol.texas.gov/tlodocs/872/billtext/pdf/HB00026I.PDF",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "The governor, lieutenant governor, and speaker of the house of representatives shall appoint an independent third party to conduct a forensic audit of the general election that took place on November 3, 2020.",
+      "act": "sponsor",
+      "motion": "TX HB 26 (2021): forensic audit of 2020 election results in certain counties",
+      "note": "The measure this person sponsored or cosponsored, from the legislature's list of sponsors. A cosponsor may have joined after the first day. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.007Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "428a4a453f1fdf066bf62737faa3e45bdd9d9fb1007bf7c17edb2b7b53a75742",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB367",
+      "date": "2021-05-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-367-2021",
+      "act": "nay",
+      "motion": "Read 3rd time RV#1398",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, Read 3rd time RV#1398, 2021-05-24: nay (tally 92–51); census gate: none.",
+      "subjects": [
+        "Makes drilling permit applicants in large counties disclose a past well blowout at an adjacent site"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SB-367-2021.engrossed.txt",
+          "sha256": "dc07d141ea8eb295f5eb86f6fe5802e3643dc42602412d63b7be96abbd1ea66c"
+        }
+      }
+    },
+    {
+      "id": "70a03b974fc33a5b09a6b34efa2334a94f9bf0296d3e8c3adf4d1ce3bd1b2443",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB591",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-591-2023",
+      "act": "yea",
+      "motion": "Read 3rd time RV#206",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#206, 2023-04-14: yea (tally 141–1); census gate: near-unanimous.",
+      "subjects": [
+        "Exempts gas used near the well, which would otherwise be vented or flared, from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-591-2023.enrolled.txt",
+          "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
+        }
+      }
+    },
+    {
+      "id": "136dd482c53890fd587c52b8616d0fc7f004ad53f4f791afb38111e3b3172442",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3159",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3159-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#2656",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, Read 3rd time RV#2656, 2025-05-15: yea (tally 115–23); census gate: none.",
+      "subjects": [
+        "Exempts oil and gas from restimulated inactive wells from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-3159-2025.enrolled.txt",
+          "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
+        }
+      }
     }
   ],
   "searches": [
@@ -1011,6 +1531,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: http://capitol.texas.gov/tlodocs/871/billtext/pdf/HB00241I.PDF",
+        "opened by script: http://capitol.texas.gov/tlodocs/872/billtext/pdf/HB00026I.PDF"
+      ],
+      "found": 2,
+      "at": "2026-12-24T04:20:28.007Z",
+      "by": "source-collector"
     }
   ]
 }

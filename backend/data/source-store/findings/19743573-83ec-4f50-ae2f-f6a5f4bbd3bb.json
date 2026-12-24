@@ -25,6 +25,144 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ae890c0a7d7097d3556bd5d26c9b465d5afaced4ff27db805bc9b8960efefcfa",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=S&Bill=HB%20%2061&Page=01211",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading - Final Passage, passed, yeas 17 nays 3",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK Senate, Senate Third Reading - Final Passage, passed, yeas 17 nays 3, 2023-05-16: yea (tally 17–3); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "95d60fe33d90fe8dfefcb605ce637e42cd0df9b17c92f711697c750334fb0caa",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=S&Bill=HJR%20%203&Page=02599",
+      "date": "2024-05-11",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading - Final Passage, passed, yeas 14 nays 5",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK Senate, Senate Third Reading - Final Passage, passed, yeas 14 nays 5, 2024-05-11: yea (tally 14–5); census gate: none.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
+    },
+    {
+      "id": "9ea3619daa8ce8fd7e38bce5433e94ec118585a4488b53d169081ebc52b01cf7",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025-05-05",
+      "date_precision": "day",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "yea",
+      "motion": "Senate (S) PASSED Y19 N- E1 #1130",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "AK Senate, Senate (S) PASSED Y19 N- E1 #1130, 2025-05-05: yea (tally 19–0); census gate: near-unanimous.",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "ad07ec7dc3544864c467723025228c0f12bfbc432854a21e30b90370c42d3a55",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "yea",
+      "motion": "Senate (S) CONCUR AM OF (H) Y20 N- #1341",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "AK Senate, Senate (S) CONCUR AM OF (H) Y20 N- #1341, 2025-05-19: yea (tally 20–0); census gate: near-unanimous.",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "a17bd304c1e928b0703193330c50960222cbf24b77ebf9107767e9ada6fd1123",
+      "kind": "record",
+      "url": "https://www.thebluealaskan.com/far-right-anchorage-politician-stages-photo-op-with-big-liar/",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "East Anchorage Assemblyman Forrest Dunbar proposed an amendment to an amendment that would have added language affirming that President-elect Joe Biden had won the 2020 presidential election fairly.",
+      "act": "other",
+      "motion": "Proposed an amendment in the Anchorage Assembly, January 12, 2021, to a resolution on the attack on the Capitol",
+      "note": "The text of the amendment was not found; two news sites with opposite views describe it in the same way. The other (Must Read Alaska, 2021) writes that Dunbar \"wanted the resolution to state that Joe Biden won the election fairly, but his amendment was voted down\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "e33-search",
+        "fetched_at": "2026-12-24T10:39:49.442Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -100,6 +238,48 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Forrest Dunbar\" Alaska state senator asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Forrest Dunbar\" Alaska state senator guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.thebluealaskan.com/far-right-anchorage-politician-stages-photo-op-with-big-liar/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T10:39:49.442Z",
+      "by": "e33-search"
     }
   ]
 }

@@ -663,6 +663,96 @@
         "fetched_at": "2026-10-31T20:34:40.698Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "55dae3c15f219e0d9ea8c62e24569031a11f98c1d0ad55187a60966fdd1a3d0c",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022ss1/bills/senate/1/",
+      "date": "2022-08-05",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-1-2022",
+      "act": "nay",
+      "motion": "Third reading: passed (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading: passed (final House vote), 2022-08-05: nay (tally 62–38); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c48d5a5e76ee93a4fe81c1b72c9110982068f6b4745b46b62ad630b16d94969c",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/house/1217/",
+      "date": "2022-01-25",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1217-2022",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2022-01-25: yea (tally 73–18); census gate: none.",
+      "subjects": [
+        "coerced abortion screening, crime and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "67c1d3b2b2e19763be058393ce9f4d3aeb233ec4f2c57e870cf56c45ee842cc2",
+      "kind": "own-words",
+      "url": "https://www.indianahouserepublicans.com/news/press-releases/ledbetter-lindauer-statements-on-gov.-holcomb-deploying-indiana-national-guard-for-texas-border-security-mission/",
+      "date": "2024-02-09",
+      "date_precision": "day",
+      "passage": "As a public health professional, I know firsthand the dangers of the drugs pouring in from our open southern border. I'm thankful for Governor Holcomb's decision to support Texas and their right to defend itself from the influx of illegal immigration and lethal drugs saturating our communities and degrading our safety and security",
+      "note": "As state representative, on sending National Guard members to the Texas border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aaa6aedd81f6fed7e25cdcf26d0f130e65b84e7a57fd58518f936b3858eb0d01",
+      "kind": "own-words",
+      "url": "https://www.indianahouserepublicans.com/news/press-releases/ledbetter-lindauer-statements-on-gov.-holcomb-deploying-indiana-national-guard-for-texas-border-security-mission/",
+      "date": "2024-02-09",
+      "date_precision": "day",
+      "passage": "The Biden Administration's blatant disregard for the concerns of national health and safety by supporting open borders will have devastating consequences for years to come",
+      "note": "Same statement.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -740,6 +830,20 @@
       "found": 3,
       "at": "2026-10-31T20:34:40.698Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Cindy Ledbetter\" Indiana state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
     }
   ]
 }

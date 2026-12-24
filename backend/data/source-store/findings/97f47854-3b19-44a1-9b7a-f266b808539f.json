@@ -306,6 +306,209 @@
         "fetched_at": "2026-10-30T23:46:09.413Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5d10a0067c417cff233aaa515de49070c60b1c7884b9f534b186b1b8320d1477",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1957",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1957-2025",
+      "act": "yea",
+      "motion": "House Floor: PN2711, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: PN2711, FINAL PASSAGE, 2025-12-17: yea (tally 102–101); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1957-2025/PA-HB-1957-2025.introduced.txt",
+          "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
+        }
+      }
+    },
+    {
+      "id": "6030830bec7988f2f45b590cf8d0748f46d4e6021a9dbc1190a5a14707df1577",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=2304",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2304-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-2304-2023 (LegiScan sponsor list): In provisions relating to abortion, repealing provisions relating to short title of chapter and to legislative intent, further providing for definitions, repealing provisions relating to medical consultation and judgment, to informed consent, to parental consent, to abortion facilities, to printed information, to Commonwealth interference prohibited, to spousal notice, to determination of gestatio.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-2304-2023/PA-HB-2304-2023.introduced.txt",
+          "sha256": "a85fff6207ac8580ecb2956c4df8466fe1c35cce5c3ff1a58545b615035cb6a0"
+        }
+      }
+    },
+    {
+      "id": "b8d4b5f73ba765728c4c8bd06222f2de3f97c026ade09b4d8617ddea8b15be90",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb26",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-26-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-26-2025 (LegiScan sponsor list): In provisions relating to abortion, repealing provisions relating to short title of chapter and to legislative intent, further providing for definitions, repealing provisions relating to medical consultation and judgment, to informed consent, to parental consent, to abortion facilities, to printed information, to Commonwealth interference prohibited, to spousal notice, to determination of gestatio.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-26-2025/PA-HB-26-2025.introduced.txt",
+          "sha256": "7c2465521eb7fbc02e4c376061a8b8709875c7bafe9c9f9f9fb430aaaa4b9c3e"
+        }
+      }
+    },
+    {
+      "id": "f67d8f0ba8e468b069fa32d88ce41bf12c7242baa8fcf4ff24f0cbda6f38b4b8",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=428",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-428-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-428-2023 (LegiScan sponsor list): In assault, further providing for the offense of aggravated assault and for probable cause arrests in domestic violence cases; repealing provisions relating to abortion; in incapacitated persons, further providing for provisions concerning powers, duties and liabilities; providing for reproductive rights; imposing duties on the Department of Health; and imposing penalties..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-428-2023/PA-HB-428-2023.introduced.txt",
+          "sha256": "5ebd944822309bdc2f9f807200c3759a90c70fd43ece9601f3c2cae1740744f7"
+        }
+      }
+    },
+    {
+      "id": "c02caf71c9e26f5484af9eb35ebefb227215d66ab85f8b8139df7e12fa94746a",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1640",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1640-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1640-2025 (LegiScan sponsor list): In rules of evidence, providing for protection of reproductive health services records..",
+      "subjects": [
+        "shield law: reproductive health records privacy"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8ad52b73d58e78b29ea25ff3b43b47fd9814abe8b4c4a58aab3ad4a948b0a490",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1641",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1641-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1641-2025 (LegiScan sponsor list): In insurance, providing for adverse actions against legal reproductive health care..",
+      "subjects": [
+        "shield law for providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "67ad6743fa301670430d502fa340a28e736246be526009edc6937acb457fbb9e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1957",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1957-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1957-2025 (LegiScan sponsor list): A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for personal reproductive liberty..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1957-2025/PA-HB-1957-2025.introduced.txt",
+          "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
+        }
+      }
+    },
+    {
+      "id": "035fee1f77217e32527c34142b93eb799c91f843caff1c3f4eda1405c48595e3",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1946",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1946-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1946-2025 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "bars unconventional gas wells and related equipment within 5,000 feet of schools, hospitals and similar places, and widens other setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:48:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-1946-2025.introduced.txt",
+          "sha256": "4a20947195fa89a1db1aae6a8650ac7b4a4f49306e5a8240691dcccaf222bc52"
+        }
+      }
     }
   ],
   "searches": [
@@ -475,6 +678,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tarah Probst\" Pennsylvania state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

@@ -414,6 +414,245 @@
           "sha256": "2faf02d2b722a03ddddc009f5fde601935ff11bce3f186d34edcdbdcbe83c3fe"
         }
       }
+    },
+    {
+      "id": "36a81c319b1f23520c9f5b1d21f0c51ce1981580172b9c478bf9843d8855f332",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4460&session=122&summary=B",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4460-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-4460-2017 (LegiScan sponsor list): Congress.",
+      "subjects": [
+        "Urges Congress not to allow seismic surveys off the coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:44:39.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-H-4460-2017.introduced.txt",
+          "sha256": "3644e3a5b2dc1d4dea9d34b23f2c98de9428360eb67ca410eaf4be89a3842d4a"
+        }
+      }
+    },
+    {
+      "id": "781624cbc7b4ca36d39093bcb38304f6ab819d431a19cb8cf2afb7e8d9c96b59",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4896&session=122&summary=B",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4896-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-4896-2017 (LegiScan sponsor list): Congress.",
+      "subjects": [
+        "Urges Congress to ban seismic surveys and offshore drilling off South Carolina"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:45:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-H-4896-2017.introduced.txt",
+          "sha256": "03314a6525dc71401b3d58e82f395a5441055ada68ab8ae991f770c70ed57d62"
+        }
+      }
+    },
+    {
+      "id": "483a3cd9ef1a27adb1e1648ec05f805570ba409ae941af5f968328035c066f40",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3020&session=123&summary=B",
+      "date": "2019-04-25",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3020-2019",
+      "act": "yea",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2019-04-25: yea (tally 64–22); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-3020-2019/SC-H-3020-2019.introduced.txt",
+          "sha256": "2327fe2c7c89b072fe5112762ccfc630bc1cbec2a42e0b7be2270268a182c909"
+        }
+      }
+    },
+    {
+      "id": "cbde71f1d9e38775920b9f16b76ea416af8a68bbe3640bcb6b327103e73aabd1",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3774&session=125&summary=B",
+      "date": "2023-02-16",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3774-2023",
+      "act": "yea",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "SC House, House: Passage Of Bill, 2023-02-16: yea (tally 77–31); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-3774-2023/SC-H-3774-2023.introduced.txt",
+          "sha256": "8d21c79e578a902709070da8bad8c8a21dd233c85b27c3d7b8b3d05f2a3ab002"
+        }
+      }
+    },
+    {
+      "id": "30aa8e0b278b5cc9fb24b41b0627d22c984c9cd58a9a1e0cb7324c454c717558",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5399&session=124&summary=B",
+      "date": "2022-08-31",
+      "date_precision": "day",
+      "instrument_id": "SC-H-5399-2021",
+      "act": "yea",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2022-08-31: yea (tally 67–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-5399-2021/SC-H-5399-2021.introduced.txt",
+          "sha256": "91519e8e8c4196b0199d0dabc59f3cd3889e0cf081498234de41b782edc86389"
+        }
+      }
+    },
+    {
+      "id": "4398421e72e60087ec0fe35caa93a94798c2e25b63bdd1ccfea55ef7d30c9900",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0001&session=124&summary=B",
+      "date": "2021-02-18",
+      "date_precision": "day",
+      "instrument_id": "SC-S-1-2021",
+      "act": "yea",
+      "motion": "Passage of Bill (third reading; House Roll Call 1267)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, Passage of Bill (third reading; House Roll Call 1267), 2021-02-18: yea (tally 74–39); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "275dac10814d045068ec6c0d0b3a233680c6c78da5fafa14cf5af3fc5eae176e",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0474&session=125&summary=B",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "SC-S-474-2023",
+      "act": "yea",
+      "motion": "Passage of Bill (third reading; House Roll Call 932)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "SC House, Passage of Bill (third reading; House Roll Call 932), 2023-05-17: yea (tally 82–32); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a06523f45fb75eb571fe92d09a8deed5bbcd63c6514e8f855897e02880a37926",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4568&session=124&summary=B",
+      "date": "2022-05-04",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4568-2021",
+      "act": "yea",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2022-05-04: yea (tally 76–34); census gate: none.",
+      "subjects": [
+        "medication abortion reversal disclosure"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a26ec20cb25b2ce78dfa7ac011ce3a9102adb1a0f827a079c0e0b0269387a4af",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4760&session=126&summary=B",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4760-2025",
+      "act": "yea",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2026-02-05: yea (tally 76–28); census gate: none.",
+      "subjects": [
+        "medication abortion drug crimes and liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -458,6 +697,20 @@
       "found": 3,
       "at": "2026-11-10T23:17:03.821Z",
       "by": "identity-sc-2026-11-10"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Timothy McGinnis\" South Carolina state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

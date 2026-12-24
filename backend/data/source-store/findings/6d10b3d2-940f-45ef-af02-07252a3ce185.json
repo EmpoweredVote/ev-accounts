@@ -615,6 +615,319 @@
         "fetched_at": "2026-12-23T08:23:22.250Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7dc4239a17212badbde68dbb9b1a867bfd07becff7f41eec2e42943c93b21f4c",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4956&session=119&summary=B",
+      "date": "2012-04-25",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4956-2011",
+      "act": "yea",
+      "motion": "House: Passage Of Joint Resolution",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "SC House, House: Passage Of Joint Resolution, 2012-04-25: yea (tally 63–38); census gate: none.",
+      "subjects": [
+        "Asks the president to lift the 2010 ban on offshore drilling exploration",
+        "Asks federal agencies to speed up oil and gas permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/SC-H-4956-2011.comm-sub.txt",
+          "sha256": "eac6992c8968c3fc27503d4a1523a35ed6469b647570341ed01f10c1b0a53379"
+        }
+      }
+    },
+    {
+      "id": "1a1106bc3c5b22a8aa427c618a8387af9938c2045ddbc92cd53115e86c3d38f3",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4956&session=119&summary=B",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4956-2011",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-4956-2011 (LegiScan sponsor list): Offshore drilling.",
+      "subjects": [
+        "Asks the president to lift the 2010 ban on offshore drilling exploration",
+        "Asks federal agencies to speed up oil and gas permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/SC-H-4956-2011.comm-sub.txt",
+          "sha256": "eac6992c8968c3fc27503d4a1523a35ed6469b647570341ed01f10c1b0a53379"
+        }
+      }
+    },
+    {
+      "id": "8f01dc87098d7631b954b8b4cd071e0dc5a2b67132779d7dc60dda1aa68e33b8",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1150&session=124&summary=B",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "SC-S-1150-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-1150-2021 (LegiScan sponsor list): Petroleum and natural gas.",
+      "subjects": [
+        "Encourages domestic oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:46:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-S-1150-2021.introduced.txt",
+          "sha256": "412262f8550cdcf53168b4bb6da5b49d59b49e03b55c3ff523a5ed5f92a660c5"
+        }
+      }
+    },
+    {
+      "id": "b4b2edc91d29bd712e11ce542f57c221b2db71ea79f9440099c599ea363d24b1",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3774&session=125&summary=B",
+      "date": "2023-04-25",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3774-2023",
+      "act": "yea",
+      "motion": "Senate: 2nd Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC Senate, Senate: 2nd Reading, 2023-04-25: yea (tally 22–21); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-3774-2023/SC-H-3774-2023.introduced.txt",
+          "sha256": "8d21c79e578a902709070da8bad8c8a21dd233c85b27c3d7b8b3d05f2a3ab002"
+        }
+      }
+    },
+    {
+      "id": "effd54b25a58b300717f3b40acd2193247dce194986225bc0104b508cdd0379e",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5399&session=124&summary=B",
+      "date": "2022-09-08",
+      "date_precision": "day",
+      "instrument_id": "SC-H-5399-2021",
+      "act": "yea",
+      "motion": "Senate: 3rd Reading",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "SC Senate, Senate: 3rd Reading, 2022-09-08: yea (tally 27–16); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-5399-2021/SC-H-5399-2021.introduced.txt",
+          "sha256": "91519e8e8c4196b0199d0dabc59f3cd3889e0cf081498234de41b782edc86389"
+        }
+      }
+    },
+    {
+      "id": "10a26ee4b3cac32d7f90a492e22121cc3c2d5b96a2db8b7a6ffcfac5d096e183",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0001&session=124&summary=B",
+      "date": "2021-01-28",
+      "date_precision": "day",
+      "instrument_id": "SC-S-1-2021",
+      "act": "yea",
+      "motion": "3rd Reading (Senate Roll Call Vote Number 9)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC Senate, 3rd Reading (Senate Roll Call Vote Number 9), 2021-01-28: yea (tally 30–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c7d52c558c4f4b00d51c8a9f44d6f9ffd2b0dfac49a6186cad695337437015c7",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0474&session=125&summary=B",
+      "date": "2023-05-23",
+      "date_precision": "day",
+      "instrument_id": "SC-S-474-2023",
+      "act": "yea",
+      "motion": "to concur (House amendment) (Senate Roll Call Vote 419)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "SC Senate, to concur (House amendment) (Senate Roll Call Vote 419), 2023-05-23: yea (tally 27–19); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8faede99e46e63c9d0d849a8dfb59c2ad7ba5f148bd3a983e3e0a4961ddcaa74",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0474&session=125&summary=B",
+      "date": "2023-02-09",
+      "date_precision": "day",
+      "instrument_id": "SC-S-474-2023",
+      "act": "yea",
+      "motion": "Senate: 3rd Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC Senate, Senate: 3rd Reading, 2023-02-09: yea (tally 28–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "71ed1eb990cf840922e7cab276a75fb217bd923f93b5ca416e4eb7f030361268",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3114&session=121&summary=B",
+      "date": "2016-03-08",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3114-2016",
+      "act": "yea",
+      "motion": "Senate: To Adopt The Conference Report",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC Senate, Senate: To Adopt The Conference Report, 2016-03-08: yea (tally 36–9); census gate: none.",
+      "subjects": [
+        "gestational limit at 20 weeks post-fertilization"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c87f7db0086bfc1c1ac9dc7db6fb79dc194012f01b55adfb3a7dbc9aa3e8c838",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0102&session=119&summary=B",
+      "date": "2012-05-23",
+      "date_precision": "day",
+      "instrument_id": "SC-S-102-2012",
+      "act": "yea",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2012-05-23: yea (tally 78–33); census gate: none.",
+      "subjects": [
+        "insurance coverage ban for abortion in exchange plans"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ea56b2194fd1c858bbf46e19f909249155e3a3c42ec802bda76debd9a9fdc98c",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0618&session=120&summary=B",
+      "date": "2013-04-25",
+      "date_precision": "day",
+      "instrument_id": "SC-S-618-2014",
+      "act": "yea",
+      "motion": "Senate: 2nd Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SC Senate, Senate: 2nd Reading, 2013-04-25: yea (tally 41–0); census gate: near-unanimous.",
+      "subjects": [
+        "public funding ban: state employee health plan"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "97859e85a6b54f5fb2376a7530dd633ffc978d4eac568998bc3d6e04659f3e03",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0001&session=124&summary=B",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "SC-S-1-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-1-2021 (LegiScan sponsor list): S.1 (2021-22), SC Fetal Heartbeat and Protection from Abortion Act, Act No. 1 of 2021 (124th (2021-2022)) — Ban on abortion after a fetal heartbeat is detected; rape/incest (<20 weeks post-fertilization), fetal anomaly, life/physical-health exceptions; ultrasound and heartbeat test; civil action; cr.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -708,6 +1021,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.250Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Thomas Corbin\" South Carolina state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

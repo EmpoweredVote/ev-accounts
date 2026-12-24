@@ -1551,6 +1551,405 @@
         "fetched_at": "2026-12-23T08:23:22.240Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "256abe6af93847dd3d0bd638ca5be69e18008ef6cbdd79c3ff0a457621270896",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017-10-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-36-2017",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2017-10-03: yea (tally 237–189); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1561235652330b9e03cb423a7fc4e2d9ba542ae6ac956d264b41bebf4ec2de27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: nay (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e18de2cd31e954ed649763d6e12fee0834fb7ba81abbccf459338a6dd2e07b90",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: nay (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1468a5dd0f0c344806c53784789abd527f2245cc4cee6c54509522cd10c8afe0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: nay (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "73c2d3c8241a770ca9823edb788549392ab2ccf50ed7d958dd6f53b3c303b842",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/490/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-490-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-490-2017 (LegiScan sponsor list): Heartbeat Protection Act of 2017.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-490-2017/US-HR-490-2017.introduced.txt",
+          "sha256": "ad339fd5a139c7c9d49de8b5ab08a544c534479eb78ad4e8e859e3400ce7a6eb"
+        }
+      }
+    },
+    {
+      "id": "e80c18c8b52316d2da6f73a1495c509ab6f4fe5ea8dd8f6a38b81d2aea6bef15",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/784/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-784-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-784-2019 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-784-2019/US-HR-784-2019.introduced.txt",
+          "sha256": "f8ddb838f704eed1e8bbbd645341d140fe8151e19a4d3183aa6a52d14b978dad"
+        }
+      }
+    },
+    {
+      "id": "d15cc350ebf7d035dc3ab9746744cfd88ad757c7fe6eafe59efe7023dc5a6901",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8814/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8814-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-8814-2021 (LegiScan sponsor list): Protecting Pain-Capable Unborn Children from Late-Term Abortions Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-8814-2021/US-HR-8814-2021.introduced.txt",
+          "sha256": "3573bc48aa4fd830c79c62791970ff7d6921f3b7dd4f4f80c5ae794e0fcce1d2"
+        }
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc1538b0f77231b4109d768fb968bdc98ae82b32452f7dcff10978ff031553d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-H-R-26-2023 (LegiScan sponsor list): H.R. 26 (Born-Alive Abortion Survivors Protection Act) (118th Congress, 2023) — Criminal duty of care for a child born alive after an abortion; no gestational limit and no declared right. Prime sponsor Rep. Wagner, Ann [R-MO-2]..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "93dd150ee485e6e64dfe1a561c32ff7e999e9b15c7450a954e64128e87810c21",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/431/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-431-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-431-2023 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-431-2023/US-HR-431-2023.introduced.txt",
+          "sha256": "87bc126952d4230b3064e5cc85355a032146c403e7136cc528bfb666820ed747"
+        }
+      }
+    },
+    {
+      "id": "4ba7bc9c6e1cee5bb888c685fdea1a51c7c7e233e7c4b31d61da6dbf1259b610",
+      "kind": "own-words",
+      "url": "https://radio.foxnews.com/?p=218019",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "And Title 42 was the only tool in the toolbox this administration had to expel people back to the country where they came from. So you get rid of the only tool you have. It’s very frustrating. And again, they were only using that about probably 20 percent of the time. But that that helped a little bit. Now you’ve got no help, and anybody that sets foot on American soil is going to be here and is going to be a burden to the American taxpayers for the duration of their lives.",
+      "note": "Fox Across America radio interview, about the planned lifting of Title 42; U.S. Representative for Kentucky.",
+      "subjects": [
+        "Title 42",
+        "expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "63a87df73aceb07497491991cd8ec1065e2ab97525e4b9a0fad3a0415caabbb6",
+      "kind": "own-words",
+      "url": "https://oversight.house.gov/release/comer-slams-biden-administration-for-ending-title-42￼",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "Ending Title 42 authority at the border will make President Biden’s border crisis unimaginably worse.",
+      "note": "House Oversight Committee press release statement on the effect of ending Title 42; U.S. Representative for Kentucky and committee Ranking Member.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aa8fd6437f720fe38279f04e01247f725432d3ec1148d2f1a92ab855dfc14630",
+      "kind": "own-words",
+      "url": "https://oversight.house.gov/release/comer-oversight-republicans-sound-alarm-over-bidens-decision-to-terminate-the-cdcs-title-42-order/",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "The decision to rescind CDC’s Title 42 order is basically gifting a pandemic relief package for Transnational Criminal Organizations… [and] will also erode border security and cede more power to the cartels.",
+      "note": "Joint letter with committee colleagues to the Homeland Security Secretary, about rescinding the Title 42 order; U.S. Representative for Kentucky and committee Ranking Member.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "baedc64dc2ae906ea851dcddd4df7794206dc4445f42c2b80308aafaf269f6ab",
+      "kind": "own-words",
+      "url": "https://spectrumnews1.com/ky/louisville/news/2022/04/19/rep--comer-and-house-oversight-republicans-travel-to-the-southern-border",
+      "date": "2022-04-19",
+      "date_precision": "day",
+      "passage": "We went to San Diego and Arizona, and what we learned this week is that when Title 42 ends and that’s President Biden’s most recent border decision, bad border decision I might add, that they expect the number of illegals [immigrants] crossing will go up",
+      "note": "Remarks to Spectrum News after a border trip, about the planned end of Title 42; U.S. Representative for Kentucky.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1f4ae6279c1d4e947107cea3283e05d6c940bb821318ace7c499779ba444f23a",
+      "kind": "own-words",
+      "url": "https://spectrumnews1.com/ky/louisville/news/2022/04/19/rep--comer-and-house-oversight-republicans-travel-to-the-southern-border",
+      "date": "2022-04-19",
+      "date_precision": "day",
+      "passage": "Now they’ve announced they are doing away with it and what border patrol agents told us is that caravans are starting to organize again in Central America and again out of Mexico City",
+      "note": "Remarks to Spectrum News after a border trip, about the announced end of Title 42; U.S. Representative for Kentucky.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

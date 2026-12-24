@@ -1,6 +1,27 @@
 {
   "politician_id": "0e9bc74e-8f75-4e8e-8896-0bb8e9d99dea",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6e3145efd9652beee70427e7ca5b18bb373f53e9fbf790b339ed92ce38f102d3",
+      "kind": "own-words",
+      "url": "https://thealaskacurrent.com/2023/05/24/anchorage-conservatives-like-trump-try-undermining-unfavorable-election-results/",
+      "date": "2023-05-24",
+      "date_precision": "day",
+      "passage": "The complaints keep up the trend started by Trump and since pushed by other Republicans who blame election losses on fraud instead of inferior candidates and campaign messaging.",
+      "note": "News article written and signed by this person, before the present office, on a failed challenge to the city election of April 2023 in Anchorage. The article begins: \"In a continuing trend since Donald Trump questioned the 2020 presidential election results, local election observers for conservative Anchorage Assembly candidates filed a failed challenge\". \"The complaints\" are those about the city election; \"the trend\" is the one of that first sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-opus-5-6",
+        "fetched_at": "2026-12-24T12:37:26.357Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +38,48 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Yarrow Silvers\" Municipality of Anchorage Alaska asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Yarrow Silvers\" Municipality of Anchorage Alaska guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://thealaskacurrent.com/2023/05/24/anchorage-conservatives-like-trump-try-undermining-unfavorable-election-results/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:37:26.357Z",
+      "by": "claude-opus-5-6"
     }
   ]
 }

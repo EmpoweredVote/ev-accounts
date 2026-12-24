@@ -44,6 +44,119 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "477e445be18a1a5610bcd0ae77477bec3a85c4d78922ba94e689a352fb7f342c",
+      "kind": "own-words",
+      "url": "https://stlpr.org/podcast/politically-speaking/2023-09-14/aldridge-says-st-louis-aldermen-should-send-a-message-to-jefferson-city-on-guns",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "It's about honestly sending a message to Jefferson City that we deserve to have local control around these issues",
+      "note": "Politically Speaking podcast, on pushing city firearm bills such as a military-style rifle ban and ghost gun limits",
+      "subjects": [
+        "assault weapons ban",
+        "ghost guns",
+        "local control"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "983faa5f9943d5632e823e8d024a3c1850ef6b8a486a2f2773cf8858ba65e3ed",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/votes/board-bill.cfm?bbid=14249",
+      "date": "2023-07-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted for St. Louis Board Bill 29, which bans openly carrying a gun in the city without a concealed carry permit (final passage, 14-0)",
+      "local_record": true,
+      "note": "voted for St. Louis Board Bill 29, which bans openly carrying a gun in the city without a concealed carry permit (final passage, 14-0) The page says: Rasheen Aldridge Aye",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6f9dc51883af2a1c27f9955047962e32ad5067d0d347aeace7f9517c1c1644c6",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/votes/board-bill.cfm?bbid=16317",
+      "date": "2023-11-17",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted for St. Louis Board Bill 107, which bans open carry of guns in public in the city and takes effect only if the state gives the city back its power to regulate guns (final passage, 12-0)",
+      "local_record": true,
+      "note": "voted for St. Louis Board Bill 107, which bans open carry of guns in public in the city and takes effect only if the state gives the city back its power to regulate guns (final passage, 12-0) The page says: Rasheen Aldridge Aye",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "52347fb0abd4f25b0744c422d881c9921647d0d3eddd4b8ec120654b94fa12ae",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/boardbill.cfm?BBId=16317",
+      "date": "2023-09-22",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "main sponsor of St. Louis Board Bill 107, which bans open carry of guns in public in the city and takes effect only if the state gives the city back its power to regulate guns",
+      "local_record": true,
+      "note": "main sponsor of St. Louis Board Bill 107, which bans open carry of guns in public in the city and takes effect only if the state gives the city back its power to regulate guns The page says: Primary Sponsors: Rasheen Aldridge",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1d918db0f8054558038208f1c6f753f44c4416aad673c07ffc79a7ea382fa242",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB85&year=2021&code=R",
+      "date": "2021-05-14",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-85-2021",
+      "act": "nay",
+      "motion": "floor vote, MO House",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Missouri House: nay on MO-HB-85-2021, 2021-05-14. The Second Amendment Preservation Act declares some federal gun laws invalid in Missouri and bars state officers from enforcing them. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -61,6 +174,35 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rasheen Aldridge\" St. Louis Missouri asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rasheen Aldridge\" St. Louis Missouri guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 1 opened, 1 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

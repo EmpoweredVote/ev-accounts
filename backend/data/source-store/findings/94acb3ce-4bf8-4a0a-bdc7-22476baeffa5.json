@@ -1,6 +1,48 @@
 {
   "politician_id": "94acb3ce-4bf8-4a0a-bdc7-22476baeffa5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "347621f57ca564f8e3acc15f20956e5fa88e54d3445de78509d2c72f4bfb3548",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2025/10/13/atlanta-city-council-questions/",
+      "date": "2025-10-13",
+      "date_precision": "day",
+      "passage": "In my opinion, there are two primary levers that can most impact curbing gun violence in Atlanta – availability of guns and deterrence of use. To the first, as most people are aware, the city is preempted by both the state and federal governments in terms of what we are able to do regarding gun-related controls. Those seeking more substantive limits to accessibility should continue to lobby state and federal representatives to enact sensible laws.",
+      "note": "Own answer as a District 6 candidate to a Rough Draft Atlanta questionnaire, on what City Council can do about gun violence (date from the page address).",
+      "subjects": [
+        "state preemption",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "61e2ec83c95828da119cdb9074c83273828da8637f9a13a3e2db9119bd1de0e4",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2025/10/13/atlanta-city-council-questions/",
+      "date": "2025-10-13",
+      "date_precision": "day",
+      "passage": "Meanwhile, the city council can continue pursuing strategies around secure storage of weapons (for example, of ering free gun lockboxes, promoting clean car campaigns, encouraging use of residential weapons safes, etc.)",
+      "note": "Same questionnaire answer, on secure storage of weapons (date from the page address).",
+      "subjects": [
+        "secure storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +58,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Alex Wan\" Atlanta Georgia asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Alex Wan\" Atlanta Georgia guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

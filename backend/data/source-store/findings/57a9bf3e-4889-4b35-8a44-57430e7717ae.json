@@ -362,6 +362,52 @@
         "fetched_at": "2026-12-23T22:39:12.297Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f5ecf660f506b82a7142bd65e4218153213759fcfc47344dda206b6f2deaceba",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "yea",
+      "motion": "Agree to Senate substitute (House Vote #343)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, Agree to Senate substitute (House Vote #343), 2019-03-29: yea (tally 92–78); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "72d321834c0d53d44967e2860f7f0c9b0b0cbc4ead9e3003e40b9851c44254aa",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Houston_Gaines",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Defending the Second Amendment Houston believes the Second Amendment means exactly what it says: “shall not be infringed.” Law-abiding Georgians have the constitutional right to keep and bear arms, and Houston will always stand up to protect it. In the legislature, he has supported Constitutional Carry and fought to stop government overreach that threatens the freedoms guaranteed in our Constitution.",
+      "note": "Campaign platform text on Ballotpedia on the Second Amendment and permitless carry",
+      "subjects": [
+        "Second Amendment",
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -483,6 +529,35 @@
       "found": 2,
       "at": "2026-12-23T22:39:12.297Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Houston Gaines\" Georgia state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Houston Gaines\" Georgia Congress guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

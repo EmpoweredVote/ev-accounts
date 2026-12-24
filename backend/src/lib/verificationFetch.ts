@@ -178,9 +178,16 @@ function htmlToArticleOrText(html: string, url: string): string {
  */
 export function looksLikeRealPage(text: string): boolean {
   if (!text || text.length < MIN_REAL_PAGE_CHARS) return false;
+  return !isChallengePage(text);
+}
+
+/**
+ * A short page that holds only a bot check. The session returns one as its best effort when every tier fails, so
+ * "it returned text" does not mean the page was read (Ballotpedia, abortion tn-01, 2026-12-24).
+ */
+export function isChallengePage(text: string): boolean {
   const low = text.toLowerCase();
-  if (text.length < 2000 && CHALLENGE_MARKERS.some((m) => low.includes(m))) return false;
-  return true;
+  return text.length < 2000 && CHALLENGE_MARKERS.some((m) => low.includes(m));
 }
 
 // ─────────────────────────────────────────────────────────────────────────────

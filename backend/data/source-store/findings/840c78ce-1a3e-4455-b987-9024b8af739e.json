@@ -1,6 +1,48 @@
 {
   "politician_id": "840c78ce-1a3e-4455-b987-9024b8af739e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6c18ce647e65326ab90dd34ebf9d56a1f52f2cb28838bd95ccea92dbdcceca49",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2022/06/voters-in-anaheim-santa-ana-orange-and-tustin-are-picking-a-new-county-rep-what-do-the-candidates-say/",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "“Absolutely not. I have complete faith, trust and confidence in [the] County Registrar [of Voters].”",
+      "note": "The question was: \"Do you believe the last presidential election was stolen?\" Written answer to a Voice of OC candidate questionnaire of 2022, so the last presidential election is that of 2020. Mayor of Santa Ana and candidate for county supervisor then. The square brackets are those of the news site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T12:54:47.809Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "515bfa3c202ca6d4ca596631eb7cd72ed2b45e8a2aa642bc9b13a73ecec1360b",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2024/06/oc-supervisors-consider-gun-storage-law-spark-constitutional-questions/",
+      "date": "2024-06",
+      "date_precision": "month",
+      "passage": "One incident of gun violence is enough to make sure that we do as much as we can to keep our residents safe,",
+      "note": "Said as county supervisor at a Board of Supervisors meeting, about a proposed safe gun storage ordinance for unincorporated Orange County; date from the page address",
+      "subjects": [
+        "safe gun storage",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -18,6 +60,63 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Vicente Sarmiento\" Orange County California asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Vicente Sarmiento\" Orange County California guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and from a candidate questionnaire"
+      ],
+      "places": [
+        "opened by script: https://voiceofoc.org/2022/06/voters-in-anaheim-santa-ana-orange-and-tustin-are-picking-a-new-county-rep-what-do-the-candidates-say/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:54:47.809Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

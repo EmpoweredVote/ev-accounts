@@ -1,6 +1,70 @@
 {
   "politician_id": "9325fe3a-63e0-42f3-b7ca-cc23d05ecdc4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "479354db419f14ad6f94213421321c6281c74fe20122b729015444dbb28af12b",
+      "kind": "own-words",
+      "url": "https://thebradentontimes.com/stories/statement-from-sheriff-rick-wells-on-open-carry,161005",
+      "date": "2025-09-19",
+      "date_precision": "day",
+      "passage": "However, while the ban on open carry has been lifted, there are still restrictions on where firearms can be openly carried. It is essential for everyone to follow these laws.",
+      "note": "Sheriff's published statement on the court ruling ending Florida's open carry ban",
+      "subjects": [
+        "open carry",
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d53c71874c7e068ffed758012d9cc6ba460a7324001de1cd4ca99e2c0822e70d",
+      "kind": "own-words",
+      "url": "https://thebradentontimes.com/stories/statement-from-sheriff-rick-wells-on-open-carry,161005",
+      "date": "2025-09-19",
+      "date_precision": "day",
+      "passage": "The open (and concealed) carry of handguns is prohibited in sensitive areas, including: Board of County Commission meetings City Commission/Council meetings Courthouses Police stations and Sheriff's offices Bars (including bar areas of restaurants) Schools",
+      "note": "Sheriff's statement listing places where carrying remains unlawful in Florida",
+      "subjects": [
+        "open carry",
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b25c649a86944b1797a30dee2951ea5b0cef039278a507f1915049a0c168de93",
+      "kind": "own-words",
+      "url": "https://thebradentontimes.com/stories/statement-from-sheriff-rick-wells-on-open-carry,161005",
+      "date": "2025-09-19",
+      "date_precision": "day",
+      "passage": "We encourage everyone to respect property owners' rights, just as we support Second Amendment rights in public places. We ask that everyone please follow the law regarding the possession and carrying of firearms in Manatee County.",
+      "note": "Sheriff's statement on open carry, private property and Second Amendment rights",
+      "subjects": [
+        "Second Amendment",
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +81,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Charles Wells\" Manatee County Florida asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Charles Wells\" Manatee County Florida guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

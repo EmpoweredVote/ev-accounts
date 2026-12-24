@@ -1,6 +1,47 @@
 {
   "politician_id": "5c85d165-6c32-415b-a220-d51b42668cf6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a58b5ae58c7d04171727a7261ce0fecbbcec8c9c311193a70350d5a97966f8a9",
+      "kind": "own-words",
+      "url": "https://demcastusa.com/2022/08/23/meet-the-candidate-heidi-beidinger-in",
+      "date": "2022-08-23",
+      "date_precision": "day",
+      "passage": "The vast majority of us also want to see background checks for gun ownership, so we can be safer from the wave of gun violence rending our nation.",
+      "note": "Candidate interview answer on DemCast about issues in her state representative run",
+      "subjects": [
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "150d0b9d9f840dc446ac4e4908524816f149919f2b05154e0c9ffb6f54c0afd5",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/abortion-rights-key-issue-st-095244103.html?fr=sycsrp_catchall",
+      "date": "2022-08-02",
+      "date_precision": "day",
+      "passage": "\"The vast majority of us also want to see background checks for gun ownership, so we can be safer from the wave of gun violence rending our nation.\"",
+      "note": "Quoted from her release in South Bend Tribune article on her state representative run",
+      "subjects": [
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +57,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Heidi Beidinger\" South Bend Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Heidi Beidinger\" South Bend Indiana guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

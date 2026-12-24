@@ -1,6 +1,36 @@
 {
   "politician_id": "8b40944d-30a6-42f4-b4d0-bfa9427e36a6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "89921514cb68274e0a87913e8bf202122f32c3365691293d0ccda5c0aec7dbae",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/77th2013/Bills/SB/SB221_EN.pdf",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "NV-SB-221-2013",
+      "act": "sponsor",
+      "motion": "prime sponsor, first name on the bill",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "prime sponsor of NV-SB-221-2013 (Senate Bill No. 221–Senators Jones, Ford, Kihuen, Segerblom and Spearman). As a member of the Nevada Senate.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 42",
+        "fetched_at": "2026-12-24T18:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s103/pages/sb221.pdf",
+          "sha256": "80a51aaa7b144eba55940a6cf7bc225b528052849dab69a451bb1cadec66f56e"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +46,49 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Justin Jones\" Clark County Nevada asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Justin Jones\" Clark County Nevada guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 1 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 1,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }

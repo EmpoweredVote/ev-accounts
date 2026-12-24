@@ -672,6 +672,352 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8de02cf4f413c00d03f8f42339f9d0459fbfc509d206cc4043d39f8f941925fb",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/21932",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1130-2021",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2021-02-22: yea (tally 55–13); census gate: none.",
+      "subjects": [
+        "medication abortion reversal information requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2dc2adfa6c87b3f4af6bb7040c8a765d02dbf21aea0c0d31fa22bc8bf90260b",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26454",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1257-2026",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD House, Do Pass Amended, 2026-02-24: yea (tally 60–6); census gate: near-unanimous.",
+      "subjects": [
+        "definition of abortion: excluded treatments"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "257a010638b8027eeaadef12447ade58e0ce3cf74e620284a0a154320377bc14",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26881",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1274-2026",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD House, Do Pass Amended, 2026-02-24: yea (tally 61–5); census gate: near-unanimous.",
+      "subjects": [
+        "ban on distributing abortion drugs or articles"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a85e3c0baaf393fee3edf4fa85f75c10316e0f0b65c5e95e7440bd238e101ba7",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/23247",
+      "date": "2022-02-23",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1318-2022",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2022-02-23: yea (tally 62–8); census gate: none.",
+      "subjects": [
+        "telemedicine ban for medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c62353dff9b2489932b381f6321ab8e11860f3c7d0106245cc104ab07653e195",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25022",
+      "date": "2024-02-12",
+      "date_precision": "day",
+      "instrument_id": "SD-HCR-6008-2024",
+      "act": "yea",
+      "motion": "Adopt Resolution",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Adopt Resolution, 2024-02-12: yea (tally 63–7); census gate: none.",
+      "subjects": [
+        "resolution opposing constitutional right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0816df7705c74e24ab27810469e29f28251cf2adb0498c390e1a92914f19d541",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=110&Session=2018",
+      "date": "2018-02-06",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-110-2018",
+      "act": "yea",
+      "motion": "Do Pass Amended - 2018",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD Senate, Do Pass Amended - 2018, 2018-02-06: yea (tally 26–8); census gate: none.",
+      "subjects": [
+        "mandatory pre-abortion counselling content"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "40dc3ba222bcb72c872b009e5ef3823e15e404dc4ff1e4b244d6442e9f799a57",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26642",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1212-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-HB-1212-2026 (Open States sponsor list): revise provisions in order to strengthen protections for unborn children..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SD-HB-1212-2026/SD-HB-1212-2026.introduced.txt",
+          "sha256": "3553af30615efcbc10ebce1c02a013ed4cb5919e62d0e7dda30faced2e3eaaff"
+        }
+      }
+    },
+    {
+      "id": "5b63dd6d0dac14faa2a480c65400cbe758be54c5f9dda0ceb74658a2054de329",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/21932",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1130-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-HB-1130-2021 (Open States sponsor list): establish requirements for the presentation of a written statement regarding the discontinuance of a drug-induced abortion..",
+      "subjects": [
+        "medication abortion reversal information requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "479b5357592cca92314dcd3f7d2d2f9b2d9e048baf307c13500cb1d452fc37d6",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25022",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "SD-HCR-6008-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-HCR-6008-2024 (Open States sponsor list): Opposing an initiated measure to place the right to an abortion in the Constitution of South Dakota..",
+      "subjects": [
+        "resolution opposing constitutional right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d7fdaaf13d07a08ed51a812cd77a44b4e2becd1ee2e9befa32f6276b25c0c70a",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=110&Session=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-110-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-SB-110-2018 (Open States sponsor list): establish certain findings pertaining to pre-abortion counseling practices by abortion providers in South Dakota and to amend provisions regarding mandatory third-party pre-abortion counseling..",
+      "subjects": [
+        "mandatory pre-abortion counselling content"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e3389c635b10aac3134ffd64721853758022e8d3098a864a6c0b0980f9016c46",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=SCR8&Session=2018",
+      "date": "2018-02-01",
+      "date_precision": "day",
+      "instrument_id": "SD-SCR-8-2018",
+      "act": "yea",
+      "motion": "Adopt Resolution - 2018",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "SD Senate, Adopt Resolution - 2018, 2018-02-01: yea (tally 29–5); census gate: none.",
+      "subjects": [
+        "Asks Congress to release wilderness study areas",
+        "Asks federal agencies not to designate wilderness without the legislature's approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:25:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/SD-SCR-8-2018.enrolled.txt",
+          "sha256": "bc16a61a75ca013980d7679ed737e33506d608fc23d649c16d46656db6796d0f"
+        }
+      }
+    },
+    {
+      "id": "99f8a2e1c3314fc5db87cf73273556bb78580e0651beae02d10fc316d1716d77",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/22486",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-HCR-6010-2021",
+      "act": "yea",
+      "motion": "Adopt Resolution",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "SD House, Adopt Resolution, 2021-02-24: yea (tally 60–7); census gate: none.",
+      "subjects": [
+        "Urges the president to revoke the order halting new oil and gas development on federal lands and waters",
+        "Encourages development of domestic fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:11:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/SD-HCR-6010-2021.enrolled.txt",
+          "sha256": "307237985743b6918163f4a15e1b2d2dd626b2ce250bf061b23475b69df83fe3"
+        }
+      }
+    },
+    {
+      "id": "c620b38eb94a19ff18b789995bc0b4274be8f6ac7f061b4acf49c26df451b00b",
+      "kind": "record",
+      "url": "https://dakotawarcollege.com/freedom-caucus-group-lists-couple-dozen-legislators-signing-demand-for-election-records-possibly-tipping-their-hand-as-to-membership/",
+      "date": "2022-08-22",
+      "date_precision": "day",
+      "passage": "such agreement should not be the basis to obstruct or abolish the inherent right of citizens to oversee their elections.",
+      "act": "signed",
+      "motion": "Signed: letter of South Dakota legislators to the Governor on 2020 election records, August 2022",
+      "note": "Letter of 24 South Dakota legislators to the Governor asking that records of the 2020 general election be kept. This page names every signer and prints one sentence of the letter. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.627Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8c58437a92c7ca0c2dfb52da81716e0fbdd89da2e53a2a81110cd11a9d9ca1b0",
+      "kind": "record",
+      "url": "https://dakotafreepress.com/2021/01/01/27-sd-republican-legislators-call-on-congress-to-steal-election-for-loser-trump/",
+      "date": "2020-12-08",
+      "date_precision": "day",
+      "passage": "We further urge the rejection of any Electoral College votes from the aforementioned States prior to the completion of the forensic audit to ensure only legal votes have been cast.",
+      "act": "signed",
+      "motion": "Signed: letter of South Dakota legislators to their members of Congress, December 8, 2020",
+      "note": "Letter of 27 South Dakota legislators and legislators-elect to their members of Congress, about six named states. It cites \"serious problems that have surfaced in the 2020 Presidential Election\" and gives a number of \"votes in question\" for each state. The page shows the letter and its list of names as a picture; the passage was read from the picture. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.568Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -774,6 +1120,46 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Phil Jensen\" South Dakota state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://dakotawarcollege.com/freedom-caucus-group-lists-couple-dozen-legislators-signing-demand-for-election-records-possibly-tipping-their-hand-as-to-membership/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.627Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://dakotafreepress.com/2021/01/01/27-sd-republican-legislators-call-on-congress-to-steal-election-for-loser-trump/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:57:12.568Z",
+      "by": "source-collector"
     }
   ]
 }

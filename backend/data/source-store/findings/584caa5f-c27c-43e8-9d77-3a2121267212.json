@@ -20,6 +20,27 @@
         "fetched_at": "2026-12-23T08:45:00Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "1a1ba5dc164f8bc92762bdfd5eb8317731230f10ebdd17407d4735bd55f999c6",
+      "kind": "own-words",
+      "url": "https://abc7news.com/amp/post/immigrants-title-42-what-does-expiring-mean-santa-clara-county-migrants/13236049/",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "We need to be ready to welcome any immigrants and asylees who make their way to our community.",
+      "note": "Told ABC7 about county preparations as Title 42 ended",
+      "subjects": [
+        "Title 42",
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -37,6 +58,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Susan Ellenberg\" Santa Clara County California asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Susan Ellenberg\" Santa Clara County California guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 1 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

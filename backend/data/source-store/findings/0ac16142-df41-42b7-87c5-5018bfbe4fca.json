@@ -1424,6 +1424,151 @@
           "sha256": "a9ace26eaee2d28fe65e23a69b3421901d00ef91fbcff09d137ef5bc61368f2d"
         }
       }
+    },
+    {
+      "id": "c35d8cc3915eef56dddb1a6f945b5ce2464a3d864fe2f2b7fb0a51715bb2d436",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1971&ga=113",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1971-2023",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2024-04-10: yea (tally 26–3); census gate: none.",
+      "subjects": [
+        "abortion trafficking of minors offence"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6802075b6a47fd3506fe580a40fc060f4df363d37155147750e9efce01b892f8",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB2412&ga=114",
+      "date": "2026-04-13",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2412-2025",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2026-04-13: yea (tally 26–6); census gate: none.",
+      "subjects": [
+        "civil penalties for abortion-drug rule violations"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e7a331dc8c6808748c78ba583f28f333424653b717ddfba349299d7e2c72749b",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0600&ga=113",
+      "date": "2023-03-13",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-600-2023",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2023-03-13: yea (tally 27–6); census gate: none.",
+      "subjects": [
+        "local public funding ban for abortion assistance"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "97aa22bfd838e5fc19c4fbbebd90778731ecbe971cef2b729d467eb0d6ff0321",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/66782/race/15906/election/979",
+      "date": "2022-11",
+      "date_precision": "month",
+      "passage": "Secure our borders, eliminate visa lotteries, and resist the institution of Sharia Law.",
+      "note": "Voter guide answer on terrorism, for the November 2022 election.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "80ee0dfbd3316d07c7226466088857a385bf554a64eeb94f5f60879427791d43",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/66782/race/15906/election/979",
+      "date": "2022-11",
+      "date_precision": "month",
+      "passage": "Agree but we should focus on over-stayed visas first.",
+      "note": "Voter guide answer on whether to do more to physically secure the southern border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c45d95cae0be10c45e2e8e052c2f6507d8e984ed0d1e1d6bd6ccf700cf1c866a",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB2070&ga=114",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2070-2025",
+      "act": "yea",
+      "motion": "FLOOR VOTE: Third Consideration",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: Third Consideration, 2026-03-23: yea (tally 26–5); census gate: none.",
+      "subjects": [
+        "shields companies from most lawsuits and liability over emissions from producing and using coal, oil and gas",
+        "declares a right to engage in fossil fuel activities, including exploration and production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TN-HB-2070-2025.openstates.txt",
+          "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
+        }
+      }
     }
   ],
   "searches": [
@@ -1494,6 +1639,20 @@
       "found": 1,
       "at": "2026-11-14T02:37:30.378Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Adam Lowe\" Tennessee state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; 2 passages of own words kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

@@ -1,0 +1,72 @@
+{
+  "id": "HI-SB-1167-2024",
+  "scope": "state:hi",
+  "title": "PROPOSING AN AMENDMENT TO THE HAWAII STATE CONSTITUTION TO PROTECT INDIVIDUAL REPRODUCTIVE RIGHTS.",
+  "urls": [
+    "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1167&year=2024",
+    "https://data.capitol.hawaii.gov/sessions/session2024/bills/SB1167_.PDF"
+  ],
+  "version": "other",
+  "operative_text": "SECTION 1. Article I of the Constitution of the State of Hawaii is amended by adding a new section to be appropriately designated and to read as follows: \"INDIVIDUAL REPRODUCTIVE RIGHTS Section . No law shall be enacted, nor any state action taken, that denies or interferes with an individual's reproductive freedom in their most intimate decisions, which includes their fundamental right to choose to have an abortion and their fundamental right to choose or refuse contraceptives.\" SECTION 2. The question to be printed on the ballot shall be as follows: \"Shall the Constitution be amended to state that no law shall be enacted, nor any state action taken, that denies or interferes with an individual's reproductive freedom in their most intimate decisions, including the fundamental right to abortion and contraceptives?\" SECTION 3. New constitutional material is underscored. SECTION 4. This amendment shall take effect upon compliance with article XVII, section 3, of the Constitution of the State of Hawaii.",
+  "sponsors": [
+    {
+      "name": "Chris Lee",
+      "politician_id": "a03ccf65-4419-40f6-b968-2b232a435497",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Stanley Chang",
+      "politician_id": "e1a5bd37-00f4-4dc3-a89c-4bbdf64714d3",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "KEITH-AGARAN",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Jarrett Keohokalole",
+      "politician_id": "4439ea32-1275-4cb2-9e0b-5a4d398a2d7a",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Angus McKelvey",
+      "politician_id": "7c2b546e-fd31-41e1-aed2-74e6edb6952c",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Karl Rhoads",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Joy San Buenaventura",
+      "politician_id": "41d7e647-6454-4589-afcb-f244e4c7dc82",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/dec/HI-SB-1167-2024.txt",
+      "sha256": "17f1c6dbcdbfffdc0f2cc7714f229f3b3ed12c6f583336ab10504f938fbc30e1"
+    }
+  }
+}

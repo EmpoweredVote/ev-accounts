@@ -133,6 +133,31 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2bd5930aa8f772b9796436b87e93dfa753c31be734f1d3fc1a2981faf22afe8a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB137",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-137-2026",
+      "act": "yea",
+      "motion": "Passed House with substitute (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Passed House with substitute (64-Y 35-N 0-A), 2026-03-04: yea (tally 64–35); census gate: none.",
+      "subjects": [
+        "clinic access protection (obstruction offense)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -285,6 +310,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"R. Kirk McPike\" Virginia state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

@@ -459,6 +459,136 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f311cfad9a83d12e74b1ea3aaf15ba4dc0cc64246f24ff642bb2f986c188bd45",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb837",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-837-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-837-2025 (LegiScan sponsor list): In provisions relating to abortion, repealing provisions relating to short title of chapter and to legislative intent, further providing for definitions, repealing provisions relating to medical consultation and judgment, to informed consent, to parental consent, to abortion facilities, to printed information, to Commonwealth interference prohibited, to spousal notice, to determination of gestatio.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-SB-837-2025/PA-SB-837-2025.introduced.txt",
+          "sha256": "d772bc87784ec8d956ef61daac3cfb4e95d9241822f6e7bf654d0bbdd7c38f6e"
+        }
+      }
+    },
+    {
+      "id": "a4a74b37c2f2f9ee43da0ffafbf61cd6c084e28bb7d00e7323dbba23bda0f50b",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=650",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-650-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-650-2021 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Bars new wells within 5,000 feet of a school or hospital, and lengthens other well setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:00:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-650-2021.introduced.txt",
+          "sha256": "de4840dfe4fbc5b28370a629e2da39df02d1c2727cc745061ee866a48a45d068"
+        }
+      }
+    },
+    {
+      "id": "ab2a0cc8c4a78c8455de96a4c10086b32e980a0000cb2fd113bd0dcbc8a67e3e",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=S&type=B&bn=581",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-581-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-581-2023 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Bars new wells within 5,000 feet of a school or hospital, and lengthens other well setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:54:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-581-2023.introduced.txt",
+          "sha256": "d129d41ccd9a49adf399b4870a2c1c3d8f7849d962672a58198c918d1fd4fe12"
+        }
+      }
+    },
+    {
+      "id": "0b264fdf519e1df6fc256ac85003a83364758f8bb0091a0fe34d384c7df105d8",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb1083",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1083-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-1083-2025 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Bars new wells within 5,000 feet of a school or hospital, and lengthens other well setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:51:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-1083-2025.introduced.txt",
+          "sha256": "f0c6d65375430ec81bee7e65a808e203ea522b0fefbab8aee922a4f3aae017bc"
+        }
+      }
+    },
+    {
+      "id": "d3209817331c45655b0b83ad264d8d89fd7a408ceee0eeeca5e79bb4e92fad8b",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb1358",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1358-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-1358-2025 (LegiScan sponsor list): Further providing for drilling permits..",
+      "subjects": [
+        "Moves permits for deep Utica shale wells out of the Conservation Law's own permit subsections and into the regular well permit process"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:53:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-1358-2025.introduced.txt",
+          "sha256": "b06c4b4745b10f821809d01dcba5b91ed5b2f882407a03f1cec97d0d8ebb45c4"
+        }
+      }
     }
   ],
   "searches": [
@@ -547,6 +677,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.248Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Kane\" Pennsylvania state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

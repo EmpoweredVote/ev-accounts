@@ -1,6 +1,50 @@
 {
   "politician_id": "c4133f82-3a29-4bac-aa06-2b6b32a2fbfd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "218dcc282854d338367818f04a4d5bf3bf631b5ea28e0878839e57d150f425cf",
+      "kind": "own-words",
+      "url": "https://nixle.us/DWGFQ",
+      "date": "2022-08-29",
+      "date_precision": "day",
+      "passage": "Sheriff Dicus respects the rights of our citizens to lawfully carry a concealed weapon and remains committed to aid them in the process to obtain a Carry Concealed Weapon (CCW) permit. The Sheriff joins the California State Sheriff’s Association (CSSA) in their opposition to Senate Bill 918 (Portantino) and has made his stance clear to members of the California State Assembly.",
+      "note": "Sheriff's department advisory on opposing SB 918 on concealed carry permits",
+      "subjects": [
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f8349628d2dd6919c49aa1c153e5ea62601cb3af89a92193e3e98fd3337d524",
+      "kind": "record",
+      "url": "https://nixle.us/DWGFQ",
+      "date": "2022-08-29",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "letter to Senator Portantino opposing SB 918, shared in department advisory",
+      "local_record": true,
+      "note": "letter to Senator Portantino opposing SB 918, shared in department advisory The page says: We are sharing the letter sent to Senator Portantino and wish to convey to the residents of San Bernardino County that the Sheriff supports those that believe the ability to possess a firearm is a fundamental right to protection and he will continue to defend that right.",
+      "subjects": [
+        "gun rights",
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +60,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Shannon Dicus\" San Bernardino County California asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Shannon Dicus\" San Bernardino County California guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 1 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

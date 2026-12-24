@@ -454,6 +454,365 @@
         "fetched_at": "2026-10-30T23:58:03.306Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4d56cb5dd1b7c18a5af7a4b3dc6d0b47296c6b1cf55dc06552c734dffba3d675",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=1500",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1500-2021",
+      "act": "nay",
+      "motion": "House Floor: HB 1500 PN 1563, FP",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: HB 1500 PN 1563, FP, 2021-06-08: nay (tally 120–83); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5d10a0067c417cff233aaa515de49070c60b1c7884b9f534b186b1b8320d1477",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1957",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1957-2025",
+      "act": "yea",
+      "motion": "House Floor: PN2711, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: PN2711, FINAL PASSAGE, 2025-12-17: yea (tally 102–101); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1957-2025/PA-HB-1957-2025.introduced.txt",
+          "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
+        }
+      }
+    },
+    {
+      "id": "3bceda943fd90f4c030d9f4306e5da1eca87415f11d8d708c52ce978855ee5cc",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=321",
+      "date": "2019-05-14",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-321-2019",
+      "act": "nay",
+      "motion": "House Floor: HB 321 PN 1404, FP",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: HB 321 PN 1404, FP, 2019-05-14: nay (tally 117–76); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6030830bec7988f2f45b590cf8d0748f46d4e6021a9dbc1190a5a14707df1577",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=2304",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2304-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-2304-2023 (LegiScan sponsor list): In provisions relating to abortion, repealing provisions relating to short title of chapter and to legislative intent, further providing for definitions, repealing provisions relating to medical consultation and judgment, to informed consent, to parental consent, to abortion facilities, to printed information, to Commonwealth interference prohibited, to spousal notice, to determination of gestatio.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-2304-2023/PA-HB-2304-2023.introduced.txt",
+          "sha256": "a85fff6207ac8580ecb2956c4df8466fe1c35cce5c3ff1a58545b615035cb6a0"
+        }
+      }
+    },
+    {
+      "id": "b8d4b5f73ba765728c4c8bd06222f2de3f97c026ade09b4d8617ddea8b15be90",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb26",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-26-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-26-2025 (LegiScan sponsor list): In provisions relating to abortion, repealing provisions relating to short title of chapter and to legislative intent, further providing for definitions, repealing provisions relating to medical consultation and judgment, to informed consent, to parental consent, to abortion facilities, to printed information, to Commonwealth interference prohibited, to spousal notice, to determination of gestatio.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-26-2025/PA-HB-26-2025.introduced.txt",
+          "sha256": "7c2465521eb7fbc02e4c376061a8b8709875c7bafe9c9f9f9fb430aaaa4b9c3e"
+        }
+      }
+    },
+    {
+      "id": "64cc2f9e02bc33f0d1c2ac2dd123ea16135a8c98e95c7de6db44330137d10aee",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=2877",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2877-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-2877-2021 (LegiScan sponsor list): In assault, further providing for the offense of aggravated assault and for probable cause arrests in domestic violence cases; repealing provisions relating to abortion; in incapacitated persons, further providing for provisions concerning powers, duties and liabilities; providing for reproductive rights; imposing duties on the Department of Health; and imposing penalties..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-2877-2021/PA-HB-2877-2021.introduced.txt",
+          "sha256": "b6fd690047f04994795421b2cc4367dc4daba86c0295ca5be366076258ffa41c"
+        }
+      }
+    },
+    {
+      "id": "f67d8f0ba8e468b069fa32d88ce41bf12c7242baa8fcf4ff24f0cbda6f38b4b8",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=428",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-428-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-428-2023 (LegiScan sponsor list): In assault, further providing for the offense of aggravated assault and for probable cause arrests in domestic violence cases; repealing provisions relating to abortion; in incapacitated persons, further providing for provisions concerning powers, duties and liabilities; providing for reproductive rights; imposing duties on the Department of Health; and imposing penalties..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-428-2023/PA-HB-428-2023.introduced.txt",
+          "sha256": "5ebd944822309bdc2f9f807200c3759a90c70fd43ece9601f3c2cae1740744f7"
+        }
+      }
+    },
+    {
+      "id": "d5f4f1de9fd08cb5fbbce00b16f203f06cc135198f0e0f3c0c2eb88a2c004e96",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=1557",
+      "date": "2019-06-20",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1557-2019",
+      "act": "yea",
+      "motion": "House Floor: HB 1557 PN 2193, FP",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA House, House Floor: HB 1557 PN 2193, FP, 2019-06-20: yea (tally 192–0); census gate: near-unanimous.",
+      "subjects": [
+        "removes the one-year cap on extensions that delay covering idle coal refuse areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-1557-2019.introduced.txt",
+          "sha256": "4d696b8fc597f7d9174cf1098935f9885ae410ddf749f7e18efa9b174e7c9a59"
+        }
+      }
+    },
+    {
+      "id": "18db2583a989ea6456da9c191c34a17ad57ab780dad7110d5ee29b378865a095",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=694",
+      "date": "2019-10-29",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-694-2019",
+      "act": "yea",
+      "motion": "House Floor: SB 694 PN 1284, FP",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA House, House Floor: SB 694 PN 1284, FP, 2019-10-29: yea (tally 197–1); census gate: near-unanimous.",
+      "subjects": [
+        "Waives the 330-foot location requirement at unit lines crossed by a conservation well"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-694-2019.introduced.txt",
+          "sha256": "24d27aa4a21165905f0a2722877034a6ab157600414f437a9fe872ca9c440410"
+        }
+      }
+    },
+    {
+      "id": "98c1a818e8d1176b4c3ec25245f31f6f11807183c9a13da41822a64f99511548",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=790",
+      "date": "2020-05-27",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-790-2019",
+      "act": "nay",
+      "motion": "House Floor: SB 790 PN 1446, FP",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA House, House Floor: SB 790 PN 1446, FP, 2020-05-27: nay (tally 109–93); census gate: none.",
+      "subjects": [
+        "Sets up a separate law for conventional oil and gas wells, with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T06:11:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-790-2019.amended.txt",
+          "sha256": "d428e773abe47433c47690cdd5cca0cc0fcabb46c7206ad26f5af4c7ff78286d"
+        }
+      }
+    },
+    {
+      "id": "b57619d1b77f0909fb447dbd63e42c842c526827171258a95cd210db50f6cec1",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=1144",
+      "date": "2021-05-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1144-2021",
+      "act": "nay",
+      "motion": "House Floor: HB 1144 PN 1199, FP",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA House, House Floor: HB 1144 PN 1199, FP, 2021-05-25: nay (tally 113–88); census gate: none.",
+      "subjects": [
+        "creates a separate law for conventional oil and gas wells with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T05:44:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-1144-2021.introduced.txt",
+          "sha256": "58611833a9e2a822232e152d1787c22aa4517caa89fbca4b8c8b0981aee0988e"
+        }
+      }
+    },
+    {
+      "id": "88df364072e6ddab685fb55bd5a6b3a672ebe41bd2ebcdfba62fb88c6a91ae9d",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=2461",
+      "date": "2022-04-11",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2461-2021",
+      "act": "nay",
+      "motion": "House Floor: HB 2461 PN 2907, FP",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA House, House Floor: HB 2461 PN 2907, FP, 2022-04-11: nay (tally 116–84); census gate: none.",
+      "subjects": [
+        "Cancels Executive Order 2015-03 and any other order or policy that conflicts with leasing under state forests and parks",
+        "Sets up a program to lease oil and gas rights under state forests and parks, drilled from outside their borders"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:10:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-2461-2021.amended.txt",
+          "sha256": "9bcdb8f3d0737be00a1eaab9f47e18684d9cb30de610a7624cfd48d86b2c5b37"
+        }
+      }
+    },
+    {
+      "id": "03d998ceb2a7497e474e4cf177630ed0a01df392217dc40fcf7d48beab559a91",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=R&bn=189",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "PA-HR-189-2021",
+      "act": "nay",
+      "motion": "House Floor: HR 189 PN 2879",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA House, House Floor: HR 189 PN 2879, 2022-03-30: nay (tally 126–72); census gate: none.",
+      "subjects": [
+        "urges the President and Congress to resume regular federal lease sales",
+        "urges an immediate program to allow offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:57:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HR-189-2021.introduced.txt",
+          "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
+        }
+      }
     }
   ],
   "searches": [
@@ -617,6 +976,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David Delloso\" Pennsylvania state representative asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

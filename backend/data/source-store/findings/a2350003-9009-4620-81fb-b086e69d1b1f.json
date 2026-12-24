@@ -1,6 +1,129 @@
 {
   "politician_id": "a2350003-9009-4620-81fb-b086e69d1b1f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fa3c6cb876d662cf5098d901851abbd7fb61c3864b3a9a219f4ae6361bf91440",
+      "kind": "own-words",
+      "url": "https://www.michigan.gov/mde/news-and-information/press-releases/2023/05/22/education-leaders-praise-the--signing-of-red-flag-laws",
+      "date": "2023-05-22",
+      "date_precision": "day",
+      "passage": "As we continue to push for actionable steps to curb gun violence in our state, I applaud Governor Whitmer and the Michigan Legislature for ensuring safer environments for our children and reducing chances for firearms to reach hands unfit to possess them,",
+      "note": "MDE press release praising signing of Michigan red flag laws",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8fda18bf1723808a37ea3072e79d018ff68321f2b9e728b0cedeef797154dd93",
+      "kind": "own-words",
+      "url": "https://www.michigan.gov/mde/news-and-information/press-releases/2023/05/22/education-leaders-praise-the--signing-of-red-flag-laws",
+      "date": "2023-05-22",
+      "date_precision": "day",
+      "passage": "It is encouraging to know that this new set of laws also ensures that the focus of this intervention remains on keeping our communities safe – rather than promoting unjust social or cultural biases – by penalizing anyone who misuses or falsely represents someone's threat level to society.",
+      "note": "MDE press release on red flag laws' penalties for false petitions",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "253baa3441a40b8134e9ad1cde9b323ba35228d4ac386c75174719101d85cf24",
+      "kind": "own-words",
+      "url": "https://statenews.com/article/2023/09/michigan-state-board-of-education-president-calls-gun-a-violence-a-public-health-threat",
+      "date": "2023-08-31",
+      "date_precision": "day",
+      "passage": "It's beyond time to look at (gun violence) statistics,",
+      "note": "Interview after tweet calling for federal assault rifle ban, on gun violence as public health threat",
+      "subjects": [
+        "assault weapons ban",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "691fa2e1256ef3239ee76a43e27a8a6eee9fb3a5935f1a14a2f9dfa83a22fc37",
+      "kind": "own-words",
+      "url": "https://statenews.com/article/2023/09/michigan-state-board-of-education-president-calls-gun-a-violence-a-public-health-threat",
+      "date": "2023-08-31",
+      "date_precision": "day",
+      "passage": "I know that there are people who are doing that and legislators who are working hard to do that. … We saw this as a public health threat that needs the attention of all of our federal legislators.",
+      "note": "Interview on federal action on gun violence",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "05c1a8ff677e4c1c7048280f4efeafd662453a33368bb4a373dba024b333dd9d",
+      "kind": "own-words",
+      "url": "https://www.michiganpublic.org/politics-government/2023-02-20/educators-gun-safety-advocates-call-for-legislation-to-reduce-gun-violence",
+      "date": "2023-02-20",
+      "date_precision": "day",
+      "passage": "We are not asking. We are demanding that policy be made to protect our children,",
+      "note": "Capitol press conference calling for gun safety legislation after MSU shooting",
+      "subjects": [
+        "gun safety laws",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "513cc81f1d8934077e0d9c46874394fae7c8b5d5ce593ebe62368c1629dcbc5c",
+      "kind": "own-words",
+      "url": "https://www.chalkbeat.org/detroit/2023/11/14/michigan-board-of-education-dismisses-school-gun-safety-resolution/",
+      "date": "2023-11-14",
+      "date_precision": "day",
+      "passage": "We’ve acted, and we will continue to provide guidance and support through MDE to our schools,",
+      "note": "State Board meeting, on board's response to gun violence in schools",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +139,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Pamela Pugh\" Michigan State Board of Education Member asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Pamela Pugh\" Michigan State Board of Education Member guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 6 passages or acts kept"
+      ],
+      "found": 6,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

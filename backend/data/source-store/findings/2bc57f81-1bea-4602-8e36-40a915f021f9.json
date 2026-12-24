@@ -1,6 +1,89 @@
 {
   "politician_id": "2bc57f81-1bea-4602-8e36-40a915f021f9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "64525875c6256b58dcd5218ed766f6eeaaec428d134dea82e6f29cd1f4fc4df5",
+      "kind": "own-words",
+      "url": "https://www.wgcu.org/2019-03-28/floridas-red-flag-law-being-used-as-example-for-nationwide-gun-control",
+      "date": "2019-03-28",
+      "date_precision": "day",
+      "passage": "Now you've got to understand that the risk-protection orders are not something that law enforcement uses just to take everybody's guns. The Second Amendment is quite clear. I'm a big proponent of the Second Amendment, but my statement after that, which is backed up by the individual there for the National Institute of Mental Health, [was]: 'It's not so much the instrument that is the problem. It's whose hands you put the instrument in.'",
+      "note": "Radio interview on red-flag orders and the Second Amendment",
+      "subjects": [
+        "red-flag orders",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "56a5221c5dd442b59a3ae60d25831fefbc5b9d48e624eed838f8e0f8dba275d7",
+      "kind": "own-words",
+      "url": "https://www.wgcu.org/2019-03-28/floridas-red-flag-law-being-used-as-example-for-nationwide-gun-control",
+      "date": "2019-03-28",
+      "date_precision": "day",
+      "passage": "I tried to get them back on track to say this is not a gun control issue as much as it is taking weapons out of the hands of people that have shown the propensity to go commit violence.",
+      "note": "Radio interview on his Senate testimony about removing weapons from dangerous people",
+      "subjects": [
+        "red-flag orders",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f9e0a89ca1de2894d59a835f59223b252f7e96000698ef1b5051223694b62eea",
+      "kind": "own-words",
+      "url": "https://www.wgcu.org/2019-03-28/floridas-red-flag-law-being-used-as-example-for-nationwide-gun-control",
+      "date": "2019-03-28",
+      "date_precision": "day",
+      "passage": "And the answer was 'yes' by all of us. It would have given the ability for the people that were there to actually have a process to seize the firearms.",
+      "note": "Radio interview on whether a red-flag law could have prevented the Parkland shooting",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "09436126553834880010cc0d7cd6465b7661653cbffc6d3fb5b1cce7b1458030",
+      "kind": "own-words",
+      "url": "https://www.abcactionnews.com/news/state/surge-of-border-migrants-expected-to-be-sent-to-palm-beach-broward-counties",
+      "date": "2019-05-16",
+      "date_precision": "day",
+      "passage": "They're gonna be given a notice to appear,\" said Sheriff Bradshaw. \"How many people do you think are coming back? Zero.",
+      "note": "As sheriff, on a federal plan to release families from the border until their asylum hearing.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +100,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ric Bradshaw\" Palm Beach County Florida asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ric Bradshaw\" Palm Beach County Florida guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

@@ -288,6 +288,11 @@ function personFit(p: Json, fullName: string, lastName: string): 0 | 1 | 2 {
     if (given.length > 1 && given.every((w) => w.length > 1)) wants.push(given.map((w) => w[0]).join(''));
   }
   const have = [first, fold(joinInitials(p.nickname ?? ''))].filter(Boolean);
+  // Our name written as dotted initials ("J.D. Mesnard") fits a record that prints the first name in full and the middle
+  // one ("Javan" / "D."), when the initials are exactly those two. A part fit: it counts only for the one such surname there.
+  const dotted = /^([A-Za-z])\.\s*([A-Za-z])\.\s/.exec(fullName.trim());
+  if (dotted && !partLast && first.length > 1 && first[0] === fold(dotted[1])
+    && (fold(joinInitials(p.middle_name ?? ''))[0] ?? '') === fold(dotted[2])) return 1;
   if (have.some((h) => wants.some((want) => h === want || getNameVariants(h).includes(want) || getNameVariants(want).includes(h)))) return partLast ? 1 : 2;
   if (partLast) return 0;
   // A second given name, spelled out in full on both sides and letter for letter the same: ours against the

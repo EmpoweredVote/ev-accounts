@@ -60,6 +60,26 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "275d74618d355c1be38cc0eaada61a5cee2c2690a697f5b5c1e83a2f0a249ed6",
+      "kind": "own-words",
+      "url": "https://sos.wv.gov/article/second-amendment-and-economic-development-are-focus-secretary-warners-just-three-questions",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "passage": "We all understand the Second Amendment is about self-protection, but in West Virginia, hunting and shooting sports are traditions that reflect our heritage and contribute significantly to our economy, supporting jobs, local businesses, and conservation.",
+      "note": "Secretary of State interview program with NSSF representative, on the Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -103,6 +123,49 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kris Warner\" West Virginia Secretary of State asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kris Warner\" West Virginia Secretary of State oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kris Warner\" West Virginia Secretary of State guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

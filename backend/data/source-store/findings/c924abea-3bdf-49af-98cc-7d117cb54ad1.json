@@ -1,0 +1,64 @@
+{
+  "politician_id": "c924abea-3bdf-49af-98cc-7d117cb54ad1",
+  "findings": [
+    {
+      "id": "d88178cf4c63f99498a81ff1a0d4e9c89ad2a0fad0c9f8bd49c412f85e6aabac",
+      "kind": "own-words",
+      "url": "https://www.broninforcongress.com/issues/reducing-gun-violence",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a member of Congress, I’ll bring that same commitment to Washington. I’ll fight for common-sense gun laws like universal background checks, an assault weapons ban, safe storage laws, red-flag laws, firearms education, accountability for repeat violent offenders, and serious consequences for gun dealers and gun manufacturers who break the law.",
+      "note": "Congressional campaign site issue page on gun laws he would support",
+      "subjects": [
+        "background checks",
+        "assault weapons ban",
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b10b178eaceec9766252b6b5f869b4e35349e998503cbe5652e831f85cff2919",
+      "kind": "own-words",
+      "url": "https://www.broninforcongress.com/issues/reducing-gun-violence",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As General Counsel to Connecticut’s Governor in the wake of the massacre at Sandy Hook, I helped to write the comprehensive set of common-sense gun laws that made Connecticut a model when it comes to gun safety.",
+      "note": "Congressional campaign site issue page on his past role drafting state gun laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Luke Bronin\" Connecticut Congress guns gun safety gun rights position candidate questionnaire: finished; 7 pages listed, 7 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    }
+  ]
+}

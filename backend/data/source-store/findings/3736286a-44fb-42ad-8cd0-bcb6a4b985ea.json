@@ -835,6 +835,185 @@
         "fetched_at": "2026-12-24T00:06:33.505Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "baab31dc4c8f627c08ff4063ebea4ac0043def73e2b1e4cc251d422450eacecb",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab975",
+      "date": "2024-01-25",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-975-2024",
+      "act": "nay",
+      "motion": "Passage (third reading) of AB 975 (as amended; Assembly Amendment 3 adopted earlier that day per reader summary)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Assembly, Passage (third reading) of AB 975 (as amended; Assembly Amendment 3 adopted earlier that day per reader summary), 2024-01-25: nay (tally 53–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "083fdbc6093d46ab936a8830a5d04387512889093a0d232eec06f88d2a9986be",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb591",
+      "date": "2021-10-27",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-591-2021",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2021-10-27: nay (tally 55–39); census gate: none.",
+      "subjects": [
+        "informed consent on medication abortion and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "41ca7963d8f9039d933bca75288ee338a75b30894decf1a937d24fe6e382bef6",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb593",
+      "date": "2021-10-27",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-593-2021",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2021-10-27: nay (tally 55–39); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, disability, other)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a8ce2934882c21f9b67fdde793dce11b7354dc8a3131eefc8fbc727945f4bcbd",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab355",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-355-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-355-2025 (LegiScan sponsor list): Right to bodily autonomy, elimination of certain abortion-related regulations, and coverage of abortion under certain health care coverage plans. (FE).",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-AB-355-2025/WI-AB-355-2025.introduced.txt",
+          "sha256": "8e17d84fbb132b242ab555268a9f6966bf4e1857f93b5dba9b6da4eb5c3f3d8d"
+        }
+      }
+    },
+    {
+      "id": "3edf7abbee065d650e345daebfc23a2a0fa8009e9c58a3fbedc33721f51e9825",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb271",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-271-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-271-2025 (LegiScan sponsor list): Right to bodily autonomy, elimination of certain abortion-related regulations, and coverage of abortion under certain health care coverage plans. (FE).",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-SB-271-2025/WI-SB-271-2025.introduced.txt",
+          "sha256": "0adcdab5ef371577fbe5ee8aa27264ddbc3ce5617c240b4e0e3f01f04d1493a1"
+        }
+      }
+    },
+    {
+      "id": "f7a7b73a6604ac4e9a78f804225732dbbac6561bf6f919d561c5057aea9ce855",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb298",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-298-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-298-2023 (LegiScan sponsor list): Eliminating certain abortion prohibitions..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-SB-298-2023/WI-SB-298-2023.introduced.txt",
+          "sha256": "fc09aa1ef68cc63ef321bd29c5ae030de02c1fd977d50f08817c25ab7f671944"
+        }
+      }
+    },
+    {
+      "id": "7a3e64f0a477652017f6f706c9c76ba0cbbb8b0f9cebc0552e0ac01ceee5a12c",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb75",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-75-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-75-2021 (LegiScan sponsor list): Eliminating certain abortion prohibitions..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-SB-75-2021/WI-SB-75-2021.introduced.txt",
+          "sha256": "0d651d7151ca77bd6fe91c39d2393ba89803ac821f326345f71e6036dfd6d0d6"
+        }
+      }
     }
   ],
   "searches": [
@@ -1003,6 +1182,20 @@
       "found": 2,
       "at": "2026-12-24T00:06:33.505Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Deb Andraca\" Wisconsin assembly member asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

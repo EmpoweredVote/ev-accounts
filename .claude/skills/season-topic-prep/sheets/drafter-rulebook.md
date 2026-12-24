@@ -79,6 +79,25 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - It changed coding results, so the codebook went to 0.5, with a small gold round on E2 cases.
 - **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Evidence rules, seatability test, pilots and the open" (ruled 2026-10-08), ruling §3 of `docs/superpowers/specs/2026-10-07-season3-design.md`; in the codebook from 0.5.
 - **Scope:** every topic and level.
+### Whole life, newest first
+- **Ruling:** evidence comes from a person's whole life: every office at any level of government, every campaign, every
+  job. Read the newest first. When two acts or statements conflict (the newer acts on the same thing in the other
+  direction, takes the older back, or the person says their view changed), the newer one governs. Newer evidence that
+  names no rung does not erase older evidence that does. A newer, milder act does not cancel a stronger one, also when
+  it sits on the middle rung: the furthest-act rule decides (a rung 5 act and a newer rung 3 act give rung 5). Acts on
+  both sides of the middle, with no conflict, stay BLANK `adjacent-chairs`. A topic ruling that names a pair of acts
+  still applies. Never leave a person
+  blank, and never drop an act, because it comes from another office or level. All other tests still apply. The
+  reasoning gives the year, and the office held then when it is not the current one. A judge's lower-court record keeps
+  its own rule (codebook V5, 2026-10-01).
+- **Date and source:** 2026-12-24, Chris Andrews, abortion check-in: "our searches should include evidence from their
+  entire career/life not just their current elected position", and "earlier positions is fine but we prioritize their
+  most recent actions/words. the point of this research is to find evidence of their actions/opinions on these topics
+  across their life, but prioritize the most recent that likely show how they currently are on that topic." (typing
+  slips corrected). Same day, on which act wins: "sometimes strictest makes more sense. for example, gun policy a
+  representative might have voted on a bill we consider rung 3 most recently but also have voted on a bill that was
+  rung 5. i would take the rung 5 as their position."
+- **Scope:** every topic, except a judge's record on a lower court.
 ## Census and test-set rulings
 
 ### Census
@@ -402,7 +421,7 @@ brief does not point here. Rulings that name a person are kept in the local stor
 ### gun-policy — rung 3 acts under revision 5
 - Rung 3 is the revision 5 text shown in the ladder (CA_0356, applied 2026-11-03). Rung 3 acts now also include: a ban on carrying a gun in named places (hospitals, schools, college buildings, polling places, government buildings); a waiting period or a limit on how many guns one buyer may buy; serial numbers required on every gun made or sold, a ban on selling or having unserialised frames, receivers or kits, or a licence to make a gun (replaces annex Q6). An undetectable-gun ban still copies federal law and is no rung act. Storage rules stay adjacent.
 ### gun-policy — the licence rule
-- Licence rule: a rung 4 act that keeps the permit (honoring other states' permits, carry in more places for licence holders, lifting a carry ban during a declared emergency, tenant or hotel carry, an easier permit) does NOT conflict with a rung 3 act that limits who may have a gun or how guns are bought or made (checks, red-flag orders, minimum ages, licences to buy, waiting periods, purchase limits, serial-number and unserialised-gun rules). A record that holds both sits at rung 3; say so in the reasoning. It DOES conflict with a type ban (rungs 1-2): those records stay two-sided (doesnt-fit, adjacent-chairs, blank_class wording). [Ruling 2026-11-05, runner, Michigan] It does NOT conflict with a ban on carrying in named places (polling places, ballot-counting places, the Capitol): a record that holds a place ban and a permit-keeping easing (a fee cut, an any-county application, a free re-application, a narrow carry widening such as a pistol while bow hunting) sits at rung 3; say so in the reasoning. A rung 5 act (repealing the permit) conflicts with every rung 1-3 act.
+- Licence rule: a rung 4 act that keeps the permit (honoring other states' permits, carry in more places for licence holders, lifting a carry ban during a declared emergency, tenant or hotel carry, an easier permit) does NOT conflict with a rung 3 act that limits who may have a gun or how guns are bought or made (checks, red-flag orders, minimum ages, licences to buy, waiting periods, purchase limits, serial-number and unserialised-gun rules). A record that holds both sits at rung 3; say so in the reasoning. It DOES conflict with a type ban (rungs 1-2): those records stay two-sided (doesnt-fit, adjacent-chairs, blank_class wording). [Ruling 2026-11-05, runner, Michigan] It does NOT conflict with a ban on carrying in named places (polling places, ballot-counting places, the Capitol): a record that holds a place ban and a permit-keeping easing (a fee cut, an any-county application, a free re-application, a narrow carry widening such as a pistol while bow hunting) sits at rung 3; say so in the reasoning. [Narrowed 2026-12-24, gun-policy.s5-rung5-beside-rung3] A rung 5 act (repealing the permit) conflicts with a rung 1 or 2 act; beside a rung 3 act the record sits at rung 5.
 ### gun-policy — reciprocity and more places stay rung 4
 - Not in question, still rung 4: honoring other states' permits; permit holders carrying in more places.
 ### gun-policy — rung 4 wording, first choice of 2026-11-21 (replaced)
@@ -419,6 +438,9 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Conflicts:** a rung 4 act of this new kind is a loosening act. Beside a counted rung 1, 2 or 3 act it makes the record two-sided, except where the licence rule or ruling D (2026-11-21) already says a named pair does not conflict; those rules were written for carry acts and are NOT widened to buying-or-having acts.
 ### gun-policy — revision 6: rung 5 is unchanged
 - **Rung 5 is unchanged:** a repeal of a permit or registration a gun owner must hold (the permit to buy included, where it is repealed outright) is still rung 5. Easing or exempting from a permit to buy while keeping it is rung 4.
+### gun-policy — a rung 5 act beside a rung 3 act gives rung 5
+- **A counted rung 5 act beside a counted rung 3 act gives rung 5 (Chris Andrews, 2026-12-24: "i would take the rung 5 as their position").** It does not matter which act is newer, or what kind of rung 3 act it is (a check, a red-flag order, a new bar, a ban on guns in a named place). The one exception is a real conflict: when the newer act puts back the same thing the older one took away (a carry permit brought back after a vote to end it), the newer act governs. Name both acts and their years. Unchanged: rung 5 beside a type ban (rungs 1-2) stays a blank, and the licence rule still decides rung 3 beside rung 4.
+- **Replaces:** the last sentence of the licence rule ("a rung 5 act conflicts with every rung 1-3 act"), the same words in S4, and the 2026-11-21 answer that kept a blank for a rung 5 record beside one Yes on a place ban. Those three stay in force for rungs 1 and 2 only.
 ### voting-rights — Every ID rule ends (rung 1)
 - **Ruling:** **Every ID rule ends (rung 1):** a law that ends every ID rule for voters, or says a voter need not show any proof, sits on rung 1, whether or not it mentions signatures. A law that ends a photo-ID rule and says nothing about what is accepted instead meets no rung.
 - **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.

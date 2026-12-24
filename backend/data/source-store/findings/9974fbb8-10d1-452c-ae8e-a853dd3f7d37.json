@@ -392,6 +392,235 @@
           "sha256": "fc8d2069f0bc71c238211bfd8d4bf641392d5d4cab54bbd69ca2295de3628142"
         }
       }
+    },
+    {
+      "id": "34fedb4ca52bb981f4dcdf840bdbe094b9c9c0913142c6ef05d7662bfb81b0c0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB22",
+      "date": "2019-05-17",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-22-2019",
+      "act": "yea",
+      "motion": "Read 3rd time RV#1508",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#1508, 2019-05-17: yea (tally 146–0); census gate: near-unanimous.",
+      "subjects": [
+        "public funding ban: no government dealings with providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0b0800631e057a9afe8a51399d8646a81178a0b06a47fd556bfaee61955a9d5f",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB24",
+      "date": "2019-05-21",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-24-2019",
+      "act": "yea",
+      "motion": "Read 3rd time RV#1531",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, Read 3rd time RV#1531, 2019-05-21: yea (tally 88–54); census gate: none.",
+      "subjects": [
+        "waiting period and counselling: in-person delivery"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "241fda109f3638ac1d4edbc698c1cebc362b259644642e1eb7e8fc9955a2b115",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3194",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#3194, 2025-05-22: yea (tally 134–4); census gate: near-unanimous.",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37d80df44c1c5dc80df18cca2f5c278448da7670e6cbb878cb0c2c6a1cc9cd3c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3195",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, Read 3rd time RV#3195, 2025-05-22: yea (tally 87–58); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7fd2bfac70f846435cba237c76e8fee150752d46b2e4ca71fcfabfc0f13a38a5",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB22",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-22-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-22-2019 (LegiScan sponsor list): Relating to prohibiting certain transactions between a governmental entity and an abortion provider or affiliate of the provider..",
+      "subjects": [
+        "public funding ban: no government dealings with providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6363123f0cb3d547cce552428cfcd45bb78b386f6ecaf7d2cc5453f75c1af219",
+      "kind": "record",
+      "url": "http://www.legis.state.tx.us/BillLookup/History.aspx?LegSess=85R&Bill=SCR26",
+      "date": "2017-05-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SCR-26-2017",
+      "act": "yea",
+      "motion": "Adopted RV#1769",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "TX House, Adopted RV#1769, 2017-05-24: yea (tally 141–4); census gate: near-unanimous.",
+      "subjects": [
+        "urges federal officials to review and possibly revise, delegate or eliminate rules on the oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SCR-26-2017.enrolled.txt",
+          "sha256": "c67933bd9cef00a5a3f639b30da89db787e237557af680a609327717974894eb"
+        }
+      }
+    },
+    {
+      "id": "5c41ba4148239c94cd95caf0d0238c0d15ae7b11968e56a1483df843c2243e7d",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2023/11/08/texas-legislature-border-security-bills-republicans",
+      "date": "2023-11-08",
+      "date_precision": "day",
+      "passage": "will not be lectured on border security by a Senate that has weakened our bill substantially and wants to further empower the federal government to turn migrants loose.",
+      "note": "On social media, to the state Senate, on state bills to make crossing the border a crime.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "136dd482c53890fd587c52b8616d0fc7f004ad53f4f791afb38111e3b3172442",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3159",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3159-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#2656",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, Read 3rd time RV#2656, 2025-05-15: yea (tally 115–23); census gate: none.",
+      "subjects": [
+        "Exempts oil and gas from restimulated inactive wells from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-3159-2025.enrolled.txt",
+          "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
+        }
+      }
+    },
+    {
+      "id": "6a274a6cdf38aa197c8dbf76e4246a86bf95d3ad820966e23cbb2ea447c76efa",
+      "kind": "record",
+      "url": "http://www.legis.state.tx.us/BillLookup/History.aspx?LegSess=84R&Bill=SB757",
+      "date": "2015-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-757-2015",
+      "act": "yea",
+      "motion": "SB 757Third Reading House",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, SB 757Third Reading House, 2015-05-22: yea (tally 106–34); census gate: none.",
+      "subjects": [
+        "Repeals the production tax on crude petroleum"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-SB-757-2015.enrolled.txt",
+          "sha256": "8a1f714da39116473a35407c5baaa2046f0ddb0b242e826e782d3ffc3bdd3809"
+        }
+      }
     }
   ],
   "searches": [
@@ -409,6 +638,20 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dade Phelan\" Texas state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

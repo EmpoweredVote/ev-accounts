@@ -1,6 +1,112 @@
 {
   "politician_id": "c9e19031-259e-4133-b5d9-96cf1a5f31ff",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5f7e85d382ea1214910ef6c011e7164a14a8f2d28cf2e7dd262a03c34b492bab",
+      "kind": "own-words",
+      "url": "https://www.opb.org/article/2024/09/30/portland-city-council-district-3-steve-novick/",
+      "date": "2024-09-30",
+      "date_precision": "day",
+      "passage": "Portland trails other Oregon jurisdictions in using the “red flag” law to remove guns from dangerous people. It’s hard to believe we don’t have dangerous gun owners. I suspect we need more training of police and the general public on how to use this tool.",
+      "note": "Own answer to an OPB candidate questionnaire for City Council District 3, about use of the state red flag law.",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "db08fb16e1fae9e9e3f9cf4f69d19ed53cc2a2d103520201bc64f01207eebe6b",
+      "kind": "own-words",
+      "url": "https://www.wweek.com/news/2024/09/25/city-council-entrance-interview-steve-novick/",
+      "date": "2024-09-25",
+      "date_precision": "day",
+      "passage": "Over time, [people would] start replacing dumb guns in people’s homes,",
+      "note": "Quoted in a Willamette Week candidate interview about the city buying smart guns for police so they become available to the public.",
+      "subjects": [
+        "smart guns",
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cfbb7792cf36bbf812763275c933041c20b6267dc8d53e8f02300219cffb16a8",
+      "kind": "own-words",
+      "url": "https://www.wweek.com/news/2024/09/25/city-council-entrance-interview-steve-novick/",
+      "date": "2024-09-25",
+      "date_precision": "day",
+      "passage": "Then kids with mental health issues would not have access to a gun.",
+      "note": "Quoted in a Willamette Week candidate interview about the intended effect of smart guns in homes.",
+      "subjects": [
+        "smart guns",
+        "youth access to guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dae042a9ff2e92a36bdbfef8b05b4394eea838088e176b2fb80992e65dfa92bb",
+      "kind": "own-words",
+      "url": "https://www.wweek.com/news/2024/09/25/city-council-entrance-interview-steve-novick/",
+      "date": "2024-09-25",
+      "date_precision": "day",
+      "passage": "What occurred to me in 2018 was, ‘Wait a minute, cities buy a lot of guns,’",
+      "note": "Quoted in a Willamette Week candidate interview about the origin of the smart gun purchasing idea.",
+      "subjects": [
+        "smart guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4f2bb9315d5dfd42da6273622b5df5f08decdeac124cfd88b97b2ac7e69d4721",
+      "kind": "record",
+      "url": "https://www.portland.gov/council/districts/1/jamie-dunphy/news/2026/10/29/portland-unanimously-votes-ban-concealed-handguns",
+      "date": "2026-10-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted yes as a Portland city councilor (12-0, all 12 members) on the ordinance that bars licensed concealed handguns in city buildings used for public meetings",
+      "local_record": true,
+      "note": "voted yes as a Portland city councilor (12-0, all 12 members) on the ordinance that bars licensed concealed handguns in city buildings used for public meetings The page says: On Wednesday, October 28 2026, Portland City Council voted 12-0 to pass Council President Jamie Dunphy's ordinance to end an exception that allowed Concealed Handgun License (CHL) holders to carry firearms into buildings the City uses for official meetings.",
+      "subjects": [
+        "guns in public buildings",
+        "concealed carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +122,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Steve Novick\" Portland Oregon asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Steve Novick\" Portland Oregon guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

@@ -1,6 +1,47 @@
 {
   "politician_id": "22df48e3-9e31-54c8-a020-9abd251de8fe",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5454b74b75aaa82033c245798fead3336755cd61834fd615dcb94d6075f82569",
+      "kind": "own-words",
+      "url": "https://duboiscountyfreepress.com/commissioners-discuss-gun-rights-sanctuary-resolution/",
+      "date": "2021-03-15",
+      "date_precision": "day",
+      "passage": "It says we support gun owners, we support gun rights and we support the Second Amendment. That is about as far as it goes.",
+      "note": "Blessinger on what a Second Amendment Sanctuary resolution would say; Blessinger later did not second the motion for it",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "58569ae6942f65015cc314ddbb7d4ecb3d1100ba4965841f4acd340121f56d22",
+      "kind": "own-words",
+      "url": "https://duboiscountyfreepress.com/county-commissioners-decline-to-join-gun-rights-movement",
+      "date": "2021-04-05",
+      "date_precision": "day",
+      "passage": "These are all things that I support doing. I don’t know that having a resolution does anything but divide the county.",
+      "note": "Blessinger on why the county should not pass the Second Amendment Sanctuary resolution",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +57,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Chad Blessinger\" Dubois County Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Chad Blessinger\" Dubois County Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

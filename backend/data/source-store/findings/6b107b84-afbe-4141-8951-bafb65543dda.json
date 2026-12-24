@@ -372,6 +372,272 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0502e85d17293cfae91d50423060f8008e6da6b7b8b05c5fcaac5d71f3cb9b13",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2623",
+      "date": "2019-05-29",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2623-2019",
+      "act": "nay",
+      "motion": "Third reading. Carried by Manning Jr. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Manning Jr. Passed., 2019-05-29: nay (tally 17–11); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide until January 2, 2025"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2623-2019.enrolled.txt",
+          "sha256": "e4ab8c3ac6666241c04a1dfdad1044f7df8afb28db64c84b83e676098beaa420"
+        }
+      }
+    },
+    {
+      "id": "fae5fd744f2ed2058cd828a8a26c27e06b2db4e614c1f1eced158df9dccb7907",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/SB256",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-256-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Roblan. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Roblan. Passed., 2019-02-19: yea (tally 23–6); census gate: none.",
+      "subjects": [
+        "Bars state leasing in the territorial sea for oil and gas exploration, development or production",
+        "Bars state leasing in the territorial sea for activities that support drilling in adjacent federal waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-SB-256-2019.enrolled.txt",
+          "sha256": "b94112cecf9ef64fb89dfe7e428b9453a5d7fd679f57105542730327c483e971"
+        }
+      }
+    },
+    {
+      "id": "56b4c1fae23512d97d4c610cac3f6d4c73567ac9fab90505e4e211b35129a2bf",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020S2/Measures/Overview/HB4302",
+      "date": "2020-08-10",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4302-2020",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading. Carried by Taylor. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR Senate, Rules suspended. Third reading. Carried by Taylor. Passed., 2020-08-10: yea (tally 24–3); census gate: none.",
+      "subjects": [
+        "Resets well permit fees, including a higher yearly renewal fee after the first renewal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-4302-2020.enrolled.txt",
+          "sha256": "371bd2d3d191953070e70cd4d11d213b64e44d4907ab8cf180b8e4d94c1c0787"
+        }
+      }
+    },
+    {
+      "id": "7fa810c189d4430246bbe115acc2dab13425c99f991567ffa52ac99866c4b717",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/HB3017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3017-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-3017-2017 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-3017-2017/OR-HB-3017-2017.introduced.txt",
+          "sha256": "9b889ac62b53ebb34a7772ecca8744bf4025bcead90dfdd6f8f34d06802377a7"
+        }
+      }
+    },
+    {
+      "id": "ae63fc67c2afbf10ba1b6f51f877df54cfb66a705f6fe275287917db666a5b44",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB3053",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3053-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-3053-2019 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-3053-2019/OR-HB-3053-2019.introduced.txt",
+          "sha256": "dc4a0d10de75f60087e531fd45366f5646f5b0c7670d6e0fb373070e45bfb6b7"
+        }
+      }
+    },
+    {
+      "id": "5f2f1a8aca01a234460232d0a45fdaed01de0028820e23859ad8ecc4f1ff4ca3",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020R1/Measures/Overview/HB4048",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-4048-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-4048-2020 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-4048-2020/OR-HB-4048-2020.introduced.txt",
+          "sha256": "b67722861867c63c451f7eadb698463b6f3476ca66aca1eb4101e54e25bc308c"
+        }
+      }
+    },
+    {
+      "id": "9bc174d6a7480596bb2dc4b634e32495850fb3afa646f48d0bc25e7b7373f13b",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2018R1/Measures/Overview/HB4057",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-4057-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-4057-2018 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-4057-2018/OR-HB-4057-2018.introduced.txt",
+          "sha256": "972a6bd64f1afe422d3f82c7e3987d72551f75165d76f792644d61ed292b376c"
+        }
+      }
+    },
+    {
+      "id": "812ad08a0a9feedd754d21437b661ac8812df73e199c471b34d41e0e96430450",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1536",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1536-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of OR-SB-1536-2024 (Open States sponsor list): Relating to abortion restrictions; prescribing an effective date..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-SB-1536-2024/OR-SB-1536-2024.introduced.txt",
+          "sha256": "5bf39475d5f8ca8ea6742a238a761626c0639f1b9ec9930357f4ff1cdde0e208"
+        }
+      }
+    },
+    {
+      "id": "cd45bef64d6436c7b419d92148d4e0e327c80d9d78b2df27512b98ec5157cc54",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SB513",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-513-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-SB-513-2023 (Open States sponsor list): Relating to abortion restrictions; prescribing an effective date..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-SB-513-2023/OR-SB-513-2023.introduced.txt",
+          "sha256": "5cd92ed0b95cf12dcc9ffacd48d944dc5bf6b239a0e75e07273db84f9634d751"
+        }
+      }
+    },
+    {
+      "id": "c355bfba0b3fba39eb98f2f8b4e0592ee8569b1c0aabde2d6b6b24eac77c80e8",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1554",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1554-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-SB-1554-2026 (Open States sponsor list): Relating to infants born alive..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -470,6 +736,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Fred Girod\" Oregon state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "id": "TX-HJR-12-S1-2025",
+  "scope": "state:tx",
+  "title": "Proposing a constitutional amendment establishing an individual's right to personal reproductive autonomy.",
+  "urls": [
+    "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=891&Bill=HJR12",
+    "http://capitol.texas.gov/tlodocs/891/billtext/pdf/HJ00012I.PDF",
+    "https://capitol.texas.gov/tlodocs/891/billtext/html/HJ00012I.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "By:AABucy H.J.R.ANo.A12 A JOINT RESOLUTION proposing a constitutional amendment establishing an individual ’s right to personal reproductive autonomy. BE IT RESOLVED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTIONA1.AAArticle I, Texas Constitution, is amended by adding Section 37 to read as follows: {+Sec.A37.AAEach individual residing in this state has the+} {+right to personal reproductive autonomy, and this state may not+} {+restrict or prohibit the exercise of that right, including the+} {+right to:+} {+(1)AAobtain an abortion on or before 24 weeks+} {+post-fertilization;+} {+(2)AAobtain an abortion necessary to preserve the life+} {+or health of a pregnant individual who is more than 24 weeks+} {+post-fertilization, or in accordance with an exception provided by+} {+general law; and+} {+(3)AAobtain and use contraception.+} SECTIONA2.AAThis proposed constitutional amendment shall be submitted to the voters at an election to be held November 4, 2025. The ballot shall be printed to provide for voting for or against the proposition: \"The constitutional amendment establishing an individual ’s right to personal reproductive autonomy.\" 1",
+  "sponsors": [
+    {
+      "name": "John Bucy",
+      "politician_id": "2be64a58-ae2c-4eee-b80d-6e673ef774bd",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HJR-12-2025ss/TX-HJR-12-2025.introduced.txt",
+      "sha256": "b15c0c2dde9e6785aaf81db813c314e6f04884063eeb1a926efa55dd457caf34"
+    }
+  }
+}

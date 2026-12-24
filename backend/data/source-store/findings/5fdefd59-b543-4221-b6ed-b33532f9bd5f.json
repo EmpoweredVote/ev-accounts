@@ -355,6 +355,51 @@
         "fetched_at": "2026-10-27T11:49:38.534Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "89d0e01b6fb033e82c6f7a14d76317bb6f6d654cb4b9c62e786b282debf1e3f1",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: yea (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c3e4d75c93f12c8d2839e4d6c2da9fc1a8e456a3e8c59e7342ae867623974cb0",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/boston/news/ronald-mariano-elected-speaker-of-massachusetts-house/",
+      "date": "2020-12-30",
+      "date_precision": "day",
+      "passage": "\"President-elect Joe Biden has said that his presidency will be focused on 'building back better.' Well I say, 'Look to Massachusetts, Mr. President!'\"",
+      "note": "From the first speech after the vote for Speaker of the Massachusetts House, quoted by a news site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T09:48:55.326Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -532,6 +577,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ronald Mariano\" Massachusetts state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.cbsnews.com/boston/news/ronald-mariano-elected-speaker-of-massachusetts-house/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:48:55.326Z",
+      "by": "source-collector"
     }
   ]
 }

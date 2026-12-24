@@ -1426,6 +1426,175 @@
           "sha256": "ea84022352ae10f0481bfc32d63a4ca73a691b1626cbc93548151c98738a7f75"
         }
       }
+    },
+    {
+      "id": "69220970b521e2957a007511e321da6eeec324577611ec26aad6ed9b835f5065",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed (final), 2022-03-24: yea (tally 31–26); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4f9c23716ac90ddbb96da1febe4bfb553f3796be20c56bb02254138b0118f877",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/77880",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2811-2022",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-24: yea (tally 28–31); census gate: none.",
+      "subjects": [
+        "ban on abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c57ecd6ae9c1719f3089f15ca430cd2c00c89a2bf0e288d5c6681045ee8ba1e3",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SB1318",
+      "date": "2015-03-23",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1318-2015",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2015-03-23: yea (tally 33–24); census gate: none.",
+      "subjects": [
+        "exchange plan abortion coverage ban, reversal counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9e33784bd46876f754d564fba2f9ec5c5a3264bf69b1edcdc30b3ffcfe4c8ce9",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=115&Bill_Number=SB1324",
+      "date": "2016-03-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1324-2016",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2016-03-24: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "medication abortion label protocol requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a29aa8b9ba6ec2c8cf4eedaa88ae950a106adb361876da15e5f7cd30cd245a51",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69196",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1367-2017",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2017-03-29: yea (tally 34–22); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3eca74e35071d39cfeffa794be7b302934689e9ce4c01dc6406bb67170de9c13",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SB1318",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1318-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1318-2015 (LegiScan sponsor list): Abortion; health care exchange; licensure.",
+      "subjects": [
+        "exchange plan abortion coverage ban, reversal counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4482016a11e905777195a53352c662ac1200cd0e3face0f162ed83eb1a282a70",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69196",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1367-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1367-2017 (LegiScan sponsor list): Abortion; live delivery; report; definition.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1582,6 +1751,20 @@
       "found": 14,
       "at": "2026-12-23T16:16:35.623Z",
       "by": "leg-trial"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mark Finchem\" Arizona state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

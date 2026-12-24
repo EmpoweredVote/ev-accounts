@@ -1,6 +1,28 @@
 {
   "politician_id": "1bb7df04-db6e-447f-b358-3f12526eb32e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6806c894a1567774e3aa29de86e2c20287cf19d8a8daa07ebe086ca328c297c2",
+      "kind": "own-words",
+      "url": "https://culvercitycrossroads.com/?p=60973",
+      "date": "2022-11-02",
+      "date_precision": "day",
+      "passage": "Gun violence in the United States is endemic and needs to be treated as the public health crisis that it is. The principal cause of gun violence in our communities and country is easy access to guns. In poll after poll, the vast majority of Americans (including gun owners) say they want to see better gun safety measures in place to protect children and the public; we simply need the political will to realize this goal. It is important to mobilize at the grassroots level to assure that elected officials can no longer be swayed by the exorbitantly well-funded gun lobby, and so it is possible to adopt policies that protect community well-being.",
+      "note": "Candidate answer to Culver 878 questionnaire on causes of gun violence and gun safety measures",
+      "subjects": [
+        "gun safety laws",
+        "access to guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +38,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Freddy Puza\" Culver City California asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Freddy Puza\" Culver City California guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

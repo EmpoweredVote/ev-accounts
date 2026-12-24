@@ -1761,6 +1761,273 @@
           "sha256": "b81ade9fa0338e6f3af2abdf57660ead4fb89cd84c724b30050146192ddb334b"
         }
       }
+    },
+    {
+      "id": "c35d9be4620c4425898cd1639ecf4202144131842e12298cbb80da3b89022668",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H716&votesToView=all",
+      "date": "2013-05-07",
+      "date_precision": "day",
+      "instrument_id": "NC-H-716-2014",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Second Reading, 2013-05-07: nay (tally 79–40); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex selection)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "097f46292b1408b9d47d48f3054a1937c3a2371ffa6681d79bc60a1ae95ba052",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019-04-30",
+      "date_precision": "day",
+      "instrument_id": "NC-S-359-2019",
+      "act": "nay",
+      "motion": "Motion 11 Override Veto",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC Senate, Motion 11 Override Veto, 2019-04-30: nay (tally 30–20); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b264bff0328160d48f1d508c32116555a1304d9d7b8b77c121b4c9fb9fbf0ec",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/S405",
+      "date": "2021-05-11",
+      "date_precision": "day",
+      "instrument_id": "NC-S-405-2021",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC Senate, Second Reading, 2021-05-11: nay (tally 28–21); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2a5dea28ab656b544924efe1cfdf27e17f43751c648078d0a91e942ddc44b318",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: nay (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "de0e717d8385dc79536572ec88ba042ddc813a7da79972d39e56de04650897f6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/12/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2023/US-HR-12-2023.introduced.txt",
+          "sha256": "b7e8fcac57663f8a4eb5447cde74b610cd565f979b3f82d4502f0ef111492f57"
+        }
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "74526b738bc96fbe0a25130c1fbf47c43e4549d0d80b99270194fb64f4f5365a",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-21",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Second Reading, 2014-05-21: nay (tally 33–13); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "d8ce900623e084bd7a5182d8365b13a9768ce6d40c493bfacd6e6b9e4ed6c362",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-22",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Third Reading, 2014-05-22: nay (tally 35–12); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "b5eb3c0c085f2f8fdd2ae08263b8fd9e1b77c20a8f93ffe48153b804b2977446",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-29",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Motion 9 To Concur",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Motion 9 To Concur, 2014-05-29: nay (tally 33–12); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
     }
   ],
   "searches": [

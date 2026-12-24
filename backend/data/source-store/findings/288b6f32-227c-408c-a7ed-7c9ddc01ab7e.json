@@ -1177,6 +1177,268 @@
           "sha256": "a422635d05659b86e4e623fde6005df5a957b06cad0e4ce414e0515063d31458"
         }
       }
+    },
+    {
+      "id": "f0e679e5ed082e7eeab27678ce6bb02866290891054fc4f0435caeca112b0b4c",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1271&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1271-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1271-2025 (Open States sponsor list): RELATING TO THE TERMINATION OF PREGNANCY..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-1271-2025.txt",
+          "sha256": "8203875eb819585a303d227a8d245097e809a31daa58a722f41e3fe33c4a3155"
+        }
+      }
+    },
+    {
+      "id": "b2bc4464587a870a94efd3e6af10dbb95b2605953afe40929058eb0564952968",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1271&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1271-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1271-2026 (Open States sponsor list): RELATING TO THE TERMINATION OF PREGNANCY..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-1271-2026.txt",
+          "sha256": "8203875eb819585a303d227a8d245097e809a31daa58a722f41e3fe33c4a3155"
+        }
+      }
+    },
+    {
+      "id": "2d852055746fe8e6ff6d9b49b03d7cef74358d584aab344de662dbffefae0dc9",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=841&year=2022",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-841-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-841-2022 (Open States sponsor list): RELATING TO THE TERMINATION OF PREGNANCY..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-841-2022.txt",
+          "sha256": "72b5819d23b2f00168b1d77416003f384422a0397bd4b55b2164821fd505febe"
+        }
+      }
+    },
+    {
+      "id": "2c0f04cdc806431323b4c19cc8e7f92ffccda6cbfebc6f383d335eb6fc887c3d",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=259&year=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-259-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-259-2019 (Open States sponsor list): RELATING TO OFFSHORE DRILLING..",
+      "subjects": [
+        "Bans offshore oil and gas drilling in state marine waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:21:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SB-259-2019.introduced.txt",
+          "sha256": "0f47e542615631cc863019da6309cf2240d35698a5d4765f309973f108ab8ac0"
+        }
+      }
+    },
+    {
+      "id": "85243d5b21383fe4d6ce4d4d33958a0205bdc49b2f96b0c0c95ba835cb96fbf4",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2780&year=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2780-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-2780-2020 (Open States sponsor list): RELATING TO OFFSHORE DRILLING..",
+      "subjects": [
+        "Bans offshore oil and gas drilling in state waters",
+        "Bars permits for facilities tied to offshore drilling in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:21:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SB-2780-2020.introduced.txt",
+          "sha256": "1a0b148bd9fb7441c58771e651f6422dec07af597d35aa093e6ecaa7b1394e8d"
+        }
+      }
+    },
+    {
+      "id": "307b56916baa60fbdea564d7409f80f3b8490ce8000d553b920dbf0b5ccfb0e2",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=43&year=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "HI-SCR-43-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SCR-43-2020 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for barring further investment or subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:13:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SCR-43-2020.introduced.txt",
+          "sha256": "4eb40715c2af5cdb22e807f040a41dbef2e372eaa2ae78ce99047ab1510cf6e1"
+        }
+      }
+    },
+    {
+      "id": "7e361a8eb5532e0806b4f9b7d741e42973f6e92bb09b00cd7adc5fe4d200f273",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SR&billnumber=22&year=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "HI-SR-22-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SR-22-2020 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for ending new investment and subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:14:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SR-22-2020.introduced.txt",
+          "sha256": "d8a64233211638320bed11208540f9ae39f3c7064a1e5083c0ea7a8f1f5931bf"
+        }
+      }
+    },
+    {
+      "id": "989656f87b91ba157964e4c836a7d5f7a954cbaa63a83c30c8e4f5a5dc44cf7f",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=370&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-370-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-370-2021 (Open States sponsor list): RELATING TO OFFSHORE DRILLING..",
+      "subjects": [
+        "Bans offshore oil and gas drilling in state waters",
+        "Bars permits for facilities tied to offshore drilling in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:13:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SB-370-2021.introduced.txt",
+          "sha256": "4f2bd530020b334f7c67577f142372597d4cfdebc7bd28c2eb125b54fce43593"
+        }
+      }
+    },
+    {
+      "id": "64148cd647cb3b5b9bbfdd1618e75c6d9ebf9df2c8d13047eb0b4fde0cd40ab8",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=44&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-SCR-44-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SCR-44-2021 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for barring further investment or subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:12:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SCR-44-2021.introduced.txt",
+          "sha256": "5a91df0d1e846434f6f9792026de1fec7c319842d6e3fb44864b4e911573844a"
+        }
+      }
+    },
+    {
+      "id": "00a591cb411a3f60fd7fb70277f8eabfb559ae692e0f90844ce94b1bafdac951",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SR&billnumber=30&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-SR-30-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SR-30-2021 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for barring further investment or subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:22:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SR-30-2021.introduced.txt",
+          "sha256": "a34d165484d0ff36265983b3bf06b5d522ecec8add5b6312e2dc072b3faf5fd4"
+        }
+      }
     }
   ],
   "searches": [
@@ -1274,6 +1536,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mike Gabbard\" Hawaii state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

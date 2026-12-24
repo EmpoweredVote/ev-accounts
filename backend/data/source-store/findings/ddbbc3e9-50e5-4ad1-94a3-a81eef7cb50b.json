@@ -2135,6 +2135,170 @@
           "sha256": "a85203bc7bb85c73220c7fdc7e332e23a7fdef432ae26301b32aa7fec6a2d3bd"
         }
       }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "82105a45d3b10bd9814f8fe3899a1224aa97dd39bd4e7af4e344bb86bb6500a2",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#9)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#9), 2019-02-13: yea (tally 29–18); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
+      }
+    },
+    {
+      "id": "2ff029fb78b287134dd2ab38f0954b1f6f8f46f1774fd08122d1a58eb267b5d4",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-04-22",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "yea",
+      "motion": "Senate Final Passage as Amended by the House (#33)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA Senate, Senate Final Passage as Amended by the House (#33), 2019-04-22: yea (tally 30–19); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
+      }
+    },
+    {
+      "id": "7cce3c79ed536d42dfae90d152d9d420a8a19a46eefbe7555dd779b109d58903",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=6432&year=2019",
+      "date": "2020-02-17",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6432-2019",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#11)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#11), 2020-02-17: yea (tally 35–12); census gate: none.",
+      "subjects": [
+        "Keeps and extends the ban on oil and gas leasing in state coastal waters, adding infrastructure that serves federal offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/WA-SB-6432-2019.engrossed.txt",
+          "sha256": "1258475e9ba5cd8eeb29a6941807ef7c32477e79fc24ad2bbea96b4808a6d276"
+        }
+      }
+    },
+    {
+      "id": "9aef5387e4324fb1b2071e56bbe4de6337af1af7d6be82ddad55b3afda44cd52",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=6432&year=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-6432-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, bill record in our database",
+      "note": "co sponsor of WA-SB-6432-2019 (bill record in our database): SB6432 (2019-2020 Regular): Concerning offshore oil extraction..",
+      "subjects": [
+        "Keeps and extends the ban on oil and gas leasing in state coastal waters, adding infrastructure that serves federal offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/WA-SB-6432-2019.engrossed.txt",
+          "sha256": "1258475e9ba5cd8eeb29a6941807ef7c32477e79fc24ad2bbea96b4808a6d276"
+        }
+      }
     }
   ],
   "searches": [

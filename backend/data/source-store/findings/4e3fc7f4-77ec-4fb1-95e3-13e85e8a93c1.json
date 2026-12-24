@@ -1,6 +1,68 @@
 {
   "politician_id": "4e3fc7f4-77ec-4fb1-95e3-13e85e8a93c1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c622cae121f2d291442585c1f735a8f2e446fb553cb8c604fed1467a578fc408",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/south-bend-mayor-candidates-mueller-092753606.html?fr=sycsrp_catchall",
+      "date": "2023-10-06",
+      "date_precision": "day",
+      "passage": "I will also continue to advocate for common sense gun measures at the state and federal levels to keep firearms out of the wrong hands.",
+      "note": "Candidate answer in South Bend mayoral candidate Q&A on public safety",
+      "subjects": [
+        "gun safety laws",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0a8a3c1dcee1ba3ce85656fd935281adfa1d67fec1a20dcafbd0d0e187156a85",
+      "kind": "own-words",
+      "url": "https://wfyi.org/news/articles/south-bend-st-joseph-county-law-enforcement-officials-condemn-permitless-carry-bill",
+      "date": "2022-03",
+      "date_precision": "month",
+      "passage": "That argument is pretty hollow. If you think about it further, why do we have any laws?",
+      "note": "Mueller, joining a call to veto the 2022 state bill that ended the handgun carry license requirement, on the argument that people who misuse guns ignore the rules anyway",
+      "subjects": [
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "824e8ae8898f7fc3bf5271a5efe536179c4992d2e5329e30876acd4f1783f7c8",
+      "kind": "own-words",
+      "url": "https://wfyi.org/news/articles/south-bend-st-joseph-county-law-enforcement-officials-condemn-permitless-carry-bill",
+      "date": "2022-03",
+      "date_precision": "month",
+      "passage": "When people break the rules, we find ways to hold them accountable. That’s the point of having these rules in place.",
+      "note": "Mueller, same event, on the handgun license rules",
+      "subjects": [
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +78,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"James Mueller\" South Bend Indiana asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"James Mueller\" South Bend Indiana guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

@@ -298,6 +298,64 @@
         "fetched_at": "2026-11-21T17:25:21.702Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4e2d1d062d10f6943ced224f44a84f9b086e7a196f2551c766546f165d0e90a1",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/HB2711",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2711-2017",
+      "act": "nay",
+      "motion": "Third reading. Carried by Helm. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Third reading. Carried by Helm. Passed., 2017-04-25: nay (tally 32–26); census gate: none.",
+      "subjects": [
+        "Pauses fracking for oil and gas statewide until the end of 2027"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2711-2017.engrossed.txt",
+          "sha256": "09791614c787e6dfa197fd86e1362a5362fd6fdeca16c40cb55f0c040227c2f8"
+        }
+      }
+    },
+    {
+      "id": "d1dd6c947696dfb8e69a7d7aa1699c94c0ad96cd865e442bca421a38c3641186",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2623",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2623-2019",
+      "act": "nay",
+      "motion": "House concurred in Senate amendments and repassed bill.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, House concurred in Senate amendments and repassed bill., 2019-06-05: nay (tally 40–19); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide until January 2, 2025"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2623-2019.enrolled.txt",
+          "sha256": "e4ab8c3ac6666241c04a1dfdad1044f7df8afb28db64c84b83e676098beaa420"
+        }
+      }
     }
   ],
   "searches": [
@@ -399,6 +457,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mike McLane\" Oregon state senator asylum seekers border immigration: finished; 4 pages listed, 2 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

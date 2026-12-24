@@ -433,6 +433,114 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "92bc64dde28ae50f7fed56840f0f41ca6867472d1597bdf642bc0325c6a87b1e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1957",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1957-2025",
+      "act": "nay",
+      "motion": "House Floor: PN2711, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: PN2711, FINAL PASSAGE, 2025-12-17: nay (tally 102–101); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1957-2025/PA-HB-1957-2025.introduced.txt",
+          "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
+        }
+      }
+    },
+    {
+      "id": "1edbfc1d43f9c3d998c1b0d9c3bc8aa3d71aa6f9ecb37057798132e91c862a61",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1740",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1740-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1740-2025 (LegiScan sponsor list): In abortion, further providing for legislative intent, providing for fetal heartbeat examination and further providing for medical consultation and judgment and for abortion on unborn child of 24 or more weeks gestational age; and making an editorial change..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1740-2025/PA-HB-1740-2025.introduced.txt",
+          "sha256": "ad24770e3ebce69d922372dd3979f336043517351d755717c878be36cebba0ed"
+        }
+      }
+    },
+    {
+      "id": "4118d2a9130d32fb891852eee7606e38d8a487676f692155689dd5f773b8012a",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=320",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-320-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-320-2023 (LegiScan sponsor list): In abortion, further providing for legislative intent, providing for fetal heartbeat examination and further providing for medical consultation and judgment, for abortion on unborn child of 24 or more weeks gestational age and for reporting..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-320-2023/PA-HB-320-2023.introduced.txt",
+          "sha256": "777285581e8b7207bd801725fa7aa83ddfd1259ae65439374297df0c86a4de17"
+        }
+      }
+    },
+    {
+      "id": "4f9ce4f695efb4b3c297173cb1469d0f02de5b3367e7ee0656d545017bd8485f",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=55",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-55-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-55-2023 (LegiScan sponsor list): Providing for the leasing of subsurface rights on State forest and park property for oil and natural gas development; establishing a restricted account within the Oil and Gas Lease Fund; making an appropriation; and abrogating an executive order and other orders and administrative policies..",
+      "subjects": [
+        "cancels Executive Order 2015-03 and other orders or policies that conflict with leasing under state forests and parks",
+        "sets up a leasing program for oil and gas under state forests and parks, with decision deadlines and bidding"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:50:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-55-2023.introduced.txt",
+          "sha256": "240be64a74f62a8c82af741939d8f64f219a8589b27a12e2d2a28c50fac7a190"
+        }
+      }
     }
   ],
   "searches": [
@@ -534,6 +642,20 @@
       "found": 5,
       "at": "2026-10-30T22:49:56.665Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Robert Leadbeter\" Pennsylvania state representative asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

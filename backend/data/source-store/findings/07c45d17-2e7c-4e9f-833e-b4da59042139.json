@@ -64,6 +64,172 @@
           "sha256": "d7aab639839e62cbe45d8bd136b6228f40e3066027534512a29563ab25e89d4b"
         }
       }
+    },
+    {
+      "id": "c7298f2866af3ab981f0fb601ad97d8e63fb8aefdf65dda34327840594a95b13",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HCR15&year=2015&code=R",
+      "date": "2015-02-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HCR-15-2015",
+      "act": "yea",
+      "motion": "HCR 15 HCRs FOR THIRD READING",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MO House, HCR 15 HCRs FOR THIRD READING, 2015-02-17: yea (tally 125–25); census gate: none.",
+      "subjects": [
+        "Asks the president to support and facilitate permits for oil production off northern Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HCR-15-2015.introduced.txt",
+          "sha256": "87592f157444a0c1587cb862bee47d128a2a15e90256bcfc4dc951b42e58011e"
+        }
+      }
+    },
+    {
+      "id": "29928431fd9cfdce9f56c014b28d65cabe8ab2f0cd79924817bae244d01d61d0",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-04-11",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "House: HB 2381 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO House, House: HB 2381 HBs FOR THIRD READING, 2016-04-11: yea (tally 148–4); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
+      "id": "1b3aad3754a94829a67eaeefdc0cb8c6866fccf750e0f8ba6064b92a306e7792",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-05-11",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "Truly agreed to and finally passed",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO House, Truly agreed to and finally passed, 2016-05-11: yea (tally 137–11); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
+      "id": "955771247c5fd14c290e1bbeb41de06a92e3973cf39048010785e8b92cd70e3f",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1266&year=2018&code=R",
+      "date": "2018-04-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1266-2018",
+      "act": "yea",
+      "motion": "House: HB 1266 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1266 HBs FOR THIRD READING, 2018-04-03: yea (tally 117–31); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MO-HB-1266-2018.txt",
+          "sha256": "cfcc562873b990bae65eabf99d236641e6196defdc4aff45de99d0ad2348f989"
+        }
+      }
+    },
+    {
+      "id": "f6a777e97545cec1d65b0db167765026ae3cf15318f982acfc16785691a8dcda",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1383&year=2018&code=R",
+      "date": "2018-02-26",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1383-2018",
+      "act": "yea",
+      "motion": "House: HB 1383 HBs 3rd READ - INFORMAL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1383 HBs 3rd READ - INFORMAL, 2018-02-26: yea (tally 113–37); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "902b7eda4e87f0f0e1189ed279ee44915016385644875e8b52c53fb0de288499",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB194&year=2017&code=R",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-194-2017",
+      "act": "yea",
+      "motion": "House: HB 194 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 194 HBs FOR THIRD READING, 2017-04-24: yea (tally 110–45); census gate: none.",
+      "subjects": [
+        "abortion clinic inspections, fetal tissue and consent rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -124,6 +290,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Scott Fitzpatrick\" Missouri State Auditor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

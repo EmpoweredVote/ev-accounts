@@ -496,6 +496,143 @@
         "fetched_at": "2026-11-12T21:23:45.940Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6df6f80b1ebbc165ee4839f121796fa72709fc6b17cd0d99b67edd7a31cffd40",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HR3737&year=2022&code=R",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "MO-HR-3737-2022",
+      "act": "nay",
+      "motion": "House: HR 3737 HOUSE RESOLUTIONS",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "MO House, House: HR 3737 HOUSE RESOLUTIONS, 2022-03-30: nay (tally 93–42); census gate: multi-subject.",
+      "subjects": [
+        "Urges the president to rescind all drilling bans, which the recitals say include the Arctic National Wildlife Refuge ban",
+        "Urges an end to the cancellation of oil lease sales, including the Gulf of Mexico sale in the recitals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HR-3737-2022.introduced.txt",
+          "sha256": "fd47a06014079e741334dba6c8a50f2ba8e98a15d07a3af95bad2821a8112322"
+        }
+      }
+    },
+    {
+      "id": "f0515f999a5f959af8edb1d9d0651e4225c58bb4b4254e4c6b6053e027e2e6af",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-73-2025",
+      "act": "nay",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2025-05-14: nay (tally 21–11); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-73-2025/MO-HJR-73-2025.comm-sub.txt",
+          "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
+        }
+      }
+    },
+    {
+      "id": "eec81ce27094f08732260d231295682632cf143abd1292bead158478b9891332",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB838&year=2023&code=R",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-838-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-HB-838-2023 (LegiScan sponsor list): Modifies provisions relating to abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HB-838-2023/MO-HB-838-2023.introduced.txt",
+          "sha256": "e2f6382cea443e331a2f30fe1a1edf64c547337cc6c73ae2287d727ed8bfaa71"
+        }
+      }
+    },
+    {
+      "id": "1d37d9edd72cf24c1c06d75237bd662a2528e523da117dd845ce243b2c32dad8",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2026&billid=5552596",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-1692-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-1692-2026 (LegiScan sponsor list): Modifies provisions relating to abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-1692-2026/MO-SB-1692-2026.introduced.txt",
+          "sha256": "e47c722896fdffb032a04273ee1dc0f1829ab68ce38f2a5f2e65332a4335a53c"
+        }
+      }
+    },
+    {
+      "id": "d2bc8d25a0583f61bb01cf9bc7a437d793bce316fdac52ebb2444a2acd492ed0",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=4710504",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-696-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-696-2025 (LegiScan sponsor list): Modifies provisions relating to abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-696-2025/MO-SB-696-2025.introduced.txt",
+          "sha256": "29350ac4518ead101d0cfbd7ca88158cace0184b6236f348a6a386c042e6c418"
+        }
+      }
     }
   ],
   "searches": [
@@ -645,6 +782,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Patty Lewis\" Missouri state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

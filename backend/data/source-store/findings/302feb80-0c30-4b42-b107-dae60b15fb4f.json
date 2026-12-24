@@ -308,6 +308,55 @@
           "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
         }
       }
+    },
+    {
+      "id": "1281c44ef03f7b0f59644151f6ac95ef3efa28b093b2a86131720f62f7cbbfa6",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1609&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1609-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-1609-2019 (Open States sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-1609-2019/MN-SF-1609-2019.introduced.txt",
+          "sha256": "6121784be37a8c6568d8d8d0d39df7ed39f2838664bf689f4af518bf1917f13e"
+        }
+      }
+    },
+    {
+      "id": "f58412cd58c6e3249ea169fb413caa3c0ac198e38ce4a3cc8710f03ca6698260",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2849-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-2849-2017 (Open States sponsor list): Ultrasound imaging viewing opportunity by patient prior to abortion.",
+      "subjects": [
+        "ultrasound viewing offer before abortion",
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -364,6 +413,20 @@
       "found": 0,
       "at": "2026-12-03T23:58:02.385Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Karin Housley\" Minnesota state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

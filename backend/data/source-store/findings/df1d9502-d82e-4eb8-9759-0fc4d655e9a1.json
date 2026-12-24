@@ -1,6 +1,89 @@
 {
   "politician_id": "df1d9502-d82e-4eb8-9759-0fc4d655e9a1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a789bb98e9c4bfd71b657e3b2b3c46d606e1fd4ba1d5de06fd2531bee6a359de",
+      "kind": "own-words",
+      "url": "https://co.summitoh.net/news/20691/news_upload/press-release-gun-violence-awareness-jun-2023.pdf",
+      "date": "2023-05-30",
+      "date_precision": "day",
+      "passage": "Common sense gun laws are overwhelmingly supported by Americans, including gun owners. We can and must enact common sense laws to prevent future tragedies.",
+      "note": "Quoted in county news release for Gun Violence Awareness Day; calls for common sense gun laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e006efcb689bc64f8b4cd971d8db0f645445089e0ab53eefad94b146a6000213",
+      "kind": "own-words",
+      "url": "https://co.summitoh.net/news/22028/news_upload/2024-gun-violence-awareness-day.pdf",
+      "date": "2024-06-06",
+      "date_precision": "day",
+      "passage": "This does not have to be our reality. We must call on our state and national lawmakers to finally say enough is enough. On an individual level, we must also have the tough conversations with our kids to educate them about guns and gun safety.",
+      "note": "Quoted in county news release after an Akron mass shooting; calls on lawmakers to act and on families to discuss gun safety",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "116eb7b3a32db6ff34ac93e1f09d476585ec0245dac7e5eaa003d965087d5cb7",
+      "kind": "own-words",
+      "url": "https://co.summitoh.net/news/20691/news_upload/press-release-gun-violence-awareness-jun-2023.pdf",
+      "date": "2023-05-30",
+      "date_precision": "day",
+      "passage": "Our nation continues to experience unmatched levels of gun violence and mass shootings. Enough is enough,",
+      "note": "Quoted in county news release for Gun Violence Awareness Day",
+      "subjects": [
+        "general gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bfae1ca40a8806c78fa726fbd0879b3a2cfdc02e4aeb518e50f6c44cf37fb4a1",
+      "kind": "record",
+      "url": "https://council.summitoh.net/files-legislation/27518/file/2020-408.pdf",
+      "date": "2020-12-07",
+      "date_precision": "day",
+      "passage": "This Council and Executive commend the Summit County Board of Elections staff and booth workers on their outstanding job managing their many responsibilities, enabling this county to hold a successful 2020 General Election.",
+      "act": "sponsor",
+      "motion": "Sponsored: Summit County (OH) Resolution 2020-408, December 7, 2020, commending the county board of elections for the 2020 General Election \"without incident\"",
+      "note": "The resolution is a scanned page; the passage was read from the picture. It speaks of the vote in one county (283,705 ballots, \"the most cast in any presidential election in the history of Summit County\"). It does not name a candidate, say who won, or answer claims about the result. The sponsors printed on it are Mr. Dickinson and Executive Shapiro.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T11:38:17.482Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +99,48 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ilene Shapiro\" Summit Ohio asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ilene Shapiro\" Summit Ohio guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://council.summitoh.net/files-legislation/27518/file/2020-408.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T11:38:17.482Z",
+      "by": "source-collector"
     }
   ]
 }

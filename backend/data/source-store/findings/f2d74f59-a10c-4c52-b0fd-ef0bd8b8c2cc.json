@@ -1,6 +1,151 @@
 {
   "politician_id": "f2d74f59-a10c-4c52-b0fd-ef0bd8b8c2cc",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a8bd04d515660694be4ac32b081f2dff89108109c06261a3fccee770d436b09c",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kmox/news/local/megan-green-mike-parson-special-session-st-louis-gun-crimes",
+      "date": "2023-06-22",
+      "date_precision": "day",
+      "passage": "I am calling on the Governor to call a Special Session to enact sensible gun legislation,",
+      "note": "KMOX, asking the governor for a special session on gun laws after a downtown shooting",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e6b5fcb378772606e766e84c398b7c036cc101f9552733ec2377806bf9090ed3",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kmox/news/local/megan-green-mike-parson-special-session-st-louis-gun-crimes",
+      "date": "2023-06-22",
+      "date_precision": "day",
+      "passage": "You know, we see after the tragedy that happened at the Central Visual and Performing Arts School that a red flag law could have prevented that tragedy,",
+      "note": "KMOX, on a red flag law in relation to the CVPA school shooting",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "51e38258f5160b89644796218f840c668c68b2eb946e65291e8bfed07e3f2f63",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kmox/news/local/megan-green-talks-breaking-cycle-of-crime-population-loss",
+      "date": "2022-11-01",
+      "date_precision": "day",
+      "passage": "And, you know, we are preempted locally from being able to enact any kind of gun laws.",
+      "note": "KMOX interview, on state preemption of local gun laws",
+      "subjects": [
+        "local control"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "953d6959e6b22edd4d65a568bdfe3c08f8dc1fbc70da6d97a165a14de595ddc8",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kmox/news/local/megan-green-talks-breaking-cycle-of-crime-population-loss",
+      "date": "2022-11-01",
+      "date_precision": "day",
+      "passage": "What we saw is that the parents called the police and said, 'Please take this weapon away.' And the police said, 'Unfortunately, we don't have the legal authority to be able to remove the weapon from the household,'",
+      "note": "KMOX interview, on lack of authority to remove a gun, in context of calling for red flag laws",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c82cbee0c35a6ee173ff6f4f19bba3ba805e3323c3790ea6934c9a97f9b7881d",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kmox/news/local/megan-green-mike-parson-special-session-st-louis-gun-crimes",
+      "date": "2023-06-22",
+      "date_precision": "day",
+      "passage": "I grew up in a rural area. I grew up in an area where people were taught to hunt from a young age. I think we have to recognize that people's impact with guns, or relationship with guns, is different in different parts of the state.",
+      "note": "KMOX, on differing views of guns across the state",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "983faa5f9943d5632e823e8d024a3c1850ef6b8a486a2f2773cf8858ba65e3ed",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/votes/board-bill.cfm?bbid=14249",
+      "date": "2023-07-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted for St. Louis Board Bill 29, which bans openly carrying a gun in the city without a concealed carry permit (final passage, 14-0)",
+      "local_record": true,
+      "note": "voted for St. Louis Board Bill 29, which bans openly carrying a gun in the city without a concealed carry permit (final passage, 14-0) The page says: President Megan E Green Aye",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "81bc295cdeb1382e3378ec37a91263e93672c412c4405d23f6795664ca3609ab",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/boardbill.cfm?BBId=16317",
+      "date": "2023-09-22",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "co-sponsored St. Louis Board Bill 107, which bans open carry of guns in public in the city and takes effect only if the state gives the city back its power to regulate guns",
+      "local_record": true,
+      "note": "co-sponsored St. Louis Board Bill 107, which bans open carry of guns in public in the city and takes effect only if the state gives the city back its power to regulate guns The page says: Co-Sponsors: President Megan E Green",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +161,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Megan Green\" St. Louis Missouri asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Megan Green\" St. Louis Missouri guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 7 passages or acts kept"
+      ],
+      "found": 7,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

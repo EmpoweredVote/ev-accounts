@@ -1,6 +1,48 @@
 {
   "politician_id": "0d81c306-514e-455c-988e-b0d04f7e0897",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2501346e40b275c9705b4de2622ba6eca1eb37fdb825df977625a4a03102d242",
+      "kind": "own-words",
+      "url": "https://www.sandiego.gov/sites/default/files/2026-08/city-attorney-ferbert-bio.pdf",
+      "date": "2026-08",
+      "date_precision": "month",
+      "passage": "Heather is also working to expand the Gun Violence Reduction Unit that has removed thousands of firearms from people who pose threats to themselves or others. The City Attorney's Office’s use of Gun Violence Restraining Orders and other firearm-prohibiting orders has been recognized as one of America’s most innovative and effective “red flag law” gun violence prevention programs.",
+      "note": "Official bio on the city website, written in the third person, as San Diego City Attorney; about the Gun Violence Reduction Unit and restraining orders",
+      "subjects": [
+        "red-flag orders",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "77b1f8a8b18d684cbf9b3c507cfd2b8c4373bba05ff4e5d1aa74dcb719615bdd",
+      "kind": "own-words",
+      "url": "https://timesofsandiego.com/politics/2023/11/08/city-attorney-mara-elliott-endorses-chief-deputy-heather-ferbert-to-succeed-her-in-2024-election/",
+      "date": "2023-11-08",
+      "date_precision": "day",
+      "passage": "It’s an honor to be endorsed by City Attorney Elliott, whose pioneering work has prevented gun violence and saved taxpayers millions.",
+      "note": "Quoted in Times of San Diego as Chief Deputy City Attorney and candidate for City Attorney; about the prior City Attorney's work on gun violence",
+      "subjects": [
+        "gun violence prevention"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +58,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Heather Ferbert\" San Diego California asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Heather Ferbert\" San Diego California guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

@@ -847,6 +847,140 @@
         "fetched_at": "2026-12-23T08:23:22.272Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f3c927f1932302f67a3d7bf451ac70b5ead84b0e509d77c7e4690d796945018c",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB519",
+      "date": "2024-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-519-2024",
+      "act": "yea",
+      "motion": "Senate: Passed Senate (21-Y 19-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Senate: Passed Senate (21-Y 19-N), 2024-02-26: yea (tally 21–19); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "71f7a02ea19adce80f6cf89d16cf2c276c1bf065988271698f47364fe3921859",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB716",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-716-2024",
+      "act": "yea",
+      "motion": "Senate: Passed Senate (21-Y 18-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Senate: Passed Senate (21-Y 18-N), 2024-02-06: yea (tally 21–18); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "80065fabaafcfbc9f100f25c3ba4b25853c4a536cd5160d151ace81364db5748",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+SJ255",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "instrument_id": "VA-SJR-255-2023",
+      "act": "yea",
+      "motion": "Senate: Read third time and agreed to by Senate (21-Y 18-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Senate: Read third time and agreed to by Senate (21-Y 18-N), 2023-02-07: yea (tally 21–18); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SJR-255-2023/VA-SJR-255-2023.prefiled.txt",
+          "sha256": "8eb627400a4b96e199a2e3f28c2bf8afe86faec25851654467653a0dabcc942d"
+        }
+      }
+    },
+    {
+      "id": "35b5672e0ce6d48c2ea753c7c4aa3850b40a910e7841cfc805abdb647893a18a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+SJ255",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "VA-SJR-255-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of VA-SJR-255-2023 (LegiScan sponsor list): Constitutional amendment; fundamental right to reproductive freedom (first reference)..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SJR-255-2023/VA-SJR-255-2023.prefiled.txt",
+          "sha256": "8eb627400a4b96e199a2e3f28c2bf8afe86faec25851654467653a0dabcc942d"
+        }
+      }
+    },
+    {
+      "id": "1706b44925997d6e00720b2d3e1e4cdce9ba720cc4a4316ddc0d3011c591e1aa",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2334",
+      "date": "2023-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2334-2023",
+      "act": "nay",
+      "motion": "Senate: Passed Senate (28-Y 12-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA Senate, Senate: Passed Senate (28-Y 12-N), 2023-02-13: nay (tally 28–12); census gate: none.",
+      "subjects": [
+        "Extends the sales tax exemption for oil and gas drilling equipment and supplies to 2024"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-22T22:14:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-2334-2023.introduced.txt",
+          "sha256": "da244fc9205b042744c371dfabc0dc7e563c23d17d6898f545ede97bf5c56ec8"
+        }
+      }
     }
   ],
   "searches": [
@@ -951,6 +1085,20 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.055Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ghazala Hashmi\" Virginia Lieutenant Governor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "23950def-95e8-4282-b3b5-5d0a86e29b36",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fe6b42c47ab9a41a540e626c6d4d67b6e1a8292c4c374a71e8f47c46fb7090ea",
+      "kind": "own-words",
+      "url": "https://wilson.house.gov/media/in-the-news/us-must-prepare-for-migrant-surge-when-covid-restrictions-end-miami-congresswoman-says",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "It is our belief these Haitians who have been deported without due process, were not apprised of their rights in their native language",
+      "note": "As head of a community group, on Haitians sent back under Title 42.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -18,6 +39,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Marleine Bastien\" Miami-Dade County Florida asylum seekers border immigration: finished; 5 pages listed, 3 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Marleine Bastien\" Miami-Dade County Florida guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

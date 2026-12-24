@@ -30,6 +30,106 @@
           "sha256": "541d477ef09b83d6555700233abc760ce80a58d9602aff90b0ac2befb0f6afdd"
         }
       }
+    },
+    {
+      "id": "eea82e84fbf4c32c8fd36aba6dfd44af8448b3b9522e9b33887cea90d78fe5a3",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB944&year=2021&code=R",
+      "date": "2021-04-19",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-944-2021",
+      "act": "yea",
+      "motion": "floor vote, MO House",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Missouri House: yea on MO-HB-944-2021, 2021-04-19. HB944 (2021 Regular Session): Changes the law regarding firearms. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d1d7301e5da3111f2e78b32243428d615af93730fd0a561edcaf5c61ee188c85",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB52&year=2021&code=R",
+      "date": "2021-03-08",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-52-2021",
+      "act": "yea",
+      "motion": "floor vote, MO House",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Missouri House: yea on MO-HB-52-2021, 2021-03-08. HB52 (2021 Regular Session): Allows concealed carrying of firearms on public transportation systems and transporting nonfunctional or unloaded firearms on public buses Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9fa986f667bbf8bc62d57bcb82ea728f68bdffaf8d2f9dc6918298f4fa485031",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1468&year=2016&code=R",
+      "date": "2016-04-26",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1468-2016",
+      "act": "yea",
+      "motion": "floor vote, MO House",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Missouri House: yea on MO-HB-1468-2016, 2016-04-26. HB1468 (2016 Regular Session): Allows any person to carry a concealed firearm anywhere that isn't expressly prohibited by law Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "41ea54be979d371a5358d214a8182e0d15bdb30ec19a1ef93a08f385459fc295",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2057&year=2016&code=R",
+      "date": "2016-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2057-2016",
+      "act": "yea",
+      "motion": "floor vote, MO House",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Missouri House: yea on MO-HB-2057-2016, 2016-04-25. HB2057 (2016 Regular Session): Specifies that except for credit card fees incurred no additional fee beyond $100 may be charged to process concealed carry permits and allows military members extra tim Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -48,6 +148,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Justin Hill\" Greene County Missouri asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Justin Hill\" Greene County Missouri guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

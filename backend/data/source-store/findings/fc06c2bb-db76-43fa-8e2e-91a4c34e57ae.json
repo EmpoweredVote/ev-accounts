@@ -3142,7 +3142,155 @@
         "fetched_at": "2026-12-23T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f094ad34084149e8a9d024f2a009980c1c0bb8d73ade93a4d78934273119926c",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0930?ys=2025RS&search=True",
+      "date": "2025-03-15",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-930-2025",
+      "act": "nay",
+      "motion": "Bill is on Third Reading for Final Passage.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, Bill is on Third Reading for Final Passage., 2025-03-15: nay (tally 31–15); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f5d7bf3df470e28eff13fa30aa4afcd4f0345b284bc2f64f563ba5fe9808f4b3",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0169?ys=2026RS",
+      "date": "2026-02-09",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-169-2026",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, On Third Reading, 2026-02-09: yea (tally 32–11); census gate: none.",
+      "subjects": [
+        "emergency abortion care duty for hospitals"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11acdd602714384504e5ec12d455aece2647c76bcf3e6a43719fe08f227a9dd9",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0848?ys=2025RS&search=True",
+      "date": "2025-02-28",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-848-2025",
+      "act": "nay",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, On Third Reading, 2025-02-28: nay (tally 29–15); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "89d3da2c76cd0c6a455ed32e169d3401085d60ff3c33f0c60f3e33dc0219b7d6",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0975?ys=2024RS&search=True",
+      "date": "2024-03-27",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-975-2024",
+      "act": "yea",
+      "motion": "Bill is on Third Reading for Final Passage.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, Bill is on Third Reading for Final Passage., 2024-03-27: yea (tally 33–12); census gate: none.",
+      "subjects": [
+        "security grants for abortion-providing clinics"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "69b00b648309aedf8af88ce4a86ced49b6ed936968d439517a91431bebf75f30",
+      "kind": "own-words",
+      "url": "https://marylandreporter.com/2023/07/08/long-time-republican-legislator-shares-his-views-on-donald-trump-and-recent-indictments/",
+      "date": "2023-07-08",
+      "date_precision": "day",
+      "passage": "Shortly after the election, I spoke out publicly and stated that Mr. Trump had the right to pursue legal remedies in connection with an election that he alleged had been stolen through massive fraud. I urged people to accord to Mr. Trump the opportunity to pursue his claims in the courts. After his team had filed about 50 lawsuits and had lost every single one of them, however, I spoke out publicly a second time and stated that it was now time for Mr. Trump to concede defeat and congratulate Mr. Biden as the winner. Mr. Trump failed to do this and instead urged his followers to descend on Washington to fight on his behalf. On January 6, 2021, Mr. Trump sat silently, closeted in the White House for hours, while his supporters mounted a violent attack on the U. S. Capitol, breached the perimeter of the building and sought to prevent the Congress from certifying Mr. Biden as the winner of the election. The following day, I sent out a third message condemning Mr. Trump’s conduct as totally unacceptable and warranting censure at the very least.",
+      "note": "Own commentary, sent as an email to constituents and republished by a news site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T09:20:05.338Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Chris West\" Maryland state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://marylandreporter.com/2023/07/08/long-time-republican-legislator-shares-his-views-on-donald-trump-and-recent-indictments/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:20:05.338Z",
+      "by": "source-collector"
+    }
+  ]
 }

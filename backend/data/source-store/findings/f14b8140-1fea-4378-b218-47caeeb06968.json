@@ -1262,6 +1262,106 @@
           "sha256": "c12af6479f50907a044ca1ac13942ca3f5c616d708999c6b85f6b1c7641b3680"
         }
       }
+    },
+    {
+      "id": "4c2b341a219e806d83489bd7743ed2c830780f496126aa1d36f28434c9839731",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "nay",
+      "motion": "Veto override (Roll Call #380)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC House, Veto override (Roll Call #380), 2023-05-16: nay (tally 72–48); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "851506c7195ecde014d2094e1d7942d265e745b0176eac4d5de66c10ea60a5c3",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=H297&votesToView=all",
+      "date": "2015-09-28",
+      "date_precision": "day",
+      "instrument_id": "NC-H-297-2016",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, M11 Concur, 2015-09-28: yea (tally 79–29); census gate: none.",
+      "subjects": [
+        "fetal remains sale ban and provider contract exclusion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c35d9be4620c4425898cd1639ecf4202144131842e12298cbb80da3b89022668",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H716&votesToView=all",
+      "date": "2013-05-07",
+      "date_precision": "day",
+      "instrument_id": "NC-H-716-2014",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Second Reading, 2013-05-07: nay (tally 79–40); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex selection)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4afd6c172b926d10f1dd324526f4561367476266af51065e56cb2e6ad02f4a2a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "NC-S-359-2019",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Veto Override, 2019-06-05: yea (tally 67–53); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1417,6 +1517,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Garland Pierce\" North Carolina state representative asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

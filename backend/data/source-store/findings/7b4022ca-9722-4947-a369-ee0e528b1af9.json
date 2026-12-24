@@ -416,6 +416,53 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f91d95fdbaf7d9f198be89f5cf79064382ba069e67ccb32cdf9e595f5094ada5",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023-04-17",
+      "date_precision": "day",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "yea",
+      "motion": "Roll call on SJR 7 (passed, as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NV Senate, Roll call on SJR 7 (passed, as amended), 2023-04-17: yea (tally 13–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8668512f533aa440ff6a24d0ce36ed2e66dc5c11b82a6241ad791778bd2354e2",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of NV-SJR-7-2023 (Open States sponsor list): SJR 7 (Senate Joint Resolution 7) (2023 (82nd); first legislative passage of a constitutional amendment) — Proposes new Nevada Constitution Art. 1 Sec. 25: fundamental right to reproductive freedom, viability line with life/health exception.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -491,6 +538,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Fabian Doñate\" Nevada state senator asylum seekers border immigration: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

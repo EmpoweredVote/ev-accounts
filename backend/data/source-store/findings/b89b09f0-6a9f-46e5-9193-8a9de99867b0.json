@@ -1,6 +1,197 @@
 {
   "politician_id": "b89b09f0-6a9f-46e5-9193-8a9de99867b0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "adf9b8ff206721a977bc5f908299df6ca63680ef892983c0bec357466687a577",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AJR22",
+      "date": "2022-01-05",
+      "date_precision": "day",
+      "passage": "the Legislature condemns the insurrection and assault on our democracy on January 6, 2021",
+      "act": "sponsor",
+      "motion": "CA AJR 22 (2022): urges the January 6 committee to uncover the facts",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.625Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "620d3a9834c3499e84a4c3e3304c18b9ce03f27704f67e145b9c5c29aea0ede0",
+      "kind": "record",
+      "url": "https://californiaglobe.com/fr/nine-state-lawmakers-send-letter-to-ag-bonta-urging-him-to-seek-court-removal-of-trump-from-2024-primary-ballot/",
+      "date": "2023-09",
+      "date_precision": "month",
+      "passage": "interrupt the certification of the 2020 Presidential election that Mr. Trump lost,",
+      "act": "signed",
+      "motion": "Signed: letter of California legislators to the state Attorney General, September 2023",
+      "note": "Letter of nine California legislators to the state Attorney General on the 2024 ballot, quoted in this news report, which names every signer. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.625Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7e1fcbccf7380e73e490c5ec829b8bc0e21c3a0b454b47118e7e6f7f78a99f9d",
+      "kind": "own-words",
+      "url": "https://www.everytown.org/press/sacramento-mayor-kevin-mccarthy-assemblymembers-jesse-gabriel-and-catherine-stefani-join-gun-violence-survivors-to-urge-action-on-diy-machine-guns/",
+      "date": "2025-08-26",
+      "date_precision": "day",
+      "passage": "“115 bullets in 50 seconds. That’s what happened three years ago when a Glock pistol converted into a DIY machine gun was involved in a gun battle right here in Sacramento, resulting in six deaths and twelve injuries. We must hold gun manufacturers accountable for preventing their guns from being easily converted into lethal weapons. Let’s take this next step toward a safer California,” said Sacramento Mayor Kevin McCarty.",
+      "note": "Press conference at the State Capitol supporting AB 1127 on pistols easily converted to automatic fire",
+      "subjects": [
+        "gun type ban",
+        "machine gun conversion"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "23fa2703b6dc983750e91bdc42b0b55c13030eb100ebb809006f9f9cedf859d7",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_880&sess=1516&house=S",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-880-2016",
+      "act": "yea",
+      "motion": "floor vote, CA Assembly",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 880 Hall Senate Third Reading By JONES-SAWYER, 2016-06-30: yea (tally 44–30). As a member of the California Assembly: yea on CA-SB-880-2016, 2016-06-30. SB880 (2015-2016): Firearms: assault weapons. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0c1b8ec1a7172a8825f258b228935700f4bd3403980a7b9c3cf8726ab79567d0",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1446&sess=1516&house=S",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1446-2016",
+      "act": "yea",
+      "motion": "floor vote, CA Assembly",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 1446 Hancock Senate Third Reading By LOW, 2016-06-30: yea (tally 44–31). As a member of the California Assembly: yea on CA-SB-1446-2016, 2016-06-30. SB1446 (2015-2016): Firearms: magazine capacity. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fb8431a06e7243bee59c5a1d25981d25853a8b2357f6c2ca05f410975dc9f5be",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1135-2016",
+      "act": "yea",
+      "motion": "floor vote, CA Assembly",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the California Assembly: yea on CA-AB-1135-2016, 2016-06-30. AB 1135 (Levine) (2015-16) — Bullet-button / easily changeable magazine rule for military-style assault weapons (class ban expansion) Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "95e4baa73d66dcaa1fef115c8c2764625af021b54c0a20340e5d5d470b46b4b5",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2907",
+      "date": "2024-08-28",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2907-2024",
+      "act": "yea",
+      "motion": "floor vote, CA Assembly",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the California Assembly: yea on CA-AB-2907-2024, 2024-08-28. AB2907 (2023-2024): Firearms: restrained persons. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5c7ac8d29d76768736763d29a8b0c6b4e8e41842f7f1bb456235ed12beb62a2d",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2518",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2518-2024",
+      "act": "yea",
+      "motion": "floor vote, CA Assembly",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the California Assembly: yea on CA-AB-2518-2024, 2024-05-22. AB2518 (2023-2024): Firearms: prohibited persons. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +207,49 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kevin McCarty\" Sacramento California asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AJR22",
+        "opened by script: https://californiaglobe.com/fr/nine-state-lawmakers-send-letter-to-ag-bonta-urging-him-to-seek-court-removal-of-trump-from-2024-primary-ballot/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:37:09.625Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kevin McCarty\" Sacramento California guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 1 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

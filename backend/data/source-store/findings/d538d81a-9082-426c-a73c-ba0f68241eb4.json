@@ -1,6 +1,73 @@
 {
   "politician_id": "d538d81a-9082-426c-a73c-ba0f68241eb4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fda72aaef6acf5e95b519b0bd1fd363b59b5d9e74cb223f5ee6bd9e331fb2bb1",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/votes/board-bill.cfm?bbid=14249",
+      "date": "2023-07-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted for St. Louis Board Bill 29, which bans openly carrying a gun in the city without a concealed carry permit (as an alderwoman, before becoming mayor) (final passage, 14-0)",
+      "local_record": true,
+      "note": "voted for St. Louis Board Bill 29, which bans openly carrying a gun in the city without a concealed carry permit (as an alderwoman, before becoming mayor) (final passage, 14-0) The page says: Cara Spencer Aye",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "577d8ebcfdd3ed1b43b78c95785402b847c69cf5287b3c321ac4250a62622485",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/votes/board-bill.cfm?bbid=16317",
+      "date": "2023-11-17",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted for St. Louis Board Bill 107, which bans open carry of guns in public in the city and takes effect only if the state gives the city back its power to regulate guns (as an alderwoman, before becoming mayor) (final p",
+      "local_record": true,
+      "note": "voted for St. Louis Board Bill 107, which bans open carry of guns in public in the city and takes effect only if the state gives the city back its power to regulate guns (as an alderwoman, before becoming mayor) (final passage, 12-0) The page says: Cara Spencer Aye",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "46f696e820eb3bfe6611ea3100aae4d69cde3c3fba7937596e76c46f269a1156",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/boardbill.cfm?BBId=14249",
+      "date": "2023-05-19",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "main sponsor of St. Louis Board Bill 29, which bans openly carrying a gun in the city without a concealed carry permit (as an alderwoman, before becoming mayor)",
+      "local_record": true,
+      "note": "main sponsor of St. Louis Board Bill 29, which bans openly carrying a gun in the city without a concealed carry permit (as an alderwoman, before becoming mayor) The page says: Primary Sponsors: Cara Spencer",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +83,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Cara Spencer\" St. Louis Missouri asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Cara Spencer\" St. Louis Missouri guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 1 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

@@ -1017,6 +1017,116 @@
           "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
         }
       }
+    },
+    {
+      "id": "7d5a788e09830970e770f0aa4d2591e3b74c09575a1d4457e7d6f2d7d68a8d08",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "nay",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final), 2024-05-01: nay (tally 16–14); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "909b108b3c8e6981c74c93b86e58f07e9943c2fad239710e4f6a88d121cbdea6",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79014",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1366-2023",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2023-02-22: yea (tally 16–13); census gate: none.",
+      "subjects": [
+        "required alternatives-to-abortion information for pregnant patients"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f8bdd629d00d2cd02ac5a8b829509e684e627c9e18019c201efbfc603aad4516",
+      "kind": "own-words",
+      "url": "https://www.azsenaterepublicans.gov/press-releases/republican-led-legislature-bypasses-katie-hobbs-approves-secure-the-border-act-to-empower-arizonans-to-take-action",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "With every veto, and with every 'no' vote against our border security bills, the Governor and Arizona Democrat Legislators have neglected the safety of our citizens. With every terrorist allowed to cross our wide-open border, the federal government has neglected the safety of our citizens,",
+      "note": "Release on a state ballot measure that lets police arrest people who cross the border illegally.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9907b61a51788417b1b1a392136aa0d614bd0e62f3bf05f96c4c663d6a6d53e5",
+      "kind": "own-words",
+      "url": "https://www.azsenaterepublicans.gov/press-releases/republican-led-legislature-bypasses-katie-hobbs-approves-secure-the-border-act-to-empower-arizonans-to-take-action",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "The time has come to empower Arizonans to fight back against the tyranny. I wholeheartedly believe the Secure the Border Act will save countless lives, save billions in taxpayer dollars, and strengthen our national security. We must stop the invasion now, otherwise, our beloved Arizona as we know it will be no more.",
+      "note": "Same release.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3eadfd24fa9ce3a4dcda864345696c815a606fa334128d8b66211d21a3463644",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/stories/effort-to-put-border-enforcement-on-ballot-splits-legislature,509835",
+      "date": "2024-05",
+      "date_precision": "month",
+      "passage": "This is illegally entering our state through a foreign nation from anywhere else besides a lawful port of entry, meaning putting a ladder up on the fence and coming over, meaning cutting the fence and moving it aside.",
+      "note": "In the legislature, on the same ballot measure.",
+      "subjects": [
+        "state arrest of border crossers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1193,6 +1303,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Janae Shamp\" Arizona state senator asylum seekers border immigration: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

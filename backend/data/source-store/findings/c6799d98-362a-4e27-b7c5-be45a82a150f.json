@@ -1,6 +1,30 @@
 {
   "politician_id": "c6799d98-362a-4e27-b7c5-be45a82a150f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4f2bb9315d5dfd42da6273622b5df5f08decdeac124cfd88b97b2ac7e69d4721",
+      "kind": "record",
+      "url": "https://www.portland.gov/council/districts/1/jamie-dunphy/news/2026/10/29/portland-unanimously-votes-ban-concealed-handguns",
+      "date": "2026-10-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted yes as a Portland city councilor (12-0, all 12 members) on the ordinance that bars licensed concealed handguns in city buildings used for public meetings",
+      "local_record": true,
+      "note": "voted yes as a Portland city councilor (12-0, all 12 members) on the ordinance that bars licensed concealed handguns in city buildings used for public meetings The page says: On Wednesday, October 28 2026, Portland City Council voted 12-0 to pass Council President Jamie Dunphy's ordinance to end an exception that allowed Concealed Handgun License (CHL) holders to carry firearms into buildings the City uses for official meetings.",
+      "subjects": [
+        "guns in public buildings",
+        "concealed carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +40,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Angelita Morillo\" Portland Oregon asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Angelita Morillo\" Portland Oregon guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

@@ -389,6 +389,115 @@
           "sha256": "83bdd5e2d59647a35fb5fbc8cd91a45c72b290337d4b89c7e714db3ede02ff26"
         }
       }
+    },
+    {
+      "id": "20f4264ccea5525a59a01143b9ea3a81464c466959bfe7c09be8ce96db635bfd",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HR3737&year=2022&code=R",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "MO-HR-3737-2022",
+      "act": "yea",
+      "motion": "House: HR 3737 HOUSE RESOLUTIONS",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "MO House, House: HR 3737 HOUSE RESOLUTIONS, 2022-03-30: yea (tally 93–42); census gate: multi-subject.",
+      "subjects": [
+        "Urges the president to rescind all drilling bans, which the recitals say include the Arctic National Wildlife Refuge ban",
+        "Urges an end to the cancellation of oil lease sales, including the Gulf of Mexico sale in the recitals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HR-3737-2022.introduced.txt",
+          "sha256": "fd47a06014079e741334dba6c8a50f2ba8e98a15d07a3af95bad2821a8112322"
+        }
+      }
+    },
+    {
+      "id": "ef76710a923399f27e2cfde3c8145f5f884070643c4f9529fc693fd8e47a14f5",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-73-2025",
+      "act": "yea",
+      "motion": "House: HJRs FOR THIRD READING HCS HJR 73",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "MO House, House: HJRs FOR THIRD READING HCS HJR 73, 2025-04-17: yea (tally 103–51); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-73-2025/MO-HJR-73-2025.comm-sub.txt",
+          "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
+        }
+      }
+    },
+    {
+      "id": "682ab318d84df6321a27bd702ee0ffde6d23af7ecef0881ba1c0650f1786ebde",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1667&year=2026&code=R",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1667-2026",
+      "act": "yea",
+      "motion": "House: HBs FOR THIRD READING HCS HBs 1667 & 2294",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HBs FOR THIRD READING HCS HBs 1667 & 2294, 2026-02-05: yea (tally 103–40); census gate: none.",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bd363778a4a71935e69ff7706cd3ee2e63b18ef31aec8e03b85cc10eeb2c542",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB195&year=2025&code=R",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-195-2025",
+      "act": "yea",
+      "motion": "House: HBs FOR THIRD READING HCS HBs 195 & 1119",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HBs FOR THIRD READING HCS HBs 195 & 1119, 2025-03-27: yea (tally 109–32); census gate: none.",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -445,6 +554,20 @@
       "found": 3,
       "at": "2026-11-04T14:14:55.224Z",
       "by": "identity-mo-2026-11-04b"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jim Kalberloh\" Missouri state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

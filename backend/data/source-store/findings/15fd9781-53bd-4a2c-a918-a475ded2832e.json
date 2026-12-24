@@ -1,0 +1,44 @@
+{
+  "politician_id": "15fd9781-53bd-4a2c-a918-a475ded2832e",
+  "findings": [
+    {
+      "id": "e5de05b9c543b57708b1583771d96c3b90b17078d12df9cc4a803994442de35d",
+      "kind": "own-words",
+      "url": "https://wisconsinindependent.com/politics/wisconsins-3rd-district-candidates-differ-sharply-on-gun-safety-and-abortion-rights/",
+      "date": "2023-10-11",
+      "date_precision": "day",
+      "passage": "Our state has a rich heritage of hunting and gamesmanship, and I’ve hung out [at] a deer camp or two. That said, I think we need to require universal background checks, close the Charleston loophole, and enforce red flag laws. When asked recently if my aim was to take away people’s guns, my response was no. I want people to be responsible gun owners, to lawfully obtain and securely store firearms so they don’t fall into the hands of folks who are criminals or mentally ill. It’s called gun discipline.",
+      "note": "answer to a news outlet asking her position on gun safety",
+      "subjects": [
+        "background checks",
+        "red-flag orders",
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rebecca Cooke\" Wisconsin Congress guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    }
+  ]
+}

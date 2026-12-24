@@ -266,6 +266,53 @@
           "sha256": "9d6821d77c49f72a81508c6a4e885b6e6e23d0390734c9c4c532957613108d63"
         }
       }
+    },
+    {
+      "id": "28c40ded48556cd98b5a4ebcfa18143d86777deb9a8bfee6e644e5f9f90f787f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb347",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-347-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Passed, 2026-03-26: nay (tally 64–32); census gate: none.",
+      "subjects": [
+        "waiting period and counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d24a4168928b408ba0baf3dabe13e1478d5a7118b5678c5fd8bd52e81729f004",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr4/00_IN/pdf/",
+      "date": "2025-02-12",
+      "date_precision": "day",
+      "passage": "fully disapprove of President Trump's actions and stand against his decision to pardon the criminals who stormed the United States Capitol and assaulted law enforcement officers",
+      "act": "sponsor",
+      "motion": "OH HCR 4 (2025): condemns the pardons of people convicted over January 6",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.623Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -388,6 +435,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Christine Cockley\" Ohio state representative asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr4/00_IN/pdf/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.623Z",
+      "by": "source-collector"
     }
   ]
 }

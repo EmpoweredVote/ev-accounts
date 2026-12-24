@@ -3,6 +3,25 @@
 
 Generated from `rulings/`. A ruling here is applied, not re-argued.
 
+### Whole life, newest first (coding.whole-career)
+- **Ruling:** evidence comes from a person's whole life: every office at any level of government, every campaign, every
+  job. Read the newest first. When two acts or statements conflict (the newer acts on the same thing in the other
+  direction, takes the older back, or the person says their view changed), the newer one governs. Newer evidence that
+  names no rung does not erase older evidence that does. A newer, milder act does not cancel a stronger one, also when
+  it sits on the middle rung: the furthest-act rule decides (a rung 5 act and a newer rung 3 act give rung 5). Acts on
+  both sides of the middle, with no conflict, stay BLANK `adjacent-chairs`. A topic ruling that names a pair of acts
+  still applies. Never leave a person
+  blank, and never drop an act, because it comes from another office or level. All other tests still apply. The
+  reasoning gives the year, and the office held then when it is not the current one. A judge's lower-court record keeps
+  its own rule (codebook V5, 2026-10-01).
+- **Date and source:** 2026-12-24, Chris Andrews, abortion check-in: "our searches should include evidence from their
+  entire career/life not just their current elected position", and "earlier positions is fine but we prioritize their
+  most recent actions/words. the point of this research is to find evidence of their actions/opinions on these topics
+  across their life, but prioritize the most recent that likely show how they currently are on that topic." (typing
+  slips corrected). Same day, on which act wins: "sometimes strictest makes more sense. for example, gun policy a
+  representative might have voted on a bill we consider rung 3 most recently but also have voted on a bill that was
+  rung 5. i would take the rung 5 as their position."
+- **Scope:** every topic, except a judge's record on a lower court.
 ### Stage 5 runs only as slim sessions (process.stage5-slim-sessions)
 - **Ruling:** every Stage 5 run (Sessions A and B, federal, re-code rounds, finishes) runs as `leg.py` slim sessions;
   a desktop-app session never runs `run_setup.py`, `run_state.py` or `run_recipe.py`. The desk runs in a terminal,
@@ -302,3 +321,13 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
   does not move. Before this a person had one rewrite.
 - **Date and source:** 2026-12-22, Chris Andrews, in conversation, after ranked-choice batch `rcv-bills-01`, where a
   script read the "V" in "Sam C. Mims, V" as the surname and a near-unanimous reason was given to the one No voter.
+- **Ruling 11, a placed person's summary names the evidence for another rung:** 2026-12-23, Chris Andrews, approving
+  three governors on the asylum topic: "make sure we indicate the evidence that might push them to another rung (like
+  DeSantis) as part of the summary." So a seated person's summary names the act or statement that could point to
+  another position, on either side, with its citation, and says in the same sentence why it weighed less. No rung is
+  named. It replaces "nothing may point to the other side" (rule 3 of the writer and checker templates). A mention
+  with no reason, or with a reason the findings do not show, still fails; the opening line stays true of the whole
+  record; a seated record is not called mixed. Tested 2026-12-23 on 14 summaries, two checks each: the one good
+  summary passed, and all five bad ones about direction failed (no reason, a false reason, a one-sided opening line,
+  a seated record called mixed, a flipped side). A later opposite vote named in the same sentence was accepted as the
+  reason, which is right.

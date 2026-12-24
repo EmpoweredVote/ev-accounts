@@ -1192,6 +1192,232 @@
           "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
         }
       }
+    },
+    {
+      "id": "816c1844b10574cbd79fe1ce1970a0a6efc2bd07ab513c9fad360fecf8f564e5",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/1500-1599/HB1510SG.pdf",
+      "date": "2018-03-08",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1510-2018",
+      "act": "yea",
+      "motion": "Concurred in the Senate amendment (final vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Concurred in the Senate amendment (final vote), 2018-03-08: yea (tally 76–34); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "65c8904962be830f1d638658db51f81088d0e97c52eacbbecbcc52cc563d72a2",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2019/pdf/HB/0700-0799/HB0732PS.pdf",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-732-2019",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Passage as Amended, 2019-02-13: yea (tally 81–36); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MS-HB-732-2019/MS-HB-732-2019.amended.txt",
+          "sha256": "45aa424957d0eaceba8eebc2f2d215675f5d17004455aee9e8aea46a9a40ab94"
+        }
+      }
+    },
+    {
+      "id": "738379b5d9eed25a553eaed22790f0342391a41bcf2312f5dee9899ff51c9ad0",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2019/pdf/SB/2100-2199/SB2116SG.pdf",
+      "date": "2019-03-11",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2116-2019",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Passage as Amended, 2019-03-11: yea (tally 78–37); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MS-SB-2116-2019/MS-SB-2116-2019.amended.txt",
+          "sha256": "8d5abd46a2931f2fe9223ad0e8cfdfbe4664a2e55feee3e1fb8a3f269c917206"
+        }
+      }
+    },
+    {
+      "id": "c197cab2b5eedabcf8eb637a66a4075f227863e80b63548f6287c164321eb7ac",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2020/pdf/HB/1200-1299/HB1295SG.pdf",
+      "date": "2020-03-12",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1295-2020",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Passage as Amended, 2020-03-12: yea (tally 79–33); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2bed76e21dac3e1f6a1a30f0096ce0660a96456ced0d4173183a0715f1724633",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/1500-1599/HB1510SG.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-1510-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MS-HB-1510-2018 (Open States sponsor list): HB 1510 (2018), Gestational Age Act, Chapter 393 (2018 Regular) — Ban on abortion after 15 weeks LMP except medical emergency or severe fetal abnormality; reporting; professional sanctions.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e09c30692535496b45821cffeee787c53d4a766ec7489b9574fa4303af95b9c",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2019/pdf/HB/0500-0599/HB0529IN.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-529-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MS-HB-529-2019 (Open States sponsor list): Abortion; prohibit after fetal heartbeat is detectable..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MS-HB-529-2019/MS-HB-529-2019.introduced.txt",
+          "sha256": "5921c91e5af9fdbccfa02fb18a934df34cf9c55a5d8bfc8995be7b340f100aae"
+        }
+      }
+    },
+    {
+      "id": "1deae6fda2f3ba91707d1d28d09f748b058dd561b5cff0950590099c756709df",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2019/pdf/HB/0700-0799/HB0732PS.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-732-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MS-HB-732-2019 (Open States sponsor list): Abortion; prohibit when heartbeat is detected..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MS-HB-732-2019/MS-HB-732-2019.amended.txt",
+          "sha256": "45aa424957d0eaceba8eebc2f2d215675f5d17004455aee9e8aea46a9a40ab94"
+        }
+      }
+    },
+    {
+      "id": "75e29c71bf5f6dacf0fd5878058d179063b4503cea14c8bc484ec8c4ca04ac32",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2020/pdf/HB/1200-1299/HB1295SG.pdf",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-1295-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MS-HB-1295-2020 (Open States sponsor list): The \"Life Equality Act\"; create to prohibit abortion based on certain factors..",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "66ef82d1fcc33718690c8b52c41e19e2991a6d2fdffd547e3931226dcb50e845",
+      "kind": "record",
+      "url": "https://magnoliatribune.com/2020/12/19/thirty-ms-house-republicans-call-for-investigation-into-election-fraud/",
+      "date": "2020-12-18",
+      "date_precision": "day",
+      "passage": "The alleged Biden victory margin in Nevada is 33,596 votes yet the number of ballots in question is more than three times that.",
+      "act": "signed",
+      "motion": "Signed: letter of Mississippi House members to their members of Congress, December 18, 2020",
+      "note": "Letter of members of the Mississippi House to their members of Congress. This page lists every signer in text and shows the letter itself as pictures; the passage was read from the pictures. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.002Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1302,6 +1528,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://magnoliatribune.com/2020/12/19/thirty-ms-house-republicans-call-for-investigation-into-election-fraud/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.002Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dan Eubanks\" Mississippi state representative asylum seekers border immigration: finished; 3 pages listed, 1 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

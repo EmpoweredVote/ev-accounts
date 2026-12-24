@@ -1,6 +1,69 @@
 {
   "politician_id": "f5fb37c7-da84-4970-854b-3c3535d22c41",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d4e26acfcd9b61373ecd4706f9d1fafe4267fa6427fe748789c5ec2cb596eb2b",
+      "kind": "own-words",
+      "url": "https://wibc.com/152259/mayor-hogsetts-proposal-ban-ar-15s-raise-gun-buying-age-limit-end-permitless-carry",
+      "date": "2023-05-25",
+      "date_precision": "day",
+      "passage": "A complete ban on the sale of military style guns, such as the AR-15, used in the most recent attack on IMPD officers",
+      "note": "Hogsett at a May 25, 2023 press conference, listing what the package of city gun rules Hogsett proposed would do",
+      "subjects": [
+        "assault weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e202b0c15761a04f46709c321be4c0b1b86ee36baa5150738b031194bd514f67",
+      "kind": "own-words",
+      "url": "https://www.ibj.com/articles/hogsett-administration-announces-plan-targeting-gun-violence",
+      "date": "2023-05-25",
+      "date_precision": "day",
+      "passage": "This preemption policy was pushed by the gun lobby and became a litmus test for those seeking elected office",
+      "note": "Hogsett on the state law that stops cities from making their own gun rules",
+      "subjects": [
+        "state preemption of local gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7d589be7d6399c865e1ff921513c582e8637ff512402a2711393df753b759fc1",
+      "kind": "own-words",
+      "url": "https://www.ibj.com/articles/after-emotional-discussion-indy-council-approves-proposals-targeting-gun-violence",
+      "date": "2023-07-10",
+      "date_precision": "day",
+      "passage": "Tonight we are sending a clear message of where we stand about the causes of gun violence and the proliferation of illegal weapons on our streets",
+      "note": "Hogsett, statement after the council passed the city gun ordinance Hogsett proposed",
+      "subjects": [
+        "assault weapons",
+        "minimum age",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +80,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Joe Hogsett\" Marion County Indiana asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Joe Hogsett\" Marion County Indiana guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

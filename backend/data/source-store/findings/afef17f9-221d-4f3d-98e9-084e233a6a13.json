@@ -20,6 +20,26 @@
         "fetched_at": "2026-11-13T01:27:26.542Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "17991ad2bc9b29c566255e486f157a8a00858a6258265b0f67f76c5e35ec7572",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2022/10/oc-voters-are-picking-new-state-representatives-what-do-the-candidates-say/",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "No. MAGA extremists and election deniers who advance the Big Lie and worked to subvert our democracy need to be held accountable. My opponent rallied in San Clemente with now criminally indicted January 6th insurrectionists associated with the Three Percenters militia group who sought to overturn the election. In contrast, I condemn these groups.",
+      "note": "The question was: \"Do you believe the last presidential election was stolen?\" Written answer to a Voice of OC candidate questionnaire of 2022, so the last presidential election is that of 2020. Candidate for the State Assembly then.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T12:54:47.809Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -118,6 +138,33 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Chris Duncan\" California state senator asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and from a candidate questionnaire"
+      ],
+      "places": [
+        "opened by script: https://voiceofoc.org/2022/10/oc-voters-are-picking-new-state-representatives-what-do-the-candidates-say/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:54:47.809Z",
+      "by": "source-collector"
     }
   ]
 }

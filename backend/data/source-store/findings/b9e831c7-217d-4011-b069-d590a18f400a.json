@@ -333,6 +333,78 @@
           "sha256": "77623d7f71123082e967ddf4d0858c8a3089dc13e9c8d752abb84e152ffcb953"
         }
       }
+    },
+    {
+      "id": "4fbe4f5a41603a2a13ececa8f29a01da970d4730ab9875f4322d427a54aa378d",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-SB-0564",
+      "date": "2016-12-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-564-2016",
+      "act": "yea",
+      "motion": "House Third Reading: Passed Roll Call # 688",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Passed Roll Call # 688, 2016-12-14: yea (tally 69–37); census gate: none.",
+      "subjects": [
+        "ban on sale of fetal tissue from abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bd4410579703fb84598bc0ab1d7dbfe15eaa64b663734eaedd48bea312ea78cb",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-SB-0565",
+      "date": "2016-12-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-565-2016",
+      "act": "yea",
+      "motion": "House Third Reading: Passed Roll Call # 689",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Passed Roll Call # 689, 2016-12-14: yea (tally 68–39); census gate: none.",
+      "subjects": [
+        "sentencing guidelines for fetal tissue sale crime"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0c70b2f555e162d2c46dc2f507fe2fb134757d3d7a9cc5fd2a61bb9a21909ff1",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-HB-4834",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4834-2016",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-HB-4834-2016 (LegiScan sponsor list): Criminal procedure; sentencing guidelines; sentencing guidelines for crime of performing dismemberment abortion; enact. Amends sec. 16d, ch. XVII of 1927 PA 175 (MCL 777.16d). TIE BAR WITH: HB 4833'15.",
+      "subjects": [
+        "method ban: dismemberment abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -400,6 +472,20 @@
       "found": 0,
       "at": "2026-11-05T22:10:10.105Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Nancy Jenkins-Arno\" Michigan state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

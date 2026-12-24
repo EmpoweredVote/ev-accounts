@@ -1,6 +1,116 @@
 {
   "politician_id": "9542ff9f-4b53-4b27-b750-4d245c270c8a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "09307bd412ddfc5f744255d8567c8274d511b6cc98c48478a92fedf50b0ee3e9",
+      "kind": "own-words",
+      "url": "https://dekalbcountyga.gov/news/metro-atlanta-elected-officials-unite-push-legislation-addressing-both-housing-crisis-and-gun",
+      "date": "2022-07-22",
+      "date_precision": "day",
+      "passage": "If we are to truly ensure our society is more just and equitable, we must make common sense reforms to protect our communities from rising gun violence and the egregious effects of poverty,",
+      "note": "Quoted as Atlanta councilman in a DeKalb County news release on housing and gun control resolutions.",
+      "subjects": [
+        "gun safety laws",
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d5922326f06587d632574f7bfb32839d2a946f5982fd5ee884be53acb2eb4822",
+      "kind": "record",
+      "url": "https://roughdraftatlanta.com/2023/01/04/atlanta-city-council-approves-legislation-calling-for-free-gun-lockbox-program/",
+      "date": "2023-01-04",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "introduced legislation, approved by the Atlanta City Council, requesting a free lock box program for gun owners.",
+      "local_record": true,
+      "note": "introduced legislation, approved by the Atlanta City Council, requesting a free lock box program for gun owners. The page says: The legislation, introduced by Councilmember Antonio Lewis, is designed to deter accidental shootings and reduce the theft of unsecured firearms and related crimes.",
+      "subjects": [
+        "safe storage",
+        "gun lock boxes"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0111f6e1e2b92c5a7e32fad1ccc75505de74493898f3c88582a1805492ae7fd9",
+      "kind": "own-words",
+      "url": "https://fox5atlanta.com/news/atlanta-youth-violence-meeting",
+      "date": "2022-12-08",
+      "date_precision": "day",
+      "passage": "Develop a program to provide firearm safety storage free of charge for qualified citizens within the City of Atlanta to deter accidental shootings and reduce the theft of unsecured firearms,",
+      "note": "Quoted by FOX 5 Atlanta as said at a City Council meeting, about the free gun lock box proposal.",
+      "subjects": [
+        "safe storage",
+        "gun lock boxes"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4df9051568a6ddc8c670b11a465863986f5d6eab9c7681735f83867171139efc",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2023/01/04/atlanta-city-council-approves-legislation-calling-for-free-gun-lockbox-program/",
+      "date": "2023-01-04",
+      "date_precision": "day",
+      "passage": "Instead of being reactionary, our office looked around the country for the best legislation so that we could be more proactive in reducing the kind of crime that’s occurring in Atlanta, including car break-ins and gun violence, without hurting folks financially or physically,",
+      "note": "Quoted by Rough Draft Atlanta from when the lock box legislation was introduced; the date is that of the article.",
+      "subjects": [
+        "safe storage",
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e24de158768533779819146c1a9638738cad963811f176d3b9ef91d5d87e2c5c",
+      "kind": "record",
+      "url": "https://dekalbcountyga.gov/news/metro-atlanta-elected-officials-unite-push-legislation-addressing-both-housing-crisis-and-gun",
+      "date": "2022-07-22",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "named as joining a call to introduce housing and gun violence legislation; the passage does not show what the gun resolution says or whether it was filed in Atlanta.",
+      "local_record": true,
+      "note": "named as joining a call to introduce housing and gun violence legislation; the passage does not show what the gun resolution says or whether it was filed in Atlanta. The page says: Several commissioners and councilmembers have answered the call: Commissioner Marvin S. Arrington Jr. (Fulton County, District 5), Commissioner DeMont Davis (Clayton County, District 4), Commissioner Natalie Hall (Fulton County, District 4 and vice chair), Councilman Antonio Lewis (Fulton County, District 12), Commissioner Khadijah Abdur-Rahman (Fulton County, District 6), and Commissioner Alana Sanders (Newton County, District 3).",
+      "subjects": [
+        "gun safety laws",
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +126,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Antonio Lewis\" Atlanta Georgia asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Antonio Lewis\" Atlanta Georgia guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

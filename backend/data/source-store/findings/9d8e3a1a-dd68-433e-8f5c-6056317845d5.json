@@ -1,6 +1,28 @@
 {
   "politician_id": "9d8e3a1a-dd68-433e-8f5c-6056317845d5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2367c62b6f34897ce48f49351ccb2b3857efbf0e434d042c8d4942ab620a14f6",
+      "kind": "own-words",
+      "url": "https://ladailypost.com/qa-with-congressional-candidate-laura-montoya/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need to work on policies that keep our communities safe. As you look at gun safety measures, it is critical to pay attention to the specifics, especially how items are defined because entities change the technology to circumvent the rules. All stakeholders need to be involved in the discussion. We need people that are gun owners and users at the table just as much as we need people who have never owned or held a gun in their lifetime. I support similar legislation at the federal level that we got passed at the state level with background checks for gun purchases whether or not they are purchased in a store, excluding “immediate family” purchases and heirlooms. I support a different level of expertise and clearance for automatic weapons.",
+      "note": "Answer in a newspaper Q&A as a congressional candidate, on firearm regulation",
+      "subjects": [
+        "background checks",
+        "automatic weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -35,6 +57,49 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Laura Montoya\" New Mexico Treasurer asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Laura Montoya\" New Mexico Treasurer oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Laura Montoya\" New Mexico Treasurer guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

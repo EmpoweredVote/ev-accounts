@@ -22,6 +22,35 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6ba9e88868807223e1c530f8082104401f6d6fee7ee0bd969b84f70cec9bb453",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2011/roll852.xml",
+      "date": "2011-11-16",
+      "date_precision": "day",
+      "instrument_id": "US-HR-822-2011",
+      "act": "yea",
+      "motion": "On Passage (Roll 852)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "US House, On Passage (Roll 852), 2011-11-16: yea (tally 272–154); census gate: none. As a member of the U.S. House.",
+      "subjects": [
+        "carry permits honored in other states"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 42",
+        "fetched_at": "2026-12-24T18:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s103/pages/roll852.xml",
+          "sha256": "fb6322e3dade3dbf6f96a1485a40dcc96d22f73745436a6c67186cb6c47ad523"
+        }
+      }
     }
   ],
   "searches": [
@@ -39,6 +68,49 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Shelley Berkley\" Las Vegas Nevada asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Shelley Berkley\" Las Vegas Nevada guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 1,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }

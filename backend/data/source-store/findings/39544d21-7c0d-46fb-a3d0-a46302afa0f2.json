@@ -1,6 +1,90 @@
 {
   "politician_id": "39544d21-7c0d-46fb-a3d0-a46302afa0f2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f3c470daa0b348a44d5d5ab0421a4186a2d60892d2784d129fc75db80f376299",
+      "kind": "own-words",
+      "url": "https://31stdistrictdemocrats.org/seeking-endorsement-king-county-prosecuting-attorney-leesa-manion/",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "passage": "Yes I have served on the C-4 Board of the Alliance for Gun Responsibility since 2013. I have personally advocated for and testified in favor of the passage of laws that regulate the purchase, ownership, and carrying of firearms. I also have personally worked to build our state’s first Extreme Risk Protection Order (ERPO) enforcement team within the King County Prosecuting Attorney’s Office. ERPOs work to save lives, but only when they are enforced.",
+      "note": "31st District (party name removed) endorsement questionnaire, as Prosecuting Attorney; answer to whether the candidate supports laws regulating the purchase, ownership and carrying of firearms",
+      "subjects": [
+        "gun safety laws",
+        "red-flag orders",
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "087e0e0778fde666e67b1e22d90cc3b3825ac800f3b03dc7c1269f4e9130e236",
+      "kind": "own-words",
+      "url": "https://37dems.org/wp-content/uploads/2026/04/Leesa-Manion-King-County-Democrats-2026-Endorsement-Questionnaire.pdf",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "Continue to reduce gun violence by increasing the solve rate for non-fatal shootings and expanding the use of civil Extreme Risk Protection Orders to safely remove firearms from juveniles.",
+      "note": "King County (party name removed) 2026 endorsement questionnaire, as Prosecuting Attorney; answer on priorities for the next four years",
+      "subjects": [
+        "red-flag orders",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "58dc34e92b377573126a973c0d93a46e57ab90a1900983aceb24dbaeaa5043ff",
+      "kind": "own-words",
+      "url": "https://31stdistrictdemocrats.org/seeking-endorsement-king-county-prosecuting-attorney-leesa-manion/",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "passage": "As part of this effort, I have implemented a Safer Schools Strategy, implemented a new juvenile Extreme Risk Protection Order (ERPO) pilot, and launched an innovative partnership with the Kent Police Department and two community-based non-profit service providers.",
+      "note": "31st District (party name removed) endorsement questionnaire, as Prosecuting Attorney; answer on safety issues, about steps taken on gun violence",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "79d8bd15eed54a6c424deaac9e5b19dfe170c778074af6ef3ad45e4b187517ea",
+      "kind": "own-words",
+      "url": "https://37dems.org/wp-content/uploads/2022/05/Manion_KC-Dems-Questionnaire_FINAL.docx.pdf",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "I am honored to serve on the Boards of the Alliance for Gun Responsibility and the Urban League of Metropolitan Seattle, and as an award-winning member of the Korean Prosecutors Association.",
+      "note": "King County (party name removed) 2022 questionnaire, as candidate for Prosecutor and Chief of Staff of the office; answer on political involvement, naming a board seat at a gun policy group",
+      "subjects": [
+        "gun safety group membership"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +101,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Leesa Manion\" King County Washington asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Leesa Manion\" King County Washington guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

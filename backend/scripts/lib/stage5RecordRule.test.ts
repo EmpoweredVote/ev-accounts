@@ -37,6 +37,12 @@ describe('decideRecord: what the script may decide', () => {
     const hi = decideRecord(input([vote('XX-HB-4-2025', 'yea', '2025-03-01'), sponsor('XX-HB-5-2025')]));
     expect(hi.decision).toMatchObject({ outcome: 'seated', value: 5 });
   });
+  it('quotes a bill text without the marks that show what it adds and strikes', () => {
+    // Pennsylvania and Ohio (abortion, 2026-12-24): the reader text said "has not progressed beyond+} {+24 weeks".
+    const marked = { ...table, 'XX-HB-3-2025': { ...table['XX-HB-3-2025'], deciding_words: 'has not progressed beyond+} {+24 weeks, [-or 20 weeks,-] after a scan' } };
+    const r = decideRecord(input([vote('XX-HB-3-2025', 'yea', '2025-03-01')]));
+    expect(wordsFor(r.decision!, marked, rungText)!.reasoning).toContain('The bill says "has not progressed beyond 24 weeks, after a scan".');
+  });
   it('does not count a gated vote, a No, an abstention or a Yes on a no-rung bill', () => {
     const r = decideRecord(input([vote('XX-HB-2-2025', 'yea', '2025-04-01', 'near-unanimous'), vote('XX-HB-9-2025', 'yea', '2025-04-02'), vote('XX-HB-5-2025', 'abstain', '2025-04-03'), vote('XX-HB-3-2025', 'yea', '2025-03-01')]));
     expect(r.decision).toMatchObject({ outcome: 'seated', value: 3, gatedYes: 1 });
@@ -177,6 +183,17 @@ describe('decideRecord: what it hands to Opus', () => {
     const other = { ...t, 'XX-HB-6-2017': { ...row, per_vote: { rungs: [4, 5], votes: [{ date: '2018-03-15', chamber: 'Senate' as const, rung: 5 }] } } };
     expect(decideRecord(input([sen('XX-HB-6-2017', 'yea', '2018-03-15')], { table: other, bill: () => ({ inStore: true, multi: false, tallies: [{ yes: 60, no: 30 }] }) })).lanes).toEqual(['per-vote-note']);
   });
+  it('a later Yes at an unproved rung on the other side holds the seat for a reader', () => {
+    // Abortion, Tennessee (2026-12-24): a 2017 Yes (a ban after viability) seated one member at rung 2, although that member
+    // voted in 2019 for a heartbeat ban whose text as voted was not proved (`rung: null`). The blind reader left a blank.
+    const row: RuleBillRow = { rung: 4, deciding_words: 'may carry on public transit', per_vote: { rungs: [4, null], votes: [{ date: '2019-03-07', chamber: 'House', rung: null }] } };
+    const t = { ...table, 'XX-HB-6-2017': row, 'XX-HB-8-2017': { rung: 2, deciding_words: 'a permit is needed' } };
+    const run = (fs: CoderFinding[]) => decideRecord(input(fs, { table: t, bill: () => ({ inStore: true, multi: false, tallies: [{ yes: 60, no: 30 }] }) }));
+    expect(run([vote('XX-HB-8-2017', 'yea', '2017-05-03'), vote('XX-HB-6-2017', 'yea', '2019-03-07')]).lanes).toEqual(['per-vote-note']);
+    // controls: a No on that bill, and a seat on the bill's own side, are still the script's
+    expect(run([vote('XX-HB-8-2017', 'yea', '2017-05-03'), vote('XX-HB-6-2017', 'nay', '2019-03-07')]).lanes).toEqual([]);
+    expect(run([vote('XX-HB-5-2025', 'yea', '2025-05-01'), vote('XX-HB-6-2017', 'yea', '2019-03-07')]).decision).toMatchObject({ outcome: 'seated' });
+  });
   it('a blank with No votes on both sides of the ladder', () => {
     expect(lanes([vote('XX-HB-3-2025', 'nay', '2025-04-01'), vote('XX-HB-4-2025', 'nay', '2025-04-02')]).lanes).toEqual(['blank-not-plain']);
     // until 2026-11-18 a lone gated Yes, or a lone No on a no-rung bill, came here too; the script now writes that blank
@@ -244,6 +261,10 @@ describe('wordsFor', () => {
     expect(wordsFor(decideRecord(input([vote('XX-HB-33-2023', 'yea', '2023-09-01')], { table: odd, bill: b })).decision!, odd, rungText)).toBeUndefined();
     expect(billName('XX-HB-16-SP1-2020')).toBeUndefined();
     expect(billName('CO-SB25-003-2025')).toBe('SB 3 (2025)');
+    // A special session is named, or HB 7 of the regular session reads as the same bill. No number: S1 only says
+    // "special", and Texas's HB 7 is of the second special session (2026-12-24).
+    expect(billName('TX-HB-7-S1-2025')).toBe('HB 7 (2025, special session)');
+    expect(billName('TX-HB-7-HSUB-2025')).toBeUndefined();
   });
 });
 
@@ -254,6 +275,8 @@ describe('billName — federal ids as Congress prints them (2026-12-02)', () => 
   it.each([
     ['US-HR-1674-2025', 'H.R. 1674 (2025)'],
     ['US-S-65-2025', 'S. 65 (2025)'],
+    // Two House bills were stored with the dots of "H.R." as dashes; 19 people went to Opus for them (abortion, 2026-12-23).
+    ['US-H-R-26-2023', 'H.R. 26 (2023)'],
     ['US-HJRES-44-2023', 'H.J.Res. 44 (2023)'],
     ['US-SJRES-20-2023', 'S.J.Res. 20 (2023)'],
     ['CA-AB-1127-2025', 'AB 1127 (2025)'],

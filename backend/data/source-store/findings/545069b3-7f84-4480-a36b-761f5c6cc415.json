@@ -472,6 +472,28 @@
         "fetched_at": "2026-12-04T00:00:27.425Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7c124b168b1d232f3f39ac86ebe0822911e85d8ada93cc56b878b579b11e871f",
+      "kind": "record",
+      "url": "https://wendyrogers.org/update-204-legislators-from-multiple-states-write-a-letter-calling-for-a-50-state-audit/",
+      "date": "2021-11",
+      "date_precision": "month",
+      "passage": "If it is shown that either Joe Biden would receive fewer than 270 tallied electoral votes, or Donald Trump would receive more than 270 electoral votes, then we call for the US House of Representatives to convene and vote per the US Constitution by means of one vote per state to decide the rightful winner of the election in accordance with the constitutional process of choosing electors.",
+      "act": "signed",
+      "motion": "Signed: Letter from State Legislators to the American People Reference the 2020 Election",
+      "note": "Letter of state legislators to the American people. This later copy of the signer list, with 204 names, adds this signer. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.006Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -530,6 +552,33 @@
       ],
       "found": 8,
       "at": "2026-12-04T00:00:27.425Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Torrey Westrom\" Minnesota state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://wendyrogers.org/update-204-legislators-from-multiple-states-write-a-letter-calling-for-a-50-state-audit/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.006Z",
       "by": "source-collector"
     }
   ]

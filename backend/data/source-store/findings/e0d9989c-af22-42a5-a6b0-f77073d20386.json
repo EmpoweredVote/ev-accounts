@@ -1,6 +1,28 @@
 {
   "politician_id": "e0d9989c-af22-42a5-a6b0-f77073d20386",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7757148af8d1d7249f8ef533ff20a5e96f52c0c6a65ff8ae0c6ba2e962d60843",
+      "kind": "own-words",
+      "url": "https://www.austinchronicle.com/news/pct-2-candidates-face-off-12090354/",
+      "date": "2013-12-11",
+      "date_precision": "day",
+      "passage": "We have to have background checks,",
+      "note": "Quoted in the Austin Chronicle from a candidate forum for Travis County Commissioner Precinct 2; about requiring background checks at gun shows held at the county Expo Center",
+      "subjects": [
+        "background checks",
+        "gun shows"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +38,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brigid Shea\" Travis County Texas asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Brigid Shea\" Travis County Texas guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 2 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

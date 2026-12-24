@@ -1,6 +1,47 @@
 {
   "politician_id": "252c0bb5-c9fb-49c0-b09e-0388641d4037",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b63ff674165fdc6412d886326dabbcea0965154e3b4cb4ac4b04a48c25323a32",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/now/boulder-county-sheriff-candidates-vie-141000681.html",
+      "date": "2022-05-26",
+      "date_precision": "day",
+      "passage": "Even our state legislators struggle to pass bills that effectively control guns in our community. I am all for common sense gun control measures",
+      "note": "Sheriff candidate forum remarks on gun control legislation",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b6a2e1b17490efc4b8f27c31c79175dfe267d093774229818364ff71da03ecdd",
+      "kind": "own-words",
+      "url": "https://yellowscene.com/2022/10/21/2022-boulder-county-election-guide/",
+      "date": "2022-10-21",
+      "date_precision": "day",
+      "passage": "I am frustrated by federal inaction on gun legislation. Local communities are taking it upon themselves to pass ordinances.",
+      "note": "Election guide questionnaire answer on guns",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +58,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Curtis Johnson\" Boulder County Colorado asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Curtis Johnson\" Boulder County Colorado guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

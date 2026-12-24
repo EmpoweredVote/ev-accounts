@@ -1,6 +1,27 @@
 {
   "politician_id": "3fcf8719-14ca-4160-9fb7-059f31d3b2bd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "846fec8c41fc894a545f93dfe2093c121a0bd9d30971355708c3b7d779633fe6",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/John_Reed_(Indiana)#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am unapologetically pro-second amendment. The right to keep and bear arms was a right ensured by our forefathers and that provides for recreation and self defense, while also preventing absolute tyranny. I will always fight to maintain our second amendment rights!",
+      "note": "Ballotpedia 2026 candidate survey key message on the Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -71,6 +92,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Reed\" Indiana state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"John Reed\" Indiana state representative guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:45:48.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 5"
     }
   ]
 }

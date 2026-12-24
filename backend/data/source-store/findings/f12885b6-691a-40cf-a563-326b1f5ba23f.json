@@ -1,6 +1,70 @@
 {
   "politician_id": "f12885b6-691a-40cf-a563-326b1f5ba23f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "148fcea29cc6db0fa556869360bcebd1a2c178a060e9d2cb9f247af8adf65eab",
+      "kind": "own-words",
+      "url": "https://ca.news.yahoo.com/law-enforcement-knows-truth-kansas-191043323.html",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "passage": "\"We are not comfortable with this bill,\" Easter said. \"At all.\"",
+      "note": "Testimony before Kansas House committee on the Kansas Gun Rights Preservation Act limiting cooperation on federal gun laws",
+      "subjects": [
+        "federal gun law enforcement",
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cd798f1040274d4988448e82290d21067952889962345a1c4ffdcbd9f86cad33",
+      "kind": "own-words",
+      "url": "https://ca.news.yahoo.com/law-enforcement-knows-truth-kansas-191043323.html",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "passage": "\"If it's going through court, I think if you're in Kansas, you want to see how that plays out,\" Easter said.",
+      "note": "Testimony on the Kansas bill, referring to court challenges to Missouri's similar law",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dd4a2c805caa6a93bf4bf45907d23379d56f35b4005151614788edbdb86bf527",
+      "kind": "record",
+      "url": "https://kslegislature.gov/li/b2023_24/measures/HB2803/testimony",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "listed as opponent testifying on HB 2803 in the Kansas Legislature",
+      "local_record": true,
+      "note": "listed as opponent testifying on HB 2803 in the Kansas Legislature The page says: Jeffrey Easter, Sedgewick County Sheriff Kansas Sheriffs Association Opponent",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +80,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jeff Easter\" Sedgwick County Kansas asylum seekers border immigration: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jeff Easter\" Sedgwick County Kansas guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

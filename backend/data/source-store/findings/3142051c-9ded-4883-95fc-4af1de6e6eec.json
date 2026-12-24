@@ -1491,6 +1491,295 @@
           "sha256": "b81ade9fa0338e6f3af2abdf57660ead4fb89cd84c724b30050146192ddb334b"
         }
       }
+    },
+    {
+      "id": "b68581209b48c79831df5b57c0f692d221e539e2f5efef9947d6b41c289e9663",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1279",
+      "date": "2022-03-23",
+      "date_precision": "day",
+      "instrument_id": "CO-HB22-1279-2022",
+      "act": "yea",
+      "motion": "Third reading, Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO Senate, Third reading, Bill, 2022-03-23: yea (tally 20–15); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8a52c98679acf6d59514b840a99a4c57902e3974101d45fbe982c3e67d8acc68",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-142",
+      "date": "2021-03-30",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-142-2021",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO Senate, BILL, 2021-03-30: yea (tally 19–15); census gate: none.",
+      "subjects": [
+        "publicly funded abortion: provider and site rules eased"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2a5dea28ab656b544924efe1cfdf27e17f43751c648078d0a91e942ddc44b318",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: nay (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "de0e717d8385dc79536572ec88ba042ddc813a7da79972d39e56de04650897f6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/12/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2023/US-HR-12-2023.introduced.txt",
+          "sha256": "b7e8fcac57663f8a4eb5447cde74b610cd565f979b3f82d4502f0ef111492f57"
+        }
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "ff3262598cecbca0a7375b1454b5b32489ce2fcae1d812f1a86ea0787757e20e",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-142",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-142-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of CO-SB-142-2021 (Open States sponsor list): Health Care Access In Cases Of Rape Or Incest.",
+      "subjects": [
+        "publicly funded abortion: provider and site rules eased"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "89b926f5207d3923943467c200e015dc01c9ec97f64fd0abd5ef2a1d8e9a39b8",
+      "kind": "record",
+      "url": "https://www.coloradopolitics.com/wp-content/uploads/2021/01/dd8d9dd5b1935bc53bcfdeaed3add425.pdf",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "You and President Trump attempted to overturn the November 2020 elections after dozens of judges, the U.S. Supreme Court, and even the President’s own Attorney General rejected the false and outrageous claims that have fomented the violence we saw yesterday. You are directly responsible for the destruction and mayhem that engulfed the U.S. Capitol and American democracy yesterday. Never in our history has such a baseless attempt to subvert the will of the voters been allowed to fester into violence inside the United States Capitol.",
+      "act": "signed",
+      "motion": "Signed: letter to Colorado Representatives Boebert and Lamborn, January 7, 2021",
+      "note": "Letter of Colorado legislators, city officials and groups to two members of Congress, printed in full with all names in this file. Its first sentence speaks of \"Joe Biden's victory\". This signer was a state senator then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.626Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "25b87b30b5b0c618ec927b1a9dedf57d8babcf0b42da89d2fa901d3012ec2d01",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb17-1256",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1256-2017",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2017-03-29: yea (tally 37–28); census gate: none.",
+      "subjects": [
+        "Measures the 1,000-foot distance for new wells and facilities from the school property line"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:13:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1256-2017.engrossed.txt",
+          "sha256": "635361323f97d0331ed7116650fc9cdf12513c6be452668e43e56e533a553777"
+        }
+      }
+    },
+    {
+      "id": "899a36b68a43645552eff8d20eda8e05db13f23279840a6d840dfcb88a8f657c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1352",
+      "date": "2018-05-01",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1352-2018",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-05-01: yea (tally 35–29); census gate: none.",
+      "subjects": [
+        "Requires new wells and production facilities to be 1,000 feet from school property lines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:13:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1352-2018.engrossed.txt",
+          "sha256": "ef603c3b10ed04db0831358f26a2a5b0207e994c59df8012b90023636cfdb96a"
+        }
+      }
+    },
+    {
+      "id": "fd5c0a1fe0154616406c26a59a9e80817a022ca474557d5de679ea03a3e79e1b",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb19-181",
+      "date": "2019-03-13",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-181-2019",
+      "act": "yea",
+      "motion": "Senate Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO Senate, Senate Third Reading - BILL, 2019-03-13: yea (tally 19–15); census gate: none.",
+      "subjects": [
+        "Requires the state commission to protect health, safety and the environment from oil and gas operations",
+        "Requires study of alternate sites for oil and gas facilities proposed near populated areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:14:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-SB-181-2019.engrossed.txt",
+          "sha256": "a5ea8771861d5a595d70fc4beeb0f5253a2737a7ee7d10ab7b0ed99c6f3d8da2"
+        }
+      }
+    },
+    {
+      "id": "307af42941c246507747840751f07731ddf4d0ce44e075d9e27f5c03c1256cae",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb19-181",
+      "date": "2019-04-03",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-181-2019",
+      "act": "yea",
+      "motion": "Senate House Amendments - REPASS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO Senate, Senate House Amendments - REPASS, 2019-04-03: yea (tally 19–16); census gate: none.",
+      "subjects": [
+        "Requires the state commission to protect health, safety and the environment from oil and gas operations",
+        "Requires study of alternate sites for oil and gas facilities proposed near populated areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:14:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-SB-181-2019.engrossed.txt",
+          "sha256": "a5ea8771861d5a595d70fc4beeb0f5253a2737a7ee7d10ab7b0ed99c6f3d8da2"
+        }
+      }
     }
   ],
   "searches": [
@@ -1616,6 +1905,19 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.coloradopolitics.com/wp-content/uploads/2021/01/dd8d9dd5b1935bc53bcfdeaed3add425.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.626Z",
+      "by": "source-collector"
     }
   ]
 }

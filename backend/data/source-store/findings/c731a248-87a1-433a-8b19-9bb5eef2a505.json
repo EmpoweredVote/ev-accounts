@@ -1,6 +1,130 @@
 {
   "politician_id": "c731a248-87a1-433a-8b19-9bb5eef2a505",
-  "findings": [],
+  "findings": [
+    {
+      "id": "42c26a461f80ebff1ad6847c426b6289ca03d0aae57134af06aa165da1db140c",
+      "kind": "own-words",
+      "url": "https://www.independent.com/?p=92175",
+      "date": "2013-07-11",
+      "date_precision": "day",
+      "passage": "I believe strongly in the Second Amendment and the right to keep and bear arms,",
+      "note": "Quoted as Sheriff in the Santa Barbara Independent, on gun rights.",
+      "subjects": [
+        "Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9a9e74a5f4b6abfb8260106a2ce867181dd0b6241b85382448aa622ac7577be7",
+      "kind": "own-words",
+      "url": "https://www.independent.com/?p=92175",
+      "date": "2013-07-11",
+      "date_precision": "day",
+      "passage": "I don’t think we need any additional laws,",
+      "note": "Quoted as Sheriff in the Santa Barbara Independent, on whether California needs more gun laws.",
+      "subjects": [
+        "new gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5e20789e48f86383803ea0bef3d10d1a1726e3c2b3ef0ab8ab6d02cf7d93bcc4",
+      "kind": "own-words",
+      "url": "https://www.independent.com/?p=92175",
+      "date": "2013-07-11",
+      "date_precision": "day",
+      "passage": "We need to enforce the laws we do have.",
+      "note": "Quoted as Sheriff in the Santa Barbara Independent, directly after the words on additional gun laws.",
+      "subjects": [
+        "enforcing gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "05451549511ac8fe955f5b395548d9c6f283940943026fa98929ddff59941522",
+      "kind": "own-words",
+      "url": "https://www.independent.com/?p=92175",
+      "date": "2013-07-11",
+      "date_precision": "day",
+      "passage": "sufficient gun-control",
+      "note": "Quoted fragment as Sheriff; the reporter's sentence says California has such laws, including bans on assault weapons and high-capacity magazines, the 10-day waiting period and safety courses.",
+      "subjects": [
+        "assault weapons ban",
+        "large magazines",
+        "waiting periods"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "279d0ec083334e6e2f44eaa8e93e0e0ab14fc513daa2d7beecbdcfe526a4866d",
+      "kind": "own-words",
+      "url": "https://www.independent.com/?p=92175",
+      "date": "2013-07-11",
+      "date_precision": "day",
+      "passage": "Anyone who has firearms in their home, they really need to be secure in a gun safe or lock box.",
+      "note": "Quoted as Sheriff in the Santa Barbara Independent, on storing guns at home.",
+      "subjects": [
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "723450c3c0f067e3332f17c1deb296a81c7d8aa744c4d426ebaa4ed875ea3122",
+      "kind": "own-words",
+      "url": "https://www.independent.com/?p=92175",
+      "date": "2013-07-11",
+      "date_precision": "day",
+      "passage": "But really, there are so many guns in circulation, if someone wants a gun, they’re gonna be able to find one.",
+      "note": "Quoted as Sheriff in the Santa Barbara Independent, on the availability of guns.",
+      "subjects": [
+        "gun availability"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +141,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Bill Brown\" Santa Barbara County California asylum seekers border immigration: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Bill Brown\" Santa Barbara County California guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 3 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 6 passages or acts kept"
+      ],
+      "found": 6,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

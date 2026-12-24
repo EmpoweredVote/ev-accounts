@@ -373,6 +373,100 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3aa12a20878a9b2bf97de114b6cd7c6649ade0673b669137d4d50a35086a7b31",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S1671",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-1671-2025",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-S-1671-2025, An Act relative to firearm laws: repeals chapter 135 of the Acts of 2024. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "repeal of the 2024 firearms law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c5c1ef0d10be3845dd80cd11cc9e57660fa5e029f4a931443679a7e5881ba426",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/HD5245",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-HD-5245-2021",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-HD-5245-2021, An Act relative to restoring civil rights: rewrites the gun licensing law. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "license to carry",
+        "firearm identification card"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8874994aaab31e95b1c3b6772a7810cb60906bc1d8f7723a273dcba1224e22e3",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "nay",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: nay (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "76f9472c1b664e142388df3b7ede4762d8051d2f71bfcd728a56920c5f3ce608",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H934",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-934-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-934-2017 (LegiScan sponsor list): Relative to unborn children.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MA-H-934-2017/MA-H-934-2017.introduced.txt",
+          "sha256": "ae8325611eedfd843db0eb9f123e3c31d49d41c5c6f42b8bbd30373992408542"
+        }
+      }
     }
   ],
   "searches": [
@@ -419,6 +513,20 @@
       "found": 2,
       "at": "2026-11-01T01:35:15.136Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Donald Berthiaume\" Massachusetts state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

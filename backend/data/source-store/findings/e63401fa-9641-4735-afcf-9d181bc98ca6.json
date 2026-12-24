@@ -1247,6 +1247,326 @@
           "sha256": "02d9fce64b7f6ec44b3e3a1c2059eafa630d958604f5d4aab2972eeca438e110"
         }
       }
+    },
+    {
+      "id": "95ffc58c7fb99336b7d6d3f8b4a7ffab33f24cf1e05cc42b2bc07c5f91d115fd",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=6&year=2026",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "instrument_id": "HI-HCR-6-2026",
+      "act": "yea",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-01: yea (tally 43–7); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30ebd0feb61ba2dce1a17d00e4fe4d006232d7c7650d55b0f9794060c31f9f49",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=5&year=2026",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "instrument_id": "HI-HR-5-2026",
+      "act": "yea",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-01: yea (tally 43–7); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "944e95e915df84b9e8ef84d43defa40845b4fafcd34e5c48538d85a2c99ab5b7",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1428&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1428-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1428-2023 (Open States sponsor list): RELATING TO HEALTH CARE..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-1428-2023.txt",
+          "sha256": "12530512dddecb1802c9a8552acc0f7da402b7ac58bc175bb47083248043bce8"
+        }
+      }
+    },
+    {
+      "id": "bd3f18d65d2bae3814a2a67e9eba6f7196b8f3dc70e1825dbe17ffd8d2cf6988",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1428&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1428-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1428-2024 (Open States sponsor list): RELATING TO HEALTH CARE..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-1428-2023.txt",
+          "sha256": "12530512dddecb1802c9a8552acc0f7da402b7ac58bc175bb47083248043bce8"
+        }
+      }
+    },
+    {
+      "id": "e5af4a4c476fae0d0d2fc9f604bf033f74c29f6cfbf4230d4a100c432111e5d3",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1441&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1441-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1441-2023 (Open States sponsor list): RELATING TO REPRODUCTIVE HEALTH CARE..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-1441-2023.txt",
+          "sha256": "5fa24a54fd8233484fb45f9fd5cef5bc54315c420cb3192426491df83b008340"
+        }
+      }
+    },
+    {
+      "id": "58169ec7f314a465aa175e2027843dd7901692a98d00317a4011869d267042f7",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1441&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1441-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1441-2024 (Open States sponsor list): RELATING TO REPRODUCTIVE HEALTH CARE..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-1441-2023.txt",
+          "sha256": "5fa24a54fd8233484fb45f9fd5cef5bc54315c420cb3192426491df83b008340"
+        }
+      }
+    },
+    {
+      "id": "8c2385f609987cac4bc261c018f3a2c084e181f4755dbd2a334228dcfbab2751",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=866&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-866-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-866-2026 (Open States sponsor list): RELATING TO HEALTH CARE..",
+      "subjects": [
+        "state stockpile of abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3777c4d35dfb44c680d6bc86ccc68e31a4b2063688f4d6857e5b978f06ebbcdc",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=6&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-6-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HCR-6-2026 (Open States sponsor list): AFFIRMING AND SUPPORTING THE REQUIREMENT THAT HOSPITALS PROVIDE LIFE-SAVING EMERGENCY CARE TO PREGNANT PEOPLE, INCLUDING REPRODUCTIVE AND ABORTION SERVICES, WHEN SUCH CARE IS MEDICALLY NECESSARY TO STABILIZE A PATIENT UNDER THE EMERGENCY MEDICAL TREATMENT AND ACTIVE LABOR ACT..",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9c33ab1bacd186963a10e7ded9e2ff4e9efc538124d9e75153f823df367a47b5",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=5&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HR-5-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HR-5-2026 (Open States sponsor list): AFFIRMING AND SUPPORTING THE REQUIREMENT THAT HOSPITALS PROVIDE LIFE-SAVING EMERGENCY CARE TO PREGNANT PEOPLE, INCLUDING REPRODUCTIVE AND ABORTION SERVICES, WHEN SUCH CARE IS MEDICALLY NECESSARY TO STABILIZE A PATIENT UNDER THE EMERGENCY MEDICAL TREATMENT AND ACTIVE LABOR ACT..",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3cf8898f3e61924cb8ffa9d5692258936761d47a1fd785c35a128730c0418487",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1227&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1227-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1227-2021 (Open States sponsor list): RELATING TO NATURAL RESOURCES..",
+      "subjects": [
+        "Bans offshore drilling for oil, gas or minerals in state marine waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:22:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HB-1227-2021.introduced.txt",
+          "sha256": "694a3eb0cb1ff16d15c658fab6eb186855c35db808267bb11f0d8dfd51d8f597"
+        }
+      }
+    },
+    {
+      "id": "9cde1219139e57f92fd822c66ee379015f729d14b3880ee2721e487ecc55297d",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=67&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-67-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HCR-67-2021 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for barring further investment or subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:20:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HCR-67-2021.introduced.txt",
+          "sha256": "7795adabe7e36dddea8886c5039bc2ffd1384b23ab1071b8d0b9090d42b75821"
+        }
+      }
+    },
+    {
+      "id": "690476285f21e7c95c692dd1814e469d7f2cbf8e98a4e67642a42c2f80cf3011",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=55&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-HR-55-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HR-55-2021 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for ending new investment and subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:21:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HR-55-2021.introduced.txt",
+          "sha256": "708276736e667857123f8143c55da0eeb048aead7e6c5a12905944e0fde37e61"
+        }
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.612Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1342,6 +1662,33 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jeanne Kapela\" Hawaii state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.612Z",
+      "by": "source-collector"
     }
   ]
 }

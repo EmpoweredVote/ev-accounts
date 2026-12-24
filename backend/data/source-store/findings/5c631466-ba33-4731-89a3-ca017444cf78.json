@@ -500,6 +500,123 @@
           "sha256": "623b89b606cfd9f7d718fe1fe40c25440e25ddd2d3bb71c60d7ad3cf0f634fa3"
         }
       }
+    },
+    {
+      "id": "633163f3574a38cbe722badd49844a9a9cd73a243dc7d8c8d93df2629452222d",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab975",
+      "date": "2024-01-25",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-975-2024",
+      "act": "yea",
+      "motion": "Passage (third reading) of AB 975 (as amended; Assembly Amendment 3 adopted earlier that day per reader summary)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Assembly, Passage (third reading) of AB 975 (as amended; Assembly Amendment 3 adopted earlier that day per reader summary), 2024-01-25: yea (tally 53–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "77123c5cad75be77fd66efca2c09a491f110c35bcbffdf333acdd3e11c132907",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab975",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-975-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-975-2024 (LegiScan sponsor list): AB 975 (2023-24 Legislature) — Bans abortion at 14 or more weeks postfertilization age except in a medical emergency; takes effect only if voters approve at the April 2024 election.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a580468799416576a50b5f8b0984f035c89cd501ad8fed1544c7e85a169f66c6",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb1011",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-1011-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-1011-2023 (LegiScan sponsor list): Abortion if the probable postfertilization age of an unborn child is 14 or more weeks and requiring a referendum. (FE).",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-SB-1011-2023/WI-SB-1011-2023.introduced.txt",
+          "sha256": "202ee4efd837773c583b17fc396c32ba6ab23222f404041e1626626cdde73866"
+        }
+      }
+    },
+    {
+      "id": "51c42b2cda65888a1c4b120e30354202d976d25dfa33dd9274f6e99e40384cbd",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb384",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-384-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-384-2025 (LegiScan sponsor list): Requirements for children born alive following abortion or attempted abortion and providing a penalty..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "488daf436e345dd5c8cc64499352ecee7e3cb78f369e10dd6892a08929ada036",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb553",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-553-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-553-2025 (LegiScan sponsor list): Limitations on the definition of abortion..",
+      "subjects": [
+        "definition narrowing: life-saving care and miscarriage"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -564,6 +681,20 @@
       "found": 5,
       "at": "2026-11-10T22:15:40.219Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Chanz Green\" Wisconsin assembly member asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

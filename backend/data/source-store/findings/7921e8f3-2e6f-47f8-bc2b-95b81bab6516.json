@@ -1,6 +1,49 @@
 {
   "politician_id": "7921e8f3-2e6f-47f8-bc2b-95b81bab6516",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ea2ff98d6117832b9b479a877639b2d011bb58173703f11cdadba6013126ba31",
+      "kind": "own-words",
+      "url": "https://sanjosespotlight.com/san-jose-city-council-latino-caucus-leaders-criticize-president-joe-biden-for-us-border-immigrant-asylum-policy/",
+      "date": "2024-06-09",
+      "date_precision": "day",
+      "passage": "So I think while the current process is not perfect by any means, just abruptly doing this causes more barriers than facilitating a solution.",
+      "note": "Told San José Spotlight about the June 2024 executive order limiting asylum at the border",
+      "subjects": [
+        "June 2024 border order",
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "25db25f4e145fab136cc4025577a90b64b90f6613bca3f10d8850634b142cb3f",
+      "kind": "own-words",
+      "url": "https://sanjosespotlight.com/san-jose-city-council-latino-caucus-leaders-criticize-president-joe-biden-for-us-border-immigrant-asylum-policy/",
+      "date": "2024-06-09",
+      "date_precision": "day",
+      "passage": "These people who apply for asylum, some have even been persecuted and face really egregious situations in terms of threats to their life,",
+      "note": "Told San José Spotlight about asylum seekers in response to the June 2024 executive order",
+      "subjects": [
+        "asylum seekers",
+        "June 2024 border order"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +59,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rosemary Kamei\" San Jose California asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; 2 passages of own words kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rosemary Kamei\" San Jose California guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

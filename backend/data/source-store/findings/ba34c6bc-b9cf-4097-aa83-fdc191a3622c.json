@@ -546,6 +546,104 @@
           "sha256": "626185cc3eaf276a97987febd74c652dee3ae1b982b7c2fc20f9f83a275592c0"
         }
       }
+    },
+    {
+      "id": "e371e595c4df5bec10ed5a005c72e2aa30ae839c21cbfaf7593077fc6d0125d4",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0001&ssn=0&y=2023",
+      "date": "2023-01-19",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "yea",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Final passage, 2023-01-19: yea (tally 69–65); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5ec4d1a3faf026159ede03d042920e4f453392c8a6612f762b53847c29c7729",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0366&ssn=0&y=2023",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-366-2023",
+      "act": "yea",
+      "motion": "Repassage, as amended by the Senate",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Repassage, as amended by the Senate, 2023-04-26: yea (tally 70–58); census gate: none.",
+      "subjects": [
+        "shield law for providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b5e538212e860e78df793472dabbfc0c6248e074fae1ca0c9bc694571ea55268",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0001&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1-2023 (Open States sponsor list): HF 1 (Protect Reproductive Options Act; companion SF 1) (2023 (93rd Legislature)) — Declares fundamental right to reproductive freedom including to obtain an abortion; adds Minn. Stat. 145.409.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "25a5109fe1fa525c66956ef4608eb9b3a2bb42c65e7ba437203155ccedd30fd3",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/text.php?number=HF91&version=0&session=ls93&session_year=2023&session_number=0&format=pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-91-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-91-2023 (Open States sponsor list): Abortion regulating statutes repealed, sex offenses repealed, statutes governing the sale of articles and information and prohibiting advertisements repealed, limitation removed on performance of abortions at birth centers, language stricken regarding medical assistance coverage of abortion, limitation removed on MinnesotaCare coverage of abortion, and conforming changes made..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T11:40:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-91-2023/MN-HF-91-2023.introduced.txt",
+          "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
+        }
+      }
     }
   ],
   "searches": [
@@ -633,6 +731,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Samantha Vang\" Minnesota state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

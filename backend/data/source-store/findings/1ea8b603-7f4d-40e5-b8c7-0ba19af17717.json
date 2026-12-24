@@ -645,6 +645,269 @@
           "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
         }
       }
+    },
+    {
+      "id": "48ce2b937f72142c8c2f90e88b2cdb0b05744e2389a3672ef1c777b47213ef6e",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1280",
+      "date": "2021-05-25",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-1280-2021",
+      "act": "yea",
+      "motion": "third reading, final passage (no amendments, no concurrence needed)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, third reading, final passage (no amendments, no concurrence needed), 2021-05-25: yea (tally 19–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2c1a75e51ed782ce4cf07e64fdcfdf64fea9dffba4604430ccbeaaa85c97cc19",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB1647",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1647-2021",
+      "act": "yea",
+      "motion": "Record vote",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Record vote, 2021-03-29: yea (tally 19–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-SB-1647-2021/TX-SB-1647-2021.engrossed.txt",
+          "sha256": "a7fd27a41432f9f4b9ff028f8accccfdd6bc68a588e7b0e8f512deca61ea3668"
+        }
+      }
+    },
+    {
+      "id": "41f3bd8505e5714f9d0690ed7a4c58e0f8455b3c83676c7b67de0c1374d8a18e",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB8",
+      "date": "2021-05-13",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-8-2021",
+      "act": "yea",
+      "motion": "concur in House amendments (final vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, concur in House amendments (final vote), 2021-05-13: yea (tally 18–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a7f6c71a715d191f97f72144acbbba2ec74c4653409773aa15eb8887a30c6fcb",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB9",
+      "date": "2021-03-30",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-9-2021",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2021-03-30: yea (tally 19–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-SB-9-2021/TX-SB-9-2021.engrossed.txt",
+          "sha256": "655b45e3efa7963f26154357abe2835f3acb308f3b1c430016b93b5b7e7caf18"
+        }
+      }
+    },
+    {
+      "id": "a2762f550529f3930a52bbf00e2cf421b1337655f04a39e693db45c97b0b93ad",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB22",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-22-2019",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2019-04-02: yea (tally 20–11); census gate: none.",
+      "subjects": [
+        "public funding ban: no government dealings with providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e670949308c993e799cc4478aa152a1f0bdd70286da086cff9729f70f8dc806c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB24",
+      "date": "2019-04-23",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-24-2019",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX Senate, Read 3rd time, 2019-04-23: yea (tally 29–2); census gate: near-unanimous.",
+      "subjects": [
+        "waiting period and counselling: in-person delivery"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "02d349812698fc083cdfd00876a68f73df63dcb7f66cdeee63bc85d554fa9f95",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-04-16: yea (tally 22–9); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "18e3d78ce2fe971334180310e86304aff26453a9d98eb1a89b76ba9a797db667",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB22",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-22-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-22-2019 (LegiScan sponsor list): Relating to prohibiting certain transactions between a governmental entity and an abortion provider or affiliate of the provider..",
+      "subjects": [
+        "public funding ban: no government dealings with providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f0ddd93d950e39b01f66298693d6d8ae3b58097f1be3d28d6107c3f25fc383c0",
+      "kind": "record",
+      "url": "http://www.legis.state.tx.us/BillLookup/History.aspx?LegSess=85R&Bill=SCR26",
+      "date": "2017-04-10",
+      "date_precision": "day",
+      "instrument_id": "TX-SCR-26-2017",
+      "act": "yea",
+      "motion": "Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX Senate, Adopted, 2017-04-10: yea (tally 26–5); census gate: none.",
+      "subjects": [
+        "urges federal officials to review and possibly revise, delegate or eliminate rules on the oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SCR-26-2017.enrolled.txt",
+          "sha256": "c67933bd9cef00a5a3f639b30da89db787e237557af680a609327717974894eb"
+        }
+      }
+    },
+    {
+      "id": "0852be9aa3640d02a8e8ca40de3ec48ccd263cdf8f880e9bdf65b4fa76b0dd92",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB591",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-591-2023",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2023-05-10: yea (tally 26–4); census gate: none.",
+      "subjects": [
+        "Exempts gas used near the well, which would otherwise be vented or flared, from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-591-2023.enrolled.txt",
+          "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
+        }
+      }
     }
   ],
   "searches": [
@@ -684,6 +947,20 @@
       "found": 3,
       "at": "2026-10-30T15:13:02.262Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Robert Nichols\" Texas state senator asylum seekers border immigration: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

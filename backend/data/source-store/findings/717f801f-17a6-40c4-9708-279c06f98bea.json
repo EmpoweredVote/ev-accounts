@@ -1,6 +1,48 @@
 {
   "politician_id": "717f801f-17a6-40c4-9708-279c06f98bea",
-  "findings": [],
+  "findings": [
+    {
+      "id": "97d5ceb1f82a2802309630ee2a8eed3f6ce9e2194fbb0d59131c98315ef163ce",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/51006642",
+      "date": "2024-05-12",
+      "date_precision": "day",
+      "passage": "We need more resources, more staffing and we need to improve the asylum process",
+      "note": "KSL report on border tour; fixes needed at the border",
+      "subjects": [
+        "asylum process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8bb9d1615891333f35380519411c8700a566ba4d1e4a28aca9d1c793e3a62444",
+      "kind": "own-words",
+      "url": "https://www.heraldextra.com/news/local/2024/may/29/utah-sheriffs-say-us-government-needs-to-do-their-job-after-visits-to-southern-border",
+      "date": "2024-05-29",
+      "date_precision": "day",
+      "passage": "The problem is we don’t know who they are. … To me, and in my experience, we’re not doing the right thing to identify and resolve some of these concerns,” Arbon said. “Many of the residents here in Weber County, we welcome immigrants. But they need to do it the right way, and it’s got to be done right.",
+      "note": "News report; on release of asylum seekers processed in Tucson",
+      "subjects": [
+        "asylum seekers",
+        "vetting"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +58,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ryan Arbon\" Weber County Utah asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; 2 passages of own words kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ryan Arbon\" Weber County Utah guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

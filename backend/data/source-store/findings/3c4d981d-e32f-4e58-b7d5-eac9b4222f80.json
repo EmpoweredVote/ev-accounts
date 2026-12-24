@@ -826,6 +826,369 @@
         "fetched_at": "2026-12-23T08:23:22.221Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "39f680593fb4b652f68142966ec92aead6382cbebfbe115b3c2edb450af67d2a",
+      "kind": "own-words",
+      "url": "https://house-press.com/reps-scott-schofield-burnough-davis-issues-statement-on-texas-elementary-school-shooting/",
+      "date": "2022-05-26",
+      "date_precision": "day",
+      "passage": "I want to urge the Georgia General Assembly to put all politics aside to pass some real legislation to increase gun safety, background checks before purchasing weapons and to ban assault weapons.",
+      "note": "Statement issued after the Uvalde school shooting, in a Georgia House press release. [Same words as finding 692dfa8721, cited at the page address the short link opens.]",
+      "subjects": [
+        "ban on assault-style guns",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 26 (2026-12-23)",
+        "fetched_at": "2026-12-24T02:18:24.250Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e7c47298c1634892d1a33cac20d6031429367f87700c26fc3fa6a0f58ced23bc",
+      "kind": "own-words",
+      "url": "https://house-press.com/enough-is-enough-its-time-for-action-on-gun-violence-and-mental-health/",
+      "date": "2024-09-05",
+      "date_precision": "day",
+      "passage": "HB 554 would prohibit the sale of semiautomatic assault weapons to individuals under 21. It is a common-sense measure to keep dangerous weapons out of the hands of those too young to responsibly handle them.",
+      "note": "Op-ed signed by Scott after the Apalachee High School shooting, listing the bills Scott backs. HB 554 (2023) is Scott's own bill.",
+      "subjects": [
+        "minimum age to buy a gun",
+        "assault-style guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 26 (2026-12-23)",
+        "fetched_at": "2026-12-24T02:21:32.633Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c9d6e1730587729df560dbb85e7f932acc0b833c4c510fe0d5a59dcefb2abc7b",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2017-02-23",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "House Vote #93",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA House, House Vote #93, 2017-02-23: yea (tally 162–1); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "1f3accae20388b5ce82b84627ca29dbce5c81f2d774be3deeb7238564f25b992",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2017-03-28",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "House Vote #355",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA House, House Vote #355, 2017-03-28: yea (tally 168–1); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "20ed303ba81605d20f3bb26e86746e1874feee3a1d810fb8af292465b177b96d",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2018-01-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "House Vote #448",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA House, House Vote #448, 2018-01-29: yea (tally 164–2); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "a34e27e31cfd1a6865c80d5d198dac463a032fd0b8bbeef6012ec6c308a700f9",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/54340",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "instrument_id": "GA-HR-48-2019",
+      "act": "yea",
+      "motion": "House Vote #369",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "GA House, House Vote #369, 2019-04-02: yea (tally 125–36); census gate: none.",
+      "subjects": [
+        "states opposition to oil and gas exploration and drilling off Georgia's coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-HR-48-2019.introduced.txt",
+          "sha256": "e005bdc3912508ee31af01ac4f4a7398c4c6a75369e5cced71696037abedf828"
+        }
+      }
+    },
+    {
+      "id": "22f0ec80f39f961f116bd63ba5c89d8df26a8526a5f567f721f296d87e84ab0c",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/63157",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HR-1147-2021",
+      "act": "nay",
+      "motion": "Adopt: House Vote #874",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "GA House, Adopt: House Vote #874, 2022-04-04: nay (tally 99–70); census gate: none.",
+      "subjects": [
+        "asks the president to resume federal lease sales and prepare a new offshore leasing program",
+        "calls for an end to restrictions on developing onshore and offshore oil and natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-HR-1147-2021.introduced.txt",
+          "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
+        }
+      }
+    },
+    {
+      "id": "3150cfd2cd5b21a496ebe45a8cb97943065ee6ee4f99e3deb021db0b2a5d20e1",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "nay",
+      "motion": "Agree to Senate substitute (House Vote #343)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, Agree to Senate substitute (House Vote #343), 2019-03-29: nay (tally 92–78); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f740d735d28eba3a8964c37daf8412ad2c7e4be77273c1e4d549ea82a9ebd266",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/38294",
+      "date": "2014-03-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-98-2014",
+      "act": "nay",
+      "motion": "House Vote #794",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, House Vote #794, 2014-03-18: nay (tally 98–67); census gate: none.",
+      "subjects": [
+        "insurance coverage ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "94c4482e98be21cb61112d02dbcf843fd3786bcee7b172cc6f89d737236e26a0",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/73762",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-1480-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-1480-2025 (LegiScan sponsor list): Georgia Medicare for All Act; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-1480-2025/GA-HB-1480-2025.introduced.txt",
+          "sha256": "aa6d8e3e291bd2f18a073692a15517ed93ee366fd50a68f3b2756e0578e117e4"
+        }
+      }
+    },
+    {
+      "id": "b5e7b5be99dc7a501908349966c0cd04f2b5352eab5c5030275635949dc714d4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/65481",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-795-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-795-2023 (LegiScan sponsor list): Crimes and offenses; criminal abortion; immaculate conception clause; enact.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-795-2023/GA-HB-795-2023.introduced.txt",
+          "sha256": "6937364286e58926c3c64513576e0ea4422375df4269ddd576d44e3c556c08b1"
+        }
+      }
+    },
+    {
+      "id": "2eb2e4a0a5873687d25e4eefa0a572895567cfc2b5d10a938d3d24210aa4fcbc",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/66207",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-HR-836-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HR-836-2023 (LegiScan sponsor list): Reproductive freedom; provide that every individual has the right and such right shall not be denied by a state interest - CA.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HR-836-2023/GA-HR-836-2023.introduced.txt",
+          "sha256": "54d724d75316bda5207685216d0ec21e081f82497b13fb503ab9dcfdae919592"
+        }
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.259Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "814e0d36f490b0f63a578fa7d874ad561a9f3c76aea119d81435697c6a181189",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20232024/220877",
+      "date": "2024-01-08",
+      "date_precision": "day",
+      "passage": "domestic terrorists attacked the United States capitol to overturn the results of the 2020 presidential election and stop the peaceful transfer of power",
+      "act": "sponsor",
+      "motion": "GA HR 767 (2024): remembers the people killed or hurt on January 6",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.259Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -974,6 +1337,34 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sandra Scott\" Georgia state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+        "opened by script: https://www.legis.ga.gov/api/legislation/document/20232024/220877"
+      ],
+      "found": 2,
+      "at": "2026-12-24T06:20:34.259Z",
+      "by": "stage5-step25"
     }
   ]
 }

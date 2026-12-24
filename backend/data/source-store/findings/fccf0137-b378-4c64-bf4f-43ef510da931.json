@@ -44,6 +44,115 @@
         "fetched_at": "2026-11-04T14:14:55.236Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1d250ef57ccf421f085a767b02d17f5c075acf1cfe099ab6aecf33dd2fd16447",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=59490285",
+      "date": "2021-04-20",
+      "date_precision": "day",
+      "instrument_id": "MO-SCR-16-2021",
+      "act": "nay",
+      "motion": "Senate: Adoption",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MO Senate, Senate: Adoption, 2021-04-20: nay (tally 23–9); census gate: none.",
+      "subjects": [
+        "Asks the president to support and ease permitting for oil production off northern Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:42:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/MO-SCR-16-2021.introduced.txt",
+          "sha256": "32d0237a35e9c3d43a04da837935306e6db0feea0ee5e1674d82cd5a54302269"
+        }
+      }
+    },
+    {
+      "id": "8a6f5a3f6dccd7fe51d29a105026fd9342c22e5114f62e9b45f117348586dea4",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R",
+      "date": "2019-05-15",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-126-2019",
+      "act": "nay",
+      "motion": "SS for SCS for HB 126 read the 3rd time and passed (final Senate passage); emergency clause then adopted 24-10",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO Senate, SS for SCS for HB 126 read the 3rd time and passed (final Senate passage); emergency clause then adopted 24-10, 2019-05-15: nay (tally 24–10); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f0515f999a5f959af8edb1d9d0651e4225c58bb4b4254e4c6b6053e027e2e6af",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-73-2025",
+      "act": "nay",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2025-05-14: nay (tally 21–11); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-73-2025/MO-HJR-73-2025.comm-sub.txt",
+          "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
+        }
+      }
+    },
+    {
+      "id": "6443bc9685460766d0d3cf416f1f05e846caba3f7478483301360ec0e9eb085b",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=4710504",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-696-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MO-SB-696-2025 (LegiScan sponsor list): Modifies provisions relating to abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-696-2025/MO-SB-696-2025.introduced.txt",
+          "sha256": "29350ac4518ead101d0cfbd7ca88158cace0184b6236f348a6a386c042e6c418"
+        }
+      }
     }
   ],
   "searches": [
@@ -125,6 +234,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brian Williams\" Missouri state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

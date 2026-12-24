@@ -1,6 +1,47 @@
 {
   "politician_id": "6ed5080f-e7cf-493b-9424-80dcbc8d54d0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c142b16db30757617f57994a33b5de36637b941c9ae1667d410582b3dfa73def",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Bryan_Fish_(Culver_City_City_Council_At-large,_California,_candidate_2024)#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I have worked to expand housing opportunity, mobility options, women’s rights, LGBTQ+ equality, and gun control.",
+      "note": "Own answer to the Ballotpedia candidate questionnaire, 2024 Culver City City Council campaign, about past work",
+      "subjects": [
+        "gun control"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "99b3e8378cf4a6a07988d31e7c2924b1bbb400e854001853c90c0175c5c1ef5f",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Bryan_Fish_(Culver_City_City_Council_At-large,_California,_candidate_2024)#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "That’s why I’m proud to have raised over $90,000 from grassroots donors averaging just $100 per donation, all without accepting a dime from fossil fuel, police, real estate development, pharmaceutical, firearm, and tobacco companies or organizations.",
+      "note": "Own answer to the Ballotpedia candidate questionnaire, 2024 Culver City City Council campaign, about not taking donations from firearm companies or organizations, among others",
+      "subjects": [
+        "firearm industry donations"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +57,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Bryan Fish\" Culver City California asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Bryan Fish\" Culver City California guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

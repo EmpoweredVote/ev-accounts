@@ -1,6 +1,49 @@
 {
   "politician_id": "e16daaea-d057-4935-bf9e-e241d47ee4d0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "885867f17d6c1eb23c0d5724c486612ef3ee05619d15fcd6b4e48b8d6d0ba62f",
+      "kind": "own-words",
+      "url": "https://www.upr.org/post/cache-county-sheriff-says-he-ll-protect-residents-against-unconstitutional-gun-control",
+      "date": "2021-04-12",
+      "date_precision": "day",
+      "passage": "critical we continue to work to keep firearms out of the hands of those who would use them to commit acts of violence.",
+      "note": "From Jensen's statement as sheriff, quoted by Utah Public Radio after new federal executive orders on guns, about who should not have firearms",
+      "subjects": [
+        "who may have a gun",
+        "gun violence laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97d7f2f32e80f854ed745b607a984493354088ecb9fbc8cbd18994bf0d742dd1",
+      "kind": "own-words",
+      "url": "https://www.upr.org/post/cache-county-sheriff-says-he-ll-protect-residents-against-unconstitutional-gun-control",
+      "date": "2021-04-12",
+      "date_precision": "day",
+      "passage": "entire law enforcement family took an oath to support, obey and defend",
+      "note": "From Jensen's statement as sheriff, quoted in part by Utah Public Radio, about constitutional rights including owning a firearm",
+      "subjects": [
+        "gun rights",
+        "sheriff's oath"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +59,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Chad Jensen\" Cache County Utah asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Chad Jensen\" Cache County Utah guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

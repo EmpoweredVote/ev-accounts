@@ -1186,6 +1186,314 @@
           "sha256": "fffe6df7705e25b0c19c904d7a9930e727cd0d3dd93018290e0eeddb66ade81b"
         }
       }
+    },
+    {
+      "id": "3f485c814c5e182926ce927d7749c16484d12d6e36fb9cbcd882a2d5fb7e689a",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1-2023 (Open States sponsor list): SB 1 (SD 2); Act 2 of 2023 (2023 Regular (32nd Legislature)) — Relating to health care: keeps abortion right to nonviable fetus or to protect life or health, repeals old penalty and place-of-service rules, lets physician assistants and APRNs provide abortion care, adds shield provisions.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "15763cc4984d5bf8445ede7fc3b994c932e3d9f431b6022cfea3bd2515e15ae9",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1528&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1528-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1528-2023 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-1528-2023.txt",
+          "sha256": "7eb5ca7d1d9d00176e8497b3c7d39ff8562aa4cad3da0b072488310f5b5bacaa"
+        }
+      }
+    },
+    {
+      "id": "9b734bf6b6010b36e0de70216e657e65953d4cacead59ec046432e6db3cef4bc",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1528&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1528-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1528-2024 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-1528-2023.txt",
+          "sha256": "7eb5ca7d1d9d00176e8497b3c7d39ff8562aa4cad3da0b072488310f5b5bacaa"
+        }
+      }
+    },
+    {
+      "id": "1a7575ded75d4c616e33935b93853ec5d024f1f7641d1e436a9de26c2bc1b92b",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=297&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-297-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-297-2025 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO THE CONSTITUTION OF THE STATE OF HAWAII TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-297-2025.txt",
+          "sha256": "d49e7b91fad2b784a55bd898c20d107e1d2ace763694b51a399ec3f95a92e451"
+        }
+      }
+    },
+    {
+      "id": "1b1d5f1062dbf3d9cb402fa3cd1e46ee82800d0cc323ba403b84e84fc8a70dc4",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=297&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-297-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-297-2026 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO THE CONSTITUTION OF THE STATE OF HAWAII TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/HI-SB-297-2026/HI-SB-297-2026.introduced.txt",
+          "sha256": "9ccd707baa2a8c217e50a4e04ea88b12928c4a527e7943f6c5a9f0dde5ef98f8"
+        }
+      }
+    },
+    {
+      "id": "5793cd61fbd6bd892d0aacfa59c023c14e4c66a06d59a89b395fc3ee0b784ae2",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1167&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1167-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1167-2023 (Open States sponsor list): PROPOSING AN AMENDMENT TO THE HAWAII STATE CONSTITUTION TO PROTECT INDIVIDUAL REPRODUCTIVE RIGHTS..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-1167-2023.txt",
+          "sha256": "17f1c6dbcdbfffdc0f2cc7714f229f3b3ed12c6f583336ab10504f938fbc30e1"
+        }
+      }
+    },
+    {
+      "id": "add73b8234afcba97c91aecb7da82e32bb52946091a6e2177ba676f63c3fcc68",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1167&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1167-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1167-2024 (Open States sponsor list): PROPOSING AN AMENDMENT TO THE HAWAII STATE CONSTITUTION TO PROTECT INDIVIDUAL REPRODUCTIVE RIGHTS..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/dec/HI-SB-1167-2024.txt",
+          "sha256": "17f1c6dbcdbfffdc0f2cc7714f229f3b3ed12c6f583336ab10504f938fbc30e1"
+        }
+      }
+    },
+    {
+      "id": "97ad9ba937b89ae865a63c6a3f2fad54c9d579e2960aa5d89401aead68db2482",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=57&year=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-57-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HCR-57-2020 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for barring further investment or subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:23:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HCR-57-2020.introduced.txt",
+          "sha256": "1deb49b97e49a8d64fd3d58caba180c5f04123ac4d0879c206d448489c21d868"
+        }
+      }
+    },
+    {
+      "id": "3a305604deb6b1117e49080d6a8be8c53417b313c5858cb4de08318488f9c8c0",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=42&year=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "HI-HR-42-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HR-42-2020 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for barring further investment or subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:24:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HR-42-2020.introduced.txt",
+          "sha256": "fa896740318b8073c7774aa27bf9e0b8cb0d2773eb2c174c97524263b02413a3"
+        }
+      }
+    },
+    {
+      "id": "3cf8898f3e61924cb8ffa9d5692258936761d47a1fd785c35a128730c0418487",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1227&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1227-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1227-2021 (Open States sponsor list): RELATING TO NATURAL RESOURCES..",
+      "subjects": [
+        "Bans offshore drilling for oil, gas or minerals in state marine waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:22:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HB-1227-2021.introduced.txt",
+          "sha256": "694a3eb0cb1ff16d15c658fab6eb186855c35db808267bb11f0d8dfd51d8f597"
+        }
+      }
+    },
+    {
+      "id": "9cde1219139e57f92fd822c66ee379015f729d14b3880ee2721e487ecc55297d",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=67&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-67-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HCR-67-2021 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for barring further investment or subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:20:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HCR-67-2021.introduced.txt",
+          "sha256": "7795adabe7e36dddea8886c5039bc2ffd1384b23ab1071b8d0b9090d42b75821"
+        }
+      }
+    },
+    {
+      "id": "690476285f21e7c95c692dd1814e469d7f2cbf8e98a4e67642a42c2f80cf3011",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=55&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-HR-55-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HR-55-2021 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for ending new investment and subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:21:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HR-55-2021.introduced.txt",
+          "sha256": "708276736e667857123f8143c55da0eeb048aead7e6c5a12905944e0fde37e61"
+        }
+      }
     }
   ],
   "searches": [
@@ -1255,6 +1563,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Angus L.K. McKelvey\" Hawaii state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

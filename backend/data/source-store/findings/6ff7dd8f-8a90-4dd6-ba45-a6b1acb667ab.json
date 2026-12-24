@@ -1842,6 +1842,175 @@
           "sha256": "e53b46843541d17cacac4158d066b171c3b5edbcb48903b5866d8211eac3b6de"
         }
       }
+    },
+    {
+      "id": "93e2ed3c40179d3f4c6cab809566e7010c8345bf02a01bc14fdf9ec57390b4f3",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1279",
+      "date": "2022-03-14",
+      "date_precision": "day",
+      "instrument_id": "CO-HB22-1279-2022",
+      "act": "yea",
+      "motion": "Third reading, Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, Third reading, Bill, 2022-03-14: yea (tally 40–24); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "61909ad4879cba9ae977bd94def51ca6c1b62056eaa234b198f977ba15fef9bf",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1335",
+      "date": "2026-04-27",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1335-2026",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2026-04-27: yea (tally 41–22); census gate: none.",
+      "subjects": [
+        "campus access to abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b67da32e63e00a3325cd98de0a21d569c0686de150b670e33d5cab8539722d7",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-142",
+      "date": "2021-05-11",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-142-2021",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2021-05-11: yea (tally 39–24); census gate: none.",
+      "subjects": [
+        "publicly funded abortion: provider and site rules eased"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "04486c6bd95eba35f744e5741581a8410728d7ebe674c1ab319954843b778804",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-183",
+      "date": "2025-04-06",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-183-2025",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2025-04-06: yea (tally 40–21); census gate: none.",
+      "subjects": [
+        "public funding of abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "93ef12795a349c7eecd38a51b24f13d0ba4c4bdda3c44cda5c64ec44d01a3b83",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb23-190",
+      "date": "2023-04-01",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-190-2023",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2023-04-01: yea (tally 43–19); census gate: none.",
+      "subjects": [
+        "deceptive abortion advertising and pill reversal ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11d0ff6fe825c0a816e6e3b55f1fb7d9492445112d7db896830aa20916337059",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1335",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "CO-HB-1335-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of CO-HB-1335-2026 (Open States sponsor list): Abortion Medication Access on College Campuses.",
+      "subjects": [
+        "campus access to abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "38df87eb7fa055bbb7f18236b141a43c015c1cab8a94f494becce27e019c1de0",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-183",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-183-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of CO-SB-183-2025 (Open States sponsor list): Coverage for Pregnancy-Related Services.",
+      "subjects": [
+        "public funding of abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1923,6 +2092,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jennifer Bacon\" Colorado state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

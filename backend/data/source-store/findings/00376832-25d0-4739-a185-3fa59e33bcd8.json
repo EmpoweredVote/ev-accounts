@@ -1,0 +1,57 @@
+{
+  "politician_id": "00376832-25d0-4739-a185-3fa59e33bcd8",
+  "findings": [
+    {
+      "id": "ca1b137a93622ba5cb140d773e4f9567ea956dac5a6d600b9682f5188a0827b0",
+      "kind": "own-words",
+      "url": "https://rightnoworegon.com/2026/01/08/longtime-legislative-and-congressional-staffer-claire-lynn-announces-house-district-9-campaign-receives-young-republicans-of-oregon-endorsement/",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "passage": "She has helped defend Oregon’s natural resource industries, worked to protect our second amendment rights, and pushed back against extreme first in-the-nation policies.",
+      "note": "campaign announcement text as republished by a news site, may not be her own release; about her work as legislative staffer",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Claire Lynn\" Oregon state representative guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 6 pages listed, 5 opened and read, 1 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    }
+  ]
+}

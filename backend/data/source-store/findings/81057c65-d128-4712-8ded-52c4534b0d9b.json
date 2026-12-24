@@ -1,6 +1,50 @@
 {
   "politician_id": "81057c65-d128-4712-8ded-52c4534b0d9b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f6c3ef6220f84af980f9a780cff67879d690815e7c87cb84d6ff86eab75f6ff3",
+      "kind": "own-words",
+      "url": "https://maritzaforseattle.com/issues",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "While there are numerous causes, one thing is for sure—there are far too many guns on our streets. I have been a strong supporter of our state passing responsible gun control, including the recently passed Assault Weapons Ban, waiting period legislation, liability for gun manufacturers, high capacity magazine ban, and other reforms. I am proud that our state has some of the strongest gun laws in the country, but the truth is they are only as good as their implementation.",
+      "note": "Campaign site issues page, as a candidate for City Council, about state gun laws",
+      "subjects": [
+        "assault weapons ban",
+        "waiting periods",
+        "large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ceff15cebd58ad1b8d64e0b4ce7361c4efbf24930b7b7867185ee1ca276326a4",
+      "kind": "own-words",
+      "url": "https://maritzaforseattle.com/issues",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "City leaders have let crucial programs like the Regional Domestic Violence Firearms Enforcement Unit and implementation of Extreme Risk Protection Orders fall by the wayside because they lack the focus and urgency to address gun violence in Seattle.",
+      "note": "Campaign site issues page, as a candidate for City Council, about carrying out protection orders and firearms enforcement",
+      "subjects": [
+        "red-flag orders",
+        "domestic violence firearms enforcement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +60,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Maritza Rivera\" Seattle Washington asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Maritza Rivera\" Seattle Washington guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

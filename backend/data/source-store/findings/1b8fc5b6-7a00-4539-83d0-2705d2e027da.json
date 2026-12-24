@@ -1,6 +1,48 @@
 {
   "politician_id": "1b8fc5b6-7a00-4539-83d0-2705d2e027da",
-  "findings": [],
+  "findings": [
+    {
+      "id": "85e2de2434a692d1ab41c322fdd284f12a0ab914b55eea693f41cb8dbe3a3ffd",
+      "kind": "own-words",
+      "url": "https://9thstreetjournal.org/?p=11545",
+      "date": "2024-02-19",
+      "date_precision": "day",
+      "passage": "As a person who handled firearms in the military, I can say unequivocally that everyone in society should not have a firearm, particularly of the automatic variety",
+      "note": "Candidate profile quote on who should have firearms, especially automatic weapons",
+      "subjects": [
+        "who may have a gun",
+        "gun ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d6da5d9152d614ab36971c0fe85f4a4de752942f9a74d4637ee70d921f2b467a",
+      "kind": "own-words",
+      "url": "https://9thstreetjournal.org/?p=11545",
+      "date": "2024-02-19",
+      "date_precision": "day",
+      "passage": "I can remember growing up and seeing people that I know who were victims of gun violence in the streets, and so I’ve always been a person who’s been against large swaths of our society using firearms",
+      "note": "Candidate profile quote on his general view of firearm use in society",
+      "subjects": [
+        "general gun views"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +58,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Stephen Valentine\" Durham County North Carolina asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Stephen Valentine\" Durham County North Carolina guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

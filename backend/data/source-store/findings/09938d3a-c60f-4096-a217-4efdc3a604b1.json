@@ -278,6 +278,53 @@
           "sha256": "6a77618e4fd962ae7a0c0ea902fc68f198008225d2f998b63fef88b8be299f8a"
         }
       }
+    },
+    {
+      "id": "4a4da899a300cced77be061f505e943ee5e3199da82d08ed13de812084981f79",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1335",
+      "date": "2026-04-27",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1335-2026",
+      "act": "nay",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2026-04-27: nay (tally 41–22); census gate: none.",
+      "subjects": [
+        "campus access to abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f841b48e6d1f746e968f9928de63e0407046f5af05ab945ea9863d1337351a0b",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1105",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "CO-HB-1105-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of CO-HB-1105-2026 (Open States sponsor list): Discuss Adoption Information with Pregnant Persons.",
+      "subjects": [
+        "waiting period and counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -374,6 +421,34 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ava Flanell\" Colorado state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ava Flanell\" Colorado state representative oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

@@ -533,6 +533,101 @@
           "sha256": "264734b98931930000616e081e2f1aa2a5df3dc91a02f82039462d1a8a64bea9"
         }
       }
+    },
+    {
+      "id": "ad559005f0428fe84230b386a1239be9c415f98ae476a769f35444ae75b23fc7",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2264/",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2264-2023",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Motion to override veto prevailed;, 2023-04-27: yea (tally 29–11); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a3402ec8dac1462cc03609350496a49ce14ec913b081ba21112f4b6d0f9e5e1d",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/SB5/",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-5-2023",
+      "act": "yea",
+      "motion": "Final Action - Passed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Final Action - Passed;, 2023-02-23: yea (tally 27–12); census gate: none.",
+      "subjects": [
+        "medication abortion telemedicine ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "70a9f9ee6eecf52887d49f0d99edea3c51f48eb58d764025fc11c0cc5ff809ce",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2020/b2019_20/measures/scr1613/",
+      "date": "2020-01-29",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1613-2019",
+      "act": "yea",
+      "motion": "Emergency Final Action - Adopted as amended by Required 2/3 Majority;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Emergency Final Action - Adopted as amended by Required 2/3 Majority;, 2020-01-29: yea (tally 28–12); census gate: none.",
+      "subjects": [
+        "constitutional amendment: no right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eef6f5ef1ece1e2b2a2de036cebb3d93aa89652754eb1eb62da4f22d9da7e73e",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-senate-district-10-candidates-on-the-issues-elections-244392/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "I believe President Biden won the 2020 election, fair and square. Thankfully, here in Kansas, we’ve had secure elections, due in large part to our strong Voter ID requirements.",
+      "note": "Mike Thompson, written answer to candidate questionnaire. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku search by name, step 28",
+        "fetched_at": "2026-12-24T08:06:28.424Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -654,6 +749,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mike Thompson\" Kansas state senator asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name or the same questionnaire"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2024/10/15/kansas-senate-district-10-candidates-on-the-issues-elections-244392/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:06:28.424Z",
+      "by": "haiku search by name, step 28"
     }
   ]
 }

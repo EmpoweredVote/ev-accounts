@@ -1,6 +1,47 @@
 {
   "politician_id": "1e25123b-7f6c-47c3-b597-bbd626c185ae",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1793e35653ea32602bf04e42433ac5da4412800cbaaac31d2da99c774d68e10c",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/utah/2019/9/19/20874786/us-mexico-border-tour-salt-lake-county-mayor-wilson-broken-system",
+      "date": "2019-09-19",
+      "date_precision": "day",
+      "passage": "one of the poorest countries in the nation to not only take care of their own people, but to take care of other refugees",
+      "note": "As county mayor, on people sent to Mexico to wait for their asylum court dates.",
+      "subjects": [
+        "Remain in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9db6f8f6392b6110891a760f937096fc231e9559891c80278ea2eeefa623f81e",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/utah/2019/9/19/20874786/us-mexico-border-tour-salt-lake-county-mayor-wilson-broken-system",
+      "date": "2019-09-19",
+      "date_precision": "day",
+      "passage": "They observed situations that created violence ... that were inhumane, a breakdown of the system",
+      "note": "Same interview, on border officials.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +57,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jenny Wilson\" Salt Lake County Utah asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jenny Wilson\" Salt Lake County Utah guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

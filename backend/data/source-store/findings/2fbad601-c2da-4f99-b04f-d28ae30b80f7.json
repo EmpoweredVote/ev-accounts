@@ -1151,6 +1151,125 @@
           "sha256": "d185d90de0a42af4c3ff8c668ddf003cdc494320695417615dc66dd9464612df"
         }
       }
+    },
+    {
+      "id": "4a4a0d0c93891f48072d744eff7ef314fcb9bcf64232e87e1cc669b67d5b24bb",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0930?ys=2025RS&search=True",
+      "date": "2025-03-15",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-930-2025",
+      "act": "yea",
+      "motion": "Bill is on Third Reading for Final Passage.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, Bill is on Third Reading for Final Passage., 2025-03-15: yea (tally 31–15); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f5d7bf3df470e28eff13fa30aa4afcd4f0345b284bc2f64f563ba5fe9808f4b3",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0169?ys=2026RS",
+      "date": "2026-02-09",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-169-2026",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, On Third Reading, 2026-02-09: yea (tally 32–11); census gate: none.",
+      "subjects": [
+        "emergency abortion care duty for hospitals"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "064abe43ab39d90280afc70764ab6be8b56f452ce4c06b5481da76e1dea044d5",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0848?ys=2025RS&search=True",
+      "date": "2025-02-28",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-848-2025",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, On Third Reading, 2025-02-28: yea (tally 29–15); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "16cd8ca287404a306b7305f0d4b233e665df1cf0eafb975595e7ccb40555f9d1",
+      "kind": "record",
+      "url": "https://www.theseventhstate.com/?p=14499",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "You have for months joined in cynical, politically motivated attempts to undermine the legitimate, free, and fair election that selected Joe Biden as the next President of the United States.",
+      "act": "signed",
+      "motion": "Signed: letter of Maryland legislators to Representative Andy Harris, January 11, 2021",
+      "note": "Letter of 84 members of the Maryland General Assembly to U.S. Representative Andy Harris, printed in full with all names on this page. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:27.994Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5835d76ade6ba51ba16162b0723d82067983055a9916f7adcaa7877b52609e83",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0962f.pdf",
+      "date": "2026-02-13",
+      "date_precision": "day",
+      "passage": "On January 6, 2021, a violent mob, incited by false claims of a stolen election, attacked the United States Capitol in an attempt to disrupt the peaceful transfer of presidential power guaranteed by the United States Constitution",
+      "act": "sponsor",
+      "motion": "MD SB 962 (2026): people convicted over January 6 may not serve in certain state roles",
+      "note": "The measure this person sponsored or cosponsored, from the legislature's list of sponsors. A cosponsor may have joined after the first day. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:27.994Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1248,6 +1367,34 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.theseventhstate.com/?p=14499",
+        "opened by script: https://mgaleg.maryland.gov/2026RS/bills/sb/sb0962f.pdf"
+      ],
+      "found": 2,
+      "at": "2026-12-24T04:20:27.994Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Carl Jackson\" Maryland state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

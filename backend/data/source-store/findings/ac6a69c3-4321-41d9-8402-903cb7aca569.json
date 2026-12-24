@@ -614,6 +614,26 @@
           "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
         }
       }
+    },
+    {
+      "id": "f0b1ac8d6c565582b8698e7968787665e90539f052759adf78a1efa415aa8bbe",
+      "kind": "own-words",
+      "url": "https://nkytribune.com/2022/10/election-22-nky-to-decide-two-state-senate-races-on-nov-8-williams-barton-frommeyer-heinrich/",
+      "date": "2022-10-14",
+      "date_precision": "day",
+      "passage": "I’m so focused on my own election. I’m for free and fair elections. I do believe information was withheld in that election.”",
+      "note": "Own answer about the 2020 presidential election. Asked what was withheld, this person named the effectiveness of a COVID-19 vaccine.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.218Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -681,6 +701,33 @@
       "found": 0,
       "at": "2026-11-14T14:08:58.895Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://nkytribune.com/2022/10/election-22-nky-to-decide-two-state-senate-races-on-nov-8-williams-barton-frommeyer-heinrich/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.218Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Shelley Funke Frommeyer\" Kentucky state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

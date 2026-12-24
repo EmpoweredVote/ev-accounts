@@ -349,6 +349,53 @@
           "sha256": "5a6ba0ce903baf62f5afceb28995591653e3571a14650033d412de0e8ea70866"
         }
       }
+    },
+    {
+      "id": "c5c1ef0d10be3845dd80cd11cc9e57660fa5e029f4a931443679a7e5881ba426",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/HD5245",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-HD-5245-2021",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-HD-5245-2021, An Act relative to restoring civil rights: rewrites the gun licensing law. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "license to carry",
+        "firearm identification card"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8874994aaab31e95b1c3b6772a7810cb60906bc1d8f7723a273dcba1224e22e3",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "nay",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: nay (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -402,6 +449,20 @@
       "found": 0,
       "at": "2026-11-01T01:51:33.701Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Steven Howitt\" Massachusetts state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

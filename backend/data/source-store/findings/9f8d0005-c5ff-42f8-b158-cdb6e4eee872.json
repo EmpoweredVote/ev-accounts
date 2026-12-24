@@ -3092,6 +3092,332 @@
         "fetched_at": "2026-12-23T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1973e1bfd2172cbd9a6d92a6d40d7569f2da20dd3c1de92d4dc48b960e1fb925",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1325?ys=2017RS",
+      "date": "2017-03-27",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1325-2017",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MD Senate, Third Reading, 2017-03-27: nay (tally 36–10); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil or natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MD-HB-1325-2017.introduced.txt",
+          "sha256": "0ab518fbb1e49579d194b24c24ec6f072fb55833a0e412d8053d1b1a77fca2a2"
+        }
+      }
+    },
+    {
+      "id": "67164b29dcfb60963798836de8965b2f87331788541e0bccb547edb18c5a35e0",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0862?ys=2017RS",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-862-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MD-SB-862-2017 (Open States sponsor list): Environment - Hydraulic Fracturing - Moratorium and Referenda.",
+      "subjects": [
+        "extends the pause on fracking permits by two years, to October 2019",
+        "bars fracking in any local jurisdiction unless its voters approve it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:47:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MD-SB-862-2017.introduced.txt",
+          "sha256": "599b2349ae70d5c29d30110da0af25d8c5ee4e1fa8d80113183cb678fcb36fb4"
+        }
+      }
+    },
+    {
+      "id": "f094ad34084149e8a9d024f2a009980c1c0bb8d73ade93a4d78934273119926c",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0930?ys=2025RS&search=True",
+      "date": "2025-03-15",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-930-2025",
+      "act": "nay",
+      "motion": "Bill is on Third Reading for Final Passage.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, Bill is on Third Reading for Final Passage., 2025-03-15: nay (tally 31–15); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "84ec56d919a6f7336093ad6a4d8e2466a981304c382c1bb5f2307af304949749",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0169?ys=2026RS",
+      "date": "2026-02-09",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-169-2026",
+      "act": "nay",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, On Third Reading, 2026-02-09: nay (tally 32–11); census gate: none.",
+      "subjects": [
+        "emergency abortion care duty for hospitals"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11acdd602714384504e5ec12d455aece2647c76bcf3e6a43719fe08f227a9dd9",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0848?ys=2025RS&search=True",
+      "date": "2025-02-28",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-848-2025",
+      "act": "nay",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, On Third Reading, 2025-02-28: nay (tally 29–15); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ae431a7fd9c631c0e827837b39a05892fdf3ec86d12a780916701b787a32a70d",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0975?ys=2024RS&search=True",
+      "date": "2024-03-27",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-975-2024",
+      "act": "nay",
+      "motion": "Bill is on Third Reading for Final Passage.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, Bill is on Third Reading for Final Passage., 2024-03-27: nay (tally 33–12); census gate: none.",
+      "subjects": [
+        "security grants for abortion-providing clinics"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b8c16449c36b94594475dc5677faf95f32c0c37c20748e1f527903a37e8e445c",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb1008?ys=2019RS",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-1008-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-SB-1008-2019 (Open States sponsor list): Abortions - Detection of Fetal Heartbeat (Keep Our Hearts Beating Act).",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MD-SB-1008-2019/MD-SB-1008-2019.introduced.txt",
+          "sha256": "023217b3ed95b3752983474c4e7956085e2fedc5e2343baea2cb06539343316c"
+        }
+      }
+    },
+    {
+      "id": "0c87d83972f6f5f76e41a7f3805cd8c52db7ff1e3bc3d5eaa6e8865f2c424adf",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0357?ys=2020RS&search=True",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-357-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-SB-357-2020 (Open States sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MD-SB-357-2020/MD-SB-357-2020.introduced.txt",
+          "sha256": "40aca7cc4a5014450f986841860f9f786906863811c31a88a021adc3a509eb6c"
+        }
+      }
+    },
+    {
+      "id": "c7122db77e4bdd9226f879706e633c9d91dd4d7dc3e542cfa552c3310d684209",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0449?ys=2018RS",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-449-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MD-SB-449-2018 (Open States sponsor list): Public Health - Abortions - Viability.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MD-SB-449-2018/MD-SB-449-2018.introduced.txt",
+          "sha256": "8b3b2214ee744c5c30f390c4ec668592ae6e86168ab48f3d62db377776036cc8"
+        }
+      }
+    },
+    {
+      "id": "ee74fdb700a2541019c3110a5701b1a3e47e4f1e35ba3774b4bf02f6e0b6d0cd",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0504?ys=2022RS&search=True",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-504-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-SB-504-2022 (Open States sponsor list): Equal Protection of Unborn Human Beings Act of 2022.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MD-SB-504-2022/MD-SB-504-2022.introduced.txt",
+          "sha256": "9473164f38382fa6b7fab1476ab4fde0beff87d1ae1dfbcc797332a7034502ab"
+        }
+      }
+    },
+    {
+      "id": "83dc90a4a3612697a0536b78b10c5652e7bde7b2884d43c594a0f50ec8c5eb9f",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0907?ys=2019RS",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-907-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MD-SB-907-2019 (Open States sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MD-SB-907-2019/MD-SB-907-2019.introduced.txt",
+          "sha256": "6725c3f0f54f5e25a8024412b5f4757d2cf7fcf401e5430b07bec29e171b7647"
+        }
+      }
+    },
+    {
+      "id": "a9b81363874e3c6701a36a4241e707b4a639035423fbc75cd6eef1280bbfec25",
+      "kind": "own-words",
+      "url": "https://marylandreporter.com/2021/01/04/marylands-lawmakers-weigh-in-on-gops-plan-to-block-bidens-win/",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "There’s many cases of fraud out there. People are not just making this up. And for people to wear blinders: ‘I’m sorry that you don’t want to see the truth.",
+      "note": "Own words on the plan to object to the 2020 electoral votes, asked if it was a mockery.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.012Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "405a6ff686ab76cad36dffbf88f0145dd128748fa7c816a859076ed2b22603bb",
+      "kind": "own-words",
+      "url": "https://marylandreporter.com/2021/01/04/marylands-lawmakers-weigh-in-on-gops-plan-to-block-bidens-win/",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "This is a case where it (fraud) has been so bad and so obvious that the mainstream media does not want to talk about it. Other people just want to ignore it and move on. And it’s sad. I think it needs to be talked about. I think it needs to be taken care of. And I don’t think it ever needs to happen again. And I think there needs to be accountability.",
+      "note": "Same interview.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.012Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -3120,6 +3446,33 @@
       "found": 1,
       "at": "2026-11-18T16:49:19.126Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://marylandreporter.com/2021/01/04/marylands-lawmakers-weigh-in-on-gops-plan-to-block-bidens-win/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T04:20:28.012Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Johnny Ray Salling\" Maryland state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

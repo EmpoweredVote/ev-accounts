@@ -102,6 +102,657 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "90a44a030479bb9bd9e4dd5de885613df793c7529e98895e1246b4bfc533e601",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2017-03-24",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "Senate Vote #244",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA Senate, Senate Vote #244, 2017-03-24: yea (tally 52–0); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "08ffc7a626f281c729e7a06b9ad283414d5f337921bca03a399be9cf512770ba",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2018-03-09",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "Senate Vote #593",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA Senate, Senate Vote #593, 2018-03-09: yea (tally 50–0); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "32cf3f8e074823975d5abf16c00d4af25bc1ee65d83f62ea16768a61318f26fa",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-22",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "nay",
+      "motion": "Final Senate vote listed as Senate Vote #227 (substitute passage)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Final Senate vote listed as Senate Vote #227 (substitute passage), 2019-03-22: nay (tally 34–18); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d509ac5b002cb8abb0e318d31207488cc5bdcf1e81bfd435ca2a4da48964d4c5",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/61731",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-456-2021",
+      "act": "nay",
+      "motion": "Passage By Substitute: Senate Vote #576",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #576, 2022-03-01: nay (tally 31–22); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "97177a67b59ba69e1ae05b287a70bc1252d3e2a3afcb9e5604fa5bd9d30f7071",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/38294",
+      "date": "2014-03-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-98-2014",
+      "act": "nay",
+      "motion": "Senate Vote #676",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Senate Vote #676, 2014-03-18: nay (tally 37–18); census gate: none.",
+      "subjects": [
+        "insurance coverage ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b0462d1449b00924ab8b9eafa7d04541a90281ff557bf19b1a932b98f4d4b233",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/63620",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-15-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-15-2023 (LegiScan sponsor list): \"Reproductive Freedom Act\"; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-SB-15-2023/GA-SB-15-2023.introduced.txt",
+          "sha256": "db9b7012cc61086a8f5982cead82fb80fd7811cd89e7611f2ce62b2f23d3744f"
+        }
+      }
+    },
+    {
+      "id": "6a2e0d16c85460056e27226ef862b7530b59671aaa54a098e51f375decf68148",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70721",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-246-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-246-2025 (LegiScan sponsor list): \"Reproductive Freedom Act\"; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-SB-246-2025/GA-SB-246-2025.introduced.txt",
+          "sha256": "702354680827e4575a634cbd00f4c18a3b6a57aeffe2e50724636f41c83eb709"
+        }
+      }
+    },
+    {
+      "id": "6fc51a893c5e9b8331cf68073b1b074d50c358edd1cd7863ea97ede931482039",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64336",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-SR-136-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SR-136-2023 (LegiScan sponsor list): Right to Reproductive Freedom; provide -CA.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-SR-136-2023/GA-SR-136-2023.introduced.txt",
+          "sha256": "39c652a797de5bc6d6d5a35e0bbd09ced60a5088a9811c58b3355c345c74af8f"
+        }
+      }
+    },
+    {
+      "id": "bad7e0215432b00bdfd253ea9a63fb88712bb5c91f3c7dbd810040300d449430",
+      "kind": "record",
+      "url": "https://www.wrdw.com/2026/01/28/augusta-state-senator-backs-second-amendment-after-pretti-shooting/?outputType=amp",
+      "date": "2026-01",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "co-signed Senate Resolution 605 reasserting Georgians' Second Amendment right after a fatal shooting by federal agents",
+      "note": "co-signed Senate Resolution 605 reasserting Georgians' Second Amendment right after a fatal shooting by federal agents The page says: Co-signing McLaurin’s resolution were state Sens. Kim Jackson from Stone Mountain; Derek Mallow from Savannah; Ed Harbison from Columbus; David Lucas from Macon; Freddie Powell Sims from Dawson;",
+      "subjects": [
+        "Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e693077f5262c07b79f819f46dad47adf720b4d362ae54c6a809d94df1aac0e7",
+      "kind": "own-words",
+      "url": "https://senatepress.net/tag/freddie-powell-sims",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am proud to have co-sponsored several pieces of legislation since the beginning of the Legislative Session, including Senate Bills (SB) 53 and 54. SB 53, sponsored by Sen. Emanuel Jones (D – Decatur), would increase public education on safe firearm storage for citizens. Senate Bill 54, also sponsored by Sen. Emanuel Jones, would establish a state-wide database for schools to use to report safety threats made to schools. Addressing gun violence is vital not only to the well-being of our students but to all Georgians. We must provide all students with the safest possible learning environment.",
+      "note": "Senate press office column under her name on co-sponsoring safe firearm storage and school threat bills",
+      "subjects": [
+        "safe storage",
+        "school safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c18eef2553894ba3869d14a46638c4e1a29f54934a5e24ba8dc921adb39558cb",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69754",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-66-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-66-2025 (LegiScan sponsor list): SB66 (2025-2026 Regular Session): Crimes; persons convicted of misdemeanor crimes of family violence from receiving, possessing, or transporting a firearm; prohibit.",
+      "subjects": [
+        "gun ban for misdemeanor family-violence convictions",
+        "gun ban for people under a family violence protective order",
+        "surrender of firearms to a licensed dealer within 24 hours"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official legis.ga.gov PDF of the version named in note (via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-12T01:05:59.946376Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-SB-66-2025.introduced.pdf",
+          "sha256": "6326e41ecb8d6831df282a034cf07a8385a0e63682964c9f3404bd3d0352ca95"
+        }
+      }
+    },
+    {
+      "id": "40663a66a69a1baf4ae0105d505d960681701416491521c1cff62ba98db6f8e4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/73161",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-499-2025",
+      "act": "nay",
+      "motion": "Passage By Substitute: Senate Vote #686",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #686, 2026-03-06: nay (tally 30–20); census gate: none.",
+      "subjects": [
+        "general ban on possessing silencers repealed",
+        "silencer offence kept only for people barred from firearms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official legis.ga.gov PDF of the version named in note (via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-12T01:05:59.946376Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-SB-499-2025.comm-sub.pdf",
+          "sha256": "9bd024fd2d64c29b3394a0fe59315418fd91f93aea89bb156b92369c35534b6e"
+        }
+      }
+    },
+    {
+      "id": "ddb3b4044b71cd0763ec3a37a76d5d0e41ca7a2e190740d43362691d9944560c",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50371",
+      "date": "2017-03-28",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-292-2017",
+      "act": "nay",
+      "motion": "Senate Vote #261",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "GA Senate, Senate Vote #261, 2017-03-28: nay (tally 37–16); census gate: none.",
+      "subjects": [
+        "out-of-state carry licenses recognized only for non-residents",
+        "new residents get 90 days to carry before getting a Georgia license",
+        "retired law enforcement officers may carry anywhere in the state",
+        "faster license checks and replacement licenses",
+        "civil immunity for firearm instructors",
+        "banks barred from refusing service to firearms businesses"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official legis.ga.gov PDF of the version named in note (via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-12T01:05:59.946376Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-HB-292-2017.enrolled.pdf",
+          "sha256": "7bc498345ee67aff5fa921dfce0d695223ee8c2e64bbd6fb11783d34d38e5faa"
+        }
+      }
+    },
+    {
+      "id": "ebe79e5f7df16125fb8110628d7be90502724cd9fc42dea2c11520c4ddc958e6",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69414",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-19-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-19-2025 (LegiScan sponsor list): SB19 (2025-2026 Regular Session): Brady Law Regulations; purchase or transfer of certain firearms; require a ten-day waiting period.",
+      "subjects": [
+        "ten-day waiting period for semiautomatic assault weapons",
+        "definition of semiautomatic assault weapon",
+        "felony for dealers or buyers who evade it"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official legis.ga.gov PDF of the version named in note (via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-12T01:05:59.946376Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-SB-19-2025.introduced.pdf",
+          "sha256": "84b5cfa20886a58636f87970ab00bccca25312366306140db48c0d0f9a0fe415"
+        }
+      }
+    },
+    {
+      "id": "e51993169f46b8024143778633a129f2fa0e2802e10c38dec87f660cefcc5de2",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69889",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-92-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-92-2025 (LegiScan sponsor list): SB92 (2025-2026 Regular Session): \"Georgia Red Flag Protective Order Act\"; enact.",
+      "subjects": [
+        "court orders removing guns from people who pose a significant danger",
+        "family members or police may petition",
+        "temporary order before hearing; final order up to 12 months",
+        "guns returned only after a background check"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official legis.ga.gov PDF of the version named in note (via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-12T01:05:59.946376Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-SB-92-2025.introduced.pdf",
+          "sha256": "562f70c3ae58f6967fe44c8f47807daacb8d9f2df1873dcc62b478140c53a017"
+        }
+      }
+    },
+    {
+      "id": "709bccc64fe02de1e09aa087b126a1d1c46cc50bb238d0a7cf79ba20f7e74e84",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50346",
+      "date": "2017-03-28",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-280-2017",
+      "act": "nay",
+      "motion": "Senate Vote #262",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "GA Senate, Senate Vote #262, 2017-03-28: nay (tally 32–22); census gate: none.",
+      "subjects": [
+        "license holders may carry concealed handguns on public college campuses",
+        "exceptions for dorms, athletics, childcare, offices",
+        "first offense in excluded spaces fined $25"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official legis.ga.gov PDF of the version named in note (via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-12T01:05:59.946376Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-HB-280-2017.enrolled.pdf",
+          "sha256": "908c9be0b0cc1206f2ef757194a36b74dbb222e9e5f44164ed0fe9d6dcc66c6e"
+        }
+      }
+    },
+    {
+      "id": "fbd78c617d0e79d09e194b6f6ddc088a9772f2381ffba7f509ba6ce017c5ef6b",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50346",
+      "date": "2017-03-31",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-280-2017",
+      "act": "nay",
+      "motion": "Senate Vote #385",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "GA Senate, Senate Vote #385, 2017-03-31: nay (tally 33–21); census gate: none.",
+      "subjects": [
+        "license holders may carry concealed handguns on public college campuses",
+        "exceptions for dorms, athletics, childcare, offices",
+        "first offense in excluded spaces fined $25"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official legis.ga.gov PDF of the version named in note (via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-12T01:05:59.946376Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-HB-280-2017.enrolled.pdf",
+          "sha256": "908c9be0b0cc1206f2ef757194a36b74dbb222e9e5f44164ed0fe9d6dcc66c6e"
+        }
+      }
+    },
+    {
+      "id": "0d3038b300b23a889f5f51ba7a88000cab85a2d8715e69464693b93aa7fb10a6",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/47863",
+      "date": "2016-03-11",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-859-2015",
+      "act": "nay",
+      "motion": "Senate Vote #584",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "GA Senate, Senate Vote #584, 2016-03-11: nay (tally 37–17); census gate: none.",
+      "subjects": [
+        "concealed handguns allowed for license holders on public college campuses",
+        "athletic events and student housing excluded"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official legis.ga.gov PDF of the version named in note (via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-12T01:05:59.946376Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-HB-859-2015.enrolled.pdf",
+          "sha256": "21f9f2dbcc37111b269cb26519e6550f6c2d1341abde65a7c253cc5679a913f4"
+        }
+      }
+    },
+    {
+      "id": "d55ae0472a31c2ee0656cb12bcea36137c9e491bf9ba7915d5a7c0e08ca9e88c",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/60797",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-319-2021",
+      "act": "nay",
+      "motion": "Passage: Senate Vote #565",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "GA Senate, Passage: Senate Vote #565, 2022-02-28: nay (tally 34–22); census gate: none.",
+      "subjects": [
+        "carry license no longer required to carry a handgun",
+        "\"lawful weapons carrier\" replaces license holder across carry laws",
+        "police cannot stop a person only to check for a license"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official legis.ga.gov PDF of the version named in note (via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-12T01:05:59.946376Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-SB-319-2021.enrolled.pdf",
+          "sha256": "17943534917a39ee671fab99d8120acebcc4e61921a039e7c8f5bb13fc72114d"
+        }
+      }
+    },
+    {
+      "id": "cd86d0b042f6ff22ef762d76ba41891017560813090142fc416f103d0cf6f974",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/60797",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-319-2021",
+      "act": "nay",
+      "motion": "Agree To House Substitute: Senate Vote #783",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "GA Senate, Agree To House Substitute: Senate Vote #783, 2022-04-01: nay (tally 34–22); census gate: none.",
+      "subjects": [
+        "carry license no longer required to carry a handgun",
+        "\"lawful weapons carrier\" replaces license holder across carry laws",
+        "police cannot stop a person only to check for a license"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official legis.ga.gov PDF of the version named in note (via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-12T01:05:59.946376Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-SB-319-2021.enrolled.pdf",
+          "sha256": "17943534917a39ee671fab99d8120acebcc4e61921a039e7c8f5bb13fc72114d"
+        }
+      }
+    },
+    {
+      "id": "a37a7d1342aff771c348f1a29791d8344479826da45ccc9d5c99de767cbb5a8a",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59180",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-218-2021",
+      "act": "nay",
+      "motion": "Passage By Substitute: Senate Vote #342",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #342, 2021-03-29: nay (tally 34–18); census gate: none.",
+      "subjects": [
+        "Georgia honors carry licenses from any other state that honors its own",
+        "Attorney General must make reciprocity agreements with states that require one",
+        "90-day carry window for new residents holding another state's license"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official legis.ga.gov PDF of the version named in note (via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-12T01:05:59.946376Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-HB-218-2021.enrolled.pdf",
+          "sha256": "35053f645a4fe0d4cb64700443e051921e643e6f8f93fc6836b1613d11b098ce"
+        }
+      }
+    },
+    {
+      "id": "b4709312ad70020e5776333c19bb1b5f68c876ea7198fd5f44bff3a7024578f7",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/61177",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-344-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-344-2021 (LegiScan sponsor list): SB344 (2021-2022 Regular Session): Carrying and Possessing of Firearms; training to possess a handgun or long gun; require.",
+      "subjects": [
+        "training course required to possess a firearm",
+        "secure storage duty with misdemeanor for failure",
+        "misdemeanor for possessing without training"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official legis.ga.gov PDF of the version named in note (via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-12T01:05:59.946376Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-SB-344-2021.introduced.pdf",
+          "sha256": "a6e7ddd8e47f7926b04e2318740952bf0e31a2c82e69a34e28ab552c62509eea"
+        }
+      }
+    },
+    {
+      "id": "5c5f25b97bdf22b408951f6d5edb19f16ec0235cfefe98ef92536c176747af55",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/48602",
+      "date": "2016-03-22",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-1060-2015",
+      "act": "nay",
+      "motion": "Senate Vote #667",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "GA Senate, Senate Vote #667, 2016-03-22: nay (tally 37–18); census gate: none.",
+      "subjects": [
+        "banks barred from refusing service to firearms businesses",
+        "new residents may carry for 90 days",
+        "license holders leaving a place of worship when told are not in violation",
+        "people may petition to clear hospitalization record used in gun checks",
+        "firearm instructors immune from civil liability"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official legis.ga.gov PDF of the version named in note (via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-12T01:05:59.946376Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-HB-1060-2015.enrolled.pdf",
+          "sha256": "7eceeb8c0f6a0aa7ee24f97fefb9cf963598fcaade1a31e20df2ef398bfbae0d"
+        }
+      }
     }
   ],
   "searches": [
@@ -171,6 +822,49 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Freddie Powell Sims\" Georgia state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Freddie Powell Sims\" Georgia state senator guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 13,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }

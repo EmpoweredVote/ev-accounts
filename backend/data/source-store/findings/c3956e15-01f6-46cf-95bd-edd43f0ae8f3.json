@@ -268,6 +268,68 @@
         "fetched_at": "2026-12-23T13:48:20.052Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "38e6aab87177a4d60cfff6b490558965f419f3ec644a359eafe4b894f30ad0aa",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/bidens-border-policies-would-likely-extended-swing-state-dem-governor-new-nominee",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "We need comprehensive immigration reform, we need to have a secure border. And I think we also need to make sure those who follow the rules get a pathway to citizenship. Republicans and Democrats alike have failed to solve this problem over many administrations.",
+      "note": "Remarks on Sirius XM calling for immigration reform and a secure border",
+      "subjects": [
+        "border security",
+        "immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "31e25e4167ae9a9ebee465d81ffde57c4a7e6f25dc592154a5cf2f3d304d5487",
+      "kind": "own-words",
+      "url": "https://insideclimatenews.org/news/03112023/shapiro-orders-new-controls-on-the-oil-and-gas-industry-in-pennsylvania-targeting-methane-emissions-and-drilling-chemicals/",
+      "date": "2023-11-03",
+      "date_precision": "day",
+      "passage": "a new standard for Pennsylvania’s natural gas to be produced in the most responsible and sustainable way",
+      "note": "Press release on their directive to the state environmental agency about gas drilling rules.",
+      "subjects": [
+        "natural gas production",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "48f3b9e490737885f45d20cee2ab2c422bc7939ae9a2c2e9bdd3c57267d595d4",
+      "kind": "own-words",
+      "url": "https://stateimpact.npr.org/pennsylvania/2023/11/02/josh-shapiro-announces-first-of-its-kind-agreement-with-cnx-on-fracking-health-measures-says-new-regulations-coming",
+      "date": "2023-11-02",
+      "date_precision": "day",
+      "passage": "We need to bring transparency to this process, collect more data so we can ensure that we have the necessary and appropriate protections in place,",
+      "note": "On the agreement with a gas company about monitoring at fracking sites.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -378,6 +440,36 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Josh Shapiro\" Pennsylvania governor OR \"attorney general\" asylum seekers border limits: finished",
+        "search 2 \"Josh Shapiro\" asylum \"Remain in Mexico\" OR \"border bill\" OR \"executive order\" OR \"crossed illegally\": finished"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Josh Shapiro\" Pennsylvania governor oil gas coal drilling permits statement: finished",
+        "search 2 \"Josh Shapiro\" public lands drilling fracking coal mining governor said: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

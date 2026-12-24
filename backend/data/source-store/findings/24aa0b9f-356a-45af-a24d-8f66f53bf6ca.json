@@ -223,6 +223,32 @@
           "sha256": "a59a8cbd55e1bcd600d6b3c0136910ee8e93caa144a5a740214b0602bb12d84b"
         }
       }
+    },
+    {
+      "id": "97fbddb18a088f213878ed90233d866d5fcf3d32a7ee79b2c72267ed5f75dcd8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H509",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-H-509-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of NC-H-509-2025 (LegiScan sponsor list): Right to Reproductive Freedom Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-509-2025/NC-H-509-2025.amended.txt",
+          "sha256": "a220939eba1862827f2f5dc08f16213a66ca51d84954eeb1fc8fbb3340c77b8f"
+        }
+      }
     }
   ],
   "searches": [
@@ -377,6 +403,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Aisha Dew\" North Carolina state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

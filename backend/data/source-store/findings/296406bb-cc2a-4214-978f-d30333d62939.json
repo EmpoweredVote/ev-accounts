@@ -359,6 +359,135 @@
         "fetched_at": "2026-11-01T01:40:48.326Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3aa12a20878a9b2bf97de114b6cd7c6649ade0673b669137d4d50a35086a7b31",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S1671",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-1671-2025",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-S-1671-2025, An Act relative to firearm laws: repeals chapter 135 of the Acts of 2024. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "repeal of the 2024 firearms law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "607f1eb0e4852d49dc340dd7d1ab7e041917bca157ef8e5b7b0f80c37865ceee",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S1672",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-1672-2025",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-S-1672-2025, An Act relative to registration of guns: repeals section 32 of chapter 135 of the Acts of 2024. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "gun registration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3779af1a3d333b01dc0c7b804db7474b31662fe04cc9224a67ef591a434851a8",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S1677",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-1677-2025",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-S-1677-2025, An Act relative to semiautomatic rifles and shotguns: repeals section 44 of chapter 135 of the Acts of 2024. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "semiautomatic rifles and shotguns",
+        "firearm identification card"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c5c1ef0d10be3845dd80cd11cc9e57660fa5e029f4a931443679a7e5881ba426",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/HD5245",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-HD-5245-2021",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-HD-5245-2021, An Act relative to restoring civil rights: rewrites the gun licensing law. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "license to carry",
+        "firearm identification card"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3e1b75493635460259a19b9e1f2b6976de6c77523bdfd5389f31b51ab5b093e8",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H860",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-860-2023",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-H-860-2023, An Act eliminating the handgun prohibition while hunting. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "handgun carry while hunting"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cfbc90ceb092979ed7f25e0c43deeae835fa58bdbebb92f0af69307d7d94b37c",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H2665",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2665-2025",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-H-2665-2025, An Act relative to access to constitutional rights: fingerprint rules for gun licences and cards. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "license to carry",
+        "firearm identification card"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -407,6 +536,20 @@
       "found": 1,
       "at": "2026-11-01T01:40:48.326Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kelly Pease\" Massachusetts state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

@@ -648,6 +648,251 @@
           "sha256": "7418514af6e3ef6a9ee356de13ca9c4d87021df738444e282fcebb0f0e8b988d"
         }
       }
+    },
+    {
+      "id": "e316609d6accd61a3d0b751dcf63fa852cc606fdfe3ccb53b1ea318e92c49c5a",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb148.html",
+      "date": "2019-02-15",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-148-2019",
+      "act": "yea",
+      "motion": "passage with House Committee Substitute 1 (RCS 44)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, passage with House Committee Substitute 1 (RCS 44), 2019-02-15: yea (tally 69–20); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a91aa28faa37ea155135d1d47d98490c20e62ecb454d6bf99c842a7e9c5f608b",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/22RS/hb3.html",
+      "date": "2022-04-13",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-3-2022",
+      "act": "yea",
+      "motion": "veto override (RCS 541)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, veto override (RCS 541), 2022-04-13: yea (tally 76–21); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30c9e891feb312c57d8d197dea11514b57b22a71180b3c617bd8c787b4cf1583",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/sb9.html",
+      "date": "2019-03-14",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2019",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 366",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 366, 2019-03-14: yea (tally 71–19); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-SB-9-2019/KY-SB-9-2019.introduced.txt",
+          "sha256": "6d7c0d2b7e82bb48d51d60d30987777394b643f4bbb62b81791841a862fa0121"
+        }
+      }
+    },
+    {
+      "id": "f3906a4e19d1814c67e1637280d1d6870c0ded8efc42bec1f606f5341d4bcd94",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb5.html",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-5-2019",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 145",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 145, 2019-02-26: yea (tally 67–25); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f32d3a854c1eda8cfb01980f1bfea4c622d8df7788eec1ded4e95ce2fbdd7b49",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/hb91.html",
+      "date": "2021-02-25",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-91-2021",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 127",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 127, 2021-02-25: yea (tally 76–20); census gate: none.",
+      "subjects": [
+        "constitutional amendment: no right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "93a1e73c73c8ae03abbc1a5b4445b9e724dc1f84d10d4baab2239e30fce3d86f",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20RS/sb9.html",
+      "date": "2020-04-15",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2020",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 382",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 382, 2020-04-15: yea (tally 70–16); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6eceb00840b2fedb4c6dfbae2f59fb2139f461152ce3ee98a01b8827dbc50a53",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/sb9.html",
+      "date": "2021-01-09",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2021",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 22",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 22, 2021-01-09: yea (tally 76–18); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8d38c6fe3f38055b2633e88614e6c3a777bf5a1229b76aeefa4ba23d685fc730",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb148.html",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-148-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-148-2019 (LegiScan sponsor list): HB 148 (Human Life Protection Act), Acts ch. 152 (2019 Regular Session) — Trigger ban: Class D felony to give or use means 'with the specific intent of causing or abetting the termination of the life of an unborn human being'; physician exception for death or serious permanent impairment of a life-s.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "79f67156fad5ccf9b8c8d614643c146f539a591deaf8e2948014fe21084efc64",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/22RS/hb3.html",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-3-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-3-2022 (LegiScan sponsor list): HB 3 (Humanity in Healthcare Act of 2022), Acts ch. 210 (2022 Regular Session) — Omnibus abortion bill: lowers the 'pain-capable' limit from 20 to 15 weeks (with an affirmative defense for life or serious risk of major bodily function), plus medication-abortion rules, parental consent for minors, fa.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b4a137374d17501ec3c2fc37c7858246b08b1f09bf18b0cb629d17f574ec26c3",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb5.html",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-5-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-5-2019 (LegiScan sponsor list): AN ACT relating to the human rights of unborn children to not be discriminated against and declaring an emergency..",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -664,6 +909,20 @@
       "found": 5,
       "at": "2026-11-11T21:12:46.599Z",
       "by": "identity-ky-2026-11-11"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Scott Lewis\" Kentucky state representative asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

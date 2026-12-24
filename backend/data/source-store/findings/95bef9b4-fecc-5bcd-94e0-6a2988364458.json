@@ -1,6 +1,32 @@
 {
   "politician_id": "95bef9b4-fecc-5bcd-94e0-6a2988364458",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1eaa74678d4f85c6bf3a2ba2346e304aa21e2f630c3ea12aaaf037b4fd78c0cb",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2017/bills/house/1071/",
+      "date": "2017-04-21",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1071-2017",
+      "act": "yea",
+      "motion": "floor vote, IN House: conference committee report, 74-26",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Indiana House: yea on IN-HB-1071-2017, 2017-04-21 (final vote, conference committee report, 74-26). IN-HB-1071-2017 lets a person protected by a civil protection order carry a handgun without a license for up to 60 days, and tells the state police to speed up that person's license application. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +42,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dave Wolkins\" Kosciusko County Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Dave Wolkins\" Kosciusko County Indiana guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "5ed0cfd6-c7d1-4597-9855-34d7643edc6f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ea524cfc13f55d8ff747d965bb7f1c857143aaa4cb9c9294f8ffcd724e396bff",
+      "kind": "own-words",
+      "url": "https://kingcounty.gov/ko-kr/dept/council/governance-leadership/county-council/newsroom/archived-news/2021/january/1-6-rd-statement-dc-riots",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“Democracy is fragile and we have an obligation to future generations to ensure that the will of the majority is honored in the United States, whether we agree with the outcome or not.",
+      "note": "Statement on the day of the attack on the U.S. Capitol, \"as Congress worked to confirm the results of the November election\" (words of the county newsroom). The rest of the statement asks the President to call for an end to the riots.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-opus-5-6",
+        "fetched_at": "2026-12-24T12:08:52.021Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +38,48 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Reagan Dunn\" King County Washington asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Reagan Dunn\" King County Washington guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 2 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://kingcounty.gov/ko-kr/dept/council/governance-leadership/county-council/newsroom/archived-news/2021/january/1-6-rd-statement-dc-riots"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:08:52.021Z",
+      "by": "claude-opus-5-6"
     }
   ]
 }

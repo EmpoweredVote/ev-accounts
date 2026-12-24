@@ -1,6 +1,151 @@
 {
   "politician_id": "3dad7cae-7ae6-49df-a095-39314cacee50",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9f2d9b9e97ef222198c8a49b9b5e43d7f6d643c6700bab60f93c8dd47d75df8a",
+      "kind": "record",
+      "url": "https://www.dallascounty.org/Assets/uploads/docs/district-attorney/press-release/2021/010821-FJP-Joint-Statement-on-Capitol-Attack.pdf",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "the sitting president incited a mob to defy the results of a fair and free election in an attempted coup",
+      "act": "signed",
+      "motion": "Signed: joint statement of elected prosecutors on the attack on the U.S. Capitol, January 8, 2021",
+      "note": "Joint statement of elected prosecutors, printed in full with every signer and office in this file. A signer may hold another office now. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.260Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1bc61ffec6644123f5d6fbfd9af1eff027169ae2af626424f507cc946ee717e5",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/minnesota/news/ramsey-county-leaders-take-shots-at-lawmakers-aim-at-solutions-for-gun-safety",
+      "date": "2022-06-15",
+      "date_precision": "day",
+      "passage": "This proliferation of guns needs to be addressed, and we have to also call out the fact of what's standing in the way of this legislation being passed is a small special interest group",
+      "note": "Press conference urging state and federal lawmakers to pass background check and assault weapon sales limits",
+      "subjects": [
+        "background checks",
+        "assault weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b3606392643f9a51dd3a25f9f380e0b7ae6a579c5b5a2706a6a69c5c5cd9e2ef",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/wccoradio/news/local/ramsey-county-attorney-calls-for-more-gun-safety-measures",
+      "date": "2024-06-17",
+      "date_precision": "day",
+      "passage": "A big part of the solution is actually getting our elected officials who represent us in Washington D.C. to recognize that the vast majority of the public wants reasonable, safe regulation",
+      "note": "Call for federal gun safety regulation after domestic shooting deaths",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9260332fc06964a19f5b48b0199b5512185628fb0c7aef0809cbea25b11ad000",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2024/11/08/we-can-save-lives-ramsey-county-prosecutor-pushes-use-of-red-flag-gun-law",
+      "date": "2024-11-08",
+      "date_precision": "day",
+      "passage": "We want to be intentional about how we receive this information, then most importantly make sure that when we receive that information that we’re actually going to do something about it",
+      "note": "News conference on the county attorney's office seeking extreme-risk protection orders from police referrals",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "01c60f36e9cfe3b25db8a2882b49c1b93b5de310cef3e07912ce80840128558a",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2024/11/08/we-can-save-lives-ramsey-county-prosecutor-pushes-use-of-red-flag-gun-law",
+      "date": "2024-11-08",
+      "date_precision": "day",
+      "passage": "We’re going to cooperate, and at the end of the day do everything we can to prevent tragedies from happening and look at our work as potential homicide or suicide prevention",
+      "note": "News conference on use of the state red-flag law",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9ce3dd97d5aa6a5a154827bd22dd6353b1fbfb66649e7686cc4b3fefb80f46b9",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/wccoradio/news/local/ramsey-county-attorney-calls-for-more-gun-safety-measures",
+      "date": "2024-06-17",
+      "date_precision": "day",
+      "passage": "It is too often that is the case where easy access to guns, guns that are not safely stored or secured, have resulted in tragic situations",
+      "note": "Remarks on gun access and safe storage",
+      "subjects": [
+        "safe storage",
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "022bc2eaf45151bf4266f2445e951e8dc576cefcc6e27b10c88f5e8d57855905",
+      "kind": "own-words",
+      "url": "https://kstp.com/kstp-news/top-news/ramsey-county-leaders-to-highlight-gun-safety-initiative-call-for-state-and-federal-action/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A gun lock can be the difference between life and death if a child accidentally gets a hold of a firearm",
+      "note": "Statement on the county gun safety initiative and keeping guns from children",
+      "subjects": [
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +161,48 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Choi\" Ramsey County Minnesota asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.dallascounty.org/Assets/uploads/docs/district-attorney/press-release/2021/010821-FJP-Joint-Statement-on-Capitol-Attack.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.260Z",
+      "by": "stage5-step25"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"John Choi\" Ramsey County Minnesota guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 6 passages or acts kept"
+      ],
+      "found": 6,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

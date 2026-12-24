@@ -72,6 +72,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   official page. On a motion to accept a report **against** a bill, a No keeps the bill alive: say so in those words.
 - **Search each person once per topic per season.** Everyone on the roster gets an own-words search, including
   people a vote on file already places: a vote saves the record search, not the own-words search.
+  Before leaving someone out because another person won the seat, match winners whose race row has no politician id by
+  name within the same government: gun-policy had left out 12 re-elected officials as "seat won by ?" (2026-12-24).
 - **Searching and coding are separate passes.** The searcher saves what it finds and decides nothing; the coder
   reads only the saved findings.
 - **Subagents.** Stage 5 runs searchers and coders as subagents, unlike research-stances STEP 1, because no one can
@@ -142,6 +144,14 @@ list, not a disagreement, for votes the table does not hold: former legislators 
 sessions load sitting members only, ADR 0010), members whose Open States vote has no person id, and sitting members
 with no LegiScan link in a LegiScan session. Those keep their hand finding. WA gun-policy, 2026-12-05: 117 roll calls
 paired, 0 not matched, 0 disagree, 32 findings added, 371 hand only (14 people, all of those three kinds).
+
+**Earlier offices (2026-12-24, fossil-fuels step 21).** The pre-fill matches a vote only to the people of its own unit, so
+a member of Congress who sat in a state legislature has none of those votes on file. After each state's bills are in the
+store, and before federal is coded or coded again, run `earlier_offices.py --topic <key> --stage5 <stage5> --homes <tsv>`
+(tools README). Exit 1 = acts are missing: file them, then code those people. The other way round, look up the federal
+votes of every state official with a `bioguide` id in `essentials.legislative_politician_id_map`, and read the stored
+sponsor lists of the federal bills for their names. `essentials.legislative_*` alone is not enough: it holds few former
+members (fossil-fuels: 152 acts from the database, 112 more from our own bill files).
 
 ### 3. Search, one unit at a time
 
@@ -367,6 +377,12 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   cite the old one first.
 - **Floor debate as evidence.** Pennsylvania's journals print floor remarks as text; Georgia keeps video only.
   Read `robots.txt` before fetching from any video host (palegis' Sliq player says `Disallow: /`).
+- **Searches by name: read `robots.txt` before a script opens pages.** Read it at the bare and the `www` address; the
+  stricter one counts. A site that names ClaudeBot, Claude-User, Claude-Web or anthropic-ai is a refusal (iVoterGuide is
+  one). On a page about one person keep every passage: a questionnaire prints the name once, at the top.
+- **Ballotpedia words: check them before the readers.** After storing findings run `npx tsx
+  scripts/stage5/check-survey-passages.ts --topic <key> --pages <saved page folders>`. It refuses campaign-site text that
+  Ballotpedia only reprints. The gate does not see "fits no rung" rows, so nothing else checks those.
 - **Reasoning text is voter-facing.** When a store fix changes a fact that seated reasoning repeats, search the
   codes for the phrase and fix each row with a guarded text-only migration (CA_0355, CA_0357), not a batch
   re-write, which would send the rows back to review.
@@ -691,7 +707,7 @@ prints no party by the names. Otherwise cite a LegiScan line instead. The legisl
 | AZ | the vote API prints `"Party":"R"` by each name (the sweep misses it) | LegiScan lines |
 | MI | journal snippets mis-decoded, or cut from the attendance list | LegiScan lines |
 | IN | iga.in.gov is a JavaScript app to a plain fetch; the official MyIGA API reads it (2026-11-02) | official roll-call lines (`iga-votes.ts`, below); LegiScan as before when `IGA_API_KEY` is unset |
-| MA | House roll-call PDFs print a vote mark and a surname only (an initial where two share it); LegiScan has no record of some House roll calls | official roll-call lines (`ma-rollcall-votes.ts`, below) |
+| MA | House roll-call PDFs print a vote mark and a surname only (an initial where two share it); LegiScan has no record of some House roll calls | official roll-call lines (`ma-rollcall-votes.ts`, below). With `votes: ma`, sponsor lines are not looked up: when the gate says a co-sponsored bill page has no snippet, cite the same bill's official PDF (`/Bills/<court>/<bill>.pdf`), whose sponsor table names the person (2026-12-23) |
 | TX | robots-blocked bill pages | LegiScan lane (PR #1218) |
 | UT | roll-call pages barred by robots.txt since 2026-11-23 | LegiScan copies on disk for 2025 and 2026; the official journals for earlier years, through `official-records.json` (`official-lines.ts`, tools README) |
 | OH | the vote pages print a party letter by each name; the legislature's API lists member ids only | LegiScan lines (`state_legiscan.py … --session-start odd` for sponsor pages); HB 458's 2022-12-14 House vote is not in LegiScan |
@@ -951,7 +967,10 @@ built by code from the findings' own URLs. The summary is the profile's paragrap
 and the reference list is its `sources`. It has **no direction marker and no effect on the compass**: a person with
 no rung keeps an empty spoke. A `doesnt-fit` summary ends with one more sentence, with no marker, saying in plain words
 why the evidence does not place the person (`"why": true`; Chris Andrews, 2026-12-22): the reason comes from the code's
-open note, the lint requires it, and both checkers judge it (rule 12). Design, the seven writing rules (§5), the check (§6) and storage (§7):
+open note, the lint requires it, and both checkers judge it (rule 12). A **seated** person's summary names any act or
+statement that could point to another rung and says in the same sentence why it weighed less, without naming a rung
+(Chris Andrews, 2026-12-23; rule 3 of the writer and checker templates; it replaces "nothing may point to the other
+side" in the design). Design, the seven writing rules (§5), the check (§6) and storage (§7):
 `docs/superpowers/specs/2026-11-22-position-summaries-and-local-officials-design.md`. Rulings: RULINGS.md, "Position
 summaries". Everything is written to the **draft** season; voters see it when the season opens, and a blank
 (`value = 0`) shows its summary only when it is a checked summary (its `summary_sha256` matches the stored text).
@@ -1146,3 +1165,38 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    seats stay `row-held` items) and a `fault` item names the misses and the fix you recommend: the coder prompt, the
    annex, or the rungs.
 
+### 9. Pages to open with the runner (the topic's last step)
+
+Many pages refuse our tools: a site bars automated readers, answers 403, or gives a script no text. Those pages are
+gaps, and a person can open them (Chris Andrews, 2026-12-24). So every topic ends with one list, opened one page at a time.
+
+1. **Keep the list as you go.** Every page that could not be read is saved when it happens: `blocked: <url> <title> (<why>)`
+   in the search's `places`, or in the searcher file and the closed list when a script opens the pages. A lead without a
+   page goes in a `leads-not-coded.tsv` (`state`, `who`, `lead`). 🔴 A page nobody read is never "nothing found".
+2. **Build it** when the searches are done (and again any time; finished rows keep their result):
+
+   ```bash
+   python3 -I scripts/stage5/unread_pages.py list --topic <key> --words "<regex>" --out <stage5>/unread-pages.tsv \
+     --codes <stage5>/codes --roster <stage5>/roster.tsv [--pages "<glob>" --saved <dir> --closed <json>] [--leads "<glob>"]
+   ```
+
+   `--words` are words that show a page may hold the person's view on **this question**, not words that only name the
+   subject. Keep them in `<stage5>/unread-words.txt`. People already on a rung are left out.
+3. **Clear the plain misses first.** Read the titles of priorities 0 and 1 and mark the ones about something else
+   `done --result skip`. Aim for 60 pages or fewer. Tell the runner the number, with the best five.
+4. **Open them together.** An unattended run stops here with a `NEEDS CHRIS` line: this step needs the runner present.
+   `unread_pages.py next` gives the page; open it in the visible Playwright browser, one page, then wait. The runner
+   says go on, skip or stop. A sign-in, a payment or a "prove you are human" page is the runner's to do or to leave;
+   never get round one, and never loop over the list by script.
+5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
+   speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
+   was read with the runner on that date, then `done --result words`. Other results: `nothing`, `not-them`, `closed`, `gone`.
+6. **Code, write and explain** these people as any others: two blind readers, never the person who opened the page. Our
+   checker cannot fetch the page again, so a placement goes through `approve-batch.ts --hand-checked`. That flag says a
+   person saw the words on the page: use it only for rows of this list with result `words`.
+7. **A blank over an old rung whose own source is such a page** (ruling 2026-12-24, voting-rights): open that exact address
+   by hand, save it with its `Address:` and `Opened:` lines, list it in a manifest, and run the verifier with
+   `--hand-opened <manifest>`. The program takes the page as examined, never visits it, and writes the date on the review
+   row. Blanks in a draft season only; a missing file, a changed file or another address stops the run
+   (`scripts/lib/handOpenedPages.ts`).
+8. Report how many pages were opened, how many held words, and how many people moved.

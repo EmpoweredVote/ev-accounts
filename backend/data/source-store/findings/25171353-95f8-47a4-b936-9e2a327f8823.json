@@ -25,6 +25,27 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3b4fce582e9ba76a475945e248ef661fb93dfe2b764836431a3bb5b7f85c9ea9",
+      "kind": "own-words",
+      "url": "https://elections.alaska.gov/doc/oep/2026/St.%20Clair,%20Steve%20J_HD26_Eng%20_7.19.26-PWeb.pdf",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "I strongly support the Second Amendment and the right of law-abiding citizens to keep and bear arms. In 2023, I carried HB61, Limitation on Firearm Restrictions, on behalf of Representative Tilton in response to COVID. The bill was signed into law.",
+      "note": "Candidate statement in the state election pamphlet for House District 26, on the Second Amendment and on work on HB61 as a legislative aide",
+      "subjects": [
+        "Second Amendment",
+        "limits on firearm restrictions"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -98,6 +119,50 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Steve St. Clair\" Alaska state representative asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Steve St. Clair\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

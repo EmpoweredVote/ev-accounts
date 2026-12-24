@@ -308,6 +308,31 @@
           "sha256": "81e215730caabb91ab869faf628f55e388d9b7bad76c9b770dddef7d010b7060"
         }
       }
+    },
+    {
+      "id": "f97df48e9ed4da81202c3367ab7d91df0431de0f976ad09763064839f684e7d0",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2635/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2635-2025",
+      "act": "nay",
+      "motion": "Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Override, 2026-03-27: nay (tally 30–9); census gate: none.",
+      "subjects": [
+        "pregnancy-centre protection from abortion mandates"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -450,6 +475,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Silas Miller\" Kansas state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

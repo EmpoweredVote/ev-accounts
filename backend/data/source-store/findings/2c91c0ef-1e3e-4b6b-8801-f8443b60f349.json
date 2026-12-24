@@ -1,6 +1,27 @@
 {
   "politician_id": "2c91c0ef-1e3e-4b6b-8801-f8443b60f349",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9560d2ecaace5971b918f114a2b14152c1730fcb0c7fdf1e75cb44b340d1b663",
+      "kind": "own-words",
+      "url": "https://www.preblestreet.org/wp-content/uploads/2025/10/HVJ-Voting-Guide.pdf",
+      "date": "2025-10",
+      "date_precision": "month",
+      "passage": "I support this bill, therefore I'll be voting YES.",
+      "note": "Answer to a voter-guide questionnaire on Maine's red flag law referendum (Question 2, November 2025)",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +38,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Regina Phillips\" Portland Maine asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Regina Phillips\" Portland Maine guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

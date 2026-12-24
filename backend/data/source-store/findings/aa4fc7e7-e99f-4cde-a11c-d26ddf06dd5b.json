@@ -1287,6 +1287,72 @@
           "sha256": "04375000bed0f599840c390ad6fc896f8d841dfb4f5774e2e695dd55f69d6e96"
         }
       }
+    },
+    {
+      "id": "34d94e2b59e647d1ed75a771aad1f35301dc91b3e04c758deb6af9dbeb7436df",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=14&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SCR-14-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SCR-14-2024 (Open States sponsor list): URGING THE MEMBERS OF HAWAII'S CONGRESSIONAL DELEGATION TO MONITOR THE ALLIANCE FOR HIPPOCRATIC MEDICINE V. U.S. FOOD AND DRUG ADMINISTRATION AND TAKE ACTION TO LIMIT THE CASE FROM FURTHER RESTRICTING ACCESS TO SAFE ABORTION OPTIONS..",
+      "subjects": [
+        "resolution urging protection of abortion pill access"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b68350be631458ead0f58c7732396676c049463c65dfff8baddad2cff8402bb4",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=45&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SCR-45-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SCR-45-2026 (Open States sponsor list): SUPPORTING THE DEPARTMENT OF HEALTH'S EFFORTS TO COORDINATE THE STOCKPILING OF A THREE-YEAR SUPPLY OF MIFEPRISTONE..",
+      "subjects": [
+        "resolution: state stockpile of abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "27db0a6bcf4c4bce7971017319c9eb3aa3cbe8940e30ebedeeb984a3c233f7f2",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SR&billnumber=44&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SR-44-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SR-44-2026 (Open States sponsor list): SUPPORTING THE DEPARTMENT OF HEALTH'S EFFORTS TO COORDINATE THE STOCKPILING OF A THREE-YEAR SUPPLY OF MIFEPRISTONE..",
+      "subjects": [
+        "resolution: state stockpile of abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1356,6 +1422,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Lorraine Inouye\" Hawaii state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

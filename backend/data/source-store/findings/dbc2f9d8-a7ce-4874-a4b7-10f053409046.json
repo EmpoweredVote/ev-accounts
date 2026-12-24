@@ -1,6 +1,52 @@
 {
   "politician_id": "dbc2f9d8-a7ce-4874-a4b7-10f053409046",
-  "findings": [],
+  "findings": [
+    {
+      "id": "238a105123e64ec1bf9d1f75d7dd0da6910934739cccc7c901a1680c85e2d5ca",
+      "kind": "own-words",
+      "url": "https://tallahasseereports.com/?p=241667",
+      "date": "2025-11-11",
+      "date_precision": "day",
+      "passage": "Sometimes, we do things and it’s just…an attempt to show we support, but we know it ain’t going to quite get done.",
+      "note": "Quoted by Tallahassee Reports (article date) from a Leon County Commission meeting, about adopting four gun policies as legislative priorities",
+      "subjects": [
+        "gun safety laws",
+        "legislative priorities"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "825047c6e3e2c20f73c2309f37778aa6f8ff7be8c794722759b640756374c5af",
+      "kind": "record",
+      "url": "https://tallahasseereports.com/?p=241667",
+      "date": "2025-11-11",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted yes as Leon County commissioner (5-2; the two No votes are named) to ask the state and Congress for universal background checks, secure storage laws, red-flag orders and reports of lost or stolen guns",
+      "local_record": true,
+      "note": "voted yes as Leon County commissioner (5-2; the two No votes are named) to ask the state and Congress for universal background checks, secure storage laws, red-flag orders and reports of lost or stolen guns The page says: The commonsense gun policies were passed 5-2, with Commissioner Welch and Caban in opposition.",
+      "subjects": [
+        "background checks",
+        "red-flag orders",
+        "secure gun storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +63,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Nick Maddox\" Leon County Florida asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Nick Maddox\" Leon County Florida guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

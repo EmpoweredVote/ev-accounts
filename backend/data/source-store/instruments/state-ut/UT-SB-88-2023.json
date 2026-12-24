@@ -1,0 +1,34 @@
+{
+  "id": "UT-SB-88-2023",
+  "scope": "state:ut",
+  "title": "Abortion Amendments",
+  "urls": [
+    "https://le.utah.gov/~2023/bills/static/SB0088.html",
+    "https://le.utah.gov/~2023/bills/sbillint/SB0088.pdf"
+  ],
+  "version": "other",
+  "operative_text": "(B) if applicable, before the abortion is performed, the physician who performs the abortion[: (I) verifies that the incident described in Subsection (3)(b)(iii)(A) has been reported [...] A person who performs an abortion in violation of this section is guilty of a second degree felony.",
+  "sponsors": [
+    {
+      "name": "Kathleen Riebe",
+      "politician_id": "497f54d5-f52e-4f0c-971d-dab4d65e8014",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api"
+  }
+}

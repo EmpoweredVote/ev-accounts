@@ -1,6 +1,31 @@
 {
   "politician_id": "2610e93d-dadf-4ae5-9254-52c1bd96437d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c5e3bee5b6718f5a5ec1eee783a996f78b3156ca40eb6b5ae82de6f9d5ae55d7",
+      "kind": "record",
+      "url": "https://tallahasseereports.com/?p=241667",
+      "date": "2025-11-11",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted against adding background checks, secure storage and red-flag orders to the county's lobbying priorities (passed 5-2)",
+      "local_record": true,
+      "note": "voted against adding background checks, secure storage and red-flag orders to the county's lobbying priorities (passed 5-2) The page says: The commonsense gun policies were passed 5-2, with Commissioner Welch and Caban in opposition.",
+      "subjects": [
+        "background checks",
+        "red-flag orders",
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +42,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Christian Caban\" Leon County Florida asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Christian Caban\" Leon County Florida guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

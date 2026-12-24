@@ -69,6 +69,494 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "97272db1c5d766276ef2da7014d49b31154c5b0354835a9ebe6315631798598d",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HB179",
+      "date": "2021-04-16",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-179-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HB-179-2021, AK House member, named on the official bill page as \"McCabe\"; date the bill was introduced.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/32-HB179-A.html",
+          "sha256": "1cc32b5f2d21aa77471dca82340e3498514d83c908b0acbf766050472b9cb284"
+        }
+      }
+    },
+    {
+      "id": "6c021deed8f30aa1ed606ef68d1e0cd869cfc0e707ca1188809c7c4ecd228c47",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HJR4",
+      "date": "2021-03-01",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-4-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HJR-4-2021, AK House member, named on the official bill page as \"McCabe\"; date the page shows the name added.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/32-HJR4-A.html",
+          "sha256": "56e60ae10b38cef647dae6b048e3b5be3b5206001477f60c89a5feebaeee6fbc"
+        }
+      }
+    },
+    {
+      "id": "fa71c7428d28d1efdf228d7ce5f187f7e005fa8166316b64b8299bc58a54705e",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HJR5",
+      "date": "2021-03-01",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-5-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HJR-5-2021, AK House member, named on the official bill page as \"McCabe\"; date the page shows the name added.",
+      "subjects": [
+        "handgun sales by dealers to people aged 18 to 20"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/32-HJR5-A.html",
+          "sha256": "4d7e1206344b64f201f19bdf8054989964fb82d4960ff02b73914becada9816e"
+        }
+      }
+    },
+    {
+      "id": "fa4c889d012f34213c991f9a47c6044fc5dcf47bd2f4dc91378c3c496a7cf1f5",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=SB136",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-136-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor from the other chamber of AK-SB-136-2021, AK House member, named on the official bill page as \"McCabe\"; date the page shows the name added.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/32-SB136-A.html",
+          "sha256": "b20be21a675e3ae846e529e0a7c14c898842b4d5f61555313ede8ddc2398bfff"
+        }
+      }
+    },
+    {
+      "id": "a1dbb8680ec3420bf780d1886d23471d697b4dfbab02b05a3867396aae8bc4d3",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HB61",
+      "date": "2023-02-06",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HB-61-2023, AK House member, named on the official bill page as \"McCabe\"; date the bill was introduced.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "c4593bbaceb0e4aa655b72a710c965df4f9b0aacebafba4aabc48b8149d85fe0",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HB%20%2061&Page=00982",
+      "date": "2023-05-08",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "yea",
+      "motion": "House Third Reading Final Passage Reconsideration, passed, yeas 28 nays 12",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Third Reading Final Passage Reconsideration, passed, yeas 28 nays 12, 2023-05-08: yea (tally 28–12); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "32e1de0a0705fa8930eb807a90f96487608d03e3ecc152ba47fb9ff927865006",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HB%20%2061&Page=01162",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "yea",
+      "motion": "House Concur, agreed to the Senate version, yeas 28 nays 12",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Concur, agreed to the Senate version, yeas 28 nays 12, 2023-05-17: yea (tally 28–12); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "fb7e25adb48fff67875a545ef34fc71f4e2210b6e56de33d46e11412e5a1dcc6",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HJR%20%203&Page=00786",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "yea",
+      "motion": "House Third Reading Final Passage, passed, yeas 26 nays 12",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Third Reading Final Passage, passed, yeas 26 nays 12, 2023-04-19: yea (tally 26–12); census gate: none.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
+    },
+    {
+      "id": "fcccdca8c097d0e025df22e7beddde003a213269bd66ac444642f866255cd3ac",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HJR%20%203&Page=03136",
+      "date": "2024-05-13",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "yea",
+      "motion": "House Concur, agreed to the Senate version, yeas 32 nays 7",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Concur, agreed to the Senate version, yeas 32 nays 7, 2024-05-13: yea (tally 32–7); census gate: none.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
+    },
+    {
+      "id": "0ad088372a11eec052233cd8df87682276f06d57d900724ac5b7765c59d33e73",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB143",
+      "date": "2025-03-21",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-143-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HB-143-2025, AK House member, named on the official bill page as \"McCabe\"; date the bill was introduced.",
+      "subjects": [
+        "ban on gun-owner lists",
+        "card codes for gun sellers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/34-HB143-A.html",
+          "sha256": "e6e0d774420edf2278d7304004a051b9fa38b4c09e5145e097d43df9f8f83687"
+        }
+      }
+    },
+    {
+      "id": "b84fcbaf0f7ea01a55d41f566b7f733c6949c6a6931ebc51c42fd77543221376",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025-05-18",
+      "date_precision": "day",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED Y38 N2 #1302",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "AK House, House (H) PASSED Y38 N2 #1302, 2025-05-18: yea (tally 38–2); census gate: near-unanimous.",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "8142e02ab2984b099f41a004d9997b0b621b3f5358cf4622ff910b78bae6ef0e",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HB349",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-349-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HB-349-2021 (Open States sponsor list): An Act relating to the establishment of oil and gas drilling units, spacing, and patterns; providing for the transfer of and addition of names to a personal use cabin permit for a cabin on state land; and providing for an effective date..",
+      "subjects": [
+        "Drops the notice and hearing requirement for exceptions to well spacing rules, and the hearing requirement for setting drilling units"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:12:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/AK-HB-349-2021.enrolled.txt",
+          "sha256": "6536e7dd925d3339832a15cae74538b8af731cfe09c9bed888d43f98e73431c3"
+        }
+      }
+    },
+    {
+      "id": "a0bbc66b610b714479c59bf57e5bf850e5ea4d061407fd5e35e42618b7e087fb",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HJR12",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-12-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-12-2021 (Open States sponsor list): Urging the United States Department of the Interior, Bureau of Land Management, to honor the recent lease sales and proceed with permitting in the Arctic National Wildlife Refuge; urging the President of the United States to defend the 2020 Record of Decision approving the Coastal Plain Oil and Gas Leasing Program in the Arctic National Wildlife Refuge; opposing designation of the Arctic National Wildlife Refuge as a National Monument; urging the Alaska delegation in Congress to work to repeal sec. 20001(b)(5) of the Tax Cuts and Jobs Act of 2017 to honor the Alaska Statehood Act with respect to the state's share of bonuses, royalties, and rentals from exploration and development in the coastal plain of the Arctic National Wildlife Refuge; and requesting that the Alaska delegation in Congress defeat any effort to alter or repeal other provisions of sec. 20001 of the Tax Cuts and Jobs Act of 2017 if the result would adversely affect oil and gas development efforts in the Arctic National Wildlife Refuge..",
+      "subjects": [
+        "Asks the president to rescind parts of an executive order affecting oil development in the Arctic refuge coastal plain",
+        "Asks the federal government to honor the Arctic refuge lease sales already held"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:12:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/AK-HJR-12-2021.enrolled.txt",
+          "sha256": "30fb464403261d8c6eeaaa463bfb0c598de645b8c645f3ed981197a38ddf8bf7"
+        }
+      }
+    },
+    {
+      "id": "d120eae066c3b55a2e3d2942cb71c4bed458cfcc209366200841e6d1a11387c3",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HJR34",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-34-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-34-2021 (Open States sponsor list): Supporting oil and gas leasing and development within the National Petroleum Reserve in Alaska..",
+      "subjects": [
+        "Urges the federal land agency to maximize the reserve area open to oil and gas leasing, after a plan change removed 7,000,000 acres"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:12:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/AK-HJR-34-2021.enrolled.txt",
+          "sha256": "f6322f3f9d82f1707069acee8726c8b720336c9578027b98374d0ead91c28457"
+        }
+      }
+    },
+    {
+      "id": "c899ea27e7df43bf690631dfd4e6227e3b357056a288988b20ffcde53aa6499a",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HB32",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-32-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HB-32-2023 (Open States sponsor list): An Act relating to appeals of administrative decisions related to oil or gas; establishing an oil and gas production working group; and providing for an effective date..",
+      "subjects": [
+        "creates a working group to find ways to raise oil and gas production",
+        "lets people dissatisfied with oil and gas administrative decisions get a fresh court hearing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HB-32-2023.openstates.txt",
+          "sha256": "d6b6d7c588b3d5fd59988a7d426aef73504956ed0d650d82533bbf68e00843cb"
+        }
+      }
+    },
+    {
+      "id": "2556cde14587d1ba85da73a4adf43201f4ae09f2ebfbdd28bde4008eafb514fa",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HJR20",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-20-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-20-2023 (Open States sponsor list): Urging withdrawal of proposed Bureau of Land Management regulations affecting the National Petroleum Reserve in Alaska; and urging meaningful engagement with tribes, local governments, and affected communities..",
+      "subjects": [
+        "Urges withdrawal of a proposed federal rule restricting development in the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-20-2023.openstates.txt",
+          "sha256": "b2b614ae115a8bfc4905530d5cfa79c8a9439ebb2e89e794e4c143adb01c71ac"
+        }
+      }
+    },
+    {
+      "id": "a441d4b01eeee6a58c1b20c281acb5240b602fc23ff73a8f18894caf35ff5e01",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HJR6",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-6-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-6-2023 (Open States sponsor list): Supporting oil and gas leasing and development within the National Petroleum Reserve in Alaska; and urging President Biden and the United States Department of the Interior to approve the Willow Master Development Plan..",
+      "subjects": [
+        "Urges the federal government to make as much of the reserve as possible available for oil and gas leasing",
+        "Urges final approval of the Willow project"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-6-2023.openstates.txt",
+          "sha256": "255ddae6aeeddd41650f918dae5eb627afad5a0b08661a962cbb98ffcd8e9e00"
+        }
+      }
+    },
+    {
+      "id": "cb25a039c583c1e3c38d7d50dfa093962080557617908e3ae23108a8083356c0",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HJR7",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-7-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-7-2025 (Open States sponsor list): Supporting and expressing gratitude to President Donald J. Trump for the Executive Order titled \"Unleashing Alaska's Extraordinary Resource Potential\" and for the president's recognition of the role of the federal government in revitalizing the state's economy, energy production, and resource development..",
+      "subjects": [
+        "Backs restoring cancelled leases and starting more leasing in the Arctic refuge",
+        "Urges federal agencies to carry out the order, including timely permitting and leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-7-2025.openstates.txt",
+          "sha256": "02cd898b51e0ded74f685f5c34f8064269f5a91c69fcf5dabf2c391146d0ff2e"
+        }
+      }
     }
   ],
   "searches": [
@@ -164,6 +652,35 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kevin McCabe\" Alaska state representative asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kevin McCabe\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

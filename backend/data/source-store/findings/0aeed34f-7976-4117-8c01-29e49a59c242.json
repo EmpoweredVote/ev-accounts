@@ -1,6 +1,48 @@
 {
   "politician_id": "0aeed34f-7976-4117-8c01-29e49a59c242",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e0a04332769eef5246966e4c8cd3ec77f2c12c42c89f9a36324a6ae6a49133c5",
+      "kind": "own-words",
+      "url": "https://www.myspectatoronline.com/?p=18284",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In response to the tragedy at MSD, the County Commission proposed an ordinance that will install tougher regulations on the sale and possession of firearms in Broward County. Together with other municipalities, Broward County is challenging state preemption laws in court. We have also worked with the League of Women Voters to promote trigger locks and other educational offerings to encourage gun safety and help prevent future issues.",
+      "note": "Column by the commissioner in Spectator Magazine on county gun measures after the Parkland shooting",
+      "subjects": [
+        "gun safety laws",
+        "state preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e52ca95db9660405d6545d3aa30989b06930b8abaa1c4e753363c0db5613609c",
+      "kind": "own-words",
+      "url": "https://www.myspectatoronline.com/?p=18284",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I continue to stand with our community to advocate for all these vitally important changes to occur locally, statewide, and nationally.",
+      "note": "Same column, on advocating the listed changes",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +59,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Michael Udine\" Broward County Florida asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Michael Udine\" Broward County Florida guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

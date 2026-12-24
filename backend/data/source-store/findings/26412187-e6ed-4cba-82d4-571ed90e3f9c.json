@@ -1,6 +1,49 @@
 {
   "politician_id": "26412187-e6ed-4cba-82d4-571ed90e3f9c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7458425833b6c8ab75fdd2d13fa42eb42a8e56d30cb61ce95f6495c91663b833",
+      "kind": "own-words",
+      "url": "https://www.fox5atlanta.com/news/mayor-andre-dickens-calls-for-change-in-gun-laws-mental-health-treatment",
+      "date": "2023-05-04",
+      "date_precision": "day",
+      "passage": "We cannot accept mass shootings as normal in our country. We know it does not have to be this way. Other nations have challenges with mental health, but they don’t have this level of gun violence that we do in America. It’s the guns. While we respect the rights conveyed by the 2nd Amendment, we also need more actions to protect the rights of our citizens to go about their lives — to go to a doctor’s office, a supermarket, a gas station, their school — without the threat of being gunned down.",
+      "note": "Open letter to the city after the Midtown Atlanta shooting, on gun violence and the Second Amendment",
+      "subjects": [
+        "Second Amendment",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "87c41a0628f35f437e6efd3ca130ba22fb812893ea1722f231aaf0c23d95b156",
+      "kind": "own-words",
+      "url": "https://www.fox5atlanta.com/news/mayor-andre-dickens-calls-for-change-in-gun-laws-mental-health-treatment",
+      "date": "2023-05-04",
+      "date_precision": "day",
+      "passage": "But we need to do more. We need national action to change the way we treat mental health. And we need action that keeps guns out of the hands of people who should not have them.",
+      "note": "Open letter calling for national action on who may have guns",
+      "subjects": [
+        "who may have a gun",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +59,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Andre Dickens\" Atlanta Georgia asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Andre Dickens\" Atlanta Georgia guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

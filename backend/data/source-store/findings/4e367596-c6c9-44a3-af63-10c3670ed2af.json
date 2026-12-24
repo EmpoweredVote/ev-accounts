@@ -624,6 +624,244 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "90a44a030479bb9bd9e4dd5de885613df793c7529e98895e1246b4bfc533e601",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2017-03-24",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "Senate Vote #244",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA Senate, Senate Vote #244, 2017-03-24: yea (tally 52–0); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "08ffc7a626f281c729e7a06b9ad283414d5f337921bca03a399be9cf512770ba",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2018-03-09",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "Senate Vote #593",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA Senate, Senate Vote #593, 2018-03-09: yea (tally 50–0); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "32cf3f8e074823975d5abf16c00d4af25bc1ee65d83f62ea16768a61318f26fa",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-22",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "nay",
+      "motion": "Final Senate vote listed as Senate Vote #227 (substitute passage)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Final Senate vote listed as Senate Vote #227 (substitute passage), 2019-03-22: nay (tally 34–18); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d509ac5b002cb8abb0e318d31207488cc5bdcf1e81bfd435ca2a4da48964d4c5",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/61731",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-456-2021",
+      "act": "nay",
+      "motion": "Passage By Substitute: Senate Vote #576",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #576, 2022-03-01: nay (tally 31–22); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "68b47604a2388a636b38880c59758e6f78b807f232f6277e60a62752290c6958",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/49959",
+      "date": "2018-02-23",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-74-2017",
+      "act": "nay",
+      "motion": "Senate Vote #496",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Senate Vote #496, 2018-02-23: nay (tally 32–17); census gate: none.",
+      "subjects": [
+        "judicial bypass standard of proof for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "97177a67b59ba69e1ae05b287a70bc1252d3e2a3afcb9e5604fa5bd9d30f7071",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/38294",
+      "date": "2014-03-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-98-2014",
+      "act": "nay",
+      "motion": "Senate Vote #676",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Senate Vote #676, 2014-03-18: nay (tally 37–18); census gate: none.",
+      "subjects": [
+        "insurance coverage ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b0462d1449b00924ab8b9eafa7d04541a90281ff557bf19b1a932b98f4d4b233",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/63620",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-15-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-15-2023 (LegiScan sponsor list): \"Reproductive Freedom Act\"; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-SB-15-2023/GA-SB-15-2023.introduced.txt",
+          "sha256": "db9b7012cc61086a8f5982cead82fb80fd7811cd89e7611f2ce62b2f23d3744f"
+        }
+      }
+    },
+    {
+      "id": "6a2e0d16c85460056e27226ef862b7530b59671aaa54a098e51f375decf68148",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70721",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-246-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-246-2025 (LegiScan sponsor list): \"Reproductive Freedom Act\"; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-SB-246-2025/GA-SB-246-2025.introduced.txt",
+          "sha256": "702354680827e4575a634cbd00f4c18a3b6a57aeffe2e50724636f41c83eb709"
+        }
+      }
+    },
+    {
+      "id": "6fc51a893c5e9b8331cf68073b1b074d50c358edd1cd7863ea97ede931482039",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64336",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-SR-136-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SR-136-2023 (LegiScan sponsor list): Right to Reproductive Freedom; provide -CA.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-SR-136-2023/GA-SR-136-2023.introduced.txt",
+          "sha256": "39c652a797de5bc6d6d5a35e0bbd09ced60a5088a9811c58b3355c345c74af8f"
+        }
+      }
     }
   ],
   "searches": [
@@ -761,6 +999,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Donzella James\" Georgia state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

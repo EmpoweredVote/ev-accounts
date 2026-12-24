@@ -1,6 +1,1269 @@
 {
   "politician_id": "8978e14e-118e-5a24-ae39-712bc2ce58ba",
-  "findings": [],
+  "findings": [
+    {
+      "id": "531efebfd9b245f8f8dc9863a8b2c728e41c5f98b3b04e4f86303db37071159c",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1308.html",
+      "date": "2019-02-18",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1308-2019",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 80 nays 12",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 80 nays 12, 2019-02-18: nay (tally 80–12); census gate: none.",
+      "subjects": [
+        "binary triggers not counted as machine guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0888-02000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1308-2019.enrolled.pdf",
+          "sha256": "382686e230215e44f3e7fbb3a8f4df56aa371d067748e8bf0d6d490ecc70b9da"
+        }
+      }
+    },
+    {
+      "id": "14f27927eb67c419f2e2662a0fca691a3f3925b6320c48fb12e58da6c68540f6",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/journals/hr-dailyjnl-63.pdf#Page1632-SB2140",
+      "date": "2019-04-09",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2140-2019",
+      "act": "yea",
+      "motion": "House Second reading, passed as amended, yeas 53 nays 38",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed as amended, yeas 53 nays 38, 2019-04-09: yea (tally 53–38); census gate: none.",
+      "subjects": [
+        "concealed carriers must tell officers at a stop",
+        "$20 fee for not showing license",
+        "digital image of license accepted"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0479-06000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-SB-2140-2019.enrolled.pdf",
+          "sha256": "a0b36175fd978f9e115c7f65a9d515f9d4f10fa0b39681799bae6a54e947de6b"
+        }
+      }
+    },
+    {
+      "id": "ea7deb6b7131aceff1ab000f112ae999897c0fe6e514f8df1c7b8be54c1822b5",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/journals/hr-dailyjnl-68.pdf#Page1851-SB2140",
+      "date": "2019-04-16",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2140-2019",
+      "act": "yea",
+      "motion": "House Second reading, passed as amended, yeas 91 nays 0",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed as amended, yeas 91 nays 0, 2019-04-16: yea (tally 91–0); census gate: near-unanimous.",
+      "subjects": [
+        "concealed carriers must tell officers at a stop",
+        "$20 fee for not showing license",
+        "digital image of license accepted"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0479-06000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-SB-2140-2019.enrolled.pdf",
+          "sha256": "a0b36175fd978f9e115c7f65a9d515f9d4f10fa0b39681799bae6a54e947de6b"
+        }
+      }
+    },
+    {
+      "id": "5f404c3b5bd39f22b5a643a48c044d4f6f125fce00b80baa9586dc30f1c78d01",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo2140.html",
+      "date": "2019-04-23",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2140-2019",
+      "act": "yea",
+      "motion": "House Second reading, passed as amended, yeas 89 nays 3",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed as amended, yeas 89 nays 3, 2019-04-23: yea (tally 89–3); census gate: near-unanimous.",
+      "subjects": [
+        "concealed carriers must tell officers at a stop",
+        "$20 fee for not showing license",
+        "digital image of license accepted"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0479-06000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-SB-2140-2019.enrolled.pdf",
+          "sha256": "a0b36175fd978f9e115c7f65a9d515f9d4f10fa0b39681799bae6a54e947de6b"
+        }
+      }
+    },
+    {
+      "id": "5dfeba7903101a2d92000e5963df09a846243f4dbfeb8f0b5238ab8a9825f01b",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1163.html",
+      "date": "2019-02-05",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1163-2019",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 78 nays 14",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 78 nays 14, 2019-02-05: nay (tally 78–14); census gate: none.",
+      "subjects": [
+        "penalty for guns in bars, public gatherings and vehicles lowered to an infraction"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0743-02000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1163-2019.enrolled.pdf",
+          "sha256": "dc2e98e84e37f2f17942172eef89bcbe9e6b4a4ac13ccc1f03630f9aa27fb53c"
+        }
+      }
+    },
+    {
+      "id": "340d73b04fdb11b0f581c148859282fc6fdc9cd3f143e21a57dabc198a925b38",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1537.html",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1537-2019",
+      "act": "yea",
+      "motion": "House Second reading, failed to pass, yeas 17 nays 76",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 17 nays 76, 2019-02-19: yea (tally 17–76); census gate: none.",
+      "subjects": [
+        "extreme-risk (public safety) protection orders",
+        "court warrants to seize firearms from dangerous people",
+        "concealed carry license suspended under an order"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (FIRST ENGROSSMENT; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0337-06000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1537-2019.engrossed1.pdf",
+          "sha256": "8ceaa6e4493c61cf8db71d4010f7c757878f39d624a13d41a8316c6e766e9737"
+        }
+      }
+    },
+    {
+      "id": "a702d9b3f03c2790e2b0df6affe35b51a6e00813dfff1e153a902aac709d8f24",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1317.html",
+      "date": "2019-01-29",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1317-2019",
+      "act": "nay",
+      "motion": "House Second reading, failed to pass, yeas 19 nays 74",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 19 nays 74, 2019-01-29: nay (tally 19–74); census gate: none.",
+      "subjects": [
+        "liability for property owners who ban guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (INTRODUCED; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0179-01000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1317-2019.introduced.pdf",
+          "sha256": "b26df57f6faa02230869cd1c8f06e44cc26425b0a9b035201c9d0b022d4e73bc"
+        }
+      }
+    },
+    {
+      "id": "f60d5a335774c11380aa5ceee9fac6ae3932669b0663547dfc2552fe4d0fe8a5",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1322.html",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1322-2019",
+      "act": "nay",
+      "motion": "House Second reading, failed to pass, yeas 7 nays 86",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 7 nays 86, 2019-02-19: nay (tally 7–86); census gate: none.",
+      "subjects": [
+        "destroy records of lapsed gun licences within a year"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (FIRST ENGROSSMENT; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0461-03000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1322-2019.engrossed1.pdf",
+          "sha256": "d4dda88259fdea8fbf9191058bdab1175dbad18c9bf3214ba2acee9045edf83f"
+        }
+      }
+    },
+    {
+      "id": "94230d504eab60f3cbc6e1dba17a36a2a51294d263213d966a0d34053bf8b83b",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1309.html",
+      "date": "2019-02-18",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1309-2019",
+      "act": "nay",
+      "motion": "House Second reading, failed to pass, yeas 30 nays 62",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 30 nays 62, 2019-02-18: nay (tally 30–62); census gate: none.",
+      "subjects": [
+        "no state help enforcing federal gun laws",
+        "magazines counted as firearm accessories"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (INTRODUCED; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0360-03000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1309-2019.introduced.pdf",
+          "sha256": "e345bdcc3745e53680a3e1343f27a699a4ea4df1195e35508c1fe1b52a7768e3"
+        }
+      }
+    },
+    {
+      "id": "685d1d70402cfe5749308d1e3c4e2ca980d55b432b03d36b912b1f2398d02c7b",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1459.html",
+      "date": "2021-02-23",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1459-2021",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 89 nays 4",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed, yeas 89 nays 4, 2021-02-23: nay (tally 89–4); census gate: near-unanimous.",
+      "subjects": [
+        "study of firearm licensing for county correctional employees"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0903-02000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1459-2021.enrolled.pdf",
+          "sha256": "572f9b8771bed612bdf4c8500b788b2df810f9241d057feb19b4dc3942d088ee"
+        }
+      }
+    },
+    {
+      "id": "92aa8bf775f9bbc7bc819f17b245455452093fc39fbe1c15b19108a7a8085c0c",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1325.html",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1325-2019",
+      "act": "nay",
+      "motion": "House Second reading, failed to pass, yeas 22 nays 70",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 22 nays 70, 2019-02-19: nay (tally 22–70); census gate: none.",
+      "subjects": [
+        "exempt anyone eligible for concealed carry from the public-gathering gun ban",
+        "gun ban at schools, churches, sporting events, public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (INTRODUCED; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0465-03000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1325-2019.introduced.pdf",
+          "sha256": "0c56de2af20e2135965bad90a469b6d990e5f48cf9e79eaebaf525f3a3a8aad2"
+        }
+      }
+    },
+    {
+      "id": "c1eeacca59c1a57e8fde817e43ef19570d932d5d66326aff4c13f4c6fe8c6cc1",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1310.html",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1310-2019",
+      "act": "nay",
+      "motion": "House Second reading, failed to pass, yeas 13 nays 79",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 13 nays 79, 2019-02-19: nay (tally 13–79); census gate: none.",
+      "subjects": [
+        "class 1 licence holders exempt from public-gathering gun ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (INTRODUCED; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0290-01000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1310-2019.introduced.pdf",
+          "sha256": "b5373107fe014505c17dc7f5eb138e36b0415cdaba7720096b379231cb82ae6e"
+        }
+      }
+    },
+    {
+      "id": "a6b26dd7b6147ac60b60779bbe4873c80ed072632dda32ea6754bf4049f742ee",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1148.html",
+      "date": "2019-02-18",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1148-2019",
+      "act": "nay",
+      "motion": "House Second reading, failed to pass, yeas 6 nays 85",
+      "gate_by_topic": {
+        "gun-policy": "multi-subject"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 6 nays 85, 2019-02-18: nay (tally 6–85); census gate: multi-subject.",
+      "subjects": [
+        "medical marijuana patients may possess firearms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (INTRODUCED; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0682-01000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1148-2019.introduced.pdf",
+          "sha256": "59f16919fb920ca7012b97fb481e9f21465550684dbcfa71e6c9e66307f63f13"
+        }
+      }
+    },
+    {
+      "id": "bff2684078306a6a237d50fcaa26114708e198bc0c2e6bbb8426cbe7e995c905",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/journals/hr-dailyjnl-35.pdf#Page1008-HB1297",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1297-2021",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 80 nays 12",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 80 nays 12, 2021-02-24: nay (tally 80–12); census gate: none.",
+      "subjects": [
+        "firearms at schools, churches and public buildings: infraction penalty",
+        "church or leader may approve carry by policy",
+        "less-lethal weapons in school security plans"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0637-06000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1297-2021.enrolled.pdf",
+          "sha256": "80d08971741b82374e482f027c8bdc271e55a391ebd6a0e1e979a9cd339ba467"
+        }
+      }
+    },
+    {
+      "id": "382ef8e9d26b3b5d588ef3f0fcde0ae39dbab962433babce90c401f8a3b9d0ff",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1297.html",
+      "date": "2021-04-16",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1297-2021",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 82 nays 10",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 82 nays 10, 2021-04-16: nay (tally 82–10); census gate: none.",
+      "subjects": [
+        "firearms at schools, churches and public buildings: infraction penalty",
+        "church or leader may approve carry by policy",
+        "less-lethal weapons in school security plans"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0637-06000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1297-2021.enrolled.pdf",
+          "sha256": "80d08971741b82374e482f027c8bdc271e55a391ebd6a0e1e979a9cd339ba467"
+        }
+      }
+    },
+    {
+      "id": "0400ab8fba539d0d8b93ffdf2c97902162422602885aad2279ca92379ab8ae2f",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1206.html",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1206-2019",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 84 nays 9",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed, yeas 84 nays 9, 2019-02-19: nay (tally 84–9); census gate: near-unanimous.",
+      "subjects": [
+        "new class 1 exempt licence to carry concealed after training",
+        "public-gathering gun ban exemption for members of Congress and exempt-licence holders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (FIRST ENGROSSMENT; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0103-04000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1206-2019.engrossed1.pdf",
+          "sha256": "f2560b09f540e155d7322dcdc658200c9ba43e136c5ed8df28f249ef0403e620"
+        }
+      }
+    },
+    {
+      "id": "327e20609a15c9afc10c108e885602a10744b2d4a325de8b1b257d0ae69d00f0",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo2034.html",
+      "date": "2019-04-15",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2034-2019",
+      "act": "nay",
+      "motion": "House Second reading, passed as amended, yeas 82 nays 6",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed as amended, yeas 82 nays 6, 2019-04-15: nay (tally 82–6); census gate: near-unanimous.",
+      "subjects": [
+        "felons may keep antique and black-powder long guns",
+        "concealed carry without a license after one year of driver's license",
+        "less-lethal weapons in school security plans",
+        "rules for qualified people carrying on school property"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0040-07000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-SB-2034-2019.enrolled.pdf",
+          "sha256": "fe38b94f45afb66bfa7c06d0c2d562ff6611a5ff27bd6841ce0468936c07ff82"
+        }
+      }
+    },
+    {
+      "id": "0e940c971c69c42b53815624d233f571839fd28a3903bac25a19ea2bfebdc541",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo2172.html",
+      "date": "2019-04-11",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2172-2019",
+      "act": "nay",
+      "motion": "House Second reading, passed as amended, yeas 70 nays 23",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed as amended, yeas 70 nays 23, 2019-04-11: nay (tally 70–23); census gate: none.",
+      "subjects": [
+        "judges and attorney general staff may carry in liquor establishments",
+        "proof of firearms proficiency by sidearm form"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (FIRST ENGROSSMENT; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0846-02000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-SB-2172-2019.engrossed1.pdf",
+          "sha256": "4f97a69e9b8adb9d4f7540e39a24aa04db82a125998211fb9d048002d463678b"
+        }
+      }
+    },
+    {
+      "id": "6d3cf441a29c0e42d08406f86d20790f0efc42e96c295c8e70149298029cc810",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1272.html",
+      "date": "2021-02-17",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1272-2021",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 69 nays 23",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 69 nays 23, 2021-02-17: nay (tally 69–23); census gate: none.",
+      "subjects": [
+        "state-made firearms and ammunition exempt from federal law",
+        "imported parts do not trigger federal regulation"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (INTRODUCED; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0477-01000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1272-2021.introduced.pdf",
+          "sha256": "cd539935b0ee15ebd793f3d9a91195823970bc3c0a073c332df6a001b1f55b40"
+        }
+      }
+    },
+    {
+      "id": "34fe95f82451dc0e58906cd3eb8f7a65f6fd2385bd59b29f0c38efcc5aacab7a",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1323.html",
+      "date": "2019-02-18",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1323-2019",
+      "act": "nay",
+      "motion": "House Second reading, failed to pass, yeas 17 nays 75",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 17 nays 75, 2019-02-18: nay (tally 17–75); census gate: none.",
+      "subjects": [
+        "dangerous weapon definition (air guns, stun devices)",
+        "what counts as a concealed firearm"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (INTRODUCED; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0502-01000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1323-2019.introduced.pdf",
+          "sha256": "e89e05b8fc6e11879fc760e3600189c3b7d688a279d6c3f11b44699a1cec71b9"
+        }
+      }
+    },
+    {
+      "id": "703ac5987d3b79b1607831ce9b7f4b369d9dc7548a24bf806634e3734e1369ed",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1451.html",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "ND-HB-1451-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of ND-HB-1451-2019 (Open States sponsor list): HB1451 (66th Legislative Assembly (2019-2020)): A BILL for an Act to create and enact section 62.1‑02‑14 and a new section to chapter 62.1‑05 of the North Dakota Century Code, relating to a waiting period for the purchase of a firearm, a ban on bump stocks, and licensure requirements; to provide for a legislative management study; and to provide a penalty..",
+      "subjects": [
+        "three-day waiting period for dealer firearm purchases",
+        "ban on bump stocks",
+        "study of minimum age 21 for firearms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (INTRODUCED; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0665-02000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1451-2019.introduced.pdf",
+          "sha256": "222eb4d48be4b5a936fd1a978c0d3beabbc24d27dd79e72f8aa6d380336e2277"
+        }
+      }
+    },
+    {
+      "id": "0efe35aa9e6a0052b61b115d5a7109cd8904e2c279959ea00c84edda46b4a437",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1451.html",
+      "date": "2019-01-29",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1451-2019",
+      "act": "yea",
+      "motion": "House Second reading, failed to pass, yeas 11 nays 82",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 11 nays 82, 2019-01-29: yea (tally 11–82); census gate: none.",
+      "subjects": [
+        "three-day waiting period for dealer firearm purchases",
+        "ban on bump stocks",
+        "study of minimum age 21 for firearms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (INTRODUCED; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0665-02000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1451-2019.introduced.pdf",
+          "sha256": "222eb4d48be4b5a936fd1a978c0d3beabbc24d27dd79e72f8aa6d380336e2277"
+        }
+      }
+    },
+    {
+      "id": "4884bd5e31623eb85834cbe49436ec16484d6eff35a058ee17b93e8f6b365ee3",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/journals/hr-dailyjnl-27.pdf#Page609-HB1396",
+      "date": "2021-02-12",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1396-2021",
+      "act": "yea",
+      "motion": "House Second reading, passed, yeas 84 nays 9",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed, yeas 84 nays 9, 2021-02-12: yea (tally 84–9); census gate: near-unanimous.",
+      "subjects": [
+        "civil-suit immunity for gun and ammunition makers and dealers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0871-04000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1396-2021.enrolled.pdf",
+          "sha256": "fb73f6c7b473a48989f9b4585a7e87bf2aadfad7efd8da8c329914aa034dbd1d"
+        }
+      }
+    },
+    {
+      "id": "5b292c31dc0ced53adae5d930a7531cb7fc2217caec6bd5190bfcd2aa4b6bb0a",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1396.html",
+      "date": "2021-04-15",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1396-2021",
+      "act": "yea",
+      "motion": "House Second reading, passed, yeas 85 nays 9",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed, yeas 85 nays 9, 2021-04-15: yea (tally 85–9); census gate: near-unanimous.",
+      "subjects": [
+        "civil-suit immunity for gun and ammunition makers and dealers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0871-04000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1396-2021.enrolled.pdf",
+          "sha256": "fb73f6c7b473a48989f9b4585a7e87bf2aadfad7efd8da8c329914aa034dbd1d"
+        }
+      }
+    },
+    {
+      "id": "ce9fbd20ab7d6b1d7c876fcbf4c1f1b2cebcd966fcf4163c0070eec130aaae6f",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/journals/hr-dailyjnl-06.pdf#Page251-HB1042",
+      "date": "2019-01-14",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1042-2019",
+      "act": "yea",
+      "motion": "House Second reading, passed, yeas 91 nays 0, Emergency clause carried",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed, yeas 91 nays 0, Emergency clause carried, 2019-01-14: yea (tally 91–0); census gate: near-unanimous.",
+      "subjects": [
+        "concealed carry in churches with leader approval",
+        "church not liable for injuries by licensed carriers",
+        "vehicle-carry exception for class 2 licence holders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0017-03000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1042-2019.enrolled.pdf",
+          "sha256": "9d37960e20d478c4a0a6b73f6f22ad625eacdb36c3c138a1a9fae3040ca46378"
+        }
+      }
+    },
+    {
+      "id": "750643d864b9ea9d713ad30a3130cee636a46621ef3e34bfe66fbe5d73f56736",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/journals/hr-dailyjnl-32.pdf#Page949-HB1332",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1332-2019",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 77 nays 15",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 77 nays 15, 2019-02-19: nay (tally 77–15); census gate: none.",
+      "subjects": [
+        "armed first responders may carry concealed firearms in schools",
+        "training, age 21 and background check for school armed responders",
+        "exemption from public-gathering gun ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0423-04000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1332-2019.enrolled.pdf",
+          "sha256": "e835bda729e3d237a453e9d49978217144a5ecb2f5c70dbaa39e1a71e928dedf"
+        }
+      }
+    },
+    {
+      "id": "48ed77f2ad0ac8e3ccdd74ae41233f70fcb3b7a1a496d0e93fd67920373bb05e",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1332.html",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1332-2019",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 75 nays 15",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 75 nays 15, 2019-04-02: nay (tally 75–15); census gate: none.",
+      "subjects": [
+        "armed first responders may carry concealed firearms in schools",
+        "training, age 21 and background check for school armed responders",
+        "exemption from public-gathering gun ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0423-04000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1332-2019.enrolled.pdf",
+          "sha256": "e835bda729e3d237a453e9d49978217144a5ecb2f5c70dbaa39e1a71e928dedf"
+        }
+      }
+    },
+    {
+      "id": "e48d613ed588903124c93a8dd58145702c65d33c98c292446c984bfffc2a5d0f",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1304.html",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1304-2021",
+      "act": "nay",
+      "motion": "House Second reading, failed to pass, yeas 12 nays 82",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 12 nays 82, 2021-02-24: nay (tally 12–82); census gate: none.",
+      "subjects": [
+        "handgun carry rules loosened (plain view or secured)",
+        "penalty for chapter 62.1-03 violations cut to an infraction"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (INTRODUCED; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0777-01000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1304-2021.introduced.pdf",
+          "sha256": "cfe5468967b9c6c9410b9d15057ad95d30399a7d7d4acb628cdd102c8329261d"
+        }
+      }
+    },
+    {
+      "id": "54b3dee8fc79f76e6cf89cd36146ed7634ce754feccafeb21979c34b405e0a3b",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1381.html",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1381-2019",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 66 nays 26",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 66 nays 26, 2019-02-19: nay (tally 66–26); census gate: none.",
+      "subjects": [
+        "ban on government firearm buyback programs",
+        "no public money for buybacks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0757-04000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1381-2019.enrolled.pdf",
+          "sha256": "46aef3a79636f14fdb2053ddf945265eb183fdfafcc3cfd2dcb59f6ecdd1a891"
+        }
+      }
+    },
+    {
+      "id": "eb1b6fe52dcef589b41bc113d253021469b150bdf3a6f0033cb9d218ee0141db",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1326.html",
+      "date": "2019-02-18",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1326-2019",
+      "act": "nay",
+      "motion": "House Second reading, failed to pass, yeas 19 nays 72",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 19 nays 72, 2019-02-18: nay (tally 19–72); census gate: none.",
+      "subjects": [
+        "exclude recoil-powered rapid-fire attachments from the machine gun definition"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (INTRODUCED; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0462-02000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1326-2019.introduced.pdf",
+          "sha256": "8d8a5a8d202c27046525ecdf2cbe0b3f58c9e94dff11c4bab5bdaca46e72fc6b"
+        }
+      }
+    },
+    {
+      "id": "a240ad6d1d8546ec31044e60c2c170aaf53db5cea6ae3801a12cd4da91744f63",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo2344.html",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2344-2021",
+      "act": "yea",
+      "motion": "House Second reading, passed, yeas 92 nays 2",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed, yeas 92 nays 2, 2021-03-29: yea (tally 92–2); census gate: near-unanimous.",
+      "subjects": [
+        "no gun-shop or range closures in emergencies",
+        "no gun seizure or registration in emergencies",
+        "concealed-carry permits kept valid in emergencies",
+        "civil suit and fees for violations"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-1005-04000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-SB-2344-2021.enrolled.pdf",
+          "sha256": "79bdb2ee2f95fb6c3ac856865a3b62fb7e376714207ac22bc81fde0c8269c780"
+        }
+      }
+    },
+    {
+      "id": "3e0cfb54a7432e68d8dd0a538b2b807e559ada10ed560137c90044ae0c8030cf",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/journals/hr-dailyjnl-34.pdf#Page933-HB1498",
+      "date": "2021-02-23",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1498-2021",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 77 nays 16",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 77 nays 16, 2021-02-23: nay (tally 77–16); census gate: none.",
+      "subjects": [
+        "brandishing a weapon allowed on own property"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0667-05000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1498-2021.enrolled.pdf",
+          "sha256": "f635cf22bd017c90094b56fbd9a1e0beff85fd5a4bbbcec1be9d4d23d4e62347"
+        }
+      }
+    },
+    {
+      "id": "48bff076ea03e04aa3eb947bd6f5004ee81895879f8c2c4e5594c17a1a5401d1",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1498.html",
+      "date": "2021-04-09",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1498-2021",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 78 nays 10",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 78 nays 10, 2021-04-09: nay (tally 78–10); census gate: none.",
+      "subjects": [
+        "brandishing a weapon allowed on own property"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0667-05000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1498-2021.enrolled.pdf",
+          "sha256": "f635cf22bd017c90094b56fbd9a1e0beff85fd5a4bbbcec1be9d4d23d4e62347"
+        }
+      }
+    },
+    {
+      "id": "3cd008dee13133036e62911247bc72b1eb21187dc34a07f453a729a8a2e97be6",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/journals/hr-dailyjnl-35.pdf#Page1008-HB1293",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1293-2021",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 87 nays 6",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed, yeas 87 nays 6, 2021-02-24: nay (tally 87–6); census gate: near-unanimous.",
+      "subjects": [
+        "30-day (not one-year) ID residency to carry concealed without license",
+        "loaded firearm in vehicles exceptions",
+        "handgun carry limits exceptions"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0774-04000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1293-2021.enrolled.pdf",
+          "sha256": "49d652b94f849c72fc1498009cc5a0ad36975dbbe0522cb391f8169653e7c5a8"
+        }
+      }
+    },
+    {
+      "id": "635b673a77bcc6e284393188a9545a45e63a072fba7eafcc2aa43ef71349ce4d",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1293.html",
+      "date": "2021-04-16",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1293-2021",
+      "act": "yea",
+      "motion": "House Second reading, passed, yeas 90 nays 2",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed, yeas 90 nays 2, 2021-04-16: yea (tally 90–2); census gate: near-unanimous.",
+      "subjects": [
+        "30-day (not one-year) ID residency to carry concealed without license",
+        "loaded firearm in vehicles exceptions",
+        "handgun carry limits exceptions"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0774-04000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1293-2021.enrolled.pdf",
+          "sha256": "49d652b94f849c72fc1498009cc5a0ad36975dbbe0522cb391f8169653e7c5a8"
+        }
+      }
+    },
+    {
+      "id": "f70b1005e7a1c564a8fa4853c3f5b71cbc9132ae3de0a0cc89ec92a43cd5df66",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/journals/hr-dailyjnl-35.pdf#Page1007-HB1383",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1383-2021",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 59 nays 34",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 59 nays 34, 2021-02-24: nay (tally 59–34); census gate: none.",
+      "subjects": [
+        "no state help enforcing new federal gun rules",
+        "firearm accessory and magazine definition"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0822-06000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1383-2021.enrolled.pdf",
+          "sha256": "f25243a58f97197f885ba41588d3221ed5b0fce5b52e911b038386879325a5d9"
+        }
+      }
+    },
+    {
+      "id": "08aedeee235ebe1bc4e3a13aaeaa11f79d289e632e301bcca1e8e33f88749fa6",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1383.html",
+      "date": "2021-04-19",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1383-2021",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 80 nays 12, Emergency clause carried",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 80 nays 12, Emergency clause carried, 2021-04-19: nay (tally 80–12); census gate: none.",
+      "subjects": [
+        "no state help enforcing new federal gun rules",
+        "firearm accessory and magazine definition"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0822-06000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1383-2021.enrolled.pdf",
+          "sha256": "f25243a58f97197f885ba41588d3221ed5b0fce5b52e911b038386879325a5d9"
+        }
+      }
+    },
+    {
+      "id": "78d09114b24c66fd586aea4bfee363f57515aea7551131346dc10aeadc242319",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1311.html",
+      "date": "2021-02-19",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1311-2021",
+      "act": "nay",
+      "motion": "House Second reading, failed to pass, yeas 43 nays 49",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 43 nays 49, 2021-02-19: nay (tally 43–49); census gate: none.",
+      "subjects": [
+        "class 1 or 2 licence holders may carry in public buildings",
+        "public-gathering gun ban reworded for schools, worship places, public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (FIRST ENGROSSMENT - NOT ADOPTED; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0638-05000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1311-2021.engrossed1.pdf",
+          "sha256": "0f66d882473410e34e4286c6aaad89808575d666655f808c0a1a56d20aab6a41"
+        }
+      }
+    },
+    {
+      "id": "216f53f1a0ddda3b519dc6d453e30b288abf5a8dadd8434fe62e9b77c3d96b2c",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1463.html",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1463-2021",
+      "act": "yea",
+      "motion": "House Second reading, passed, yeas 88 nays 6",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed, yeas 88 nays 6, 2021-02-24: yea (tally 88–6); census gate: near-unanimous.",
+      "subjects": [
+        "on-duty ambulance and firefighter crew may carry with licence and training",
+        "fee caps for armed first responder instructors",
+        "school armed-responder training standards"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0917-04000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1463-2021.enrolled.pdf",
+          "sha256": "7e76ace7f8a64e7ca8b822312692ea2f9a94d8e755dc380b06bac3fdc533f385"
+        }
+      }
+    },
+    {
+      "id": "a8d39536562bfc8f757205d7248883d0d45880e8e6c6a277277919be9efa6afd",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1160.html",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1160-2019",
+      "act": "nay",
+      "motion": "House Second reading, failed to pass, yeas 0 nays 92",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 0 nays 92, 2019-02-19: nay (tally 0–92); census gate: none.",
+      "subjects": [
+        "sellers may not refuse lawful firearm sales"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (INTRODUCED; official copy, https://ndlegis.gov/assembly/66-2019/regular/documents/19-0744-02000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1160-2019.introduced.pdf",
+          "sha256": "78fc5ee7622b9e40d41dd4cefd0063db4db9dcc69e8180863beb18debdd98ff8"
+        }
+      }
+    },
+    {
+      "id": "5093087fccc3042ed336b8c3b72bd453c46cb50ec54af358d9b0263997b5ae2b",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/journals/hr-dailyjnl-34.pdf#Page911-HB1248",
+      "date": "2021-02-23",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1248-2021",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 83 nays 11, Emergency clause carried",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 83 nays 11, Emergency clause carried, 2021-02-23: nay (tally 83–11); census gate: none.",
+      "subjects": [
+        "local preemption of firearm and ammunition rules",
+        "damages suit against local government"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0139-06000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1248-2021.enrolled.pdf",
+          "sha256": "0c4105c56cb6e85ccb62898efe14a7d244de842b4715dbd8c3bc844e33e43a3a"
+        }
+      }
+    },
+    {
+      "id": "aadf2a57dea5392c6d7a168a1eac8b481439b4af81680ad973b08e86b7807edd",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1248.html",
+      "date": "2021-04-16",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1248-2021",
+      "act": "nay",
+      "motion": "House Second reading, passed, yeas 81 nays 11",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 81 nays 11, 2021-04-16: nay (tally 81–11); census gate: none.",
+      "subjects": [
+        "local preemption of firearm and ammunition rules",
+        "damages suit against local government"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (North Dakota) (gun-policy Stage 5, North Dakota); operative text read by a Sonnet fill agent from the official North Dakota text (Enrollment; official copy, https://ndlegis.gov/assembly/67-2021/regular/documents/21-0139-06000.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T15:30:47.757172Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ND-HB-1248-2021.enrolled.pdf",
+          "sha256": "0c4105c56cb6e85ccb62898efe14a7d244de842b4715dbd8c3bc844e33e43a3a"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -65,6 +1328,63 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mary Adams\" North Dakota state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mary Adams\" North Dakota state senator oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mary Adams\" North Dakota state senator guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 42,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }

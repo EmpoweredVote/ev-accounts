@@ -1,6 +1,28 @@
 {
   "politician_id": "b26ae096-b009-492a-b894-ef0a4d43ae6d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "dced6716fe13bae86eb67d87cf34c8f9eabdb61ba9cae8770566e10ce815dcbb",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2025/10/13/atlanta-city-council-questions/",
+      "date": "2025-10-13",
+      "date_precision": "day",
+      "passage": "Gun violence is a public health issue, and must be treated like one. One incident with a gun can disrupt dozens of lives. Long-term, at the state and national levels, we need to elect lawmakers willing to pass stricter gun control laws. Until then, locally, we must invest heavily in proactive gun violence prevention programs, in particular targeting young people who are most at risk of being impacted by gun violence.",
+      "note": "Own answer as a District 2 candidate to a Rough Draft Atlanta questionnaire, on what City Council can do about gun violence (date from the page address).",
+      "subjects": [
+        "gun control laws",
+        "gun violence prevention"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +38,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kelsea Bond\" Atlanta Georgia asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kelsea Bond\" Atlanta Georgia guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

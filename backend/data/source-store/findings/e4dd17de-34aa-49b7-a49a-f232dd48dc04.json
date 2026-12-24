@@ -422,6 +422,173 @@
           "sha256": "81e215730caabb91ab869faf628f55e388d9b7bad76c9b770dddef7d010b7060"
         }
       }
+    },
+    {
+      "id": "015eea5bfcbf9a238419e7cbec9e11a1d4b9e7f6ce1419ecf5fd40caa192f9f9",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2264/",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2264-2023",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Motion to override veto prevailed;, 2023-04-26: yea (tally 84–40); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "24f0d3889819f449d0d3d2f2d22906dfb54b2e5431b3dea3a659b956ffdbf31a",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2020/b2019_20/measures/hb2274/",
+      "date": "2019-03-26",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2274-2019",
+      "act": "yea",
+      "motion": "Final Action - Passed as amended;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Passed as amended;, 2019-03-26: yea (tally 85–39); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cc09a0ecbf8705f9958e5be8750a46e7a259ebd1469f64fad0ed9e1ce08c83e3",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2439/",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2439-2023",
+      "act": "yea",
+      "motion": "Final Action - Passed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Passed;, 2023-03-29: yea (tally 85–39); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "12d4301d8b9ccf85ab5497522412b2d767622cbf5cc467aa1e5cbce54b5cf2f6",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2635/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2635-2025",
+      "act": "yea",
+      "motion": "Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Override, 2026-03-27: yea (tally 30–9); census gate: none.",
+      "subjects": [
+        "pregnancy-centre protection from abortion mandates"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d677b9f80cba01542b08862e0e001372ea27a48483e18be0f6eb8917963841d3",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2020/b2019_20/measures/scr1613/",
+      "date": "2020-02-07",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1613-2019",
+      "act": "yea",
+      "motion": "Final Action - Not adopted by required 2/3 majority;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Not adopted by required 2/3 majority;, 2020-02-07: yea (tally 80–43); census gate: none.",
+      "subjects": [
+        "constitutional amendment: no right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6f38872b8aa50746aa401573008f4dea793aeec4e2648fa8c7dc6331a4410f6f",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2020/b2019_20/measures/hb2274/",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "KS-HB-2274-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of KS-HB-2274-2019 (Open States sponsor list): Requiring notification to patients that the effects of a medication abortion may be reversible..",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a276b901cd9cfa1fae77634e2730d0015552ed428e2c5a50d70b9700f7976785",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-senate-district-23-candidates-on-the-issues-elections-244382/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "Why are we fixated on 2020 when we have an election in 21 days? I am focused on November 5th, and driving turn out. I do not see any restrictions on voting in the future.",
+      "note": "Adam Thomas, written answer to candidate questionnaire. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku search by name, step 28",
+        "fetched_at": "2026-12-24T08:06:28.424Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -539,6 +706,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Adam Thomas\" Kansas state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name or the same questionnaire"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2024/10/15/kansas-senate-district-23-candidates-on-the-issues-elections-244382/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:06:28.424Z",
+      "by": "haiku search by name, step 28"
     }
   ]
 }

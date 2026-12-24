@@ -315,6 +315,139 @@
         "fetched_at": "2026-12-23T13:48:20.046Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9458bd512359f1972b1d9daf012909741dbfa696b583efd47e7ad71bc3e26ada",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-05-09",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2016-05-09: yea (tally 30–1); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
+      "id": "88d81159565ba3a93cc672b631413d6fd36ce886a646a63c8f0a48ef5464ac43",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 32–1); census gate: near-unanimous.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bda5e37068600ec3ab1bf1fc5310153f8637d5fbe95326404479c02dda204101",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB6&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-6-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 32–1); census gate: near-unanimous.",
+      "subjects": [
+        "abortion clinic licensing and inspection standards"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f32406c934a127fa95a94b842ca7e2f47e8a69887f836104b53c44dc94555797",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB7&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-7-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 29–4); census gate: none.",
+      "subjects": [
+        "fetal tissue pathology reporting and tracking"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cf45dac62eaad7ac4688ce213e1c8ce113c7a931d9858690b5595d2287962325",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/16info/Journals/VDay0109141-30.pdf",
+      "date": "2016-09-14",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-656-2016",
+      "act": "yea",
+      "motion": "floor vote, MO Senate: that SB 656 be passed, the objections of the Governor notwithstanding",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MO Senate, veto override, 2016-09-14: yea (tally 24–6). The Senate journal lists Kehoe among the 24 Yes votes on the motion to pass CCS for HCS for SB 656, the objections of the Governor thereto notwithstanding.",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 37 (2026-12-24): official Senate journal",
+        "fetched_at": "2026-12-24T11:00:08.312Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s98/pages/mo-vday.pdf",
+          "sha256": "0aa74bf72a6d0a463a9b107cc575fc1c78330b7756b1ab964829f4d74dc35a09"
+        }
+      }
     }
   ],
   "searches": [
@@ -418,6 +551,35 @@
       "found": 2,
       "at": "2026-12-23T13:48:20.046Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mike Kehoe\" Missouri governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Kehoe\" Missouri governor oil gas drilling permits statement: finished",
+        "search 2 \"Mike Kehoe\" public lands drilling fracking governor said: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

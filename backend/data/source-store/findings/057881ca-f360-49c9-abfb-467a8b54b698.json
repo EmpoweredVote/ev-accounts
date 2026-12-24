@@ -1,0 +1,43 @@
+{
+  "politician_id": "057881ca-f360-49c9-abfb-467a8b54b698",
+  "findings": [
+    {
+      "id": "04b4e657d6d7b53c0b05a5d41169485ea40353118720eecc11d58a37ee2f3837",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/vote-2026-wyoming-governor-republican-primary-debate-b9eg4k/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "1600 people Wyomingites have had their Second Amendment rights restored because of a bill I sponsored three years ago. That's how much I care about Second Amendment rights. Took the legislation to the legislature, made the case, and now more people have their rights restored in Wyoming.",
+      "note": "Gubernatorial primary debate answer on restoring gun rights through a sponsored bill",
+      "subjects": [
+        "who may have a gun",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Eric Barlow\" Wyoming Governor guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    }
+  ]
+}

@@ -1,6 +1,28 @@
 {
   "politician_id": "65aadaef-c855-4fb7-907a-b7adae5d9559",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d504ce995b0811a876fddef65f296d0d98a8bafd799538352f823e741e0bcc6a",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/79516/race/24237/election/1357",
+      "date": "2026-05",
+      "date_precision": "month",
+      "passage": "Refugees from countries that are fleeing war and violence that enter our ports of entry. Those who follow legal channels, requiring intense background checks. Legal, high-skilled immigrants and individuals who fill labor needs.",
+      "note": "Voter guide answer, for the May 2026 election, on who should be allowed to immigrate and under what circumstances.",
+      "subjects": [
+        "refugees",
+        "ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -71,6 +93,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kellie Streeter\" Indiana state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kellie Streeter\" Indiana state representative guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:45:48.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 5"
     }
   ]
 }

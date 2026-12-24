@@ -414,6 +414,101 @@
           "sha256": "81e215730caabb91ab869faf628f55e388d9b7bad76c9b770dddef7d010b7060"
         }
       }
+    },
+    {
+      "id": "2bc2b1c83b8f83de1bb12abe4feb6183f8401532a81f132f5252e32921e9296d",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2264/",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2264-2023",
+      "act": "nay",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Motion to override veto prevailed;, 2023-04-26: nay (tally 84–40); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e2c208d617dbee978f46663c879524924b480c71f5179de3db3ee19e8d8e12a1",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2439/",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2439-2023",
+      "act": "nay",
+      "motion": "Final Action - Passed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Passed;, 2023-03-29: nay (tally 85–39); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3759e76e4fedb4d8f7474a3ac593dbef0a7f5b11e28606fc2c650774c560cd10",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2635/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2635-2025",
+      "act": "nay",
+      "motion": "Motion to override veto prevailed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Motion to override veto prevailed, 2026-03-27: nay (tally 87–35); census gate: none.",
+      "subjects": [
+        "pregnancy-centre protection from abortion mandates"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c975b4a595cef7af865858b50685b892c254f8d59558fb637f6eb85b27ccaf9d",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2022/10/17/kansas-house-election-integrity-184366/",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "Joe Biden is the duly elected President of the United States, and I am absolutely confident in the integrity of Kansas elections. President Biden defeated Donald Trump by nearly 7 million votes and topped him 306-232 in the Electoral College. There has been no evidence of widespread voter fraud. Any claims otherwise are based on disinformation. Attempts to discredit the security of our elections and violently overthrow their results are two of the greatest modern threats to our democracy.",
+      "note": "Lindsay Vaughn (printed \"Linsday Vaughn\"), written answer to a candidate questionnaire. The page prints the question: \"Do you believe former President Donald Trump’s claim that the 2020 election was “stolen” from him? Are you confident in the integrity of our election system in Kansas?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.675Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -531,6 +626,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Lindsay Vaughn\" Kansas state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2022/10/17/kansas-house-election-integrity-184366/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:59.675Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -183,6 +183,26 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b2dc0bac9caa98df1887d625eaedeaca198251d28a7a6ff7c4b04836c7b1498c",
+      "kind": "own-words",
+      "url": "https://www.wuwm.com/post/gov-evers-pulls-wi-national-guard-troops-border",
+      "date": "2019-02-25",
+      "date_precision": "day",
+      "passage": "Keeping all of our borders safe and crime-free, and protecting immigrants who seek asylum at our borders, many of whom are women and children, is the responsibility of the U.S. Customs and Border Patrol",
+      "note": "As governor, on ending a National Guard posting at the border.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -230,6 +250,35 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tony Evers\" Wisconsin governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tony Evers\" Wisconsin governor oil gas drilling permits statement: finished",
+        "search 2 \"Tony Evers\" public lands drilling fracking governor said: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

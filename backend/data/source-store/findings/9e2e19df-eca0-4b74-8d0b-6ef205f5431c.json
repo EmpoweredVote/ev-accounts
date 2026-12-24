@@ -413,6 +413,84 @@
           "sha256": "9e5094cfd74d197b691e1b47b5b2ddb180a234e4d308b95163580d23639f0e2e"
         }
       }
+    },
+    {
+      "id": "e8b437b20f690de95e6c507863c03225a610fe3ea6c8e24171bb280537d26003",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1995&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1995-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-1995-2021 (Open States sponsor list): Protect Reproductive Options Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-1995-2021/MN-SF-1995-2021.introduced.txt",
+          "sha256": "72773da7f12936735494ca2bf404b6bb8795348752acdca59d5517009bb74853"
+        }
+      }
+    },
+    {
+      "id": "40ee1fdae9cebaa8fb2d0d892b100480383a32b0eca68d491733a818d60ee2fb",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0886&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-886-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-886-2023 (Open States sponsor list): Protect Reproductive Options Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-886-2023/MN-SF-886-2023.introduced.txt",
+          "sha256": "26dbc3708320ddfdb477a8b17b50c2d38829c93c803d0b69bcf70fed588cde96"
+        }
+      }
+    },
+    {
+      "id": "1b50843560c89b8de8ecb396d867cf3f24eec89aabaa593c086459b9e49bdd7e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/text.php?number=SF70&version=0&session=ls93&session_year=2023&session_number=0&format=pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-70-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-70-2023 (Open States sponsor list): Repealing certain abortion provisions.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T11:40:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-70-2023/MN-SF-70-2023.introduced.txt",
+          "sha256": "9c226c3af79d67af632107baf583f1e6f9091925078bb20dbc3356b808fb1d1b"
+        }
+      }
     }
   ],
   "searches": [
@@ -501,6 +579,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Melissa Wiklund\" Minnesota state senator asylum seekers border immigration: finished; 2 pages listed, 0 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

@@ -1,6 +1,57 @@
 {
   "politician_id": "2825f7ba-71a5-4ddc-abbe-5bdcfaaa3d5f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "782f2cd6f23f79276c4d1a54db6fcdfc66253b098c9a12e119d6bb86d26dee72",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/2016/pdf/history/HB/HB0786.xml",
+      "date": "2016-04-05",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-786-2016",
+      "act": "yea",
+      "motion": "floor vote, MS House",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MS House, House Concurred in Amend From Senate, 2016-04-05: yea (tally 85–35). As a member of the Mississippi House: yea on MS-HB-786-2016, 2016-04-05. House Bill No. 786 (As Sent to Governor), \"Mississippi Church Protection Act\" Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dbc9a3c1ce1cca865a919f4dbd4b82a33523cbcb3e7f5cf0cd7c796a3b92d3b1",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/1000-1099/HB1083PS.pdf",
+      "date": "2018-02-07",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1083-2018",
+      "act": "nay",
+      "motion": "floor vote, MS House",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Mississippi House: nay on MS-HB-1083-2018, 2018-02-07. HB1083 (2018 Regular): Firearms, authorize those with enhanced carry to bring onto public property. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +68,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Deborah Butler Dixon\" Hinds County Mississippi asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Deborah Butler Dixon\" Hinds County Mississippi guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

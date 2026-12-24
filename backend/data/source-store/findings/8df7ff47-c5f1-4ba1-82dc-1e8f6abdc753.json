@@ -41,6 +41,67 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "26144065e0a295557a8cd12879d6b0bb336e41dff3ac70f0ddf25d45113ee7fa",
+      "kind": "own-words",
+      "url": "https://rilegislature.gov/pressrelease/Lists/PressReleases/DispForm.aspx?ID=375072",
+      "date": "2025-02-11",
+      "date_precision": "day",
+      "passage": "We deserve to move about our schools, places of worship, workplaces, and communities without fear of gun violence, and the simple truth is that assault weapons make gun violence even more deadly. Once again, I’m glad to stand with my colleagues in government, advocates, and community members as we call for additional commonsense gun safety legislation here in our state, and I sincerely hope that this is the year we achieve our goal.",
+      "note": "Quoted as Secretary of State in legislative press release on assault weapons ban bill event",
+      "subjects": [
+        "assault weapons ban",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ff5fff201b220364f823e47aa2bf8e6fcbea330c48a02f9a497d2a1abcf450a0",
+      "kind": "own-words",
+      "url": "https://www.ri.gov/press/view/45152",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "passage": "We have to put politics aside and recognize that without action, the senseless tragedies enabled by assault-style weapons will continue to devastate our communities. This bill is about prioritizing the safety of our students, our neighbors, and our entire state,",
+      "note": "Quoted as Secretary of State in governor's press release on introduction of assault weapons ban bill",
+      "subjects": [
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1233d37c0192eebf0262ab196ef7834273627d3e8572d139127006bc280f34f9",
+      "kind": "own-words",
+      "url": "https://www.ri.gov/press/view/45152",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "passage": "I thank Chair Miller and Representative Knight for their leadership, and I urge my colleagues in government to pass this legislation.",
+      "note": "Amore, as Secretary of State, in the same statement at the introduction of the bill that would ban the sale of assault-style weapons in Rhode Island",
+      "subjects": [
+        "assault weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -83,6 +144,50 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Gregg Amore\" Rhode Island Secretary of State asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Gregg Amore\" Rhode Island Secretary of State guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 27 pages listed, 11 opened and read, 16 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

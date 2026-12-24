@@ -1,6 +1,28 @@
 {
   "politician_id": "3768ce2f-c566-5642-bf00-9b01937c6076",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d475b320738f3b7a2592275a3bf56b95b25ca32c4c6f93e87f97ff9adb1101fa",
+      "kind": "own-words",
+      "url": "https://www.lpqforfl.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Common-sense gun safety reform. Gun violence has touched every community in Florida. Lindsay supports universal background checks, safe-storage requirements, and keeping guns out of the hands of people who shouldn't have them, to keep our schools, our families, and our neighborhoods safe.",
+      "note": "the person's own campaign site for the live 2026 race, in the third person",
+      "subjects": [
+        "background checks",
+        "storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -75,6 +97,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Lindsay Polega-Quigley\" Florida state representative OR senator asylum seekers border immigration: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Lindsay Polega-Quigley\" Florida state representative guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 7 pages listed, 3 opened and read, 4 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

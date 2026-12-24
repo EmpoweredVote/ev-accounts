@@ -1,6 +1,27 @@
 {
   "politician_id": "d167607d-f8fd-442e-9397-8fd677d2deb7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "dbc2d096b63a47b51920386d5519f926f879c52fd7584199b41108ffdc8b6094",
+      "kind": "own-words",
+      "url": "https://kuow.org/stories/king-county-council-members-push-back-on-criticism-handling-asylum-seekers-crisis",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "passage": "The system of processing asylum claims needs to be reformed in a much more trauma-informed way, in a way that will be that will be able to expeditiously but fairly adjudicate those claims, so that people can actually know whether they're going to be able to stay here long term,",
+      "note": "KUOW Soundside interview on how asylum claims are processed",
+      "subjects": [
+        "asylum processing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +38,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jorge Barón\" King County Washington asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jorge Barón\" King County Washington guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 1 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

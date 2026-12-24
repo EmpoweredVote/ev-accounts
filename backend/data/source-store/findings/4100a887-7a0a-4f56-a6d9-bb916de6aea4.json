@@ -1,6 +1,28 @@
 {
   "politician_id": "4100a887-7a0a-4f56-a6d9-bb916de6aea4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d5af64fcf5890e95f7229703f950544ef05c4265b30e356c108510b2a47cf2d5",
+      "kind": "own-words",
+      "url": "https://www.stpaul.gov/news/city-saint-paul-introduce-gun-violence-prevention-ordinance-october-22",
+      "date": "2025-10-16",
+      "date_precision": "day",
+      "passage": "The most important thing we can do is protect each other. Protect our children. I never want to see another mass shooting in Saint Paul, in Minnesota, anywhere. Let this ordinance settle any question about where the people in Saint Paul stand on gun violence. Saint Paul will be ready when the State lets us do the work.",
+      "note": "Statement as Ward 3 councilmember in a City of Saint Paul news release on a gun violence prevention ordinance to be introduced October 22 (year not shown in the passage).",
+      "subjects": [
+        "local gun ordinance",
+        "state preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +39,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Saura Jost\" Saint Paul Minnesota asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Saura Jost\" Saint Paul Minnesota guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

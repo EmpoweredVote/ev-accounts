@@ -1,6 +1,69 @@
 {
   "politician_id": "903de6c5-aee9-45db-b29e-dfd34b3ee298",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e55eb0a18200c8029325305df1cd75e2d99e4d7ddcae0f378dbe9695d7795b37",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/2025-elections-durham-city-council-matt-kopac/",
+      "date": "2025-09-09",
+      "date_precision": "day",
+      "passage": "While unconscionable national and state gun laws harm our city and hamstring our ability to respond to gun violence, I believe the city is making progress, and there is more we can do.",
+      "note": "Own answer to the INDY Week candidate questionnaire for the 2025 Durham City Council Ward 1 election, about national and state gun laws",
+      "subjects": [
+        "state and national gun laws",
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bcb88e4874e8910b3558ad90efad81271c503ac2c2713e7bbc17a420e24110a3",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/2025-elections-durham-city-council-matt-kopac/",
+      "date": "2025-09-09",
+      "date_precision": "day",
+      "passage": "And we must continue the fight alongside our state legislative delegation to advocate for common sense gun legislation.",
+      "note": "Same INDY Week questionnaire answer, 2025 Ward 1 election, about advocating for gun legislation at state level",
+      "subjects": [
+        "gun safety laws",
+        "state gun legislation"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ab3f50543ba049a49d84a92fd27d002a54e60fcb244c8f233cdc03ca3908e809",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/2025-elections-durham-city-council-matt-kopac/",
+      "date": "2025-09-09",
+      "date_precision": "day",
+      "passage": "In the short term, the city must work with the county and school system to promote gun safety and remove guns from our streets.",
+      "note": "Same INDY Week questionnaire answer, 2025 Ward 1 election, about city work on gun safety",
+      "subjects": [
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +79,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Matt Kopac\" Durham North Carolina asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Matt Kopac\" Durham North Carolina guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

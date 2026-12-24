@@ -1,6 +1,82 @@
 {
   "politician_id": "f5950218-4415-4b6e-b1d6-3841b9c0a4ff",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1003c3e3a7fc1449bbf2760360bbc26f0cbd1dd7af5d9b7c3088271651b0c33b",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2019/legislation/H0276/",
+      "date": "2019-03-14",
+      "date_precision": "day",
+      "instrument_id": "ID-H-276-2019",
+      "act": "yea",
+      "motion": "floor vote, ID House",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Idaho House: yea on ID-H-276-2019, 2019-03-14. H276 (2019 Regular Session): RELATING TO FIREARMS; AMENDING SECTION 18-310, IDAHO CODE, TO PROVIDE THAT A PERSON CONVICTED OF THE CRIME OF SEXUAL BATTERY OF A MINOR CHILD SIXTEEN OR SEVENTEEN YEARS OF Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4a73e7fb124db7a91011bbc5d01679a57ce5ee92e035a5d87cbded165d1e8b2e",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2019/legislation/H0199/",
+      "date": "2019-03-20",
+      "date_precision": "day",
+      "instrument_id": "ID-H-199-2019",
+      "act": "yea",
+      "motion": "floor vote, ID House",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Idaho House: yea on ID-H-199-2019, 2019-03-20. H199 (2019 Regular Session): RELATING TO CONCEALED WEAPONS; AMENDING SECTION 18-3302, IDAHO CODE, TO REVISE A DEFINITION AND TO REVISE PROVISIONS REGARDING THE CARRYING OF CONCEALED WEAPONS. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0707a47e06df722245e3e02d8ae5947acac4505f98f1cf86f1e18fe4243fd442",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2019/legislation/H0206/",
+      "date": "2019-03-14",
+      "date_precision": "day",
+      "instrument_id": "ID-H-206-2019",
+      "act": "yea",
+      "motion": "floor vote, ID House",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Idaho House: yea on ID-H-206-2019, 2019-03-14. H206 (2019 Regular Session): RELATING TO CONCEALED WEAPONS; AMENDING SECTION 18-3302, IDAHO CODE, TO REVISE CERTAIN EXCEPTIONS AND TO MAKE TECHNICAL CORRECTIONS. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +92,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tom Dayley\" Ada County Idaho asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Tom Dayley\" Ada County Idaho guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

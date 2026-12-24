@@ -469,6 +469,101 @@
           "sha256": "81e215730caabb91ab869faf628f55e388d9b7bad76c9b770dddef7d010b7060"
         }
       }
+    },
+    {
+      "id": "48691842ebfe0eaaf72e6280f583744b52a37bcf7439d86f3bde74f77a9cb72f",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2264/",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2264-2023",
+      "act": "nay",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Motion to override veto prevailed;, 2023-04-27: nay (tally 29–11); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f97df48e9ed4da81202c3367ab7d91df0431de0f976ad09763064839f684e7d0",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2635/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2635-2025",
+      "act": "nay",
+      "motion": "Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Override, 2026-03-27: nay (tally 30–9); census gate: none.",
+      "subjects": [
+        "pregnancy-centre protection from abortion mandates"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dee328a91679fb62a6b5ed9d2f228c467bb2bdd0db79ab78daf64d1a1c7722b6",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/SB5/",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-5-2023",
+      "act": "nay",
+      "motion": "Final Action - Passed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Final Action - Passed;, 2023-02-23: nay (tally 27–12); census gate: none.",
+      "subjects": [
+        "medication abortion telemedicine ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8814c796b5b171927f7acb4d0ec30053b0cae8002b25be4ab5eff89ef1606819",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-senate-district-7-candidates-on-the-issues-elections-244408/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "I believe without question that President Biden won the 2020 election fair and square. I have complete confidence in our county and state election systems, as regular audits have time and again demonstrated the security of our elections.",
+      "note": "Ethan Corson, written answer to candidate questionnaire. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku search by name, step 28",
+        "fetched_at": "2026-12-24T08:06:28.425Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -614,6 +709,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ethan Corson\" Kansas state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name or the same questionnaire"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2024/10/15/kansas-senate-district-7-candidates-on-the-issues-elections-244408/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:06:28.425Z",
+      "by": "haiku search by name, step 28"
     }
   ]
 }

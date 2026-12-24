@@ -536,6 +536,104 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "78b2ee6d5d18126dd13bc1e659224fb668717688b881f3493912739d80b76214",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/79th2017/Reports/history.cfm?ID=314",
+      "date": "2017-05-26",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-159-2017",
+      "act": "yea",
+      "motion": "AssemblyAssembly Final Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NV House, AssemblyAssembly Final Passage, 2017-05-26: yea (tally 26–15); census gate: none.",
+      "subjects": [
+        "Bans fracking statewide, while permits already issued stay valid"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NV-AB-159-2017.introduced.txt",
+          "sha256": "5caf42c134a5858ba12beadc500a21c4511ac5524efaadbc2277112736a74759"
+        }
+      }
+    },
+    {
+      "id": "f91d95fdbaf7d9f198be89f5cf79064382ba069e67ccb32cdf9e595f5094ada5",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023-04-17",
+      "date_precision": "day",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "yea",
+      "motion": "Roll call on SJR 7 (passed, as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NV Senate, Roll call on SJR 7 (passed, as amended), 2023-04-17: yea (tally 13–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8668512f533aa440ff6a24d0ce36ed2e66dc5c11b82a6241ad791778bd2354e2",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of NV-SJR-7-2023 (Open States sponsor list): SJR 7 (Senate Joint Resolution 7) (2023 (82nd); first legislative passage of a constitutional amendment) — Proposes new Nevada Constitution Art. 1 Sec. 25: fundamental right to reproductive freedom, viability line with life/health exception.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.258Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -611,6 +709,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Edgar Flores\" Nevada state senator asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.258Z",
+      "by": "stage5-step25"
     }
   ]
 }

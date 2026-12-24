@@ -1,0 +1,38 @@
+{
+  "id": "MN-SF-223-2021",
+  "scope": "state:mn",
+  "title": "Fetal heartbeat detection abortion prohibition",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0223&ssn=0&y=2021",
+    "https://www.revisor.mn.gov/bills/text.php?number=SF223&version=0&session=ls92&session_year=2021&session_number=0&format=pdf"
+  ],
+  "version": "as-filed",
+  "operative_text": "12/28/20 REVISOR SGS/EE 21-01095 as introduced SENATE STATE OF MINNESOTA NINETY-SECOND SESSION S.F. No. 223 (SENATE AUTHORS: HOWE) DATE D-PG OFFICIAL STATUS 01/21/2021 130 Introduction and first reading Referred to Health and Human Services Finance and Policy 1.1 A bill for an act 1.2 relating to health; prohibiting abortions when a fetal heartbeat is detected with 1.3 certain exceptions; providing penalties; proposing coding for new law in Minnesota 1.4 Statutes, chapter 145. 1.5 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MINNESOTA: 1.6 Section 1. {+[145.417] ABORTION PROHIBITED WHEN FETAL HEARTBEAT+} 1.7 {+DETECTED.+} 1.8 {+Subdivision 1. Definitions. (a) The definitions in this subdivision apply to this section.+} 1.9 {+(b) \"Abortion\" means the use or prescription of any instrument, medicine, drug, or other+} 1.10 {+substance or device to intentionally terminate the pregnancy of a woman known to be+} 1.11 {+pregnant, with an intention other than to increase the probability of a live birth, preserve+} 1.12 {+the life or health of the child after birth, or remove a dead fetus.+} 1.13 {+(c) \"Fetal heartbeat\" means the steady and repetitive rhythmic contraction of the fetal+} 1.14 {+heart within the gestational sac.+} 1.15 {+(d) \"Medical emergency\" means any condition that, on the basis of the physician's good+} 1.16 {+faith clinical judgment, so complicates the condition of the pregnant woman as to necessitate+} 1.17 {+the immediate abortion of her pregnancy to avert her death or for which a delay creates a+} 1.18 {+serious risk of substantial and irreversible impairment of a major bodily function.+} 1.19 {+(e) \"Physician\" means a person licensed as a physician or osteopathic physician under+} 1.20 {+chapter 147.+} 1.21 {+(f) \"Unborn child\" means a member of the species Homo sapiens from fertilization until+} 1.22 {+birth.+} Section 1. 1 12/28/20 REVISOR SGS/EE 21-01095 as introduced 2.1 {+Subd. 2. Prohibition. (a) Except in the case of a medical emergency, a physician must+} 2.2 {+first test a pregnant woman to determine if a fetal heartbeat is detectable in the pregnant+} 2.3 {+woman's unborn child before performing an abortion. In testing for a detectable fetal+} 2.4 {+heartbeat, the physician shall perform an abdominal ultrasound according to standard medical+} 2.5 {+practice.+} 2.6 {+(b) A physician shall not perform an abortion on a pregnant woman when it has been+} 2.7 {+determined that the unborn child has a detectable fetal heartbeat, except in the case of a+} 2.8 {+medical emergency.+} 2.9 {+Subd. 3. Penalty. A violation of this section is a gross misdemeanor punishable by+} 2.10 {+imprisonment for not more than one year or payment of a fine of not more than $3,000, or+} 2.11 {+both.+} 2.12 {+EFFECTIVE DATE. This section is effective August 1, 2021, and applies to crimes+} 2.13 {+committed on or after that date.+} Section 1. 2",
+  "sponsors": [
+    {
+      "name": "Jeff Howe",
+      "politician_id": "f3440eb0-e3cc-4968-8ef5-2b670d88aadc",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-223-2021/MN-SF-223-2021.introduced.txt",
+      "sha256": "fa9d94d11fa57a766fc1c5dcfc3c450f7ecc54cce84f3fddacc7faa37f9eb476"
+    }
+  }
+}

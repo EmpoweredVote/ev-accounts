@@ -88,6 +88,216 @@
         "fetched_at": "2026-11-04T14:14:55.232Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6df6f80b1ebbc165ee4839f121796fa72709fc6b17cd0d99b67edd7a31cffd40",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HR3737&year=2022&code=R",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "MO-HR-3737-2022",
+      "act": "nay",
+      "motion": "House: HR 3737 HOUSE RESOLUTIONS",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "MO House, House: HR 3737 HOUSE RESOLUTIONS, 2022-03-30: nay (tally 93–42); census gate: multi-subject.",
+      "subjects": [
+        "Urges the president to rescind all drilling bans, which the recitals say include the Arctic National Wildlife Refuge ban",
+        "Urges an end to the cancellation of oil lease sales, including the Gulf of Mexico sale in the recitals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HR-3737-2022.introduced.txt",
+          "sha256": "fd47a06014079e741334dba6c8a50f2ba8e98a15d07a3af95bad2821a8112322"
+        }
+      }
+    },
+    {
+      "id": "643bb6db4389055b6b01bfe9cd60ee5e634c1ea5fc3bf4caf5e8d96bc802309d",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1667&year=2026&code=R",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1667-2026",
+      "act": "nay",
+      "motion": "House: HBs FOR THIRD READING HCS HBs 1667 & 2294",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HBs FOR THIRD READING HCS HBs 1667 & 2294, 2026-02-05: nay (tally 103–40); census gate: none.",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bfcc1fdc00542d447340730b05b6f4f879737ff75431f4803c33ee40c1fa36b8",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB195&year=2025&code=R",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-195-2025",
+      "act": "nay",
+      "motion": "House: HBs FOR THIRD READING HCS HBs 195 & 1119",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HBs FOR THIRD READING HCS HBs 195 & 1119, 2025-03-27: nay (tally 109–32); census gate: none.",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2e9012c50cbb9519fa950dd3e2631673bbc0165f845276faf1dad9ae99c749b1",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1111&year=2023&code=R",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1111-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-HB-1111-2023 (LegiScan sponsor list): Establishes the \"Respect People's Abortion Decisions Act\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HB-1111-2023/MO-HB-1111-2023.introduced.txt",
+          "sha256": "7c4d498ab7a97739a33913f9420c06e8bc293e370bfa8d194ddf51ac1d1614f5"
+        }
+      }
+    },
+    {
+      "id": "308600c1eeb615936640256d57e99bd44632c663efea9ce072f0c3f488b6be16",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1868&year=2022&code=R",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1868-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-HB-1868-2022 (LegiScan sponsor list): Establishes the \"Respect People's Abortion Decisions Act\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HB-1868-2022/MO-HB-1868-2022.introduced.txt",
+          "sha256": "236e2f7aecc041cb771fcdde4ab271c44cbbb87162876a9342099b269b8b7e90"
+        }
+      }
+    },
+    {
+      "id": "55b1859992f827556c79f7b14f60834415f368002f5f01e7111f39ded7c8c5a1",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB2038&year=2024&code=R",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-2038-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-HB-2038-2024 (LegiScan sponsor list): Establishes the \"Respect People's Abortion Decisions Act\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HB-2038-2024/MO-HB-2038-2024.introduced.txt",
+          "sha256": "ad9475972fca623028053ee3fc8f55681e6d678f9a00d991dfdfd35394b8daf5"
+        }
+      }
+    },
+    {
+      "id": "149b59c089d71c2b543bec35f0559f1a34866126e416d9bd99b9334ad73f31c0",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB581&year=2025&code=R",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-581-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-HB-581-2025 (LegiScan sponsor list): Establishes the \"Respect People's Abortion Decisions Act\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HB-581-2025/MO-HB-581-2025.introduced.txt",
+          "sha256": "b6c5ca2cd36535f53acd14771c20a6ba2ac0135dbd4a74a6588680b342873816"
+        }
+      }
+    },
+    {
+      "id": "901e1aeabfd825618b542e2b2307505e56001983ff8c6683cc40fa5727dab8b0",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB831&year=2021&code=R",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-831-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-HB-831-2021 (LegiScan sponsor list): Establishes the \"Respect Women's Abortion Decisions Act\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HB-831-2021/MO-HB-831-2021.introduced.txt",
+          "sha256": "4e5fa84a449b9facbf1220e8b242603160654f1eacdd5aa6844b85a3842284c7"
+        }
+      }
     }
   ],
   "searches": [
@@ -180,6 +390,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Emily Weber\" Missouri state representative asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

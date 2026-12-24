@@ -264,6 +264,78 @@
         "fetched_at": "2026-10-28T23:15:12.782Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "740a7e2bc21abefb8d6c8672adeda626aa49d60e1b4b386b1acc3fcc9ba8bf6f",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/asm/bill/ab217",
+      "date": "2013-06-13",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-217-2014",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2013-06-13: yea (tally 58–39); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "81516b86c52d7a52f898e6b5391eb9bb1dc4c4f032c577dc4fef6cafdd30a308",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/sen/bill/sb206",
+      "date": "2013-06-13",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-206-2014",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2013-06-13: yea (tally 56–39); census gate: none.",
+      "subjects": [
+        "admitting privileges and mandatory ultrasound"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5234aff78d1b5fc43a803003258a6c6d072626535c5e6b95dd66ffe56dffc8ef",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/asm/bill/ab217",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-217-2014",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-217-2014 (LegiScan sponsor list): Civil liability for performing a sex-selective abortion, and providing a penalty. (FE).",
+      "subjects": [
+        "reason-based ban (sex)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -280,6 +352,20 @@
       "found": 12,
       "at": "2026-10-28T23:15:12.782Z",
       "by": "identity-wi-2026-10-28"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dean Kaufert\" Wisconsin assembly member asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

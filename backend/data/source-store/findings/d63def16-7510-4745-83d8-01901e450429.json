@@ -20,6 +20,47 @@
         "fetched_at": "2026-12-22T23:55:00Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "7095038144ee8f10e19e117f666705d29b32ca224f023e441f5485819b4f58eb",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/migrant-influx-fills-hotels-strains-170654271.html?fr=sycsrp_catchall",
+      "date": "2023-07-20",
+      "date_precision": "day",
+      "passage": "coming from other cities in the country. They are coming seeking shelter and we don't have a good handle now on how we can get the federal government to really be more efficient in processing people's work permits, asylum requests and immigration status so that they can then have the authorization to fully contribute to society how they're hoping to.",
+      "note": "To reporters, on migrants arriving in Boston.",
+      "subjects": [
+        "asylum requests",
+        "work permits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8283dee86807ac7d1987b6ea940ab40fc4b71af96ac4f5c2e51c8543b93f0d71",
+      "kind": "own-words",
+      "url": "https://www.boston.gov/news/mayor-michelle-wus-opening-statement-united-states-house-committee-oversight-and",
+      "date": "2025-03",
+      "date_precision": "month",
+      "passage": "We are the safest major city in the country because our gun laws are the strongest in the nation, because our officers have built relationships over decades, and because all of our residents trust that they can call 911 in the event of an emergency or to report a crime.",
+      "note": "Opening statement to the U.S. House Oversight Committee, crediting state gun laws for Boston's safety",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -37,6 +78,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Michelle Wu\" Boston Massachusetts asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Michelle Wu\" Boston Massachusetts guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

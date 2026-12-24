@@ -2839,6 +2839,544 @@
           "sha256": "dfc35032bbd4bbb9ad71e54338bfc04521951314719f4c1a6539325cfc9a0f18"
         }
       }
+    },
+    {
+      "id": "5460009a100defe04bf35aac02d5b2621c8923130513182d284d1799194cc968",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1973",
+      "date": "2026-05-18",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1973-2025",
+      "act": "nay",
+      "motion": "AB 1973 Aguiar-Curry Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 1973 Aguiar-Curry Assembly Third Reading, 2026-05-18: nay (tally 53–16); census gate: none.",
+      "subjects": [
+        "expands who may perform abortion, drops trimester limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a44bbc0d1adfdfe599d4eb455b5c36c689a587cc50893b57d1ed464192883f05",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2540",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2540-2025",
+      "act": "nay",
+      "motion": "AB 2540 Stefani Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 2540 Stefani Assembly Third Reading, 2026-05-26: nay (tally 60–18); census gate: none.",
+      "subjects": [
+        "college health centers must offer medication abortion access"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "015dcb8e9d9f47aeecd9b41fa70d8cab4fe3258e54f89fad207e49f87e4ea4fc",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB245",
+      "date": "2022-03-17",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-245-2021",
+      "act": "nay",
+      "motion": "SB 245 Gonzalez Senate Third Reading By Akilah Weber",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SB 245 Gonzalez Senate Third Reading By Akilah Weber, 2022-03-17: nay (tally 52–17); census gate: none.",
+      "subjects": [
+        "insurance cost-sharing ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ed9da526333fddf851e9c7a4fd5a204a4d63449fa0c0dff123ec66e4c71b7bda",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB320",
+      "date": "2018-08-29",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-320-2017",
+      "act": "nay",
+      "motion": "SB 320 Leyva Senate Third Reading By CARRILLO",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SB 320 Leyva Senate Third Reading By CARRILLO, 2018-08-29: nay (tally 52–25); census gate: none.",
+      "subjects": [
+        "public university health centers must offer medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "341dc09e4fdaabad2273d27a7cb7eec4e6626aafc5f64911a06baa9d307bb5e8",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1472",
+      "date": "2017-05-15",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1472-2017",
+      "act": "yea",
+      "motion": "AB 1472 LIMÓN Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, AB 1472 LIMÓN Assembly Third Reading, 2017-05-15: yea (tally 74–4); census gate: near-unanimous.",
+      "subjects": [
+        "lets the commission weigh a new leaseholder's fitness before approving a lease transfer"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1472-2017.enrolled.txt",
+          "sha256": "dab499d6a24dce94b8bd0180840dd700d194060369a97e513f6ee339e3ec2461"
+        }
+      }
+    },
+    {
+      "id": "6abe48a5cef037aa84b1ae45ae166cc51839ac822948a5d10e4928de316dfeee",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1775",
+      "date": "2018-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1775-2017",
+      "act": "nay",
+      "motion": "AB 1775 MURATSUCHI Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1775 MURATSUCHI Assembly Third Reading, 2018-05-30: nay (tally 45–24); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1775-2017.chaptered.txt",
+          "sha256": "1fb79c73eabf3ac70f8fa31abe846a2642586f6e904638d684ae625e93507253"
+        }
+      }
+    },
+    {
+      "id": "3fcc22f4f81c044e48f0ac17ff370528af638802ed63e33c5d42b2daa2aea8d0",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1775",
+      "date": "2018-08-29",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1775-2017",
+      "act": "nay",
+      "motion": "AB 1775 MURATSUCHI Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1775 MURATSUCHI Concurrence in Senate Amendments, 2018-08-29: nay (tally 45–25); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1775-2017.chaptered.txt",
+          "sha256": "1fb79c73eabf3ac70f8fa31abe846a2642586f6e904638d684ae625e93507253"
+        }
+      }
+    },
+    {
+      "id": "d96727fb28c303117d86efc9b0ddacfd3f1527e2c42b6113064a4a596f2a3b77",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB834",
+      "date": "2018-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-834-2017",
+      "act": "nay",
+      "motion": "SB 834 Jackson Senate Third Reading By MURATSUCHI",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 834 Jackson Senate Third Reading By MURATSUCHI, 2018-08-27: nay (tally 45–25); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-834-2017.chaptered.txt",
+          "sha256": "92b1f44012b3d3bcd15d39a86c9883df8d621c8d4be6e117e51a8babeee459be"
+        }
+      }
+    },
+    {
+      "id": "cea011cd8a8c0cd1ceab4d6ab7dd40e9f06152da24e1941654a67924035939dc",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1440",
+      "date": "2019-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1440-2019",
+      "act": "nay",
+      "motion": "AB 1440 Levine Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1440 Levine Assembly Third Reading, 2019-05-30: nay (tally 48–21); census gate: none.",
+      "subjects": [
+        "replaces the regulator's duty to encourage oil and gas development with a duty of wise oversight"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1440-2019.enrolled.txt",
+          "sha256": "8032a3799e9d518ba6d7e1bd37f4443f066f16f7403a375867ef38d589c087d5"
+        }
+      }
+    },
+    {
+      "id": "6fca92fcb8ac94a564460088e4016ee8857c4bb002d35293932fa4cf82046f7b",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB342",
+      "date": "2019-05-22",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-342-2019",
+      "act": "nay",
+      "motion": "AB 342 Muratsuchi Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 342 Muratsuchi Assembly Third Reading, 2019-05-22: nay (tally 51–19); census gate: none.",
+      "subjects": [
+        "bans new state land leases for oil and gas infrastructure that supports production on federally protected lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-342-2019.chaptered.txt",
+          "sha256": "e8f2cd03778d5a836a3f9468832ff2df6ad73c7462fe7d2f8a9f9301eff38b9f"
+        }
+      }
+    },
+    {
+      "id": "5013a4a7942fe751474065cf137453167647f90e0e660feb0663632207b9dc3c",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB342",
+      "date": "2019-09-09",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-342-2019",
+      "act": "nay",
+      "motion": "AB 342 Muratsuchi Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 342 Muratsuchi Concurrence in Senate Amendments, 2019-09-09: nay (tally 59–19); census gate: none.",
+      "subjects": [
+        "bans new state land leases for oil and gas infrastructure that supports production on federally protected lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-342-2019.chaptered.txt",
+          "sha256": "e8f2cd03778d5a836a3f9468832ff2df6ad73c7462fe7d2f8a9f9301eff38b9f"
+        }
+      }
+    },
+    {
+      "id": "cc9a712e73241fe602e039bab83af00c2d1a838195961596777cf8b6677c8200",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB345",
+      "date": "2020-01-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-345-2019",
+      "act": "nay",
+      "motion": "AB 345 Muratsuchi Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "CA House, AB 345 Muratsuchi Assembly Third Reading, 2020-01-27: nay (tally 42–30); census gate: multi-subject.",
+      "subjects": [
+        "Requires regulations setting a minimum distance between oil and gas operations and homes, playgrounds and other sensitive sites"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-345-2019.amended-senate.txt",
+          "sha256": "5a3688c0644b47b323ccdaebdc2036de33c0e4ebb354f8154876ad3216195555"
+        }
+      }
+    },
+    {
+      "id": "9b99ee8cf28a2509fdd10d0163f508e37325270c71ce247fd8858bf530afcd6c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1137",
+      "date": "2022-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1137-2021",
+      "act": "nay",
+      "motion": "SB 1137 Gonzalez Senate Third Reading By BRYAN",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 1137 Gonzalez Senate Third Reading By BRYAN, 2022-08-30: nay (tally 46–24); census gate: none.",
+      "subjects": [
+        "bars most new well approvals within health protection zones around homes and other sensitive sites"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1137-2021.chaptered.txt",
+          "sha256": "2f20f5484df732f64d403e578c51aa32cc6b4addaf5438d0597f62e66db701ec"
+        }
+      }
+    },
+    {
+      "id": "fcaf27c1c7e30aec0c3c5361608f3d701c52d436f5f3349446f47f3355307591",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1314",
+      "date": "2022-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1314-2021",
+      "act": "nay",
+      "motion": "SB 1314 Limón Senate Third Reading By Cristina Garcia",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 1314 Limón Senate Third Reading By Cristina Garcia, 2022-08-30: nay (tally 47–23); census gate: none.",
+      "subjects": [
+        "Bans injecting carbon dioxide from capture projects into wells to recover more oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1314-2021.chaptered.txt",
+          "sha256": "dc9456cccc4b33389442ffb18fab7011247f8079215fc53547276d98a7dddde8"
+        }
+      }
+    },
+    {
+      "id": "af53ced89433f34a7a659774a6f2427b6252791caacf8ebf00fd1087a0752301",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB218",
+      "date": "2024-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-218-2023",
+      "act": "nay",
+      "motion": "AB 218 BUDGET Concurrence in Senate Amendments By GABRIEL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 218 BUDGET Concurrence in Senate Amendments By GABRIEL, 2024-08-31: nay (tally 58–17); census gate: none.",
+      "subjects": [
+        "delays health, safety and environmental requirements for wells and facilities near homes until July 2026",
+        "allows a temporary extra charge on oil and gas production to fund regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-218-2023.chaptered.txt",
+          "sha256": "2f2443cc34eb1a65f61a8392acdf32e68ea173588e8f12f7879e81da3194863b"
+        }
+      }
+    },
+    {
+      "id": "c6bd0b85fa837a4f52c470ee85f770aa7cbadbb406fa485d73f6f3b652f9648c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1448",
+      "date": "2026-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1448-2025",
+      "act": "nay",
+      "motion": "AB 1448 Hart Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1448 Hart Concurrence in Senate Amendments, 2026-08-27: nay (tally 46–18); census gate: none.",
+      "subjects": [
+        "Bars state oil and gas leases in marine protected areas and national marine sanctuaries",
+        "Bars new state-water leases for infrastructure that supports newer federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1448-2025.chaptered.txt",
+          "sha256": "c38d6c267ffd381e7df1021e579592e6e0ad6d1903a7ab885411fb73ae9bed47"
+        }
+      }
+    },
+    {
+      "id": "4ae3785d02ec3110c261b30fe48e4a65d697e3b0dbc1cd37e66fd2d57e0c0b75",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2711",
+      "date": "2026-05-28",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2711-2025",
+      "act": "yea",
+      "motion": "AB 2711 Ellis Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, AB 2711 Ellis Assembly Third Reading, 2026-05-28: yea (tally 47–4); census gate: near-unanimous.",
+      "subjects": [
+        "Sets deadlines for completeness checks and decisions on drilling notices, with approval by default if the state misses the decision deadline"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-2711-2025.amended-senate.txt",
+          "sha256": "2391cb042bd8ae3fb51720373973407a263e57a57365fc77d3a116cd2e34f61e"
+        }
+      }
+    },
+    {
+      "id": "69f79b22b272513b7c17ef84932102b6a898202b3236418c9ff7abc8de50b70a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB237",
+      "date": "2025-09-13",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-237-2025",
+      "act": "yea",
+      "motion": "SB 237 Grayson Senate Third Reading By WILSON",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, SB 237 Grayson Senate Third Reading By WILSON, 2025-09-13: yea (tally 66–4); census gate: near-unanimous.",
+      "subjects": [
+        "treats an existing Kern County environmental report as enough for the county's revised zoning ordinance",
+        "requires a new coastal permit to repair or restart oil facilities idle for five years or more"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T05:46:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-237-2025.chaptered.txt",
+          "sha256": "069a3653305a3101b44827afb35cb2d98f8e04b4e308a250ec4c6eea7e503d2c"
+        }
+      }
+    },
+    {
+      "id": "d9ac9133be84265682d87b038eebeb7a1ab43d65f361d4dd756879456f68f70c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SJR12",
+      "date": "2026-08-03",
+      "date_precision": "day",
+      "instrument_id": "CA-SJR-12-2025",
+      "act": "nay",
+      "motion": "SJR 12 Laird Senate Third Reading By Hart",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SJR 12 Laird Senate Third Reading By Hart, 2026-08-03: nay (tally 56–13); census gate: none.",
+      "subjects": [
+        "supports keeping the federal ban on new drilling off the Pacific coast and opposes new offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SJR-12-2025.chaptered.txt",
+          "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
+        }
+      }
     }
   ],
   "searches": [
@@ -2959,6 +3497,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Phillip Chen\" California assembly member asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

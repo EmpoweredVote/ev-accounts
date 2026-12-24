@@ -1,6 +1,49 @@
 {
   "politician_id": "74620561-b07e-41a3-9d98-54d067007755",
-  "findings": [],
+  "findings": [
+    {
+      "id": "93497469ca45fc5e0f0c35ea899be8c14eae2cb15f8826b5ff715172d56d0d98",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2020/04/20/qa-with-holly-williams-el-paso-county-commissioner",
+      "date": "2020-04-20",
+      "date_precision": "day",
+      "passage": "Is there a policy that balances our Second Amendment right with the right of people to enjoy and feel safe on their own private property? A policy might limit use during certain times (weekdays when students are walking home from school, some holidays and during high fire danger), and encourage safe shooting by setting standards for gun ranges on private property. It is my belief that in the interest of public safety, we should at least engage in a discussion.",
+      "note": "Answer in a Colorado Politics Q&A as El Paso County commissioner, about recreational shooting on private property and the Second Amendment",
+      "subjects": [
+        "Second Amendment",
+        "shooting on private property"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "11b1817f648e65f3ff21121e6e47662964ea2cbd227c56de3c7c4053a933d415",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2020/04/20/qa-with-holly-williams-el-paso-county-commissioner",
+      "date": "2020-04-20",
+      "date_precision": "day",
+      "passage": "Neighbors call the sheriff, and the sheriff can only enforce a noise ordinance, so tensions increase among neighbors. The issue consistently rises to commissioner level. Neighborhood discussions and mediation have not worked. When does a very small minority of shooting enthusiasts lead to policy discussion and changes?",
+      "note": "Same Colorado Politics Q&A as El Paso County commissioner, about what the sheriff can enforce on private-property shooting",
+      "subjects": [
+        "shooting on private property",
+        "sheriff enforcement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +59,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Holly Williams\" El Paso County Colorado asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Holly Williams\" El Paso County Colorado guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

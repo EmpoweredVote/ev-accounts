@@ -432,6 +432,36 @@
         "fetched_at": "2026-12-23T22:39:12.299Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "293d45df30a20bb25dd3ca75a57ae790b3e324932ee4c4250edcc1e6ddffb6f8",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/63157",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HR-1147-2021",
+      "act": "yea",
+      "motion": "Adopt: House Vote #874",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "GA House, Adopt: House Vote #874, 2022-04-04: yea (tally 99–70); census gate: none.",
+      "subjects": [
+        "asks the president to resume federal lease sales and prepare a new offshore leasing program",
+        "calls for an end to restrictions on developing onshore and offshore oil and natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-HR-1147-2021.introduced.txt",
+          "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
+        }
+      }
     }
   ],
   "searches": [
@@ -580,6 +610,20 @@
       "found": 2,
       "at": "2026-12-23T22:39:12.299Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Lauren McDonald\" Georgia state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

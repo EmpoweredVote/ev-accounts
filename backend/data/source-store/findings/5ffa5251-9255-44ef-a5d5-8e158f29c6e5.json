@@ -1,6 +1,82 @@
 {
   "politician_id": "5ffa5251-9255-44ef-a5d5-8e158f29c6e5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "880c86ce0fa4f2de5992597f56d42144e2c4c43ec100d75ef219cd98ddf1f1bc",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/4875/Overview",
+      "date": "2017-03-21",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-115-2017",
+      "act": "yea",
+      "motion": "floor vote, NV Senate",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "NV Senate, Senate Senate final passage (As Introduced) passed, 2017-03-21: yea (tally 12–9). As a member of the Nevada Senate: yea on NV-SB-115-2017, 2017-03-21. SB115 (2017 Regular): Revises provisions concerning the prohibition against carrying or possessing certain weapons while on certain property. (BDR 15-279) Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "adc38b2537bd42af90f39d5dc49ebfce454ea203ca82aec95efd444233536f7a",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5486/Overview",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-387-2017",
+      "act": "yea",
+      "motion": "floor vote, NV Senate",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "NV Senate, Senate Senate final passage (1st Reprint) passed, 2017-04-25: yea (tally 12–9). As a member of the Nevada Senate: yea on NV-SB-387-2017, 2017-04-25. SB387 (2017 Regular): Provides for the issuance of certain orders for protection. (BDR 3-839) Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "34446cb4408eda956862d678361c78201511d836b6f06ba6e9728784d7e9fe79",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/4923/Overview",
+      "date": "2017-05-23",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-124-2017",
+      "act": "yea",
+      "motion": "floor vote, NV Senate",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Nevada Senate: yea on NV-SB-124-2017, 2017-05-23. SB124 (2017 Regular): Revises provisions concerning the ownership, possession and control of firearms by certain persons. (BDR 3-307) Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +92,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tick Segerblom\" Clark County Nevada asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Tick Segerblom\" Clark County Nevada guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

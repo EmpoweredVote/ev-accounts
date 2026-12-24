@@ -497,6 +497,86 @@
         "fetched_at": "2026-12-23T13:48:20.054Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cd849bc58e8ed3e618b53d47680f5051d56771c82ffae7126fa23493bfe28cbc",
+      "kind": "own-words",
+      "url": "https://www.txoga.org/?p=15929",
+      "date": "2026-01-14",
+      "date_precision": "day",
+      "passage": "The Texas oil and gas industry is the backbone of our state, powering the American and global economy with energy produced right here at home.",
+      "note": "Statement on an industry impact report about Texas oil and gas.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9ad2708d579211c4cede437349604545fc446cdc94a385eb2f974c0969a2d938",
+      "kind": "own-words",
+      "url": "https://dailycaller.com/2024/03/01/dan-patrick-rips-joe-biden-border-guidance-texas-plans",
+      "date": "2024-03-01",
+      "date_precision": "day",
+      "passage": "I was asked the other day what three things should we do today if Texas was in charge. Number one, we’d put back Title 42 - the Trump policy that kept the asylum seekers in Mexico",
+      "note": "As lieutenant governor, on television.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a43e92ed6cc99d2c88788de73cc640f1e9daee92cd8ea61595392596268c786f",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/cold-heart-biden-blame-ga-students-slaying-doesnt-care-who-dies",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "passage": "Go back to the policies of Donald Trump from the last year or two of his office. We had [the border] shut down. President Trump's policies worked [i.e.] 'Remain in Mexico'",
+      "note": "As lieutenant governor, on television.",
+      "subjects": [
+        "Remain in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bad3e8c6575eeacf26fc1624716d5de519f32238a06961d2e58059a9289bdabd",
+      "kind": "own-words",
+      "url": "https://www.fox4news.com/news/dan-patrick-wants-to-force-legal-showdown-with-feds-over-right-to-protect-texas-border",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "passage": "If the Biden administration repeals Title 42, about a half a million people a month will come across the border",
+      "note": "As lieutenant governor, at a campaign rally.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -599,6 +679,20 @@
       "found": 7,
       "at": "2026-12-23T13:48:20.054Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dan Patrick\" Texas Lieutenant Governor oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

@@ -810,6 +810,79 @@
           "sha256": "144b63c07b8ac20eedf01a8849e7f6878384a555e99c4495d5f7875b95da884c"
         }
       }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "9f2d9b9e97ef222198c8a49b9b5e43d7f6d643c6700bab60f93c8dd47d75df8a",
+      "kind": "record",
+      "url": "https://www.dallascounty.org/Assets/uploads/docs/district-attorney/press-release/2021/010821-FJP-Joint-Statement-on-Capitol-Attack.pdf",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "the sitting president incited a mob to defy the results of a fair and free election in an attempted coup",
+      "act": "signed",
+      "motion": "Signed: joint statement of elected prosecutors on the attack on the U.S. Capitol, January 8, 2021",
+      "note": "Joint statement of elected prosecutors, printed in full with every signer and office in this file. A signer may hold another office now. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.260Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -907,6 +980,19 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.dallascounty.org/Assets/uploads/docs/district-attorney/press-release/2021/010821-FJP-Joint-Statement-on-Capitol-Attack.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.260Z",
+      "by": "stage5-step25"
     }
   ]
 }

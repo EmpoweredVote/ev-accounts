@@ -1,6 +1,27 @@
 {
   "politician_id": "d0847a9b-515f-4944-a7d1-2df539283668",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f1083a40e525d6db0ab95e39d87763ea3872534f609efcbc9d3862c2b8329c87",
+      "kind": "own-words",
+      "url": "https://www.preblestreet.org/wp-content/uploads/2025/10/HVJ-Voting-Guide.pdf",
+      "date": "2025-10",
+      "date_precision": "month",
+      "passage": "I am firmly against gun violence and believe our communities must be protected from preventable harm. While I support responsible gun ownership, I also believe we need commonsense measures to prevent firearms from falling into the hands of those who may pose a danger to themselves or others. The red flag law referendum (Question 2) gives families and law enforcement a critical tool to intervene before a tragedy occurs. I support this approach because it prioritizes public safety, saves lives, and reflects our shared responsibility to protect one another while respecting the rights of responsible gun owners",
+      "note": "Answer to a voter-guide questionnaire on Maine's red flag law referendum (Question 2)",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +38,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Pious Ali\" Portland Maine asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Pious Ali\" Portland Maine guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

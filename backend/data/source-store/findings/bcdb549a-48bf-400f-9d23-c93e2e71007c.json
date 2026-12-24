@@ -1,6 +1,29 @@
 {
   "politician_id": "bcdb549a-48bf-400f-9d23-c93e2e71007c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0ddf74c62c5c3d6527f1b153503b7717e36132dbe918606e6a4d78f13cb720de",
+      "kind": "record",
+      "url": "https://berkeleyca.gov/sites/default/files/documents/2021-03-09%20Item%2017%20Resolution%20Supporting%20HR%2025.pdf",
+      "date": "2021-03-09",
+      "date_precision": "day",
+      "passage": "over 140 Republican members of Congress supported President Trump’s baseless, evidence-free allegations of “voter fraud” by objecting to the certification of electors in key states won by President-elect Joseph R. Biden",
+      "act": "sponsor",
+      "motion": "Berkeley City Council item 17 of March 9, 2021: resolution on the attack on the U.S. Capitol",
+      "note": "Resolution brought to the Berkeley City Council by four of its members, printed in full; this person is the first author.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.261Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +40,48 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Terry Taplin\" Berkeley California asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://berkeleyca.gov/sites/default/files/documents/2021-03-09%20Item%2017%20Resolution%20Supporting%20HR%2025.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.261Z",
+      "by": "stage5-step25"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Terry Taplin\" Berkeley California guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

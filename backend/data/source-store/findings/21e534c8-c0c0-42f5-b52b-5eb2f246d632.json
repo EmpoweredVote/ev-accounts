@@ -85,6 +85,26 @@
         "fetched_at": "2026-12-23T13:48:20.045Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5902b7ce57335352ecaedcc7b30955b47500932af08f85c1b9247cb961723ed8",
+      "kind": "own-words",
+      "url": "https://cbsnews.com/baltimore/news/rachel-morin-murder-case-shows-need-for-immigration-reform-maryland-governor-says-wes-mmore/?ftag=CNM-00-10aab4i",
+      "date": "2024-06-16",
+      "date_precision": "day",
+      "passage": "I agree with executive action. I also know that it is not going to be enough,\" Moore said. \"This is not politics. Politics should not get in the way of public safety. I know for all of us who have to deal with the downstream impacts of broken policies that we know we need Congress to act on this",
+      "note": "As governor, on the June 2024 border order.",
+      "subjects": [
+        "June 2024 order"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -150,6 +170,36 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Wes Moore\" Maryland governor OR \"attorney general\" asylum seekers border limits: finished",
+        "search 2 \"Wes Moore\" asylum \"Remain in Mexico\" OR \"border bill\" OR \"executive order\" OR \"crossed illegally\": finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Wes Moore\" Maryland governor oil gas drilling permits statement: finished",
+        "search 2 \"Wes Moore\" offshore drilling fracking governor said: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

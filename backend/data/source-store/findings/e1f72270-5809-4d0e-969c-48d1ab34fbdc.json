@@ -280,6 +280,84 @@
           "sha256": "f42ed19e7ae533905fae39bca34e47c8c890310bc87c62e73f0bebfaec554533"
         }
       }
+    },
+    {
+      "id": "adf0ca2435cbf8d181f260a464ed499f99b82196bc132bab9cc10179821ca195",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "nay",
+      "motion": "H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA Senate, H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372), 2020-12-29: nay (tally 32–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9753fa14307fcbb14c02f5e812c3317200e4f13fd0f268d19a65f7cab9e0189d",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/S455",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-S-455-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-S-455-2019 (LegiScan sponsor list): Preventing the disposal of hydraulic fracturing wastewater.",
+      "subjects": [
+        "Bans collecting, storing, treating or disposing of fracking wastewater"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:15:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-455-2019.introduced.txt",
+          "sha256": "6294c523d35042b40d6a57e80ae63869a307334fef7f7900984a2a3ff590d85a"
+        }
+      }
+    },
+    {
+      "id": "7b530329e853cfe2fbb5c6d68b05fc85d844874bb50744cb582b77f2908caeda",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/S456",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-S-456-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-S-456-2019 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells tied to fracking",
+        "Bans toxic chemicals in natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:15:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-456-2019.introduced.txt",
+          "sha256": "7cdcdec309c14c7fc11157f301fd925a930a643dbb538fcdf13da1b84d4e9499"
+        }
+      }
     }
   ],
   "searches": [
@@ -361,6 +439,20 @@
       "found": 4,
       "at": "2026-11-01T01:57:07.935Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Patrick O'Connor\" Massachusetts state senator asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

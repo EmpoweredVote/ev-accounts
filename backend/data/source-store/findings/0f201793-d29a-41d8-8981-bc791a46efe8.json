@@ -554,6 +554,133 @@
         "fetched_at": "2026-11-21T20:39:01.646Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "706b0fd2ff5dde96b44eb2c9925bd6585f1910b49db5bb2c5661feb74200ff7e",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=6&year=2026",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "instrument_id": "HI-HCR-6-2026",
+      "act": "nay",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-01: nay (tally 43–7); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "611500f087df98d795dc1b14c8fd549db246144bce871ff0041744ddf5484cc8",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=5&year=2026",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "instrument_id": "HI-HR-5-2026",
+      "act": "nay",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-01: nay (tally 43–7); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a354e2627c34d064294dfb11baaaaf839dd9873c2e7afa60c1e5aa467efb3fb5",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=7&year=2026",
+      "date": "2026-04-24",
+      "date_precision": "day",
+      "instrument_id": "HI-SCR-7-2026",
+      "act": "nay",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-24: nay (tally 42–8); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "77dcbc3002a2ffbdb6313188379a76f925669d2af36864c1bbce35c773820e81",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1332&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1332-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1332-2023 (Open States sponsor list): RELATING TO THE TERMINATION OF PREGNANCY..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-1332-2023.txt",
+          "sha256": "4674e016d4bb73d607e53e818fcc5e5ff1f4e385c6f68b82f842546a117419e1"
+        }
+      }
+    },
+    {
+      "id": "2c1be9b2bce23350d0fabd8d827dd19ddce258e15e88cca72bb4402373c1fa8f",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1332&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1332-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1332-2024 (Open States sponsor list): RELATING TO THE TERMINATION OF PREGNANCY..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-1332-2023.txt",
+          "sha256": "4674e016d4bb73d607e53e818fcc5e5ff1f4e385c6f68b82f842546a117419e1"
+        }
+      }
     }
   ],
   "searches": [
@@ -663,6 +790,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Diamond Garcia\" Hawaii state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

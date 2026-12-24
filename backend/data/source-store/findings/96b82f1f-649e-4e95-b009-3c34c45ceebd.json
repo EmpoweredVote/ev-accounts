@@ -1,6 +1,132 @@
 {
   "politician_id": "96b82f1f-649e-4e95-b009-3c34c45ceebd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "23fa2703b6dc983750e91bdc42b0b55c13030eb100ebb809006f9f9cedf859d7",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_880&sess=1516&house=S",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-880-2016",
+      "act": "yea",
+      "motion": "floor vote, CA Assembly",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 880 Hall Senate Third Reading By JONES-SAWYER, 2016-06-30: yea (tally 44–30). As a member of the California Assembly: yea on CA-SB-880-2016, 2016-06-30. SB880 (2015-2016): Firearms: assault weapons. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0c1b8ec1a7172a8825f258b228935700f4bd3403980a7b9c3cf8726ab79567d0",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1446&sess=1516&house=S",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1446-2016",
+      "act": "yea",
+      "motion": "floor vote, CA Assembly",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 1446 Hancock Senate Third Reading By LOW, 2016-06-30: yea (tally 44–31). As a member of the California Assembly: yea on CA-SB-1446-2016, 2016-06-30. SB1446 (2015-2016): Firearms: magazine capacity. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fb8431a06e7243bee59c5a1d25981d25853a8b2357f6c2ca05f410975dc9f5be",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1135-2016",
+      "act": "yea",
+      "motion": "floor vote, CA Assembly",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the California Assembly: yea on CA-AB-1135-2016, 2016-06-30. AB 1135 (Levine) (2015-16) — Bullet-button / easily changeable magazine rule for military-style assault weapons (class ban expansion) Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dd5cec5b41e352d60c1959009eb3da6643db2da6757afd27adf8ec7b6e5c2988",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1511&sess=1516&house=A",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1511-2016",
+      "act": "yea",
+      "motion": "floor vote, CA Assembly",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the California Assembly: yea on CA-AB-1511-2016, 2016-06-30. AB1511 (2015-2016): Firearms: lending. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f164ca6e556f30220858b9d1075b0928a4cc31bbc607ece0fcf31b3fd984233b",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_707&sess=1516&house=S",
+      "date": "2015-09-01",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-707-2015",
+      "act": "yea",
+      "motion": "floor vote, CA Assembly",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the California Assembly: yea on CA-SB-707-2015, 2015-09-01. SB707 (2015-2016): Firearms: gun-free school zone. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +142,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Patty Lopez\" San Fernando California asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Patty Lopez\" San Fernando California guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

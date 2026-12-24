@@ -1,6 +1,27 @@
 {
   "politician_id": "e9b045ad-253d-46a1-a07b-c51e153fd718",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7f735619fb66920a3ddf6c3eff1fa410e94b81bb25195c16fbb115fa81f58ecf",
+      "kind": "own-words",
+      "url": "https://verifiedvoting.org/a-spotlight-on-election-officials-steve-dennison/",
+      "date": "2022-08-16",
+      "date_precision": "day",
+      "passage": "There’s quite a spotlight on election officials right now and, while our work should be transparent and scrutinized, the level of mistrust toward election officials right now isn’t warranted. We got it right in 2020 in Deschutes County and throughout Oregon — we executed our processes the same way we always do — and our hand count audit proved it.",
+      "note": "Written questions and answers with Verified Voting.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-opus-5-6",
+        "fetched_at": "2026-12-24T12:08:52.021Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -20,6 +41,48 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Steve Dennison\" Deschutes County Oregon asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Steve Dennison\" Deschutes County Oregon guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://verifiedvoting.org/a-spotlight-on-election-officials-steve-dennison/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:08:52.021Z",
+      "by": "claude-opus-5-6"
     }
   ]
 }

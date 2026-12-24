@@ -1,6 +1,93 @@
 {
   "politician_id": "9c2b5568-9201-4d99-95e3-f2ecc1eaf2d3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "657bacbd9157005a05ea89da9d32cfc7f87bec62feb4376de5e4175f774fe211",
+      "kind": "own-words",
+      "url": "https://multco.us/news/multnomah-county-board-unanimously-approves-ban-concealed-guns-county-buildings",
+      "date": "2025-09-04",
+      "date_precision": "day",
+      "passage": "The presence of firearms in public buildings, even when carried by individuals with a concealed handgun license can undermine trust and feelings of safety, as well as increase the risk of accidental discharge, intimidation, or escalation during conflicts,",
+      "note": "Quoted in a Multnomah County news release as county commissioner, about the ban on licensed concealed guns in certain county buildings",
+      "subjects": [
+        "concealed carry",
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "532ae1d42a1fc843f825e711f3605324dcc0492d4273b46323547ae8d93d2da2",
+      "kind": "record",
+      "url": "https://multco.us/news/multnomah-county-board-unanimously-approves-ban-concealed-guns-county-buildings",
+      "date": "2025-09-04",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as county commissioner, was a primary sponsor of the ordinance banning licensed concealed guns in certain county buildings",
+      "local_record": true,
+      "note": "as county commissioner, was a primary sponsor of the ordinance banning licensed concealed guns in certain county buildings The page says: Commissioner Shannon Singleton and Commissioner Julia Brim-Edwards brought forward the ordinance as the primary sponsors, which was approved by the Board today.",
+      "subjects": [
+        "concealed carry",
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ae9337fea6805b3814fb6f5b18d971ec0ac5700c2a83f7576bf9ffab3dce2323",
+      "kind": "own-words",
+      "url": "https://multco.us/news/multnomah-county-board-unanimously-approves-ban-concealed-guns-county-buildings",
+      "date": "2025-09-04",
+      "date_precision": "day",
+      "passage": "This ordinance is focused on community safety. It is critical that the County works to establish policies that address community concerns and make our County buildings safer. We want to ensure that people can participate equally when engaging with their County officials.",
+      "note": "Quoted in a Multnomah County news release as county commissioner, about the purpose of the concealed gun ordinance",
+      "subjects": [
+        "concealed carry",
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "83048bf31060a0ee157168505c7df6d35d9342230e697b94766c04d25e6b6e44",
+      "kind": "own-words",
+      "url": "https://multco.us/news/multnomah-county-board-unanimously-approves-ban-concealed-guns-county-buildings",
+      "date": "2025-09-04",
+      "date_precision": "day",
+      "passage": "Gun violence in public buildings is all too familiar in the United States,",
+      "note": "Quoted in a Multnomah County news release as county commissioner, about the concealed gun ordinance",
+      "subjects": [
+        "gun violence",
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +103,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Shannon Singleton\" Multnomah County Oregon asylum seekers border immigration: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Shannon Singleton\" Multnomah County Oregon guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:27:52.000Z",
+      "by": "gun-policy Stage 5 search of everyone, close (step 36)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "42fbdf79-5a47-570f-9cc5-c9d2f9120c92",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0d39c0148f4a1e25d7952ba6aaf7cb6a86befa2b345991de514da66b694c4673",
+      "kind": "own-words",
+      "url": "https://1450wlaf.com/noah-smith-for-representative/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As your State Representative, I will fight to protect our constitutional freedoms, beginning with our Second Amendment rights. As a lifelong hunter and gun owner, I understand the importance of preserving the freedoms that generations of Tennesseans have fought to protect. I will always stand with law abiding citizens and defend our right to keep and bear arms.",
+      "note": "Campaign statement published by WLAF, pledge on Second Amendment rights",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -73,6 +94,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Noah Smith\" Tennessee state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Noah Smith\" Tennessee state representative guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

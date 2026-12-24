@@ -501,6 +501,133 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "99ace177c3f6e32833a5590d1d8ca80118872fee3215d7ba425d7355a85fd7c7",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26454",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1257-2026",
+      "act": "nay",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD House, Do Pass Amended, 2026-02-24: nay (tally 60–6); census gate: near-unanimous.",
+      "subjects": [
+        "definition of abortion: excluded treatments"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8d76e5e1c1f5d3239c93e49097caf7175e49794353cac93ab5b1bbfc192fbd5b",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26881",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1274-2026",
+      "act": "nay",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD House, Do Pass Amended, 2026-02-24: nay (tally 61–5); census gate: near-unanimous.",
+      "subjects": [
+        "ban on distributing abortion drugs or articles"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "064687b187386e23e310d331add2b2c934307e7afa3166644d35d23a90ab4ebc",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25022",
+      "date": "2024-02-12",
+      "date_precision": "day",
+      "instrument_id": "SD-HCR-6008-2024",
+      "act": "nay",
+      "motion": "Adopt Resolution",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Adopt Resolution, 2024-02-12: nay (tally 63–7); census gate: none.",
+      "subjects": [
+        "resolution opposing constitutional right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b63ca8cf0a0beddad0bbdc73e3a922849f4a95cd1227707b2ec4ac32c637db3a",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/24606",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-178-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-SB-178-2024 (Open States sponsor list): expand the authorization for performance of an abortion beyond preserving the life of a pregnant female..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SD-SB-178-2024/SD-SB-178-2024.introduced.txt",
+          "sha256": "a49cac0673e47964e824b665e1967d27901fe521ffa791e331b44e34e94378c2"
+        }
+      }
+    },
+    {
+      "id": "042b5a777cbbd47383acdcae1bbe22c0fd8aed432dc467a8871183b9281ae208",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25266",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-210-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-SB-210-2024 (Open States sponsor list): establish an individual's right to make autonomous decisions about the individual's reproductive health care, and to repeal provisions related to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SD-SB-210-2024/SD-SB-210-2024.introduced.txt",
+          "sha256": "dbfb578f003127ed944db782572db36dfa82f25add69361c9de9d27538e71096"
+        }
+      }
     }
   ],
   "searches": [
@@ -595,6 +722,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kadyn Wittman\" South Dakota state representative asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

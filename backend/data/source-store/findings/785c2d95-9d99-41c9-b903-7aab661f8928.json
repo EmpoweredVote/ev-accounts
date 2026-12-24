@@ -373,6 +373,95 @@
           "sha256": "f42ed19e7ae533905fae39bca34e47c8c890310bc87c62e73f0bebfaec554533"
         }
       }
+    },
+    {
+      "id": "3aa12a20878a9b2bf97de114b6cd7c6649ade0673b669137d4d50a35086a7b31",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S1671",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-1671-2025",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-S-1671-2025, An Act relative to firearm laws: repeals chapter 135 of the Acts of 2024. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "repeal of the 2024 firearms law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c5c1ef0d10be3845dd80cd11cc9e57660fa5e029f4a931443679a7e5881ba426",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/HD5245",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-HD-5245-2021",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-HD-5245-2021, An Act relative to restoring civil rights: rewrites the gun licensing law. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "license to carry",
+        "firearm identification card"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "adf0ca2435cbf8d181f260a464ed499f99b82196bc132bab9cc10179821ca195",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "nay",
+      "motion": "H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA Senate, H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372), 2020-12-29: nay (tally 32–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "333e488ebcb029c049b5a78ad3e5ecaba899e5ca1c3cd62de8f88657518918ab",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/blue-state-leader-sounds-alarm-about-perfect-storm-dem-immigration-policies-decimating-public-safety-driving-up-cost",
+      "date": "2025-03-26",
+      "date_precision": "day",
+      "passage": "Ninety-nine percent of political asylum cases in our immigration courts get rejected,\" he said. \"So, the premise that these individuals will come to the commonwealth, and many of whom are good people, and that they might be able to work here, make lives here, it's not true. So, we have spent $3 billion on 99% of people who are never going to be legal residents of the Commonwealth of Massachusetts. We have lit the money on fire, and that is wrong.",
+      "note": "To a news channel, on state spending for shelter.",
+      "subjects": [
+        "asylum cases",
+        "state spending"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -453,6 +542,20 @@
       "found": 3,
       "at": "2026-11-01T01:42:41.539Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ryan Fattman\" Massachusetts state senator asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

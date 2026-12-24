@@ -230,7 +230,12 @@ const SUBJECT_ONLY = [
  */
 const POSITION_WORDS = /\b(?:in (?:support|favou?r) of|(?:his|her|their) (?:support|backing|opposition|position|stance)|(?:support(?:s|ed)?|back(?:s|ed)?|favou?r(?:s|ed)?|champion(?:s|ed)?|opposed) (?:the|a|an|this|that|bills?|measures?|legislation)\b)/i;
 const OTHER_VOTERS = /\b(?:everyone|everybody|nearly|almost|all|unanimous(?:ly)?|members|senators|representatives|legislators|lawmakers|colleagues)\b[^.;]{0,30}$/i;
-const gatesOf = (f: Finding) => [...new Set(Object.values(f.gate_by_topic ?? {}).filter((g) => g && g !== 'none'))];
+/**
+ * The gates a finding carries. `pre-seating` gates only a judicial topic: since codebook 0.7 (V5, 2026-12-24) an act
+ * from an earlier office counts for everyone else, so a finding saved under the older rule must not void the lean.
+ */
+export const gatesOf = (f: Finding) => [...new Set(Object.entries(f.gate_by_topic ?? {})
+  .filter(([topic, g]) => g && g !== 'none' && (g !== 'pre-seating' || topic.startsWith('judicial-'))).map(([, g]) => g))];
 
 /**
  * Two of the checker's rules that need no judgement (checker rules 8 and 10), refused by code:
@@ -301,11 +306,14 @@ export function billTextProblems(draft: SummaryDraft, findings: Finding[], hasTe
 /**
  * He, she, his or her outside a quotation. Nobody's pronouns are on file, so a draft uses the surname or "they".
  * Kept out of lintSummary: summary-assemble calls it before any check is paid for (360 saved summaries, 2026-12-23).
+ * `name` lets a surname through: a mayor named Kaohly Her was refused for "Her sponsored a bill" (2026-12-24). Only the
+ * capitalised surname itself passes; "her" and every other pronoun are still refused.
  */
-export function pronounProblems(draft: SummaryDraft): string[] {
+export function pronounProblems(draft: SummaryDraft, name = ''): string[] {
+  const surname = name.replace(/,?\s+(?:jr|sr|ii|iii|iv)\.?$/i, '').trim().split(/\s+/).pop() ?? '';
   return draft.sentences.flatMap((s, i) => {
     const text = partsOf(s).map((p) => p.text.trim()).join(' ').replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, ' ');
-    const m = /\b(?:[Hh]e|[Ss]he|[Hh]is|[Hh]ers?|[Hh]im|[Hh]imself|[Hh]erself)\b/.exec(text);
+    const m = [...text.matchAll(/\b(?:[Hh]e|[Ss]he|[Hh]is|[Hh]ers?|[Hh]im|[Hh]imself|[Hh]erself)\b/g)].find((x) => x[0] !== surname);
     return m ? [`sentence ${i + 1}: uses the pronoun "${m[0]}"; write the surname or "they" (a quotation may keep it)`] : [];
   });
 }

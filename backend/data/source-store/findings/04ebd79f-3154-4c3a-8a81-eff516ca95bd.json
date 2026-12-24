@@ -1,6 +1,70 @@
 {
   "politician_id": "04ebd79f-3154-4c3a-8a81-eff516ca95bd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7c9e4d76c7dfb83a106d7e0db8a850f11bdf6b12006b0ab2620a9e6f94a5b310",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2025/10/13/atlanta-city-council-questions/",
+      "date": "2025-10-13",
+      "date_precision": "day",
+      "passage": "Gun violence is one of the most urgent issues facing Atlanta, but I also need to be clear about our limits: state law prevents the city from passing many commonsense gun safety measures. That means we can’t regulate sales, mandate background checks, or ban certain types of weapons.",
+      "note": "Own answer to a Rough Draft Atlanta council candidate questionnaire, on what the city can do about gun violence; date from the page address",
+      "subjects": [
+        "gun safety laws",
+        "background checks",
+        "state limits on local gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2a01976b70969506cc00d47b74f0399e93e07848b8524ce061a2a226ba27b4d5",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2025/10/13/atlanta-city-council-questions/",
+      "date": "2025-10-13",
+      "date_precision": "day",
+      "passage": "And while we keep building these solutions locally, I’ll continue pushing state lawmakers to move the needle on state regulation, or to give Atlanta the authority to enact the gun safety measures our residents want and deserve.",
+      "note": "Same questionnaire answer, on state gun regulation and local authority; date from the page address",
+      "subjects": [
+        "gun safety laws",
+        "state limits on local gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a628a46cad8ade6274ed1aa2ee440b783cd8ab685e274aabc9ab879764581864",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2025/10/13/atlanta-city-council-questions/",
+      "date": "2025-10-13",
+      "date_precision": "day",
+      "passage": "What we can do, and what I’ve prioritized on Council, is invest in prevention and accountability. I’ve supported funding for Cure Violence Atlanta, which trains community members to mediate conflicts before they escalate.",
+      "note": "Same questionnaire answer, on city funding for violence prevention; date from the page address",
+      "subjects": [
+        "gun violence prevention"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +80,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Liliana Bakhtiari\" Atlanta Georgia asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Liliana Bakhtiari\" Atlanta Georgia guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 3 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

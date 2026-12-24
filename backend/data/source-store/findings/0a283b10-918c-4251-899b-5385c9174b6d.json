@@ -343,6 +343,110 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a59cb1371049e3c31ae97b9cd4252a578ae0b5507bd57b1ae9fc0a015a0a16d3",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=110&Session=2018",
+      "date": "2018-02-26",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-110-2018",
+      "act": "yea",
+      "motion": "Do Pass Amended - 2018",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Do Pass Amended - 2018, 2018-02-26: yea (tally 55–9); census gate: none.",
+      "subjects": [
+        "mandatory pre-abortion counselling content"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d7fdaaf13d07a08ed51a812cd77a44b4e2becd1ee2e9befa32f6276b25c0c70a",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=110&Session=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-110-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-SB-110-2018 (Open States sponsor list): establish certain findings pertaining to pre-abortion counseling practices by abortion providers in South Dakota and to amend provisions regarding mandatory third-party pre-abortion counseling..",
+      "subjects": [
+        "mandatory pre-abortion counselling content"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "59fd40b13ed9ea4596c42dfecbf7b115c2233588cc45fef3a045aedd48697248",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=SCR8&Session=2018",
+      "date": "2018-02-23",
+      "date_precision": "day",
+      "instrument_id": "SD-SCR-8-2018",
+      "act": "yea",
+      "motion": "Concurred in Resolution - 2018",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "SD House, Concurred in Resolution - 2018, 2018-02-23: yea (tally 52–8); census gate: none.",
+      "subjects": [
+        "Asks Congress to release wilderness study areas",
+        "Asks federal agencies not to designate wilderness without the legislature's approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:25:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/SD-SCR-8-2018.enrolled.txt",
+          "sha256": "bc16a61a75ca013980d7679ed737e33506d608fc23d649c16d46656db6796d0f"
+        }
+      }
+    },
+    {
+      "id": "922e19c8e2dbf9a31ac7605ecf19883665c7f23251351529edc2dbc0faa8bbb9",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=SCR8&Session=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SD-SCR-8-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-SCR-8-2018 (Open States sponsor list): Requesting federal natural resource agencies to refrain from designating wilderness areas in South Dakota without approval of the Legislature..",
+      "subjects": [
+        "Asks Congress to release wilderness study areas",
+        "Asks federal agencies not to designate wilderness without the legislature's approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:25:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/SD-SCR-8-2018.enrolled.txt",
+          "sha256": "bc16a61a75ca013980d7679ed737e33506d608fc23d649c16d46656db6796d0f"
+        }
+      }
     }
   ],
   "searches": [
@@ -407,6 +511,35 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Larry Rhoden\" South Dakota governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Larry Rhoden\" South Dakota governor oil gas drilling permits statement: finished",
+        "search 2 \"Larry Rhoden\" public lands drilling fracking governor said: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

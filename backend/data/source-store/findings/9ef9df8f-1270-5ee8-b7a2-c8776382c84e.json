@@ -1,6 +1,765 @@
 {
   "politician_id": "9ef9df8f-1270-5ee8-b7a2-c8776382c84e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "89c2ca0f0bd82f269ba2fc76c0acbdd350fae3d22569ab903ac86b9d66ad57c2",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1180&ga=110",
+      "date": "2017-05-03",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1180-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION, 2017-05-03: yea (tally 69–18); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-1180-2017.txt",
+          "sha256": "bb7bba6caf699faaff229d56c4a86cd9cf740588077948d1e1445d88a7935b45"
+        }
+      }
+    },
+    {
+      "id": "8fd9a6f430e91061e7557b8d4ca64546715e9c7ccf5b6de79c535bbf90ac221d",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB1189&ga=110",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-1189-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-HB-1189-2017 (LegiScan sponsor list): As enacted, enacts the \"Tennessee Infants Protection Act,\" which prohibits abortion of a viable fetus except in a medical emergency and requires testing to determine viability if a woman is at least 20 weeks pregnant. - Amends TCA Title 39, Chapter 15, Part 2..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-HB-1189-2017.txt",
+          "sha256": "9c5f772a1ab5d4fdcfe3ea3103f26512172180d76c920bb065ba1f7f4ca4e28a"
+        }
+      }
+    },
+    {
+      "id": "49a5c6cddc1171998e4d621e8d535c11f08a50839c7d8a19b99aa586a1451414",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB1602&ga=110",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-1602-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, sponsor list (prime / co-sponsor)",
+      "note": "co sponsor of TN-HB-1602-2017 (sponsor list (prime / co-sponsor)): HB1602 (110th General Assembly): As introduced, enacts the \"Second Amendment Civil Rights Act of 2018\"; confers private right of action upon a person to challenge a government entity that refuses to make property available to third parties for Second Amendment activities when the property is made available for other activities; prohibits government entity from banning the possession of a handgun by a handgun permit holder on property owned or administered by the entity unless security officers inspect all persons entering the premises. - Amends TCA Title 39, Chapter 17..",
+      "subjects": [
+        "local governments must rent venues to gun shows",
+        "no local bans on private shooting ranges",
+        "local carry bans need metal detectors and secure storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Draft, 2018-01-17; official copy via LegiScan getBillText doc 1690596); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-1602-2017.draft.pdf",
+          "sha256": "8dea62ab07e37da203983e9dd3f13b9e87767d3f4340ed003c80067d2509b061"
+        }
+      }
+    },
+    {
+      "id": "1a6ca601a8489c8accd6a5adbc397cde1387d8ed539ef1db0aed82370be34c9b",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2464&ga=110",
+      "date": "2018-03-26",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2464-2018",
+      "act": "yea",
+      "motion": "FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION, 2018-03-26: yea (tally 96–0); census gate: near-unanimous.",
+      "subjects": [
+        "felons barred from guns or carry permits; rights restoration effect",
+        "definition of crime of violence for gun and carry-permit bars",
+        "carry permit age 18 with military-service route"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2018-05-03; official copy via LegiScan getBillText doc 1802359); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-2464-2018.chaptered.pdf",
+          "sha256": "534d605d2428ee3b06bb60de72182152e5120c3072325a4c39586a2337ce9d30"
+        }
+      }
+    },
+    {
+      "id": "2599ea8e59b1fdc372e7a27487667b39ec9cbee743fd55392f14a2e402708502",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0688&ga=110",
+      "date": "2017-03-16",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-688-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "TN House, FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION, 2017-03-16: yea (tally 79–12); census gate: none.",
+      "subjects": [
+        "carry of firearms and ammunition allowed in vehicles and boats",
+        "exception excludes employer-owned vehicles with a no-gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2017-04-28; crossfiled twin's official copy via the Internet Archive snapshot 20260514063646 of https://publications.tnsosfiles.com/acts/110/pub/pc0202.pdf (it names HOUSE BILL 688; own link https://publications.tnsosfiles.com/acts/110/pub/pc0202.pdf not archived)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-688-2017.chaptered.twin.pdf",
+          "sha256": "988977af6730a93b8539554e1dd11b6ef4312c47b352122da40b77c84e0f435f"
+        }
+      }
+    },
+    {
+      "id": "457cf0acb930705dd505c02078642d98bd295abf78da610da2e74450fe1bb37c",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0024&ga=110",
+      "date": "2017-04-13",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-24-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION, 2017-04-13: yea (tally 95–0); census gate: near-unanimous.",
+      "subjects": [
+        "handgun carry permit range test waived for certain military and veterans"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2017-04-28; same official document as TN-HB-27-2017.chaptered.txt (https://publications.tnsosfiles.com/acts/110/pub/pc0159.pdf); 2017-04-28); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-27-2017.chaptered.pdf",
+          "sha256": "a33889ca3a1f25bd497c3816aa1c0c0fcbeff699c9564d59597d87b7a2165549"
+        }
+      }
+    },
+    {
+      "id": "806d9823e5c573b068bf6b0c1f4fc6c447dcf309cd555c8bc2f4899b3875c757",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB1512&ga=110",
+      "date": "2018-04-02",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-1512-2018",
+      "act": "yea",
+      "motion": "FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION, 2018-04-02: yea (tally 89–0); census gate: near-unanimous.",
+      "subjects": [
+        "retired TBI officers keep their service weapon"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2018-04-19; official copy via LegiScan getBillText doc 1803523); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-1512-2018.chaptered.pdf",
+          "sha256": "f8ce6444e89f10da883921ead7fcbcfd6d59b3f65152d40c44422d1078f75ae9"
+        }
+      }
+    },
+    {
+      "id": "16d6cfda8a3e88e472de3306ba03a7446c18d080ea4960327de800e86e9fb8a0",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0040&ga=110",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-40-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, sponsor list (prime / co-sponsor)",
+      "note": "co sponsor of TN-HB-40-2017 (sponsor list (prime / co-sponsor)): HB0040 (110th General Assembly): As introduced, enacts the \"Open Carry Firearms Freedom Act.\" - Amends TCA Title 10, Chapter 7; Title 33; Title 38; Title 39; Title 40 and Title 70..",
+      "subjects": [
+        "permitless open carry of handguns",
+        "carry permit covers open or concealed carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Draft, 2017-01-12; official copy via LegiScan getBillText doc 1456702); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-40-2017.draft.pdf",
+          "sha256": "6e6a5d970c0868a8f9a0c83aa9cb2f52d64f113071b90d241b92c75ecd6bd63b"
+        }
+      }
+    },
+    {
+      "id": "9a3d84a9e69b989721dd134a0c478cfc93336b51e6251369990b81b90ded7a9c",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB1833&ga=110",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-1833-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, sponsor list (prime / co-sponsor)",
+      "note": "co sponsor of TN-HB-1833-2017 (sponsor list (prime / co-sponsor)): HB1833 (110th General Assembly): As introduced, enacts the \"2018 Second Amendment Protections Act.\" - Amends TCA Title 39, Chapter 11; Title 39, Chapter 17, Part 13 and Title 70..",
+      "subjects": [
+        "no carry offense for anyone legally in possession and not barred from buying",
+        "antique firearms outside the firearm definition"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Draft, 2018-01-23; official copy via LegiScan getBillText doc 1697096); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-1833-2017.draft.pdf",
+          "sha256": "3c90ba00fab03052a680c5e0a44c2ed804ac763bf0bd1939ae4938ec88c68d58"
+        }
+      }
+    },
+    {
+      "id": "9a69a003059ce4d4aaf539b35c6d8349f871ba4c65dfef7605c6e2b04643ed97",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0921&ga=110",
+      "date": "2017-05-01",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-921-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "TN House, FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION, 2017-05-01: yea (tally 74–18); census gate: none.",
+      "subjects": [
+        "firearm silencers no longer a prohibited weapon"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2017-05-18; same official document as TN-HB-11-2017.chaptered.txt (https://publications.tnsosfiles.com/acts/110/pub/pc0339.pdf); 2017-05-18); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-11-2017.chaptered.pdf",
+          "sha256": "d96cc078e3a74899b70224ff109f1a58ce980a8749a645e3753e1a2f6d83359f"
+        }
+      }
+    },
+    {
+      "id": "6f1fed3817fa0fd161b49d76553bf51392674432cd2f654a6dcad32ace288475",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0834&ga=110",
+      "date": "2018-04-12",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-834-2018",
+      "act": "yea",
+      "motion": "FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION, 2018-04-12: yea (tally 95–0); census gate: near-unanimous.",
+      "subjects": [
+        "police alerted when a person barred for mental health reasons tries to buy a firearm",
+        "more identifying data in mental-health records for background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2018-04-27; official copy via the Internet Archive snapshot 20260514061833 of https://publications.tnsosfiles.com/acts/110/pub/pc0799.pdf (LegiScan doc 1801931)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-SB-834-2018.chaptered.pdf",
+          "sha256": "4b8ae39809f336c0d40af428dc8fd6b21923a3be0d49c8e9535a80f48ae53f48"
+        }
+      }
+    },
+    {
+      "id": "bf8e9d2bce77f743706de21e2c31bf8c28a206a871bec7e0fa632bc09dab772c",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1340&ga=110",
+      "date": "2017-05-09",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1340-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION, 2017-05-09: yea (tally 85–0); census gate: near-unanimous.",
+      "subjects": [
+        "prosecutors may carry firearms after 40 hours of POST training",
+        "annual 8-hour firearms in-service training"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2017-05-30; official copy via the Internet Archive snapshot 20260514064855 of https://publications.tnsosfiles.com/acts/110/pub/pc0447.pdf (LegiScan doc 1802222)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-SB-1340-2017.chaptered.pdf",
+          "sha256": "373de50d9d149728900c9752651c0621752c3159f20cab1feafedab9f8429d72"
+        }
+      }
+    },
+    {
+      "id": "adfc28af8c73d9c000f976b926b6e94ffa2d2c863a26100700458cdc949efc75",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB1112&ga=110",
+      "date": "2017-03-16",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-1112-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION, 2017-03-16: yea (tally 93–0); census gate: near-unanimous.",
+      "subjects": [
+        "court notice of firearm loss on domestic violence conviction",
+        "48-hour dispossession of firearms after domestic violence conviction"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2017-04-19; official copy via LegiScan getBillText doc 1803250); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-1112-2017.chaptered.pdf",
+          "sha256": "188d05a70de8d0e86870328d3893c268a411fa2da59ccf31e20aade8b03c1bbd"
+        }
+      }
+    },
+    {
+      "id": "8e422dc5809f701af9479ba7388c32ebcce2493c3080818b1cd4778ee7877a41",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0689&ga=110",
+      "date": "2017-04-17",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-689-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION, 2017-04-17: yea (tally 96–0); census gate: near-unanimous.",
+      "subjects": [
+        "military firearms training excuses the firing-range part of carry-permit training"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2017-05-08; official copy via the Internet Archive snapshot 20260514063716 of https://publications.tnsosfiles.com/acts/110/pub/pc0247.pdf (LegiScan doc 1801796)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-689-2017.chaptered.pdf",
+          "sha256": "33d501a47a4455cce5c1897130275e398b76121652c93c7c818f8ccff10f7d7d"
+        }
+      }
+    },
+    {
+      "id": "9859e7a1f36bc7656ab189a274eea167ef3bb00fb4ba0e3346105f5874ccbcd3",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1151&ga=110",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1151-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION, 2017-04-24: yea (tally 82–4); census gate: near-unanimous.",
+      "subjects": [
+        "40 hours of handgun training for school employees who carry",
+        "16 hours of yearly continuing handgun instruction"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2017-05-08; official copy via the Internet Archive snapshot 20260514063741 of https://publications.tnsosfiles.com/acts/110/pub/pc0278.pdf (LegiScan doc 1802434)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-SB-1151-2017.chaptered.pdf",
+          "sha256": "2de4093761dc231f20130d76da15118c4a4ac322dc95dab32311a3757440998b"
+        }
+      }
+    },
+    {
+      "id": "cf4c7e7665a86ac6dd505e041f567eab9e7a85f8403a7e2e16ef7f26a1e8c88f",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0508&ga=110",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-508-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, sponsor list (prime / co-sponsor)",
+      "note": "co sponsor of TN-HB-508-2017 (sponsor list (prime / co-sponsor)): HB0508 (110th General Assembly): As enacted, creates a private cause of action for a party that is adversely affected by a local ordinance, resolution, policy, rule, or other enactment on firearms that is preempted by state law; restricts certain actions by local government in regard to handgun carry permittees. - Amends TCA Title 29, Chapter 20 and Title 39, Chapter 17, Part 13..",
+      "subjects": [
+        "private lawsuit against local governments for preempted gun rules",
+        "local carry bans on permit holders only with metal detectors and screening"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2017-05-31; official copy via the Internet Archive snapshot 20260514030636 of https://publications.tnsosfiles.com/acts/110/pub/pc0467.pdf (LegiScan doc 1801975)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-508-2017.chaptered.pdf",
+          "sha256": "49f6df9e923d7105a063c58768a5d53fb747bb03d0a77300e5fd0151d5d27a64"
+        }
+      }
+    },
+    {
+      "id": "782aefe279d8c76394e361fff193d485cfe29ac928cb403b26beecb91c3eeade",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0508&ga=110",
+      "date": "2017-05-03",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-508-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "TN House, FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION, 2017-05-03: yea (tally 70–24); census gate: none.",
+      "subjects": [
+        "private lawsuit against local governments for preempted gun rules",
+        "local carry bans on permit holders only with metal detectors and screening"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2017-05-31; official copy via the Internet Archive snapshot 20260514030636 of https://publications.tnsosfiles.com/acts/110/pub/pc0467.pdf (LegiScan doc 1801975)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-508-2017.chaptered.pdf",
+          "sha256": "49f6df9e923d7105a063c58768a5d53fb747bb03d0a77300e5fd0151d5d27a64"
+        }
+      }
+    },
+    {
+      "id": "d6630190e592a5d8f40f2bd24e85351dbfba7cdcf1e43855b83d559012f99f00",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0508&ga=110",
+      "date": "2017-05-09",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-508-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: CONCUR IN SENATE AMENDMENT # 6",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "TN House, FLOOR VOTE: CONCUR IN SENATE AMENDMENT # 6, 2017-05-09: yea (tally 71–14); census gate: none.",
+      "subjects": [
+        "private lawsuit against local governments for preempted gun rules",
+        "local carry bans on permit holders only with metal detectors and screening"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2017-05-31; official copy via the Internet Archive snapshot 20260514030636 of https://publications.tnsosfiles.com/acts/110/pub/pc0467.pdf (LegiScan doc 1801975)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-508-2017.chaptered.pdf",
+          "sha256": "49f6df9e923d7105a063c58768a5d53fb747bb03d0a77300e5fd0151d5d27a64"
+        }
+      }
+    },
+    {
+      "id": "f0be866bbeb36af6eac54d98615025a153ed6927e3f75e902bd85063a9e4b13d",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1077&ga=110",
+      "date": "2017-05-01",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1077-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "TN House, FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION, 2017-05-01: yea (tally 76–17); census gate: none.",
+      "subjects": [
+        "when school property counts as \"in use\" for the weapon-possession ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2017-05-18; crossfiled twin's official copy via the Internet Archive snapshot 20260514064457 of https://publications.tnsosfiles.com/acts/110/pub/pc0341.pdf (it names SENATE BILL 1077; own link https://publications.tnsosfiles.com/acts/110/pub/pc0341.pdf not archived)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-SB-1077-2017.chaptered.twin.pdf",
+          "sha256": "653b8326576663e79548f2e60fe6f64caacdd6b887333364257c8255ab9f53ac"
+        }
+      }
+    },
+    {
+      "id": "fffcd482eb115fca00f6ad83f8205da5914242cf3308e84ab679496e43da9103",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2550&ga=110",
+      "date": "2018-04-17",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2550-2018",
+      "act": "yea",
+      "motion": "FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "TN House, FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION, 2018-04-17: yea (tally 67–21); census gate: none.",
+      "subjects": [
+        "optional gun safety class for elementary students",
+        "no live ammunition in the class"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2018-05-03; official copy via LegiScan getBillText doc 1802196); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-2550-2018.chaptered.pdf",
+          "sha256": "1b1dda76d90c6f1cccd693c3c048d84b37f0fa51ab00bf22fb09013e816be446"
+        }
+      }
+    },
+    {
+      "id": "06ee761ad8baf740e050705142d39e8c8ffa68e45247318130ec9ea54467c0ff",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2370&ga=110",
+      "date": "2018-03-01",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2370-2018",
+      "act": "yea",
+      "motion": "FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION, 2018-03-01: yea (tally 86–7); census gate: near-unanimous.",
+      "subjects": [
+        "owners may allow only permit-holder concealed handguns",
+        "required 'concealed firearms by permit only' signs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2018-04-30; official copy via LegiScan getBillText doc 1801690); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-2370-2018.chaptered.pdf",
+          "sha256": "16eaf0ae198db9776f93a7ee28779eeef8288621ab453148ce5a5b20964bdc23"
+        }
+      }
+    },
+    {
+      "id": "5af3b8617b00b49e35895bbdf3239968fdbc97f05a73e8c311db51f7dd728ead",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2370&ga=110",
+      "date": "2018-04-09",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2370-2018",
+      "act": "yea",
+      "motion": "FLOOR VOTE: CONCUR IN SENATE AMENDMENT # 1",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "TN House, FLOOR VOTE: CONCUR IN SENATE AMENDMENT # 1, 2018-04-09: yea (tally 74–18); census gate: none.",
+      "subjects": [
+        "owners may allow only permit-holder concealed handguns",
+        "required 'concealed firearms by permit only' signs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2018-04-30; official copy via LegiScan getBillText doc 1801690); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-2370-2018.chaptered.pdf",
+          "sha256": "16eaf0ae198db9776f93a7ee28779eeef8288621ab453148ce5a5b20964bdc23"
+        }
+      }
+    },
+    {
+      "id": "180cc758e44d27b9a0b5efc77adad3da3bd7a2c179766ccbaed50cc6ce3b84d7",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB1566&ga=110",
+      "date": "2018-02-26",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-1566-2018",
+      "act": "yea",
+      "motion": "FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: AS AMENDED PASSAGE ON THIRD CONSIDERATION, 2018-02-26: yea (tally 88–4); census gate: near-unanimous.",
+      "subjects": [
+        "lifetime handgun carry permit for retired law enforcement officers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2018-04-13; official copy via LegiScan getBillText doc 1802008); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-1566-2018.chaptered.pdf",
+          "sha256": "e6fb508a2530987f6d2f1cda787b228353dbcc4f32087382b1f423ba18390561"
+        }
+      }
+    },
+    {
+      "id": "aa064d118cd9c3e394c0096ccec26901cf37061ca2b189620af701fc6d0132c8",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB1851&ga=110",
+      "date": "2018-03-12",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-1851-2018",
+      "act": "yea",
+      "motion": "FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION, 2018-03-12: yea (tally 92–0); census gate: near-unanimous.",
+      "subjects": [
+        "no local discharge citation when firearm used in self-defense or to prevent a crime"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2018-04-02; official copy via LegiScan getBillText doc 1803684); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-1851-2018.chaptered.pdf",
+          "sha256": "5811d70cf842d415c11812b34e10fba939e6d6be7626d3ebe532a5eea2ac4e9d"
+        }
+      }
+    },
+    {
+      "id": "1d27fce331ace99743ae9e5d661382f3e8760c993ee8b80a2a3275ee98547e37",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0752&ga=110",
+      "date": "2017-03-20",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-752-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION, 2017-03-20: yea (tally 93–2); census gate: near-unanimous.",
+      "subjects": [
+        "handgun carry for 21 days after getting an order of protection",
+        "60-day temporary handgun carry permit for protected persons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2017-05-31; crossfiled twin's official copy via the Internet Archive snapshot 20260514071051 of https://publications.tnsosfiles.com/acts/110/pub/pc0468.pdf (it names HOUSE BILL 752; own link https://publications.tnsosfiles.com/acts/110/pub/pc0468.pdf not archived)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-752-2017.chaptered.twin.pdf",
+          "sha256": "df9b4c38a5dc122dd072a483000f7fb9909eb9a7c9a23b504e015ce729bd9ae9"
+        }
+      }
+    },
+    {
+      "id": "4e56e71355bc3423c598438d2d32012214f29c2bd53c79bdb5ce61bebe2ca09a",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0752&ga=110",
+      "date": "2017-05-05",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-752-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: MOTION TO ADOPT CONFERENCE COMMITTEE REPORT",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: MOTION TO ADOPT CONFERENCE COMMITTEE REPORT, 2017-05-05: yea (tally 78–0); census gate: near-unanimous.",
+      "subjects": [
+        "handgun carry for 21 days after getting an order of protection",
+        "60-day temporary handgun carry permit for protected persons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Tennessee); operative text read by a Sonnet fill agent from the official Tennessee text (Chaptered, 2017-05-31; crossfiled twin's official copy via the Internet Archive snapshot 20260514071051 of https://publications.tnsosfiles.com/acts/110/pub/pc0468.pdf (it names HOUSE BILL 752; own link https://publications.tnsosfiles.com/acts/110/pub/pc0468.pdf not archived)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T23:47:53.436157Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/TN-HB-752-2017.chaptered.twin.pdf",
+          "sha256": "df9b4c38a5dc122dd072a483000f7fb9909eb9a7c9a23b504e015ce729bd9ae9"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -73,6 +832,49 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jimmy Matlock\" Tennessee state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jimmy Matlock\" Tennessee state senator guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 24,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }

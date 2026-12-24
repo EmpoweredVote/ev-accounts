@@ -20,6 +20,69 @@
         "fetched_at": "2026-12-23T08:45:00Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "23c2f79aa1e81d843ae438d63f86d63c425c2b1e2cbf8ba0c13c14e1c895afa9",
+      "kind": "own-words",
+      "url": "https://www.youtube.com/watch?v=UUOsiG5tkDU",
+      "date": "2026-05-07",
+      "date_precision": "day",
+      "passage": "Yes. We also should stop pushing all of our refining capacity out of state and importing dirtier oil from thousands of miles away. It doesn't make sense.",
+      "note": "Governor debate. The question to each candidate: a bill \"to seek an increase in oil production in Kern County, in the Central Valley\": sign it or veto it, yes or no. From our own meeting transcript; check the words against the video before a quote is shown.",
+      "subjects": [
+        "more oil production in Kern County"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "unrecorded"
+      }
+    },
+    {
+      "id": "12334899b4811c2e0f83eb3456185e53d86c3dd1ab3e4895e590b81ac0057d0c",
+      "kind": "own-words",
+      "url": "https://www.youtube.com/watch?v=1wbrjc25WP8",
+      "date": "2026-04-06",
+      "date_precision": "day",
+      "passage": "we should not be prematurely pushing the entire refining capacity out of a state that produces oil and gas while most Californians still fill up at the pump every week before we're ready for that transition.",
+      "note": "CBS interview. About refineries, not drilling. From our own meeting transcript; check the words against the video before a quote is shown.",
+      "subjects": [
+        "oil refineries leaving California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "unrecorded"
+      }
+    },
+    {
+      "id": "274d1ce47769883bc9883cc9eca95f12f8b39465f25c5aed44cf79fa50390ef3",
+      "kind": "record",
+      "url": "https://sanjosespotlight.com/san-jose-mayor-candidates-sound-off-on-pension-reform-gun-policies-homelessness/",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "vote as San Jose councilmember against the annual gun owner fee, as reported from a 2022 mayoral candidate forum; the date is that of the article, not the vote",
+      "local_record": true,
+      "note": "vote as San Jose councilmember against the annual gun owner fee, as reported from a 2022 mayoral candidate forum; the date is that of the article, not the vote The page says: Mahan said he voted against requiring gun owners to pay an annual fee to the city because of potential problems with implementation and constitutionality.",
+      "subjects": [
+        "gun owner fee",
+        "local gun ordinance"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -37,6 +100,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Matt Mahan\" San Jose California asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Matt Mahan\" San Jose California guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

@@ -2162,6 +2162,76 @@
           "sha256": "d4763d3c5c7652511df3c1503696d76f4026267e7dd305c8de16b8ca847aae55"
         }
       }
+    },
+    {
+      "id": "8e4c47807c579f40c52b05df9c2a688084b828f31a6ff3bf15ef3ec00af561d3",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0467.html",
+      "date": "2023-02-17",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-467-2023",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2023-02-17: yea (tally 51–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/UT-HB-467-2023/UT-HB-467-2023.enrolled.txt",
+          "sha256": "5db45e1d9bd91a9911ccaa7daa447ffdc8af111cab13a372af066ee5879eb049"
+        }
+      }
+    },
+    {
+      "id": "cd6697c9c80ff6c4efadf0efa26899694d7211fbcfa558ace12d15f7248b79d1",
+      "kind": "own-words",
+      "url": "https://www.standard.net/news/government/2024/may/29/utah-sheriffs-say-us-government-needs-to-do-their-job-after-visits-to-southern-border",
+      "date": "2024-05-24",
+      "date_precision": "day",
+      "passage": "We were told over and over again that the cartel entirely controls who crosses the border. And we watched them with our own eyes,",
+      "note": "At a public meeting after a trip to the border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2b37bad77407c0f0d7ec32c32109171454f4339982f0a6f57f7dad69e8a75587",
+      "kind": "own-words",
+      "url": "https://www.standard.net/news/government/2024/may/29/utah-sheriffs-say-us-government-needs-to-do-their-job-after-visits-to-southern-border",
+      "date": "2024-05-24",
+      "date_precision": "day",
+      "passage": "Because they control it, they have flooded the agents where they can see them with the asylum seekers. They pull them off, and that allows them to push over the folks who we really don’t want in the country.",
+      "note": "Same meeting, on cartels.",
+      "subjects": [
+        "asylum seekers",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2190,6 +2260,20 @@
       "found": 1,
       "at": "2026-11-23T21:55:47.612Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ryan Wilcox\" Utah state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
   "politician_id": "1b3be3e1-7423-4ba0-bddc-16d1bc59b232",
-  "findings": [],
+  "findings": [
+    {
+      "id": "85e79d6dc725464769b7b6ffcaea5dd64e90cee33b80a6bffa7605cc4d68629e",
+      "kind": "own-words",
+      "url": "https://www.abqjournal.com/opinion/editorial-land-commissioners-petty-politics-will-hurt-states-pocketbook/561991",
+      "date": "2024-03-19",
+      "date_precision": "day",
+      "passage": "We’re not getting that market rate, and so we’re not going to lease them.",
+      "note": "Quoted on withholding top state trust tracts from a lease sale over royalty rate. The leases were held back over the royalty rate, not over whether to drill.",
+      "subjects": [
+        "oil and gas leasing",
+        "state trust land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -35,6 +57,64 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Stephanie Garcia Richard\" New Mexico Commissioner of Public Lands asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Stephanie Garcia Richard\" New Mexico Commissioner of Public Lands oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Stephanie Garcia Richard\" New Mexico Lieutenant Governor guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 17 pages listed, 9 opened and read, 8 not (refused, robots.txt, gone or skipped); no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

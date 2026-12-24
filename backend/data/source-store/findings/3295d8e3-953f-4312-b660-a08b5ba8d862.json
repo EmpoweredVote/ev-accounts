@@ -351,6 +351,28 @@
           "sha256": "5c8e6c9ff089ba7f85d4856c821505518b900180ab2d0299311f44e2cc09d1e7"
         }
       }
+    },
+    {
+      "id": "67e2fa5baf4eb6fe95b030374e31b11ec15ee4c7a8db931e4f49966184c8f963",
+      "kind": "record",
+      "url": "https://senatedfl.mn/joint-statement-from-dfl-senators-on-security-and-administration-of-the-2020-election/",
+      "date": "2020-12-08",
+      "date_precision": "day",
+      "passage": "We owe it to these patriots in every one of our districts, to debunk conspiracy theories and rumors that anything fraudulent or untoward occurred. Free, fair, and transparent elections are the foundation of a strong democracy. Minnesotans should be confident that the 2020 Election was conducted with the utmost integrity, and that the results accurately and faithfully reflect their will.",
+      "act": "signed",
+      "motion": "Joint statement: four Minnesota senators on the 2020 election, December 8, 2020",
+      "note": "Joint statement of four senators on the elections committee, each named at its head. It is about how Minnesota ran the 2020 presidential election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -458,6 +480,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ann Rest\" Minnesota state senator asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://senatedfl.mn/joint-statement-from-dfl-senators-on-security-and-administration-of-the-2020-election/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.011Z",
+      "by": "source-collector"
     }
   ]
 }

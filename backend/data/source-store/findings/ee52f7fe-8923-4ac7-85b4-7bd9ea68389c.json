@@ -1,6 +1,49 @@
 {
   "politician_id": "ee52f7fe-8923-4ac7-85b4-7bd9ea68389c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d4670d1ab90b7cea7df0fe351e0979a20d4c87fba0c54abb1350acd60e8cfb17",
+      "kind": "own-words",
+      "url": "https://danecounty.gov/PressDetail/11563",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "passage": "If the majority party refuses to take these simple, life-saving steps, then it’s time for them to step aside and allow local leaders to protect their communities. We must implement proven measures that reduce gun violence and save lives.",
+      "note": "County press release on a board resolution urging red-flag orders and universal background checks",
+      "subjects": [
+        "red-flag orders",
+        "background checks",
+        "local preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d85118f8a9a4e9d19abcb7530900c9ab95f5f46dc1881aebfcf5a84ae8b5e6f",
+      "kind": "own-words",
+      "url": "https://danecounty.gov/PressDetail/11645",
+      "date": "2025-06-26",
+      "date_precision": "day",
+      "passage": "Last March we called on the Legislature to enable us to do just that. Passing the ‘Safer Summer’ bill package would be a significant step in the right direction.",
+      "note": "County press release on a gun violence prevention resolution, backing a state bill package",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +60,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Patrick Miles\" Dane County Wisconsin asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Patrick Miles\" Dane County Wisconsin guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

@@ -1,6 +1,73 @@
 {
   "politician_id": "811c74f7-b477-4a56-97f4-fc2ec1963f4b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d36bd5ce0e5a49f77081c9fad67a9563d96e8f8542b2aa61cc075aebcd5fefd9",
+      "kind": "own-words",
+      "url": "https://wdet.org/2023/05/04/detroit-today-can-gun-free-zones-exist-in-downtown-detroit/",
+      "date": "2023-05",
+      "date_precision": "month",
+      "passage": "“If they are saying that this infringes on their Second Amendment rights, then I need them to go have a conversation with Ford Field, Little Caesars Arena and Comerica Park,” says Waters.",
+      "note": "WDET Detroit Today interview on proposed gun-free zones downtown and Second Amendment objections",
+      "subjects": [
+        "gun-free zones",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "43e55d057ff04658a34fe9c71a045151fe93db33d047d457b986aa5ac5233fc8",
+      "kind": "record",
+      "url": "https://wdet.org/2023/05/04/detroit-today-can-gun-free-zones-exist-in-downtown-detroit/",
+      "date": "2023-05",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "proposed a council resolution urging repeal of state preemption to allow gun-free zones in Detroit",
+      "local_record": true,
+      "note": "proposed a council resolution urging repeal of state preemption to allow gun-free zones in Detroit The page says: Councilmember Mary Waters, who proposed the gun-free zones resolution, spoke with Detroit Today host Stephen Henderson about the idea to ban guns in areas like Greektown and the Detroit Riverfront.",
+      "subjects": [
+        "gun-free zones",
+        "carry locations",
+        "preemption repeal"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "816f710d66a6ebdfa43827502017608984eb275736bc19898627838806547595",
+      "kind": "own-words",
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/news/2025-10/Mary_Waters_Newsletter_2025_Email%20Version.pdf",
+      "date": "2025-10",
+      "date_precision": "month",
+      "passage": "“There were so many hands that went up when we talked about guns in homes,” Waters tells Metro Times. “It was pretty clear that some of these kids already know about guns in their homes. And that’s the scary part.”",
+      "note": "Council newsletter quoting her on giving gun locks to schoolchildren for homes with unsecured firearms",
+      "subjects": [
+        "safe storage",
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +84,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mary Waters\" Detroit Michigan asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mary Waters\" Detroit Michigan guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 3 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

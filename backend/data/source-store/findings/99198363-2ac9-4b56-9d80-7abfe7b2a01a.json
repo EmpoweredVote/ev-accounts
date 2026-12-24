@@ -2058,6 +2058,127 @@
           "sha256": "d4763d3c5c7652511df3c1503696d76f4026267e7dd305c8de16b8ca847aae55"
         }
       }
+    },
+    {
+      "id": "8e4c47807c579f40c52b05df9c2a688084b828f31a6ff3bf15ef3ec00af561d3",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0467.html",
+      "date": "2023-02-17",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-467-2023",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2023-02-17: yea (tally 51–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/UT-HB-467-2023/UT-HB-467-2023.enrolled.txt",
+          "sha256": "5db45e1d9bd91a9911ccaa7daa447ffdc8af111cab13a372af066ee5879eb049"
+        }
+      }
+    },
+    {
+      "id": "20f73ac76ce9944273e58c9a091b7c339ccb41bfaa01bfef3e66187fa3303949",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/SB0174.html",
+      "date": "2020-03-12",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-174-2020",
+      "act": "yea",
+      "motion": "Third reading: final passage (as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, Third reading: final passage (as amended), 2020-03-12: yea (tally 51–21); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5e856a92777e85277a6c5891df7032dfb639e0172b05b098c9b8f537414542ca",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/HB0364.html",
+      "date": "2020-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-364-2020",
+      "act": "nay",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2020-03-05: nay (tally 47–20); census gate: none.",
+      "subjects": [
+        "mandatory ultrasound viewing and heartbeat before consent"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ec0cc5527ccb43bd6b8db3fc3c124d1b33973d3eb3fafa5e315dfe4263ff7a20",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/politics/2025/01/06/utah-lawmakers-introduce-immigration-bills-to-increase-public-safety",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "All these bills are focusing on the criminal element of this, and none of these bills are targeting people who have come here as temporary asylum seekers",
+      "note": "To a newspaper, on state immigration bills.",
+      "subjects": [
+        "asylum seekers",
+        "state immigration bills"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "77bcfa713f3b7042572cb209a16359a2dab33b8da1c1f96fea59e28596361b60",
+      "kind": "own-words",
+      "url": "https://www.kuer.org/politics-government/2025-02-17/utah-stands-by-the-words-but-maybe-not-the-spirit-of-its-compact-on-immigration",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "We are very careful to focus on criminals. People are committing crimes actively and trying not to mix in, you know, phrases like asylum seekers or people who have come here in different statuses,",
+      "note": "To a radio station, on the same bills.",
+      "subjects": [
+        "asylum seekers",
+        "state immigration bills"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2087,6 +2208,20 @@
       "found": 1,
       "at": "2026-11-23T21:53:05.474Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Candice Pierucci\" Utah state representative asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

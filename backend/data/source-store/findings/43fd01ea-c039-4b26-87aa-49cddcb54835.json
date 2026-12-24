@@ -1,6 +1,69 @@
 {
   "politician_id": "43fd01ea-c039-4b26-87aa-49cddcb54835",
-  "findings": [],
+  "findings": [
+    {
+      "id": "edfe7f28e65de244222b7a9b790d1fe4f7ca34f3348b0600f050d588b528be02",
+      "kind": "own-words",
+      "url": "https://www.magbloom.com/home-family/moms-demand-action-working-for-better-gun-laws/",
+      "date": "2019-01-02",
+      "date_precision": "day",
+      "passage": "Rather than trying to fight that, we’ll hand them a gun lock and say, ‘Please be safe and lock it up.’ Because the fact is, 70 percent of children know where their parents store their guns. Parents will tell you they have no idea, but the kids know.",
+      "note": "Quoted in Bloom Magazine as leader of the Bloomington chapter of Moms Demand Action, about handing out gun locks",
+      "subjects": [
+        "safe storage",
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2389e1b4e3c393ad9775d50e5eca58cf00fbbeb9d3e8b125c037741317a9a2d2",
+      "kind": "own-words",
+      "url": "https://www.magbloom.com/home-family/moms-demand-action-working-for-better-gun-laws/",
+      "date": "2019-01-02",
+      "date_precision": "day",
+      "passage": "We recognize that people are going to have guns in the home,",
+      "note": "Quoted in Bloom Magazine as leader of the Bloomington chapter of Moms Demand Action, about guns in homes and gun locks",
+      "subjects": [
+        "guns in the home",
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "690ebb41f2b989f443300f0a722626433c47fc3b5f148e15c33f60fe03ac647c",
+      "kind": "own-words",
+      "url": "https://www.magbloom.com/home-family/moms-demand-action-working-for-better-gun-laws/",
+      "date": "2019-01-02",
+      "date_precision": "day",
+      "passage": "That night, I decided I can’t keep getting upset about this issue if I’m not going to actively work to keep things like this from happening,",
+      "note": "Quoted in Bloom Magazine as leader of the Bloomington chapter of Moms Demand Action, about becoming active after the 2012 Sandy Hook school shooting",
+      "subjects": [
+        "gun violence prevention"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +79,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Courtney Daily\" Bloomington Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Courtney Daily\" Bloomington Indiana guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

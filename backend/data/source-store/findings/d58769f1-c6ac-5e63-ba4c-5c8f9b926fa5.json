@@ -1,6 +1,27 @@
 {
   "politician_id": "d58769f1-c6ac-5e63-ba4c-5c8f9b926fa5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2d7e2e39d92b487b28f6fd6eb481fe28f7bae8f7e5119e7e130c19b3a373d27e",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Anthony_Nieves#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Gun restriction enhancements to further protect our community.",
+      "note": "Own answer to Ballotpedia candidate survey on policy areas he is passionate about",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -75,6 +96,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Anthony Nieves\" Florida state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Anthony Nieves\" Florida state representative guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 1 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

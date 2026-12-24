@@ -1020,6 +1020,260 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8de02cf4f413c00d03f8f42339f9d0459fbfc509d206cc4043d39f8f941925fb",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/21932",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1130-2021",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2021-02-22: yea (tally 55–13); census gate: none.",
+      "subjects": [
+        "medication abortion reversal information requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dcd83f2a32776ae6331c864e3458dba1d2048b97e0ea9a618e649cf164b83b0b",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26454",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1257-2026",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD Senate, Do Pass Amended, 2026-03-03: yea (tally 31–2); census gate: near-unanimous.",
+      "subjects": [
+        "definition of abortion: excluded treatments"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "62bc842896b7e440993a384fd4dc05b3da08f50d13caea575b2efa7a08856960",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26881",
+      "date": "2026-03-09",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1274-2026",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD Senate, Do Pass Amended, 2026-03-09: yea (tally 31–2); census gate: near-unanimous.",
+      "subjects": [
+        "ban on distributing abortion drugs or articles"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a85e3c0baaf393fee3edf4fa85f75c10316e0f0b65c5e95e7440bd238e101ba7",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/23247",
+      "date": "2022-02-23",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1318-2022",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2022-02-23: yea (tally 62–8); census gate: none.",
+      "subjects": [
+        "telemedicine ban for medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a59cb1371049e3c31ae97b9cd4252a578ae0b5507bd57b1ae9fc0a015a0a16d3",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=110&Session=2018",
+      "date": "2018-02-26",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-110-2018",
+      "act": "yea",
+      "motion": "Do Pass Amended - 2018",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Do Pass Amended - 2018, 2018-02-26: yea (tally 55–9); census gate: none.",
+      "subjects": [
+        "mandatory pre-abortion counselling content"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5b63dd6d0dac14faa2a480c65400cbe758be54c5f9dda0ceb74658a2054de329",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/21932",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1130-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-HB-1130-2021 (Open States sponsor list): establish requirements for the presentation of a written statement regarding the discontinuance of a drug-induced abortion..",
+      "subjects": [
+        "medication abortion reversal information requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "59fd40b13ed9ea4596c42dfecbf7b115c2233588cc45fef3a045aedd48697248",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=SCR8&Session=2018",
+      "date": "2018-02-23",
+      "date_precision": "day",
+      "instrument_id": "SD-SCR-8-2018",
+      "act": "yea",
+      "motion": "Concurred in Resolution - 2018",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "SD House, Concurred in Resolution - 2018, 2018-02-23: yea (tally 52–8); census gate: none.",
+      "subjects": [
+        "Asks Congress to release wilderness study areas",
+        "Asks federal agencies not to designate wilderness without the legislature's approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:25:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/SD-SCR-8-2018.enrolled.txt",
+          "sha256": "bc16a61a75ca013980d7679ed737e33506d608fc23d649c16d46656db6796d0f"
+        }
+      }
+    },
+    {
+      "id": "99f8a2e1c3314fc5db87cf73273556bb78580e0651beae02d10fc316d1716d77",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/22486",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-HCR-6010-2021",
+      "act": "yea",
+      "motion": "Adopt Resolution",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "SD House, Adopt Resolution, 2021-02-24: yea (tally 60–7); census gate: none.",
+      "subjects": [
+        "Urges the president to revoke the order halting new oil and gas development on federal lands and waters",
+        "Encourages development of domestic fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:11:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/SD-HCR-6010-2021.enrolled.txt",
+          "sha256": "307237985743b6918163f4a15e1b2d2dd626b2ce250bf061b23475b69df83fe3"
+        }
+      }
+    },
+    {
+      "id": "922e19c8e2dbf9a31ac7605ecf19883665c7f23251351529edc2dbc0faa8bbb9",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=SCR8&Session=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SD-SCR-8-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-SCR-8-2018 (Open States sponsor list): Requesting federal natural resource agencies to refrain from designating wilderness areas in South Dakota without approval of the Legislature..",
+      "subjects": [
+        "Asks Congress to release wilderness study areas",
+        "Asks federal agencies not to designate wilderness without the legislature's approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:25:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/SD-SCR-8-2018.enrolled.txt",
+          "sha256": "bc16a61a75ca013980d7679ed737e33506d608fc23d649c16d46656db6796d0f"
+        }
+      }
+    },
+    {
+      "id": "efaff36c4eae6de2a77c4cf0c360a72f250348a1709b8b19280e00e6612d43e7",
+      "kind": "own-words",
+      "url": "https://dakotawarcollege.com/was-that-tweet-over-the-top-taffy-howard-deletes-tweet-claiming-2020-election-was-stolen-replaces-it-with-tweet-about-there-being-questions/",
+      "date": "2022-04-28",
+      "date_precision": "day",
+      "passage": "Unlike our DC delegation here in South Dakota, I have questions about election night 2020. Who ordered the votes to stop being counted? Why did so many Republicans go along with it? What are people afraid of?",
+      "note": "Post of the campaign account \"Taffy Howard for Congress\", shown on the page. The page says an earlier post that called the election stolen was deleted; the words of that post are not on the page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T15:48:43.427Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1137,6 +1391,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Taffy Howard\" South Dakota state senator asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://dakotawarcollege.com/was-that-tweet-over-the-top-taffy-howard-deletes-tweet-claiming-2020-election-was-stolen-replaces-it-with-tweet-about-there-being-questions/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T15:48:43.427Z",
+      "by": "source-collector"
     }
   ]
 }

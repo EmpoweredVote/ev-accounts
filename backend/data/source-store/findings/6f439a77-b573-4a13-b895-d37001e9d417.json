@@ -22,6 +22,26 @@
         "fetched_at": "2026-12-23T23:16:58.425Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b0c8426628301d0cab3b77ba3deccba4cbe925c4c89bc0e81d1286fe3db40477",
+      "kind": "own-words",
+      "url": "https://whyy.org/articles/philly-haitians-members-of-city-council-slam-bidens-border-policies",
+      "date": "2021-09-28",
+      "date_precision": "day",
+      "passage": "It feels like a betrayal to have President Biden stand up these policies",
+      "note": "As city council member, on Haitians sent back from the border.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -54,6 +74,35 @@
       "found": 1,
       "at": "2026-12-23T23:16:58.425Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jamie Gauthier\" Philadelphia Pennsylvania asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jamie Gauthier\" Philadelphia Pennsylvania guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

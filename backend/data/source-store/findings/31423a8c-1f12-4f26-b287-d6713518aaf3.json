@@ -1,6 +1,109 @@
 {
   "politician_id": "31423a8c-1f12-4f26-b287-d6713518aaf3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "bbfacc4c99fd669de91bd1107447c01d16f5bde4a1f7c4cb156a8807639842a1",
+      "kind": "own-words",
+      "url": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2023/05/12/fort-worth-mayor-discusses-support-for--raise-the-age--gun-bill-",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "It would simply create parity of how we treat 21 years old in the state. You can’t buy alcohol or tobacco until you’re 21, but you can walk in and buy an AR-15. I don’t think it makes sense. Additionally, I really feel strongly that those of us who do support Second Amendment rights, in order to protect the Second Amendment, you need common sense gun policies.",
+      "note": "TV interview on a Texas bill raising the age to buy AR-15 style rifles from 18 to 21",
+      "subjects": [
+        "minimum age",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "95fb4fece85176cd519b8d0859e68ff752de4e992ac740a78a8d68f4f7872e40",
+      "kind": "own-words",
+      "url": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2023/05/12/fort-worth-mayor-discusses-support-for--raise-the-age--gun-bill-",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "I fully believe moving the age limit from 18 to 21, had that law been in place in Uvalde, Texas, I do not think Uvalde would have happened",
+      "note": "TV interview on the raise-the-age rifle bill",
+      "subjects": [
+        "minimum age"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a58cdde9329d968369a02a406ee6ababb90bfb01def53857daf2748c2db04e5b",
+      "kind": "own-words",
+      "url": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2023/05/12/fort-worth-mayor-discusses-support-for--raise-the-age--gun-bill-",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "This country needs common sense gun policies",
+      "note": "TV interview on the raise-the-age rifle bill",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c6abb6484c91543e0267bd62f0a52145eb335bd1a55c0edf5fa9094247d39645",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/fort-worth-mayor-advocates-raise-182433485.html?fr=sychp_catchall",
+      "date": "2022-05-28",
+      "date_precision": "day",
+      "passage": "But we must get serious, we must be bold, and we must do the hard work of governing and leading. This moment is far past due, and we should have no tolerance for inconsistent or nonsensical policy.",
+      "note": "Own blog post after the Uvalde shooting, which also called for raising the age to buy a rifle",
+      "subjects": [
+        "general gun policy",
+        "minimum age"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "15945b5b9b3f91264489459819ef3b288636a0a23da996e083cd35d31de7444e",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/fort-worth-mayor-advocates-raise-182433485.html?fr=sychp_catchall",
+      "date": "2022-05-28",
+      "date_precision": "day",
+      "passage": "As a Texan, I am committed to fighting for courageous and commonsense policies.",
+      "note": "Own blog post after the Uvalde shooting",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +119,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mattie Parker\" Fort Worth Texas asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mattie Parker\" Fort Worth Texas guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

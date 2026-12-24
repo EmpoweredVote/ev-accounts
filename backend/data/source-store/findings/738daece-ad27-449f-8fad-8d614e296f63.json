@@ -883,6 +883,76 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "74a27a96c0a0cb5bbe98b63809a03a256242c91a232846f9a7d8bdfd7a28ed6d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0259&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-259-2021 (Open States sponsor list): Reproductive health rights established..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-259-2021/MN-HF-259-2021.introduced.txt",
+          "sha256": "4363df332c306442fdc43f4c7bae9bf8fb01e7edf5c52321d4b40d7693d843ae"
+        }
+      }
+    },
+    {
+      "id": "d1a38f2d89e85032d6c99f1ac2c41559fe011172552fcc1f43e9fbc4b9a2ff45",
+      "kind": "record",
+      "url": "https://senatedfl.mn/inclusive-democracy-caucus-statement-on-trump-administrations-latest-attack-on-us-elections/",
+      "date": "2025-03-26",
+      "date_precision": "day",
+      "passage": "We have seen Donald Trump incite an insurrection on January 6, pardon the violent convicted criminals who attempted to overturn a free and fair election, pressure elected officials in Georgia to illegally ‘find’ him more votes after losing the 2020 election, fire cybersecurity workers who safeguard our elections, and be convicted of 34 felony counts for misusing campaign funds to illegally influence the 2016 election.",
+      "act": "signed",
+      "motion": "Joint statement: chairs of the Inclusive Democracy Caucus, March 26, 2025",
+      "note": "Joint statement of three legislators, each named at its head.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c6dab82d5cccddaf2d090d2be6809ce8104747cc85e1a2fe34862262e56a47ed",
+      "kind": "record",
+      "url": "https://senatedfl.mn/statement-from-co-chairs-of-inclusive-democracy-caucus-on-anniversary-of-the-january-6th-insurrection/",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "Four years ago, the country watched in shock as then-President Trump and his allies incited a violent insurrection at our nation’s Capitol with the goal of overturning an election that he lost.",
+      "act": "signed",
+      "motion": "Joint statement: chairs of the Inclusive Democracy Caucus, January 6, 2025",
+      "note": "Joint statement of the leaders of a caucus.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -992,6 +1062,34 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Liz Boldon\" Minnesota state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://senatedfl.mn/inclusive-democracy-caucus-statement-on-trump-administrations-latest-attack-on-us-elections/",
+        "opened by script: https://senatedfl.mn/statement-from-co-chairs-of-inclusive-democracy-caucus-on-anniversary-of-the-january-6th-insurrection/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T04:20:28.011Z",
+      "by": "source-collector"
     }
   ]
 }

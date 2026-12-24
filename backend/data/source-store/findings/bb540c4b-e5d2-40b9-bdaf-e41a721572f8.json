@@ -959,6 +959,125 @@
           "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
         }
       }
+    },
+    {
+      "id": "31a64eddf8c1dab7c0479263da6b44ae66360d76c78b7fe84f397d98aa51032a",
+      "kind": "own-words",
+      "url": "https://www.kold.com/2024/10/26/arizona-lawmakers-agree-theres-an-immigration-crisis-disagree-solutions/",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "This means that our streets will be less safe because officers will have to choose between responding to robberies or burglaries, or doing the duplicate job of border patrol,",
+      "note": "Quoted by KOLD on Prop 314 letting local police enforce border crossing laws",
+      "subjects": [
+        "state border law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0708f99f88cdabd3e1b176dc9b83c0aee53818610eced9263ba3c9a27d1a0b1f",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "yea",
+      "motion": "Third reading: passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed, 2024-04-24: yea (tally 32–28); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ec27e8ace11003ab2b114f7d675c839bf3a5fe59f4e9a8e77beadbb77efdda92",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-HB-2677-2024 (LegiScan sponsor list): HB 2677 (Laws 2024, Chapter 181) (2024 Second Regular (56th Legislature)) — Repeals A.R.S. 13-3603, the pre-statehood ban on procuring a miscarriage (exception: necessary to save the woman's life).",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "00267bd4edcc2d6b3c20635e3e3e74eeb162b328e615d52e4f191402fba42771",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84403",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1218-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-SB-1218-2026 (LegiScan sponsor list): Abortion; repeals.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/AZ-SB-1218-2026/AZ-SB-1218-2026.introduced.txt",
+          "sha256": "f663c2de22de13a2c3ffc50794a2c810db98c1aca12e8532da69ad363dcc7e14"
+        }
+      }
+    },
+    {
+      "id": "87a1612629ee5b69af6613e91313ccf0d4660de7a549649bcb7618585a750dc0",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82991",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1553-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-SB-1553-2025 (LegiScan sponsor list): Abortion; repeals.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/AZ-SB-1553-2025/AZ-SB-1553-2025.introduced.txt",
+          "sha256": "ab703291058952840d2f094c8cb2514b194649d2f020a9a336401a1851d7db7c"
+        }
+      }
     }
   ],
   "searches": [
@@ -1116,6 +1235,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Analise Ortiz\" Arizona state senator asylum seekers border immigration: finished; 5 pages listed, 3 opened, 2 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

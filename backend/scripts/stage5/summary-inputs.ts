@@ -19,7 +19,7 @@ import type { Finding } from '../lib/sourceStore.js';
 import { fillTemplate } from '../lib/stage5Template.js';
 import { usableCoderDraft, type CoderSummary } from '../lib/stage5CoderSummary.js';
 import { Stage5CodeSchema, type Stage5Code } from '../lib/stage5Code.js';
-import type { SummaryCheck } from '../lib/stage5Summary.js';
+import { gatesOf, type SummaryCheck } from '../lib/stage5Summary.js';
 import { REPO, STORE, coderSummariesDir, coderSummariesOn, displayName, instrumentIndex, instrumentTexts, parseArgs, readPersonFindings, readRosters } from './coder-io.js';
 
 const TEMPLATES = join(REPO, '.claude/skills/season-topic-prep/templates');
@@ -137,7 +137,7 @@ export function seatLine(code: Pick<Stage5Code, 'outcome' | 'value'> & Partial<P
     return `seat: none (doesnt-fit); nothing in the findings fits one position\nwhy it fits none (for the last sentence)${kind ? ` [${kind}]` : ''}: ${code.open_note?.trim() || 'not recorded; say only what the findings show'}`;
   }
   const side = sideOf(code.value, sides);
-  return `seat: seated, value ${code.value}${side ? `; the person's side is ${side}, so nothing may point to the other side` : ''}`;
+  return `seat: seated, value ${code.value}${side ? `; the person's side is ${side}; name evidence that could point to another position only with the reason it weighed less` : ''}`;
 }
 
 /** The side of "1,2,3/4,5" a value is on, as the group text ("1,2,3"); null with no sides or no match. */
@@ -248,7 +248,6 @@ export interface MarkerFacts { ref: number; findings: Finding[]; line: string; g
 
 const SPONSOR_ACTS = new Set(['sponsor', 'author']);
 const VOTE_ACTS = new Set(['yea', 'nay', 'abstain']);
-const gatesOf = (f: Finding) => [...new Set(Object.values(f.gate_by_topic ?? {}).filter((g) => g && g !== 'none'))];
 
 /**
  * The cited findings of one sentence, grouped by marker number, with the facts a script can read exactly: whether each

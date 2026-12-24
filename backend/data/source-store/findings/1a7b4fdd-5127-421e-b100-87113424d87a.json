@@ -1,6 +1,47 @@
 {
   "politician_id": "1a7b4fdd-5127-421e-b100-87113424d87a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f86519a4c6065db2ac8da282f8dcedf8cfc61e2600153e20d86eaf463b0cd94f",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Tiffany_Tilley",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "GUN VIOLENCE PREVENTION The first issue Tiffany organized around is stopping the violence and gun safety. She brought resources to neighborhoods that were drastically in need. As a result of the Oxford shootings, she introduced gun safety resolutions that were passed by the State Board of Education. In Congress she will continue to educate and introduce policies to help our neighborhoods and country be a safer place.",
+      "note": "Campaign platform text on Ballotpedia, on gun safety resolutions and policies",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "676c030e3270be1d8c0a8af0c2ab3139d1ad2354e4f9c674b48e9ba304be7d5e",
+      "kind": "own-words",
+      "url": "https://chalkbeat.org/detroit/2024/04/09/three-school-safety-proposals-fail-in-michigan-board-of-education",
+      "date": "2024-04-09",
+      "date_precision": "day",
+      "passage": "The resolutions are us coming together in our voice saying to the legislature that we want to see laws passed",
+      "note": "State Board of Education meeting, on safety resolutions urging the legislature",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -19,6 +60,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tiffany Tilley\" Michigan State Board of Education Member asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Tiffany Tilley\" Michigan State Board of Education Member guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

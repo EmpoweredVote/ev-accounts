@@ -701,6 +701,26 @@
           "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
         }
       }
+    },
+    {
+      "id": "2b60cc3143ccf15737500e94ab2a663ce4db1ebbca756599bbc39e7d924e46f7",
+      "kind": "own-words",
+      "url": "https://nkytribune.com/2022/10/election-22-nky-to-decide-two-state-senate-races-on-nov-8-williams-barton-frommeyer-heinrich/",
+      "date": "2022-10-14",
+      "date_precision": "day",
+      "passage": "Regarding the 2022 presidential election, Williams said he “can not conclusively say” the election was stolen from Trump,” but there was a lot of fraud, especially in absentee ballots.”",
+      "note": "Own words in quotation marks, reported in a candidate article. The page prints 2022, but the sentence is about Trump and the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.218Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -772,6 +792,33 @@
       "found": 2,
       "at": "2026-11-14T14:07:57.602Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://nkytribune.com/2022/10/election-22-nky-to-decide-two-state-senate-races-on-nov-8-williams-barton-frommeyer-heinrich/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.218Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Gex Williams\" Kentucky state senator asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

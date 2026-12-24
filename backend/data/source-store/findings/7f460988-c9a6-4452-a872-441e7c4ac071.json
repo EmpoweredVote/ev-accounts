@@ -277,6 +277,223 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8210e725b01e7ecbe0777987dea525abf8cc187c42bda9627b88b5b4cde89161",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020S2/Measures/Overview/HB4302",
+      "date": "2020-08-10",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4302-2020",
+      "act": "nay",
+      "motion": "Rules suspended. Third reading. Carried by Reardon. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Rules suspended. Third reading. Carried by Reardon. Passed., 2020-08-10: nay (tally 34–23); census gate: none.",
+      "subjects": [
+        "Resets well permit fees, including a higher yearly renewal fee after the first renewal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-4302-2020.enrolled.txt",
+          "sha256": "371bd2d3d191953070e70cd4d11d213b64e44d4907ab8cf180b8e4d94c1c0787"
+        }
+      }
+    },
+    {
+      "id": "e65b6928ba927b393fe96e6fa486403f97dc208aea7e5abc311adb91dcad0c97",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2021R1/Measures/Overview/HB2540",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2540-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of OR-HB-2540-2021 (Open States sponsor list): Relating to abortion; prescribing an effective date..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-2540-2021/OR-HB-2540-2021.introduced.txt",
+          "sha256": "1af9269b2917413278fb5f54de4ec524c899901f3f8835b985541673086e1497"
+        }
+      }
+    },
+    {
+      "id": "5f2f1a8aca01a234460232d0a45fdaed01de0028820e23859ad8ecc4f1ff4ca3",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020R1/Measures/Overview/HB4048",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-4048-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-4048-2020 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-4048-2020/OR-HB-4048-2020.introduced.txt",
+          "sha256": "b67722861867c63c451f7eadb698463b6f3476ca66aca1eb4101e54e25bc308c"
+        }
+      }
+    },
+    {
+      "id": "0c99cdee456c9982af079a8c17fb931a5dc5712640ccce08072eb8446e654026",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1536",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1536-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-SB-1536-2024 (Open States sponsor list): Relating to abortion restrictions; prescribing an effective date..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-SB-1536-2024/OR-SB-1536-2024.introduced.txt",
+          "sha256": "5bf39475d5f8ca8ea6742a238a761626c0639f1b9ec9930357f4ff1cdde0e208"
+        }
+      }
+    },
+    {
+      "id": "75cef514137955318da0b133cc3e77566b495ec961f160b01e8dc6072e9e4b9c",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2021R1/Measures/Overview/SB671",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-671-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of OR-SB-671-2021 (Open States sponsor list): Relating to abortion; prescribing an effective date..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-SB-671-2021/OR-SB-671-2021.introduced.txt",
+          "sha256": "9e4c05c7b16afd193d6ff9bcea40ca2b243755d713cdfd481eea691455a6f39a"
+        }
+      }
+    },
+    {
+      "id": "54d9381190ce7db2a9d0888231f4fbeae6a209def7688733379cb3d02b45f4d2",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2021R1/Measures/Overview/HB2699",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2699-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-2699-2021 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "838a88e6b800f8ebe4151709b18049131ca4a89699edd4e34171dcd26fbfd1c2",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/HB4087",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-4087-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-4087-2026 (Open States sponsor list): Relating to infants born alive..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d257cc7eb94fe211c1915fb8fa2aade251c1a85c87dbd4cb7d091c88acbae421",
+      "kind": "own-words",
+      "url": "https://opb.org/pdf/2024-6-5%20Border%20Security%20Memo_1717790783966.pdf",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "passage": "This has become increasingly relevant as the Biden administration appears to be taking executive action on the border this week. It is clear we must address the ongoing border crisis.",
+      "note": "Memo written with a state senator.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "756845a8f1eed537ae5b33d5bb8208ad665ff07426db25f4a18bbbe85a807681",
+      "kind": "own-words",
+      "url": "https://www.wweek.com/news/state/2021/01/13/we-asked-oregon-republican-lawmakers-do-they-acknowledge-biden-won/",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "\"The decision to certify the presidential election falls upon Congress, consistent with the vote of the Electoral College. This is the model that has served this country well for over 200 years. Joe Biden is the president-elect.",
+      "note": "Written answer to the question \"Do you recognize Joe Biden as the legitimately elected president of the United States: yes or no?\", which the newspaper sent to the signers of the Oregon letter of December 11, 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.572Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -421,6 +638,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Vikki Breese-Iverson\" Oregon state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.wweek.com/news/state/2021/01/13/we-asked-oregon-republican-lawmakers-do-they-acknowledge-biden-won/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:57:12.572Z",
+      "by": "source-collector"
     }
   ]
 }

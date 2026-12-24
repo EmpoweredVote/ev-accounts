@@ -1,6 +1,88 @@
 {
   "politician_id": "28947bc7-e1b8-41dd-91bb-0b1b4747aae0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "65d056b31dfe7c1a580d36d686799fe45bf0662f75a354589714e27ac0f34a66",
+      "kind": "own-words",
+      "url": "https://kslegislature.gov/li_2022/b2021_22/committees/ctte_h_fed_st_1/documents/testimony/20220308_03.pdf",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "There is an ongoing belief by some people that confiscation and destruction of firearms will somehow help reduce gun violence. That idea is rooted in the theory that the guns themselves are to blame and that if only the guns did not exist, that violence would be eliminated.",
+      "note": "Written proponent testimony on HB2681 to Kansas House Federal & State Affairs Committee, on destroying surplus firearms",
+      "subjects": [
+        "surplus firearm disposal",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4a1e6024a332c4a4d4c4b0ac73c5d27d0ce07d24ab54783c727ca3c4ccdbe644",
+      "kind": "own-words",
+      "url": "https://kslegislature.gov/li_2022/b2021_22/committees/ctte_h_fed_st_1/documents/testimony/20220308_03.pdf",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "Some law enforcement agencies are making a deliberate choice to violate the spirit and letter of the law by working through the courts to destroy firearms that should be sold. You are considering HB2681 today. This bill simply closes the loophole and ensure firearms are dispositioned in accordance with the intent of HB2578 (2014).",
+      "note": "Testimony urging passage of HB2681 requiring surplus firearms be sold through licensed dealers rather than destroyed",
+      "subjects": [
+        "surplus firearm disposal"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "08b6b297aefb3b3d2e92ec5d3a8249323b911b91c75fa43b42286f9b6b0b12c2",
+      "kind": "own-words",
+      "url": "https://kslegislature.gov/li_2022/b2021_22/committees/ctte_h_fed_st_1/documents/testimony/20220308_03.pdf",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "I helped draft and carry a bill in 2014 to the governor's desk in 2014. This law prohibits the destruction of surplus working firearms.",
+      "note": "Testimony on HB2681 describing his role in the 2014 Kansas law on surplus firearms",
+      "subjects": [
+        "surplus firearm disposal"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "96c95869af5c7fd3048e5a03bbaf4069d6c403d80c33d744f19a71dd47289e89",
+      "kind": "own-words",
+      "url": "https://kslegislature.gov/li_2022/b2021_22/committees/ctte_h_fed_st_1/documents/testimony/20220308_03.pdf",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "Please pass HB2681.",
+      "note": "Closing request in testimony on HB2681",
+      "subjects": [
+        "surplus firearm disposal"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +98,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jim Howell\" Sedgwick County Kansas asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jim Howell\" Sedgwick County Kansas guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

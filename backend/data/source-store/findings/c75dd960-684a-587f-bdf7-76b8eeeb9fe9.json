@@ -1,6 +1,69 @@
 {
   "politician_id": "c75dd960-684a-587f-bdf7-76b8eeeb9fe9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f19ec1987172046ec67262099a748393bfecebabfaf9864781e48ec593b9fd87",
+      "kind": "record",
+      "url": "https://duboiscountyfreepress.com/county-commissioners-decline-to-join-gun-rights-movement",
+      "date": "2021-04-05",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "made a motion for a resolution declaring Dubois County a Second Amendment Sanctuary (it failed: no other commissioner seconded it)",
+      "local_record": true,
+      "note": "made a motion for a resolution declaring Dubois County a Second Amendment Sanctuary (it failed: no other commissioner seconded it) The page says: While Commissioner Nick Hostetter made a motion to adopt the resolution",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "31d407eee765bb9b3024a982c84db834e0ffe436790fd938d062aac8ed74f950",
+      "kind": "own-words",
+      "url": "https://duboiscountyfreepress.com/county-commissioners-decline-to-join-gun-rights-movement",
+      "date": "2021-04-05",
+      "date_precision": "day",
+      "passage": "I believe it’s important to reaffirm our support for the Second Amendment because there are almost constant attacks by our federal government to derail these",
+      "note": "Hostetter on the Second Amendment Sanctuary resolution",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d70a847149b51193715ada5e10c504a042083bed3aabf1392415275ed019dcaf",
+      "kind": "own-words",
+      "url": "https://duboiscountyfreepress.com/county-commissioners-decline-to-join-gun-rights-movement",
+      "date": "2021-04-05",
+      "date_precision": "day",
+      "passage": "It is my hope, enough counties and cities would become sanctuaries and adopt similar measures that the message will be heard by our federal government and maybe they will quit their assault on the Second Amendment.",
+      "note": "Hostetter on the Second Amendment Sanctuary resolution",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +79,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Nick Hostetter\" Dubois County Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Nick Hostetter\" Dubois County Indiana guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

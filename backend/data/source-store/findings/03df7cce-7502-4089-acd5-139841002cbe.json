@@ -41,6 +41,46 @@
         "fetched_at": "2026-11-13T01:27:26.620Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2cde1258ab932e3cec8d954b04bc15416a77d2bf7a09cc7dca8953e36ecea3c6",
+      "kind": "own-words",
+      "url": "https://justthenews.com/nation/states/center-square/lt-gov-eleni-kounalakis-pushes-back-federal-oil-drilling",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "This is no place to try to re-open offshore drilling,",
+      "note": "News conference on federal plan to expand offshore oil drilling off California.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a3b2f84eca036b68a8165bcf632a0a281e83046b69ea6ed3e7fae14d77563233",
+      "kind": "own-words",
+      "url": "https://justthenews.com/nation/states/center-square/lt-gov-eleni-kounalakis-pushes-back-federal-oil-drilling",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "The costs are just too high. We are saying no way – not over our efforts to ensure that we keep the Trump administration off of our coastline.",
+      "note": "News conference on federal offshore drilling plan.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -131,6 +171,34 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Eleni Kounalakis\" California Lieutenant Governor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Eleni Kounalakis\" California Lieutenant Governor oil gas drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

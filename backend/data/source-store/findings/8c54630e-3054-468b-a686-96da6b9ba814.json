@@ -1,6 +1,88 @@
 {
   "politician_id": "8c54630e-3054-468b-a686-96da6b9ba814",
-  "findings": [],
+  "findings": [
+    {
+      "id": "211a7496632776d3e9a0620d4bcc83940f1eed5021d51a827ac006a5610d203c",
+      "kind": "own-words",
+      "url": "https://governor.delaware.gov/key-priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "He will champion common-sense gun safety laws and work to ensure equitable access to public safety resources across Delaware’s communities.",
+      "note": "Governor's office site, Key Priorities page, public safety section",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a5b213049d348d99032cd1e8c326c23943fc56036a53b2edfba5441f69f7b0d5",
+      "kind": "record",
+      "url": "https://news.delaware.gov/2025/05/01/governor-meyer-signs-executive-order-establishing-office-of-gun-violence-prevention-and-community-safety/",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed executive order creating a state gun violence prevention office",
+      "note": "signed executive order creating a state gun violence prevention office The page says: Today, Governor Matt Meyer signed Executive Order #9, establishing the Office of Gun Violence Prevention and Community Safety, a coordinated statewide effort to address gun violence and promote safer communities across Delaware.",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "55bdf0631a3857fe41e22b8b02530353b14defb517ff2309ea78c983c9ac389a",
+      "kind": "own-words",
+      "url": "https://news.delaware.gov/2025/05/01/governor-meyer-signs-executive-order-establishing-office-of-gun-violence-prevention-and-community-safety/",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "Work with legislators and advocates to develop common-sense gun policy.",
+      "note": "Governor's office release listing duties of the new gun violence prevention office",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e33e51fe82691b336bd82bea1f122c20652bb83772b914dc7cf0391b78afce9f",
+      "kind": "own-words",
+      "url": "https://news.delaware.gov/2025/05/01/governor-meyer-signs-executive-order-establishing-office-of-gun-violence-prevention-and-community-safety/",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "Gun violence is not just a statistic—it’s a daily reality for too many Delaware families,” said Governor Matt Meyer. “As Governor, I am committed to delivering meaningful, measurable change that improves lives. By taking this step, we are reaffirming our commitment to public safety and ensuring that every Delawarean can live in a community free from the threat of gun violence.",
+      "note": "Governor's statement on signing the executive order creating the gun violence prevention office",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -61,6 +143,36 @@
       "found": 0,
       "at": "2026-12-23T21:15:31Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 11"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Matt Meyer\" Delaware governor oil gas drilling permits statement: finished",
+        "search 2 \"Matt Meyer\" offshore drilling fracking governor said: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Matt Meyer\" Delaware Governor guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

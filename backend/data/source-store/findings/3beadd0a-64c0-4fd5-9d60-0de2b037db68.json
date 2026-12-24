@@ -20,6 +20,27 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fb5fe6acf95c8f534c6f9cf320ae48119141b53f60d23cf3280f2af3edb7dad1",
+      "kind": "own-words",
+      "url": "https://phlcouncil.com/?p=21912",
+      "date": "2018-02-15",
+      "date_precision": "day",
+      "passage": "In the wake of this tragedy, our nation must take steps to legislate comprehensive gun control, in addition to sending thoughts and prayers. Congress cannot continue in the same routine of mourning, thoughts, prayers, and arguments about the Second Amendment, without taking real action. The weapon used to carry out the Parkland, Florida attack is the same type that has been used in several other massacres across our nation. Gun control legislation starts at the top, and it is imperative that our legislators protect kids, not guns. I urge state legislators and the Philadelphia congressional delegation to push for common sense gun laws that protect the rights of every individual.",
+      "note": "Own statement on the Philadelphia City Council site, as 8th District councilmember, after the Parkland, Florida school shooting, about gun control legislation.",
+      "subjects": [
+        "gun control legislation",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -42,6 +63,50 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Cindy Bass\" Philadelphia Pennsylvania asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Cindy Bass\" Philadelphia Pennsylvania guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

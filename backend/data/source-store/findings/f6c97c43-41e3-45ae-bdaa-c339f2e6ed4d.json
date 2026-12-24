@@ -568,6 +568,121 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0d326f2ce4a50ca159d9fdc4e262f21e760c8df71ed8b8ae3fcbed886a41fc7c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-6-2025",
+      "act": "yea",
+      "motion": "On Cloture on the Motion to Proceed S. 6 RC# 11",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 6 RC# 11, 2025-01-22: yea (tally 52–47); census gate: procedural.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2093b60781b29efc9645d26851601f6f159d4e5736f63083c2bb928b796e5e2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-6-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-6-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0a6a539aec7eef7872685ebf3ff3168f2f9c491a3c54025de02c821d66143d70",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/21/21-954/221025/20220414124047921_21-954%20bsac%20Indiana%20and%2018%20Other%20States.pdf",
+      "date": "2022-04-14",
+      "date_precision": "day",
+      "passage": "MPP proved highly successful at staunching the flow of illegal aliens across the border.",
+      "act": "signed",
+      "motion": "Brief of Indiana and 18 other states supporting respondents, Biden v. Texas, U.S. Supreme Court No. 21-954",
+      "note": "Signed as state attorney general. The brief asks the court to affirm a judgment against ending the Migrant Protection Protocols.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7ad43721850fe11f087125b63442d54013f1128ee8bd60d6568787f9858bdfe6",
+      "kind": "record",
+      "url": "https://law.georgia.gov/document/document/arizona-v-garland-filed-complaintpdf/download",
+      "date": "2022-04-28",
+      "date_precision": "day",
+      "passage": "And the policy to do just that, the Migrant Protection Protocols, worked extraordinarily well",
+      "act": "signed",
+      "motion": "Complaint, Arizona v. Garland, U.S. District Court for the Western District of Louisiana",
+      "note": "Named in the signature block as state attorney general. The suit is against the 2022 rule on asylum officers.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum officers deciding claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5e22b9ce14dfae9f984a8a9b606a3658407ecee3d8fea8d8adfe3f0eca04b5df",
+      "kind": "record",
+      "url": "https://attorneygeneral.nd.gov/wp-content/uploads/2023/06/Indiana-v-Mayorkas-_-Complaint.pdf",
+      "date": "2023-05-31",
+      "date_precision": "day",
+      "passage": "The rebuttable presumption created by the Circumvention Rule is lawful. However, the exemptions to that rebuttable presumption are not.",
+      "act": "signed",
+      "motion": "Complaint, Indiana v. Mayorkas, U.S. District Court for North Dakota, No. 1:23-cv-00106",
+      "note": "Named as an attorney general bringing the suit. It asks the court to strike the exceptions to the 2023 rule and keep its presumption that people are ineligible.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "asylum bar for passing through another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

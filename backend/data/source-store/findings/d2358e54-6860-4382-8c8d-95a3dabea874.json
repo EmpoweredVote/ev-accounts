@@ -1,6 +1,28 @@
 {
   "politician_id": "d2358e54-6860-4382-8c8d-95a3dabea874",
-  "findings": [],
+  "findings": [
+    {
+      "id": "81930b3c0153a249ef1e8690281676ae17f16132f6b99b4a9ee4b8ee43a592db",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/burhan-azeem-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Will you vote YES to protect the 2024 gun safety bill on the ballot in November 2026? YES",
+      "note": "Own YES answer to the Progressive Massachusetts 2026 legislative questionnaire, as a candidate for State Senate, on keeping the 2024 state gun law",
+      "subjects": [
+        "2024 Massachusetts gun law",
+        "ballot question"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +38,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Burhan Azeem\" Cambridge Massachusetts asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Burhan Azeem\" Cambridge Massachusetts guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

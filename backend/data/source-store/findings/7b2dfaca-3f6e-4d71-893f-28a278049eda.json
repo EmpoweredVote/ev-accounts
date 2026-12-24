@@ -30,7 +30,7 @@
       "passage": "The Proposed Rule undermines this right by hinging asylum eligibility on the applicant’s manner of entry or arrival.",
       "act": "signed",
       "motion": "Comment letter of twelve attorneys general on the proposed rule \"Circumvention of Lawful Pathways\" (2023)",
-      "note": "Signed by name. The letter asks the agencies to drop the presumption of ineligibility, and objects to raising the first screening standard. It also supports the goal of encouraging lawful pathways. Not counted: older than the campaign that won the current term (Vermont elects its attorney general every two years).",
+      "note": "Signed by name. The letter asks the agencies to drop the presumption of ineligibility, and objects to raising the first screening standard. It also supports the goal of encouraging lawful pathways.",
       "subjects": [
         "asylum bar for illegal crossing",
         "asylum bar for passing through another country",
@@ -63,6 +63,89 @@
       "provenance": {
         "fetched_by": "voting-rights Stage 5 step 6",
         "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2963e42d9f6a6b69cb136448ff002c6af6d0ff4308f87f60ddd672434a86ab3b",
+      "kind": "own-words",
+      "url": "https://giffords.org/press-release/2024/10/giffords-pac-endorses-charity-clark/",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "I am honored to be recognized by Giffords PAC and proud of Vermont’s progress on gun safety. There remains work to do. I look forward to being part of that work towards a safer Vermont,",
+      "note": "Statement on Giffords PAC endorsement, on gun safety laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "192b44f98044bdee0070c7f1a5646b544b7e65bcc2e573febba70bc4c6ec30c9",
+      "kind": "own-words",
+      "url": "https://www.sevendaysvt.com/guides/qanda-candidates-for-attorney-general-36569939/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As attorney general, I will advocate for policies that protect Vermonters, including gun safety and data privacy.",
+      "note": "Seven Days candidate questionnaire answer on public safety",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6841d364baf6162b5f87eeefd3bd893e386425dd55e68d9572fefe58807ff312",
+      "kind": "record",
+      "url": "https://www.atg.wa.gov/news/news-releases/ag-brown-leads-states-brief-opposing-increased-oil-and-gas-development-alaska-s",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Amicus brief supporting lawsuits against the 2025 Coastal Plain Oil and Gas Leasing Program, Arctic National Wildlife Refuge",
+      "note": "On the signature pages of the brief as attorney general (Native Village of Venetie v. Burgum, 3:20-cv-00223, document 162-1; copy saved). The link is the release that carries the brief. Washington led.",
+      "subjects": [
+        "opening closed refuge to drilling",
+        "Arctic refuge coastal plain leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 17 (head)",
+        "fetched_at": "2026-12-24T06:32:28.291Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d371dd79b1fae7d4140da14d1f908cb39f76c10195a1543c55ff129436dfbea8",
+      "kind": "record",
+      "url": "https://www.atg.wa.gov/news/news-releases/washington-and-california-lead-coalition-states-challenge-trump-s-fake-energy",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Joined a 15-state suit challenging the January 20, 2025 national energy emergency order",
+      "note": "Joined as attorney general; the page names the states, not each attorney general. The suit is about emergency permits for energy projects in general and names no drilling rule.",
+      "subjects": [
+        "faster energy permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 17 (head)",
+        "fetched_at": "2026-12-24T06:32:28.291Z",
         "method": "curl"
       }
     }
@@ -111,6 +194,35 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Charity Clark\" Vermont governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Charity Clark\" Vermont Attorney General guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

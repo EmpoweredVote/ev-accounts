@@ -191,6 +191,26 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3da69e4390a40908b51b9c66ad93b25bea95771d8f1d778abc0a332e50bc87ff",
+      "kind": "own-words",
+      "url": "https://www.supremecourt.gov/DocketPDF/24/24-1185/370266/20250820150454276_Glass%20Response%20Brief_File%20Ready.pdf",
+      "date": "2025-08-20",
+      "date_precision": "day",
+      "passage": "The Court should therefore take this opportunity to declare Florida’s purchase ban invalid to the extent it is applied against legal adults.",
+      "note": "Brief for the respondent in NRA v. Glass, No. 24-1185, U.S. Supreme Court, signed by James Uthmeier as Attorney General. The ban is Florida Statute 790.065(13), which stops people aged 18 to 20 from buying a gun; the brief says \"Florida agrees\" that it violates the Second Amendment.",
+      "subjects": [
+        "minimum age to buy a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:32.646Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -254,6 +274,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"James Uthmeier\" Florida attorney general asylum seekers border immigration: finished, no date limit"
+      ],
+      "found": 0,
+      "at": "2026-12-24T18:00:00Z",
+      "by": "border-security whole career, part 2"
     }
   ]
 }

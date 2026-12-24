@@ -1,6 +1,89 @@
 {
   "politician_id": "0cd39846-7134-42cc-906f-f07719803a79",
-  "findings": [],
+  "findings": [
+    {
+      "id": "89c4237188fd9982b03760746b8c9d48cbd548b697343173c9d34a065ea4fffe",
+      "kind": "own-words",
+      "url": "https://bearingarms.com/john-petrolino/2022/05/26/frontrunner-for-san-diego-county-sheriff-2022-and-her-stance-on-2a-n58737",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "But that, you know, we need to stop the gun violence, and I don’t think GVROs should be standard operating procedure. There are a lot of tools that law enforcement can use to take guns away from criminals, prohibited persons should not have guns, people with controlled substances, illegal controlled substances, certain incidences with mental illness, domestic violence and felons, you know, they should not have guns, and that will help us prevent violence if we if we follow those prohibited persons laws and other things.",
+      "note": "Radio interview transcript as undersheriff and candidate, on gun violence restraining orders",
+      "subjects": [
+        "red-flag orders",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "452ee3ad8bd4cf682f93d4fe5d0f1b79195dec606ea3895f23cb57410a9d2810",
+      "kind": "own-words",
+      "url": "https://bearingarms.com/john-petrolino/2022/05/26/frontrunner-for-san-diego-county-sheriff-2022-and-her-stance-on-2a-n58737",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "Well, it’s important to understand really how broken our system was. The wait time for a first appointment with our licensing staff was two years in some cases. And that was really unacceptable. I care about people’s right to protect themselves. And it simply wasn’t fair that someone who qualified under the law for a concealed carry permit, had to wait two years to start that process.",
+      "note": "Radio interview transcript on the county concealed carry permit process",
+      "subjects": [
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fa324d4ee48af080a5f0eb298422ce4a926bc36f5bcf5c7847d25e54a6d2f117",
+      "kind": "own-words",
+      "url": "https://bearingarms.com/john-petrolino/2022/05/26/frontrunner-for-san-diego-county-sheriff-2022-and-her-stance-on-2a-n58737",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "It’s important to focus on the individuals that are committing those crimes, not the actions. So you know that individuals are what’s important, and where we can prevent those crimes. So, you know, that really begins with taking guns away from criminals. I’m not going after law-abiding citizens, I’m going after criminals who have guns.",
+      "note": "Radio interview transcript, answer to a question on ghost guns and gun crime",
+      "subjects": [
+        "ghost guns",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "29ac9147dd7e917413c472df7e6621663b0f3a22074a06dd4cb4a0836cc63cfa",
+      "kind": "own-words",
+      "url": "https://bearingarms.com/john-petrolino/2022/05/26/frontrunner-for-san-diego-county-sheriff-2022-and-her-stance-on-2a-n58737",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "one of the fixes that we made was to allow renewals to occur in the mail, that simple change opened up in person appointments, and we could fill those with first time applicants.",
+      "note": "Radio interview transcript on changes to concealed carry permit renewals",
+      "subjects": [
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +100,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kelly Martinez\" San Diego County California asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kelly Martinez\" San Diego County California guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

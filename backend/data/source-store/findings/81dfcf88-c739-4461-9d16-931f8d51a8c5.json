@@ -1,6 +1,113 @@
 {
   "politician_id": "81dfcf88-c739-4461-9d16-931f8d51a8c5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f8f6ce961695cbdfc8f09037bc5bd22a593ef1249057d24f5212bd9893735e57",
+      "kind": "own-words",
+      "url": "https://lindseyhorvath.lacounty.gov/sustainability-and-the-environment/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She fully supports the phase out of neighborhood oil drilling and working with communities to support a just transition for impacted energy sector workers.",
+      "note": "Official office page.",
+      "subjects": [
+        "phasing out oil drilling in neighborhoods"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a9902649eac0c0699aa43c55807675f809292a9884fdec67a042ca948110fa5e",
+      "kind": "own-words",
+      "url": "https://lindseyhorvath.lacounty.gov/climate/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Los Angeles County has adopted some of the most ambitious climate strategies in the world, including the OurCounty Sustainability Plan, the 2045 Climate Action Plan, the Climate Ready Communities initiative, and a commitment to phase out oil drilling while expanding clean energy access.",
+      "note": "Official office page. Describes the county's commitment, not a personal one.",
+      "subjects": [
+        "phasing out oil drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3ff1afa4341390d54f8552afe37d819cae176ed4fa23f573815e015fe89b163f",
+      "kind": "own-words",
+      "url": "https://hahn.lacounty.gov/supervisors-strengthen-gun-regulations-in-wake-of-monterey-park-mass-shooting",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "passage": "I’m proud to advance common sense gun safety guidelines and to join my Board colleagues in our continued demand to ban assault weapons and high-capacity magazines.",
+      "note": "Quoted as Los Angeles County Supervisor in a county news release, about gun safety guidelines and a ban on assault weapons and high-capacity magazines.",
+      "subjects": [
+        "assault weapons ban",
+        "large magazines",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "78352de9e417fd4032ebbeca57fe12b79004f8da89c4fcb2743a7f282eaaeaa7",
+      "kind": "own-words",
+      "url": "https://hahn.lacounty.gov/supervisors-strengthen-gun-regulations-in-wake-of-monterey-park-mass-shooting",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "passage": "We must do absolutely everything in our power to prevent and put an end to gun violence in our community. Today’s motions do exactly that,",
+      "note": "Quoted as Los Angeles County Supervisor in a county news release, about the county motions on gun regulations.",
+      "subjects": [
+        "county gun regulations",
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d76bc2b82a8988d08b1cb4071d2def650a8e75f1b4e448edc0c4e7bc32d1f25f",
+      "kind": "record",
+      "url": "https://hahn.lacounty.gov/supervisors-strengthen-gun-regulations-in-wake-of-monterey-park-mass-shooting",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "named as an author of approved county motions on gun regulations, as Los Angeles County Supervisor.",
+      "local_record": true,
+      "note": "named as an author of approved county motions on gun regulations, as Los Angeles County Supervisor. The page says: the Los Angeles County Board of Supervisors unanimously approved a series of motions authored by Chair Janice Hahn, Supervisor Hilda L. Solis, and Supervisor Lindsey P. Horvath to strengthen gun regulations in Los Angeles County and support federal and state gun safety legislation.",
+      "subjects": [
+        "county gun regulations",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -18,6 +125,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Lindsey Horvath\" Los Angeles County California asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Lindsey Horvath\" Los Angeles County California guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

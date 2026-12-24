@@ -642,6 +642,31 @@
         "fetched_at": "2026-12-23T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4f3329e986b580b38807cb0aa6adbc1c24d7d6e470901beb848bb587c70b733b",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "nay",
+      "motion": "Roll call on SJR 7 (passed; constitutional majority)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NV Assembly, Roll call on SJR 7 (passed; constitutional majority), 2023-05-10: nay (tally 28–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -672,6 +697,20 @@
       "found": 3,
       "at": "2026-11-21T02:57:57.729Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Gregory Hafen\" Nevada assembly member asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

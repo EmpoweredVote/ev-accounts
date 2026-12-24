@@ -1171,6 +1171,101 @@
           "sha256": "b61ae57abd5337605992f38994254140023d8ce9adea53c1739a167d6d1b9463"
         }
       }
+    },
+    {
+      "id": "4a4da899a300cced77be061f505e943ee5e3199da82d08ed13de812084981f79",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1335",
+      "date": "2026-04-27",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1335-2026",
+      "act": "nay",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2026-04-27: nay (tally 41–22); census gate: none.",
+      "subjects": [
+        "campus access to abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a6843b1248dd0a842c39b2f9b315b7ebc722640d97f30a8746f9827f612cdc90",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-183",
+      "date": "2025-04-06",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-183-2025",
+      "act": "nay",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2025-04-06: nay (tally 40–21); census gate: none.",
+      "subjects": [
+        "public funding of abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "91b2261daf63b971e1e22009a92752b657401f5cea35ff075c907e2029719e7d",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb23-190",
+      "date": "2023-04-01",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-190-2023",
+      "act": "nay",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2023-04-01: nay (tally 43–19); census gate: none.",
+      "subjects": [
+        "deceptive abortion advertising and pill reversal ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5a1bae718e71e43cc848b01b5379adb5b886eff6f6c617551a424d0ac64e4561",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2022/07/colorado-chamber-of-commerce-endorses-election-conspiracists-for-the-legislature/47570/",
+      "date": "2020-11-19",
+      "date_precision": "day",
+      "passage": "On Nov. 19 he shared an image of the word “Fraud” combined with stylized vote total lines, captioning it with “Joe Biden is the system’s pick for President. Donald Trump is the PEOPLE’S pick for President. THE PEOPLE WILL WIN!!!”",
+      "note": "Own caption to a picture posted on social media in November 2020, copied by a news site in July 2022. The words inside the quotation marks after \"captioning it with\" are the person's.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.572Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1239,6 +1334,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ty Winter\" Colorado state representative asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://coloradotimesrecorder.com/2022/07/colorado-chamber-of-commerce-endorses-election-conspiracists-for-the-legislature/47570/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:57:12.572Z",
+      "by": "source-collector"
     }
   ]
 }

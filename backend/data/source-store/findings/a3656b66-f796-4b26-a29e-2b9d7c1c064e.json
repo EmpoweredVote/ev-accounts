@@ -546,6 +546,102 @@
           "sha256": "e84caed89efdb989f81d525a221199f51cc3290e086d8b35999d13752a050d2b"
         }
       }
+    },
+    {
+      "id": "b5e538212e860e78df793472dabbfc0c6248e074fae1ca0c9bc694571ea55268",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0001&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1-2023 (Open States sponsor list): HF 1 (Protect Reproductive Options Act; companion SF 1) (2023 (93rd Legislature)) — Declares fundamental right to reproductive freedom including to obtain an abortion; adds Minn. Stat. 145.409.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c35389ef79e701bb60d5db1d3a531bb1038f159ed3343c8e33b6ec100466fdbf",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0001&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-1-2023 (Open States sponsor list): Fundamental right to reproductive health establishment.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-1-2023/MN-SF-1-2023.introduced.txt",
+          "sha256": "8d26608472a75209312fad18af3058bd7fb293ed8a7fa0c28ba064f09b2a8887"
+        }
+      }
+    },
+    {
+      "id": "1da6ef3a814e291f35b90bb120cc24d1294812cefbd7c26d3f1eb1c9e0ec0cd6",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0731&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-731-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-731-2021 (Open States sponsor list): Protect Reproductive Options Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-731-2021/MN-SF-731-2021.introduced.txt",
+          "sha256": "299440995e620f4e6c89a7a0a41f40c560db72677a852ee781e0e797d7c0edc6"
+        }
+      }
+    },
+    {
+      "id": "978cde363d2d94ae01634d505d9d8df999dad6c23ce0d2b3443647f918365b5c",
+      "kind": "record",
+      "url": "https://senatedfl.mn/senator-omar-fateh-and-senator-jen-mcewen-release-open-letter-denouncing-the-ongoing-violence-in-washington-d-c/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Since Donald J. Trump lost his reelection as President, GOP leaders, charlatans and alt-right grifters have pushed a false narrative that the presidential election was rigged against them.",
+      "act": "signed",
+      "motion": "Open letter: Omar Fateh and Jen McEwen on the violence at the U.S. Capitol, January 6, 2021",
+      "note": "Open letter of two senators, both named at its head.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -638,6 +734,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jennifer McEwen\" Minnesota state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://senatedfl.mn/senator-omar-fateh-and-senator-jen-mcewen-release-open-letter-denouncing-the-ongoing-violence-in-washington-d-c/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.011Z",
+      "by": "source-collector"
     }
   ]
 }

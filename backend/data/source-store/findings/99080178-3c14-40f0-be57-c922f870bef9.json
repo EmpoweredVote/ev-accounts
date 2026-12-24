@@ -858,6 +858,159 @@
         "fetched_at": "2026-12-03T23:53:21.890Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "125c213f1b0e0a87b2d58ef6b38d4ffbc3d8dfaac0d6baf14cfadd37e5073711",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4275&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4275-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-4275-2021 (Open States sponsor list): A Resolution urging the President of the United States to consider the current geopolitical tensions and support policies and take measure to ensure America's long-term energy affordability, security, leadership and progress.",
+      "subjects": [
+        "Urges the President to resume regular federal oil and gas lease sales and prepare a new five-year offshore leasing program",
+        "Title calls for ending restrictions on developing onshore and offshore oil and gas, naming no closed area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MN-SF-4275-2021.introduced.txt",
+          "sha256": "02a5bb3e46d29d2a5dea1a2566066104fc2d6dd0cf6e25956644c9ecf989715b"
+        }
+      }
+    },
+    {
+      "id": "f7ddc4e633334a9f9e9fe08f36e3242d12c11ce775c1fa33519edf69a75d09e3",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0729&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-729-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-729-2023 (Open States sponsor list): A resolution urging the President of the United States to consider the current geopolitical tensions and support policies and take measures to ensure America's long-term energy affordability, security, leadership and progress.",
+      "subjects": [
+        "urges the President to resume federal lease sales and prepare a new offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MN-SF-729-2023.introduced.txt",
+          "sha256": "a03c8b2375209a985e648266f77b86bf1ed4be006668d5b1c0458ac8b5da478f"
+        }
+      }
+    },
+    {
+      "id": "e6ca1609bd2564270292aae7eccb0ce89b16041f372c844e09e4de254dec604d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0356&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-356-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-356-2021 (Open States sponsor list): Fetal heartbeat detection abortion prohibition; penalties.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-356-2021/MN-SF-356-2021.introduced.txt",
+          "sha256": "0f24dd2e9011ccbecc6629d73ab01f98a0d81e0173bc08deaa23ac8297786f57"
+        }
+      }
+    },
+    {
+      "id": "b5b914a17135b1a9ca3b76d346361dda4a9722916d74132e6b1163a71eee556b",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4109&ssn=0&y=2018",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4109-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-4109-2017 (Open States sponsor list): Abortion prohibition upon detection of a fetal heartbeat; penalty imposition.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-4109-2017/MN-SF-4109-2017.introduced.txt",
+          "sha256": "cc4319626afa56b5817a007e103edc86f806e8a487adf11e2d5e8b8a109bb00c"
+        }
+      }
+    },
+    {
+      "id": "e06fc7ad43b03c382ab7240e7cf5a60387fb255b53a5e9cfcc91bc2a9462260d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0869&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-869-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-869-2019 (Open States sponsor list): Abortion prohibition upon heart beat detection; penalties.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-869-2019/MN-SF-869-2019.introduced.txt",
+          "sha256": "6c8d20d4e6a71b28513589e37640fa87aec038f839e944bb9ee02aa1c1378d38"
+        }
+      }
+    },
+    {
+      "id": "86ef15f1f9d0e82e9ec5c158d6847daf8caf3ef7306eb4486a3c1b7e916c9040",
+      "kind": "record",
+      "url": "http://web.archive.org/web/20201214162240id_/https://www.house.leg.state.mn.us/goppdf//74f1f8d2-100a-441e-94ec-aaae0f55f403.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Considering the totality of the circumstances, we believe that Minnesota Secretary of State Steve Simon knowingly and deliberately conducted an illegal election by virtue of his manipulation of the law.",
+      "act": "signed",
+      "motion": "Signed: letter of Minnesota legislators to the Attorney General of Texas, December 10, 2020",
+      "note": "Letter of 15 Minnesota legislators to the Attorney General of Texas, who had asked the Supreme Court to set aside four states' results. The live page is gone; this is a saved copy. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.006Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -883,6 +1036,33 @@
       ],
       "found": 3,
       "at": "2026-12-03T23:53:21.890Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Andrew Mathews\" Minnesota state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: http://web.archive.org/web/20201214162240id_/https://www.house.leg.state.mn.us/goppdf//74f1f8d2-100a-441e-94ec-aaae0f55f403.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.006Z",
       "by": "source-collector"
     }
   ]

@@ -1,6 +1,27 @@
 {
   "politician_id": "26dbe16a-9dff-42c0-939f-5b5e529063ca",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e9acbaa1681279637b9d753ef5a011c64e8dc3135b325d501f136c80407d8856",
+      "kind": "own-words",
+      "url": "https://www.nithyaforthecity.com/climate",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "End neighborhood oil drilling for good.",
+      "note": "Campaign site, from our stored quotes. On 2026-12-23 the page answered 404 and no archive copy loaded, so the words could not be read again.",
+      "subjects": [
+        "ending oil drilling in neighborhoods"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "unrecorded"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +38,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Nithya Raman\" Los Angeles California asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Nithya Raman\" Los Angeles California guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

@@ -1,6 +1,69 @@
 {
   "politician_id": "165df2f6-84e7-4f40-9f4b-ff00c766cbfb",
-  "findings": [],
+  "findings": [
+    {
+      "id": "84706e24e0a3ae8c07500a55276466865c9759472d2855e2130b180efd64b79f",
+      "kind": "own-words",
+      "url": "https://www.kentreporter.com/news/asylum-seekers-return-to-kent-hotel-after-testifying-to-county-committee/",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "passage": "We have a worker shortage and they could go to work,",
+      "note": "Phone interview with Kent Reporter on letting asylum seekers work while waiting for court hearings",
+      "subjects": [
+        "asylum seekers",
+        "work permits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "08927a9d70bfecc3e492b780c50c08b9519f89b2e2c5287633199083acf6381d",
+      "kind": "own-words",
+      "url": "https://valleyrecord.com/?p=49728",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need people who care strongly about their rights as gun owners, and who are very safe in their storage of guns, their use of guns, and their standards of guns — we need those people in the conversation with us, so they are protecting their own rights and keep the guns out of the hands of people who are behaving strangely",
+      "note": "Snoqualmie Valley Record interview after council election, on gun owners and gun violence",
+      "subjects": [
+        "gun rights",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aa16f878cc71a2f802aba00c7e46cc415d17856c085709f28ab2c9c49b72de39",
+      "kind": "own-words",
+      "url": "https://valleyrecord.com/?p=49728",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "It’s no coincidence we then have the highest death by guns in Washington state. Suicide and homicide — it’s a direct correlation.",
+      "note": "Snoqualmie Valley Record interview on gun sales and gun deaths",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +80,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sarah Perry\" King County Washington asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Sarah Perry\" King County Washington guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

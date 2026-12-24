@@ -305,6 +305,32 @@
           "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
         }
       }
+    },
+    {
+      "id": "f91bacface9c30e4f99abaa6ca7e656e1ab52584cf0e46178e59923d2e6f4436",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84403",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1218-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1218-2026 (LegiScan sponsor list): Abortion; repeals.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/AZ-SB-1218-2026/AZ-SB-1218-2026.introduced.txt",
+          "sha256": "f663c2de22de13a2c3ffc50794a2c810db98c1aca12e8532da69ad363dcc7e14"
+        }
+      }
     }
   ],
   "searches": [
@@ -440,6 +466,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kiana Sears\" Arizona state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

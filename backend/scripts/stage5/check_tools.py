@@ -188,6 +188,45 @@ def state_legiscan_breaks_a_tie_when_the_chamber_stands_before_the_motion(t):
 
 
 @check
+def state_legiscan_reads_a_texas_special_session_and_its_third_reading(t):
+    """Texas, abortion tx-01 (2026-12-24): HB 144 of the second special session of 2025 is stored as TX-HB-144-S1-2025,
+    which was "no bill id"; its LegiScan page ends /X2, as LegSess=892 says. HB 1280 (2021) has "Rules suspended" and
+    "Read 3rd time" on one day, both 19-12, and the finding's motion says "third reading, final passage". Two
+    third-reading roll calls stay unmapped."""
+    T = 'https://capitol.texas.gov/BillLookup/History.aspx?LegSess='
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [T + '892&Bill=HB144', T + '87R&Bill=HB1280', T + '87R&Bill=HB9']}], ncols=3)
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    v = lambda n: {'kind': 'record', 'url': f'{T}87R&Bill=HB{n}', 'act': 'yea', 'instrument_id': f'TX-HB-{n}-2021', 'chamber': 'S', 'date': '2021-05-25', 'note': 'tally 19-12', 'motion': 'third reading, final passage (no amendments)'}
+    json.dump({'findings': [{'kind': 'record', 'url': T + '892&Bill=HB144', 'act': 'sponsor', 'instrument_id': 'TX-HB-144-S1-2025', 'note': ''}, v(1280), v(9)]}, open(f'{t}/f/a.json', 'w'))
+    h = lambda rc, n, d: {'roll_call_id': rc, 'date': '2021-05-25', 'desc': d, 'bill_url': f'https://legiscan.com/TX/bill/HB{n}/2021'}
+    json.dump([{'url': 'TX-HB-1280-2021|S|2021-05-25|19-12', 'hits': [h(1, 1280, 'Rules suspended-Regular order of business'), h(2, 1280, 'Read 2nd time & passed to 3rd reading'), h(3, 1280, 'Read 3rd time')]},
+               {'url': 'TX-HB-9-2021|S|2021-05-25|19-12', 'hits': [h(4, 9, 'Read 3rd time'), h(5, 9, 'Read 3rd time (reconsidered)')]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'TX', '--host', 'capitol.texas.gov', '--topic', 'tp')
+    got = sorted(r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv'))
+    assert got == ['https://legiscan.com/TX/bill/HB144/2025/X2', 'https://legiscan.com/TX/rollcall/HB1280/id/3'], got
+    assert [u[2] for u in json.load(open(f'{B}/legiscan/unmapped.json'))] == ['TX-HB-9-2021']
+
+
+@check
+def state_legiscan_reads_an_indiana_special_session(t):
+    """Indiana, abortion in-01 (2026-12-24): SB 1 of the 2022 special session is stored as IN-SB-1-2022, and only its page,
+    /legislative/2022ss1/, says which session it is. All 52 of its votes stayed unmapped, and a sponsorship would have
+    named the regular session's SB 1. A regular bill's page still names a regular bill."""
+    X, R = 'http://iga.in.gov/legislative/2022ss1/bills/senate/1/', 'http://iga.in.gov/legislative/2022/bills/senate/3/'
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [X, R]}], ncols=2)
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    s = lambda u, i: {'kind': 'record', 'url': u, 'act': 'sponsor', 'instrument_id': i, 'note': ''}
+    v = {'kind': 'record', 'url': X, 'act': 'yea', 'instrument_id': 'IN-SB-1-2022', 'chamber': 'S', 'date': '2022-08-05', 'note': 'tally 28-19', 'motion': 'Senate concurred'}
+    json.dump({'findings': [s(X, 'IN-SB-1-2022'), v, s(R, 'IN-SB-3-2022')]}, open(f'{t}/f/a.json', 'w'))
+    json.dump([{'url': 'IN-SB-1-2022|S|2022-08-05|28-19', 'hits': [{'roll_call_id': 7, 'date': '2022-08-05', 'desc': 'Senate concurred', 'bill_url': 'https://legiscan.com/IN/bill/SB0001/2022/X1'},
+                                                                 {'roll_call_id': 8, 'date': '2022-08-05', 'desc': 'Senate concurred', 'bill_url': 'https://legiscan.com/IN/bill/SB0001/2022'}]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'IN', '--host', 'iga.in.gov', '--topic', 'tp')
+    got = sorted(r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv'))
+    assert [bool(re.search(r'/X1$', u)) for u in got if '/bill/' in u] == [True, False] and any(u.endswith('/id/7') for u in got) and len(got) == 3, got
+    assert json.load(open(f'{B}/legiscan/unmapped.json')) == []
+
+
+@check
 def state_legiscan_reads_an_open_states_date_that_is_one_day_late(t):
     """Open States stores UTC, so an evening vote is filed a day late (fossil-fuels ut-01: UT HB 437 and SB 254, 2026). Such
     a vote maps to the roll call of the day before only when the finding came from Open States, that day holds exactly
@@ -206,6 +245,30 @@ def state_legiscan_reads_an_open_states_date_that_is_one_day_late(t):
     assert got == ['https://legiscan.com/XX/rollcall/HB1/id/11'], got
     assert 'stored one day late' in out, out
     assert sorted(u[2] for u in json.load(open(f'{B}/legiscan/unmapped.json'))) == [f'XX-HB-{i}-2025' for i in (2, 3, 4, 5)]
+
+
+@check
+def state_legiscan_reads_marylands_legislative_date(t):
+    """Maryland's vote sheets print a legislative date and a calendar date (abortion md-01: SB 169, 2026, House third
+    reading: Mar 17 and Apr 2). A finding that carries the legislative date maps to the third-reading roll call of the
+    same bill, chamber and tally at most 45 days later, when there is exactly one. Nowhere but Maryland."""
+    def go(st):
+        B = batch(f'{t}/{st}', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [f'https://off.gov/hb{i}' for i in range(1, 7)]}], ncols=6)
+        os.makedirs(f'{t}/{st}/f')
+        v = lambda i, mo='On Third Reading': {'kind': 'record', 'url': f'https://off.gov/hb{i}', 'act': 'yea', 'instrument_id': f'{st}-HB-{i}-2025', 'chamber': 'H', 'date': '2025-03-03', 'note': 'tally 98-37', 'motion': mo}
+        json.dump({'findings': [v(1), v(2), v(3), v(4), v(5, 'Floor Amendment (Delegate Able)'), v(6)]}, open(f'{t}/{st}/f/a.json', 'w'))
+        h = lambda rc, i, d='2025-03-13', de='House Third Reading Passed': {'roll_call_id': rc, 'date': d, 'desc': de, 'bill_url': f'https://legiscan.com/{st}/bill/HB{i}/2025'}
+        hits = {1: [h(11, 1)], 2: [h(21, 2), h(22, 2, '2025-03-14')], 3: [h(31, 3, '2025-02-27')], 4: [h(41, 4, '2025-04-25')], 5: [h(51, 5)], 6: [h(61, 6, de='House Floor Amendment Rejected')]}
+        os.makedirs(f'{B}/legiscan', exist_ok=True)
+        json.dump([{'url': f'{st}-HB-{i}-2025|H|2025-03-03|98-37', 'hits': x} for i, x in hits.items()], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+        out = run('state_legiscan.py', 'pairs', B, f'{t}/{st}/f', '--state', st, '--host', 'off.gov', '--topic', 'tp').stdout
+        return [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')], out, sorted(u[2] for u in json.load(open(f'{B}/legiscan/unmapped.json')))
+    got, out, un = go('MD')
+    assert got == ['https://legiscan.com/MD/rollcall/HB1/id/11'], got
+    assert 'stored on its legislative date' in out, out
+    assert un == [f'MD-HB-{i}-2025' for i in (2, 3, 4, 5, 6)], un
+    got, out, un = go('XX')
+    assert got == [] and len(un) == 6, (got, un)
 
 
 @check
@@ -305,6 +368,33 @@ def oregon_sponsorship_is_cited_on_the_introduced_text_and_initials_decide(t):
     no = json.load(open(f'{B}/legiscan/sponsor-text-no-line.json'))
     assert sorted(x[0] for x in no) == ['Emerson Levy'], no
     assert json.load(open(f'{B}/legiscan/sponsor-own-page.json')) == [], 'no Oregon sponsorship is left on the Overview page'
+
+
+@check
+def nevada_sponsor_line_reads_a_curly_apostrophe(t):
+    """Nevada's bills print D\u2019SILVA with a curly apostrophe; the record has a straight one (abortion nv-01: SJR 7, 2023).
+    A name the list does not print (B'Silva) still gets no line."""
+    people = [("Reuben D'Silva", 'a'), ("Ann B'Silva", 'b')]
+    page = 'https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview'
+    tx = 'https://www.leg.state.nv.us/Session/82nd2023/Bills/SJR/SJR7.pdf'
+    B = batch(f'{t}/b', people, [{'full_name': n, 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [page]} for n, _ in people])
+    os.makedirs(f'{t}/f')
+    for n, q in people:
+        json.dump({'findings': [{'kind': 'record', 'url': page, 'act': 'sponsor', 'instrument_id': 'NV-SJR-7-2023'}]}, open(f'{t}/f/{q}.json', 'w'))
+    d = f'{t}/ds/NV-1/NV/82nd/bill'; os.makedirs(d); open(f'{t}/ds/NV-1/.openstates.json', 'w').write('{}')
+    json.dump({'bill': {'bill_number': 'SJR7', 'state_link': page, 'session': {'year_start': 2023, 'year_end': 2023, 'special': 0},
+                        'texts': [{'type': 'Introduced', 'state_link': tx}]}}, open(f'{d}/SJR7.json', 'w'))
+    os.makedirs(f'{B}/pages')
+    open(f'{B}/pages/{hashlib.sha1(tx.encode()).hexdigest()}.txt', 'w').write(
+        'SENATE JOINT RESOLUTION NO. 7\u2013SENATORS CANNIZZARO, LANGE; DALY AND PAZINA MARCH 16, 2023 JOINT SPONSORS: ASSEMBLYMEN '
+        'JAUREGUI, CONSIDINE, D\u2019SILVA, DURAN AND YEAGER Referred to Committee on Legislative Operations and Elections SUMMARY')
+    env = {'LEGISCAN_DATASETS': f'{t}/ds'}
+    run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'NV', '--host', 'leg.state.nv.us', env=env)
+    json.dump([], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'NV', '--host', 'leg.state.nv.us', '--topic', 'tp', env=env)
+    got = [r['full_name'] for r in read_csv(f'{B}/legiscan/sponsor-text-lines.csv')]
+    assert got == ["Reuben D'Silva"], got
+    assert [x[0] for x in json.load(open(f'{B}/legiscan/sponsor-text-no-line.json'))] == ["Ann B'Silva"]
 
 
 @check
@@ -638,6 +728,15 @@ def evidence_bill_anchor_reads_a_zero_padded_number(t):
     assert pat('83').search('Legislation - HB0083 Legislative Services'), 'zero-padded HB0083 must anchor HB 83'
     assert pat('83').search('House Bill 83 of 2026') and pat('1502').search('HOUSE BILL NO. 1502'), 'plain forms must still anchor'
     assert not pat('83').search('Legislation - HB10083') and not pat('83').search('HB 830'), 'another bill must not anchor'
+    # Ohio's page heads a joint resolution in words (abortion oh-01, 2026-12-24): 17 sponsors were held as not cited.
+    assert pat('5').search('Site Search House Joint Resolution 5 Summary') and not pat('5').search('House Joint Resolution 51')
+    # Texas PDFs print an "A" for each space (tx-01, 2026-12-24): 121 cited bill pages had no snippet.
+    for num, txt in (('1515', 'Klick, Leach, H.B.ANo.A1515 AAAAAet al.'), ('1647', 'By:AAPerry, et al. S.B.ANo.A1647 A BILL'), ('80', 'Ramos H.J.R.ANo.A80 A JOINT RESOLUTION')):
+        assert pat(num).search(txt), f'Texas PDF spacing must anchor {num}'
+    assert not pat('151').search('H.B.ANo.A1515') and not pat('515').search('H.B.ANo.A1515'), 'part of a Texas number must not anchor'
+    w = re.search(r'(?m)^def window.*?return None\n', src, re.S)[0]; ns = {'names_party': lambda x: False}; exec(w, ns)
+    t_ = 'By: Rodr\ufffdguez Ramos H.J.R. No. 80 ' + ' '.join(f'w{i}' for i in range(60)); i_ = t_.index('H.J.R.')
+    got = ns['window'](t_, i_, i_ + 12); assert got and '\ufffd' not in got and 'No. 80' in got, 'an excerpt never carries an unreadable character when a clean one is there'
 
 
 @check
@@ -11119,6 +11218,15 @@ def auto_yes_holds_a_record_seat_at_an_own_words_level(t):
     prof({'own_words_levels': 'federal'}); p = go(); assert p.returncode == 2 and 'not a list' in p.stdout, p.stdout
     prof({'own_words_levels': ['federal']}); roster(('b', 'Bo B', 'state'), ('c', 'Cy C', 'federal'))
     p = go(); assert p.returncode == 2 and 'level is unknown' in p.stdout, p.stdout
+    # two people with one name (Senators Padilla and Young and local namesakes, 2026-12-24): the batch's own ids decide
+    roster(('a', 'Ann A', 'state'), ('z', 'Ann A', 'federal'), ('b', 'Bo B', 'state'), ('c', 'Cy C', 'federal'))
+    open(f'{B}/approve-skip.txt', 'w').write('Bo B\n')
+    p = go(); assert p.returncode == 1 and 'Ann A' in p.stdout, 'without pids.txt every namesake counts: ' + p.stdout
+    open(f'{B}/pids.txt', 'w').write('a\nb\n')
+    p = go(); assert p.returncode == 0, 'the federal Ann A is not in this batch: ' + p.stdout
+    assert ay_log(B, 'batch-approve')['files']['pids.txt'] != 'absent', 'the log goes stale when the ids change'
+    open(f'{B}/pids.txt', 'w').write('z\nb\n')
+    p = go(); assert p.returncode == 1 and 'Ann A' in p.stdout, 'the federal Ann A is in this batch: ' + p.stdout
 
 
 @check
@@ -13682,6 +13790,55 @@ def two_chambers_against_the_store_finds_a_motion_taken_for_the_final_vote(t):
     c, o = go([v('yea')], [v('nay')], who='q'); assert c == 0, o
     # both votes of the day are on file: the store knows of the motion too, so the new one is not a contradiction
     c, o = go([v('yea')], [v('nay'), v('yea')]); assert c == 0, o
+
+
+@check
+def early_votes_finds_a_predecessors_vote_under_a_new_member(t):
+    """2026-12-23: Open States put the 2018 votes of older members on a senator who took office in 2024 and shares their surname."""
+    os.makedirs(f'{t}/f'); m = []
+    def person(u, n, *dates, note='MS House, passed'):
+        if n: m.append(f'{u}\tlegiscan\t{n}\tseat')
+        open(f'{t}/f/{u}.json', 'w').write(json.dumps({'findings': [{'id': f'{u}{d}', 'act': 'yea', 'date': d, 'instrument_id': 'MS-HB-1-' + d[:4], 'note': note} for d in dates]}))
+    def go():
+        open(f'{t}/ids.tsv', 'w').write('\n'.join(m) + '\n')
+        r = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'early_votes.py'), '--findings', f'{t}/f', '--member-ids', f'{t}/ids.tsv', '--near', '10'], capture_output=True, text=True); return r.returncode, r.stdout + r.stderr
+    for i in range(20): person(f'old{i:02}', 15000 + i, '2016-02-01', '2024-02-01')
+    for i in range(20): person(f'new{i:02}', 25000 + i, '2024-02-01')
+    c, o = go(); assert c == 0 and '40 people judged' in o, o
+    person('noid', None, '2012-02-01'); c, o = go(); assert c == 0 and '1 with no LegiScan id' in o, o
+    person('new10', 25010, '2018-02-01', '2024-02-01'); c, o = go(); assert c == 1 and 'EARLY new10' in o and '1 listed' in o, o
+    person('new10', 25010, '2023-02-01'); c, o = go(); assert c == 0, o   # one year early is an ordinary difference
+
+
+@check
+def check_unread_pages_lists_what_could_not_be_read_and_keeps_what_is_done(t):
+    """2026-12-24: 10,895 `blocked:` notes stood in the store and nobody was ever shown one of them."""
+    os.makedirs(f'{t}/store'); os.makedirs(f'{t}/codes'); os.makedirs(f'{t}/saved'); tsv = f'{t}/unread.tsv'
+    def person(i, topic, *places): json.dump(dict(politician_id=i, findings=[], searches=[dict(topic_key=topic, places=list(places))]), open(f'{t}/store/{i}.json', 'w'))
+    person('a' * 36, 'bikes', 'blocked: https://www.paper.com/where-ann-stands-on-bike-lanes/ (403)', 'https://read.com/bike-lanes', 'web search: bike lanes')
+    person('b' * 36, 'bikes', 'blocked: http://paper.com/where-ann-stands-on-bike-lanes', 'blocked: https://ballotpedia.org/Bob_bike_lanes')
+    person('c' * 36, 'other', 'blocked: https://paper.com/bike-lanes-other-topic')
+    person('d' * 36, 'bikes', 'blocked: https://paper.com/dee-on-bike-lanes'); json.dump(dict(outcome='seated', value=1), open(f"{t}/codes/{'d' * 36}.json", 'w'))
+    open(f'{t}/roster.tsv', 'w').write('politician_id\tname\tstate\n' + ''.join(f'{x * 36}\t{n}\tUT\n' for x, n in (('a', 'Ann'), ('b', 'Bob'), ('d', 'Dee'))))
+    U = ['https://news.com/bike-lanes-shut', 'https://news.com/bike-lanes-thin', 'https://news.com/bike-lanes-read', 'https://news.com/a-parade', 'https://news.com/voters-guide']
+    json.dump([dict(politician_id='a' * 36, pages=[dict(url=u, why='Story', date='2021') for u in U])], open(f'{t}/p1.json', 'w')); json.dump(U[:1], open(f'{t}/closed.json', 'w'))
+    for u, n in ((U[1], 20), (U[2], 900)): open(f'{t}/saved/' + hashlib.sha256(u.encode()).hexdigest()[:24], 'w').write('x' * n)
+    open(f'{t}/leads.tsv', 'w').write('state\twho\tlead\nUT\tBob\ta radio talk on bike lanes, not found\n')
+    args = ['list', '--topic', 'bikes', '--words', 'bike lanes?', '--out', tsv, '--store', f'{t}/store', '--codes', f'{t}/codes', '--roster', f'{t}/roster.tsv',
+            '--pages', f'{t}/p*.json', '--saved', f'{t}/saved', '--closed', f'{t}/closed.json', '--leads', f'{t}/leads.tsv']
+    rows = lambda: list(csv.DictReader(open(tsv), delimiter='\t'))
+    run('unread_pages.py', *args); R = rows(); by = {r['url']: r for r in R}
+    assert R[0]['priority'] == '0' and 'radio talk' in R[0]['title'], R[0]
+    one = [r for r in R if 'where-ann' in r['url']]; assert len(one) == 1 and one[0]['who'] == 'Ann; Bob' and one[0]['priority'] == '1', one   # one page, two people, once
+    assert by[U[0]]['why_not_read'].startswith('the site bars') and by[U[1]]['why_not_read'].startswith('gave our script') and U[2] not in by, sorted(by)
+    assert by[U[3]]['priority'] == '3' and by['https://ballotpedia.org/Bob_bike_lanes']['priority'] == '3', R
+    assert not [u for u in by if 'other-topic' in u or 'dee-on' in u or 'read.com' in u], sorted(by)
+    run('unread_pages.py', 'done', tsv, '--n', one[0]['n'], '--result', 'words', '--note', 'copied'); left = run('unread_pages.py', 'next', tsv, '--n', '9').stdout
+    assert '3 still to open' in left and 'where-ann' not in left and 'parade' not in left and 'voters-guide' not in left, left
+    more = run('unread_pages.py', 'next', tsv, '--n', '9', '--all').stdout; assert '4 still to open' in more and 'voters-guide' in more and 'parade' not in more, more
+    for i in 'ab': json.dump(dict(outcome='seated', value=2), open(f'{t}/codes/{i * 36}.json', 'w'))
+    run('unread_pages.py', *args); assert [r['note'] for r in rows() if r['result'] == 'words'] == ['copied'], rows()   # on a rung now, still on the list as done
+    p = run('unread_pages.py', 'list', '--topic', 'typo', '--words', 'x', '--out', f'{t}/no.tsv', '--store', f'{t}/store', ok=False); assert p.returncode == 2 and 'NOTHING LISTED' in p.stderr, p
 
 
 @check

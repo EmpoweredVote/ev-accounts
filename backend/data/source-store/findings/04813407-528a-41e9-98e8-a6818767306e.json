@@ -1,6 +1,27 @@
 {
   "politician_id": "04813407-528a-41e9-98e8-a6818767306e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f43b8eeabe350abaf8bdcf38f4f040ceb4760c5a9e6c3c925e6d222f75500b8a",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/42983/race/11029/election/943",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Teachers who are licensed to carry should be allowed to carry guns at school. Strongly Agree Within the coordination of the Superintendent and other members of the school safety and security team.",
+      "note": "Questionnaire answer on licensed teachers carrying guns at school",
+      "subjects": [
+        "carry in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +37,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Audrey Young\" Texas State Board of Education Member, District 8 asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Audrey Young\" Texas State Board of Education Member, District 8 guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

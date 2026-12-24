@@ -277,6 +277,240 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "89d0e01b6fb033e82c6f7a14d76317bb6f6d654cb4b9c62e786b282debf1e3f1",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: yea (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f22d0d70f51c5263dd659918581c9b2aa4cfb878903f1b7af298279438b73914",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H659",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-659-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-659-2015 (LegiScan sponsor list): Preventing the disposal of hydraulic fracturing wastewater.",
+      "subjects": [
+        "Bans collecting, storing, disposing of or treating fracking wastewater"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:11:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-659-2015.introduced.txt",
+          "sha256": "a1f2e6dbb06547853b3bc1b83d5d16320b3e2915171384a394cdb58504368b88"
+        }
+      }
+    },
+    {
+      "id": "626fb6776921714b2814ba912ad90bace03b681a86eaaca93959a348563cbefa",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H677",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-677-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-677-2015 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells connected with fracking",
+        "Bans using toxic chemicals to extract natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:12:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-677-2015.introduced.txt",
+          "sha256": "a1c6847c914139843b6a9943f365d8af8cfa7ddc3992e00a02cdfaf5784d7b19"
+        }
+      }
+    },
+    {
+      "id": "d5d1ded98776b72fe2eb931fb760adfcc447db07a229dfa999050e068ef0eac8",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H740",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-740-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-740-2015 (LegiScan sponsor list): To protect our drinking water from hydraulic fracturing.",
+      "subjects": [
+        "Permanently bans fracking statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:12:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-740-2015.introduced.txt",
+          "sha256": "29b472db34345f10e3a2e123f660a14d2507c9b83dd17468dcb605b72581f88e"
+        }
+      }
+    },
+    {
+      "id": "87879cb8eb4cfbdddbb2570cede1e10d5a0d1814f73138517757096e9071c8a6",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H427",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-427-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-427-2017 (LegiScan sponsor list): Relative to a moratorium on hydraulic fracturing.",
+      "subjects": [
+        "Pauses fracking statewide from 2018 through 2026"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:11:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-427-2017.introduced.txt",
+          "sha256": "36b68cb3495ba54d1a54d8c6c4996b1b012e0dfd94a4c7f1014aaa6a53cbeb39"
+        }
+      }
+    },
+    {
+      "id": "fcb1e57910073b5302c2676d79cfbdb54f2cf1c02027ca213e0f863319c5a8f8",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H461",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-461-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-461-2017 (LegiScan sponsor list): To protect our drinking water from hydraulic fracturing.",
+      "subjects": [
+        "Bans fracking statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:11:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-461-2017.introduced.txt",
+          "sha256": "92c4ab01ab92ee9235df020016afcf03c647194b471b1360cb3250a58e62e0b3"
+        }
+      }
+    },
+    {
+      "id": "360511bc53d012f1f5ef833e1ede755a87aed2abb304e537dfe656040d36bd86",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H851",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-851-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-851-2019 (LegiScan sponsor list): To protect our drinking water from hydraulic fracturing.",
+      "subjects": [
+        "Bans fracking statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:13:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-851-2019.introduced.txt",
+          "sha256": "ece7139fe937179a96325129a2c07ccd739285400110882a4cfd823a99159350"
+        }
+      }
+    },
+    {
+      "id": "9753fa14307fcbb14c02f5e812c3317200e4f13fd0f268d19a65f7cab9e0189d",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/S455",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-S-455-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-S-455-2019 (LegiScan sponsor list): Preventing the disposal of hydraulic fracturing wastewater.",
+      "subjects": [
+        "Bans collecting, storing, treating or disposing of fracking wastewater"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:15:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-455-2019.introduced.txt",
+          "sha256": "6294c523d35042b40d6a57e80ae63869a307334fef7f7900984a2a3ff590d85a"
+        }
+      }
+    },
+    {
+      "id": "89956c32c0bf96a27ce82e82d7516be6c71247f61c076d6f3d101b78e82a6a96",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H815",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-815-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-815-2023 (LegiScan sponsor list): To eliminate hydraulic fracturing in the Commonwealth.",
+      "subjects": [
+        "Bans fracking statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:13:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-815-2023.introduced.txt",
+          "sha256": "a367582565338f876d8dfab10f3aac624ceb23f2640463295a0ca9ff3d55a8ae"
+        }
+      }
     }
   ],
   "searches": [
@@ -351,6 +585,20 @@
       "found": 0,
       "at": "2026-11-01T01:42:43.426Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Michelle DuBois\" Massachusetts state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

@@ -505,6 +505,116 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5778b224bb87e1abb5f8b403f2cbe15fdd88fbdf4fb5a28827acdef469f82e95",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5917&Year=2025&Initiative=false",
+      "date": "2026-02-28",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5917-2025",
+      "act": "nay",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2026-02-28: nay (tally 57–36); census gate: none.",
+      "subjects": [
+        "state distribution program for abortion medications"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0335c38cfe1dcb951ffa12382f9d2e2208a2291acfdfa55668ca4593c7319310",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6182&Year=2025&Initiative=false",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6182-2025",
+      "act": "nay",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2026-03-11: nay (tally 57–36); census gate: none.",
+      "subjects": [
+        "public grant fund for abortion care"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2b5ecd968f4cebb071c74a10bccaa927216c207b80daa9b6b5a9b30da764fbbf",
+      "kind": "own-words",
+      "url": "https://www.investigatewest.org/matt-sheas-far-right-recruit-in-eastern-wa-promotes-election-conspiracies-qanon-and-more/",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "“How does a guy get 12 million more votes than he did the time before and still lose to a guy who never left his basement?”",
+      "note": "Own words on opening an event on the 2020 election in Post Falls, Idaho, in autumn 2021, quoted by a news site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.572Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a211644b75faad40c5d0dd9df1433037224d613a897283d7986aa2d0be2b8352",
+      "kind": "own-words",
+      "url": "https://www.investigatewest.org/matt-sheas-far-right-recruit-in-eastern-wa-promotes-election-conspiracies-qanon-and-more/",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "Days after the Post Falls event, Chase wrote an open letter to then-Washington Secretary of State Kim Wyman calling the 2020 election results “fraudulent” and asking for an independent audit, “or else we need [to] decertify the election results.”",
+      "note": "From the person's open letter to the Secretary of State of Washington, autumn 2021, quoted by a news site. Only the words in quotation marks are the person's.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.572Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "509822e63663dfe97d6bdba225d5b59300bb8b81fa12aabce6dc5ca0da41dc76",
+      "kind": "own-words",
+      "url": "https://www.investigatewest.org/matt-sheas-far-right-recruit-in-eastern-wa-promotes-election-conspiracies-qanon-and-more/",
+      "date": "2022-10-02",
+      "date_precision": "day",
+      "passage": "In an interview, Chase said he believes there’s always been election fraud but that the 2020 election was “way off the charts.” He says he has “no proof,”",
+      "note": "Interview with a news site, 2022. Only the words in quotation marks are the person's.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.572Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -567,6 +677,33 @@
       ],
       "found": 0,
       "at": "2026-12-22T23:02:42.952Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rob Chase\" Washington state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.investigatewest.org/matt-sheas-far-right-recruit-in-eastern-wa-promotes-election-conspiracies-qanon-and-more/"
+      ],
+      "found": 3,
+      "at": "2026-12-24T08:57:12.572Z",
       "by": "source-collector"
     }
   ]

@@ -80,6 +80,68 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0ee6fa192b86ff93dd5672ca01f18575b10b980865af125cf49f13ad8b10528d",
+      "kind": "own-words",
+      "url": "https://gov.idaho.gov/pressrelease/25-governors-stand-up-for-american-energy-independence-in-light-of-russia-ukraine-conflict/",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "passage": "By removing his bans on new oil and gas development on federal lands, building the Keystone XL pipeline, and reinstating regulatory reforms to streamline energy permitting, we can protect our national energy security",
+      "note": "Joint statement of 25 governors to the president; named among the signatories.",
+      "subjects": [
+        "oil and gas development on federal land",
+        "faster energy permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c284e087b23752d4f7a5435e81dad6730b5302abe0893f7e7d7f379a08f74ae0",
+      "kind": "own-words",
+      "url": "https://www.hydesmith.senate.gov/sites/default/files/2026-02/OSCGC_DPP_Comment_Letter_2026_0.pdf",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "passage": "We believe the current and expanded areas in the Draft Proposed Program will lead to a more prosperous and secure future for our citizens.",
+      "note": "Letter of the Outer Continental Shelf Governors Coalition on the federal offshore leasing plan; signed by name.",
+      "subjects": [
+        "offshore oil and gas leasing",
+        "new offshore leasing areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3a57d29acbda4a04b60d3ae0f18cff18826895e3d59ae189cb5959bd7c3e5078",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/alabama-political-leaders-blast-biden-over-border-crisis",
+      "date": "2023-05-15",
+      "date_precision": "day",
+      "passage": "I, along with my fellow Alabamians, are gravely concerned as the Biden Administration ends Title 42 which has successfully halted millions of illegal crossings",
+      "note": "Statement as governor on the end of Title 42.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -124,6 +186,35 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kay Ivey\" Alabama governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kay Ivey\" Alabama governor oil gas drilling permits statement: finished",
+        "search 2 \"Kay Ivey\" offshore drilling fracking governor said: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

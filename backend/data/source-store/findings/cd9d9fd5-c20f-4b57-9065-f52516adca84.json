@@ -20,6 +20,48 @@
         "fetched_at": "2026-12-22T23:55:00Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "adb1abe5e896dca287986c7004facb0c1f3a4883e7e746860f7c900f6702c6ff",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/julia-mejia-questionnaire-2025",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Finally, we need to advocate for real gun reform with our colleagues on the state and federal level so we can get guns off the street.",
+      "note": "Own answer in the Progressive Mass 2025 Boston City Council candidate questionnaire, on priorities for reducing gun violence; page shows the year only",
+      "subjects": [
+        "gun reform",
+        "state and federal gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "45fbac97e200f06cb82b66dd869793cb4b28f53dc94f78823085d791bac99cc1",
+      "kind": "own-words",
+      "url": "https://www.bmrb.org/wp-content/uploads/2025/08/Mejia_BMRB_Dot-Reporter-Questionnaire.pdf",
+      "date": "2025-08",
+      "date_precision": "month",
+      "passage": "Finally, we need to advocate for real gun reform with our colleagues on the state and federal level so we can get guns off the street.",
+      "note": "Own answer in the 2025 BMRB/Dorchester Reporter candidate questionnaire, on the approach to gun violence",
+      "subjects": [
+        "gun reform",
+        "state and federal gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -37,6 +79,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Julia Mejia\" Boston Massachusetts asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Julia Mejia\" Boston Massachusetts guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

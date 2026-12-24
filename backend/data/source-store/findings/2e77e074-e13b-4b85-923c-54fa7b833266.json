@@ -1,6 +1,27 @@
 {
   "politician_id": "2e77e074-e13b-4b85-923c-54fa7b833266",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9b79bf8d1bdffef0f9f063b718ebfe4cb8fb8dcebbe34ee25c8ba271c4cbcb87",
+      "kind": "own-words",
+      "url": "https://sentinelcolorado.com/uncategorized/colorado-votes-2022-state-school-board-seat-for-auroras-cd6-brings-cherry-creek-schools-roots-to-the-forefront/",
+      "date": "2022-10-26",
+      "date_precision": "day",
+      "passage": "Do you believe the 2020 Presidential Election was absent of widespread fraud and fairly won by Joe Biden? Yes",
+      "note": "Written answer of Rebecca McClellan to a candidate questionnaire of the Sentinel (Aurora, Colorado). The page prints the question and then the answer, \"Yes\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.571Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -43,6 +64,33 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rebecca McClellan\" Colorado State Board of Education Member, District 6 asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://sentinelcolorado.com/uncategorized/colorado-votes-2022-state-school-board-seat-for-auroras-cd6-brings-cherry-creek-schools-roots-to-the-forefront/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:57:12.571Z",
+      "by": "source-collector"
     }
   ]
 }

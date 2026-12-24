@@ -102,13 +102,21 @@ def canon_years(state, start, end, special):
 
 def live_url(u):
     """The address that answers today, for moved state sites the datasets still list under the old one (checked 2026-11-14 and
-    2026-11-16, data/legislatures/ky.json and oh.json; Michigan and North Carolina 2026-12-23). Every other address comes back as it is."""
+    2026-11-16, data/legislatures/ky.json and oh.json; Michigan, North Carolina, Minnesota, Texas and Pennsylvania 2026-12-23; Utah 2026-12-24). Every other address comes back as it is."""
     m = re.fullmatch(r'https?://search-prod\.lis\.state\.oh\.us/solarapi/v1/general_assembly_(\d+)/(?:bills|resolutions)/([a-z]+\d+)/([A-Z]+)/(\d+)/[^/?]+\?format=pdf', u or '')
     if m: return f'https://search-prod.lis.state.oh.us/api/v2/general_assembly_{m[1]}/legislation/{m[2]}/{m[4]}_{m[3]}/pdf/'
     u = re.sub(r'^https?://(?:www\.)?legislature\.mi\.gov/', 'https://www.legislature.mi.gov/', u or '')   # http answers 404 (2026-12-23)
     u = re.sub(r'^https?://(?:www\.)?ncga\.state\.nc\.us/', 'https://www.ncleg.gov/', u)
-    m = re.fullmatch(r'https?://www\.legis\.state\.pa\.us/cfdocs/legis/PN/Public/btCheck\.cfm\?txtType=(PDF|HTM)&sessYr=(\d{4})&sessInd=(\d)&billBody=([HS])&billTyp=([BR])&billNbr=(\d+)&pn=(\d+)', u, re.I)
-    if m: return f'https://www.palegis.us/legislation/bills/text/{m[1].upper()}/{m[2]}/{m[3]}/{m[4]}{m[5]}{m[6]}/PN{m[7]}'   # Pennsylvania's new site (2026-12-24)
+    u = re.sub(r'^https?://(?:www\.)?malegislature\.gov/Document/Bill/(\d+)/(?:House|Senate)/([HS]\d+)\.pdf$', r'https://malegislature.gov/Bills/\1/\2.pdf', u, flags=re.I)   # the old address answers with the home page (2026-12-23)
+    u = re.sub(r'^https?://(?:www\.)?legis\.state\.tx\.us/tlodocs/', 'https://capitol.texas.gov/tlodocs/', u)   # the old host only redirects (2026-12-23)
+    u = re.sub(r'^https?://(?:www\.)?le\.utah\.gov/', 'https://le.utah.gov/', u)   # http does not answer any more (2026-12-24)
+    pa = re.match(r'https?://(?:www\.)?legis\.state\.pa\.us/cfdocs/legis/pn/public/btcheck\.cfm\?(.+)', u, re.I)   # so does Pennsylvania's
+    if pa:
+        q = {k.lower(): v[0] for k, v in urllib.parse.parse_qs(pa[1]).items()}
+        if all(q.get(k, '').isalnum() for k in ('sessyr', 'sessind', 'billbody', 'billtyp', 'billnbr', 'pn')):
+            return f"https://www.palegis.us/legislation/bills/text/{'HTM' if q.get('txttype', '').upper() == 'HTM' else 'PDF'}/{q['sessyr']}/{q['sessind']}/{q['billbody']}{q['billtyp']}{int(q['billnbr']):04d}/PN{q['pn'].zfill(4)}"
+    m = re.fullmatch(r'https?://www\.revisor\.mn\.gov/bills/text\.php\?number=([A-Z]+)(\d+)&version=(\w+)&session=ls(\d+)&session_year=(\d+)&session_number=(\d+)&type=resolution&format=pdf', u)
+    if m: return f'https://www.revisor.mn.gov/bills/{m[4]}/{m[5]}/{m[6]}/{m[1]}/{m[2]}/versions/{m[3]}/pdf/'   # the old address of a resolution answers 404 (2026-12-23)
     return re.sub(r'^https?://(?:www\.)?lrc\.ky\.gov/recorddocuments/', 'https://apps.legislature.ky.gov/recorddocuments/', u or '')
 
 
@@ -176,6 +184,11 @@ def choose(b, cands, session=None, special=None, title=None):
         twin = next((y for y in c if y is not x and y.get('legiscan_id') and y['texts'] and y['special'] == x['special'] and y['start'] <= x['end'] and x['start'] <= y['end']
                      and max(ot.title_share(x['title'], y['title']) or 0, ot.title_share(y['title'], x['title']) or 0) >= .9), None)
         if twin: twin['bill_uuid'] = twin.get('bill_uuid') or x.get('bill_uuid'); c = [y for y in c if y is not x]
+    # the same when both list a text (Georgia: LegiScan 2019-2020, Open States 2019-2019): same start, same title; the longer range stays
+    for x in list(c):
+        twin = next((y for y in c if y is not x and y['special'] == x['special'] and y['start'] == x['start'] and y['end'] > x['end'] and y['texts']
+                     and (ot.title_share(x['title'], y['title']) or 0) >= .9 and (ot.title_share(y['title'], x['title']) or 0) >= .9), None)
+        if twin and not session: twin['bill_uuid'] = twin.get('bill_uuid') or x.get('bill_uuid'); c = [y for y in c if y is not x]
     if special is not None: c = [x for x in c if x['special'] == special]
     if session: c = [x for x in c if f"{x['start']}-{x['end']}" == (session if '-' in session else f'{session}-{session}')]
     shown = lambda L: '; '.join(f"{x['start']}-{x['end']}{' special ' + x['special'] if x['special'] else ''}: {x['title'][:90]}" for x in L)
@@ -406,13 +419,25 @@ def number_seen(c, head):
 
 def unnumbered_draft(c, f, url, listed):
     """Kentucky's introduced PDF prints a draft number (BR 816) and no bill number. Its address is then the proof: listed for this bill, and naming it."""
-    if c['state'] == 'HI' and listed:   # Hawaii stamps the number by hand and the page text loses it ("H B N _ _"); a number that does read, and is another, refuses it
-        head = f[:600]; other = re.search(r"\b[HS][\W_]{0,3}(?:C[\W_]{0,3})?[BR][\W_]{0,4}N[\W_]{0,2}[O0]?[\W_]{0,3}([1-9]\d{0,3})(?!\d)", head)
-        year = re.search(r'LEGISLATURE,\s*(20\d\d)\b', head); chamber = re.search(r'(HOUSE)\s*[O0]F\s*REP|THE\s*(SENATE)\b', head)   # either may be lost too: only a contradiction refuses
-        return bool(re.search(rf"/session{c['start']}/bills/{c['kind']}0*{c['number']}(?:_[A-Z0-9_]*)?\.(?:pdf|htm)$", url or '', re.I) and 'HAWAII' in f.upper()[:4000]
-                    and not other and (not year or int(year[1]) == c['start']) and (not chamber or (chamber[1] or chamber[2])[0] == c['kind'][0]) and (ot.title_share(c['title'], f) or 0) >= 0.8)
+    if c['state'] == 'ME' and c['kind'] in ('HP', 'SP') and listed:   # a joint resolution prints its draft number (131LR2652) and no paper number (2026-12-23)
+        leg = (c['start'] - 2023) // 2 + 131
+        return bool(re.search(rf"[?&]paper={c['kind']}0*{c['number']}&.*\bsnum={leg}(?!\d)", url or '')) and bool(re.search(rf'\b{leg}LR\d+', f)) and (ot.title_share(c['title'], f) or 0) >= 0.8
+    if c['state'] == 'HI' and listed:   # Hawaii stamps the number by hand and the page text loses it ("H B N _ _"); a number that reads clearly ("NO. 1488") and is another refuses it; a loose "O 11 so" is the stamp misread
+        m = re.match(rf"(?i)https?://(?:data|www)\.capitol\.hawaii\.gov/sessions/session((?:19|20)\d\d)/bills/{c['kind']}0*{c['number']}(?:_[A-Z0-9_]*)?\.(?:pdf|htm)$", url or '')
+        if not m or not c['start'] <= int(m[1]) <= c['end'] or 'HAWAII' not in f.upper()[:4000] or (ot.title_share(c['title'], f[:4000]) or 0) < 0.8: return False
+        head = f[:600]; other = re.search(r"\b[HS][\W_]{0,3}(?:C[\W_]{0,3})?[BR][\W_]{0,4}N[O0]\.[\s_]{0,3}([1-9]\d{0,3})(?!\d)", head)
+        year = re.search(r'(?i)LEGISLATURE,?\s+((?:19|20)\d\d)\b', f[:1500]); chamber = re.search(r'(HOUSE)\s*[O0]F\s*REP|THE\s*(SENATE)\b', head)   # either may be lost too: only a contradiction refuses
+        if other or (year and year[1] != m[1]) or (chamber and (chamber[1] or chamber[2])[0] != c['kind'][0]): return False
+        return c['kind'] in ('HB', 'SB') or len(re.findall(r"[A-Za-z]{4,}", c['title'])) >= 6   # a resolution prints no year: a long title has to match
     if c['state'] != 'KY' or not listed or not re.search(rf"/{c['start'] % 100:02d}RS/{c['kind']}0*{c['number']}/", url or '', re.I): return False
     return bool(re.search(rf"\b{c['start'] % 100:02d} RS BR \d+", f[:300])) and (ot.title_share(c['title'], f) or 0) >= 0.8
+
+
+def missouri_heading(c, f):
+    """Missouri's title on file is a summary line the bill does not print. Its heading ties it to one session instead: the Assembly's number and FIRST or SECOND REGULAR SESSION."""
+    if c['state'] != 'MO' or c['special']: return False
+    session = r'(?i)\b%s\s+REGULAR\s+SESSION\b' % ('FIRST' if c['start'] % 2 else 'SECOND')
+    return bool(re.search(session, f[:1500])) and bool(re.search(rf"(?i)\b{98 + (c['start'] - 2015) // 2}(?:ST|ND|RD|TH)\s+GENERAL\s+ASSEMBLY\b", f[:1500]))
 
 
 def check_identity(c, blob, ftype, text, url, session_proof=None):
@@ -432,7 +457,7 @@ def check_identity(c, blob, ftype, text, url, session_proof=None):
         if m and (int(m[1]), m[2].upper()) != (leg, c['special'] or 'R'): raise Refusal('wrong-document', f'the page is session {m[1]}({m[2]}), the bill is {leg}({c["special"] or "R"})')
     shares = [s for s in (ot.title_share(c['title'], f), ot.title_share(c['title2'], f)) if s is not None]
     share = max(shares, default=None)
-    if share is not None and share < ot.TITLE_SHARE and c['state'] != 'MI':   # Michigan's title on file is a catchline the text does not print
+    if share is not None and share < ot.TITLE_SHARE and c['state'] != 'MI' and not missouri_heading(c, f):   # Michigan's title on file is a catchline the text does not print
         raise Refusal('wrong-document', f'only {share:.0%} of the title words are in the text')
     if not session_proof:   # nothing ties this document to one session: it must say the year itself (the same number comes back every session)
         yrs = {str(y) for y in range(c['start'], c['end'] + 1)}; two = {y[2:] for y in yrs}
@@ -545,7 +570,7 @@ def remake(store, bid):
 def is_final(name): return bool(re.search(r'(?i)enrolled|chaptered|public ?act|enr\b', name or ''))
 
 
-AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|legislature\.idaho\.gov/.*/[hs][a-z]*\d+a\d+\.pdf$|leg\.colorado\.gov/.*_[hs]_[a-z]+_\d{3}\.pdf$|capitol\.tn\.gov/.*/Amend/|capitol\.hawaii\.gov/.*_(?:PROPOSED|[HS]FA\d+)_?\.(?:pdf|htm)$')   # one amendment, never the bill
+AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|legislature\.idaho\.gov/.*/[hs][a-z]*\d+a\d+\.pdf$|leg\.colorado\.gov/.*_[hs]_[a-z]+_\d{3}\.pdf$|capitol\.tn\.gov/.*/Amend/|capitol\.hawaii\.gov/.*_(?:PROPOSED|[HS]FA\d+)_?\.(?:pdf|htm)$|legis\.state\.pa\.us/.*/[hs]acheck\.cfm\?')   # one amendment, never the bill
 
 
 HI_NAME = re.compile(r'(?i)capitol\.hawaii\.gov/.*/([HS])[A-Z]*\d+_?(?:([HSC])D(\d+)_?)?\.(?:pdf|htm)$')
@@ -556,9 +581,21 @@ def hawaii_order(t):
     m = HI_NAME.search(t['state_link']); return (0, 0) if not m[2] else (3 if m[2].upper() == 'C' else 1 if m[2].upper() == m[1].upper() else 2, int(m[3]))
 
 
+PA_PRINT = re.compile(r'palegis\.us/legislation/bills/text/.*/PN(\d+)$')
+
+
+def by_print(texts):
+    """Pennsylvania's printings in order. Its printer's numbers only go up; Open States lists the newest first, undated, and calls every one Introduced."""
+    n = [PA_PRINT.search(t['state_link']) for t in texts]
+    if not texts or not all(n): return texts
+    L = [t for _, t in sorted(zip((int(m[1]) for m in n), texts), key=lambda x: x[0])]
+    return [L[0]] + [dict(t, type='Amended') if t.get('type') == 'Introduced' and t['state_link'] != L[0]['state_link'] else t for t in L[1:]]
+
+
 def wanted(texts, version):
     """The listed text to read: the version asked for, else the enrolled or chaptered one, else the latest."""
-    texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky and Colorado list them beside the bill's versions, last
+    texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky, Colorado and Pennsylvania list them beside the bill's versions, last
+    texts = by_print(texts)
     if texts and all(HI_NAME.search(t['state_link']) for t in texts):
         texts = [dict(t, type=f'{m[2].upper()}D{m[3]}') if (m := HI_NAME.search(t['state_link']))[2] else t for t in sorted(texts, key=hawaii_order)]
         if (version or '').lower() == 'introduced':

@@ -269,6 +269,32 @@
           "sha256": "9e5094cfd74d197b691e1b47b5b2ddb180a234e4d308b95163580d23639f0e2e"
         }
       }
+    },
+    {
+      "id": "94c6ecb962afc6dee6eb51c7fa4137463db9e327fa00aaa81b26a674fa975ff9",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF5048&ssn=0&y=2024",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-5048-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-5048-2023 (Open States sponsor list): State-owned land oil and gas exploration and production leases facilitation; gas and oil regulatory framework recommendations to the legislature establishment; geologic carbon sequestration within the state report requirement; appropriating money.",
+      "subjects": [
+        "Facilitates oil and gas leases on state-owned land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:47:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MN-SF-5048-2023.introduced.txt",
+          "sha256": "1cd1463a4285c01e7e61ddd73e71bee067fdb875e1149ae2f4d43d3982e66f48"
+        }
+      }
     }
   ],
   "searches": [
@@ -366,6 +392,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Hoffman\" Minnesota state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

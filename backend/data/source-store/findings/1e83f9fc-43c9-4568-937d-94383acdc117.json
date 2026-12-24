@@ -226,6 +226,136 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8874994aaab31e95b1c3b6772a7810cb60906bc1d8f7723a273dcba1224e22e3",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "nay",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: nay (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d5d1ded98776b72fe2eb931fb760adfcc447db07a229dfa999050e068ef0eac8",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H740",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-740-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-740-2015 (LegiScan sponsor list): To protect our drinking water from hydraulic fracturing.",
+      "subjects": [
+        "Permanently bans fracking statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:12:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-740-2015.introduced.txt",
+          "sha256": "29b472db34345f10e3a2e123f660a14d2507c9b83dd17468dcb605b72581f88e"
+        }
+      }
+    },
+    {
+      "id": "148210fdee664f46c8885f7e9cbbd6c2c79bbf68624e19fa40187f7759b15320",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/S1781",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-S-1781-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-S-1781-2015 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells tied to fracking",
+        "Bans toxic chemicals in natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:14:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-1781-2015.introduced.txt",
+          "sha256": "b10ce64919c8c803093a41654138b278406a823384a47a48118e4857e3bbf2b1"
+        }
+      }
+    },
+    {
+      "id": "9d70bc556cd92eb59d2d35cce0d726013dcf3390b7dd66cd5146fd78833c7362",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/S450",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-S-450-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-S-450-2015 (LegiScan sponsor list): Preventing the disposal of hydraulic fracturing wastewater.",
+      "subjects": [
+        "Bans collecting, storing, treating or disposing of fracking wastewater"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:14:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-450-2015.introduced.txt",
+          "sha256": "fa5de1a8d98bef85eba6c5dfa7863e5f7a2d1680d4db5ebe510bd86fb99f7c47"
+        }
+      }
+    },
+    {
+      "id": "360511bc53d012f1f5ef833e1ede755a87aed2abb304e537dfe656040d36bd86",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H851",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-851-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-851-2019 (LegiScan sponsor list): To protect our drinking water from hydraulic fracturing.",
+      "subjects": [
+        "Bans fracking statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:13:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-851-2019.introduced.txt",
+          "sha256": "ece7139fe937179a96325129a2c07ccd739285400110882a4cfd823a99159350"
+        }
+      }
     }
   ],
   "searches": [
@@ -316,6 +446,20 @@
       "found": 0,
       "at": "2026-12-23T16:16:35.626Z",
       "by": "leg-trial"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brian Ashe\" Massachusetts state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

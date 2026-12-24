@@ -25,6 +25,517 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3119462b4513781b216cdec7dff313c122cf3b5aae78f54232df92e0805fd4bf",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022ss1/bills/senate/1/",
+      "date": "2022-08-05",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-1-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading: passed (final House vote), 2022-08-05: yea (tally 62–38); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c484d4b6f40fed697634f89601fecc854cd044c6659438920c4e8c4a706906ad",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2019/bills/house/1211/",
+      "date": "2019-02-21",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1211-2019",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading, 2019-02-21: yea (tally 71–25); census gate: none.",
+      "subjects": [
+        "method ban: dismemberment (D&E) abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c48d5a5e76ee93a4fe81c1b72c9110982068f6b4745b46b62ad630b16d94969c",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/house/1217/",
+      "date": "2022-01-25",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1217-2022",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2022-01-25: yea (tally 73–18); census gate: none.",
+      "subjects": [
+        "coerced abortion screening, crime and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a695405aaa193c0e5a56060b119e85e0aa92ba2621353e1ce60553e808068439",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2021/bills/house/1577/",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1577-2021",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2021-02-22: yea (tally 67–29); census gate: none.",
+      "subjects": [
+        "package of abortion restrictions incl. medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ce62b481b4e7fbd2f2fb254ee5c56ff4d76bbcf93067ad9afd668b5c66fd158c",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2020/bills/senate/299/",
+      "date": "2020-02-27",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-299-2020",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2020-02-27: yea (tally 78–13); census gate: none.",
+      "subjects": [
+        "fetal remains disposition by burial or cremation"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4b8fb38c8776b0812d9afc70ed2579f01571d470dcff93e33d2a1181cd9aba2d",
+      "kind": "own-words",
+      "url": "https://www.indianahouserepublicans.com/news/press-releases/ellington-lindauer-support-bill-removing-roadblock-for-lawful-gun-owners/",
+      "date": "2021-02-26",
+      "date_precision": "day",
+      "passage": "If passed, law-abiding citizens won't have to jump through hoops to defend themselves or their loved ones.",
+      "note": "Ellington, then a member of the Indiana House, in a House caucus release on House Bill 1369 (2021), which would let adults carry a gun without first getting a license",
+      "subjects": [
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e89912cc4f012a28616d1d9ed356f0f0d95cb14b56918db083afee0fd8ad0b53",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2017/bills/house/1071/",
+      "date": "2017-04-21",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1071-2017",
+      "act": "yea",
+      "motion": "House - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "IN House, House - Rules Suspended. Conference Committee Report 1, 2017-04-21: yea (tally 74–26); census gate: none.",
+      "subjects": [
+        "protection-order holders may carry a handgun without a license for 60 days",
+        "faster handgun license processing for protected people",
+        "study of repealing the handgun license requirement urged"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e64afcdc95d22a2407a91a0122467814dea5e823ac20ce70620de28a41126d47",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2018/bills/house/1073/",
+      "date": "2018-01-30",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1073-2018",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "gun-policy": "multi-subject"
+      },
+      "note": "IN House, House - Third reading, 2018-01-30: yea (tally 94–0); census gate: multi-subject.",
+      "subjects": [
+        "child care providers must keep firearms, ammunition and weapons out of children's reach",
+        "firearms accessible to children listed as an imminent threat"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "747d013e57048ca76a51b2aa65d4f9eb775c864dc1fd36a7b6bef087674f0393",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2017/bills/house/1095/",
+      "date": "2017-04-11",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1095-2017",
+      "act": "yea",
+      "motion": "House - House concurred in Senate amendments",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "IN House, House - House concurred in Senate amendments, 2017-04-11: yea (tally 91–2); census gate: near-unanimous.",
+      "subjects": [
+        "new armor-piercing ammunition ban",
+        "older plastic-coated handgun ammunition ban repealed"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cf2777dc193dc8975ce6bfd1963500872a642f774371de90dcc879427071376a",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2017/bills/house/1250/",
+      "date": "2017-02-20",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1250-2017",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "IN House, House - Third reading, 2017-02-20: yea (tally 90–7); census gate: near-unanimous.",
+      "subjects": [
+        "lifetime handgun license for officers with 20 years of service, no retirement-board requirement",
+        "fee exemption for those officers' lifetime licenses"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5f78636e0a5a4d6c21301d4d847ecf8624666ba6a13141b1c974910b3b30dac3",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/house/1296/",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1296-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of IN-HB-1296-2022 (LegiScan sponsor list): HB1296 (2022 Regular Session): Firearms matters..",
+      "subjects": [
+        "no license needed to carry a handgun in Indiana for people not otherwise prohibited",
+        "new list of people barred from carrying a handgun, with \"unlawful carrying of a handgun\" offence",
+        "theft of a firearm becomes a Level 5 felony",
+        "license still available for out-of-state reciprocity"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b39ef6f25ed1089ab8d73cef54129290bbfb8bc6360761321c135fe07ae5f225",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/house/1296/",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1296-2022",
+      "act": "yea",
+      "motion": "House - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "IN House, House - Rules Suspended. Conference Committee Report 1, 2022-03-08: yea (tally 68–30); census gate: none.",
+      "subjects": [
+        "no license needed to carry a handgun in Indiana for people not otherwise prohibited",
+        "new list of people barred from carrying a handgun, with \"unlawful carrying of a handgun\" offence",
+        "theft of a firearm becomes a Level 5 felony",
+        "license still available for out-of-state reciprocity"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "897cc33405dd459eaaf5a2bc7a065df0a72ec5fb0581a2c949f915b11d03c47f",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2021/bills/house/1558/",
+      "date": "2021-04-13",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1558-2021",
+      "act": "yea",
+      "motion": "House - House concurred in Senate amendments",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "IN House, House - House concurred in Senate amendments, 2021-04-13: yea (tally 91–1); census gate: near-unanimous.",
+      "subjects": [
+        "state crime guns task force traces firearms used in crimes",
+        "requires ballistic-network use by participating agencies",
+        "new task force fund"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a12aa64e9303b39d7ede09c1e7b026359a1f8aa53ae2b665744de7df93874c10",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2019/bills/house/1651/",
+      "date": "2019-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1651-2019",
+      "act": "yea",
+      "motion": "House - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "IN House, House - Rules Suspended. Conference Committee Report 1, 2019-04-24: yea (tally 93–1); census gate: near-unanimous.",
+      "subjects": [
+        "dangerous persons barred from owning or buying firearms (misdemeanor)",
+        "transferring a firearm to a dangerous person is a felony",
+        "dangerous finding blocks handgun licence",
+        "red flag seizure, 48-hour affidavit and hearing rules revised"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bfe9a63e102ea1d1ab88711b55c0f50d5ae6e3ba3c410dc8de82fab44b19277d",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2019/bills/senate/119/",
+      "date": "2019-04-22",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-119-2019",
+      "act": "yea",
+      "motion": "House - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "IN House, House - Rules Suspended. Conference Committee Report 1, 2019-04-22: yea (tally 72–0); census gate: near-unanimous.",
+      "subjects": [
+        "machine gun transfers to under-18s made a felony",
+        "definition of machine gun added"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "82d8bc48c224bc6c3eeae210029a872cea81448d3b3076f96e5001e0e6cc3e73",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2017/bills/senate/13/",
+      "date": "2017-03-21",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-13-2017",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "IN House, House - Third reading, 2017-03-21: yea (tally 88–7); census gate: near-unanimous.",
+      "subjects": [
+        "misdemeanor for lending against a handgun repealed"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bed4f18dde3b332a96ce6ea58343673fe0df38bc3e23f5c4219ffdcea7baa4bd",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/senate/19/",
+      "date": "2022-02-22",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-19-2022",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "IN House, House - Third reading, 2022-02-22: yea (tally 92–0); census gate: near-unanimous.",
+      "subjects": [
+        "firearm sentence enhancement now covers inspector general investigators as police officers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ed64bbf1e069b5ef8a6036d9fe2af5d822aa5189e6b888e47a3235a9846fcc1b",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2017/bills/senate/191/",
+      "date": "2017-04-06",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-191-2017",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "IN House, House - Third reading, 2017-04-06: yea (tally 94–2); census gate: near-unanimous.",
+      "subjects": [
+        "procedure for returning or disposing of firearms held by police",
+        "no public sale of damaged or altered firearms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d55547d98477beebf8a028ec48013cb3827c36487baad241b5813122a7d21bb4",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2017/bills/senate/344/",
+      "date": "2017-03-28",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-344-2017",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "IN House, House - Third reading, 2017-03-28: yea (tally 91–1); census gate: near-unanimous.",
+      "subjects": [
+        "new felony for firearm possession by an alien illegally in the U.S."
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "397d12a801e16881ca4bc80dc4029180359a2d4970167eadd5d6c428566650a4",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2017/bills/senate/43/",
+      "date": "2017-03-28",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-43-2017",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "IN House, House - Third reading, 2017-03-28: yea (tally 76–16); census gate: none.",
+      "subjects": [
+        "licensed lawmakers, staff and lobby commission members may carry handguns at the state capitol",
+        "penal facilities must require employees to lock up firearms and ammunition in vehicles"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -118,6 +629,35 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jeffrey Ellington\" Indiana state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jeffrey Ellington\" Indiana state senator guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:45:48.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 5"
     }
   ]
 }

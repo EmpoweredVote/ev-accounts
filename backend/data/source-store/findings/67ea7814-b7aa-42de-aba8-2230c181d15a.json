@@ -167,6 +167,79 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fec770d59bfd313fd9cd3f1bcacdb07c2dccf53d627c3f31cc1375d4eb6ef1ff",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H2715",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2715-2025",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-H-2715-2025, An Act relative to firearms features: takes two features out of the definition of assault-style firearm. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "ban on assault-style guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f5458d41ec732d24a73e09eb549f04e6a080b65a817e2d0288a7999af0cbe9b",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA Senate, H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372), 2020-12-29: yea (tally 32–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9fc66b4a09359ba79d8e21c10f112dd8fa956bb4e4ba194db5159ab968f75933",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/S478",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-S-478-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-S-478-2017 (LegiScan sponsor list): Relative to a moratorium on hydraulic fracturing.",
+      "subjects": [
+        "Ten-year statewide pause on fracking",
+        "Ten-year ban on handling fracking waste"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:16:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-478-2017.introduced.txt",
+          "sha256": "ba78b24171ec99882581a9a76a5ec6a2d81afac32f2b3f17a80c81c61e48c5b8"
+        }
+      }
     }
   ],
   "searches": [
@@ -261,6 +334,20 @@
       "found": 0,
       "at": "2026-12-23T16:16:35.627Z",
       "by": "leg-trial"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Michael Brady\" Massachusetts state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

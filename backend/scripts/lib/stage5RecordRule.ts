@@ -20,6 +20,7 @@
  */
 import type { CoderFinding } from './stage5CoderInputs.js';
 import { SCRIPT_CODER } from './stage5Code.js';
+import { asPassed } from './stage5Ingest.js';
 
 export { SCRIPT_CODER };
 
@@ -236,6 +237,14 @@ export function decideRecord(input: RuleInput): RuleResult {
       if (!same(core(input, new Map(noted.map((id, i) => [id, combo[i]]))), base)) { base.lanes.push('per-vote-note'); break; }
     }
   } else if (noted.length) base.lanes.push('per-vote-note');
+  // A Yes whose own entry carries no rung still shows a side. When the bill as read sits on the other side of the seat
+  // the script found, the newest-evidence rule is a judgment (Tennessee, abortion, 2026-12-24).
+  const seat = base.decision?.outcome === 'seated' ? base.decision.value : undefined;
+  const sideOf = (r?: number | null) => (r == null ? -1 : input.sides.findIndex((s) => s.includes(r)));
+  if (seat && input.findings.some((f) => {
+    const row = f.kind === 'record' && f.act === 'yea' && f.instrument_id ? input.table[f.instrument_id] : undefined;
+    return row?.per_vote && perVoteEntry(f, row)?.rung === null && sideOf(row.rung) !== -1 && sideOf(row.rung) !== sideOf(seat);
+  })) base.lanes.push('per-vote-note');
   if (base.lanes.length) return { lanes: [...new Set(base.lanes)] };
   return base;
 }
@@ -253,12 +262,14 @@ export const FEDERAL_BILL_TYPE: Readonly<Record<string, string>> = {
 
 /** `CA-AB-1127-2025` → `AB 1127 (2025)`, as the coder brief asks; undefined for ids the gate may not read.
  *  An older Colorado id keeps the year in the number (`CO-SB25-003-2025` → `SB 3 (2025)`); the gate reads it the same way (storeIdToken).
+ *  A special-session id says so, without a number (`TX-HB-7-S1-2025` → `HB 7 (2025, special session)`; that bill is of the second one).
  *  A federal id is spelled as Congress prints it (`US-HJRES-44-2023` → `H.J.Res. 44 (2023)`): FEDERAL_BILL_TYPE. */
 export function billName(id: string): string | undefined {
-  const m = /^([A-Z]{2})-([A-Z]+)(?:\d{2})?-(\d+)-((?:19|20)\d{2})$/.exec(id);
+  // `US-H-R-26-2023` is H.R. 26: two House bills are stored with the dots of "H.R." as dashes.
+  const m = /^([A-Z]{2})-([A-Z]+)(?:\d{2})?-(\d+)(?:-S(\d))?-((?:19|20)\d{2})$/.exec(id.replace(/^US-H-R-/, 'US-HR-'));
   if (!m) return undefined;
   const type = (m[1] === 'US' && FEDERAL_BILL_TYPE[m[2]]) || m[2];
-  return `${type} ${Number(m[3])} (${m[4]})`;
+  return `${type} ${Number(m[3])} (${m[5]}${m[4] ? ', special session' : ''})`;
 }
 
 const list = (names: string[], max = 4) => {
@@ -294,7 +305,7 @@ export function wordsFor(d: Decision, table: Readonly<Record<string, RuleBillRow
     const row = table[top.bill];
     const cited = [top, ...d.deciding.filter((a) => a !== top && billName(a.bill)).slice(0, 2)];
     const parts = [
-      `${actWords(top)} ${billName(top.bill)}${top.act === 'yea' ? ` on ${top.date}${top.tally ? ` (${top.tally})` : ''}` : ''}. The bill says "${row.deciding_words!.trim()}".`,
+      `${actWords(top)} ${billName(top.bill)}${top.act === 'yea' ? ` on ${top.date}${top.tally ? ` (${top.tally})` : ''}` : ''}. The bill says "${asPassed(row.deciding_words!).replace(/\s+/g, ' ').trim()}".`,
     ];
     // Voters read this text as it is until section 7b replaces it, so a note in our working words is left out.
     if (withWhy && row.why?.trim() && !officeWords(row.why)) parts.push(sentence(row.why));
@@ -305,7 +316,7 @@ export function wordsFor(d: Decision, table: Readonly<Record<string, RuleBillRow
     if (below.length) parts.push(`Yes votes or sponsorships on the same side that go less far: ${list(below)}.`);
     const no = named(d.nays);
     if (no.length) parts.push(`The record also shows a No on ${list(no)}. A No vote shows what a person opposed, not what that person wants instead, so it does not change this.`);
-    if (d.gatedYes) parts.push(`Yes votes or sponsorships left out, because nearly everyone voted for the bill or it covered several subjects: ${d.gatedYes}.`);
+    if (d.gatedYes) parts.push(`Yes votes or sponsorships left out, because the vote was on procedure, nearly everyone voted for the bill, or it covered several subjects: ${d.gatedYes}.`);
     return { reasoning: parts.join(' '), finding_ids: [...new Set(cited.map((a) => a.id))] };
   }
   // What the sponsorships on file are, and why none of them counts: said in both kinds of blank.

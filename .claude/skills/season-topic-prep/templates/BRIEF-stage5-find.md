@@ -23,6 +23,11 @@ The topic question: "{{TOPIC_QUESTION}}"
 Search for anything this person did or said on the **subject**, including parts no position names:
 {{SUBJECT_LIST}}
 
+**Their whole life counts, newest first.** Search every office they have held at any level (city, county, state,
+Congress), every campaign and earlier jobs, not only the current office. Look for the newest words and acts first,
+then go back. Save older evidence too, with its date and the office or job they had then in the `note`. If they changed
+their view, save both. List the earlier offices you found in `places` ("earlier office: state senate 2015-2022").
+
 ## Already on file (do not collect again)
 
 {{ON_FILE}}
@@ -45,7 +50,7 @@ Check **every** place on this list, and name each in `places` (with `nothing on 
    OTR page is the URL.
 2. **Their official site** (and campaign site): search the site for the subject words ({{SEARCH_WORDS}}),
    not only page 1 of the news list.
-3. **Their record:** for a legislator, the legislature's own bill pages for sponsorships and co-sponsorships on the
+3. **Their record, in every office they held:** for a legislator or a former one, that legislature's own bill pages for sponsorships and co-sponsorships on the
    subject (congress.gov for Congress; if it blocks you, say so).
 4. **Ballotpedia** and one news search on their name plus the subject words.
 5. **The URL patterns** in `.claude/agents/politician-stance-researcher.md`, `### URL Patterns — Fetch These in
@@ -72,7 +77,8 @@ Search to find, fetch to cite: every URL you save was fetched by you, and the pa
 `curl -sL <url>` of that page and copy from the HTML text. Never copy a passage from a summary. A search
 result snippet is a lead, never a source. **A bill's own text** comes from `npm run bill-text --prefix {{WORKTREE}}/backend --
 get <STATE-KIND-NUMBER-YEAR> --out <your output folder>` (our saved copy first), never a fetch or a `curl`. Fetching manners: one page at a time; no loops, no scripts, no wget. A
-blocked page is a gap, never "nothing": list it in `places` as `blocked: <url>`.
+blocked page is a gap, never "nothing": list it in `places` as `blocked: <url> <the page's title as the search showed it> (<why>)`. A person
+opens the best of these by hand at the end (STAGE5.md section 9), and the title is what they choose by.
 
 ## What to save
 

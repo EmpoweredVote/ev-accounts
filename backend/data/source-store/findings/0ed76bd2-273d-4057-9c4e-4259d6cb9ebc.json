@@ -40,6 +40,47 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2f4ed257149ab5d3a4509ee5508c0e618f1336afc9576b6272bb0298ff04dc90",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/76587/race/8171/election/1038",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "2ND AMENDMENT What restrictions on gun ownership are needed to protect public safety? Current Louisiana law is sufficient.",
+      "note": "Candidate questionnaire answer on gun ownership restrictions",
+      "subjects": [
+        "gun rights",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "54e34e57a63338bd18d3677d8c9296b6a92e36a9098b17ee40fbb902ebcf9ec1",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/76587/race/8171/election/1038",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Victims of gun violence should be able to sue firearms dealers and manufacturers. Strongly Disagree",
+      "note": "Candidate questionnaire answer on lawsuits against gun dealers and makers",
+      "subjects": [
+        "gun industry liability"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -101,6 +142,35 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nancy Landry\" Louisiana Secretary of State oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Nancy Landry\" Louisiana Secretary of State guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

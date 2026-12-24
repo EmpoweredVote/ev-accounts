@@ -1,6 +1,27 @@
 {
   "politician_id": "6c4c7919-3e7f-41fa-8b1b-1c8b421fe4a7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "247a7514e607b3d2ca343dcb4497c63d5e32f277ba95d06ca468a52f8067da24",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Konstantine_Anthony_(Burbank_City_Council_At-large,_California,_candidate_2024)#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I'm running for reelection to uphold the progress we’ve made, from tenants’ rights to gun control to tackling wages and police funding.",
+      "note": "Ballotpedia candidate survey answer for 2024 Burbank council race, naming gun control among council progress",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +37,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Konstantine Anthony\" Burbank California asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Konstantine Anthony\" Burbank California guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 2 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

@@ -1,6 +1,70 @@
 {
   "politician_id": "5ebbb9c6-fca7-4732-b2fc-152f23c7a2e1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9f2d9b9e97ef222198c8a49b9b5e43d7f6d643c6700bab60f93c8dd47d75df8a",
+      "kind": "record",
+      "url": "https://www.dallascounty.org/Assets/uploads/docs/district-attorney/press-release/2021/010821-FJP-Joint-Statement-on-Capitol-Attack.pdf",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "the sitting president incited a mob to defy the results of a fair and free election in an attempted coup",
+      "act": "signed",
+      "motion": "Signed: joint statement of elected prosecutors on the attack on the U.S. Capitol, January 8, 2021",
+      "note": "Joint statement of elected prosecutors, printed in full with every signer and office in this file. A signer may hold another office now. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.260Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6204d63519b7b9b0ba6f12a778876a2b9e4e215f9938f59c8694f854459a2572",
+      "kind": "own-words",
+      "url": "https://www.wfyi.org/wfyi-news/2022-06-03/indianapolis-mayor-prosecutor-call-for-common-sense-gun-reform",
+      "date": "2022-06-03",
+      "date_precision": "day",
+      "passage": "The causes of gun violence are complex, but part of the solution is making sure that everybody has a permit when they carry those handguns,",
+      "note": "Quoted by WFYI at a National Gun Violence Prevention Day event, as Marion County Prosecutor; about Indiana's permitless carry law",
+      "subjects": [
+        "permit to carry",
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "355df2e1d7a43b0c420cdf6285ae086f65c5c4eb20acc90b68b436e476179f67",
+      "kind": "own-words",
+      "url": "https://www.wfyi.org/wfyi-news/2022-06-03/indianapolis-mayor-prosecutor-call-for-common-sense-gun-reform",
+      "date": "2022-06-03",
+      "date_precision": "day",
+      "passage": "Part of the solution is making sure we ban assault rifles, and that weapons of war have no place in our community.",
+      "note": "Quoted by WFYI at the same event, as Marion County Prosecutor; about banning assault rifles",
+      "subjects": [
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +81,63 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.dallascounty.org/Assets/uploads/docs/district-attorney/press-release/2021/010821-FJP-Joint-Statement-on-Capitol-Attack.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.260Z",
+      "by": "stage5-step25"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ryan Mears\" Marion County Indiana asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ryan Mears\" Marion County Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

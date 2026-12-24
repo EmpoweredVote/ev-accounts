@@ -558,6 +558,110 @@
           "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
         }
       }
+    },
+    {
+      "id": "2d049c276b3de1b166a74a29130f7b681fc931cb7bd08b9f2f75056673e0971c",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb22.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-22-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of KY-HB-22-2026 (LegiScan sponsor list): AN ACT relating to reproductive privacy..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-22-2026/KY-HB-22-2026.introduced.txt",
+          "sha256": "706d74c4a4eceae2c7172c057086e1ce970d64c86e1bd67c1fda308cd41dd882"
+        }
+      }
+    },
+    {
+      "id": "c3e6303fb1d371ce3496908884c0fed66dcab4b9594d7a76aa58ed9e2fb8bd0d",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb419.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-419-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of KY-HB-419-2025 (LegiScan sponsor list): AN ACT relating to reproductive privacy..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-419-2025/KY-HB-419-2025.introduced.txt",
+          "sha256": "dd778f425a6b4be4a00612f32e458b2bd7365885afa74189d0879f55cd44557c"
+        }
+      }
+    },
+    {
+      "id": "d89e30085b8e74f6d771d9e9d421ca31a6659a39001fab397295d46c2d16d4be",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb428.html",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-428-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of KY-HB-428-2024 (LegiScan sponsor list): AN ACT relating to reproductive privacy..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-428-2024/KY-HB-428-2024.introduced.txt",
+          "sha256": "8e45b5975ed6b6fb8385ed01ba61d1729f3d11ff76c50578aaff2432ef6e4bd2"
+        }
+      }
+    },
+    {
+      "id": "b338e6822c0d2a79a1274475bb73360f44a7f9802680742acb0129ceb5c7b0f4",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/hb518.html",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-518-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of KY-HB-518-2023 (LegiScan sponsor list): AN ACT relating to reproductive privacy..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-518-2023/KY-HB-518-2023.introduced.txt",
+          "sha256": "2853a08bf320e6ae752daa3b4863766147cd4d3997398bc289f1c07783f9ebeb"
+        }
+      }
     }
   ],
   "searches": [
@@ -724,6 +828,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Lindsey Burke\" Kentucky state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

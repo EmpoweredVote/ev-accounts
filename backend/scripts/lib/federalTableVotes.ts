@@ -39,7 +39,7 @@ export type MatchResult = { kind: 'one'; roll: TableRollCall } | { kind: 'none' 
 
 /** `US-HJRES-44-2023` -> Congress 118, bill `HJRES 44`. Null for any id that is not a federal instrument. */
 export function instrumentBill(instrumentId: string): { congress: string; bill_number: string } | null {
-  const m = /^US-([A-Z]+)-(\d+)-(\d{4})$/.exec(instrumentId);
+  const m = /^US-([A-Z]+)-(\d+)-(\d{4})$/.exec(instrumentId.replace(/^US-H-R-/, 'US-HR-')); // two House bills are stored that way
   if (!m) return null;
   const year = Number(m[3]);
   return { congress: String(Math.floor((year - 1789) / 2) + 1), bill_number: `${m[1]} ${m[2]}` };

@@ -1,6 +1,129 @@
 {
   "politician_id": "a83f21a4-9ff6-420f-b6ef-16a5422e1397",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d7b92860566e4d79a9fc36aa1af72ffefe15172785516cb8f5ac7d7b3345043d",
+      "kind": "own-words",
+      "url": "https://da.venturacounty.gov/wp-content/uploads/2025/09/Bill-Empowering-DAs-to-Seek-Gun-Violence-Restraining-Orders-Reaches-Governor.pdf",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "passage": "Local prosecutors are uniquely qualified to assist law enforcement in obtaining these restraining orders and AB 1344 gives us the legal authority to step in and prevent tragedy before it happens. I urge the Governor to sign Assemblymember Irwin’s sensible bill into law.",
+      "note": "DA office release; urges governor to sign AB 1344 letting DAs petition for gun violence restraining orders",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c3f738e899c4c94136d1862c19ad15ffcb8f314bf7d2b86818885c0885d3848d",
+      "kind": "own-words",
+      "url": "https://da.venturacounty.gov/wp-content/uploads/2025/04/District-Attorney-Nasarenko-Testifies-in-Sacramento-Supporting-New-Red-Flag-Laws-to-Prevent-Gun-Violence.pdf",
+      "date": "2025-04-11",
+      "date_precision": "day",
+      "passage": "This is a common sense public safety bill with due process protections that will help to save lives",
+      "note": "Testimony to Assembly Public Safety Committee supporting AB 1344 on gun violence restraining orders",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9d36fbc6db489034bea85195d6cbc08e76d96bdbebf94d26dae5a63732cc7574",
+      "kind": "record",
+      "url": "https://da.venturacounty.gov/wp-content/uploads/2025/09/Bill-Empowering-DAs-to-Seek-Gun-Violence-Restraining-Orders-Reaches-Governor.pdf",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "sponsored AB 1344, a pilot letting DAs petition for gun violence restraining orders",
+      "local_record": true,
+      "note": "sponsored AB 1344, a pilot letting DAs petition for gun violence restraining orders The page says: Assembly Bill 1344, authored by Assemblymember Jacqui Irwin and sponsored by Ventura County District Attorney Erik Nasarenko, successfully passed out of the State Assembly on Monday, September 8, and now heads to Governor Gavin Newsom for consideration.",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "580df3d725e011f6de88a16dd6153647ac503bb24fe1e125cedff2f89c13fb91",
+      "kind": "own-words",
+      "url": "https://www.vcdistrictattorney.com/wp-content/uploads/2026/03/Safer-Together-Symposium-Strengthening-Gun-Violence-Prevention-Efforts.pdf",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "passage": "Gun Violence Restraining Orders save lives when they are properly understood and consistently applied. By bringing prosecutors, law enforcement, and community partners together in one room, we are building a coordinated system that prioritizes prevention, victim safety, and accountability.",
+      "note": "DA office release on GVRO symposium implementing AB 1344",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "017966f1138f22c051e267f30f34088ca1681f31bdb3eaa1d0c83a5ef4a193a4",
+      "kind": "own-words",
+      "url": "https://www.vcdistrictattorney.com/wp-content/uploads/2025/07/Red-Flag-Law-Clears-California-Senate-Public-Safety-Committee.pdf",
+      "date": "2025-07-10",
+      "date_precision": "day",
+      "passage": "When an individual is in distress and at risk of harming themselves or others, petitioners can go into court and seek a gun violence restraining order,",
+      "note": "Testimony to Senate Public Safety Committee on AB 1344",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e7a06aa628a4691553b710fe987d3524d9bb3c3d9634de4bdbd35150330b2409",
+      "kind": "own-words",
+      "url": "https://www.vcdistrictattorney.com/wp-content/uploads/2025/10/Governor-Signs-AB-1344-into-Law-Empowering-District-Attorneys-to-Seek-Gun-Violence-Restraining-Orders.pdf",
+      "date": "2025-10-13",
+      "date_precision": "day",
+      "passage": "Prosecutors are uniquely positioned and qualified to seek these restraining orders to prevent gun violence, and I thank Assemblymember Irwin for championing this much-needed legislation.",
+      "note": "DA office release after governor signed AB 1344",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +140,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Erik Nasarenko\" Ventura County California asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Erik Nasarenko\" Ventura County California guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 6 passages or acts kept"
+      ],
+      "found": 6,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

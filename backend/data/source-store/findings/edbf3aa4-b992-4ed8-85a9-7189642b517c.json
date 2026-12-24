@@ -1,6 +1,27 @@
 {
   "politician_id": "edbf3aa4-b992-4ed8-85a9-7189642b517c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fb563c6c9f94e2f2f56abbdb6b3fd68dcbdfe0b4397fe5f9b44ad052b0088ed9",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Sandy_O._Marks_(Alexandria_City_Council_At-large,_Virginia,_candidate_2026)#Campaign_themes",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Climate justice, gun violence prevention, labor and workers’ rights, and standing up for democracy – protecting our immigrant communities and LGBTQ+ neighbors from abuse by the federal government",
+      "note": "Own answer to the 2026 Ballotpedia Candidate Connection survey, on policy areas the candidate is passionate about; names no specific gun law",
+      "subjects": [
+        "gun violence prevention"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +37,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sandy Marks\" Alexandria Virginia asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Sandy Marks\" Alexandria Virginia guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

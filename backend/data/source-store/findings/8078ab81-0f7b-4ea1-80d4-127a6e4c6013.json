@@ -68,6 +68,26 @@
         "fetched_at": "2026-12-22T20:47:35.742Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ae1d823e2a8d5689f40f7312dcf0f10beea891149302e0b5d6cb2899c6d657a4",
+      "kind": "own-words",
+      "url": "https://www.tedfordforcongress.com/#comp-mphguwjk",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I’ll defend our constitutional rights, parental rights, religious liberty, and the conservative values that hold our nation and community together. Protect the unborn Defend the Second Amendment",
+      "note": "Own campaign site for Congress, 2026. No gun law is named.",
+      "subjects": [
+        "gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 42",
+        "fetched_at": "2026-12-24T18:00:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -234,6 +254,35 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mark Tedford\" Oklahoma Congress guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 1,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }

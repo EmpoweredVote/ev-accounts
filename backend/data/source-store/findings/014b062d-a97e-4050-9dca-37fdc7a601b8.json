@@ -1,6 +1,33 @@
 {
   "politician_id": "014b062d-a97e-4050-9dca-37fdc7a601b8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d6299efdc3435125ebdd0ce84d0bfa2679309fe5012bf97be4f5a340802a891b",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/143739",
+      "date": "2023-03-28",
+      "date_precision": "day",
+      "instrument_id": "PR-PC-1671-2023",
+      "act": "sponsor",
+      "motion": "main sponsor (only author), filed 2023-03-28",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "Puerto Rico House, the only author of P. de la C. 1671: a compulsory interview with the partner or ex-partner of whoever asks for a weapons license. The House passed it 37-4 on 2023-11-07, the Senate passed it with changes 18-6 on 2024-03-07, and the author withdrew it on 2024-03-12.",
+      "subjects": [
+        "weapons license",
+        "interview with the partner before a license"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -79,6 +106,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Wanda Del Valle Correa\" Puerto Rico Cámara de Representantes asilo frontera inmigrantes: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Wanda Del Valle Correa\" Puerto Rico state representative armas de fuego Ley de Armas posición candidato: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 7 pages listed, 7 opened and read, 0 not (refused, robots.txt, gone or skipped); no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

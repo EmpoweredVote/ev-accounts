@@ -1,6 +1,53 @@
 {
   "politician_id": "837adacd-7792-4430-a278-ed715e2ce2c2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "81cf72cc361a7d1d898a23e030737e7bbc04c31159aa2bd4f0b68bbdebf82b97",
+      "kind": "record",
+      "url": "https://www.ksl.com/article/50180298/is-davis-county-sheriffs-office-new-second-amendment-gun-policy-symbolic-or-functional",
+      "date": "2021-06-05",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "As County Attorney, voiced support in a joint press release for the sheriff's policy on not enforcing certain gun measures; KSL reporter's wording.",
+      "local_record": true,
+      "note": "As County Attorney, voiced support in a joint press release for the sheriff's policy on not enforcing certain gun measures; KSL reporter's wording. The page says: The policy was enacted on June 1; the Davis County Commission and Davis County Attorney Troy Rawlings expressed their unanimous support for the decision in a joint press release with the sheriff's office the same day.",
+      "subjects": [
+        "sheriff enforcement of gun laws",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7017b821f379da7f3d7be1006fd4e2ed89142fb23be80f8fccae75d57330843a",
+      "kind": "record",
+      "url": "https://hebervalleyradio.com/?p=86549",
+      "date": "2021-06-02",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "As County Attorney, helped write the sheriff's office policy on not enforcing certain gun measures, according to the sheriff; Associated Press wording.",
+      "local_record": true,
+      "note": "As County Attorney, helped write the sheriff's office policy on not enforcing certain gun measures, according to the sheriff; Associated Press wording. The page says: Sparks said Davis County Attorney Troy Rawlings helped craft the sheriff’s office policy.",
+      "subjects": [
+        "sheriff enforcement of gun laws",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +63,50 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Troy Rawlings\" Davis County Utah asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Troy Rawlings\" Davis County Utah guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }
