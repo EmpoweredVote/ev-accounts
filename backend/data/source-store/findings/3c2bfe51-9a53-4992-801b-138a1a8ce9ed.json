@@ -726,6 +726,120 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5b5c18b679d97feebee3edfce8b6b3b8fc1ee89f812adfd57aabe0ceeb2a093f",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1448",
+      "date": "2026-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1448-2025",
+      "act": "yea",
+      "motion": "AB 1448 Hart Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1448 Hart Concurrence in Senate Amendments, 2026-08-27: yea (tally 46–18); census gate: none.",
+      "subjects": [
+        "Bars state oil and gas leases in marine protected areas and national marine sanctuaries",
+        "Bars new state-water leases for infrastructure that supports newer federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1448-2025.chaptered.txt",
+          "sha256": "c38d6c267ffd381e7df1021e579592e6e0ad6d1903a7ab885411fb73ae9bed47"
+        }
+      }
+    },
+    {
+      "id": "4ae3785d02ec3110c261b30fe48e4a65d697e3b0dbc1cd37e66fd2d57e0c0b75",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2711",
+      "date": "2026-05-28",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2711-2025",
+      "act": "yea",
+      "motion": "AB 2711 Ellis Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, AB 2711 Ellis Assembly Third Reading, 2026-05-28: yea (tally 47–4); census gate: near-unanimous.",
+      "subjects": [
+        "Sets deadlines for completeness checks and decisions on drilling notices, with approval by default if the state misses the decision deadline"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-2711-2025.amended-senate.txt",
+          "sha256": "2391cb042bd8ae3fb51720373973407a263e57a57365fc77d3a116cd2e34f61e"
+        }
+      }
+    },
+    {
+      "id": "ef5b1371ce99743f00d7d22fe5a44b6cdf7f09968049b30e1f059cca7e9a88de",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SJR12",
+      "date": "2026-08-03",
+      "date_precision": "day",
+      "instrument_id": "CA-SJR-12-2025",
+      "act": "yea",
+      "motion": "SJR 12 Laird Senate Third Reading By Hart",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SJR 12 Laird Senate Third Reading By Hart, 2026-08-03: yea (tally 56–13); census gate: none.",
+      "subjects": [
+        "supports keeping the federal ban on new drilling off the Pacific coast and opposes new offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SJR-12-2025.chaptered.txt",
+          "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
+        }
+      }
+    },
+    {
+      "id": "e339271ae33c7b05c27defcfd93b40ac5c41a19d3007e1fcd5fd414d45b2f0d3",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SJR12",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CA-SJR-12-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of CA-SJR-12-2025 (LegiScan sponsor list): Proposed 2026–2031 National Outer Continental Shelf Oil and Gas Leasing Program: opposition..",
+      "subjects": [
+        "supports keeping the federal ban on new drilling off the Pacific coast and opposes new offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SJR-12-2025.chaptered.txt",
+          "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
+        }
+      }
     }
   ],
   "searches": [

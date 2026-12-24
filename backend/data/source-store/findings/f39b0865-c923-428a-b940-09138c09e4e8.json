@@ -746,6 +746,35 @@
         "fetched_at": "2026-12-24T05:37:09.616Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "90b4ac83a048a7054cd9cc30756abc3ef1a65db10a5959e74459ad8db6bf22d8",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB367",
+      "date": "2021-05-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-367-2021",
+      "act": "yea",
+      "motion": "Read 3rd time RV#1398",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, Read 3rd time RV#1398, 2021-05-24: yea (tally 92–51); census gate: none.",
+      "subjects": [
+        "Makes drilling permit applicants in large counties disclose a past well blowout at an adjacent site"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SB-367-2021.engrossed.txt",
+          "sha256": "dc07d141ea8eb295f5eb86f6fe5802e3643dc42602412d63b7be96abbd1ea66c"
+        }
+      }
     }
   ],
   "searches": [

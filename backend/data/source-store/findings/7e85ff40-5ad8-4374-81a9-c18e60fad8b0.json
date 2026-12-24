@@ -1319,6 +1319,61 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f0ddd93d950e39b01f66298693d6d8ae3b58097f1be3d28d6107c3f25fc383c0",
+      "kind": "record",
+      "url": "http://www.legis.state.tx.us/BillLookup/History.aspx?LegSess=85R&Bill=SCR26",
+      "date": "2017-04-10",
+      "date_precision": "day",
+      "instrument_id": "TX-SCR-26-2017",
+      "act": "yea",
+      "motion": "Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX Senate, Adopted, 2017-04-10: yea (tally 26–5); census gate: none.",
+      "subjects": [
+        "urges federal officials to review and possibly revise, delegate or eliminate rules on the oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SCR-26-2017.enrolled.txt",
+          "sha256": "c67933bd9cef00a5a3f639b30da89db787e237557af680a609327717974894eb"
+        }
+      }
+    },
+    {
+      "id": "3a45f9e70e81c384ec9f7a7c5e64dbf369dab3a45b8cd9c970c3b8cb7800dea0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB1088",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-1088-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-1088-2019 (LegiScan sponsor list): Relating to the procedure for acting on an application for a permit for a surface coal mining and reclamation operation..",
+      "subjects": [
+        "narrows who can contest a surface coal mining permit and puts the burden of persuasion on challengers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:48:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SB-1088-2019.introduced.txt",
+          "sha256": "cd3e052ec3a0d679c3fe04b93fba9e4e05402b191e7d197a869f9de94b699f1e"
+        }
+      }
     }
   ],
   "searches": [

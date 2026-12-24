@@ -194,6 +194,276 @@
           "sha256": "e6e0d774420edf2278d7304004a051b9fa38b4c09e5145e097d43df9f8f83687"
         }
       }
+    },
+    {
+      "id": "adc83b8a5175369b6f0802abc0f2f73efb8fa8a0a049613e23595b211e569ceb",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/30?Root=HR6#tab5_4",
+      "date": "2018-02-21",
+      "date_precision": "day",
+      "instrument_id": "AK-HR-6-2017",
+      "act": "yea",
+      "motion": "House Shall HR 6 am pass the House?",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AK House, House Shall HR 6 am pass the House?, 2018-02-21: yea (tally 33–5); census gate: none.",
+      "subjects": [
+        "Asks the Interior Department to keep three Arctic Ocean lease sales, and separately two in Cook Inlet",
+        "Asks the Interior Department to drop possible lease sales in other named waters off Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/AK-HR-6-2017.introduced.txt",
+          "sha256": "e720a5b269824365d2e78c1c05d2704361d9d7a4d8c83d1e945e790c7903934f"
+        }
+      }
+    },
+    {
+      "id": "b84fcbaf0f7ea01a55d41f566b7f733c6949c6a6931ebc51c42fd77543221376",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025-05-18",
+      "date_precision": "day",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED Y38 N2 #1302",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "AK House, House (H) PASSED Y38 N2 #1302, 2025-05-18: yea (tally 38–2); census gate: near-unanimous.",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "f8839c434e75b926dd03785e17a529b1a2aa1bf5bd3d29a5c198c36617882e9b",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/30?Root=HR6#tab5_4",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "AK-HR-6-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HR-6-2017 (Open States sponsor list): Urging the United States Department of the Interior to maintain three lease sales in the Chukchi Sea and Beaufort Sea Planning Areas and two lease sales in the Cook Inlet Planning Area and to remove certain potential lease sales..",
+      "subjects": [
+        "Asks the Interior Department to keep three Arctic Ocean lease sales, and separately two in Cook Inlet",
+        "Asks the Interior Department to drop possible lease sales in other named waters off Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/AK-HR-6-2017.introduced.txt",
+          "sha256": "e720a5b269824365d2e78c1c05d2704361d9d7a4d8c83d1e945e790c7903934f"
+        }
+      }
+    },
+    {
+      "id": "a9e0a3a894e7f7058e43da6bcb97b7a29c08cfadfb918115ae4f675cf159c00b",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HB223",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-223-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HB-223-2023 (Open States sponsor list): An Act relating to royalty rates and payments for certain oil and gas; relating to state loans for oil and gas development projects in the Cook Inlet sedimentary basin; relating to the creation of subsidiaries related to development projects in the Cook Inlet sedimentary basin by the Alaska Industrial Development and Export Authority; relating to the Cook Inlet reserve-based lending fund and the payment of dividends from the fund; relating to a report to the legislature related to oil and gas development projects in the Cook Inlet sedimentary basin; and providing for an effective date..",
+      "subjects": [
+        "lower royalty rates and state loans for Cook Inlet oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:08:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HB-223-2023.cshb-223-fin-am.txt",
+          "sha256": "b8a3d7040df1c7f45a5dd89cf0f91c2e7602af9a1a69bde09cc0980d7e7c112c"
+        }
+      }
+    },
+    {
+      "id": "4ade20e7e0faa85c62eea3d66ff30d747275f9eb43eef4f07e729f0ce37932a5",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HB257",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-257-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HB-257-2023 (Open States sponsor list): An Act requiring the Department of Natural Resources to make Cook Inlet seismic survey data available to certain persons; and providing for an effective date..",
+      "subjects": [
+        "gives explorers, producers and other qualified persons free state seismic data for Cook Inlet"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HB-257-2023.openstates.txt",
+          "sha256": "a047e4f9de089461cedf6d6721f410357d48e08577baed09f3e12c63e37b48ca"
+        }
+      }
+    },
+    {
+      "id": "2556cde14587d1ba85da73a4adf43201f4ae09f2ebfbdd28bde4008eafb514fa",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HJR20",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-20-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-20-2023 (Open States sponsor list): Urging withdrawal of proposed Bureau of Land Management regulations affecting the National Petroleum Reserve in Alaska; and urging meaningful engagement with tribes, local governments, and affected communities..",
+      "subjects": [
+        "Urges withdrawal of a proposed federal rule restricting development in the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-20-2023.openstates.txt",
+          "sha256": "b2b614ae115a8bfc4905530d5cfa79c8a9439ebb2e89e794e4c143adb01c71ac"
+        }
+      }
+    },
+    {
+      "id": "a441d4b01eeee6a58c1b20c281acb5240b602fc23ff73a8f18894caf35ff5e01",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HJR6",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-6-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-6-2023 (Open States sponsor list): Supporting oil and gas leasing and development within the National Petroleum Reserve in Alaska; and urging President Biden and the United States Department of the Interior to approve the Willow Master Development Plan..",
+      "subjects": [
+        "Urges the federal government to make as much of the reserve as possible available for oil and gas leasing",
+        "Urges final approval of the Willow project"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-6-2023.openstates.txt",
+          "sha256": "255ddae6aeeddd41650f918dae5eb627afad5a0b08661a962cbb98ffcd8e9e00"
+        }
+      }
+    },
+    {
+      "id": "4c2c76c862138aefc48b7f9ae73e6592bd9f99f606b69c9f632dcba44d3617c6",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HJR2",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-2-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-2-2025 (Open States sponsor list): Urging the United States Congress and the Trump administration to reverse the outgoing presidential administration's administrative decision to ban offshore oil and gas leasing and to safeguard the state and national economy, energy security, and interests..",
+      "subjects": [
+        "Urges the president and Congress to reverse the withdrawal of federal offshore waters from oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-2-2025.openstates.txt",
+          "sha256": "39afe170c377882f5dc8bf3ee9b240f4eba0f41a3095e5b12a5e7bab42ed3f8a"
+        }
+      }
+    },
+    {
+      "id": "cb25a039c583c1e3c38d7d50dfa093962080557617908e3ae23108a8083356c0",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HJR7",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-7-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-7-2025 (Open States sponsor list): Supporting and expressing gratitude to President Donald J. Trump for the Executive Order titled \"Unleashing Alaska's Extraordinary Resource Potential\" and for the president's recognition of the role of the federal government in revitalizing the state's economy, energy production, and resource development..",
+      "subjects": [
+        "Backs restoring cancelled leases and starting more leasing in the Arctic refuge",
+        "Urges federal agencies to carry out the order, including timely permitting and leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-7-2025.openstates.txt",
+          "sha256": "02cd898b51e0ded74f685f5c34f8064269f5a91c69fcf5dabf2c391146d0ff2e"
+        }
+      }
+    },
+    {
+      "id": "d9072b2e8aa88a5000526fb77b750745c0b6cf46bb38eb29bbbd3e9a2db03a2d",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-SJR-19-2025 (Open States sponsor list): Urging the United States Congress to honor the terms of the Mineral Leasing Act and the Alaska Statehood Act and provide the state with a 90 percent share of all bonuses, royalties, and rentals received by the federal government from the Arctic National Wildlife Refuge and the National Petroleum Reserve in Alaska..",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
     }
   ],
   "searches": [
