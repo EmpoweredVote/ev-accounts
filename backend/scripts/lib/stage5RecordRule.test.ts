@@ -244,6 +244,10 @@ describe('wordsFor', () => {
     expect(wordsFor(decideRecord(input([vote('XX-HB-33-2023', 'yea', '2023-09-01')], { table: odd, bill: b })).decision!, odd, rungText)).toBeUndefined();
     expect(billName('XX-HB-16-SP1-2020')).toBeUndefined();
     expect(billName('CO-SB25-003-2025')).toBe('SB 3 (2025)');
+    // A special session is named, or HB 7 of the regular session reads as the same bill. No number: S1 only says
+    // "special", and Texas's HB 7 is of the second special session (2026-12-24).
+    expect(billName('TX-HB-7-S1-2025')).toBe('HB 7 (2025, special session)');
+    expect(billName('TX-HB-7-HSUB-2025')).toBeUndefined();
   });
 });
 
