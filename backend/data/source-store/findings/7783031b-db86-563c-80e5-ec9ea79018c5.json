@@ -1,6 +1,27 @@
 {
   "politician_id": "7783031b-db86-563c-80e5-ec9ea79018c5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2c396ffcea6953debf220928eb74e17a5acf92f49bcef683dea5b63890ccd9bf",
+      "kind": "own-words",
+      "url": "https://www.953wiki.com/news/local-news/switzerland-co-sheriff-releases-statement-regarding-constitution/",
+      "date": "2020-01-31",
+      "date_precision": "day",
+      "passage": "I proudly support our Constitution and our 2nd Amendment right, as they are the foundation for this great nation.",
+      "note": "Morton's own written statement as sheriff on the Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +51,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Brian Morton\" Switzerland County Indiana guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:45:48.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 5"
     }
   ]
 }

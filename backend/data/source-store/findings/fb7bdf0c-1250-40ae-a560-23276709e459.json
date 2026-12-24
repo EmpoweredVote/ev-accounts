@@ -1,6 +1,52 @@
 {
   "politician_id": "fb7bdf0c-1250-40ae-a560-23276709e459",
-  "findings": [],
+  "findings": [
+    {
+      "id": "207d86a4254a8ca2b66983c23bf61a75a4e5e509150aa273226006eed8a48495",
+      "kind": "record",
+      "url": "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/sZU6sHIGSdyWslBdoEAB",
+      "date": "2023-07-10",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted against, as a member of the Indianapolis City-County Council (another level of government, before the present state office), Indianapolis General Ordinance 34 of 2023 (Proposal 156), which bans semiautomatic assaul",
+      "note": "voted against, as a member of the Indianapolis City-County Council (another level of government, before the present state office), Indianapolis General Ordinance 34 of 2023 (Proposal 156), which bans semiautomatic assault weapons, sets 21 as the age to buy a gun, requires a license to carry a handgun and bans carrying a concealed gun in Marion County, and takes effect only if state and federal law allow it (passed 18-5) The page says: 5 NAYS: Annee, Bain, Dilk, Hart, Mowery",
+      "subjects": [
+        "assault weapons",
+        "minimum age",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0ea3fa9af48fd55e2196e1f56643202abc03163abe2ea6f213f0904e1a1fd05c",
+      "kind": "own-words",
+      "url": "https://wfyi.org/news/articles/committee-approves-proposal-to-regulate-marion-county-firearms-but-state-law-has-to-change-first",
+      "date": "2023-06-14",
+      "date_precision": "day",
+      "passage": "We’re going to continue to blame guns, other tools like that, for what is ultimately a spiritual issue that's affecting our society",
+      "note": "Bain, then a member of the Indianapolis City-County Council, at a June 14, 2023 committee meeting, on voting against the city gun ordinance",
+      "subjects": [
+        "assault weapons",
+        "minimum age",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +76,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Joshua Bain\" Indiana Utility Regulatory Commissioner guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T09:45:48.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 5"
     }
   ]
 }

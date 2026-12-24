@@ -1,6 +1,29 @@
 {
   "politician_id": "5982a2a3-c630-4ead-8493-688b2793ef5a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a1b377397af08bb6ce915c8c030a231dfc0722a16867b2d8cdf0f37949f490e7",
+      "kind": "record",
+      "url": "https://www.in.gov/counties/martin/files/2020-02-Resolution-Commissioners-Right-to-Keep-and-Bear-Arms.pdf",
+      "date": "2020-02-25",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed the Martin County commissioners' Second Amendment Preservation Resolution, which declares that federal and state gun laws that violate the right to bear arms in the U.S. and Indiana constitutions are void in the c",
+      "local_record": true,
+      "note": "signed the Martin County commissioners' Second Amendment Preservation Resolution, which declares that federal and state gun laws that violate the right to bear arms in the U.S. and Indiana constitutions are void in the county, and tells the sheriff to prevent enforcement of such federal laws; it names no single gun law The page says: The Martin County Board of Commissioners declare that all Federal acts, laws, orders, rules, regulations, past, present or future, in violation of the Second Amendment",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +53,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Paul George\" Martin County Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:45:48.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 5"
     }
   ]
 }
