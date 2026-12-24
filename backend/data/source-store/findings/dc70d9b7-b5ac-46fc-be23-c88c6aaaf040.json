@@ -1869,6 +1869,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "910ba704cab10a46d57e802b8b5e8691e0c8298cf213f84782eb8771195db3be",
+      "kind": "own-words",
+      "url": "https://sentinelcolorado.com/uncategorized/colorado-votes-2022-incumbent-mandy-lindsay-faces-republican-challenger-cory-parella-in-house-district-42/",
+      "date": "2022-10-26",
+      "date_precision": "day",
+      "passage": "Do you believe the 2020 Presidential Election was absent of widespread fraud and fairly won by Joe Biden? Yes.",
+      "note": "Answer to a candidate questionnaire of the Sentinel (Aurora, Colorado), question included.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T15:48:43.426Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1964,6 +1984,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://sentinelcolorado.com/uncategorized/colorado-votes-2022-incumbent-mandy-lindsay-faces-republican-challenger-cory-parella-in-house-district-42/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T15:48:43.426Z",
+      "by": "source-collector"
     }
   ]
 }

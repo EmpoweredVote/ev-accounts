@@ -1089,6 +1089,26 @@
           "sha256": "f0c6d65375430ec81bee7e65a808e203ea522b0fefbab8aee922a4f3aae017bc"
         }
       }
+    },
+    {
+      "id": "7f0c4722baa0df59848bab9ac052cea8cbc0e53782b1223455758b5679aba530",
+      "kind": "own-words",
+      "url": "https://senatorcosta.com/costa-on-republican-efforts-to-steal-electoral-college/",
+      "date": "2020-11-21",
+      "date_precision": "day",
+      "passage": "Voters must determine our next president – not a few Trump loyalists hand picked by Republican legislative leaders. These plans were hatched in conjunction with efforts to undermine faith in mail in ballots, sow the seeds of doubt about non-existent voter fraud. This election was held legitimately, without political interference or the threat of authoritarian schemes to keep President Trump in office.",
+      "note": "Statement on the own Senate page about a White House visit of state lawmakers. The page calls Trump the \"out-going President\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T15:48:43.427Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1211,6 +1231,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://senatorcosta.com/costa-on-republican-efforts-to-steal-electoral-college/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T15:48:43.427Z",
+      "by": "source-collector"
     }
   ]
 }

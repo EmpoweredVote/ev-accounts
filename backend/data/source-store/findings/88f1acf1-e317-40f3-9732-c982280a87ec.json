@@ -61,6 +61,28 @@
         "fetched_at": "2026-12-24T12:08:52.021Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ede65362333a6121b95a34dd986643f0f2465830e0b3891eddd3d5de234bd6a8",
+      "kind": "record",
+      "url": "https://www.clerkandrecorder.org/a-call-to-action-for-elected-officials",
+      "date": "2023-12-08",
+      "date_precision": "day",
+      "passage": "Some of the same folks who delighted at Prop HH's demise and believe that outcome was accurate still believe that President Trump won the 2020 presidential election, although all evidence and testimony from Trump’s own legal team completely reject the claim that the election was stolen. To review, former Trump attorneys Sydney Powell and Jenna Ellis both pled guilty to charges they sought to overturn the 2020 election in Georgia. Ellis, a native of Colorado, stated, “If I knew then what I know now, I would have declined to represent Donald Trump in these post-election challenges. I look back on this experience with deep remorse.” Furthermore, President Trump’s former chief of staff, Mark Meadows, told investigators that he agreed with a government assessment that the 2020 presidential election was the most secure election in U.S. history.Let’s be clear: Undermining a legal election is not an American ideal.",
+      "act": "signed",
+      "motion": "Signed: open letter of the board of the Colorado County Clerks Association to elected officials, December 8, 2023",
+      "note": "Open letter of the executive board of the Colorado County Clerks Association, printed in full with every signer. The letter also calls Colorado elections \"the fair and accurate elections they are\" and asks officials to \"help us counter the lies\". Signed as president-elect of the association.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T15:48:43.426Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -127,6 +149,19 @@
       "found": 2,
       "at": "2026-12-24T12:08:52.021Z",
       "by": "claude-opus-5-6"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.clerkandrecorder.org/a-call-to-action-for-elected-officials"
+      ],
+      "found": 1,
+      "at": "2026-12-24T15:48:43.426Z",
+      "by": "source-collector"
     }
   ]
 }
