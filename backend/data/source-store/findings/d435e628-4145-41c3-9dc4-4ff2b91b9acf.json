@@ -1067,6 +1067,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "04f84aa18e660dad33f17af635d39e8132eaab9a08610d869d0b3a8986160dce",
+      "kind": "own-words",
+      "url": "https://mesenategop.com/2020/12/11/senator-stacey-guerin-calls-on-maine-attorney-general-frey-to-join-a-texas-lawsuit-against-four-other-states/",
+      "date": "2020-12-11",
+      "date_precision": "day",
+      "passage": "If the case fails, then the public may be reassured that all of the available legal remedies were exhausted, and the outcome of the election was thus legally resolved. In either case, the outcome would answer important legal and politically questions worth settling. For this reason, Maine should join with Texas and any other states that sign on to the lawsuit and seek answers to these questions once and for all.",
+      "note": "Release in this senator's name, asking the state to join the Texas lawsuit over the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e347e00badf050aef1b26b740225299056f30bb49d125bd61fdfd5e9fb6dd6d5",
+      "kind": "own-words",
+      "url": "https://mesenategop.com/2020/12/11/senator-stacey-guerin-calls-on-maine-attorney-general-frey-to-join-a-texas-lawsuit-against-four-other-states/",
+      "date": "2020-12-11",
+      "date_precision": "day",
+      "passage": "The people of the United States have a right to know whether unusual changes in election laws in several states were in violation of federal law. This is a very important legal question with enormous ramifications, and it should be answered by the nation’s highest court.",
+      "note": "Own words in the same release.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1205,6 +1245,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://mesenategop.com/2020/12/11/senator-stacey-guerin-calls-on-maine-attorney-general-frey-to-join-a-texas-lawsuit-against-four-other-states/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T04:20:28.011Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1598,6 +1598,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "16cd8ca287404a306b7305f0d4b233e665df1cf0eafb975595e7ccb40555f9d1",
+      "kind": "record",
+      "url": "https://www.theseventhstate.com/?p=14499",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "You have for months joined in cynical, politically motivated attempts to undermine the legitimate, free, and fair election that selected Joe Biden as the next President of the United States.",
+      "act": "signed",
+      "motion": "Signed: letter of Maryland legislators to Representative Andy Harris, January 11, 2021",
+      "note": "Letter of 84 members of the Maryland General Assembly to U.S. Representative Andy Harris, printed in full with all names on this page. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:27.999Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1667,6 +1689,19 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.theseventhstate.com/?p=14499"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:27.999Z",
+      "by": "source-collector"
     }
   ]
 }
