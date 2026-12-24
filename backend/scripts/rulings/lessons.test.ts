@@ -93,3 +93,20 @@ describe('lessons list', () => {
     expect(runLessons(['list', '--lessons-dir', dir])).toBe(0);
   });
 });
+
+describe('the lesson files in the repo', () => {
+  it('can all be read: one unquoted colon stops `lessons list` and `lessons due` for everybody', () => {
+    const dir = join(__dirname, '../../../.claude/skills/season-topic-prep/lessons');
+    const files = readdirSync(dir).filter((f) => f.endsWith('.md') && f !== 'README.md');
+    expect(files.length).toBeGreaterThan(100);
+    const bad = files.filter((f) => {
+      try {
+        yamlLoad(/^---\n([\s\S]*?)\n---/.exec(readFileSync(join(dir, f), 'utf8'))![1], { schema: JSON_SCHEMA });
+        return false;
+      } catch {
+        return true;
+      }
+    });
+    expect(bad).toEqual([]);
+  });
+});

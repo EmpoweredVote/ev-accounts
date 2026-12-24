@@ -1,6 +1,57 @@
 {
   "politician_id": "0eec4999-8e16-4afb-b302-d680581d63fc",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f77c591fa1112ab5a67c1eceefe73422d8ec802c9e92631dd9444933666a2bc9",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/caleb-stidham",
+      "date": "2026-11-18",
+      "date_precision": "day",
+      "passage": "today voted in support of Senate Bill 214 – legislation to remove firearm suppressors, short-barreled rifles, and short-barreled shotguns from Ohio’s definition of dangerous ordnance in alignment with federal law.",
+      "note": "release from the office page of the member at the Ohio House; the House journal shows the oath and the Yes vote on November 10, 2026",
+      "subjects": [
+        "suppressors",
+        "short-barreled guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b67399373bd310e49ebbb0f80009dfbe4090b084b878ed7d9f1e88e2add7e842",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb214",
+      "date": "2026-11-10",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-214-2025",
+      "act": "yea",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "OH House, House Passed, 2026-11-10: yea (tally 69–27); census gate: none.",
+      "subjects": [
+        "suppressors no longer dangerous ordnance",
+        "hunting with suppressors without federal registration condition",
+        "suppressors no longer 'dangerous ordnance'",
+        "sawed-off firearms no longer 'dangerous ordnance'",
+        "hunting with a suppressor without the registration condition"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -102,6 +153,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 5 pages listed, 4 opened and read, 1 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }
