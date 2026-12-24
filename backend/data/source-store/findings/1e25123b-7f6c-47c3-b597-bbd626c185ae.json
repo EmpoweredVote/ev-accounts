@@ -1,6 +1,47 @@
 {
   "politician_id": "1e25123b-7f6c-47c3-b597-bbd626c185ae",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1793e35653ea32602bf04e42433ac5da4412800cbaaac31d2da99c774d68e10c",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/utah/2019/9/19/20874786/us-mexico-border-tour-salt-lake-county-mayor-wilson-broken-system",
+      "date": "2019-09-19",
+      "date_precision": "day",
+      "passage": "one of the poorest countries in the nation to not only take care of their own people, but to take care of other refugees",
+      "note": "As county mayor, on people sent to Mexico to wait for their asylum court dates.",
+      "subjects": [
+        "Remain in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9db6f8f6392b6110891a760f937096fc231e9559891c80278ea2eeefa623f81e",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/utah/2019/9/19/20874786/us-mexico-border-tour-salt-lake-county-mayor-wilson-broken-system",
+      "date": "2019-09-19",
+      "date_precision": "day",
+      "passage": "They observed situations that created violence ... that were inhumane, a breakdown of the system",
+      "note": "Same interview, on border officials.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
