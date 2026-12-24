@@ -1080,6 +1080,27 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e223bb900899ced571218ad0dbd2803ab2d52d9faba6851adea203acba99ca62",
+      "kind": "own-words",
+      "url": "https://politicalemails.org/messages/1793624",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "passage": "Last year, we managed to dig up some info: over $35 million was spent on asylum seekers from just one pot of money, the Emergency Housing Fund. That’s a big number, especially when you consider that in 2023, 85% of asylum applications were denied. Think about that—a lot of resources are going toward folks who, in most cases, won’t be allowed to stay.",
+      "note": "Weekly legislators address written in first person by the bill sponsor of LD 875 (the excerpt does not show the author's name); about state spending on asylum seekers and asylum denial rates",
+      "subjects": [
+        "asylum seekers",
+        "asylum denials"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1160,6 +1181,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David Boyer\" Maine state representative asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

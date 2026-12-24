@@ -2593,6 +2593,27 @@
           "sha256": "d4763d3c5c7652511df3c1503696d76f4026267e7dd305c8de16b8ca847aae55"
         }
       }
+    },
+    {
+      "id": "066751ac14e1e4aa767658a028669c71de90063a08e8d3ac436f9ef683030968",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/politics/2025/01/06/utah-lawmakers-introduce-immigration-bills-to-increase-public-safety",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "While we are confident that the incoming Trump administration is going to take the southern border much more seriously, we also know that we need to act as state leaders to address the harm caused by the Biden-Harris administration’s failure to act,",
+      "note": "Quoted in Deseret News on Utah legislative immigration bills; about the southern border and state action",
+      "subjects": [
+        "border enforcement",
+        "state action"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2646,6 +2667,20 @@
       "found": 4,
       "at": "2026-11-23T21:50:29.617Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Karianne Lisonbee\" Utah state representative asylum seekers border immigration: finished; 5 pages listed, 4 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }
