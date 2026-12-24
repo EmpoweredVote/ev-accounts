@@ -923,6 +923,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e9baa210ba13d5e68f6970ea1a31277f6749c945ee0fa4480b8806406d5404d7",
+      "kind": "own-words",
+      "url": "https://www.indianahouserepublicans.com/news/press-releases/rep.-abbott-tours-u.s.-southern-border-shares-concerns-over-illegal-immigration-crisis/",
+      "date": "2023-11-22",
+      "date_precision": "day",
+      "passage": "This nation's current immigration policies serves as an open invitation to hardened criminals like drug dealers, human traffickers, cartel members and terrorists. The time for action is now and the Biden Administration continues to fail the American people. Our federal counterparts must re-evaluate these policies to ensure the safety of our communities.",
+      "note": "Release after a trip to the border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -996,6 +1016,20 @@
       "found": 0,
       "at": "2026-10-31T20:33:49.859Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David Abbott\" Indiana state representative asylum seekers border immigration: finished; 4 pages listed, 3 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
     }
   ]
 }
