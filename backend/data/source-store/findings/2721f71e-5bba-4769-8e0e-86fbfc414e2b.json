@@ -877,6 +877,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "44cf5825050dc7555ceccdc384a22f421d2ea0cd78892282781f08a9fceabc1c",
+      "kind": "own-words",
+      "url": "https://hoptownchronicle.org/central-kentucky-u-s-house-candidates-show-few-differences-in-gop-democratic-ket-debates/",
+      "date": "2026-04-27",
+      "date_precision": "day",
+      "passage": "“I do not believe Joe Biden won that election fairly. I believe it was a rigged election, and that is my personal belief,”",
+      "note": "Said in a KET debate of candidates for the U.S. House, when the host asked for views on the 2020 presidential election. Quoted by a news site on April 28, 2026.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T09:20:05.338Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -995,6 +1015,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://hoptownchronicle.org/central-kentucky-u-s-house-candidates-show-few-differences-in-gop-democratic-ket-debates/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:20:05.338Z",
+      "by": "source-collector"
     }
   ]
 }
