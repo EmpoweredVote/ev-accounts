@@ -50,6 +50,35 @@
           "sha256": "f8c3f5c10b06a7749b1b43e7c6c7b26bce8fd42ecaf2685c33e79b2146b1c60f"
         }
       }
+    },
+    {
+      "id": "ffa6de62b056c220c3abbba85efc2465c2631988fb467696d3716328aaeb8a5b",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=59490285",
+      "date": "2021-04-20",
+      "date_precision": "day",
+      "instrument_id": "MO-SCR-16-2021",
+      "act": "yea",
+      "motion": "Senate: Adoption",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MO Senate, Senate: Adoption, 2021-04-20: yea (tally 23–9); census gate: none.",
+      "subjects": [
+        "Asks the president to support and ease permitting for oil production off northern Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:42:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/MO-SCR-16-2021.introduced.txt",
+          "sha256": "32d0237a35e9c3d43a04da837935306e6db0feea0ee5e1674d82cd5a54302269"
+        }
+      }
     }
   ],
   "searches": [

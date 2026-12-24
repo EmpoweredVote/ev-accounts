@@ -434,6 +434,136 @@
         "fetched_at": "2026-11-14T17:53:05.974Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "edc6d6dfc03e65ce5009f76cb33366542054287f1caa56cee66280df07bbf8ad",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4460&session=122&summary=B",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4460-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of SC-H-4460-2017 (LegiScan sponsor list): Congress.",
+      "subjects": [
+        "Urges Congress not to allow seismic surveys off the coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:44:39.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-H-4460-2017.introduced.txt",
+          "sha256": "3644e3a5b2dc1d4dea9d34b23f2c98de9428360eb67ca410eaf4be89a3842d4a"
+        }
+      }
+    },
+    {
+      "id": "01046df11aa640c168fb12d5a50bc00b3843bce726e2633dcbfc02fcecf62618",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4788&session=122&summary=B",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4788-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-4788-2017 (LegiScan sponsor list): Off-Shore Drilling.",
+      "subjects": [
+        "Declares opposition to offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:44:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-H-4788-2017.introduced.txt",
+          "sha256": "df00b4d053668b39ef9941b9529af7ffd91ecb35f10f792218b1ec16b2b8bda2"
+        }
+      }
+    },
+    {
+      "id": "816c146d55be9b2e2abbebb16f966420ddda13b4e69c44653b58b80d739d6d2d",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4896&session=122&summary=B",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4896-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of SC-H-4896-2017 (LegiScan sponsor list): Congress.",
+      "subjects": [
+        "Urges Congress to ban seismic surveys and offshore drilling off South Carolina"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:45:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-H-4896-2017.introduced.txt",
+          "sha256": "03314a6525dc71401b3d58e82f395a5441055ada68ab8ae991f770c70ed57d62"
+        }
+      }
+    },
+    {
+      "id": "2c34512f02d32398502908869a7dfde4b4811558161fb9ce06fc86002ee82e08",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3087&session=123&summary=B",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3087-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-3087-2019 (LegiScan sponsor list): Offshore oil.",
+      "subjects": [
+        "bars state and local approval of facilities that support offshore seismic testing or bring offshore oil and gas ashore"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:42:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-H-3087-2019.introduced.txt",
+          "sha256": "1ae226e8f488664ba325cfcc968f3187d93c1f99113aa181867e08b8182ed1fe"
+        }
+      }
+    },
+    {
+      "id": "17bbc701fd2af01f7dcec25f83626cef810402624cc2ca54523d01dedbe4fafa",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4163&session=123&summary=B",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4163-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-4163-2019 (LegiScan sponsor list): Offshore drilling.",
+      "subjects": [
+        "States the House's opposition to offshore drilling along the coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:43:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-H-4163-2019.introduced.txt",
+          "sha256": "30ceabd20a621901632cb74af440e9d58b871cda51ec4ff69a90b1bc8e33f1db"
+        }
+      }
     }
   ],
   "searches": [

@@ -470,6 +470,35 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "78b2ee6d5d18126dd13bc1e659224fb668717688b881f3493912739d80b76214",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/79th2017/Reports/history.cfm?ID=314",
+      "date": "2017-05-26",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-159-2017",
+      "act": "yea",
+      "motion": "AssemblyAssembly Final Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NV House, AssemblyAssembly Final Passage, 2017-05-26: yea (tally 26–15); census gate: none.",
+      "subjects": [
+        "Bans fracking statewide, while permits already issued stay valid"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NV-AB-159-2017.introduced.txt",
+          "sha256": "5caf42c134a5858ba12beadc500a21c4511ac5524efaadbc2277112736a74759"
+        }
+      }
     }
   ],
   "searches": [
