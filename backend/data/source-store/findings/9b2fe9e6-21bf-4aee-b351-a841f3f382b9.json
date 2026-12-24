@@ -3331,6 +3331,35 @@
         "fetched_at": "2026-12-23T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "44b6ba21d4aa66f6e5144797490b299c3cee1d9e065c358e81f3b955036318c6",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1325?ys=2017RS",
+      "date": "2017-03-10",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1325-2017",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MD House, Third Reading, 2017-03-10: nay (tally 97–40); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil or natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MD-HB-1325-2017.introduced.txt",
+          "sha256": "0ab518fbb1e49579d194b24c24ec6f072fb55833a0e412d8053d1b1a77fca2a2"
+        }
+      }
     }
   ],
   "searches": [

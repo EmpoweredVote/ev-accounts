@@ -702,6 +702,144 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "90a44a030479bb9bd9e4dd5de885613df793c7529e98895e1246b4bfc533e601",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2017-03-24",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "Senate Vote #244",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA Senate, Senate Vote #244, 2017-03-24: yea (tally 52–0); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "08ffc7a626f281c729e7a06b9ad283414d5f337921bca03a399be9cf512770ba",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2018-03-09",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "Senate Vote #593",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA Senate, Senate Vote #593, 2018-03-09: yea (tally 50–0); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "5568bd06ceca16590ebc6d132a1652e1130667f79fc79e0a542dc2234381f504",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/53029",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "GA-SR-845-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SR-845-2017 (LegiScan sponsor list): Georgia's Coastal Tourism and Fisheries; seismic testing and oil drilling activities;oppose.",
+      "subjects": [
+        "voices opposition to oil exploration and drilling off Georgia's coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:45:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-SR-845-2017.introduced.txt",
+          "sha256": "18b2a602e0025331afa0faf830553d2b20a38bb87e76c90db782f05672285a6f"
+        }
+      }
+    },
+    {
+      "id": "030eb9cc84d26297e639792616bae00ca002db2896ddddd942c82f3bed3c3dfd",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/53132",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "GA-SR-886-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SR-886-2017 (LegiScan sponsor list): Georgia's Coastal Tourism and Fisheries; seismic testing and oil and gas drilling activities;oppose.",
+      "subjects": [
+        "Opposes oil and gas drilling and seismic testing off the coast and urges that they not occur"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:46:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-SR-886-2017.introduced.txt",
+          "sha256": "e42311f621e1acd88107cb09c1d1d0b5c5b3ff2eb809cf50bd2c0a55654d0014"
+        }
+      }
+    },
+    {
+      "id": "1f14e3a19242b7b9f7a70b42034ac5e098d59bec10ae504e57e2bf81b43020dc",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/54552",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "GA-SR-88-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SR-88-2019 (LegiScan sponsor list): Georgia's Coastal Tourism and Fisheries; seismic testing and oil and gas drilling activities; oppose.",
+      "subjects": [
+        "voices opposition to oil exploration and drilling off Georgia's coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:51:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-SR-88-2019.introduced.txt",
+          "sha256": "f837bbe6d3d85ae4f43b38042f968f87e7d2620c000b040e6a59f8143af4b171"
+        }
+      }
     }
   ],
   "searches": [
