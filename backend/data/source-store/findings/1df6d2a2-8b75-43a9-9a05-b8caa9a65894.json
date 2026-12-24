@@ -574,6 +574,21 @@
       "found": 1,
       "at": "2026-10-30T15:14:54.966Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brian Harrison\" Texas \"claim asylum\" OR \"asylum seekers\" OR \"Remain in Mexico\" OR \"Title 42\" border interview OR statement OR campaign: finished",
+        "search 2 \"Brian Harrison\" Texas state representative OR senator asylum seekers border immigration: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

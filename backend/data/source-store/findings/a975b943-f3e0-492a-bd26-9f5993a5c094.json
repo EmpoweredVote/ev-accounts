@@ -1,6 +1,28 @@
 {
   "politician_id": "a975b943-f3e0-492a-bd26-9f5993a5c094",
-  "findings": [],
+  "findings": [
+    {
+      "id": "de6281957b7f6e1135b127fee5e6db56d602423401eef84379d297763120efcd",
+      "kind": "own-words",
+      "url": "https://www.kpbs.org/news/border-immigration/2024/06/04/what-bidens-border-order-means-for-california",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "In the face of Congressional Republicans’ continued inaction on legislation to help improve the situation at our southwest border, President Biden is acting decisively. The current system is failing both local communities and asylum seekers; the fact remains we need comprehensive immigration reform",
+      "note": "Statement on the June 2024 presidential order limiting asylum at the border",
+      "subjects": [
+        "June 2024 border order",
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -33,6 +55,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Todd Gloria\" San Diego California asylum seekers border immigration: finished; 5 pages listed, 4 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

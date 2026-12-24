@@ -959,6 +959,26 @@
           "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
         }
       }
+    },
+    {
+      "id": "31a64eddf8c1dab7c0479263da6b44ae66360d76c78b7fe84f397d98aa51032a",
+      "kind": "own-words",
+      "url": "https://www.kold.com/2024/10/26/arizona-lawmakers-agree-theres-an-immigration-crisis-disagree-solutions/",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "This means that our streets will be less safe because officers will have to choose between responding to robberies or burglaries, or doing the duplicate job of border patrol,",
+      "note": "Quoted by KOLD on Prop 314 letting local police enforce border crossing laws",
+      "subjects": [
+        "state border law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1116,6 +1136,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Analise Ortiz\" Arizona state senator asylum seekers border immigration: finished; 5 pages listed, 3 opened, 2 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

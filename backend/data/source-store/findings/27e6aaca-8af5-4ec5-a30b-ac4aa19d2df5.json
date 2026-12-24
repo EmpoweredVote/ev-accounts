@@ -128,6 +128,69 @@
         "fetched_at": "2026-12-23T16:47:37.015Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "64967f95b4e45454312b0f017c9cb328fac275cc8f30837d17c16547a7290ce6",
+      "kind": "own-words",
+      "url": "https://www.apr.org/2022-04-05/how-one-arizona-city-is-preparing-for-a-potential-influx-of-migrants",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "I think that it's important that we move forward by lifting Title 42, upholding our nation's legal obligation and moral duty. And I usually like to compare what is happening now - right? - in a context of people fleeing their countries because - for example, in - our European allies are providing refuge to those fleeing war in Ukraine. I feel that we, as a country, as the United States, are responsible to do the same for those arriving in our southern border.",
+      "note": "NPR radio interview transcript; on lifting Title 42 and people arriving at the southern border",
+      "subjects": [
+        "Title 42",
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "86ca06d2fbdc0ab911715047e44a5822ee52b277bd84ed04b96803c11dba4d07",
+      "kind": "own-words",
+      "url": "https://www.apr.org/2022-04-05/how-one-arizona-city-is-preparing-for-a-potential-influx-of-migrants",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "It is - it's a difficult question because, of course, we want to make sure that we keep U.S. residents safe in terms of public health and public safety. But COVID was here, and it got here in - through the air and it got here through different borders. And so I believe that more than using it as a public safety tool, it was used more as a political tool to keep asylum-seekers and immigrants out of this country, specifically those asylum-seekers and immigrants coming through the southern border.",
+      "note": "NPR radio interview transcript; on how Title 42 was used during the pandemic",
+      "subjects": [
+        "Title 42",
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9057350266f9bf4ee271aefb5517c172b6b75b7ec1ccaa700ee0fae7ed1b20b4",
+      "kind": "own-words",
+      "url": "https://www.apr.org/2022-04-05/how-one-arizona-city-is-preparing-for-a-potential-influx-of-migrants",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "That it is not an invasion, as people would want to characterize what we live through in Arizona and throughout the borderlands. We can no longer give in to the anti-immigrant political gamesmanship by Republicans trying to trivialize the right to seek asylum and the need we have for immigrant labor in this country.",
+      "note": "NPR radio interview transcript; on how border arrivals are described and the right to seek asylum",
+      "subjects": [
+        "asylum",
+        "border crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -170,6 +233,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Regina Romero\" Tucson Arizona asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; 3 passages of own words kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

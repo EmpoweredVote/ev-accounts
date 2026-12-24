@@ -988,6 +988,27 @@
           "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
         }
       }
+    },
+    {
+      "id": "715832d9fa99c45d1f916c6682769411affcc6e61cd7be34621cc9d67d29c48a",
+      "kind": "own-words",
+      "url": "https://www.kawc.org/news/2024-05-23/arizona-senate-passes-border-security-bill",
+      "date": "2024-05",
+      "date_precision": "month",
+      "passage": "I believe they are waiting for the signal to blow up bridges, blow up buildings and kill people. And we are allowing this to happen by our wide-open border.",
+      "note": "Senate floor remarks reported by KAWC on the state border measure HCR 2060",
+      "subjects": [
+        "open border",
+        "state border law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1142,6 +1163,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David Farnsworth\" Arizona state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

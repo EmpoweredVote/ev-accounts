@@ -63,6 +63,27 @@
         "fetched_at": "2026-12-23T17:33:35.917Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d8f50f5258792b1e290913f94b35f1f8de9bb0ff19a94b0afe83ca3788192985",
+      "kind": "own-words",
+      "url": "https://www.missourinet.com/2024/06/28/missouri-treasurer-malek-draws-line-on-immigration/",
+      "date": "2024-06",
+      "date_precision": "month",
+      "passage": "It is a slap on the face of people like me who have done it the right way. When you allow people to enter the border illegally into the country and then just give them work cards and then fly them to the destinations, give them an apartment to live, and in five years or less than that time, they become citizens after obtaining their green card through asylum process,",
+      "note": "Missourinet interview on border crossings and the asylum process",
+      "subjects": [
+        "asylum",
+        "who may cross"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -169,6 +190,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Vivek Malek\" Missouri Treasurer asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

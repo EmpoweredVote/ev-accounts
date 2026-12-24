@@ -2586,6 +2586,27 @@
         "fetched_at": "2026-11-13T01:27:26.625Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0d2b3ff5b1c82c7eda7270f28af86d744826d0ead27f578798c6c4e55f5804f7",
+      "kind": "own-words",
+      "url": "https://sd33.senate.ca.gov/node/855",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "Our immigration system is broken, and it has been for many years. While I understand the President's desire to tackle this issue in light of Congress's inaction, it is imperative to adopt a comprehensive approach that does not unfairly impact individuals seeking asylum. Many individuals fear retribution if forced to return to their home countries. We need a humane and effective asylum law, increased funding to process applications, a clear pathway for our undocumented students, all this and more to uphold our values as a sanctuary for those seeking a better life.",
+      "note": "Press release statement on the June 2024 executive order limiting asylum at the border",
+      "subjects": [
+        "June 2024 border order",
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2706,6 +2727,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Lena Gonzalez\" California state senator asylum seekers border immigration: finished; 4 pages listed, 3 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }
