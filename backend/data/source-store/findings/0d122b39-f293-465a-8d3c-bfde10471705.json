@@ -523,6 +523,66 @@
           "sha256": "50c682283255b193e4b97107991d62678cb6783d79626a797a99a6a76a44b8db"
         }
       }
+    },
+    {
+      "id": "796af1a44f9803e1b7a114217ecdce6953df66f3283acdfbcaa7305965609121",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220524180608id_/https://legis.wisconsin.gov/assembly/25/Tittl/media/2200/pressrelease6222021-electionintegrity.pdf",
+      "date": "2021-06-22",
+      "date_precision": "day",
+      "passage": "“After listening to testimony from recount workers, it was clear there was a lack of transparency, set of standards and myriads of clear examples of intentionally obstructing observers’ access to procedures during the 2020 election and recount.",
+      "note": "Own statement on a bill about recount observers.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "70d653ce404931444088e1724b5e349846767fbe3376eb9a801f0a6e72ce41ff",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220524180608id_/https://legis.wisconsin.gov/assembly/25/Tittl/media/2200/pressrelease6222021-electionintegrity.pdf",
+      "date": "2021-06-22",
+      "date_precision": "day",
+      "passage": "The bills passed in the Assembly came after numerous reports of clear, irrefutable evidence that there were irregularities in the administration of Wisconsin’s presidential election.",
+      "note": "From the same release of the representative's own office, not in quotation marks.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "698298d1b6ee7bfc59e1c167816c1161ada65bea205f545c84f2de237b6104fc",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20211129204614id_/https://legis.wisconsin.gov/assembly/25/tittl/media/eupdates/12-9-20-E-Update.html",
+      "date": "2020-12-09",
+      "date_precision": "day",
+      "passage": "The Assembly committee has received thousands of complaints regarding the election. We must ensure that every legal vote was counted and begin working to eliminate questionable practices that undermine the integrity of the vote.",
+      "note": "Own newsletter on a hearing about the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -592,6 +652,20 @@
       ],
       "found": 0,
       "at": "2026-11-10T22:15:40.334Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20220524180608id_/https://legis.wisconsin.gov/assembly/25/Tittl/media/2200/pressrelease6222021-electionintegrity.pdf",
+        "opened by script: https://web.archive.org/web/20211129204614id_/https://legis.wisconsin.gov/assembly/25/tittl/media/eupdates/12-9-20-E-Update.html"
+      ],
+      "found": 3,
+      "at": "2026-12-24T00:06:33.507Z",
       "by": "source-collector"
     }
   ]

@@ -664,6 +664,26 @@
           "sha256": "fb9a15b92bd62f92f60a44d4c3def338f5e22c6d253b72fd1ec5e8d381a8369a"
         }
       }
+    },
+    {
+      "id": "5cac85cfdb7016c70f6b71fff849375480b9a747fec298d8dc397f3234f90091",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220816075150id_/https://legis.wisconsin.gov/assembly/32/august/news/press-releases/august-statement-on-racine-investigation-of-2020-election/",
+      "date": "2021-10-28",
+      "date_precision": "day",
+      "passage": "“This investigation and the recently released election audit performed by the Legislative Audit Bureau continue to show that the WEC has become a rogue agency that is making up the rules to fit their own agenda,” said August. “Those responsible for breaking state laws should resign immediately.”",
+      "note": "Own statement on a sheriff's investigation of 2020 votes in a care home.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.508Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -736,6 +756,19 @@
       ],
       "found": 0,
       "at": "2026-11-10T22:15:40.382Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20220816075150id_/https://legis.wisconsin.gov/assembly/32/august/news/press-releases/august-statement-on-racine-investigation-of-2020-election/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:06:33.508Z",
       "by": "source-collector"
     }
   ]

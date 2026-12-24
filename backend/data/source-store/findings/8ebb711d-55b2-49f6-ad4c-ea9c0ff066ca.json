@@ -528,6 +528,28 @@
           "sha256": "e7626966e4cf1b8cb1ab34dfdfb2b7b2a43443808df4408ec5e1314bfd60b6f3"
         }
       }
+    },
+    {
+      "id": "3009fe0fbf885f1d191c2483e8f7a5866ee279c7189d1f03756c2181df46d5ba",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20211031064417id_/https://legis.wisconsin.gov/senate/33/kapenga/news/press-releases/senate-leaders-to-launch-election-investigation-following-audit/",
+      "date": "2021-10-25",
+      "date_precision": "day",
+      "passage": "The audit findings released on October 21st paint a grim picture of the Wisconsin Election Commission (WEC) and their careless administration of election law in Wisconsin. The audit shows numerous failures within WEC which undermined the free, fair, and transparent elections Wisconsinites deserve.",
+      "act": "signed",
+      "motion": "Joint statement: three Wisconsin Senate leaders on the audit of the 2020 election, October 25, 2021",
+      "note": "Joint statement of three Senate leaders, named at its head. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.508Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -591,6 +613,19 @@
       ],
       "found": 3,
       "at": "2026-11-10T22:15:40.233Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20211031064417id_/https://legis.wisconsin.gov/senate/33/kapenga/news/press-releases/senate-leaders-to-launch-election-investigation-following-audit/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:06:33.508Z",
       "by": "source-collector"
     }
   ]

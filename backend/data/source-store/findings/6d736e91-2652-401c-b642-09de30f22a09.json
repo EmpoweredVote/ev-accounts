@@ -588,6 +588,50 @@
           "sha256": "b107d4c1f877ef622cbdbcaffa7c0825de9f82e71940e057a54f9507f76c3698"
         }
       }
+    },
+    {
+      "id": "8d0726f61e87f3c684b44e82a9565502ad9fd49f4b21de880c71b4c13b4c9775",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20231204002537id_/https://legis.wisconsin.gov/assembly/23/andraca/media/1340/dem-letter-to-vos-gableman-3822.pdf",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "last week’s testimony in the Assembly Committee on Campaigns and Elections from Mike Gableman - who you personally selected to be your Special Counsel - has further emboldened those who seek to unlawfully overturn the results of the 2020 election. In the same hearing, Mr. Gableman endorsed legal theories that have been repeatedly debunked and policy approaches that you have personally dismissed.",
+      "act": "signed",
+      "motion": "Signed: letter of Wisconsin legislators to the Assembly Speaker on the review of the 2020 election, March 8, 2022",
+      "note": "Letter to the Speaker of the Assembly. Every signer is named under it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.506Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f7d0bdc6db9f65817a913ba61a5c11996a38a4c27c652d597aad4954623debb2",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20220802014118id_/https://legis.wisconsin.gov/assembly/66/neubauer/media/1247/21722-for-immediate-release_-democratic-leaders-force-republicans-to-be-honest-about-2020-election-1.pdf",
+      "date": "2022-02-17",
+      "date_precision": "day",
+      "passage": "“Over the past year and a half, audits, recounts, official canvasses, and court cases have all repeatedly demonstrated that our 2020 elections were safe, secure, and accurate. Meanwhile, Republicans have failed to accept reality and continued to spread misinformation about the 2020 election.",
+      "act": "signed",
+      "motion": "Joint statement: Wisconsin Assembly leaders on the resolution to recall the 2020 electors, February 17, 2022",
+      "note": "Joint release of the caucus leaders and two more members; the offices of all six are named at its head as those giving the statement. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.506Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -724,6 +768,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20231204002537id_/https://legis.wisconsin.gov/assembly/23/andraca/media/1340/dem-letter-to-vos-gableman-3822.pdf",
+        "opened by script: https://web.archive.org/web/20220802014118id_/https://legis.wisconsin.gov/assembly/66/neubauer/media/1247/21722-for-immediate-release_-democratic-leaders-force-republicans-to-be-honest-about-2020-election-1.pdf"
+      ],
+      "found": 2,
+      "at": "2026-12-24T00:06:33.506Z",
+      "by": "source-collector"
     }
   ]
 }

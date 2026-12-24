@@ -548,6 +548,86 @@
         "fetched_at": "2026-11-10T22:15:40.351Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d66bbc6f72d0b3edb1e22176eec9dc374e4a4000bbfb6c0c9b6213808fb191c3",
+      "kind": "own-words",
+      "url": "https://upnorthnewswi.com/2020/11/13/gop-rep-in-charge-of-baseless-election-investigation-cant-imagine-need-to-overturn-results/",
+      "date": "2020-11-12",
+      "date_precision": "day",
+      "passage": "“I can’t imagine an issue massive enough that we are going to find the election results we had null and void,” Tusler told UpNorthNews. “We’re not even close to that at this point.”",
+      "note": "Interview as chair of the elections committee.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "be8a265d82c1fcfb1b6a36afc24af26d3bb6010f85b950c07c57740553911ba2",
+      "kind": "own-words",
+      "url": "https://upnorthnewswi.com/2020/11/13/gop-rep-in-charge-of-baseless-election-investigation-cant-imagine-need-to-overturn-results/",
+      "date": "2020-11-12",
+      "date_precision": "day",
+      "passage": "The Elections Commission hasn’t found anything that would make us think the election results weren’t valid yet, and maybe they will. But we’re a long way from that. I think that was premature.”",
+      "note": "Same interview.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7e1e86c05fe58ee0ef81e3a485d4a27ab30d6847aca44a09ab7c4f3d0516211f",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/2020/11/12/rep-tusler-says-election-inquiry-for-transparency/",
+      "date": "2020-11-12",
+      "date_precision": "day",
+      "passage": "“It’s really a matter of how much fraud. And given the number of people that voted in this election … it was a record-breaking election, you’re probably going to have record-breaking fraud,” Tusler says.",
+      "note": "Another interview on the same day.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "83cd4411e885cc8c44833a5c75fe3e81decd23a80f6762b1d34588ea523f8925",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220703051725id_/https://legis.wisconsin.gov/assembly/03/Tusler/media/1633/021121-representative-tusler-praises-audit-committee-for-election-audit.pdf",
+      "date": "2021-02-11",
+      "date_precision": "day",
+      "passage": "“I am pleased to hear that the Legislative Joint Audit Committee moved forward with their decision to examine how the 2020 general election was administered, and the overall election process. When I was Chair of the Assembly Committee on Campaigns and Elections, I heard from countless individuals about their concerns over numerous election irregularities in the 2020 general election. I am disappointed that Governor Evers and Attorney General Kaul did not take action regarding evidence brought forward in the December 11, 2020 hearing in my committee. It is my hope that the non-partisan Legislative Audit Bureau will follow through with many of the reasonable suspicions heard during the December 11th election investigation hearing. I trust they will take an unbiased look at these allegations in a neutral way, and come to a conclusion once all the facts have been examined.",
+      "note": "Own statement on the audit of the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -615,6 +695,21 @@
       ],
       "found": 3,
       "at": "2026-11-10T22:15:40.351Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://upnorthnewswi.com/2020/11/13/gop-rep-in-charge-of-baseless-election-investigation-cant-imagine-need-to-overturn-results/",
+        "opened by script: https://urbanmilwaukee.com/2020/11/12/rep-tusler-says-election-inquiry-for-transparency/",
+        "opened by script: https://web.archive.org/web/20220703051725id_/https://legis.wisconsin.gov/assembly/03/Tusler/media/1633/021121-representative-tusler-praises-audit-committee-for-election-audit.pdf"
+      ],
+      "found": 4,
+      "at": "2026-12-24T00:06:33.507Z",
       "by": "source-collector"
     }
   ]

@@ -467,6 +467,26 @@
           "sha256": "50c682283255b193e4b97107991d62678cb6783d79626a797a99a6a76a44b8db"
         }
       }
+    },
+    {
+      "id": "48f35263835820c0904419cc5487c66b6ce72c7b16b988ff5909773e43fcdd7d",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20210131092213id_/https://legis.wisconsin.gov/assembly/40/petersen/petersens-e-press/facts-of-the-40th/ensuring-every-legal-vote-counts/",
+      "date": "2020-11-20",
+      "date_precision": "day",
+      "passage": "Without regarding one’s political beliefs, having faith in the legitimacy of elections is vital to our democracy. Therefore, the Assembly Committee on Campaigns and Elections is conducting a thorough examination using its investigatory powers under Wisconsin SS 13.31 to review how the election was administered.",
+      "note": "Own web page on the review of the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.508Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -483,6 +503,19 @@
       "found": 13,
       "at": "2026-10-28T23:15:12.782Z",
       "by": "identity-wi-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20210131092213id_/https://legis.wisconsin.gov/assembly/40/petersen/petersens-e-press/facts-of-the-40th/ensuring-every-legal-vote-counts/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:06:33.508Z",
+      "by": "source-collector"
     }
   ]
 }

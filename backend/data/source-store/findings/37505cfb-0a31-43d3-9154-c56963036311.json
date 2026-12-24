@@ -1,6 +1,47 @@
 {
   "politician_id": "37505cfb-0a31-43d3-9154-c56963036311",
-  "findings": [],
+  "findings": [
+    {
+      "id": "aed1a9e80f3d53054caa6b0abd571100f0cf3a924d8f8301af73ceff59ce869e",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20211203182000id_/https://www.cityofmadison.com/news/statement-of-mayor-rhodes-conway-on-gableman-investigation",
+      "date": "2021-12-02",
+      "date_precision": "day",
+      "passage": "We here in Madison remain ready to share the details of how we ran a safe and fair election during a global pandemic before the legislative committee where taxpayers can see how their money is being spent.",
+      "note": "Own statement on the review of the 2020 election; archived copy, the city has since removed the page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "35bb16eb1f9dea8de24cb5be7583c4d5197458fcc8d973e175dd9bffdb7e77fc",
+      "kind": "own-words",
+      "url": "https://pbswisconsin.org/watch/here-and-now/madison-mayor-election-probe-subpoena-threat-wxmnkw/",
+      "date": "2021-12-10",
+      "date_precision": "day",
+      "passage": "What would you say about the 2020 election in Madison? Satya Rhodes-Conway: I would say that our clerks and our poll workers did a remarkably good job running a safe, fair, and transparent election in the middle of a global pandemic.",
+      "note": "Answer in a television interview, printed with the question.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -18,6 +59,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20211203182000id_/https://www.cityofmadison.com/news/statement-of-mayor-rhodes-conway-on-gableman-investigation",
+        "opened by script: https://pbswisconsin.org/watch/here-and-now/madison-mayor-election-probe-subpoena-threat-wxmnkw/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T00:06:33.507Z",
+      "by": "source-collector"
     }
   ]
 }

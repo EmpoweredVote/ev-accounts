@@ -651,6 +651,26 @@
           "sha256": "623b89b606cfd9f7d718fe1fe40c25440e25ddd2d3bb71c60d7ad3cf0f634fa3"
         }
       }
+    },
+    {
+      "id": "161601d63d32683430714e300bec564adb28e3efea26dbae732f10ff48068cbb",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20240416111229id_/https://legis.wisconsin.gov/assembly/35/callahan/media/4dbfj1vk/112921-rep-callahan-fully-backs-gableman-investigation.pdf",
+      "date": "2021-11-29",
+      "date_precision": "day",
+      "passage": "“The reports from the LAB and RCSO have shown us that we need to continue investigating this matter until completion. Justice Gableman will continue his investigation into violations of state election law, regardless of what Governor Evers, Attorney General Kaul, and other legislative Democrats do or say. As the LAB and RCSO have already investigated, the Wisconsin Elections Commission has been extremely mismanaged.",
+      "note": "Own statement on the review of the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -718,6 +738,19 @@
       ],
       "found": 2,
       "at": "2026-11-10T22:15:40.218Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20240416111229id_/https://legis.wisconsin.gov/assembly/35/callahan/media/4dbfj1vk/112921-rep-callahan-fully-backs-gableman-investigation.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:06:33.507Z",
       "by": "source-collector"
     }
   ]

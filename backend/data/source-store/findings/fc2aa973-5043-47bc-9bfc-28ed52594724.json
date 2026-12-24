@@ -434,6 +434,90 @@
         "fetched_at": "2026-11-10T22:15:40.221Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4dd6a075196f07d23f7ba59b0fd54c82c551c602e01dd2c46239b52c9c931113",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20201217211909id_/https://legis.wisconsin.gov/senate/33/kapenga/media/1256/letter-to-gov-evers-regarding-2020-election.pdf",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "passage": "There is one thing that is crystal clear from the 2020 election: that exploitation of our election laws in Wisconsin have fomented distrust and concern among the electorate. As you know, on December 11th, 2020 the Senate Committee on Elections, Ethics and Rural Issues and Assembly Committee on Campaigns and Elections held a joint public hearing on the 2020 general election. It was critical that the legislature take an opportunity to illuminate the significant flaws that occurred.",
+      "act": "signed",
+      "motion": "Signed: letter of 15 Wisconsin state senators and senators-elect to the Governor on the 2020 election, December 17, 2020",
+      "note": "Letter to the Governor, signed by 15 state senators and senators-elect, each named under it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.504Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ac8cf74fb093b6347d77aab358e14b44f1a5b038e677a5799f500b2fdc0c4bb1",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20210202052809id_/https://legis.wisconsin.gov/senate/33/kapenga/media/1260/senator-kapenga-statement-on-capitol-protest.pdf",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“I know that people are extremely frustrated by this election, and there have to be changes made to ensure the integrity of the election system.",
+      "note": "Own statement on January 6, 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.504Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fdc7edb8324aebcde88c439a4c284285eaf078ce181a32dd36832076a911c1f8",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20210626182409id_/https://legis.wisconsin.gov/senate/33/Kapenga/news/press-releases/senator-kapenga-s-letter-to-president-trump/",
+      "date": "2021-06-26",
+      "date_precision": "day",
+      "passage": "Prior to owning several businesses, I was an auditor, so I understand the importance of this being done to determine what took place in the last election.",
+      "note": "Own open letter to the former president on the audit of the election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.504Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3009fe0fbf885f1d191c2483e8f7a5866ee279c7189d1f03756c2181df46d5ba",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20211031064417id_/https://legis.wisconsin.gov/senate/33/kapenga/news/press-releases/senate-leaders-to-launch-election-investigation-following-audit/",
+      "date": "2021-10-25",
+      "date_precision": "day",
+      "passage": "The audit findings released on October 21st paint a grim picture of the Wisconsin Election Commission (WEC) and their careless administration of election law in Wisconsin. The audit shows numerous failures within WEC which undermined the free, fair, and transparent elections Wisconsinites deserve.",
+      "act": "signed",
+      "motion": "Joint statement: three Wisconsin Senate leaders on the audit of the 2020 election, October 25, 2021",
+      "note": "Joint statement of three Senate leaders, named at its head. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.504Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -501,6 +585,22 @@
       ],
       "found": 1,
       "at": "2026-11-10T22:15:40.221Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20201217211909id_/https://legis.wisconsin.gov/senate/33/kapenga/media/1256/letter-to-gov-evers-regarding-2020-election.pdf",
+        "opened by script: https://web.archive.org/web/20210202052809id_/https://legis.wisconsin.gov/senate/33/kapenga/media/1260/senator-kapenga-statement-on-capitol-protest.pdf",
+        "opened by script: https://web.archive.org/web/20210626182409id_/https://legis.wisconsin.gov/senate/33/Kapenga/news/press-releases/senator-kapenga-s-letter-to-president-trump/",
+        "opened by script: https://web.archive.org/web/20211031064417id_/https://legis.wisconsin.gov/senate/33/kapenga/news/press-releases/senate-leaders-to-launch-election-investigation-following-audit/"
+      ],
+      "found": 4,
+      "at": "2026-12-24T00:06:33.504Z",
       "by": "source-collector"
     }
   ]

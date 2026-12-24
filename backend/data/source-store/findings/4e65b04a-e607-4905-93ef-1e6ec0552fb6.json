@@ -602,6 +602,90 @@
         "fetched_at": "2026-12-23T08:23:22.273Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8d0726f61e87f3c684b44e82a9565502ad9fd49f4b21de880c71b4c13b4c9775",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20231204002537id_/https://legis.wisconsin.gov/assembly/23/andraca/media/1340/dem-letter-to-vos-gableman-3822.pdf",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "last week’s testimony in the Assembly Committee on Campaigns and Elections from Mike Gableman - who you personally selected to be your Special Counsel - has further emboldened those who seek to unlawfully overturn the results of the 2020 election. In the same hearing, Mr. Gableman endorsed legal theories that have been repeatedly debunked and policy approaches that you have personally dismissed.",
+      "act": "signed",
+      "motion": "Signed: letter of Wisconsin legislators to the Assembly Speaker on the review of the 2020 election, March 8, 2022",
+      "note": "Letter to the Speaker of the Assembly. Every signer is named under it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.505Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f7d0bdc6db9f65817a913ba61a5c11996a38a4c27c652d597aad4954623debb2",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20220802014118id_/https://legis.wisconsin.gov/assembly/66/neubauer/media/1247/21722-for-immediate-release_-democratic-leaders-force-republicans-to-be-honest-about-2020-election-1.pdf",
+      "date": "2022-02-17",
+      "date_precision": "day",
+      "passage": "“Over the past year and a half, audits, recounts, official canvasses, and court cases have all repeatedly demonstrated that our 2020 elections were safe, secure, and accurate. Meanwhile, Republicans have failed to accept reality and continued to spread misinformation about the 2020 election.",
+      "act": "signed",
+      "motion": "Joint statement: Wisconsin Assembly leaders on the resolution to recall the 2020 electors, February 17, 2022",
+      "note": "Joint release of the caucus leaders and two more members; the offices of all six are named at its head as those giving the statement. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.505Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "16f1c4475fbf4a6204ab5c08259bd5a6951ec0ca91b4ab8d044e00068567aa69",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220626115243id_/https://legis.wisconsin.gov/assembly/66/neubauer/media/1261/2322-neubauer-press-ii-statement-on-robin-vos-memo-on-overturning-the-2020-election-1.pdf",
+      "date": "2022-02-03",
+      "date_precision": "day",
+      "passage": "“President Biden won Wisconsin in a fair and free election, but Robin Vos has fanned the flames of misinformation to sow doubt among Wisconsinites.",
+      "note": "Own statement as leader of a caucus.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.505Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "58a56d0d029c90c8a92e998ad79488649cd2135afad3769ee9b1916b148b40f3",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20221031161118id_/https://legis.wisconsin.gov/assembly/66/neubauer/media/1313/neubauer-press-__-rep-neubauer-responds-to-speaker-vos-firing-michael-gableman-1.pdf",
+      "date": "2022-08-12",
+      "date_precision": "day",
+      "passage": "Republican leadership needs to take responsibility for the damage they’ve done to our democracy and make clear that the 2020 election was fair and secure.",
+      "note": "Own statement on the end of the review of the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.505Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -801,6 +885,22 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20231204002537id_/https://legis.wisconsin.gov/assembly/23/andraca/media/1340/dem-letter-to-vos-gableman-3822.pdf",
+        "opened by script: https://web.archive.org/web/20220802014118id_/https://legis.wisconsin.gov/assembly/66/neubauer/media/1247/21722-for-immediate-release_-democratic-leaders-force-republicans-to-be-honest-about-2020-election-1.pdf",
+        "opened by script: https://web.archive.org/web/20220626115243id_/https://legis.wisconsin.gov/assembly/66/neubauer/media/1261/2322-neubauer-press-ii-statement-on-robin-vos-memo-on-overturning-the-2020-election-1.pdf",
+        "opened by script: https://web.archive.org/web/20221031161118id_/https://legis.wisconsin.gov/assembly/66/neubauer/media/1313/neubauer-press-__-rep-neubauer-responds-to-speaker-vos-firing-michael-gableman-1.pdf"
+      ],
+      "found": 4,
+      "at": "2026-12-24T00:06:33.505Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -357,6 +357,26 @@
           "sha256": "50c682283255b193e4b97107991d62678cb6783d79626a797a99a6a76a44b8db"
         }
       }
+    },
+    {
+      "id": "846b3a4496e9c71ad56cdc1270d93760b1a9af651d9f79299eb3b4387fef1ee2",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220626194721id_/https://legis.wisconsin.gov/assembly/21/rodriguez/media/eupdates/11-19-20.html",
+      "date": "2020-11-19",
+      "date_precision": "day",
+      "passage": "As a state, Wisconsin continues to have one of the best election systems in the country. Following the November 3 rd election, there have been many allegations of fraud and irregularities. Because the public expects an election system above reproach, Assembly Speaker Robin Vos has called on the Assembly Committee on Campaigns and Elections to use its statutory powers under Wisconsin ss. 13.31 to review how the election was administered.",
+      "note": "Own newsletter on the review of the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.508Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -373,6 +393,19 @@
       "found": 8,
       "at": "2026-10-28T23:15:12.783Z",
       "by": "identity-wi-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20220626194721id_/https://legis.wisconsin.gov/assembly/21/rodriguez/media/eupdates/11-19-20.html"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:06:33.508Z",
+      "by": "source-collector"
     }
   ]
 }
