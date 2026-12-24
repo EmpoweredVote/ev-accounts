@@ -1,0 +1,65 @@
+{
+  "id": "US-S-3172-2020",
+  "scope": "federal",
+  "title": "S 3172 (116th Congress): Black Lung Benefits Disability Trust Fund Solvency Act of 2020",
+  "urls": [
+    "https://www.congress.gov/bill/116th-congress/senate-bill/3172",
+    "https://www.govinfo.gov/bulkdata/BILLS/116/2/s/BILLS-116s3172is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "116 S3172 IS: Black Lung Benefits Disability Trust Fund Solvency Act of 2020 U.S. Senate 2020-01-09 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II 116th CONGRESS 2d Session S. 3172 IN THE SENATE OF THE UNITED STATES January 9, 2020 Mr. Manchin (for himself, Mr. Jones, Mr. Kaine, Mr. Brown, Mr. Warner, and Mr. Casey) introduced the following bill; which was read twice and referred to the Committee on Finance A BILL To amend the Internal Revenue Code of 1986 to ensure the solvency of the Black Lung Disability Trust Fund by extending the excise tax on coal. 1. Short title This Act may be cited as the Black Lung Benefits Disability Trust Fund Solvency Act of 2020. 2. Extension of black lung disability trust fund excise tax (a) In general Section 4121(e)(2)(A) of the Internal Revenue Code of 1986 is amended by striking December 31, 2020 and inserting December 31, 2030. (b) Effective date The amendments made by this section shall apply on and after the first day of the first calendar month beginning after the date of the enactment of this Act.",
+  "sponsors": [
+    {
+      "name": "Joseph Manchin",
+      "role": "prime",
+      "version": "introduced 2020-01-09"
+    },
+    {
+      "name": "Doug Jones",
+      "role": "co",
+      "version": "cosponsor 2020-01-09"
+    },
+    {
+      "name": "Tim Kaine",
+      "politician_id": "8cffe7a0-b56c-42fe-adbf-f57d63589973",
+      "role": "co",
+      "version": "cosponsor 2020-01-09"
+    },
+    {
+      "name": "Sherrod Brown",
+      "politician_id": "56603da5-e7ad-48a9-8c77-259513869ed4",
+      "role": "co",
+      "version": "cosponsor 2020-01-09"
+    },
+    {
+      "name": "Mark Warner",
+      "politician_id": "85d27350-e1b6-45b8-aee3-509ca88c5af4",
+      "role": "co",
+      "version": "cosponsor 2020-01-09"
+    },
+    {
+      "name": "Bob Casey",
+      "role": "co",
+      "version": "cosponsor 2020-01-09"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.7",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+    "fetched_at": "2026-12-24T14:56:20.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-3172-2020.introduced.txt",
+      "sha256": "e3541df5bb62de58524ee13b32922b6327da7653a2d3bcd02dd2bf56b42a9a27"
+    }
+  }
+}

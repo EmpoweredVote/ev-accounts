@@ -2926,6 +2926,110 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "769e439e72ad4e3e866162617dd0c81555c4fc0a7926f1e0818f466c2e13361f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3876",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3876-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-07-23",
+      "note": "co sponsor of US-HR-3876-2019 (cosponsor 2019-07-23): HR 3876 (116th Congress): Black Lung Benefits Disability Trust Fund Solvency Act.",
+      "subjects": [
+        "Extends the higher coal excise tax rate through 2029"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:56:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-3876-2019.introduced.txt",
+          "sha256": "f8feffab551e35f0222b837559bf7b533dd7e15fe95bdb974b199a8b77d18335"
+        }
+      }
+    },
+    {
+      "id": "544c2d8f1ac95eb0116baed7ba400183c6508becf93ec515f60934188dcdf865",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6462",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6462-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-01-20",
+      "note": "co sponsor of US-HR-6462-2022 (cosponsor 2022-01-20): HR 6462 (117th Congress): Black Lung Benefits Disability Trust Fund Solvency Act of 2022.",
+      "subjects": [
+        "Extends the coal excise tax for ten years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:56:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-6462-2022.introduced.txt",
+          "sha256": "fa9b9b2d4192d279d9a552bd737f9f887f9d8d986827d6f59754ec95320fce06"
+        }
+      }
+    },
+    {
+      "id": "f9fa0d0552a71bdc8979064184f2b1bce4eaf1adbfb837ea659db83e84e14f40",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/7700",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7700-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-07-21",
+      "note": "co sponsor of US-HR-7700-2020 (cosponsor 2020-07-21): HR 7700 (116th Congress): COVID–19 Mine Worker Protection Act.",
+      "subjects": [
+        "Mine operators, coal included, must adopt an infectious disease control plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:59:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-7700-2020.introduced.txt",
+          "sha256": "b1911c0c9b2c2a2d426966d4b7f6d3f8af52542934b1821a10c54c3f91ed4cc7"
+        }
+      }
+    },
+    {
+      "id": "7447ee492670b22ed2003b25a6dbfce2b8eef73fcaccab13a5da33718a8c95a1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1903",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1903-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-02-06",
+      "note": "co sponsor of US-HR-1903-2017 (cosponsor 2018-02-06): HR 1903 (115th Congress): Robert C. Byrd Mine Safety Protection Act of 2017.",
+      "subjects": [
+        "Requires underground coal mine operators to sample dust for explosion risk"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:00:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-1903-2017.introduced.txt",
+          "sha256": "8f69c25c49801fd3c50260d4a195626a9d989723a9759db7140b48b535a09e82"
+        }
+      }
     }
   ],
   "searches": [

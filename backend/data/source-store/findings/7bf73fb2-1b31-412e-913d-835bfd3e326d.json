@@ -2272,6 +2272,58 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "58a887c5b748268c634ee36ebc030b3748663ad35574fb0f4952f0e68662a218",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1903",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1903-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-02-13",
+      "note": "co sponsor of US-HR-1903-2017 (cosponsor 2018-02-13): HR 1903 (115th Congress): Robert C. Byrd Mine Safety Protection Act of 2017.",
+      "subjects": [
+        "Requires underground coal mine operators to sample dust for explosion risk"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:00:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-1903-2017.introduced.txt",
+          "sha256": "8f69c25c49801fd3c50260d4a195626a9d989723a9759db7140b48b535a09e82"
+        }
+      }
+    },
+    {
+      "id": "1ea3ef29ecb787c85ec2b3e2947b9ff11008cf0e3bd2df63b0bb7acfb3ac22d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2001",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2001-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-04-26",
+      "note": "co sponsor of US-HR-2001-2017 (cosponsor 2017-04-26): HR 2001 (115th Congress): FRESHER Act of 2017.",
+      "subjects": [
+        "Removes the stormwater permit exemption for oil, gas and mining operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-2001-2017.introduced.txt",
+          "sha256": "04ef7c93527c32f5a489b2c59fa10e294b00c86a355989429b6a0772f3bac5af"
+        }
+      }
     }
   ],
   "searches": [

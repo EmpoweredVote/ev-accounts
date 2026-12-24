@@ -3644,6 +3644,136 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "64f696a3343a85855545bcff4dc3869c0ec2c2bc967c323d35cf1d2ca11c07fa",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1517",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1517-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-02-18",
+      "note": "co sponsor of US-HR-1517-2021 (cosponsor 2022-02-18): HR 1517 (117th Congress): Ending Taxpayer Welfare for Oil and Gas Companies Act of 2021.",
+      "subjects": [
+        "Raises onshore oil and gas royalty rates to 18.75 percent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:58:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-1517-2021.rh.txt",
+          "sha256": "7f2b24075dd6f290b847e24c8ee8a3a76e4fa301facd204b3d4b8f59dcdd3bff"
+        }
+      }
+    },
+    {
+      "id": "60a2301b20bbe595f42feeffcae25627e7864e033c9b8da32a41eb9aad2086c5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/646",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-646-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-05-13",
+      "note": "co sponsor of US-HR-646-2021 (cosponsor 2021-05-13): HR 646 (117th Congress): COVID–19 Mine Worker Protection Act.",
+      "subjects": [
+        "Mine operators, coal included, must adopt an infectious disease control plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:59:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-646-2021.introduced.txt",
+          "sha256": "d3cc3fe04570e97a4fb37a956ad8085f7bf8fb52cadaa73aa193495a2256eff3"
+        }
+      }
+    },
+    {
+      "id": "b489ed79ef2375f1a8649fb916a41addf2c1dece3a32b962cdd279b5987eaee5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4636",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4636-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-12-13",
+      "note": "co sponsor of US-HR-4636-2017 (cosponsor 2017-12-13): HR 4636 (115th Congress): Prioritizing Energy-Efficient Renewables Act of 2017.",
+      "subjects": [
+        "ends the deduction for intangible drilling costs for oil and gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:00:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-4636-2017.introduced.txt",
+          "sha256": "64c54033ae17888da86bce4336e6e58f91da6683537c475de63a8aadf205568b"
+        }
+      }
+    },
+    {
+      "id": "e3ae71afb8547061817c4a2ac93ab6db0feda1734fba585e520f7a5fd54fa705",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2001",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2001-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-04-06",
+      "note": "co sponsor of US-HR-2001-2017 (cosponsor 2017-04-06): HR 2001 (115th Congress): FRESHER Act of 2017.",
+      "subjects": [
+        "Removes the stormwater permit exemption for oil, gas and mining operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-2001-2017.introduced.txt",
+          "sha256": "04ef7c93527c32f5a489b2c59fa10e294b00c86a355989429b6a0772f3bac5af"
+        }
+      }
+    },
+    {
+      "id": "78aa55e296a9407c6cc036d1d18ae34c0d4868ce9b7d62ce82af7a288e173865",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/4007",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4007-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-07-25",
+      "note": "co sponsor of US-HR-4007-2019 (cosponsor 2019-07-25): HR 4007 (116th Congress): FRESHER Act of 2019.",
+      "subjects": [
+        "Strikes the Clean Water Act stormwater permit exemption for oil, gas and mining operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-22T19:31:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4007-2019.introduced.txt",
+          "sha256": "edd787bc2084b9a0c9fecbe0606040dbad21a69b067ec5ba899e8bd29c2505f6"
+        }
+      }
     }
   ],
   "searches": [

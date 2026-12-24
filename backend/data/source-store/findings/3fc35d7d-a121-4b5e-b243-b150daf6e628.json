@@ -3365,6 +3365,110 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9be31269b50b6c70e79d51f35c758faa0a4b1e71cdd789f9bd2faa687dc51794",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6462",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6462-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-03",
+      "note": "co sponsor of US-HR-6462-2022 (cosponsor 2022-03-03): HR 6462 (117th Congress): Black Lung Benefits Disability Trust Fund Solvency Act of 2022.",
+      "subjects": [
+        "Extends the coal excise tax for ten years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:56:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-6462-2022.introduced.txt",
+          "sha256": "fa9b9b2d4192d279d9a552bd737f9f887f9d8d986827d6f59754ec95320fce06"
+        }
+      }
+    },
+    {
+      "id": "a1a3369febc3f94e73f42dfad1dbcf4829a9eed19abeec8132563b863dbe04b6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4888",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4888-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-01-29",
+      "note": "co sponsor of US-HR-4888-2018 (cosponsor 2018-01-29): HR 4888 (115th Congress): Safe COAST Act.",
+      "subjects": [
+        "Writes offshore production safety and well control rules into law"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:57:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-4888-2018.introduced.txt",
+          "sha256": "7132ac45b06fc9129aa790ed08077e7e0594e05ae8d636a804f673bd59b7b006"
+        }
+      }
+    },
+    {
+      "id": "9a41372e4249d13395bfd2906a09714d54a36fb8d1f1ffd9277610bcf3ebdea2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1903",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1903-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-04-05",
+      "note": "co sponsor of US-HR-1903-2017 (cosponsor 2017-04-05): HR 1903 (115th Congress): Robert C. Byrd Mine Safety Protection Act of 2017.",
+      "subjects": [
+        "Requires underground coal mine operators to sample dust for explosion risk"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:00:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-1903-2017.introduced.txt",
+          "sha256": "8f69c25c49801fd3c50260d4a195626a9d989723a9759db7140b48b535a09e82"
+        }
+      }
+    },
+    {
+      "id": "d10910808520267af37fbd9e7a79ef0478582006cbca2c927f85e51958c92500",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2001",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2001-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-09-05",
+      "note": "co sponsor of US-HR-2001-2017 (cosponsor 2017-09-05): HR 2001 (115th Congress): FRESHER Act of 2017.",
+      "subjects": [
+        "Removes the stormwater permit exemption for oil, gas and mining operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-2001-2017.introduced.txt",
+          "sha256": "04ef7c93527c32f5a489b2c59fa10e294b00c86a355989429b6a0772f3bac5af"
+        }
+      }
     }
   ],
   "searches": [

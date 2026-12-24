@@ -2488,6 +2488,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8f754084a8e56325778ca513ae4b71f4b94d8e7a5f2c029535e71dfc7d7662ec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1517",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1517-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-05-20",
+      "note": "co sponsor of US-HR-1517-2021 (cosponsor 2021-05-20): HR 1517 (117th Congress): Ending Taxpayer Welfare for Oil and Gas Companies Act of 2021.",
+      "subjects": [
+        "Raises onshore oil and gas royalty rates to 18.75 percent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:58:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-1517-2021.rh.txt",
+          "sha256": "7f2b24075dd6f290b847e24c8ee8a3a76e4fa301facd204b3d4b8f59dcdd3bff"
+        }
+      }
     }
   ],
   "searches": [

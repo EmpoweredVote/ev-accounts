@@ -898,6 +898,32 @@
           "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
         }
       }
+    },
+    {
+      "id": "a014076dd946db93e67cba307c5fc0ab5c559a19d783d84278df002e58783617",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=H&type=B&bn=113",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-113-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-113-2017 (LegiScan sponsor list): In unconventional gas well fee, repealing expiration; and providing for imposition of tax, for registration, for meters, for assessments, for time for assessment, for extension of assessment period, for reassessments, for interest, for penalties, for criminal acts, for abatement of additions or penalties, for bulk and auction sales, for collection upon failure to request reassessment, review or appeal, for tax liens, for tax suit reciprocity, for service, for refunds, for refund petition, for rules and regulations, for recordkeeping, for examinations, for unauthorized disclosure, for cooperation with other governments, for bonds and for deposit of proceeds..",
+      "subjects": [
+        "Imposes a new severance tax on gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:06:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/PA-HB-113-2017.introduced.txt",
+          "sha256": "0c3d2b780678b84dbef299fec97a3b379869045504cb8aae4d51e4bdbcba3d88"
+        }
+      }
     }
   ],
   "searches": [

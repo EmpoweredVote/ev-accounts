@@ -3321,6 +3321,162 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bccb2505a33d2f1196a195473e6ca925130f6b13231872ee02539f9f3ace2dfe",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7061",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7061-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-11-14",
+      "note": "co sponsor of US-HR-7061-2022 (cosponsor 2022-11-14): HR 7061 (117th Congress): Big Oil Windfall Profits Tax Act.",
+      "subjects": [
+        "Puts a per-barrel windfall profits tax on large crude oil producers and importers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:56:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-7061-2022.introduced.txt",
+          "sha256": "65a441a2ad0da1d4cc62790fd582a95a791fa0468dda439ac1abbe4c9aa4f771"
+        }
+      }
+    },
+    {
+      "id": "58d71437aa08b09fa051855f3f98ac564e1e02e55f9f2947c57bd29014ee8462",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/383",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-383-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-26",
+      "note": "co sponsor of US-HR-383-2025 (cosponsor 2025-03-26): HR 383 (119th Congress): End Oil and Gas Tax Subsidies Act of 2025.",
+      "subjects": [
+        "Ends the deduction for intangible drilling costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:58:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-383-2025.introduced.txt",
+          "sha256": "27429a3a8275e70daf9fa9956513a53a583480398300054b929c26775232241f"
+        }
+      }
+    },
+    {
+      "id": "764679643284986b82f8acac0bb6bcba9ee8892cb90a1d730f5319dbbfb8eeb7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2102",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2102-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-01-19",
+      "note": "co sponsor of US-HR-2102-2021 (cosponsor 2022-01-19): HR 2102 (117th Congress): End Polluter Welfare Act of 2021.",
+      "subjects": [
+        "Ends the tax credit for oil and gas from marginal wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:58:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-2102-2021.introduced.txt",
+          "sha256": "9852660ecf1d6ea5dee6d7f11e2b83a83f81e7e2961d245613a00da267f99977"
+        }
+      }
+    },
+    {
+      "id": "b489ed79ef2375f1a8649fb916a41addf2c1dece3a32b962cdd279b5987eaee5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4636",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4636-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-12-13",
+      "note": "co sponsor of US-HR-4636-2017 (cosponsor 2017-12-13): HR 4636 (115th Congress): Prioritizing Energy-Efficient Renewables Act of 2017.",
+      "subjects": [
+        "ends the deduction for intangible drilling costs for oil and gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:00:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-4636-2017.introduced.txt",
+          "sha256": "64c54033ae17888da86bce4336e6e58f91da6683537c475de63a8aadf205568b"
+        }
+      }
+    },
+    {
+      "id": "3a8e11f55cce43874b10870890e90d74ac312a93651d8501068645ef7b709fae",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2001",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2001-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-04-08",
+      "note": "co sponsor of US-HR-2001-2017 (cosponsor 2017-04-08): HR 2001 (115th Congress): FRESHER Act of 2017.",
+      "subjects": [
+        "Removes the stormwater permit exemption for oil, gas and mining operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-2001-2017.introduced.txt",
+          "sha256": "04ef7c93527c32f5a489b2c59fa10e294b00c86a355989429b6a0772f3bac5af"
+        }
+      }
+    },
+    {
+      "id": "e0342a4a7dc7f187d8874dc2982f7b50c03464873856733c21a12dcc12b3b820",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2133",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2133-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-23",
+      "note": "co sponsor of US-HR-2133-2021 (cosponsor 2021-03-23): HR 2133 (117th Congress): FRESHER Act of 2021.",
+      "subjects": [
+        "Ends the stormwater permit exemption for oil, gas and mining operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-2133-2021.introduced.txt",
+          "sha256": "547b63fe7e833b3b3fa36b84082789850b86c7c5bc773b19d54bd946db1bdd45"
+        }
+      }
     }
   ],
   "searches": [
