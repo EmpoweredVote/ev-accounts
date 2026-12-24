@@ -1405,6 +1405,26 @@
           "sha256": "58611833a9e2a822232e152d1787c22aa4517caa89fbca4b8c8b0981aee0988e"
         }
       }
+    },
+    {
+      "id": "355c34a354419d3f5231f4a53e6f832eda4f5738f1145c868cba9127c37b8ab2",
+      "kind": "own-words",
+      "url": "https://www.russdiamond.vote/ci201226.php",
+      "date": "2020-12-26",
+      "date_precision": "day",
+      "passage": "The wholesale cheating scheme outlined above has in fact spawned a failed election, and it needs to be addressed. The General Assembly can now appoint a new slate of presidential electors because of this failure. We can appoint them at any time. I have already laid the groundwork for this remedy by drafting a joint resolution to this effect.",
+      "note": "From an article on the own campaign site headed \"Cheating the Presidential Election\". It says rules were broken by officials (\"wholesale cheating in the presidential election... This is where we're at in Pennsylvania\").",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T15:48:43.427Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1556,6 +1576,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.russdiamond.vote/ci201226.php"
+      ],
+      "found": 1,
+      "at": "2026-12-24T15:48:43.427Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1745,6 +1745,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "07bb903a1442e16ba243956fc2a5f6efe24cd49e25b6743fc051684d16b25c3d",
+      "kind": "own-words",
+      "url": "https://www.bridgemi.com/guest-commentary/opinion-michigan-gops-election-integrity-bills-are-21st-century-jim-crow",
+      "date": "2021-03-30",
+      "date_precision": "day",
+      "passage": "It has been more than 140 days since the 2020 presidential election took place, and only slightly fewer days since President Joe Biden was declared its outright winner. Not only was there record turnout for the election (during a pandemic), but it was also the most secure in history.",
+      "note": "From an opinion article signed by Geiss.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T15:48:43.426Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1890,6 +1910,19 @@
       "found": 1,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.bridgemi.com/guest-commentary/opinion-michigan-gops-election-integrity-bills-are-21st-century-jim-crow"
+      ],
+      "found": 1,
+      "at": "2026-12-24T15:48:43.426Z",
+      "by": "source-collector"
     }
   ]
 }

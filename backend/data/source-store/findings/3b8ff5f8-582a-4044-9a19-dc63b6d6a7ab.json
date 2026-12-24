@@ -1622,6 +1622,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c7f3758c9311f1ead138c32f152db5b65f072ae119e8377f518bfe157c829dc8",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/mark-baisley/",
+      "date": "2026-10-15",
+      "date_precision": "day",
+      "passage": "I never said that it did not come out the way it was supposed to have come out. I’m fine with the way it came out",
+      "note": "Answer in a broadcast interview or debate, to \"If Coloradans cannot count on Mark Baisley to tell them the truth about something as simple and basic as who won the 2020 election, how can they trust that you’ll tell them the truth about anything?\" The other speaker then says Baisley is \"on the record voting that the election was illegitimate\". The date is that of the page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T15:48:43.426Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1754,6 +1774,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.rawstory.com/mark-baisley/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T15:48:43.426Z",
+      "by": "source-collector"
     }
   ]
 }
