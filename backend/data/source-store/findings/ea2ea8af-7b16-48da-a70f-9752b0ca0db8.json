@@ -233,6 +233,26 @@
         "fetched_at": "2026-12-24T05:13:20.455Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f347a12b62e6d0b066055200cfc4d16d15a41b8acb773fb3eb2afd0d63c5c775",
+      "kind": "own-words",
+      "url": "https://sentinelcolorado.com/1gridelex/colorado-votes-2022-both-polis-and-ganahl-focus-on-polis-record-in-pitch-for-colorado-governor/",
+      "date": "2022-10-18",
+      "date_precision": "day",
+      "passage": "Do you believe the 2020 Presidential Election was absent of widespread fraud and fairly won by Joe Biden? Yes",
+      "note": "Written answer of Jared Polis to a candidate questionnaire of the Sentinel (Aurora, Colorado). The page prints the question and then the answer, \"Yes\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.569Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -297,6 +317,19 @@
       "found": 2,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://sentinelcolorado.com/1gridelex/colorado-votes-2022-both-polis-and-ganahl-focus-on-polis-record-in-pitch-for-colorado-governor/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:57:12.569Z",
+      "by": "source-collector"
     }
   ]
 }

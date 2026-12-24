@@ -131,6 +131,8 @@ word for word from it (checked by script, 130 of 130), so a measure listed here 
   free and fair election"; and the Berkeley City Council resolution of 2021-03-09, which speaks of "baseless, evidence-free allegations" and of states "won by President-elect Joseph R. Biden". No rung: the joint
   statement of Wisconsin legislators of 2022-01-06, which speaks of "lies about election fraud"; and, by three of four, Anne Arundel County Resolution 5-21 (2021), which says Trump lost the "certified results" and
   speaks of "a free and fair election" only in general.
+  Also _(2026-12-24, step 30; four of four)_, rung 3: the letter of 27 South Dakota legislators and legislators-elect to their members of Congress of 2020-12-08, which counts "votes in question" in six states
+  and asks to reject those states' electoral votes "prior to the completion of the forensic audit".
 
 **Records that pick no rung:**
 - A vote to object to a state's electoral votes, with no stated reason → `direction-only` _(ruled 2026-12-22)_. With a
