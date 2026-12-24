@@ -129,6 +129,14 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
   coder's rulings sheet. 16 of the 38 seats came from newsroom lists that asked every candidate about 2020, so they are
   clearer than average. One fresh Opus reader per packet. One of the 3 misses was read once more and moved to a rung.
   Record: the local planning folder `s3-prep-2020-presidential-election/stage5/blind-check/`.
+- **Retired for `abortion`** (2026-12-24, under Chris Andrews' standing yes for this topic: "I want you to have blanket
+  permission on everything except when we need to decide on rung wording changes, otherwise try not to involve me"): blind
+  check run 1 agreed on 35 of 35 waiting seats (mark 34), of which 15 rest on own words alone (mark 15 of 15) and 20 are
+  local seats that rest on votes, bills or a signed court brief. 27 blanks with own words on file were mixed in and none
+  was given a rung (limit 1). The marks were set before the reading. Three fresh Opus readers, each with part of the list
+  and the bill texts, but no bill table. 13 of the 15 seats had already been agreed by two readers, so the check shows
+  repeatability on clear cases, and six local seats rest on the same brief. Record: the local planning folder
+  `s3-prep-abortion/stage5/blind-check/`.
 ### A vote on the record carries a joint seat (stage5.joint-seat)
 - **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
   or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does
