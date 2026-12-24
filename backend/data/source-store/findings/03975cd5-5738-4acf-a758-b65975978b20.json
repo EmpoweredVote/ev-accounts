@@ -489,6 +489,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c975b4a595cef7af865858b50685b892c254f8d59558fb637f6eb85b27ccaf9d",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2022/10/17/kansas-house-election-integrity-184366/",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "Joe Biden is the duly elected President of the United States, and I am absolutely confident in the integrity of Kansas elections. President Biden defeated Donald Trump by nearly 7 million votes and topped him 306-232 in the Electoral College. There has been no evidence of widespread voter fraud. Any claims otherwise are based on disinformation. Attempts to discredit the security of our elections and violently overthrow their results are two of the greatest modern threats to our democracy.",
+      "note": "Lindsay Vaughn (printed \"Linsday Vaughn\"), written answer to a candidate questionnaire. The page prints the question: \"Do you believe former President Donald Trump’s claim that the 2020 election was “stolen” from him? Are you confident in the integrity of our election system in Kansas?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.675Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -620,6 +640,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2022/10/17/kansas-house-election-integrity-184366/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:59.675Z",
+      "by": "source-collector"
     }
   ]
 }
