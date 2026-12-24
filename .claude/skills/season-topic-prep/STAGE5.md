@@ -145,6 +145,11 @@ sessions load sitting members only, ADR 0010), members whose Open States vote ha
 with no LegiScan link in a LegiScan session. Those keep their hand finding. WA gun-policy, 2026-12-05: 117 roll calls
 paired, 0 not matched, 0 disagree, 32 findings added, 371 hand only (14 people, all of those three kinds).
 
+**Service dates (2026-12-24, fossil-fuels step 9).** Before a state is coded, run `service_dates.py --topic <key> --people
+<openstates-people/data> --roster <tsv> --states <xx>` (tools README). It compares each stored act with the chamber and
+years the person served. Roll calls that print a surname only had given 12 Mississippi members the votes of a namesake;
+the desk check passed them, because the printed name was right. Look up each WRONG by hand: the list has gaps.
+
 **Earlier offices (2026-12-24, fossil-fuels step 21).** The pre-fill matches a vote only to the people of its own unit, so
 a member of Congress who sat in a state legislature has none of those votes on file. After each state's bills are in the
 store, and before federal is coded or coded again, run `earlier_offices.py --topic <key> --stage5 <stage5> --homes <tsv>`

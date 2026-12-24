@@ -2681,6 +2681,64 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "f0df1ec43d4953e65ae768f1f0fdca11d9e5ed4119363864432234a21b4eb71d",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2014-SB-1026",
+      "date": "2014-12-11",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-1026-2013",
+      "act": "nay",
+      "motion": "Senate Third Reading: Defeated Roll Call # 756",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Defeated Roll Call # 756, 2014-12-11: nay (tally 10–27); census gate: none.",
+      "subjects": [
+        "longer distance between wells and homes, and a limit on wells in larger cities and townships"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 9",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4885-2013.chaptered.txt",
+          "sha256": "1062edf50670243741d63cfa3f140bf921aefb697dfe6a14b8f32965a0b1c3ef"
+        }
+      }
+    },
+    {
+      "id": "fd5d4ba273afbb016b267c4b1f5b235ea41a905025c9c639c8dbaec28cfab1bf",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2013-HB-4885",
+      "date": "2014-03-19",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4885-2013",
+      "act": "yea",
+      "motion": "Senate Third Reading: Given Immediate Effect Roll Call # 114",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Given Immediate Effect Roll Call # 114, 2014-03-19: yea (tally 25–13); census gate: none.",
+      "subjects": [
+        "cuts the severance tax to 4 percent for oil and gas from carbon dioxide recovery projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 9",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4885-2013.chaptered.txt",
+          "sha256": "1062edf50670243741d63cfa3f140bf921aefb697dfe6a14b8f32965a0b1c3ef"
+        }
+      }
     }
   ],
   "searches": [

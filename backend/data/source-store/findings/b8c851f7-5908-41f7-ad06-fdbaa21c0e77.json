@@ -1113,6 +1113,64 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "64a0003dd50b0e2be46de3b5c4c413c6f05990db37595eec2e3fc27b3b082d6e",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/1300-1399/HB1350SG.pdf",
+      "date": "2018-02-01",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1350-2018",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS House, Passage, 2018-02-01: yea (tally 116–0); census gate: near-unanimous.",
+      "subjects": [
+        "Extends the reduced severance tax rate for horizontally drilled oil and gas wells from 2018 to 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 9",
+        "fetched_at": "2026-12-24T00:55:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1350-2018.comm-sub.txt",
+          "sha256": "9e146acf7d18fdef74e4fbb6beb5800556d03034e74147967e08fdbeb8e1e64f"
+        }
+      }
+    },
+    {
+      "id": "2791394e62863f866bfeca62a3b8043112877e33ab0832f7cf643dfd77e39756",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/1300-1399/HB1350SG.pdf",
+      "date": "2018-03-13",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1350-2018",
+      "act": "yea",
+      "motion": "Concurrence in Amendment From Senate",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS House, Concurrence in Amendment From Senate, 2018-03-13: yea (tally 117–0); census gate: near-unanimous.",
+      "subjects": [
+        "Extends the reduced severance tax rate for horizontally drilled oil and gas wells from 2018 to 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 9",
+        "fetched_at": "2026-12-24T00:55:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1350-2018.comm-sub.txt",
+          "sha256": "9e146acf7d18fdef74e4fbb6beb5800556d03034e74147967e08fdbeb8e1e64f"
+        }
+      }
     }
   ],
   "searches": [

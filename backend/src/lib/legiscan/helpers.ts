@@ -73,6 +73,8 @@ const NICKNAME_GROUPS: Array<[string, string]> = [
   ['judy', 'judith'],
   // education-library-books PA, 2026-12-23: LegiScan prints Sen. Art Haywood (SD-004) as "Arthur Haywood" (people_id 16957).
   ['art', 'arthur'],
+  // fossil-fuels MI, 2026-12-24: LegiScan prints Sen. Sam Singh (SD-028) as "Samir Singh" (people_id 14536).
+  ['sam', 'samir'],
 ];
 
 const NICKNAME_MAP: Map<string, Set<string>> = (() => {
