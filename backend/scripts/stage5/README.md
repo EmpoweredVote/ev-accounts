@@ -109,7 +109,7 @@ person's record and decides **only the plain cases**; an Opus coder decides the 
 | No usable rung act, but sponsorships | what the sponsored bills show is a reading |
 | A person the state's rulings name | a ruling about a person is applied by a coder |
 | A `per_vote` bill, when one of its rungs would change the result | a vote taken on an earlier text |
-| An office that is not a legislative seat; a bill of another legislature | the record may come from another office |
+| An office that is not a legislative seat; a bill of another legislature | the act is from an earlier office. It counts (codebook V5, 2026-12-24), but a reader weighs it against newer evidence. Never drop these acts to keep a person in the script lane |
 | A bill missing from the table or the store; a bill with an open flag | nothing to apply |
 | A record whose note says more than the plain facts; an act the rule does not read | doubts are flagged in notes |
 | Any other blank | only gated votes, No votes on both sides, or only no-rung bills |

@@ -79,6 +79,25 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - It changed coding results, so the codebook went to 0.5, with a small gold round on E2 cases.
 - **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Evidence rules, seatability test, pilots and the open" (ruled 2026-10-08), ruling §3 of `docs/superpowers/specs/2026-10-07-season3-design.md`; in the codebook from 0.5.
 - **Scope:** every topic and level.
+### Whole life, newest first
+- **Ruling:** evidence comes from a person's whole life: every office at any level of government, every campaign, every
+  job. Read the newest first. When two acts or statements conflict (the newer acts on the same thing in the other
+  direction, takes the older back, or the person says their view changed), the newer one governs. Newer evidence that
+  names no rung does not erase older evidence that does. A newer, milder act does not cancel a stronger one, also when
+  it sits on the middle rung: the furthest-act rule decides (a rung 5 act and a newer rung 3 act give rung 5). Acts on
+  both sides of the middle, with no conflict, stay BLANK `adjacent-chairs`. A topic ruling that names a pair of acts
+  still applies. Never leave a person
+  blank, and never drop an act, because it comes from another office or level. All other tests still apply. The
+  reasoning gives the year, and the office held then when it is not the current one. A judge's lower-court record keeps
+  its own rule (codebook V5, 2026-10-01).
+- **Date and source:** 2026-12-24, Chris Andrews, abortion check-in: "our searches should include evidence from their
+  entire career/life not just their current elected position", and "earlier positions is fine but we prioritize their
+  most recent actions/words. the point of this research is to find evidence of their actions/opinions on these topics
+  across their life, but prioritize the most recent that likely show how they currently are on that topic." (typing
+  slips corrected). Same day, on which act wins: "sometimes strictest makes more sense. for example, gun policy a
+  representative might have voted on a bill we consider rung 3 most recently but also have voted on a bill that was
+  rung 5. i would take the rung 5 as their position."
+- **Scope:** every topic, except a judge's record on a lower court.
 ## Census and test-set rulings
 
 ### Census
