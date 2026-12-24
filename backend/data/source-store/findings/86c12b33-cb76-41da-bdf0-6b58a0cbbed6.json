@@ -1,6 +1,27 @@
 {
   "politician_id": "86c12b33-cb76-41da-bdf0-6b58a0cbbed6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6e33f92d62e619e9e7827b1ba7fe2f83c838fe91a141623effa027a38844eedb",
+      "kind": "own-words",
+      "url": "https://www.sf.gov/news-san-francisco-joins-amicus-brief-urging-us-supreme-court-to-vacate-harmful-immigration-ruling",
+      "date": "2022-03-22",
+      "date_precision": "day",
+      "passage": "We urge the court to allow the Biden Administration to do away with this inhumane policy.",
+      "note": "City press release on amicus brief in Biden v. Texas about ending the Migrant Protection Protocols",
+      "subjects": [
+        "Remain in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -21,6 +42,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David Chiu\" San Francisco California asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

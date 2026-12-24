@@ -268,6 +268,27 @@
         "fetched_at": "2026-12-23T13:48:20.052Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "38e6aab87177a4d60cfff6b490558965f419f3ec644a359eafe4b894f30ad0aa",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/bidens-border-policies-would-likely-extended-swing-state-dem-governor-new-nominee",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "We need comprehensive immigration reform, we need to have a secure border. And I think we also need to make sure those who follow the rules get a pathway to citizenship. Republicans and Democrats alike have failed to solve this problem over many administrations.",
+      "note": "Remarks on Sirius XM calling for immigration reform and a secure border",
+      "subjects": [
+        "border security",
+        "immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -378,6 +399,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Josh Shapiro\" Pennsylvania governor OR \"attorney general\" asylum seekers border limits: finished",
+        "search 2 \"Josh Shapiro\" asylum \"Remain in Mexico\" OR \"border bill\" OR \"executive order\" OR \"crossed illegally\": finished"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }
