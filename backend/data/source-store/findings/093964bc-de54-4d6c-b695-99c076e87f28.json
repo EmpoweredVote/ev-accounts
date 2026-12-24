@@ -1,6 +1,27 @@
 {
   "politician_id": "093964bc-de54-4d6c-b695-99c076e87f28",
-  "findings": [],
+  "findings": [
+    {
+      "id": "73b85234067842d6401ad5dbbc66ac24f04d8e4add0c40606b4778ef0721dddc",
+      "kind": "own-words",
+      "url": "https://www.wfyi.org/news/articles/marion-county-clerk-race",
+      "date": "2022-10-21",
+      "date_precision": "day",
+      "passage": "On Jan. 6, 2020, we saw the worst that our country can produce when the U.S. Capitol was invaded. It was terrifying, and humbling – because for all the progress we’ve made, it’s clear that there’s so much work to be done.",
+      "note": "Answer of Kate Sweeney Bell, then a candidate for Marion County clerk, to a WFYI question on the most pressing issue for the next clerk. The page prints the year of the attack on the Capitol as 2020; it was 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T15:08:27.285Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -51,6 +72,19 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and from a WFYI voter guide of 2022"
+      ],
+      "places": [
+        "opened by script: https://www.wfyi.org/news/articles/marion-county-clerk-race"
+      ],
+      "found": 1,
+      "at": "2026-12-24T15:08:27.285Z",
+      "by": "source-collector"
     }
   ]
 }
