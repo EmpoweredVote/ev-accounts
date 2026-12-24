@@ -858,6 +858,59 @@
         "fetched_at": "2026-12-03T23:53:21.890Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "125c213f1b0e0a87b2d58ef6b38d4ffbc3d8dfaac0d6baf14cfadd37e5073711",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4275&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4275-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-4275-2021 (Open States sponsor list): A Resolution urging the President of the United States to consider the current geopolitical tensions and support policies and take measure to ensure America's long-term energy affordability, security, leadership and progress.",
+      "subjects": [
+        "Urges the President to resume regular federal oil and gas lease sales and prepare a new five-year offshore leasing program",
+        "Title calls for ending restrictions on developing onshore and offshore oil and gas, naming no closed area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MN-SF-4275-2021.introduced.txt",
+          "sha256": "02a5bb3e46d29d2a5dea1a2566066104fc2d6dd0cf6e25956644c9ecf989715b"
+        }
+      }
+    },
+    {
+      "id": "f7ddc4e633334a9f9e9fe08f36e3242d12c11ce775c1fa33519edf69a75d09e3",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0729&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-729-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-729-2023 (Open States sponsor list): A resolution urging the President of the United States to consider the current geopolitical tensions and support policies and take measures to ensure America's long-term energy affordability, security, leadership and progress.",
+      "subjects": [
+        "urges the President to resume federal lease sales and prepare a new offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MN-SF-729-2023.introduced.txt",
+          "sha256": "a03c8b2375209a985e648266f77b86bf1ed4be006668d5b1c0458ac8b5da478f"
+        }
+      }
     }
   ],
   "searches": [
