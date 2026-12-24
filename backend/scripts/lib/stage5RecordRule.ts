@@ -253,13 +253,14 @@ export const FEDERAL_BILL_TYPE: Readonly<Record<string, string>> = {
 
 /** `CA-AB-1127-2025` → `AB 1127 (2025)`, as the coder brief asks; undefined for ids the gate may not read.
  *  An older Colorado id keeps the year in the number (`CO-SB25-003-2025` → `SB 3 (2025)`); the gate reads it the same way (storeIdToken).
+ *  A special-session id says so, without a number (`TX-HB-7-S1-2025` → `HB 7 (2025, special session)`; that bill is of the second one).
  *  A federal id is spelled as Congress prints it (`US-HJRES-44-2023` → `H.J.Res. 44 (2023)`): FEDERAL_BILL_TYPE. */
 export function billName(id: string): string | undefined {
   // `US-H-R-26-2023` is H.R. 26: two House bills are stored with the dots of "H.R." as dashes.
-  const m = /^([A-Z]{2})-([A-Z]+)(?:\d{2})?-(\d+)-((?:19|20)\d{2})$/.exec(id.replace(/^US-H-R-/, 'US-HR-'));
+  const m = /^([A-Z]{2})-([A-Z]+)(?:\d{2})?-(\d+)(?:-S(\d))?-((?:19|20)\d{2})$/.exec(id.replace(/^US-H-R-/, 'US-HR-'));
   if (!m) return undefined;
   const type = (m[1] === 'US' && FEDERAL_BILL_TYPE[m[2]]) || m[2];
-  return `${type} ${Number(m[3])} (${m[4]})`;
+  return `${type} ${Number(m[3])} (${m[5]}${m[4] ? ', special session' : ''})`;
 }
 
 const list = (names: string[], max = 4) => {

@@ -188,6 +188,26 @@ def state_legiscan_breaks_a_tie_when_the_chamber_stands_before_the_motion(t):
 
 
 @check
+def state_legiscan_reads_a_texas_special_session_and_its_third_reading(t):
+    """Texas, abortion tx-01 (2026-12-24): HB 144 of the second special session of 2025 is stored as TX-HB-144-S1-2025,
+    which was "no bill id"; its LegiScan page ends /X2, as LegSess=892 says. HB 1280 (2021) has "Rules suspended" and
+    "Read 3rd time" on one day, both 19-12, and the finding's motion says "third reading, final passage". Two
+    third-reading roll calls stay unmapped."""
+    T = 'https://capitol.texas.gov/BillLookup/History.aspx?LegSess='
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [T + '892&Bill=HB144', T + '87R&Bill=HB1280', T + '87R&Bill=HB9']}], ncols=3)
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    v = lambda n: {'kind': 'record', 'url': f'{T}87R&Bill=HB{n}', 'act': 'yea', 'instrument_id': f'TX-HB-{n}-2021', 'chamber': 'S', 'date': '2021-05-25', 'note': 'tally 19-12', 'motion': 'third reading, final passage (no amendments)'}
+    json.dump({'findings': [{'kind': 'record', 'url': T + '892&Bill=HB144', 'act': 'sponsor', 'instrument_id': 'TX-HB-144-S1-2025', 'note': ''}, v(1280), v(9)]}, open(f'{t}/f/a.json', 'w'))
+    h = lambda rc, n, d: {'roll_call_id': rc, 'date': '2021-05-25', 'desc': d, 'bill_url': f'https://legiscan.com/TX/bill/HB{n}/2021'}
+    json.dump([{'url': 'TX-HB-1280-2021|S|2021-05-25|19-12', 'hits': [h(1, 1280, 'Rules suspended-Regular order of business'), h(2, 1280, 'Read 2nd time & passed to 3rd reading'), h(3, 1280, 'Read 3rd time')]},
+               {'url': 'TX-HB-9-2021|S|2021-05-25|19-12', 'hits': [h(4, 9, 'Read 3rd time'), h(5, 9, 'Read 3rd time (reconsidered)')]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'TX', '--host', 'capitol.texas.gov', '--topic', 'tp')
+    got = sorted(r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv'))
+    assert got == ['https://legiscan.com/TX/bill/HB144/2025/X2', 'https://legiscan.com/TX/rollcall/HB1280/id/3'], got
+    assert [u[2] for u in json.load(open(f'{B}/legiscan/unmapped.json'))] == ['TX-HB-9-2021']
+
+
+@check
 def state_legiscan_reads_an_open_states_date_that_is_one_day_late(t):
     """Open States stores UTC, so an evening vote is filed a day late (fossil-fuels ut-01: UT HB 437 and SB 254, 2026). Such
     a vote maps to the roll call of the day before only when the finding came from Open States, that day holds exactly

@@ -259,31 +259,6 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
-    },
-    {
-      "id": "a3550141ad425aca5cb0e9441dbffb3e8b65c0e0e785996018b7ed39a2ea9e02",
-      "kind": "record",
-      "url": "https://house.mo.gov/Bill.aspx?bill=HB742&year=2023&code=R",
-      "date": "2023-03-30",
-      "date_precision": "day",
-      "instrument_id": "MO-HB-742-2023",
-      "act": "yea",
-      "motion": "House: HABs FOR THIRD READING - HCS HB 10 HABs FOR THIRD READING",
-      "gate_by_topic": {
-        "abortion": "none"
-      },
-      "note": "MO House, House: HABs FOR THIRD READING - HCS HB 10 HABs FOR THIRD READING, 2023-03-30: yea (tally 107–43); census gate: none.",
-      "subjects": [
-        "bar on using reproductive health data in investigations"
-      ],
-      "topic_keys": [
-        "abortion"
-      ],
-      "provenance": {
-        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
-        "fetched_at": "2026-12-24T04:03:26.000Z",
-        "method": "api"
-      }
     }
   ],
   "searches": [
