@@ -691,7 +691,7 @@ prints no party by the names. Otherwise cite a LegiScan line instead. The legisl
 | AZ | the vote API prints `"Party":"R"` by each name (the sweep misses it) | LegiScan lines |
 | MI | journal snippets mis-decoded, or cut from the attendance list | LegiScan lines |
 | IN | iga.in.gov is a JavaScript app to a plain fetch; the official MyIGA API reads it (2026-11-02) | official roll-call lines (`iga-votes.ts`, below); LegiScan as before when `IGA_API_KEY` is unset |
-| MA | House roll-call PDFs print a vote mark and a surname only (an initial where two share it); LegiScan has no record of some House roll calls | official roll-call lines (`ma-rollcall-votes.ts`, below) |
+| MA | House roll-call PDFs print a vote mark and a surname only (an initial where two share it); LegiScan has no record of some House roll calls | official roll-call lines (`ma-rollcall-votes.ts`, below). With `votes: ma`, sponsor lines are not looked up: when the gate says a co-sponsored bill page has no snippet, cite the same bill's official PDF (`/Bills/<court>/<bill>.pdf`), whose sponsor table names the person (2026-12-23) |
 | TX | robots-blocked bill pages | LegiScan lane (PR #1218) |
 | UT | roll-call pages barred by robots.txt since 2026-11-23 | LegiScan copies on disk for 2025 and 2026; the official journals for earlier years, through `official-records.json` (`official-lines.ts`, tools README) |
 | OH | the vote pages print a party letter by each name; the legislature's API lists member ids only | LegiScan lines (`state_legiscan.py … --session-start odd` for sponsor pages); HB 458's 2022-12-14 House vote is not in LegiScan |

@@ -318,6 +318,50 @@
         "fetched_at": "2026-11-01T01:37:16.806Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c5c1ef0d10be3845dd80cd11cc9e57660fa5e029f4a931443679a7e5881ba426",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/HD5245",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-HD-5245-2021",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-HD-5245-2021, An Act relative to restoring civil rights: rewrites the gun licensing law. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "license to carry",
+        "firearm identification card"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3d7980bbcbf1fd0b7288ee4c6a320a528db49b10b3b50a39b9fe7392271d3eff",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/H2423",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2423-2021",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-H-2423-2021, An Act relative to firearm licensing: licences and cards stay valid unless revoked or suspended. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "license to carry",
+        "firearm identification card"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
