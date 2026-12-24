@@ -679,6 +679,28 @@
         "fetched_at": "2026-12-22T23:50:45.224Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "18c0ad170546f34100067c27472c09a7730d3751d3ffaef6f39eac58f9e6e959",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-118s214pcs/html/BILLS-118s214pcs.htm",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-214-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-01",
+      "note": "co sponsor of US-S-214-2023 (cosponsor 2023-02-01): S 214 (118th Congress): Constitutional Concealed Carry Reciprocity Act of 2023.",
+      "subjects": [
+        "national concealed-carry reciprocity for handguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 federal-06-finish fallback read (orchestrating session): the govinfo PCS text lists Mr. Hawley among the cosponsors; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-03T02:36:31.380476Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [

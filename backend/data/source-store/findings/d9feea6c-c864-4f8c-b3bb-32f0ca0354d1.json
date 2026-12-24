@@ -558,6 +558,148 @@
         "fetched_at": "2026-11-18T21:50:35.342Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1cf0f123257ddcba29bcc42d8ec22d28c43a92b36b1fa46015a0cc3cd1772d02",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/scr1623/",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1623-2021",
+      "act": "yea",
+      "motion": "Senate Final Action - Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KS Senate, Senate Final Action - Adopted, 2022-03-15: yea (tally 37–0); census gate: near-unanimous.",
+      "subjects": [
+        "urges the President to rethink policies that curtailed domestic oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-SCR-1623-2021.introduced.txt",
+          "sha256": "10908e151f509b0cb18e8ef1493ea4cd19a5ddb14232e51b01883dde2ab25c12"
+        }
+      }
+    },
+    {
+      "id": "ffac101a54457b5e7143f66657afd9e5fc6eca032b15d5ccbaf87d78aa637fc8",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/resolutions/SCR1603/",
+      "date": "2023-02-09",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1603-2023",
+      "act": "nay",
+      "motion": "Senate Emergency Final Action - Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KS Senate, Senate Emergency Final Action - Adopted, 2023-02-09: nay (tally 28–10); census gate: none.",
+      "subjects": [
+        "urges the President to expand domestic production and rethink policies that curtailed it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:34:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-SCR-1603-2023.enrolled.txt",
+          "sha256": "264734b98931930000616e081e2f1aa2a5df3dc91a02f82039462d1a8a64bea9"
+        }
+      }
+    },
+    {
+      "id": "458685fb3798fd22468ac01c2348a035647640120995509886da2b7a79e6a19e",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/resolutions/SCR1603/",
+      "date": "2023-04-04",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1603-2023",
+      "act": "nay",
+      "motion": "Senate Concurred with amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KS Senate, Senate Concurred with amendments, 2023-04-04: nay (tally 29–10); census gate: none.",
+      "subjects": [
+        "urges the President to expand domestic production and rethink policies that curtailed it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:34:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-SCR-1603-2023.enrolled.txt",
+          "sha256": "264734b98931930000616e081e2f1aa2a5df3dc91a02f82039462d1a8a64bea9"
+        }
+      }
+    },
+    {
+      "id": "08e4097c3d387c7f9ff8daaa1bb8e8b40f686f3d730896674af276f0c4669a48",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2440/",
+      "date": "2026-03-19",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2440-2025",
+      "act": "yea",
+      "motion": "Senate Final Action - Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KS Senate, Senate Final Action - Passed, 2026-03-19: yea (tally 40–0); census gate: near-unanimous.",
+      "subjects": [
+        "Spares owners of tax-exempt oil leases from filing an exemption request"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-HB-2440-2025.enrolled.txt",
+          "sha256": "81e215730caabb91ab869faf628f55e388d9b7bad76c9b770dddef7d010b7060"
+        }
+      }
+    },
+    {
+      "id": "87b52d8aa46cbb8b9102799cfe6bcff517b336aaf4c3516ba5164122dd2f2e6d",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/scr1623/",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "KS-SCR-1623-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of KS-SCR-1623-2021 (Open States sponsor list): Urging the President of the United States to stop importing oil and gas from Russia..",
+      "subjects": [
+        "urges the President to rethink policies that curtailed domestic oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-SCR-1623-2021.introduced.txt",
+          "sha256": "10908e151f509b0cb18e8ef1493ea4cd19a5ddb14232e51b01883dde2ab25c12"
+        }
+      }
     }
   ],
   "searches": [

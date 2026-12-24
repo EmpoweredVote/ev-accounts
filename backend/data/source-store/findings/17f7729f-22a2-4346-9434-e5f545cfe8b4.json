@@ -521,6 +521,244 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "36f1ecf071889b3a2fc9b7edbb3fca7ba5d5760a4eb5591ef3797bff8f4cbbc1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1294",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1294-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-16",
+      "note": "co sponsor of US-S-1294-2025 (cosponsor 2026-06-16): S 1294 (119th Congress): Federal Firearm Licensee Act.",
+      "subjects": [
+        "gun sales through marketplaces must go through a licensed dealer",
+        "gun dealer business rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-1294-2025.introduced.txt",
+          "sha256": "2ec8be3e43b76b15461d8ee14ec842f131e02cc169c209b876ea8b18705c094f"
+        }
+      }
+    },
+    {
+      "id": "d0ef4be317849897139ad23fa0189667417fc87e5a29e18eaa1b59e03520c1a3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1370",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1370-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-10-29",
+      "note": "co sponsor of US-S-1370-2025 (cosponsor 2025-10-29): S 1370 (119th Congress): GOSAFE Act.",
+      "subjects": [
+        "ban on listed gas-operated semiautomatic guns",
+        "limits on large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-1370-2025.introduced.txt",
+          "sha256": "5aa339a7cba6f5268c74cdad83794433d3138301352f49a4a7d55d418fe1c21b"
+        }
+      }
+    },
+    {
+      "id": "492a3b370531f13616ad6e56e6417a837eb7f49ef712e2ea6a7de3efc64f227f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1531",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1531-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-30",
+      "note": "co sponsor of US-S-1531-2025 (cosponsor 2025-04-30): S 1531 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and large magazines, existing ones kept",
+        "background check on transfers of kept weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-1531-2025.introduced.txt",
+          "sha256": "acd0691574e0714e2671dee298657bce6961ba4ce893ea28cc222bc56052f3ee"
+        }
+      }
+    },
+    {
+      "id": "76df6716a8107180645da934b5b458286e32d12def19a58d341199096945a959",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2196",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-2196-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-09",
+      "note": "co sponsor of US-S-2196-2025 (cosponsor 2025-07-09): S 2196 (119th Congress): Strengthening Protections for Domestic Violence and Stalking Survivors Act of 2025.",
+      "subjects": [
+        "gun bar for people convicted of misdemeanor stalking and more dating partners"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-2196-2025.introduced.txt",
+          "sha256": "1a2d3d3d405ecb2b7a806ae585f4389f1e6c65278432598e536a985b7c584047"
+        }
+      }
+    },
+    {
+      "id": "4c2eef78b97454354e24ac75fe4556fad33147ada88a1e16916a25e9026fcd3b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3214",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-3214-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-19",
+      "note": "co sponsor of US-S-3214-2025 (cosponsor 2025-11-19): S 3214 (119th Congress): Background Check Expansion Act.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-3214-2025.introduced.txt",
+          "sha256": "5a5a2cd41bae09c1d0da70f33c755d1829442c1653ea37c30bbe9ce93d768a3b"
+        }
+      }
+    },
+    {
+      "id": "6f490ed5f39c55013f0fd25febb34c13b9964da0c6c62760f551e4f2186c9548",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3458",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-3458-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-11",
+      "note": "co sponsor of US-S-3458-2025 (cosponsor 2025-12-11): S 3458 (119th Congress): Background Check Completion Act of 2025.",
+      "subjects": [
+        "no dealer sale until the background check is complete"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-3458-2025.introduced.txt",
+          "sha256": "d6a27017e63e90a93a1162e63492f2180d72d1aaf0090c7bad53910a84df4f05"
+        }
+      }
+    },
+    {
+      "id": "873f8c46b45ee92249f2783235d61c773579240a468466e0b0cbfeaa5347b679",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/367",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-367-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-18",
+      "note": "co sponsor of US-S-367-2025 (cosponsor 2025-12-18): S 367 (119th Congress): Stop Arming Cartels Act of 2025.",
+      "subjects": [
+        "ban on .50 caliber rifles, older ones registered",
+        "ban on gun sales to named drug traffickers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-367-2025.introduced.txt",
+          "sha256": "7888adfab2ffc155b3f7bf8383b34ec62a1ca47cab7a2ded2097a92d654d0b31"
+        }
+      }
+    },
+    {
+      "id": "91444ece0dab7dcc1147ce9dd3d47d467ad7940e167bda3e4ec8a38aca993e9b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5201",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-5201-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-07-30",
+      "note": "co sponsor of US-S-5201-2026 (cosponsor 2026-07-30): S 5201 (119th Congress): Lori Jackson-Nicolette Elias Domestic Violence Survivor Protection Act.",
+      "subjects": [
+        "gun bar for more people with domestic violence or stalking cases"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-5201-2026.introduced.txt",
+          "sha256": "b87c84501934ea8ae38a1f944325e39c597d2e2d0d3ede025b4c608a0e8a6200"
+        }
+      }
+    },
+    {
+      "id": "6b7d820c896a86725d774b1ac61a214cd9e83c20b76270ab84110b1f3d46cf37",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/803",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-803-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-19",
+      "note": "co sponsor of US-S-803-2025 (cosponsor 2025-05-19): S 803 (119th Congress): Keep Americans Safe Act.",
+      "subjects": [
+        "ban on large magazines, existing ones kept"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-803-2025.introduced.txt",
+          "sha256": "38de4c28d2c35fad1d41d29e2ec8e37af1223d72c4f95866c2d1cf9ccb02650a"
+        }
+      }
     }
   ],
   "searches": [

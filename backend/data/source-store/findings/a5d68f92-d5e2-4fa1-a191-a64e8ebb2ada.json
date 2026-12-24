@@ -1973,6 +1973,84 @@
         "fetched_at": "2026-12-23T08:23:22.255Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "6bb8e34b9f6149cd4dc255ce30c7d0df21a62507cfd26b34f01d6bb7ca32a433",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4166",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4166-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-26",
+      "note": "co sponsor of US-HR-4166-2025 (cosponsor 2025-06-26): HR 4166 (119th Congress): Strengthening Protections for Domestic Violence and Stalking Survivors Act of 2025.",
+      "subjects": [
+        "gun bar for people convicted of misdemeanor stalking and more dating partners"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-4166-2025.introduced.txt",
+          "sha256": "f7e4165248d2a3847caca0c0aca3960adfb941aca5c5875e2929264616030f20"
+        }
+      }
+    },
+    {
+      "id": "fcf4c31fe630a3f4731670e152d527a8a3d1d4f134937b0f2ccf14b32ce208c5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/905",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-905-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-09",
+      "note": "co sponsor of US-HR-905-2023 (cosponsor 2023-02-09): HR 905 (118th Congress): Strengthening Protections for Domestic Violence and Stalking Survivors Act of 2023.",
+      "subjects": [
+        "gun bar for people convicted of misdemeanor stalking and more dating partners"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-905-2023.introduced.txt",
+          "sha256": "ecfce40cdf955e0ee2cb6651b99a6677a4aeffd97cb4067123c4b4b97d3e6276"
+        }
+      }
     }
   ],
   "searches": [

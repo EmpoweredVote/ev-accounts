@@ -1,0 +1,115 @@
+{
+  "id": "US-S-2813-2025",
+  "scope": "federal",
+  "title": "S 2813 (119th Congress): FIRE Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/2813",
+    "https://www.govinfo.gov/content/pkg/BILLS-119s2813is/xml/BILLS-119s2813is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To amend chapter 44 of title 18, United States Code, to prohibit capacity-based restrictions on firearm magazines, and for other purposes.\n2. Prohibitions relating to capacity-based restrictions on firearm magazines (a) Federal restrictions Section 926 of title 18, United States Code, is amended by adding at the end the following:(d) Capacity-Based restrictions on firearm magazines An officer or employee of the Federal Government may not prescribe or enforce any regulation that imposes any limitation or prohibition in relation to a firearm magazine based on the capacity of the magazine..(b) State and local restrictions Section 927 of title 18, United States Code, is amended—(1) by inserting (a) In general.— before No; and(2) by adding at the end the following:(b) Capacity-Based restrictions on firearm magazines A State or local law that imposes any limitation, prohibition, or penalty in relation to a firearm magazine based on the capacity of the magazine shall have no force or effect..(c) Firearm magazine defined Section 921(a) of title 18, United States Code, is amended by adding at the end the following:(39) (A) The term firearm magazine means a fixed or detachable device used to store ammunition and feed ammunition into a firearm.(B) The term capacity means, with respect to a firearm magazine, the number of rounds of ammunition that can be stored in the magazine..(d) Effective date The amendments made by this section shall apply with respect to conduct engaged in on or after the date that is 30 days after the date of enactment of this Act.",
+  "sponsors": [
+    {
+      "name": "James E. Risch",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "9a41971c-1e38-41b8-a6ec-bec6055a00b3"
+    },
+    {
+      "name": "Tom Cotton",
+      "role": "co",
+      "version": "cosponsor 2025-09-16",
+      "politician_id": "0942f325-1180-4e1a-b1df-06438f1792a3"
+    },
+    {
+      "name": "Mike Crapo",
+      "role": "co",
+      "version": "cosponsor 2025-09-16",
+      "politician_id": "2971d4f9-1433-4dcd-aaa7-193241ef3c95"
+    },
+    {
+      "name": "Cindy Hyde-Smith",
+      "role": "co",
+      "version": "cosponsor 2025-09-16",
+      "politician_id": "4d83f985-9248-4905-a9b6-5742e2df77a8"
+    },
+    {
+      "name": "James C. Justice",
+      "role": "co",
+      "version": "cosponsor 2025-09-16",
+      "politician_id": "7e434dbf-80d1-4813-9b43-af30429c8290"
+    },
+    {
+      "name": "Cynthia M. Lummis",
+      "role": "co",
+      "version": "cosponsor 2025-09-16",
+      "politician_id": "d04b548f-8655-40f6-8d27-9989f473a828"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "role": "co",
+      "version": "cosponsor 2025-09-16",
+      "politician_id": "6fccd939-1a0f-4aca-8114-bcc28ef7f8bb"
+    },
+    {
+      "name": "Thomas Tillis",
+      "role": "co",
+      "version": "cosponsor 2025-09-16",
+      "politician_id": "f1271c9d-fad4-4e1e-9c22-e6e2333a8a3e"
+    },
+    {
+      "name": "Ted Budd",
+      "role": "co",
+      "version": "cosponsor 2025-09-16",
+      "politician_id": "401f1fab-c996-4b1a-92f7-2817c5dd4619"
+    },
+    {
+      "name": "Mike Lee",
+      "role": "co",
+      "version": "cosponsor 2025-09-18",
+      "politician_id": "4f62ca82-fda1-4386-9a4a-62dd84318f83"
+    },
+    {
+      "name": "Lindsey Graham",
+      "role": "co",
+      "version": "cosponsor 2025-09-18"
+    },
+    {
+      "name": "John Kennedy",
+      "role": "co",
+      "version": "cosponsor 2025-10-03",
+      "politician_id": "ffe3816f-4923-4e10-b71c-8b2590a8f377"
+    },
+    {
+      "name": "John Cornyn",
+      "role": "co",
+      "version": "cosponsor 2026-02-25",
+      "politician_id": "2b022ce1-6272-40db-9332-015a057ec9f8"
+    },
+    {
+      "name": "Darline Graham",
+      "role": "co",
+      "version": "cosponsor 2026-07-28",
+      "politician_id": "a82fec1e-3b94-4f7f-8931-fafb9787def3"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-2813-2025.introduced.txt",
+      "sha256": "ac53dbd560158c8cebfbe66d40bb76ef566865c68451c7dd9bc5df2c714e121b"
+    }
+  }
+}

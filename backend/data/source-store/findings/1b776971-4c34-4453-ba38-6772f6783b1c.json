@@ -1948,6 +1948,58 @@
         "fetched_at": "2026-12-23T08:23:22.237Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "086b7bb6389145847103779df5428dd09915a8956d7684948026526b92980c08",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/151",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-151-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-09",
+      "note": "co sponsor of US-HR-151-2023 (cosponsor 2023-01-09): HR 151 (118th Congress): NFA SBS Act.",
+      "subjects": [
+        "end of federal registration for short-barreled shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-151-2023.introduced.txt",
+          "sha256": "5da864917396a0e7f9b55a873caf13c0369f4b9c96e7352244a802ea655d0b00"
+        }
+      }
+    },
+    {
+      "id": "6ffe8629e3f24815832d566fcc3c840bf6314dcf43f51d1509a248b1797ec591",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/173",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-173-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-17",
+      "note": "co sponsor of US-HR-173-2023 (cosponsor 2023-02-17): HR 173 (118th Congress): Home Defense and Competitive Shooting Act of 2023.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-173-2023.introduced.txt",
+          "sha256": "75502f4093ac7101a7450cce96afcb3d5335932b289859e8d8dcabd2d275c2d1"
+        }
+      }
     }
   ],
   "searches": [

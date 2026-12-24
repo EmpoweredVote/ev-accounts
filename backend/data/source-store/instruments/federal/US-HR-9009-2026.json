@@ -1,0 +1,98 @@
+{
+  "id": "US-HR-9009-2026",
+  "scope": "federal",
+  "title": "HR 9009 (119th Congress): Firearm Freedom Act of 2026",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/9009",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr9009ih/xml/BILLS-119hr9009ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To repeal the Hughes Amendment to the Firearm Owners’ Protection Act.\n2. Repeal of ban on possession or transfer of machineguns Section 922 of title 18, United States Code, is amended by striking subsection (o).",
+  "sponsors": [
+    {
+      "name": "Jimmy Patronis",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "2d222946-7125-4c9e-ab59-9ebab94f8301"
+    },
+    {
+      "name": "Andrew S. Clyde",
+      "role": "co",
+      "version": "cosponsor 2026-05-22",
+      "politician_id": "94d6a044-7a03-400d-8092-00aac9859c9b"
+    },
+    {
+      "name": "Tony Wied",
+      "role": "co",
+      "version": "cosponsor 2026-05-22",
+      "politician_id": "394452ec-3def-4802-9001-a85cad37ca4a"
+    },
+    {
+      "name": "Michael Cloud",
+      "role": "co",
+      "version": "cosponsor 2026-05-22",
+      "politician_id": "4e29212d-3ff9-42fc-bcd8-817ad6fd90d7"
+    },
+    {
+      "name": "Elijah Crane",
+      "role": "co",
+      "version": "cosponsor 2026-06-02",
+      "politician_id": "8bb653bd-9cfb-4c1e-a2a0-76b5258c1e61"
+    },
+    {
+      "name": "Pat Harrigan",
+      "role": "co",
+      "version": "cosponsor 2026-06-02",
+      "politician_id": "93573d4e-f9e8-41df-b1b4-cbb5b8006e3f"
+    },
+    {
+      "name": "Eric Burlison",
+      "role": "co",
+      "version": "cosponsor 2026-06-02",
+      "politician_id": "df39a562-e7e8-481f-a2ed-fa0d2f0c3a79"
+    },
+    {
+      "name": "Clay Fuller",
+      "role": "co",
+      "version": "cosponsor 2026-06-02",
+      "politician_id": "8c4ce29b-84ae-445b-9531-9fdaceb5d420"
+    },
+    {
+      "name": "Derrick Van Orden",
+      "role": "co",
+      "version": "cosponsor 2026-06-04",
+      "politician_id": "2bde2644-1e44-4537-b2f9-3bfd014f1ac2"
+    },
+    {
+      "name": "Charles J. \"Chuck\" Fleischmann",
+      "role": "co",
+      "version": "cosponsor 2026-06-08",
+      "politician_id": "d367c814-6226-44d3-b0bb-fdf6c2540f51"
+    },
+    {
+      "name": "Sheri Biggs",
+      "role": "co",
+      "version": "cosponsor 2026-09-01",
+      "politician_id": "7f991f5f-005b-40b9-8b23-ef91cef5c882"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9009-2026.introduced.txt",
+      "sha256": "b8b3f4d9546b87343d7cd975ab308865e5ceb6a073a4fa6d027b4a772350199e"
+    }
+  }
+}

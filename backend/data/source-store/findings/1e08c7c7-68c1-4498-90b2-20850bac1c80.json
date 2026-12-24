@@ -1653,6 +1653,188 @@
         "fetched_at": "2026-12-23T07:37:20.267Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7fc7465c6ac576997a34ba07ca413fa07ce1a73d871237a4090e677f0c4b08ea",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1643",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1643-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-27",
+      "note": "co sponsor of US-HR-1643-2025 (cosponsor 2025-02-27): HR 1643 (119th Congress): SAFER Voter Act.",
+      "subjects": [
+        "age to buy a handgun from a dealer lowered from 21 to 18"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-1643-2025.introduced.txt",
+          "sha256": "a85fa10e77578bbd6f16defaee463a04bd0ba3c0f6c1c216fb91264de2b4e740"
+        }
+      }
+    },
+    {
+      "id": "4456c5f76c3cd0ef0cec3761ede1914d24562ba1dc653b0ad62656c6cc4b9608",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-06",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2025-05-06): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "fa02d4962c7bb1551e410458099ea2a5dda69eb2fc1453c2c2ee4e184d8383fb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2502",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2502-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-06",
+      "note": "co sponsor of US-HR-2502-2023 (cosponsor 2023-04-06): HR 2502 (118th Congress): Safe Students Act.",
+      "subjects": [
+        "repeal of the federal gun-free school zones law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-2502-2023.introduced.txt",
+          "sha256": "f0f4ca5a304594c85bc00be1480563a24b3ddfb63d263099dfb122f3173b0c15"
+        }
+      }
+    },
+    {
+      "id": "b0b503226f0bdeaf8fa8e49d565ab6ff432ba4f61062ef846ce8f88c2e5da37f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/335",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-335-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-13",
+      "note": "co sponsor of US-HR-335-2025 (cosponsor 2025-01-13): HR 335 (119th Congress): Repeal the NFA Act.",
+      "subjects": [
+        "repeal of the National Firearms Act, including its gun registration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-335-2025.introduced.txt",
+          "sha256": "c7f444a2b47a12e2c9b70822d11d49e0d2c90c5a61e6016b668fc06c3bde56db"
+        }
+      }
+    },
+    {
+      "id": "f1db38e526c60741c8fabaf68276fab05bff7989a365246408f78e1413c8b7f0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/450",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-450-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-06",
+      "note": "co sponsor of US-HR-450-2023 (cosponsor 2023-04-06): HR 450 (118th Congress): Repeal the NFA Act.",
+      "subjects": [
+        "repeal of the National Firearms Act, including its gun registration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-450-2023.introduced.txt",
+          "sha256": "0b574712334e4bd50feb07356a5ead690685d0860f575abc0de3cf959fa81730"
+        }
+      }
+    },
+    {
+      "id": "95b77305f333e1fdf907add1e21c08c1312ba6690675c8e4311f7d52060231b9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-21",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2025-03-21): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
+    },
+    {
+      "id": "1cc481ac7f7f4c3eb62993328b6ce8a567a77fa628e70f2967b63f8c440d0e99",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6782",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6782-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-12-14",
+      "note": "co sponsor of US-HR-6782-2023 (cosponsor 2023-12-14): HR 6782 (118th Congress): SAFER Voter Act.",
+      "subjects": [
+        "age to buy a handgun from a dealer lowered from 21 to 18"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-6782-2023.introduced.txt",
+          "sha256": "58e9d80a652eecb7c28993bf75e4f2cd0cf743a009b69698d505cdb9840d9892"
+        }
+      }
     }
   ],
   "searches": [

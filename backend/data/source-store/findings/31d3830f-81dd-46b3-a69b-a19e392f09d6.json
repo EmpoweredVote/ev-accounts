@@ -1830,6 +1830,110 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "086b7bb6389145847103779df5428dd09915a8956d7684948026526b92980c08",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/151",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-151-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-09",
+      "note": "co sponsor of US-HR-151-2023 (cosponsor 2023-01-09): HR 151 (118th Congress): NFA SBS Act.",
+      "subjects": [
+        "end of federal registration for short-barreled shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-151-2023.introduced.txt",
+          "sha256": "5da864917396a0e7f9b55a873caf13c0369f4b9c96e7352244a802ea655d0b00"
+        }
+      }
+    },
+    {
+      "id": "e170306988a83595c8ebaf4b2d5fa9a2fb1059f169ab346fb081408e81d6899a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3034",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3034-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-28",
+      "note": "co sponsor of US-HR-3034-2025 (cosponsor 2025-04-28): HR 3034 (119th Congress): NFA SBS Act.",
+      "subjects": [
+        "end of federal registration for short-barreled shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3034-2025.introduced.txt",
+          "sha256": "4032e3218716ea351f6824175aa9a52b5dfc89601ab34a31ab94e366357d9b81"
+        }
+      }
+    },
+    {
+      "id": "385bf3f2d414d38c50ecda4a16ac4c12860661136ef0e1d3caa87b415e3cc069",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6035",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6035-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-25",
+      "note": "co sponsor of US-HR-6035-2025 (cosponsor 2026-03-25): HR 6035 (119th Congress): Second Amendment Restoration Act of 2025.",
+      "subjects": [
+        "repeal of the gun parts of the 2022 Bipartisan Safer Communities Act, including the extra check on buyers under 21"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-6035-2025.introduced.txt",
+          "sha256": "d1ab000ee64a463fc43a41125e75bfe1b561b5bc8129612ce4802625dbcad438"
+        }
+      }
+    },
+    {
+      "id": "53d93e99dd0efb0b36c4bfaf98ff3661dc8afb1f4db32fa68d6ccfe87ccb9ee6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-17",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2026-03-17): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
     }
   ],
   "searches": [

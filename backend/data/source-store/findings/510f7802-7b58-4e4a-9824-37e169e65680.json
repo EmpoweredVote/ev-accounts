@@ -1868,6 +1868,84 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "276654d1d14fdc4c51fc7ed87437f82dae96278932fa6952794390113d8ca401",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4191",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4191-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced",
+      "note": "prime sponsor of US-HR-4191-2023 (introduced): HR 4191 (118th Congress): Disarming Felons Act.",
+      "subjects": [
+        "gun bar for adults with a felony-level juvenile act at 15 to 17"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-4191-2023.introduced.txt",
+          "sha256": "c8538b2b57ada819c9d2f8191b605addf7b20bc905f6451515bce08674dcd80c"
+        }
+      }
+    },
+    {
+      "id": "1fa8be20067fdd79a702bb781960747def3e1f6a697a36244fc68e3042386c83",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4860",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4860-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-22",
+      "note": "co sponsor of US-HR-4860-2023 (cosponsor 2023-09-22): HR 4860 (118th Congress): PROTECT the Second Amendment Act.",
+      "subjects": [
+        "having and carrying guns in federally assisted rental housing"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-4860-2023.introduced.txt",
+          "sha256": "c94a7b29726cd784c33bb880d10982b9d04ce17fb606bea15d2a63cf1b7a0733"
+        }
+      }
+    },
+    {
+      "id": "3a5b0f54a20bd39a66f92ca741b2498eb9d076892b896a0e2bb8eebe61e48baf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4991",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4991-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced",
+      "note": "prime sponsor of US-HR-4991-2025 (introduced): HR 4991 (119th Congress): Disarming Felons Act.",
+      "subjects": [
+        "gun bar for adults with a felony-level juvenile act at 15 to 17"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-4991-2025.introduced.txt",
+          "sha256": "c204a237d3e2fea0265558193ff93751a1bf914ab8a266bbe32fc75edaaa7c89"
+        }
+      }
     }
   ],
   "searches": [

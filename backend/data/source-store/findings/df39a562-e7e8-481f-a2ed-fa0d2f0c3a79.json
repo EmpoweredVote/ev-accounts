@@ -1098,6 +1098,421 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d73370476f8debbc547d3b897daabeb9cf52717191f2c6440b87919bc73608ce",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1468&year=2016&code=R",
+      "date": "2016-04-26",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1468-2016",
+      "act": "yea",
+      "motion": "Third Read and Passed (H) (House: HB 1468 HBs FOR THIRD READING)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MO House, Third Read and Passed (H) (House: HB 1468 HBs FOR THIRD READING), 2016-04-26: yea (tally 112–37); census gate: none.",
+      "subjects": [
+        "businesses may not bar lawful guns in customer vehicles",
+        "carrying into government meetings made an offence",
+        "unlawful use of weapons penalties restructured",
+        "concealed carry permit rules revised"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-HB-1468-2016.engrossed.pdf",
+          "sha256": "d2299e5281003cb6dfc7e30198349248e6e69f59eab820e3121d6e286a6253da"
+        }
+      }
+    },
+    {
+      "id": "4bc6a8ba87058e4fc384b1f1f335d2ff864e5b18736c885ad6c91b69c6af147a",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB16&year=2020&code=S1",
+      "date": "2020-09-02",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-16-SP1-2020",
+      "act": "yea",
+      "motion": "Third Read and Passed with Amendments (S) - SA 3, SA 5, SA 6 adopted AYES: 25 NOES: 3 PRESENT: 0 (Senate: Third Reading)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MO Senate, Third Read and Passed with Amendments (S) - SA 3, SA 5, SA 6 adopted AYES: 25 NOES: 3 PRESENT: 0 (Senate: Third Reading), 2020-09-02: yea (tally 25–3); census gate: none.",
+      "subjects": [
+        "new felony for giving a firearm to a minor to evade arrest",
+        "unlawful firearm transfer wording and penalties revised"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-HB-16-SP1-2020.comm-sub.pdf",
+          "sha256": "3a49fbdc8dd3ccfba23a9b8a172a0a95260c8a990cfff818363dfd35e462fb18"
+        }
+      }
+    },
+    {
+      "id": "d87cd6b73a25855f80b93fb4805979820f0119bc201b17b7e9f8f9ca5c358e6e",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2057&year=2016&code=R",
+      "date": "2016-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2057-2016",
+      "act": "yea",
+      "motion": "Third Read and Passed (H) (House: HB 2057 HBs FOR THIRD READING)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MO House, Third Read and Passed (H) (House: HB 2057 HBs FOR THIRD READING), 2016-04-25: yea (tally 115–34); census gate: none.",
+      "subjects": [
+        "concealed carry permit fee and card-fee rules",
+        "permit renewal grace for service members",
+        "online firearm safety course accepted",
+        "judges and prosecutors exempt from weapons offences"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-HB-2057-2016.engrossed.pdf",
+          "sha256": "d7aab639839e62cbe45d8bd136b6228f40e3066027534512a29563ab25e89d4b"
+        }
+      }
+    },
+    {
+      "id": "fa02d4962c7bb1551e410458099ea2a5dda69eb2fc1453c2c2ee4e184d8383fb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2502",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2502-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-06",
+      "note": "co sponsor of US-HR-2502-2023 (cosponsor 2023-04-06): HR 2502 (118th Congress): Safe Students Act.",
+      "subjects": [
+        "repeal of the federal gun-free school zones law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-2502-2023.introduced.txt",
+          "sha256": "f0f4ca5a304594c85bc00be1480563a24b3ddfb63d263099dfb122f3173b0c15"
+        }
+      }
+    },
+    {
+      "id": "4856a6e64f1d97a089bd6c1e2a58091d7fe3cbca50e5adfd16fce68be45b8f89",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3212",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3212-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-16",
+      "note": "co sponsor of US-HR-3212-2023 (cosponsor 2023-05-16): HR 3212 (118th Congress): Shall Not Be Infringed Act of 2023.",
+      "subjects": [
+        "repeal of the gun parts of the 2022 Bipartisan Safer Communities Act, including the extra check on buyers under 21"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3212-2023.introduced.txt",
+          "sha256": "6eb8f8092127924a374346aa2cecfa39fe9e6f533a8726214c12c6ec4a830313"
+        }
+      }
+    },
+    {
+      "id": "d828418e18ab0567a537302e5b1560a1d99b90204da9222cf564680f3a134351",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/335",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-335-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced",
+      "note": "prime sponsor of US-HR-335-2025 (introduced): HR 335 (119th Congress): Repeal the NFA Act.",
+      "subjects": [
+        "repeal of the National Firearms Act, including its gun registration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-335-2025.introduced.txt",
+          "sha256": "c7f444a2b47a12e2c9b70822d11d49e0d2c90c5a61e6016b668fc06c3bde56db"
+        }
+      }
+    },
+    {
+      "id": "f255ee70ab819dabf575d8d65add76f30ac396d019e8572ffb513238c26477c9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/450",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-450-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced",
+      "note": "prime sponsor of US-HR-450-2023 (introduced): HR 450 (118th Congress): Repeal the NFA Act.",
+      "subjects": [
+        "repeal of the National Firearms Act, including its gun registration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-450-2023.introduced.txt",
+          "sha256": "0b574712334e4bd50feb07356a5ead690685d0860f575abc0de3cf959fa81730"
+        }
+      }
+    },
+    {
+      "id": "7feb454416161259882527c56fdfcd7cf4da57aa9c6fa5135f0dbfda557dcec5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5066",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5066-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-08-29",
+      "note": "co sponsor of US-HR-5066-2025 (cosponsor 2025-08-29): HR 5066 (119th Congress): Safe Students Act.",
+      "subjects": [
+        "repeal of the federal gun-free school zones law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-5066-2025.introduced.txt",
+          "sha256": "8b5e231400ed7fb2169038884945337202d3b1cf687b31664466a47c94b9a7a6"
+        }
+      }
+    },
+    {
+      "id": "5dea78412fa4fe1c49173e4f5616636f194f808837d014ca6f8e4e1ab3a4a01f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-23",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2025-01-23): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
+    },
+    {
+      "id": "6d9d352a0c1e6a2a53dce3945f27dfa4ffeceff3a8a5ae98ba5b79b08de7de26",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8906",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8906-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-07-23",
+      "note": "co sponsor of US-HR-8906-2024 (cosponsor 2024-07-23): HR 8906 (118th Congress): Veterans Gun Rights Protection Act of 2024.",
+      "subjects": [
+        "carrying guns on Veterans Affairs property"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-8906-2024.introduced.txt",
+          "sha256": "931571850548a47ee465508adfe84f790f530667995b3578dbaebe0a1055d0a0"
+        }
+      }
+    },
+    {
+      "id": "2af82a81164e0d846fcb2b92af0dee1ca85ad2d583dbfcaf9a7e477aee91aba0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9009",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9009-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-02",
+      "note": "co sponsor of US-HR-9009-2026 (cosponsor 2026-06-02): HR 9009 (119th Congress): Firearm Freedom Act of 2026.",
+      "subjects": [
+        "repeal of the ban on having or transferring machineguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9009-2026.introduced.txt",
+          "sha256": "b8b3f4d9546b87343d7cd975ab308865e5ceb6a073a4fa6d027b4a772350199e"
+        }
+      }
+    },
+    {
+      "id": "f624c4643fa2ed19aac3b85baff067b0c1cfa391ddd074df17953ba02a42373e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9534",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9534-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-10-15",
+      "note": "co sponsor of US-HR-9534-2024 (cosponsor 2024-10-15): HR 9534 (118th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-9534-2024.introduced.txt",
+          "sha256": "28e4ca6990ec54c2e470df9b5da592f5af77cefb044afc2a11e61cb96ffb6ac2"
+        }
+      }
+    },
+    {
+      "id": "b6c34df6ac95518f8d877e6849dabe1ebbaf3bba7de39cc3d85fe804641bcff8",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1468&year=2016&code=R",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1468-2016",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-HB-1468-2016 (LegiScan sponsor list): HB1468 (2016 Regular Session): Allows any person to carry a concealed firearm anywhere that isn't expressly prohibited by law.",
+      "subjects": [
+        "businesses may not bar lawful guns in customer vehicles",
+        "carrying into government meetings made an offence",
+        "unlawful use of weapons penalties restructured",
+        "concealed carry permit rules revised"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-HB-1468-2016.engrossed.pdf",
+          "sha256": "d2299e5281003cb6dfc7e30198349248e6e69f59eab820e3121d6e286a6253da"
+        }
+      }
+    },
+    {
+      "id": "203c8200c7988cb2340f7eb9ba43405dcc454901472621b4366a49343f2f77aa",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/19info/BTS_Web/Bill.aspx?SessionType=R&BillID=157",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-121-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-121-2019 (LegiScan sponsor list): SB121 (2019 Regular Session): Modifies provisions relating to the concealed carrying of firearms.",
+      "subjects": [
+        "concealed-carry restricted places list narrowed",
+        "local-government employees may carry despite employer bans",
+        "campus carry limits on public colleges",
+        "guns allowed in vehicles on restricted premises"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-SB-121-2019.introduced.pdf",
+          "sha256": "a7b270ae0bc8a217b18afe938ef64201ca4b6de1e46351ddb507da2af21c79f4"
+        }
+      }
+    },
+    {
+      "id": "f579ea6926c33e240da9173d9ee55ef07c6ed0b9e14bad49ea89aa2a186bedc2",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/22info/BTS_Web/Bill.aspx?SessionType=R&BillID=71259697",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-752-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-752-2022 (LegiScan sponsor list): SB752 (2022 Regular Session): Modifies and removes provisions relating to concealed firearms.",
+      "subjects": [
+        "shorter list of places where concealed carry is an offence",
+        "firearms allowed in vehicles on restricted premises",
+        "public employers barred from banning permit holders from carrying",
+        "public colleges barred from general carry bans"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-SB-752-2022.introduced.pdf",
+          "sha256": "cbe914df52d104b054923d56f2f8d88879afb82119afb193438106234ffbfb98"
+        }
+      }
     }
   ],
   "searches": [

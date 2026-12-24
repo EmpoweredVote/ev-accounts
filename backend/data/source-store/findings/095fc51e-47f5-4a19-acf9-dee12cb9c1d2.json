@@ -390,6 +390,64 @@
           "sha256": "94d79e6e9bf4c48efe5471404fc74d693666d58df10565f1779db42bf7327404"
         }
       }
+    },
+    {
+      "id": "cf6014a45d94f3b981d6f4f9ae90e5450ae91052c09eca95bcd69f9bc1c32ff3",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/resolutions/SCR1603/",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1603-2023",
+      "act": "yea",
+      "motion": "House Final Action - Adopted as amended",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KS House, House Final Action - Adopted as amended, 2023-03-29: yea (tally 87–37); census gate: none.",
+      "subjects": [
+        "urges the President to expand domestic production and rethink policies that curtailed it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:34:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-SCR-1603-2023.enrolled.txt",
+          "sha256": "264734b98931930000616e081e2f1aa2a5df3dc91a02f82039462d1a8a64bea9"
+        }
+      }
+    },
+    {
+      "id": "fbfb76a8f454b112864e0d28c5c6126ac7c80cfa1126b26ef64ed6d25a1d0485",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2440/",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2440-2025",
+      "act": "yea",
+      "motion": "House Final Action - Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KS House, House Final Action - Passed, 2026-02-12: yea (tally 119–0); census gate: near-unanimous.",
+      "subjects": [
+        "Spares owners of tax-exempt oil leases from filing an exemption request"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-HB-2440-2025.enrolled.txt",
+          "sha256": "81e215730caabb91ab869faf628f55e388d9b7bad76c9b770dddef7d010b7060"
+        }
+      }
     }
   ],
   "searches": [

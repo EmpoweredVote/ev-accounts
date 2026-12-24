@@ -1,0 +1,62 @@
+{
+  "id": "US-S-4013-2026",
+  "scope": "federal",
+  "title": "S 4013 (119th Congress): National Constitutional Carry Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/4013",
+    "https://www.govinfo.gov/content/pkg/BILLS-119s4013is/xml/BILLS-119s4013is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To enforce the rights protected by the Second and Fourteenth Amendments against the States.\n[Section \"2. Findings Congress finds the following:(1) Recognizing the...\" not copied: no rule on guns]\n3. The right to keep and bear arms (a) In general Section 927 of title 18, United States Code, is amended to read as follows:927. The right to keep and bear arms (a) Prohibition on limiting the carrying of firearms in public No State or political subdivision of a State may impose a criminal or civil penalty on, or otherwise indirectly limit the carrying of firearms (including by imposing a financial or other barrier to entry) in public by residents or nonresidents of that State who are citizens of the United States and otherwise eligible to possess firearms under State and Federal law.(b) Invalidity of certain State and local laws Any statute, ordinance, regulation, custom, or usage of a State or a political subdivision of a State that criminalizes, penalizes, or otherwise indirectly dissuades the carrying of firearms (including by imposing a financial or other barrier to entry) in public by any resident or nonresident who is a citizen of the United States and otherwise eligible to possess firearms under State and Federal law, shall have no force or effect.(c) Definitions For purposes of this section:(1) Firearm Notwithstanding section 921, the term firearm includes—(A) any firearm, as defined in section 921(a)(3);(B) any ammunition feeding device for use in a firearm, as defined in section 921(a)(3); and(C) any ammunition, as defined in section 921(a)(17)(A).(2) Public The term public—(A) includes any place held open to the public, regardless of ownership, but in the case of a privately owned location held open to the public, does not include a place where the owner communicates clearly and conspicuously a prohibition of firearms on the premises; and(B) does not include a place where screening for firearms is conducted under State law.(3) State The term State includes the District of Columbia, the Commonwealth of Puerto Rico, and the possessions of the United States (not including the Canal Zone)..(b) Clerical amendment The table of sections for such chapter is amended by striking the item relating to section 927 and inserting the following:927. The right to keep and bear arms. .",
+  "sponsors": [
+    {
+      "name": "Mike Lee",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "4f62ca82-fda1-4386-9a4a-62dd84318f83"
+    },
+    {
+      "name": "Rand Paul",
+      "role": "co",
+      "version": "cosponsor 2026-03-12",
+      "politician_id": "4cc6f4af-a528-430e-975b-bd5a86382a13"
+    },
+    {
+      "name": "John Barrasso",
+      "role": "co",
+      "version": "cosponsor 2026-03-18",
+      "politician_id": "e4b27d5e-59de-4e71-a8a7-28e7b9a80807"
+    },
+    {
+      "name": "Steve Daines",
+      "role": "co",
+      "version": "cosponsor 2026-06-24",
+      "politician_id": "24109768-01ad-4bab-b833-b7bc1d8f437d"
+    },
+    {
+      "name": "James E. Risch",
+      "role": "co",
+      "version": "cosponsor 2026-11-10",
+      "politician_id": "9a41971c-1e38-41b8-a6ec-bec6055a00b3"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-4013-2026.introduced.txt",
+      "sha256": "bd47dab1654f34271e748b86df7be6b084dd49bac4f3b7e6cddba25da465ce75"
+    }
+  }
+}
