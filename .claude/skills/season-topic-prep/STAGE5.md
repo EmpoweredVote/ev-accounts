@@ -678,6 +678,10 @@ early finds a new on-topic item while the person can still be re-coded, before t
    through the verifier's own fetch steps (`fallback-fetch.ts <batch>/fallback`, reading `fallback/urls.txt`), so a page the verifier cannot load is known now.
 4. One agent reads the loaded pages for the question (`fallback-read.json/.md`). Check its "nothing on topic"
    answers yourself.
+   An index page (a list of news releases, a campaign home page) shows only headlines. Open the item a headline on the
+   question points to, after robots.txt, before you write "nothing on topic". Two of three voting-rights people whose
+   blank was already written and checked went to a rung this way (2026-12-24: a court brief behind a release list, and
+   the accomplishments page behind a campaign home page).
 5. A page with a **new** on-topic item: hold the person (`held.txt`) for a re-code check. Otherwise list each loaded
    page on the blank as examined, with a party-free snippet: `add_fallback.py <batch> --topic <key> --gloss "<what the
    question asks>" --hold "<Name>"…`.
