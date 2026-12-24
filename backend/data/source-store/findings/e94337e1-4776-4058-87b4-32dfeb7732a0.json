@@ -2205,6 +2205,113 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3be368a071862910fbe7cf2c128b2905e857e2267e9013e97b751218644acd85",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1325?ys=2017RS",
+      "date": "2017-03-10",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1325-2017",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MD House, Third Reading, 2017-03-10: yea (tally 97–40); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil or natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MD-HB-1325-2017.introduced.txt",
+          "sha256": "0ab518fbb1e49579d194b24c24ec6f072fb55833a0e412d8053d1b1a77fca2a2"
+        }
+      }
+    },
+    {
+      "id": "c3bb2a6f11481b06ac6573e7704dd1101749ed9af1fc460be093ce558fd55de7",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1325?ys=2017RS",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1325-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MD-HB-1325-2017 (Open States sponsor list): Oil and Natural Gas - Hydraulic Fracturing - Prohibition.",
+      "subjects": [
+        "Bans fracking for oil or natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MD-HB-1325-2017.introduced.txt",
+          "sha256": "0ab518fbb1e49579d194b24c24ec6f072fb55833a0e412d8053d1b1a77fca2a2"
+        }
+      }
+    },
+    {
+      "id": "0fd693f1499895ba3719287908b68c5d937b6c131dfbc6a7cfcf20148c729ab6",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1008?ys=2024RS&search=True",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1008-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-HB-1008-2024 (Open States sponsor list): Fossil Fuel Transportation Fee and Mitigation Fund (Climate Pollution Reduction Fund Act).",
+      "subjects": [
+        "charges a fee on transporting fossil fuels in the state"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:45:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MD-HB-1008-2024.introduced.txt",
+          "sha256": "378b8d38c5f8733cf615bdb3bf8f4de4ec145e9abeb5a8a55eb52c2c10b8e17d"
+        }
+      }
+    },
+    {
+      "id": "af2f0a09ad3425b5682c3a598f44b9af905b59435f1baa1221b30dc630129ba3",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1088?ys=2025RS&search=True",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1088-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-HB-1088-2025 (Open States sponsor list): Coal Transportation Fee and Fossil Fuel Mitigation Fund (Coal Dust Cleanup and Asthma Remediation Act).",
+      "subjects": [
+        "charges a $13 per short ton fee on transporting coal in the state"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:45:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MD-HB-1088-2025.introduced.txt",
+          "sha256": "9b7e36044a5738a3bfe8dfb7c3a6856f8bf43f4587d7f104ec25f181e3522fe7"
+        }
+      }
     }
   ],
   "searches": [

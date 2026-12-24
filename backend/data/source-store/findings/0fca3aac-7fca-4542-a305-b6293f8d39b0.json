@@ -20,6 +20,35 @@
         "fetched_at": "2026-12-23T17:23:31.031Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "571638adb47e387ceed13438fdf59151a4e467e7b6e19f6fb06136ee39b04947",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=955&snum=129",
+      "date": "2019-06-03",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-955-2019",
+      "act": "nay",
+      "motion": "ACC MAJ OTP AS AMENDED REP",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "ME House, ACC MAJ OTP AS AMENDED REP, 2019-06-03: nay (tally 96–45); census gate: none.",
+      "subjects": [
+        "Bans oil and gas exploration, development and production in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/ME-LD-955-2019.amended.txt",
+          "sha256": "9c6e16dee5a7bad0418f3cd062acaa367b4dd8b3024c3a4f9c629868d3bbb2a9"
+        }
+      }
     }
   ],
   "searches": [
