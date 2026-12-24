@@ -229,6 +229,48 @@
         "fetched_at": "2026-12-23T19:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2fe66e841949a3d7d50e07d8d1c165a78dcf453c37d651fcb8424740b6bb26d1",
+      "kind": "own-words",
+      "url": "https://fairvote.org/our-reforms/ranked-choice-voting/endorsers/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "When voters learn about ranked choice voting, they like what they hear. So we need to reach as many voters as possible in these early days of voting to tell them why they should vote #YesOn2.",
+      "note": "Statement before the November 2020 vote on Massachusetts Question 2, as attorney general. Question 2 asked for ranked-choice voting for statewide, state legislative and congressional offices and certain others, says a news page from the week of the vote (https://www.bcheights.com/?p=184673).",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T19:35:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "23a3dd236c5f0e03c77cc7b2685c81abd5b85878634d296facbc78c5bcff7a5a",
+      "kind": "record",
+      "url": "https://www.bcheights.com/?p=184673",
+      "date": "2020-11",
+      "date_precision": "month",
+      "instrument_id": "MA-MEASURE-2-2020",
+      "act": "other",
+      "motion": "Backed the 2020 Massachusetts ballot question on ranked-choice voting, as attorney general",
+      "note": "A student newspaper before the vote, on who backed the ballot question; it names the office held then. The page says: Senators Elizabeth Warren, Senator Ed Markey, Attorney General Maura Healey, and Representative Ayanna Pressley have endorsed ranked-choice voting.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T15:26:29Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
