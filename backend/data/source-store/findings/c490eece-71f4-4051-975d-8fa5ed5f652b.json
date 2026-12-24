@@ -1406,6 +1406,26 @@
           "sha256": "e19eca1f4d39c2251611cf906f41831c65b441436cdd4b991b9731c7c4ffb66e"
         }
       }
+    },
+    {
+      "id": "532741dcc6f020058900f78cdc698574f6f5c6b23f18db12f7b9de455c0a4157",
+      "kind": "own-words",
+      "url": "https://vahousedems.org/2023/05/15/democratic-leaders-condemn-virginia-republicans-latest-attack-on-voting-rights/",
+      "date": "2023-05-15",
+      "date_precision": "day",
+      "passage": "There is no basis in fact for any of the attacks on ERIC…it comes from the original ‘big lie,’ which is that the 2020 election was stolen…It’s clear that here in Virginia our Republican leaders are buying into Trump’s lies, they are buying the big lie, they’re running with it, and they’re making policy based on it,",
+      "note": "Own words in a caucus release on leaving a voter-list group.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.219Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1457,6 +1477,19 @@
       "found": 4,
       "at": "2026-10-28T17:58:27.792Z",
       "by": "identity-va-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://vahousedems.org/2023/05/15/democratic-leaders-condemn-virginia-republicans-latest-attack-on-voting-rights/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.219Z",
+      "by": "source-collector"
     }
   ]
 }

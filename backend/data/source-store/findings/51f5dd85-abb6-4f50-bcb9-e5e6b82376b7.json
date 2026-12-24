@@ -1388,6 +1388,28 @@
           "sha256": "0bd9feab5a8e34ad348d3ccea1829c78cf7235c11a95e29a92b9a7df800b2674"
         }
       }
+    },
+    {
+      "id": "206c3d9cd71cb13fcafd5228a2c76fa091de7b14e88f0a73ae3c47e051817072",
+      "kind": "record",
+      "url": "https://vahousedems.org/2021/01/07/virginia-house-democrats-condemn-violence-at-u-s-capitol/",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Today’s events are an affront to our American values. Fair elections and the smooth transition of power serve as the foundation of our democracy, a process that has served as an example for nations around the world. No one should be put in danger based on the outcome of a fair election. “We are grateful to the National Guard and police for restoring order to the Capitol, and urge all leaders to promote unity and respect the will of American voters.",
+      "act": "signed",
+      "motion": "Joint statement: Virginia House Democratic leaders on the violence at the U.S. Capitol, January 7, 2021",
+      "note": "Joint statement of two caucus leaders, both named at its head, on the attack on the U.S. Capitol.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.218Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1473,6 +1495,19 @@
       ],
       "found": 0,
       "at": "2026-10-30T22:26:58.638Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://vahousedems.org/2021/01/07/virginia-house-democrats-condemn-violence-at-u-s-capitol/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.218Z",
       "by": "source-collector"
     }
   ]

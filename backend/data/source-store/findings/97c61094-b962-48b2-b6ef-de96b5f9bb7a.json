@@ -1232,6 +1232,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4f626130f13e5e959c8c6b618ae535a302e1906054172ea5da96d3b7503efb30",
+      "kind": "own-words",
+      "url": "https://www.indianasenaterepublicans.com/statement-from-senate-president-pro-tem-rodric-bray-lawson",
+      "date": "2021-02",
+      "date_precision": "month",
+      "passage": "She has given all Hoosiers confidence in the integrity of our elections that is so very important, particularly in the 2020 elections.",
+      "note": "Own statement on the retirement of Indiana's Secretary of State.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.219Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1305,6 +1325,19 @@
       ],
       "found": 3,
       "at": "2026-10-31T20:36:51.746Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.indianasenaterepublicans.com/statement-from-senate-president-pro-tem-rodric-bray-lawson"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.219Z",
       "by": "source-collector"
     }
   ]
