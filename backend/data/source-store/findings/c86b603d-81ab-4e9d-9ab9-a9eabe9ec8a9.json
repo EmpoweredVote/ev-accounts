@@ -1,6 +1,67 @@
 {
   "politician_id": "c86b603d-81ab-4e9d-9ab9-a9eabe9ec8a9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "60382cec85f0e22c5eea7927798eacf6b74ae58b30f01ecd8e522b78aee263d1",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/news/utah/recount-fiasco-throws-tight-sandy-mayoral-race-into-limbo/50287525",
+      "date": "2021-11",
+      "date_precision": "month",
+      "passage": "Zoltanski, who didn't support Sandy conducting a ranked choice voting election this year, arguing the high-profile mayor's race was \"too important to use as a test case,\" said the council chose this path when it opted for a ranked choice voting election.",
+      "note": "A news story with a few quoted words, as a city council member and candidate for mayor.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-24T11:53:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9bc8b1a1acac91d4019e273d2740cb140fef9fa87d23f200873dc98548d21094",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/news/utah/recount-fiasco-throws-tight-sandy-mayoral-race-into-limbo/50287525",
+      "date": "2021-11",
+      "date_precision": "month",
+      "passage": "Well, you all wanted ranked choice voting, and you got it,",
+      "note": "Same story, to the rest of the city council.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-24T11:53:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b13a89bdaf24b0a1234bf6f2558485b903cbaa2d17982f3d9eb2282102049b1c",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50289608/monica-zoltanski-becomes-sandy-mayor-elect-after-city-finally-certifies-21-vote-election-margin",
+      "date": "2021-11",
+      "date_precision": "month",
+      "passage": "However, first time doing ranked choice voting in Sandy, eight candidates in the field — so it might as well have been a landslide if you ask me.",
+      "note": "After the result was certified.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-24T11:53:04Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
