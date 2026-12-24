@@ -640,6 +640,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "97a51a4916f267a8dbb41757e63fa7a3028cdd0d8986c717161d61b412605a85",
+      "kind": "own-words",
+      "url": "https://www.wpr.org/justice/wisconsin-gop-lawmakers-join-new-federal-lawsuit-seeking-overturn-presidential-election",
+      "date": "2020-12-23",
+      "date_precision": "day",
+      "passage": "Powers assigned to legislators in either the state or United States Constitution such as voting, district map design or elector determinations are not transferable to a bureaucracy, organization or other third party",
+      "note": "Emailed to the station about the lawsuit on file. It is about who may choose electors, not about who won. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.100Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -730,6 +750,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened with the runner: https://www.wpr.org/justice/wisconsin-gop-lawmakers-join-new-federal-lawsuit-seeking-overturn-presidential-election"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:15:52.100Z",
+      "by": "source-collector"
     }
   ]
 }

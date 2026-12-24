@@ -222,6 +222,86 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7a91d25a03868417de54a357e68648cdf3f6ca01a74e0cbaaa78a28d360ded37",
+      "kind": "own-words",
+      "url": "https://www.facebook.com/reel/3271645539718572",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "I don't think it matters what I believe, Jefferson. I think we have a process in place until somebody can come in and prove that. I don't have the evidence to do that.",
+      "note": "Video interview while county sheriff. Asked: \"Do you believe that Joe Biden is the lawfully elected president of the United States?\" Copied from the automatic captions, 6:54 to 8:21. The interview is of autumn 2022; the exact day is not shown. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.098Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "030290e514fc8f631544a93112480515e991657dcd6426b55fa4cffc4da106b7",
+      "kind": "own-words",
+      "url": "https://www.facebook.com/reel/3271645539718572",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "I've watched the 2000 Mules, to say that there is some major concern in voter integrity, and I think we need to put those things in place, but I don't think I have the knowledge or the ability to say whether or not Joe Biden's not the lawfully elected president",
+      "note": "Same answer. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.098Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "f5a4f45d9ae97484c531ca090ef45d265af0ae46c56f22fa52dafccdf9d50a39",
+      "kind": "own-words",
+      "url": "https://www.facebook.com/reel/3271645539718572",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "I don't think that we have election integrity issues here in Chelan County and I don't have the ability to know first hand what that is across the nation, but I do believe that there are things that need to be held accountable. And what's the level of that? I have no idea.",
+      "note": "Same interview, asked again: \"What's the question of your belief though?\" The answer starts: there are \"some serious integrity issues and I don't know what that vote count is\". Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.098Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "adc78d718ccdef2dda13740cf7985b87a154c4ff87b681e5073a93836ff3fbf2",
+      "kind": "own-words",
+      "url": "https://www.facebook.com/reel/3271645539718572",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "I think there's some serious integrity issues and I don't know what that vote count is",
+      "note": "Same answer, its first sentence. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.098Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -268,6 +348,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened with the runner: https://www.facebook.com/reel/3271645539718572"
+      ],
+      "found": 4,
+      "at": "2026-12-24T23:15:52.098Z",
+      "by": "source-collector"
     }
   ]
 }
