@@ -1,6 +1,27 @@
 {
   "politician_id": "f700229b-9cd1-51b2-b0da-d21618780648",
-  "findings": [],
+  "findings": [
+    {
+      "id": "842072bc51ef2462b121ca1cd8ac16c3dcabc72a3d3b6a13f6a4602c9897e70a",
+      "kind": "own-words",
+      "url": "https://www.scottcountysheriff.org/press_view.php?id=614",
+      "date": "2020-07-07",
+      "date_precision": "day",
+      "passage": "Sheriff Goodin's staunch support of the second amendment makes him aware of the vast number of high powered rifles, high capacity magazines, and ease of obtaining bomb making materials such as tannerite.",
+      "note": "release by Goodin's own office on new police vehicles; it speaks of Goodin's support for the Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +51,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jerry Goodin\" Scott County Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:45:48.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 5"
     }
   ]
 }
