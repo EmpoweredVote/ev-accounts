@@ -419,6 +419,35 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "cf45dac62eaad7ac4688ce213e1c8ce113c7a931d9858690b5595d2287962325",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/16info/Journals/VDay0109141-30.pdf",
+      "date": "2016-09-14",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-656-2016",
+      "act": "yea",
+      "motion": "floor vote, MO Senate: that SB 656 be passed, the objections of the Governor notwithstanding",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MO Senate, veto override, 2016-09-14: yea (tally 24–6). The Senate journal lists Kehoe among the 24 Yes votes on the motion to pass CCS for HCS for SB 656, the objections of the Governor thereto notwithstanding.",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 37 (2026-12-24): official Senate journal",
+        "fetched_at": "2026-12-24T11:00:08.312Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s98/pages/mo-vday.pdf",
+          "sha256": "0aa74bf72a6d0a463a9b107cc575fc1c78330b7756b1ab964829f4d74dc35a09"
+        }
+      }
     }
   ],
   "searches": [
