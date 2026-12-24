@@ -638,12 +638,15 @@ chair. → `direction-only`.
      from another office, another level of government or an earlier year. A state vote counts for a member of
      Congress, a legislator's vote for a governor.
   2. **When two passages conflict, the newer one governs.** The older one is `superseded-by-later`. They
-     conflict when they fall on opposite sides of the question, when the newer one takes back or replaces the
-     older one, or when the person says their view changed.
+     conflict only when the newer one acts on the **same thing in the other direction**, takes the older one back,
+     or when the person says their view changed. Landing on another rung is not a conflict by itself.
   3. **Newer evidence that names no rung does not erase older evidence that does.** A 2025 vote on a
      neighbouring matter leaves a 2019 vote for a named limit standing. The older act then seats the chair.
-  4. **A newer, milder act on the same side is not a conflict by itself.** A person who backed a full ban and
-     later voted for a partial one has not shown a change of mind; the furthest-act rule still decides. The
+  4. **A newer, milder act does not cancel a stronger one.** With no conflict, the furthest-act rule decides. A
+     person who backed a full ban and later voted for a partial one has not shown a change of mind. The same holds
+     when the newer act sits on the middle rung: on `gun-policy`, a rung 5 vote and a newer rung 3 vote give rung 5
+     (Chris Andrews, 2026-12-24). Acts on both sides of the middle, with no conflict, stay BLANK `adjacent-chairs`.
+     A topic ruling that names a pair of acts (the gun-policy licence rule, for rungs 3 and 4) still applies. The
      reasoning names both acts and their years.
   5. **Every other test still applies** to an older act: attribution, shape, the vote ladder (V4.1), the
      near-unanimous and multi-subject gates, and proof that the person held that office on that date. A local

@@ -5,9 +5,12 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
 
 ### Whole life, newest first (coding.whole-career)
 - **Ruling:** evidence comes from a person's whole life: every office at any level of government, every campaign, every
-  job. Read the newest first. When two acts or statements conflict (opposite sides, a view taken back, a stated change
-  of mind), the newer one governs. Newer evidence that names no rung does not erase older evidence that does. A newer,
-  milder act on the same side is not a conflict by itself: the furthest-act rule still decides. Never leave a person
+  job. Read the newest first. When two acts or statements conflict (the newer acts on the same thing in the other
+  direction, takes the older back, or the person says their view changed), the newer one governs. Newer evidence that
+  names no rung does not erase older evidence that does. A newer, milder act does not cancel a stronger one, also when
+  it sits on the middle rung: the furthest-act rule decides (a rung 5 act and a newer rung 3 act give rung 5). Acts on
+  both sides of the middle, with no conflict, stay BLANK `adjacent-chairs`. A topic ruling that names a pair of acts
+  still applies. Never leave a person
   blank, and never drop an act, because it comes from another office or level. All other tests still apply. The
   reasoning gives the year, and the office held then when it is not the current one. A judge's lower-court record keeps
   its own rule (codebook V5, 2026-10-01).
@@ -15,7 +18,9 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
   entire career/life not just their current elected position", and "earlier positions is fine but we prioritize their
   most recent actions/words. the point of this research is to find evidence of their actions/opinions on these topics
   across their life, but prioritize the most recent that likely show how they currently are on that topic." (typing
-  slips corrected).
+  slips corrected). Same day, on which act wins: "sometimes strictest makes more sense. for example, gun policy a
+  representative might have voted on a bill we consider rung 3 most recently but also have voted on a bill that was
+  rung 5. i would take the rung 5 as their position."
 - **Scope:** every topic, except a judge's record on a lower court.
 ### Stage 5 runs only as slim sessions (process.stage5-slim-sessions)
 - **Ruling:** every Stage 5 run (Sessions A and B, federal, re-code rounds, finishes) runs as `leg.py` slim sessions;

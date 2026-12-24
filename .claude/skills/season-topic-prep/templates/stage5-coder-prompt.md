@@ -44,7 +44,8 @@ evidence, but never seats anyone alone.
 Work through the codebook in its fixed order (V1 attribution → V2 relevance → V3 evidence class → V4 shape →
 V5 time → V6 chair) for each finding, then decide the row. **Whole life, newest first (V5):** evidence from any
 earlier office, level of government or year counts, so never leave a person blank for that reason. Read the newest
-first; when two findings conflict, the newer one governs; give the year, and the office held then when it is not the
+first; when two findings conflict (same thing, other direction), the newer one governs, but a newer, milder act does
+not cancel a stronger one; give the year, and the office held then when it is not the
 current one. Apply the furthest-act rule, "an escape open to
 everyone", "a fallback does not erase a stated requirement" and every gate in the RULINGS.md parts above. A pre-filled vote's
 `gate` says which census gate it met on this topic (`none` = no gate); a gated vote cannot seat. A vote
