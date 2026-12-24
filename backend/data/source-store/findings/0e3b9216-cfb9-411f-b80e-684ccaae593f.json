@@ -354,6 +354,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e1a298b306716bb902b6967491eef8e288b4e50a82ac3d11832a51fa142727a7",
+      "kind": "own-words",
+      "url": "https://www.opb.org/article/2022/04/15/oregon-republican-governor-candidate-court-boice/?outputType=amp",
+      "date": "2022-04-15",
+      "date_precision": "day",
+      "passage": "There were a lot of irregularities including abject panic over the Covid issue. Plans to change the system were made and implemented without consulting the public. Was the result legitimate? We don’t know. Boice suspecst not. People need to deal with the reality we have, not the reality someone told them they want.",
+      "note": "Own written answer to a questionnaire of Oregon Public Broadcasting for candidates for Governor; partly written in the third person (\"Boice\"). The page prints the question \"Do you believe Joe Biden won the 2020 presidential election?\" twice: once with this longer answer and once with a one-word answer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.572Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "da2b2c2d5b3b66530d8406c898d5e4de5250d1711c3b26300a96f0ffea7ffef0",
+      "kind": "own-words",
+      "url": "https://www.opb.org/article/2022/04/15/oregon-republican-governor-candidate-court-boice/?outputType=amp",
+      "date": "2022-04-15",
+      "date_precision": "day",
+      "passage": "Do you believe Joe Biden won the 2020 presidential election?No",
+      "note": "Own written answer to a questionnaire of Oregon Public Broadcasting for candidates for Governor; partly written in the third person (\"Boice\"). The page prints the question \"Do you believe Joe Biden won the 2020 presidential election?\" twice: once with this longer answer and once with a one-word answer. This is the one-word answer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.572Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -472,6 +512,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.opb.org/article/2022/04/15/oregon-republican-governor-candidate-court-boice/?outputType=amp"
+      ],
+      "found": 2,
+      "at": "2026-12-24T08:57:12.572Z",
+      "by": "source-collector"
     }
   ]
 }
