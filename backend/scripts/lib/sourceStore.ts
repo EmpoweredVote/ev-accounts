@@ -547,6 +547,24 @@ function addressProblems(root: string): { file: string; error: string }[] {
   });
 }
 
+/**
+ * Sites whose robots.txt names Claude. No tool opens them, so a new finding may cite one only from a page a person saved
+ * (method hand-saved). On 2026-12-24, 142 of 390 stored iVoterGuide findings had no page text to prove them: a fetch tool had
+ * returned the wording. Older findings are sorted and repaired by hand, not here.
+ */
+const BARRED_SITES = ['ivoterguide.com'];
+const BARRED_FROM = '2026-12-24T21:00:00.000Z';
+
+function barredSiteProblems(root: string): { file: string; error: string }[] {
+  return walkJson(join(root, 'findings')).flatMap((f) => {
+    let findings: { id?: string; url?: string; provenance?: { fetched_at?: string; method?: string } }[];
+    try { findings = JSON.parse(readFileSync(f, 'utf8')).findings ?? []; } catch { return []; }
+    const barred = (u: string) => { try { const h = new URL(u).hostname.toLowerCase(); return BARRED_SITES.some((b) => h === b || h.endsWith(`.${b}`)); } catch { return false; } };
+    return findings.filter((x) => barred(x.url ?? '') && (x.provenance?.fetched_at ?? '') >= BARRED_FROM && x.provenance?.method !== 'hand-saved')
+      .map((x) => ({ file: relative(root, f), error: `finding ${(x.id ?? '').slice(0, 12)}: ${x.url} is on a site that bars our tools (robots.txt); find the same words elsewhere, or cite a page a person saved (method hand-saved)` }));
+  });
+}
+
 /** Check every file in the store against its schema. Returns one entry per problem file (or line). */
 export function validateStore(root: string): { file: string; error: string }[] {
   const problems: { file: string; error: string }[] = [];
@@ -555,6 +573,7 @@ export function validateStore(root: string): { file: string; error: string }[] {
   for (const f of walkJson(join(root, 'jurisdictions'))) checkFile(f, JurisdictionSchema, problems, root);
   for (const f of walkJson(join(root, 'findings'))) checkFile(f, PersonFindingsSchema, problems, root);
   problems.push(...addressProblems(root));
+  problems.push(...barredSiteProblems(root));
   for (const f of walkJson(join(root, 'law'))) checkFile(f, LawSchema, problems, root);
   const dead = storePaths(root).deadEnds;
   if (existsSync(dead)) {
