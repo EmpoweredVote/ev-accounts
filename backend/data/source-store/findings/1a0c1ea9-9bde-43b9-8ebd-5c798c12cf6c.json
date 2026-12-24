@@ -1006,6 +1006,26 @@
           "sha256": "2853a08bf320e6ae752daa3b4863766147cd4d3997398bc289f1c07783f9ebeb"
         }
       }
+    },
+    {
+      "id": "dcb064a777cfeb11bfc5e6552588b88cc57ff203316534898131977401e62328",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/texas-comes-kentucky-actions-reactions-213014749.html",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "passage": "I do agree that immigration reform is needed, but I also believe that we know that there's a policy with the U.S. Constitution, and that to lay this at the feet of the president and our governor, I just feel like it is a political ploy and also disingenuous",
+      "note": "In committee, on a state measure backing Texas in its border dispute.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1088,6 +1108,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Beverly Chester-Burton\" Kentucky state representative asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

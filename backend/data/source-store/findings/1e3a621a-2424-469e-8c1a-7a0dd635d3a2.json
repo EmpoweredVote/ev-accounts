@@ -20,6 +20,27 @@
         "fetched_at": "2026-12-22T23:55:00Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "07084d31faae050ca3ddd9e0ae50f2d6c5ec5f4517b5a8c25f0fcaf7e9b5d4f0",
+      "kind": "own-words",
+      "url": "https://www.ruthzeeforboston.com/issues/immigrants",
+      "date": "2026-12",
+      "date_precision": "month",
+      "passage": "Call for the end of Title 42 and protect the rights of asylum seekers. Councilor Louijeune has consistently advocated against Title 42, a harmful and discriminatory federal policy used to block asylum seekers at the border. Even before her time on the Council, she joined national and statewide organizing efforts to repeal the policy and continues to call for humane, just treatment for those seeking refuge in our city and beyond.",
+      "note": "Issues page of the campaign website, as it stood in December 2026.",
+      "subjects": [
+        "Title 42",
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -37,6 +58,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ruthzee Louijeune\" Boston Massachusetts asylum seekers border immigration: finished; 5 pages listed, 4 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     },
     {
       "topic_key": "gun-policy",

@@ -768,6 +768,26 @@
         "fetched_at": "2026-12-24T04:56:42.218Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f3314dfa75d375f3e4a4edf57ba22308b4b46177592cd5cb401156b0f4fd3204",
+      "kind": "own-words",
+      "url": "https://hutchpost.com/posts/0e090e4a-9f14-48c1-9bef-9cd5f8f73b90",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "passage": "We do not need to pass this resolution because it is the responsibility of the United States Congress and the president to protect our borders",
+      "note": "In the state House, on a resolution to send the National Guard to the Texas border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -925,6 +945,20 @@
       "found": 1,
       "at": "2026-12-24T04:56:42.218Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Carmichael\" Kansas state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

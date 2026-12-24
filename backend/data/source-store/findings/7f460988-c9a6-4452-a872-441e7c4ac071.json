@@ -454,6 +454,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d257cc7eb94fe211c1915fb8fa2aade251c1a85c87dbd4cb7d091c88acbae421",
+      "kind": "own-words",
+      "url": "https://opb.org/pdf/2024-6-5%20Border%20Security%20Memo_1717790783966.pdf",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "passage": "This has become increasingly relevant as the Biden administration appears to be taking executive action on the border this week. It is clear we must address the ongoing border crisis.",
+      "note": "Memo written with a state senator.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -598,6 +618,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Vikki Breese-Iverson\" Oregon state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

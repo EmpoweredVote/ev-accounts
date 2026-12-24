@@ -653,6 +653,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "64f9969748818d58c1ee07530ffd818fa0a687b14ded3f0812beb7d172624dfa",
+      "kind": "own-words",
+      "url": "https://www.ky3.com/2024/10/03/2-springfield-area-state-lawmakers-visited-southern-border/?outputType=amp",
+      "date": "2024-10-03",
+      "date_precision": "day",
+      "passage": "I would just start by saying it is an American ideal. I am getting goosebumps; I genially believe in the ideas of us being a melting pot, of us being an asylum of liberty, of us being a place where people want to go to be free. And a lot of time, you folks gather at our border or aspire from around the globe, and I would like to create clean, clear, legal paths to immigration. Just on those grounds alone",
+      "note": "To a TV station after a trip to the border.",
+      "subjects": [
+        "border",
+        "legal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c344a2135f8adc32858a19ae3bad0c1386302829e5c6166f88561ed417f13ec1",
+      "kind": "own-words",
+      "url": "https://www.ky3.com/2024/10/03/2-springfield-area-state-lawmakers-visited-southern-border/?outputType=amp",
+      "date": "2024-10-03",
+      "date_precision": "day",
+      "passage": "Illegal immigration is intolerable. Legal immigration is vital. I am trying to make sure we as a legislature, we in Missouri, we as a party, we remember that those are two different categories of people",
+      "note": "Same interview.",
+      "subjects": [
+        "border",
+        "legal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -706,6 +748,20 @@
       "found": 3,
       "at": "2026-11-04T14:14:55.233Z",
       "by": "identity-mo-2026-11-04b"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Bishop Davidson\" Missouri state representative asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; 2 passages of own words kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

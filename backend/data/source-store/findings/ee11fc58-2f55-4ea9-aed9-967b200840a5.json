@@ -82,6 +82,26 @@
       }
     },
     {
+      "id": "282db4933c474aeb51d2796c3646ea55b11a1d00364f7435f37b8c25af11d74d",
+      "kind": "own-words",
+      "url": "https://phillyda.org/news/da-krasner-statement-on-welcoming-asylum-seekers-from-texas/",
+      "date": "2022-11-15",
+      "date_precision": "day",
+      "passage": "Philadelphia remains the City of Brotherly Love and Sisterly Affection. We are a welcoming people who are passionate about justice and equality. I hope to personally help welcome the refuge seekers to our community, and my office will assist in offering support and services upon their arrival.",
+      "note": "Office statement on asylum seekers sent by bus from Texas.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
+    },
+    {
       "id": "01ae748745f0f568904853cae9d2b685dad368b3c054ad3d15c0ccd83e1f2e2c",
       "kind": "own-words",
       "url": "https://komonews.com/news/nation-world/philly-da-knocks-nra-state-gun-laws-after-mass-shooting-philadelphia-district-attorney-larry-krasner-kimbrady-carriker-danielle-outlaw",
@@ -161,6 +181,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Larry Krasner\" Philadelphia Pennsylvania asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     },
     {
       "topic_key": "gun-policy",
