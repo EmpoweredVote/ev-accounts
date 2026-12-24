@@ -137,7 +137,7 @@ import {
   resolveSeasonTarget, seasonSpecFromArgv, assertBundleSeason, SeasonTargetError, type SeasonTarget,
 } from './lib/seasonTarget.js';
 import { decidePublish, type Decision, type StoredContextState } from './lib/stancePublishPolicy.js';
-import { planRefresh, textOnlyPlan, applyRefresh, type RefreshPlan, type StoredEvidence } from './lib/stanceRefresh.js';
+import { planRefresh, textOnlyPlan, applyRefresh, isWrittenSummary, type RefreshPlan, type StoredEvidence } from './lib/stanceRefresh.js';
 import { GATE_CHECK_IDS, checkBlankExaminedFallback, type GateFinding } from './lib/stanceGate.js';
 import { buildLedgerFile, politicianIdsInBatch, type LedgerRow } from './lib/writtenLedger.js';
 import { refuseWriteInSlimSession } from './lib/noWriteGuard.js';
@@ -708,7 +708,7 @@ await fetchSession.close();
 // ---------------------------------------------------------------- refresh: same value, new content (runner 2026-12-01)
 // For a pair whose target-season value already equals the proposed one, read the stored context row, its evidence and
 // any pending review row, and plan what a refresh would rewrite (scripts/lib/stanceRefresh.ts). decidePublish turns a
-// non-empty plan into `refresh`, unless a written position summary (summary_sha256 set) or a pending review owns it.
+// non-empty plan into `refresh`, unless a written position summary (summary_sha256 = the hash of the stored text) or a pending review owns it.
 const LADDER_TEXTS = (bundleTopicsRaw as { stances?: { text?: string }[] }[])
   .flatMap((b) => (b.stances ?? []).map((s) => s.text ?? '')).filter(Boolean);
 const refreshPlans = new Map<VerifiedRow, RefreshPlan>();
@@ -746,7 +746,7 @@ const storedState = new Map<VerifiedRow, StoredContextState>();
     });
     const plan = TEXT_ONLY ? textOnlyPlan(planned, LADDER_TEXTS) : planned;
     refreshPlans.set(row, plan);
-    storedState.set(row, { changed: plan.changed, summaryWritten: ctx[0].summary_sha256 !== null, pendingReview: pend.length > 0 });
+    storedState.set(row, { changed: plan.changed, summaryWritten: isWrittenSummary(ctx[0]), pendingReview: pend.length > 0 });
   }
 }
 
