@@ -1,0 +1,122 @@
+"""unread_pages.py: the pages our tools could not read, in one list, best first, to open one by one with the runner (STAGE5.md section 9).
+  list --topic <key> --words <regex> --out <tsv> [--store <findings dir>] [--codes <dir>] [--roster <tsv>]
+       [--pages <glob of searcher files> --saved <dir of page texts> --closed <json list>] [--leads <glob of tsv: state, who, lead>]
+  next <tsv> [--n 1] [--all]                                           the next open rows, in full (--all: priority 2 as well)
+  done <tsv> --n <row> --result words|nothing|not-them|closed|gone|skip [--note <text>]
+Sources: `blocked: <url>` notes in the store's searches, pages a script listed but could not read, and leads that need a page.
+It opens nothing and uses no model. `list` can run again at any time: rows already done keep their result. People already on a rung are left out.
+Priority 0 = a lead somebody wrote down; 1 = the title, note or address holds the topic's words; 2 = a questionnaire, debate or voter guide;
+3 = the rest (directories, result tables): kept in the file, never shown by `next`. A page that was not read is never "nothing found"."""
+import argparse, csv, glob, hashlib, json, os, re, sys, urllib.parse as up
+csv.field_size_limit(10**9)
+COLS = ['n', 'priority', 'state', 'who', 'title', 'date', 'why_not_read', 'url', 'result', 'note', 'ids']
+RESULTS = ('words', 'nothing', 'not-them', 'closed', 'gone', 'skip')   # skip: the title shows it is about something else; not opened
+STORE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'data', 'source-store', 'findings')
+# Directories and trackers: a tracker's label is never evidence, so nothing on them can place anybody.
+JUNK = re.compile(r'ontheissues|wikipedia|wikiwand|ballotpedia|billtrack50|pluralpolicy|multistate\.us|legistorm|trackbill|linkedin|fastdemocracy|legiscan|'
+                  r'opensecrets|followthemoney|quiverquant|govtrack|votesmart|bluevoterguide|goodparty|powervoter|ballotready', re.I)
+TABLE = re.compile(r'(?:election|race|primary|runoff|general) results|results? (?:for|of|:)|unofficial results|certified results|sample ballot|campaign finance', re.I)
+ASKED = re.compile(r"questionnaire|\bq ?(?:&|and) ?a\b|where .{0,40} stand|candidate (?:survey|forum|debate|profile|answers)|\bdebate\b|on the issues|in their own words|voters?.? guide", re.I)
+
+
+def key(url):
+    u = up.urlparse(url); return (re.sub(r'^www\.', '', u.netloc.lower()) + u.path.rstrip('/') + ('?' + u.query if u.query else '')).lower() or url
+
+
+def saved(d, url): return os.path.join(d, hashlib.sha256(url.encode()).hexdigest()[:24])
+
+
+def cmd_list(a):
+    words = re.compile(a.words, re.I); names, codes, pages, seen = {}, {}, {}, 0
+    if a.roster:
+        for r in csv.DictReader(open(a.roster), delimiter='\t'):
+            i = r.get('politician_id') or r.get('id'); names[i] = (r.get('name') or r.get('full_name') or i, r.get('state') or '')
+    for f in glob.glob(os.path.join(a.codes, '*.json')) if a.codes else []:
+        c = json.load(open(f)); codes[os.path.basename(f)[:-5]] = c.get('outcome')
+
+    def add(url, pid, title, why, date=''):
+        if re.fullmatch(r'[A-Z]{2}-\d+', pid): names[pid] = ('nobody named (found by a search of the state)', pid[:2])
+        g = pages.setdefault(key(url), dict(url=url, title='', why=why, date=date, ids=[]))
+        if pid not in g['ids']: g['ids'].append(pid)
+        if len(title) > len(g['title']): g['title'] = title
+        g['date'] = g['date'] or date
+
+    for f in sorted(glob.glob(os.path.join(a.store, '*.json'))):
+        t = open(f).read()
+        if 'blocked:' not in t.lower(): continue
+        x = json.loads(t)
+        for s in x.get('searches') or []:
+            if s.get('topic_key') != a.topic: continue
+            for p in s.get('places') or []:
+                m = re.match(r'\s*blocked:\s*(https?://\S+)\s*(.*)', p, re.I | re.S)
+                if m: seen += 1; add(m[1].rstrip('.,;)'), x['politician_id'], '', re.sub(r'\s+', ' ', m[2]).strip(' ()') or 'blocked')
+    closed = set(json.load(open(a.closed))) if a.closed else set()
+    for f in sorted(glob.glob(a.pages)) if a.pages else []:
+        try: J = json.load(open(f))
+        except ValueError: print(f'UNREADABLE {f}'); continue
+        for x in J:
+            i = x['politician_id']; i = i if i in names or len(i) > 8 else next((p for p in names if p.startswith(i)), i)
+            for p in x.get('pages') or []:
+                u = p.get('url') or ''
+                if not u.startswith('http'): continue
+                s = saved(a.saved, u) if a.saved else ''
+                why = 'the site bars automated readers' if u in closed else 'never opened' if not s or not os.path.exists(s) else 'gave our script no text' if os.path.getsize(s) < 400 else None
+                if why: seen += 1; add(u, i, re.sub(r'\s+', ' ', p.get('why') or '')[:220], why, str(p.get('date') or ''))
+    rows = []
+    for g in pages.values():
+        ids = [i for i in g['ids'] if codes.get(i) != 'seated']
+        if not ids: continue
+        text = f"{g['title']} {g['why']} " + re.sub(r'[-_/+]', ' ', up.unquote(g['url'])); hits = len({m.group(0).lower() for m in words.finditer(text)})
+        if JUNK.search(up.urlparse(g['url']).netloc): pr = 3
+        elif hits and not (TABLE.search(text) and hits < 2): pr = 1
+        elif ASKED.search(text) and not TABLE.search(text): pr = 2
+        else: pr = 3
+        who = '; '.join(names.get(i, (i, ''))[0] for i in ids[:6]) + (f' and {len(ids) - 6} more' if len(ids) > 6 else '')
+        rows.append((pr, -hits, -len(ids), dict(priority=pr, state=names.get(ids[0], ('', ''))[1], who=who, title=g['title'], date=g['date'], why_not_read=g['why'], url=g['url'], ids=' '.join(ids))))
+    for f in sorted(glob.glob(a.leads)) if a.leads else []:
+        for r in csv.DictReader(open(f), delimiter='\t'):
+            if not r.get('lead'): continue
+            u = re.search(r'https?://[^\s,;)]+', r['lead'])
+            rows.append((0, 0, 0, dict(priority=0, state=r.get('state') or '', who=r.get('who') or '', title=r['lead'], date='', why_not_read='a lead: the page is still to be found', url=u[0] if u else '', ids='')))
+    rows.sort(key=lambda r: (*r[:3], r[3]['state'], r[3]['url'], r[3]['title'])); same = lambda r: key(r['url']) if r['url'] else r['title']
+    old = {same(r): r for r in csv.DictReader(open(a.out), delimiter='\t') if r['result']} if os.path.exists(a.out) else {}
+    out = [r for *_, r in rows]; now = {same(r) for r in out}
+    out += [r for k, r in old.items() if k not in now]   # a finished row is never dropped, also when its person has a rung by now
+    write(a.out, [{**r, 'n': i, 'result': old.get(same(r), {}).get('result', ''), 'note': old.get(same(r), {}).get('note', '')} for i, r in enumerate(out, 1)])
+    c = [sum(int(r['priority']) == p for r in out) for p in range(4)]
+    print(f'{seen} notes and pages not read -> {len(out)} rows: {c[0]} leads, {c[1]} with the topic\'s words, {c[2]} questionnaires and debates, {c[3]} others; {len(old)} done before')
+    if not seen and not c[0]: print('NOTHING LISTED: check --topic, --store and --pages before you believe it', file=sys.stderr); return 2
+    return 0
+
+
+def write(path, rows):
+    with open(path + '.tmp', 'w', newline='') as h:
+        w = csv.DictWriter(h, COLS, delimiter='\t', extrasaction='ignore', restval=''); w.writeheader(); w.writerows(rows)
+    os.replace(path + '.tmp', path)
+
+
+def cmd_next(a):
+    rows = [r for r in csv.DictReader(open(a.tsv), delimiter='\t') if not r['result'] and r['priority'] in ('01' if not a.all else '012')]
+    print(f'{len(rows)} still to open')
+    for r in rows[:a.n]: print('\n'.join(f'  {k}: {r[k]}' for k in COLS if r[k] and k != 'priority') + '\n')
+    return 0
+
+
+def cmd_done(a):
+    rows = list(csv.DictReader(open(a.tsv), delimiter='\t')); hit = [r for r in rows if r['n'] == str(a.n)]
+    if len(hit) != 1: print(f'no row {a.n}', file=sys.stderr); return 2
+    hit[0].update(result=a.result, note=re.sub(r'\s+', ' ', a.note)); write(a.tsv, rows); print(f"row {a.n}: {a.result}"); return 0
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); s = p.add_subparsers(dest='cmd', required=True)
+    l = s.add_parser('list'); l.set_defaults(go=cmd_list)
+    for k in ('topic', 'words', 'out'): l.add_argument('--' + k, required=True)
+    l.add_argument('--store', default=STORE)
+    for k in ('codes', 'roster', 'pages', 'saved', 'closed', 'leads'): l.add_argument('--' + k)
+    n = s.add_parser('next'); n.set_defaults(go=cmd_next); n.add_argument('tsv'); n.add_argument('--n', type=int, default=1); n.add_argument('--all', action='store_true')
+    d = s.add_parser('done'); d.set_defaults(go=cmd_done); d.add_argument('tsv'); d.add_argument('--n', type=int, required=True); d.add_argument('--result', choices=RESULTS, required=True); d.add_argument('--note', default='')
+    a = p.parse_args(); return a.go(a)
+
+
+if __name__ == '__main__': sys.exit(main())
