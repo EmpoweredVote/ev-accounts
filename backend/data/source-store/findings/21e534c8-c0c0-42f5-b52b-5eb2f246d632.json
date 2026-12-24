@@ -148,6 +148,31 @@
         "fetched_at": "2026-12-24T16:47:28Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0be4fe195444a5d2274a370221e67a4551c815fba2957e02317f3b3110d36e8f",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2024RS/Chapters_noln/CH_129_hb0785e.pdf",
+      "date": "2024-04-25",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-785-2024",
+      "act": "signed",
+      "motion": "signed into law as governor, chapter 129",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The printed law ends: \"Approved by the Governor, April 25, 2024.\"",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2026-11-18T15:37:44Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

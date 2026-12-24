@@ -1,6 +1,27 @@
 {
   "politician_id": "2a77e3dc-24e2-40c9-a6fa-d134d59ede82",
-  "findings": [],
+  "findings": [
+    {
+      "id": "78ad056f98b90fbe239f66ee371a798ba6b6c9272b1ae29f811d7add156057d2",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/tony-economou-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of. Would you oppose such book-banning efforts if they occurred in your city? I would support the head of the library",
+      "note": "Written answer to a group's questionnaire, as a candidate for city council.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T07:24:53Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

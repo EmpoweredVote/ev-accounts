@@ -1209,6 +1209,52 @@
           "sha256": "bdfe88e6fece30bdbfbc2773654afe360c4a2b07570ff7de062adf3d56b77650"
         }
       }
+    },
+    {
+      "id": "958a9494e66e757607eeddb5b41761ac4fba5f27b5ca1d760a256013c734046b",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1078",
+      "date": "2023-09-07",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1078-2023",
+      "act": "yea",
+      "motion": "Assembly, concurrence in Senate amendments (61 to 17)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "As a member of the state assembly. Also voted yes on May 30, 2023 (62 to 16).",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2024-12-29T09:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fa6aa01ca9c40fc9f2c8083b1a57a4304b269d1f40ce41eb54834aca21fcd3c3",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1825",
+      "date": "2024-08-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "California Assembly Bill 1825 (2024), California Freedom to Read Act: Assembly, concurrence in Senate amendments (64 to 9)",
+      "note": "As a member of the state assembly. The bill text is not on file.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2024-12-29T09:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

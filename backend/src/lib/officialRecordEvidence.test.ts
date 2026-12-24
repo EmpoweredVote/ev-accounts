@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
 import fixture from './__fixtures__/officialRecords.json' with { type: 'json' };
-import { formatOfficialLine, formatSignedLine, isOfficialHost, loadOfficialRecords, membersFor, officialLinesFor, parseOfficialLine, verifyOfficialLine,
+import { formatOfficialLine, formatSignedLine, isOfficialHost, printsSignature, loadOfficialRecords, membersFor, officialLinesFor, parseOfficialLine, verifyOfficialLine,
   type OfficialMember, type OfficialRecord, type OfficialRecordsFile, type OfficialSide } from './officialRecordEvidence.js';
 import { verifyEvidence } from './researchVerifier.js';
 
@@ -217,6 +217,14 @@ describe('a governor\'s signature on a saved official page', () => {
     expect(r.v).toBe('verified');
     expect(r.lines).toEqual([{ url: U, line: 'Official record ID 2024 Regular Session S1374: Signed by the Governor on 2024-03-27.' }]);
     expect((await go({ text: H206, date: '2019-04-02' })).v).toBe('verified');
+  });
+  it('reads the words a Maryland chapter law ends with, and refuses another day or a law with no signature', () => {
+    // HB 785 of 2024, chapter 129, 2026-12-24
+    const reads = (text: string) => printsSignature(text, '2024-04-25');
+    expect(reads('take effect July 1, 2024. Approved by the Governor, April 25, 2024. \u2013 13 \u2013')).toBe(true);
+    expect(reads('Approved by the Governor, May 9, 2024. Introduced April 25, 2024.')).toBe(false);
+    expect(reads('Enacted under Article II, \u00a7 17(c) of the Maryland Constitution, April 25, 2024.')).toBe(false);
+    expect(reads('Not approved by the Governor, April 25, 2024.')).toBe(false);
   });
   it.each([
     ['a governor of another state', { terms: [{ state: 'TX', start: '2019-01-07', end: null }] }, 'governor-then'],

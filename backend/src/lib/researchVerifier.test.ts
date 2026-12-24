@@ -197,6 +197,25 @@ describe('checkNameProximity', () => {
 // ("Jennifer Hernandez"). Neither name test then fires: the full name is absent, and the surname is
 // on COMMON_LAST_NAMES, which demands a title the article has no reason to use for a candidate.
 // `aliases` carries the other names the record knows, each treated as a full name.
+describe('checkNameProximity when the record holds a middle initial', () => {
+  // Library books, 2026-12-24: the record says "Anthony G. Brown", every page prints "Anthony Brown".
+  const snippet = 'should not be kept from learning about the realities of our world because a small vocal few disagree with who an author is';
+  const check = (fullName: string, lastName: string, page: string) => checkNameProximity({
+    fullName, lastName, pageText: page, matchOffsetInNormalized: normalizeText(page).indexOf(normalizeText(snippet)),
+  }).verdict;
+
+  it('verified when the page prints the first and last name without the initial', () => {
+    expect(check('Anthony G. Brown', 'Brown', `Anthony Brown responded with this statement. ${snippet}`)).toBe('verified');
+    expect(check('Khrystian E. King', 'King', `Answers from Khrystian King ${snippet}`)).toBe('verified');
+  });
+  it('still refuses a bare common surname, another first name, or a longer name that only starts the same', () => {
+    expect(check('Anthony G. Brown', 'Brown', `Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony G. Brown', 'Brown', `Michael Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony G. Brown', 'Brown', `Anthony Brownlee responded with this statement. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony G. Brown', 'Brown', `Anthony B. Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+  });
+});
+
 describe('checkNameProximity with aliases', () => {
   const longSnippet = 'We need a mix of housing options that support both current and future residents, encouraging smaller homes like cottages, townhomes, or starter homes designed to fit the character of this town.';
   const at = (page: string) => normalizeText(page).indexOf(normalizeText(longSnippet));

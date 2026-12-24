@@ -886,6 +886,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ff28176b7b695cf27164e67fa6885f90cc1a21500a583e43c2a8c9da10b59b6d",
+      "kind": "own-words",
+      "url": "https://housedems.com/veronica-paiz/news/",
+      "date": "2025-11-12",
+      "date_precision": "day",
+      "passage": "Libraries are one of our strongest civic defenses; they are places where truth is accessible, curiosity is encouraged and learning has no barriers.",
+      "note": "Release on the state house site, as a state representative.",
+      "subjects": [
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T03:24:23Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3d57dee6038ea7300f83fc27180d179507084db286e959fde2a3d1a6b23ea5b9",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4250",
+      "date": "2025-03-18",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Michigan House Bill 4250 (2025), public library freedom to read act",
+      "note": "As a state representative. The bill text is not on file; its title covers public libraries. A release of the two sponsors says it sets \"standard procedures for challenging the removal of books\" in public and district libraries.",
+      "subjects": [
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2026-11-01T08:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

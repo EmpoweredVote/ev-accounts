@@ -338,6 +338,13 @@ export function checkNameProximity(args: {
     return { verdict: 'verified', matchOffset: matchOffsetInNormalized };
   }
 
+  // The record holds a middle initial the page leaves out ("Anthony G. Brown" / "Anthony Brown"): first and last
+  // name side by side, as whole words, name the person as well as for anyone whose record has no initial.
+  const plain = /^([\p{L}'’-]{2,}) \p{L}\.? ([\p{L}'’-]{2,})$/u.exec(fullName.trim());
+  if (plain && ` ${window.replace(/[^\p{L}\p{N}]+/gu, ' ')} `.includes(` ${normalizeText(`${plain[1]} ${plain[2]}`).replace(/[^\p{L}\p{N}]+/gu, ' ')} `)) {
+    return { verdict: 'verified', matchOffset: matchOffsetInNormalized };
+  }
+
   // An alternate full name counts the same, and for the same reason: it identifies the person as
   // precisely as the record's own spelling. It is checked BEFORE the surname path so that a page
   // printing the ballot name never falls through to the common-surname rule.

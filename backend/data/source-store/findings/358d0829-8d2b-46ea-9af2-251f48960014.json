@@ -511,6 +511,77 @@
         "fetched_at": "2026-12-24T16:00:13.436Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "92305f61457cbad24d62ce09c2233aa05f9e71a5ead926afdc2efceba4167a9c",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-03-25",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "signed",
+      "motion": "signed into law as governor, chapter 2022-21",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: approved by the governor on March 25, 2022.",
+      "subjects": [
+        "reviewing a book after a complaint, and removing it if it is found unsuitable"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2022-12-25T09:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e9305488c152ea78662b2841b8fb353cd135dd0fdc2e492ca0767375ee05ce6a",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1069/ByCategory",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1069-2023",
+      "act": "signed",
+      "motion": "signed into law as governor, chapter 2023-105",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: approved by the governor on May 17, 2023.",
+      "subjects": [
+        "reviewing a book after a complaint, and removing it if it is found unsuitable"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2023-12-31T09:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "273f0deb177f427067d09c97a3bbd4ae3c3ee120e56995a40c8b902402922762",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2024/1285/ByCategory",
+      "date": "2024-04-16",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Florida House Bill 1285 (2024), Education: signed into law as governor, chapter 2024-101",
+      "note": "The legislature's own history of the bill: approved by the governor on April 16, 2024. The bill text is not on file. A newspaper says it limits people with no child in the district to one book complaint a month.",
+      "subjects": [
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2024-12-29T09:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
