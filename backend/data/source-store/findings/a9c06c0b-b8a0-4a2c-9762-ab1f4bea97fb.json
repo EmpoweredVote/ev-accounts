@@ -733,6 +733,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "10190fb2edb781569bf2d1596f9d111d4fe940f84650d9920f7da7561b1d661d",
+      "kind": "own-words",
+      "url": "https://www.lifezette.com/2026/03/they-said-it-was-debunked-until-dolezal-brought-the-receipts-on-double-votes-and-fake-addresses-watch/",
+      "date": "2026-03-14",
+      "date_precision": "day",
+      "passage": "It is true that the 2020 election resulted in the certification of Joe Biden as president,\" Dolezal said. \"But if you will allow me, since you want to bring up 20 23,930, double scan ballots in Fulton County, 39,000 residents of Fulton County who had filed a national Change of Address form with the US Post Office voted in that election.",
+      "note": "Said in the Georgia Senate. On the same page Dolezal says 84% of the 39,000 \"were likely ineligible to vote in that election\" and of double-scanned ballots that \"it appears that those 3930 double scam ballots was done intentionally\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T15:48:43.427Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -807,6 +827,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.lifezette.com/2026/03/they-said-it-was-debunked-until-dolezal-brought-the-receipts-on-double-votes-and-fake-addresses-watch/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T15:48:43.427Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -2669,6 +2669,90 @@
           "sha256": "87bc126952d4230b3064e5cc85355a032146c403e7136cc528bfb666820ed747"
         }
       }
+    },
+    {
+      "id": "addd6679146c7705ca6ba37fc9fa52c7b95af0ede7474ed8b8f9e76b2628c3d5",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=S&type=B&bn=624",
+      "date": "2017-06-06",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-624-2017",
+      "act": "yea",
+      "motion": "Senate Floor: SB 624 PN 697, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 624 PN 697, FINAL PASSAGE, 2017-06-06: yea (tally 32–17); census gate: none.",
+      "subjects": [
+        "stops planned subsidence from counting as presumptive evidence of potential pollution for coal mines with approved mitigation plans"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T06:10:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-624-2017.amended.txt",
+          "sha256": "8f42595babecdd65334e622e01309d8d9079658128afcb76d87759f1bef374fb"
+        }
+      }
+    },
+    {
+      "id": "97f5f58bcac80ac51b9aa7b14f458f041f9a507053872caf5fd3f0447d9e315c",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=S&type=B&bn=624",
+      "date": "2017-07-10",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-624-2017",
+      "act": "yea",
+      "motion": "Senate Floor: SB 624 PN 1000, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 624 PN 1000, CONCUR IN HOUSE AMENDMENTS, 2017-07-10: yea (tally 28–21); census gate: none.",
+      "subjects": [
+        "stops planned subsidence from counting as presumptive evidence of potential pollution for coal mines with approved mitigation plans"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T06:10:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-624-2017.amended.txt",
+          "sha256": "8f42595babecdd65334e622e01309d8d9079658128afcb76d87759f1bef374fb"
+        }
+      }
+    },
+    {
+      "id": "3ba426e3e2f0074204a47b1f63d3dcd8ad7f6bd5f8cbe96bebd1de838083175c",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=S&type=R&bn=104",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-SR-104-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, bill record in our database",
+      "note": "co sponsor of PA-SR-104-2017 (bill record in our database): Urging the Governor to end the moratorium on new nonsurface disturbance natural gas drilling leases involving Commonwealth State forest land..",
+      "subjects": [
+        "urges the Governor to end the moratorium on new gas leases in State forests that do not disturb the surface"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T06:01:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SR-104-2017.introduced.txt",
+          "sha256": "0037ec8cda3b89f0cc75df5764804bb66863da246d292137696fad57725cc8b4"
+        }
+      }
     }
   ],
   "searches": [

@@ -3026,6 +3026,64 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "06d366aee6cccdd093c6642adc0b5815f0dae8ff39fce8b1ac126f943967aea8",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?181+sum+SB378",
+      "date": "2018-02-28",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-378-2018",
+      "act": "yea",
+      "motion": "House: VOTE: PASSAGE (58-Y 41-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE (58-Y 41-N), 2018-02-28: yea (tally 58–41); census gate: none.",
+      "subjects": [
+        "Amends and reenacts the coalfield employment enhancement tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-378-2018.comm-sub.txt",
+          "sha256": "5133aafdfc6ce6a1559a168d24bd0589dc2efc44d67b1d6d889fa18def11c335"
+        }
+      }
+    },
+    {
+      "id": "d4954260b25ffbd64446c9a8b54b11e1169a5c863460d78a74a56d66aecca645",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+SB1470",
+      "date": "2017-02-15",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1470-2017",
+      "act": "yea",
+      "motion": "House: VOTE: PASSAGE (68-Y 29-N 1-A)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE (68-Y 29-N 1-A), 2017-02-15: yea (tally 68–29); census gate: none.",
+      "subjects": [
+        "Renews the per-ton Virginia coal credit that can be allocated to and redeemed by coal producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-1470-2017.engrossed.txt",
+          "sha256": "43572eda65b6d13f26ed39c87186d3fa7cf49507de7e17bee43514a1311ee1c1"
+        }
+      }
     }
   ],
   "searches": [

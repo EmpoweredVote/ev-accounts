@@ -1947,6 +1947,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "30a307858deee20e6ecd8cb756272767f05145a6193c2e0fc820a0db7edfe7bc",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4896&session=122&summary=B",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4896-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, bill record in our database",
+      "note": "co sponsor of SC-H-4896-2017 (bill record in our database): Congress.",
+      "subjects": [
+        "Urges Congress to ban seismic surveys and offshore drilling off South Carolina"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T03:45:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-H-4896-2017.introduced.txt",
+          "sha256": "03314a6525dc71401b3d58e82f395a5441055ada68ab8ae991f770c70ed57d62"
+        }
+      }
     }
   ],
   "searches": [

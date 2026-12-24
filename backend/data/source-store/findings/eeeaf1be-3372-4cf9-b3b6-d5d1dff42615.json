@@ -927,6 +927,28 @@
           "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
         }
       }
+    },
+    {
+      "id": "0ddf74c62c5c3d6527f1b153503b7717e36132dbe918606e6a4d78f13cb720de",
+      "kind": "record",
+      "url": "https://berkeleyca.gov/sites/default/files/documents/2021-03-09%20Item%2017%20Resolution%20Supporting%20HR%2025.pdf",
+      "date": "2021-03-09",
+      "date_precision": "day",
+      "passage": "over 140 Republican members of Congress supported President Trump’s baseless, evidence-free allegations of “voter fraud” by objecting to the certification of electors in key states won by President-elect Joseph R. Biden",
+      "act": "sponsor",
+      "motion": "Berkeley City Council item 17 of March 9, 2021: resolution on the attack on the U.S. Capitol",
+      "note": "Resolution brought to the Berkeley City Council by four of its members, printed in full; \"Mayor Jesse Arreguin\" is the second author. Mayor of Berkeley then, state senator now.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T15:48:43.424Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1034,6 +1056,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://berkeleyca.gov/sites/default/files/documents/2021-03-09%20Item%2017%20Resolution%20Supporting%20HR%2025.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T15:48:43.424Z",
+      "by": "source-collector"
     }
   ]
 }

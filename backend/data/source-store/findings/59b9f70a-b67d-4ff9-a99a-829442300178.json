@@ -1171,6 +1171,64 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b9ad8203438da094b06b094863b832a01a834d036bc43360cd9133aef2c57654",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1137",
+      "date": "2022-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1137-2021",
+      "act": "yea",
+      "motion": "Unfinished Business SB1137 Gonzalez et al. Concurrence",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Unfinished Business SB1137 Gonzalez et al. Concurrence, 2022-08-31: yea (tally 25–10); census gate: none.",
+      "subjects": [
+        "bars most new well approvals within health protection zones around homes and other sensitive sites"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1137-2021.chaptered.txt",
+          "sha256": "2f20f5484df732f64d403e578c51aa32cc6b4addaf5438d0597f62e66db701ec"
+        }
+      }
+    },
+    {
+      "id": "7570df7c1baebdaa26bb76e41ece0bc99578a6e64f805a56b29aedd6e8cd8745",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1314",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1314-2021",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB1314 Limón",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB1314 Limón, 2022-05-25: yea (tally 24–9); census gate: none.",
+      "subjects": [
+        "Bans injecting carbon dioxide from capture projects into wells to recover more oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1314-2021.chaptered.txt",
+          "sha256": "dc9456cccc4b33389442ffb18fab7011247f8079215fc53547276d98a7dddde8"
+        }
+      }
     }
   ],
   "searches": [

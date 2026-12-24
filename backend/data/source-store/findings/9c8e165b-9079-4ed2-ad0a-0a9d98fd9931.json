@@ -1965,6 +1965,94 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "186646f6e8b5ceb6ed150518bd22e8ac0fd7dbf3edd0190745c665adafa692a8",
+      "kind": "record",
+      "url": "http://www.lrc.ky.gov/record/18RS/SB249.htm",
+      "date": "2018-03-09",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-249-2018",
+      "act": "yea",
+      "motion": "Senate: Third Reading W/SCA 1 RSN# 524",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KY Senate, Senate: Third Reading W/SCA 1 RSN# 524, 2018-03-09: yea (tally 38–0); census gate: near-unanimous.",
+      "subjects": [
+        "Drops the hearing and finding once needed before permitting a well closer to a boundary or another well than the spacing rule allows",
+        "Widens the grounds for a well spacing exception to include geologic mapping and reservoir data"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-23T23:32:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-SB-249-2018.introduced.txt",
+          "sha256": "0d7674e9d9d2a3fb1b5c7c59ce7370ad6fb5e7fb98d51dffd3691a498dbeeff7"
+        }
+      }
+    },
+    {
+      "id": "cf2c6f8443779777180441fe7690fab16345ec18ad93c378832cb47cc151ffd5",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20RS/sb251.html",
+      "date": "2020-03-17",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-251-2020",
+      "act": "yea",
+      "motion": "Senate: Third Reading W/scs1 RSN# 1330",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KY Senate, Senate: Third Reading W/scs1 RSN# 1330, 2020-03-17: yea (tally 32–0); census gate: near-unanimous.",
+      "subjects": [
+        "takes excavations made from a refuse fill out of the open-pit coal mine definition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-23T23:30:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-SB-251-2020.introduced.txt",
+          "sha256": "7418514af6e3ef6a9ee356de13ca9c4d87021df738444e282fcebb0f0e8b988d"
+        }
+      }
+    },
+    {
+      "id": "bfbea0f06a76d6d90f8ad3ffa9bc57c24f9ec72259c038c986f147c53207bddf",
+      "kind": "record",
+      "url": "http://www.lrc.ky.gov/record/18RS/HB261.htm",
+      "date": "2018-03-22",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-261-2018",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 618",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 618, 2018-03-22: yea (tally 37–0); census gate: near-unanimous.",
+      "subjects": [
+        "Strikes the separate acreage cap on adding underground coal workings through a minor permit revision"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-23T23:22:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-261-2018.introduced.txt",
+          "sha256": "07e3974d291b7036fb7ca06d10f09c749435ffb981c7687a85df8c0b5abc873d"
+        }
+      }
     }
   ],
   "searches": [

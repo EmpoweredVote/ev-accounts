@@ -1360,6 +1360,26 @@
           "sha256": "907c537b327572b2b7490f68045e4507a48cfc747833a02dd351c2473e2e886d"
         }
       }
+    },
+    {
+      "id": "9a7f0035863eaf3827c9afacd492347e082d0b166f3f0813ed0cec31e4c11601",
+      "kind": "own-words",
+      "url": "https://www.senatorlanatheis.com/theis-comments-on-purported-election-irregularities-revealed-during-oversight-committee-hearing/",
+      "date": "2020-12-01",
+      "date_precision": "day",
+      "passage": "After listening to their testimony, I have no doubt that there were numerous irregularities related to Michigan’s Nov. 3 election and, specifically, issues that occurred in Wayne County.",
+      "note": "Statement on the own Senate page after an oversight hearing. Theis also asks there for an \"independent, forensic audit of the Nov. 3 election\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T15:48:43.426Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1438,6 +1458,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.senatorlanatheis.com/theis-comments-on-purported-election-irregularities-revealed-during-oversight-committee-hearing/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T15:48:43.426Z",
+      "by": "source-collector"
     }
   ]
 }
