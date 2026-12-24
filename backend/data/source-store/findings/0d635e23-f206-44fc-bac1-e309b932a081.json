@@ -1764,6 +1764,162 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "72eb261b3db5d2df6c95abde2c00230707baf69eece31b337da7847dd7778de7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2368",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2368-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-26",
+      "note": "co sponsor of US-HR-2368-2025 (cosponsor 2025-03-26): HR 2368 (119th Congress): Raise the Age Act of 2025.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2368-2025.introduced.txt",
+          "sha256": "9a022cf103eb631fe5dfbd65889bc25280a5addf118776fb4974adb6b4d1b940"
+        }
+      }
+    },
+    {
+      "id": "e0e9fed42b6c0c9f288246d0074ce98729bda7941b0c8c3774bff88f93f628ef",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2403",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2403-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-30",
+      "note": "co sponsor of US-HR-2403-2023 (cosponsor 2023-03-30): HR 2403 (118th Congress): Enhanced Background Checks Act of 2023.",
+      "subjects": [
+        "longer wait when a background check is unfinished"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-2403-2023.introduced.txt",
+          "sha256": "672a73345d30c18677a0c5080355f04d763fefc30fb7e7bc5934ac136cbffecc"
+        }
+      }
+    },
+    {
+      "id": "8798feb686bafd2feee26cc7450e8f29a4cf13989da74c8f217715cc98cef127",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2870",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2870-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-02",
+      "note": "co sponsor of US-HR-2870-2023 (cosponsor 2023-11-02): HR 2870 (118th Congress): Raise the Age Act of 2023.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-2870-2023.introduced.txt",
+          "sha256": "a0aee4013315b854be3e0e6ff62c2499e13de08154e097f441067731e20dd601"
+        }
+      }
+    },
+    {
+      "id": "33a1b430c1fdec159a482c4aef183f4d75b78843cbe694f9009b0a8cf0de5169",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3018",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3018-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-05-17",
+      "note": "co sponsor of US-HR-3018-2023 (cosponsor 2024-05-17): HR 3018 (118th Congress): Federal Extreme Risk Protection Order Act of 2023.",
+      "subjects": [
+        "federal red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-3018-2023.introduced.txt",
+          "sha256": "81db52c6cabd75ee38f446c5cd74d29ace59b075a2745a019836f99d5cbae51b"
+        }
+      }
+    },
+    {
+      "id": "9c68b406a9bb213114aa531f58b653d79146f2e4291bea943a496cf04ba41829",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3868",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3868-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-3868-2025 (cosponsor 2025-06-10): HR 3868 (119th Congress): Enhanced Background Checks Act of 2025.",
+      "subjects": [
+        "longer wait when a background check is unfinished"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3868-2025.introduced.txt",
+          "sha256": "1b28d72b2753920685fb39b2bd2b9ac692fccaef9cd200444a309274514dc425"
+        }
+      }
     }
   ],
   "searches": [

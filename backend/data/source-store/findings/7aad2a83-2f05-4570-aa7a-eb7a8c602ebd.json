@@ -518,6 +518,141 @@
         "fetched_at": "2026-12-22T20:47:19.061Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "a1edc72b867ebd2a0ab3d5d7e697a251e4746286a106709e95aee21a7f9e3b1d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2618",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2618-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-07-30",
+      "note": "co sponsor of US-HR-2618-2025 (cosponsor 2026-07-30): HR 2618 (119th Congress): Federal Firearm Licensee Act.",
+      "subjects": [
+        "gun sales through marketplaces must go through a licensed dealer",
+        "gun dealer business rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2618-2025.introduced.txt",
+          "sha256": "26d75127a9f84c49451341531f217886c9c3b4cb51a236b2323ac366cf50b20e"
+        }
+      }
+    },
+    {
+      "id": "5302674f0fb681e5f14500f17cad23818d9d74ffe7609e788075cda226b90273",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2790",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2790-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-23",
+      "note": "co sponsor of US-HR-2790-2025 (cosponsor 2026-06-23): HR 2790 (119th Congress): GOSAFE Act.",
+      "subjects": [
+        "ban on listed gas-operated semiautomatic guns",
+        "limits on large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2790-2025.introduced.txt",
+          "sha256": "7b9a9d8074d6539ac08d94649083a6cf478e5a803779512513b14e4adb4c2635"
+        }
+      }
+    },
+    {
+      "id": "b104960fed2c21f66e31192e1b618ab18a51b25b7481805887ae2503ac596b6e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3115",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3115-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-30",
+      "note": "co sponsor of US-HR-3115-2025 (cosponsor 2025-04-30): HR 3115 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and magazines over 15 rounds, existing ones kept",
+        "background check on transfers of kept weapons",
+        "safe storage for kept weapons",
+        "federal grants may pay for buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk, cosponsors checked on congress.gov 2026-12-23 (gun-policy Stage 5 step 17); operative text cut by script from the shared bill text store copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-23T21:12:08.720761Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-3115-2025.txt",
+          "sha256": "7dfbf22328f2d0dd7dca31ee8ec0927d7b9659800bc175181bb5b39e778ee1f4"
+        }
+      }
+    },
+    {
+      "id": "ddf95aa7b75907efb3e4fcb0ec11a189253706c83500ddb2b1a67fa0ee903db3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7599",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7599-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-11-09",
+      "note": "co sponsor of US-HR-7599-2026 (cosponsor 2026-11-09): HR 7599 (119th Congress): Federal Extreme Risk Protection Order Act of 2026.",
+      "subjects": [
+        "federal red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-7599-2026.introduced.txt",
+          "sha256": "75c79db92cbee0f7445dcf48c671e5da1dc07d43cdabbcbac68e998194a8314f"
+        }
+      }
     }
   ],
   "searches": [

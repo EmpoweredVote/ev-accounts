@@ -1,0 +1,98 @@
+{
+  "id": "US-HR-4546-2025",
+  "scope": "federal",
+  "title": "HR 4546 (119th Congress): FIRE Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/4546",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr4546ih/xml/BILLS-119hr4546ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To amend chapter 44 of title 18, United States Code, to prohibit capacity-based restrictions on firearm magazines, and for other purposes.\n2. Prohibitions relating to capacity-based restrictions on firearm magazines (a) Federal restrictions Section 926 of title 18, United States Code, is amended by adding at the end the following: (d) An officer or employee of the Federal Government may not prescribe or enforce any regulation that imposes any limitation or prohibition in relation to a firearm magazine based on the capacity of the magazine.. (b) State and local restrictions Section 927 of such title is amended— (1) by inserting (a) before No; and (2) by adding at the end the following: (b) A State or local law that imposes any limitation, prohibition, or penalty in relation to a firearm magazine based on the capacity of the magazine shall have no force or effect.. (c) Firearm magazine defined Section 921(a) of such title is amended by adding at the end the following: (39) The term firearm magazine means a fixed or detachable device used to store and feed ammunition into a firearm. The term capacity means, with respect to a firearm magazine, the number of rounds of ammunition that can be stored in the magazine.. (d) Effective date The amendments made by this section shall apply with respect to conduct engaged in 30 or more days after the date of the enactment of this Act.",
+  "sponsors": [
+    {
+      "name": "Tony Wied",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "394452ec-3def-4802-9001-a85cad37ca4a"
+    },
+    {
+      "name": "Thomas P. Tiffany",
+      "role": "co",
+      "version": "cosponsor 2025-07-17",
+      "politician_id": "a8f96324-50ac-4fa1-b57b-47a998306fe8"
+    },
+    {
+      "name": "David J. Taylor",
+      "role": "co",
+      "version": "cosponsor 2025-07-17",
+      "politician_id": "1938e59f-bd7c-45fb-8dd1-2f7591a0fc3d"
+    },
+    {
+      "name": "Mike Collins",
+      "role": "co",
+      "version": "cosponsor 2025-07-17",
+      "politician_id": "b6542655-fc71-4b18-a022-6528522cdcae"
+    },
+    {
+      "name": "Russ Fulcher",
+      "role": "co",
+      "version": "cosponsor 2025-07-17",
+      "politician_id": "4112b70d-e961-4313-987e-8673e9f39f22"
+    },
+    {
+      "name": "Pete Stauber",
+      "role": "co",
+      "version": "cosponsor 2025-07-29",
+      "politician_id": "f96903fe-3379-49f3-bec3-8e761db88ff2"
+    },
+    {
+      "name": "Sheri Biggs",
+      "role": "co",
+      "version": "cosponsor 2025-07-29",
+      "politician_id": "7f991f5f-005b-40b9-8b23-ef91cef5c882"
+    },
+    {
+      "name": "Claudia Tenney",
+      "role": "co",
+      "version": "cosponsor 2025-07-29",
+      "politician_id": "e1d8c7bb-cde0-4ec5-8863-0b8ce838cb57"
+    },
+    {
+      "name": "Michael A. Rulli",
+      "role": "co",
+      "version": "cosponsor 2025-09-16",
+      "politician_id": "3fe892d9-3086-4088-a6d8-af7b3a8b80c1"
+    },
+    {
+      "name": "Brandon Gill",
+      "role": "co",
+      "version": "cosponsor 2025-10-17",
+      "politician_id": "4b7c5474-9a09-4e12-8f74-17d5748909b3"
+    },
+    {
+      "name": "Michael Baumgartner",
+      "role": "co",
+      "version": "cosponsor 2025-12-18",
+      "politician_id": "c60ccfdc-8065-431b-90ef-8aac1cb1d667"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-4546-2025.introduced.txt",
+      "sha256": "697cfac8ff1c5f112c888ab3d97ee47736a254949ee75788f64436cb2c979736"
+    }
+  }
+}

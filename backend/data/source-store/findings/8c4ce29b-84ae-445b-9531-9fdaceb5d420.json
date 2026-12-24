@@ -364,6 +364,110 @@
         "fetched_at": "2026-12-22T20:42:46.417Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7904597a320f826cc4709d1f89e500bb68c1479e9ec183167fd3ffeb81a17bb4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-12-08",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2026-12-08): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "3ef76daa65700e7d58f48f716ec9f8eb1adb37ee2e41b57187127e9e36858360",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/335",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-335-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-03",
+      "note": "co sponsor of US-HR-335-2025 (cosponsor 2026-06-03): HR 335 (119th Congress): Repeal the NFA Act.",
+      "subjects": [
+        "repeal of the National Firearms Act, including its gun registration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-335-2025.introduced.txt",
+          "sha256": "c7f444a2b47a12e2c9b70822d11d49e0d2c90c5a61e6016b668fc06c3bde56db"
+        }
+      }
+    },
+    {
+      "id": "ea0a1a07cd55c33fd692cbca78a69e354a57ee833db4ba640d558ff1446a295e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-15",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2026-04-15): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
+    },
+    {
+      "id": "2af82a81164e0d846fcb2b92af0dee1ca85ad2d583dbfcaf9a7e477aee91aba0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9009",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9009-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-02",
+      "note": "co sponsor of US-HR-9009-2026 (cosponsor 2026-06-02): HR 9009 (119th Congress): Firearm Freedom Act of 2026.",
+      "subjects": [
+        "repeal of the ban on having or transferring machineguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9009-2026.introduced.txt",
+          "sha256": "b8b3f4d9546b87343d7cd975ab308865e5ceb6a073a4fa6d027b4a772350199e"
+        }
+      }
     }
   ],
   "searches": [

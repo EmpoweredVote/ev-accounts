@@ -548,6 +548,86 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6773fb9f4aa8ac546c5cba0438ef4026730bade097f3e0ef91cb33c93362986c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1531",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1531-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-05",
+      "note": "co sponsor of US-S-1531-2025 (cosponsor 2025-05-05): S 1531 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and large magazines, existing ones kept",
+        "background check on transfers of kept weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-1531-2025.introduced.txt",
+          "sha256": "acd0691574e0714e2671dee298657bce6961ba4ce893ea28cc222bc56052f3ee"
+        }
+      }
+    },
+    {
+      "id": "953cb7aac1f6d9e547a386ece63418b94fd985eb63f99492393f851eb3980841",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/25",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-25-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-06-06",
+      "note": "co sponsor of US-S-25-2023 (cosponsor 2023-06-06): S 25 (118th Congress): Assault Weapons Ban of 2023.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and large magazines, existing ones kept",
+        "background check on transfers of kept weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-25-2023.introduced.txt",
+          "sha256": "5049fceb054a19d256685cd55b93df5ad35b3f03b393947521f85661ec33e279"
+        }
+      }
+    },
+    {
+      "id": "dc565bf2283eb092400461a463447396a86003e1454d36741d9a9ec60cdaca88",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3214",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-3214-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-01-14",
+      "note": "co sponsor of US-S-3214-2025 (cosponsor 2026-01-14): S 3214 (119th Congress): Background Check Expansion Act.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-3214-2025.introduced.txt",
+          "sha256": "5a5a2cd41bae09c1d0da70f33c755d1829442c1653ea37c30bbe9ce93d768a3b"
+        }
+      }
     }
   ],
   "searches": [

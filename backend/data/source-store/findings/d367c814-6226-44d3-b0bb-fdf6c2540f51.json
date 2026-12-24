@@ -2068,6 +2068,136 @@
         "fetched_at": "2026-12-23T08:23:22.239Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "05b7b7e89087cef72571173643d5c20eb0b4623a52acbb91fbe89ae2454a09cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4676",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4676-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-23",
+      "note": "co sponsor of US-HR-4676-2025 (cosponsor 2025-07-23): HR 4676 (119th Congress): Modern Firearm Safety Act.",
+      "subjects": [
+        "end of state handgun safety-feature and cartridge-marking rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-4676-2025.introduced.txt",
+          "sha256": "274c45dfafa291e99ac0b8956c9e01261f7e10c4539f601e9bdd78b7c06e2460"
+        }
+      }
+    },
+    {
+      "id": "f5d2696bcd762096572c9ffe9792bfe445d105c2b4f44c3fdded0331d6402303",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-09-03",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2025-09-03): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
+    },
+    {
+      "id": "56898a6db752358e66976da57c71ddc92b6e946d7f3c2a327e4d5cdb399c617e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8364",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8364-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-05-10",
+      "note": "co sponsor of US-HR-8364-2024 (cosponsor 2024-05-10): HR 8364 (118th Congress): Firearms Interstate Commerce Reform Act.",
+      "subjects": [
+        "dealer sales of handguns to buyers from other states"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-8364-2024.introduced.txt",
+          "sha256": "dabea26cbd5dd452b58e6b51bf0b641b675510a3778f46a092817b27d63bf6cf"
+        }
+      }
+    },
+    {
+      "id": "07200f3eff54061474d6a5c3d99ca2372661e0d343c767df740af77a3242fe2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9009",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9009-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-08",
+      "note": "co sponsor of US-HR-9009-2026 (cosponsor 2026-06-08): HR 9009 (119th Congress): Firearm Freedom Act of 2026.",
+      "subjects": [
+        "repeal of the ban on having or transferring machineguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9009-2026.introduced.txt",
+          "sha256": "b8b3f4d9546b87343d7cd975ab308865e5ceb6a073a4fa6d027b4a772350199e"
+        }
+      }
+    },
+    {
+      "id": "85f6a5ca21324c1cd86738d0d4a2cd07e8f0178b8767bb3ccbcbf7906aecff17",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9388",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9388-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-08-30",
+      "note": "co sponsor of US-HR-9388-2024 (cosponsor 2024-08-30): HR 9388 (118th Congress): Modern Firearm Safety Act.",
+      "subjects": [
+        "end of state handgun safety-feature and microstamping rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9388-2024.introduced.txt",
+          "sha256": "241a11dd3deb1b54937cf2ffb1b2ce0ec89aa50592f9cd9e4aa25e699643440f"
+        }
+      }
     }
   ],
   "searches": [

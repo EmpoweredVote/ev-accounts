@@ -1,0 +1,108 @@
+{
+  "id": "US-HR-450-2023",
+  "scope": "federal",
+  "title": "HR 450 (118th Congress): Repeal the NFA Act",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/450",
+    "https://www.govinfo.gov/content/pkg/BILLS-118hr450ih/xml/BILLS-118hr450ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To amend the Internal Revenue Code of 1986 to repeal the National Firearms Act.\n2. Repeal of National Firearms Act Chapter 53 of the Internal Revenue Code of 1986, and the item relating to such chapter in the table of chapters for subtitle E, are hereby repealed.",
+  "sponsors": [
+    {
+      "name": "Eric Burlison",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "df39a562-e7e8-481f-a2ed-fa0d2f0c3a79"
+    },
+    {
+      "name": "Matt Gaetz",
+      "role": "co",
+      "version": "cosponsor 2023-01-24"
+    },
+    {
+      "name": "Andy Biggs",
+      "role": "co",
+      "version": "cosponsor 2023-01-24",
+      "politician_id": "8118811a-aadd-4eb9-9208-de0f5d3b29ad"
+    },
+    {
+      "name": "Mary E. Miller",
+      "role": "co",
+      "version": "cosponsor 2023-01-24",
+      "politician_id": "73816ba4-4235-400c-a0a1-00c67b762687"
+    },
+    {
+      "name": "Andrew Ogles",
+      "role": "co",
+      "version": "cosponsor 2023-01-24",
+      "politician_id": "1bc25880-660c-4254-b13d-729263e0d9e2"
+    },
+    {
+      "name": "Paul A. Gosar",
+      "role": "co",
+      "version": "cosponsor 2023-01-24",
+      "politician_id": "efd863c6-df64-4b40-9b49-73ddd003dc5d"
+    },
+    {
+      "name": "Barry Moore",
+      "role": "co",
+      "version": "cosponsor 2023-01-26",
+      "politician_id": "ea4cb6d8-76aa-47f4-a064-babaac0bc436"
+    },
+    {
+      "name": "Mark Alford",
+      "role": "co",
+      "version": "cosponsor 2023-01-26",
+      "politician_id": "24ffc01e-b6f8-48c7-b3a9-eefc5b03c7bb"
+    },
+    {
+      "name": "Mike Collins",
+      "role": "co",
+      "version": "cosponsor 2023-02-02",
+      "politician_id": "b6542655-fc71-4b18-a022-6528522cdcae"
+    },
+    {
+      "name": "Josh Brecheen",
+      "role": "co",
+      "version": "cosponsor 2023-02-14",
+      "politician_id": "5297cab2-3706-458e-85cb-a6146347cbfb"
+    },
+    {
+      "name": "Harriet M. Hageman",
+      "role": "co",
+      "version": "cosponsor 2023-04-06",
+      "politician_id": "1e08c7c7-68c1-4498-90b2-20850bac1c80"
+    },
+    {
+      "name": "Anna Paulina Luna",
+      "role": "co",
+      "version": "cosponsor 2024-01-25",
+      "politician_id": "ef7d314c-bc47-4ed6-954c-77eb3d53eb69"
+    },
+    {
+      "name": "Bob Good",
+      "role": "co",
+      "version": "cosponsor 2024-05-31"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-450-2023.introduced.txt",
+      "sha256": "0b574712334e4bd50feb07356a5ead690685d0860f575abc0de3cf959fa81730"
+    }
+  }
+}

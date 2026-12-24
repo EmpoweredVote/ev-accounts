@@ -782,6 +782,58 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "113766ca86d243dcd761428f237a268e039bf5626e52753d00ad7c5829e043be",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/163",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-163-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-31",
+      "note": "co sponsor of US-S-163-2023 (cosponsor 2023-01-31): S 163 (118th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-S-163-2023.introduced.txt",
+          "sha256": "cac5b82b5bcbdcd4de729ef5bf685b26a3bf7ac0ae0865bc1e7d9a0b36fa9eb3"
+        }
+      }
+    },
+    {
+      "id": "5d09e5ed0f92f615d0c9c6234aaf272cb5dfab258f990a4dc36a79a327adf1f3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4013",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-4013-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-12",
+      "note": "co sponsor of US-S-4013-2026 (cosponsor 2026-03-12): S 4013 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-4013-2026.introduced.txt",
+          "sha256": "bd47dab1654f34271e748b86df7be6b084dd49bac4f3b7e6cddba25da465ce75"
+        }
+      }
     }
   ],
   "searches": [

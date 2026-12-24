@@ -658,6 +658,58 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e86ec8ba0f1d989b7514bc053ff42b956e09d2d1900fc18d5fb680fb7a058a23",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-10",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2025-07-10): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "aa2805e055288d8805a6aa6e185e5494ffffa1f50a222cd553a228b1445c8012",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/373",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-373-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-21",
+      "note": "co sponsor of US-HR-373-2025 (cosponsor 2025-03-21): HR 373 (119th Congress): SAGA Act.",
+      "subjects": [
+        "end of state registration, licence and type-ban laws for rifles and shotguns beyond federal law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-373-2025.introduced.txt",
+          "sha256": "eac703c96f01ed9fce8a612b17f392c6f9dc164917943833b2a08e936e0fe8f2"
+        }
+      }
     }
   ],
   "searches": [

@@ -2884,6 +2884,32 @@
         "fetched_at": "2026-12-23T18:05:39.572Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "73ddd01560b3125cfefb67b8d5a5f768ec549438523f8b1cb3137c2f43339a45",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4860",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4860-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-11",
+      "note": "co sponsor of US-HR-4860-2023 (cosponsor 2024-01-11): HR 4860 (118th Congress): PROTECT the Second Amendment Act.",
+      "subjects": [
+        "having and carrying guns in federally assisted rental housing"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-4860-2023.introduced.txt",
+          "sha256": "c94a7b29726cd784c33bb880d10982b9d04ce17fb606bea15d2a63cf1b7a0733"
+        }
+      }
     }
   ],
   "searches": [

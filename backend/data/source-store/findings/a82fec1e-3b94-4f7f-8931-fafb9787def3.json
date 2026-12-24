@@ -191,6 +191,58 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fdea343a5aed21f19ff82dff3ba2ff10a5c18c4c44949808f8ec4ecd4e043e25",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1162",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1162-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-07-27",
+      "note": "co sponsor of US-S-1162-2025 (cosponsor 2026-07-27): S 1162 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-1162-2025.introduced.txt",
+          "sha256": "a9a03d26eedfcc7a7bb10d7eb0c457dd14544184df931186f7dd30f2669bc84a"
+        }
+      }
+    },
+    {
+      "id": "c375a15172935bf5db3269ecca6705ceb0a9a40e4513cf206b49e83306c17b0e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2813",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-2813-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-07-28",
+      "note": "co sponsor of US-S-2813-2025 (cosponsor 2026-07-28): S 2813 (119th Congress): FIRE Act.",
+      "subjects": [
+        "end of state and local limits on magazine size"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-2813-2025.introduced.txt",
+          "sha256": "ac53dbd560158c8cebfbe66d40bb76ef566865c68451c7dd9bc5df2c714e121b"
+        }
+      }
     }
   ],
   "searches": [

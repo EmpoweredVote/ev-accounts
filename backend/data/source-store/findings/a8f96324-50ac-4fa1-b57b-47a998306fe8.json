@@ -2168,6 +2168,136 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "daa7c4cae47200f8db586ce4e798e8a6c50692b94e5c9d42cd2ecab6986a4778",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-05",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2025-06-05): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "b09dfe396e14cc32a5d557da0ca7e2c39cb7a66c6f8a9e07ee6782c79e55f147",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4546",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4546-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-17",
+      "note": "co sponsor of US-HR-4546-2025 (cosponsor 2025-07-17): HR 4546 (119th Congress): FIRE Act.",
+      "subjects": [
+        "end of state and local limits on magazine size"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-4546-2025.introduced.txt",
+          "sha256": "697cfac8ff1c5f112c888ab3d97ee47736a254949ee75788f64436cb2c979736"
+        }
+      }
+    },
+    {
+      "id": "934a43abca293c2eaf02cf661e1c50e9fff398bf008f404f105bedb8d3178941",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4860",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4860-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-07-25",
+      "note": "co sponsor of US-HR-4860-2023 (cosponsor 2023-07-25): HR 4860 (118th Congress): PROTECT the Second Amendment Act.",
+      "subjects": [
+        "having and carrying guns in federally assisted rental housing"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-4860-2023.introduced.txt",
+          "sha256": "c94a7b29726cd784c33bb880d10982b9d04ce17fb606bea15d2a63cf1b7a0733"
+        }
+      }
+    },
+    {
+      "id": "5dea78412fa4fe1c49173e4f5616636f194f808837d014ca6f8e4e1ab3a4a01f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-23",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2025-01-23): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
+    },
+    {
+      "id": "4fedd9c48d36514224de940984045945ac79b1fe6cec28962d16e7e95ab372b2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9534",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9534-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-09-11",
+      "note": "co sponsor of US-HR-9534-2024 (cosponsor 2024-09-11): HR 9534 (118th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-9534-2024.introduced.txt",
+          "sha256": "28e4ca6990ec54c2e470df9b5da592f5af77cefb044afc2a11e61cb96ffb6ac2"
+        }
+      }
     }
   ],
   "searches": [

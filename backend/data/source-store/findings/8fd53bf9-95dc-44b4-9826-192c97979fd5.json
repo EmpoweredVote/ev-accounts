@@ -459,6 +459,168 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "4bc6a8ba87058e4fc384b1f1f335d2ff864e5b18736c885ad6c91b69c6af147a",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB16&year=2020&code=S1",
+      "date": "2020-09-02",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-16-SP1-2020",
+      "act": "yea",
+      "motion": "Third Read and Passed with Amendments (S) - SA 3, SA 5, SA 6 adopted AYES: 25 NOES: 3 PRESENT: 0 (Senate: Third Reading)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MO Senate, Third Read and Passed with Amendments (S) - SA 3, SA 5, SA 6 adopted AYES: 25 NOES: 3 PRESENT: 0 (Senate: Third Reading), 2020-09-02: yea (tally 25–3); census gate: none.",
+      "subjects": [
+        "new felony for giving a firearm to a minor to evade arrest",
+        "unlawful firearm transfer wording and penalties revised"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-HB-16-SP1-2020.comm-sub.pdf",
+          "sha256": "3a49fbdc8dd3ccfba23a9b8a172a0a95260c8a990cfff818363dfd35e462fb18"
+        }
+      }
+    },
+    {
+      "id": "daa7c4cae47200f8db586ce4e798e8a6c50692b94e5c9d42cd2ecab6986a4778",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-05",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2025-06-05): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "2a68264dcdd3b2b1729391a30e3c90da35efb7b68fc1763b6d5961a013fff5c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/335",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-335-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-13",
+      "note": "co sponsor of US-HR-335-2025 (cosponsor 2025-05-13): HR 335 (119th Congress): Repeal the NFA Act.",
+      "subjects": [
+        "repeal of the National Firearms Act, including its gun registration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-335-2025.introduced.txt",
+          "sha256": "c7f444a2b47a12e2c9b70822d11d49e0d2c90c5a61e6016b668fc06c3bde56db"
+        }
+      }
+    },
+    {
+      "id": "5333274c2d4fd79445a67e0182427b0e2ccb91f0e529dd9dc84c1553d3fdd451",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=54238713",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-225-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-225-2021 (LegiScan sponsor list): SB225 (2021 Regular Session): Allows the concealed carry of firearms on public transportation systems and the transporting of non-functioning or unloaded firearms on public buses.",
+      "subjects": [
+        "concealed carry allowed on public transportation",
+        "unloaded firearm transport exempt from bus weapon bans"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-SB-225-2021.introduced.pdf",
+          "sha256": "fe7f8a9e4e2403ec75e1edc1daff3a62acde33ea3a26edc0eb6b7034c44cc589"
+        }
+      }
+    },
+    {
+      "id": "14f471c1cca750b5f3b73558f7fffa3065f856034c64998b07cc10f76d4a2e78",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/20info/BTS_Web/Bill.aspx?SessionType=R&BillID=26838001",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-758-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-758-2020 (LegiScan sponsor list): SB758 (2020 Regular Session): Modifies provisions relating to the offense of unlawful possession of a firearm for certain persons.",
+      "subjects": [
+        "penalty for prohibited person possessing a firearm raised"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-SB-758-2020.introduced.pdf",
+          "sha256": "e21c66b9868311462d6309788584a129e6e16a7ae5b51aecc7b012f747f8f306"
+        }
+      }
+    },
+    {
+      "id": "05e365210874bc4a9f023cd80d63f6bba698cd08bb82782169c7223f6d9c6904",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/20info/BTS_Web/Bill.aspx?SessionType=R&BillID=26838161",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-759-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-759-2020 (LegiScan sponsor list): SB759 (2020 Regular Session): Increases the penalties for the offenses of unlawful transfer of weapons and fraudulent purchase of firearms.",
+      "subjects": [
+        "felony penalties raised for unlawful firearm transfers",
+        "felony penalty raised for fraudulent firearm purchase"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-SB-759-2020.introduced.pdf",
+          "sha256": "0325751207ef1ec0a3c2db92fdfd095cf589ed4bfd8ddc4447e6724ce49bf08b"
+        }
+      }
     }
   ],
   "searches": [

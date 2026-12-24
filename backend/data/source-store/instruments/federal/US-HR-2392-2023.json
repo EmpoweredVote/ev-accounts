@@ -1,0 +1,48 @@
+{
+  "id": "US-HR-2392-2023",
+  "scope": "federal",
+  "title": "HR 2392 (118th Congress): Pause for Gun Safety Act",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/2392",
+    "https://www.govinfo.gov/content/pkg/BILLS-118hr2392ih/xml/BILLS-118hr2392ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To require a seven-day waiting period before the receipt of a firearm.\n1. Short title This Act may be cited as the Pause for Gun Safety Act.2. 7-day waiting period required before the receipt of a firearm (a) Prohibition Section 922 of title 18, United States Code, is amended by adding at the end the following:(aa) (1) It shall be unlawful for any person, in or affecting interstate or foreign commerce, to transfer a firearm to a person not licensed under this chapter unless at least 7 calendar days have elapsed since the transferee most recently offered to take possession of the firearm.(2) Paragraph (1) shall not apply to a temporary transfer if the transferor has no reason to believe that the transferee will use or intends to use the firearm in a crime or is prohibited from possessing firearms under State or Federal law, and the transfer takes place and the transferee’s possession of the firearm is exclusively—(A) at a shooting range or in a shooting gallery or other area designated for the purpose of target shooting;(B) while reasonably necessary for the purposes of hunting, trapping, pest control on a farm or ranch, or fishing, if the transferor—(i) has no reason to believe that the transferee intends to use the firearm in a place where it is illegal; and(ii) has reason to believe that the transferee will comply with all licensing and permit requirements for such hunting, trapping, pest control on a farm or ranch, or fishing; or(C) while in the presence of the transferor..(b) Penalties Section 924(a) of such title is amended by adding at the end the following:(8) Whoever knowingly violates section 922(aa) shall be fined not more than $250,000, imprisoned not more than 5 years, or both..3. Effective date The amendments made by this Act shall apply to conduct engaged in after the 90-day period that begins with the date of the enactment of this Act.",
+  "sponsors": [
+    {
+      "name": "Elissa Slotkin",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "ebe10065-0025-46e5-897e-7a81e4c77ecf"
+    },
+    {
+      "name": "Ann M. Kuster",
+      "role": "co",
+      "version": "cosponsor 2023-03-29"
+    },
+    {
+      "name": "David J. Trone",
+      "role": "co",
+      "version": "cosponsor 2023-03-29"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2392-2023.introduced.txt",
+      "sha256": "d897aca34a8c89b958dce868863af3ba9218e17d20915bf414349ea9a737a9d1"
+    }
+  }
+}

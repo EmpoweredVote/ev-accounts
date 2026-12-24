@@ -1,0 +1,50 @@
+{
+  "id": "US-S-4121-2026",
+  "scope": "federal",
+  "title": "S 4121 (119th Congress): Vote Without Fear Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/4121",
+    "https://www.govinfo.gov/content/pkg/BILLS-119s4121is/xml/BILLS-119s4121is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To prohibit the unauthorized possession of a firearm at a Federal election site.\n2. Prohibition on unauthorized firearm possession at a Federal election site (a) In general Chapter 44 of title 18, United States Code, is amended by adding at the end the following:935. Prohibition on unauthorized firearm possession at a Federal election site (a) Definition In this section, the term Federal election site means a building or any part thereof at which an employee of the United States, a State, or a political subdivision thereof is engaged in—(1) the administration of a polling place in an election for Federal office; or(2) the processing or counting of ballots cast in such an election.(b) Possession of firearm near Federal election site (1) Offense (A) In general Except as provided in subparagraph (B), it shall be unlawful for an individual to knowingly possess or cause to be present a firearm in, or within 100 yards of an entrance to, a place that the individual knows, or has reasonable cause to believe, is a Federal election site.(B) Exceptions Subparagraph (A) shall not apply to—(i) the possession of a firearm by a law enforcement officer employed by the United States, a State, or a political subdivision thereof, or a private security guard hired or arranged for by the owner or manager of a building in which there is a Federal election site, who is authorized by law to possess a firearm and who is on duty;(ii) the possession of a firearm in a vehicle within 100 yards of an entrance to a Federal election site, if the firearm is not removed from the vehicle or brandished while the vehicle is in, or within 100 yards of the entrance to, the Federal election site; or(iii) the otherwise lawful possession of a firearm in a place of residence, in a place of business, or on private property, in or within 100 yards of an entrance to a Federal election site.(2) Penalty Any individual who violates paragraph (1), or attempts to do so, shall be fined under this title, imprisoned not more than 1 year, or both.(c) Possession of firearm near Federal election site with intent for use in crime (1) Offense It shall be unlawful for an individual, with intent that a firearm be used in the commission of a crime, to knowingly possess or cause to be present the firearm in, or within 100 yards of an entrance to, a place that the individual knows, or has reasonable cause to believe, is a Federal election site.(2) Penalty Any individual who violates paragraph (1), or attempts to do so, shall be fined under this title, imprisoned not more than 5 years, or both.(d) Homicide An individual who kills any other individual in the course of a violation of subsection (b) or (c), or in the course of an attack on a Federal election site involving the use of a firearm, or attempts or conspires to do so, shall be punished as provided in—(1) section 1111, in the case of murder (as defined in that section);(2) section 1112, in the case of manslaughter (as defined in that section);(3) section 1113, in the case of attempt to commit murder or manslaughter (as those terms are so defined); or(4) section 1117, in the case of conspiracy to commit murder (as so defined)..(b) Clerical amendment The table of sections for chapter 44 of title 18, United States Code, is amended by adding at the end the following:935. Prohibition on unauthorized firearm possession at a Federal election site. .",
+  "sponsors": [
+    {
+      "name": "Christopher Murphy",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "b700099a-8cab-44b6-81b8-d678d646ae88"
+    },
+    {
+      "name": "Jeanne Shaheen",
+      "role": "co",
+      "version": "cosponsor 2026-03-17",
+      "politician_id": "1d877e4d-8aaf-4db8-be5b-2a3de0a98783"
+    },
+    {
+      "name": "Adam B. Schiff",
+      "role": "co",
+      "version": "cosponsor 2026-06-02",
+      "politician_id": "8a27a8b7-88b4-4f79-bbcf-d1d0e70d4032"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-4121-2026.introduced.txt",
+      "sha256": "ffec6b424bcafb3253bb5e12fbf02a9599425640c821390fb1b02bee5c706627"
+    }
+  }
+}

@@ -116,7 +116,8 @@
     {
       "name": "Kelly Armstrong",
       "role": "co",
-      "version": "cosponsor 2023-01-09"
+      "version": "cosponsor 2023-01-09",
+      "politician_id": "7544a9ec-53aa-4ed1-86a3-5f5f4d399544"
     },
     {
       "name": "Dan Crenshaw",
@@ -1027,7 +1028,7 @@
   ],
   "votes": [],
   "provenance": {
-    "fetched_by": "govinfo BILLSTATUS bulk + House Clerk roll calls + LegiScan Senate roll calls (gun-policy Stage 5 federal check); operative text read by source-collector (Sonnet) from the saved official copy",
+    "fetched_by": "govinfo BILLSTATUS bulk + House Clerk roll calls + LegiScan Senate roll calls (gun-policy Stage 5 federal check); operative text read by source-collector (Sonnet) from the saved official copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
     "fetched_at": "2026-10-31T00:23:59.657689Z",
     "method": "api",
     "saved_copy": {
