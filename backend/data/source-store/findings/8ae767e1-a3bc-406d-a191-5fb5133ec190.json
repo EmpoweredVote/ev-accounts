@@ -1443,6 +1443,26 @@
         "fetched_at": "2026-12-24T05:37:09.614Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a878da4db2931c70cc5665b6aa9f62ab6a6cbf629218481fb52a8df5f4207fa2",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15444/39912",
+      "date": "2025-01-15",
+      "date_precision": "day",
+      "passage": "As with President-Elect Trump's attempt to overturn the 2020 presidential election, this would overturn the will of thousands of voters in these two districts - an outrageous action.",
+      "note": "Own newsletter, about two seats in the Minnesota House; \"As with\" compares them to 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T07:36:30.593Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1561,6 +1581,19 @@
       ],
       "found": 1,
       "at": "2026-12-24T05:37:09.614Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.house.mn.gov/members/profile/news/15444/39912"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:36:30.593Z",
       "by": "source-collector"
     }
   ]
