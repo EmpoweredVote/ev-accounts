@@ -1,6 +1,67 @@
 {
   "politician_id": "f43eadfc-f60c-40c9-84fb-6f7bda881c8c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "01704795f86fd58be3194b74c1c641e745d63a7d16152e54531a19ae1f4b3d88",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Michael_Johnson_(Florida)#Campaign_themes",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "A supporter of the right to life and the Second Amendment, Johnson also plans to reform the state’s education system to focus on practical life skills, not political indoctrination.",
+      "note": "Ballotpedia survey answer (campaign announcement text) as State Senate District 22 candidate, on the Second Amendment",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ff3af4d10c5b79614a11e6f4bf538d9998014ff82e4f5d93d889caf57dfbf23c",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Michael_Johnson_(Florida)#Campaign_themes",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "America has historically enjoyed freedom of speech, freedom to bear arms, freedom of press, limited government, a capitalist economy, and other constitutional freedoms, that’s all being threatened by the influx of illegal immigrants that came in under the previous administration.",
+      "note": "Ballotpedia survey answer on national challenges, mentions freedom to bear arms",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bed0b19505f21a12e05cc20b87e0bde4951ce7663db972e54ffc7f7a0f0bafca",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Michael_Johnson_(Florida)#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "The influx of illegal immigrants coming in that are used to censorship, not having arms, and not having other freedoms like we have are bringing those thought processes here. America has historically enjoyed freedom of speech, the freedom to bear arms, freedom of press, limited government, and other constitutional freedoms, that’s all being threatened now.",
+      "note": "Ballotpedia congressional survey answer on national challenges, mentions freedom to bear arms",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +87,21 @@
       "found": 0,
       "at": "2026-10-31T00:50:36.656Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 3 pages listed, 2 opened and read, 1 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

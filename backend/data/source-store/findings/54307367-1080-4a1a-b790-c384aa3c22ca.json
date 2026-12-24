@@ -21,6 +21,26 @@
         "fetched_at": "2026-12-22T22:57:51.771Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7a0318158a8f4c854274cb4bc76f82a6b307894334698027d7bb79117430ccff",
+      "kind": "own-words",
+      "url": "https://votejaelynn.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We CAN pass common sense gun responsibility legislation by investing in community-led solutions",
+      "note": "Campaign site priorities page for House District 37: gun responsibility legislation",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -81,6 +101,21 @@
       "found": 1,
       "at": "2026-12-22T22:57:51.771Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 18 pages listed, 13 opened and read, 5 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

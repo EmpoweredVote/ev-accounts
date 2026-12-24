@@ -41,6 +41,66 @@
         "fetched_at": "2026-12-22T23:30:19.185Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7a3d71d74b7f2394747e0a205736a5cff83d1a9216da7d2221923d47865b1311",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Ankit_Jain#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I will push Congress to pass common-sense gun laws to reduce crime in our city.",
+      "note": "Own answer to Ballotpedia candidate survey, Shadow Senator campaign: federal gun laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3198a76fe673128ae51cec5fc8d03127796fedf7926b95783b78ac7cdf9187d6",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Ankit_Jain#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Finally, I am a strong advocate for gun violence prevention measures.",
+      "note": "Own answer to Ballotpedia candidate survey, Shadow Senator campaign",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5ad14534e4f3ccca184bb4c7310d3f840947db0a8ae5b5072408480f1abb7574",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Ankit_Jain#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "While there, I was one of the lead organizers of the NYC March for Our Lives for stronger gun laws, which drew over 200,000 attendees.",
+      "note": "Own answer to Ballotpedia candidate survey: past role organizing a march for stronger gun laws in law school",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -168,6 +228,21 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 12 pages listed, 7 opened and read, 5 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

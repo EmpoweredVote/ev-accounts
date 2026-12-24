@@ -882,6 +882,26 @@
           "sha256": "202ee4efd837773c583b17fc396c32ba6ab23222f404041e1626626cdde73866"
         }
       }
+    },
+    {
+      "id": "0e5e582bed2541a4b5ccb050c110b573e7ce5645f6c0a76e242b6af18637ec52",
+      "kind": "own-words",
+      "url": "https://www.wispolitics.com/2022/incumbent-august-challenger-williams-differ-on-2020-election-decertificiation-in-32nd-ad-primary/",
+      "date": "2022-08-04",
+      "date_precision": "day",
+      "passage": "There is no legal constitutional way for the state Legislature to decertify the election. Anyone who says that there is is incorrect and has not looked into the issue enough",
+      "note": "Interview on taking back the state's 2020 result. It is about whether the result can be undone, not about who won. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.099Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -982,6 +1002,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened with the runner: https://www.wispolitics.com/2022/incumbent-august-challenger-williams-differ-on-2020-election-decertificiation-in-32nd-ad-primary/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:15:52.099Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -204,6 +204,71 @@
         "fetched_at": "2026-10-31T01:46:15Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fac360a54ca0099b6573ef45fc42c88b3d5451804fbcf5d0d90d98ea29230bef",
+      "kind": "record",
+      "url": "https://www.sanchezforgeorgia.com/newsletter-2",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "signed",
+      "motion": "campaign newsletter as state representative; signed on to bills for universal background checks and a 3-day waiting period",
+      "note": "campaign newsletter as state representative; signed on to bills for universal background checks and a 3-day waiting period The page says: I also signed on to HB 3 and 4, which require Universal Background Checks and a 3-day waiting period to purchase a gun respectively.",
+      "subjects": [
+        "background checks",
+        "waiting periods"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e6ce52347a0a7687a108db40f4f3949575678a520e743424754f20a39f9d208a",
+      "kind": "own-words",
+      "url": "https://www.sanchezforgeorgia.com/our-vision",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "And when it comes to public safety, I'll campaign for legalizing marijuana and ending the failed war on drugs; investing in safer infrastructure like bike lanes, street lights, and usable sidewalks; and regulating guns to get them off our streets, including a banning assault rifles.",
+      "note": "campaign site issues page; regulating guns and banning assault rifles",
+      "subjects": [
+        "weapon bans",
+        "gun regulation"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7e2f6e87ed5b32a3b6c9e06f2f3361a85c042d264bbef91c6ec0488d29ea3d30",
+      "kind": "record",
+      "url": "https://www.sanchezforgeorgia.com/newsletter-2",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "campaign newsletter as state representative; co-sponsored safe storage tax credit bill",
+      "note": "campaign newsletter as state representative; co-sponsored safe storage tax credit bill The page says: One of the first bills I signed onto last week was House Bill 2 (HB 2), the “Safe Storage Tax Credit Act”, authored by State Representative Michelle Au. This will provide tax credits for expenses incurred for firearm safe storage devices. As a longtime advocate for gun reform in our state, I was honored to be asked to co-sponsor this bill and help keep our communities safe from the threat of gun violence.",
+      "subjects": [
+        "safe storage",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -337,6 +402,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 14 pages listed, 10 opened and read, 4 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

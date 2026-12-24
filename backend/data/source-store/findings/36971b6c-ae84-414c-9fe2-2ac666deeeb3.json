@@ -1,6 +1,27 @@
 {
   "politician_id": "36971b6c-ae84-414c-9fe2-2ac666deeeb3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "db5f859643d96f7f93fd956c90e907a09a7692b92ae2ee886e676675a7f9a5c5",
+      "kind": "own-words",
+      "url": "https://www.alfonsoforwisconsin.com/media/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "And that defends your Second Amendment right to protect yourself and your family.",
+      "note": "Election-night statement as Congressman-elect on campaign media page",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +37,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 17 pages listed, 12 opened and read, 5 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

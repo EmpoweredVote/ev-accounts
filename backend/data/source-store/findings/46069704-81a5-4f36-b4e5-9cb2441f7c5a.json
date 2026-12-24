@@ -1,6 +1,28 @@
 {
   "politician_id": "46069704-81a5-4f36-b4e5-9cb2441f7c5a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e0876ec43ec0d8c8b0be87b5fa4a3b3a3a5a8e2b83425d9317dfd6f6d369ed60",
+      "kind": "own-words",
+      "url": "https://www.voteforchrisparker.com/meet-chris-1",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As a staunch defender of the Constitution, I proudly support the Second Amendment as a fundamental right that protects the freedoms of all law-abiding Americans.",
+      "note": "on the person's own campaign site, issues text",
+      "subjects": [
+        "second amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -100,6 +122,21 @@
       "found": 0,
       "at": "2026-12-24T09:45:48.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 5"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 7 pages listed, 4 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

@@ -1,6 +1,47 @@
 {
   "politician_id": "033215a0-ab3e-4811-9dff-1ff8d2b36d44",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ea40edccfbf95da907851f89a78ea0b1a4d718c88598fc5c1a9696909ea65060",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/sports/2016/06/01/former-vikings-punter-blames-nra-murdersuicide-ucla-campus",
+      "date": "2016-06-01",
+      "date_precision": "day",
+      "passage": "It is empirically proven that gun control leads to less gun deaths (Australia, Europe, Japan).",
+      "note": "Tweet as former NFL punter, quoted by the article, on gun control in general",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1c665762d0e624cecfc4b0a8340f1b26f646359b63d978a2517f02371d4d95cf",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/sports/2016/06/01/former-vikings-punter-blames-nra-murdersuicide-ucla-campus",
+      "date": "2016-06-01",
+      "date_precision": "day",
+      "passage": "Thanks, gun nuts and NRA. Just. Thanks. You do so much for the world. So. F**king. Much. Harm.",
+      "note": "Tweet as former NFL punter after the UCLA shooting, about the NRA and gun-rights supporters",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -114,6 +155,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 21 pages listed, 14 opened and read, 7 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

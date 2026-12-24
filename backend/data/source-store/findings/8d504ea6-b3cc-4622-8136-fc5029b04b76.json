@@ -1,6 +1,32 @@
 {
   "politician_id": "8d504ea6-b3cc-4622-8136-fc5029b04b76",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ae34e9d6a53bc270207c66e5d786021d984915cb22f1ad5e6412ebfb064c631a",
+      "kind": "record",
+      "url": "http://webserver1.lsb.state.ok.us/cf/2015-16%20SUPPORT%20DOCUMENTS/votes/Senate/HB3098_VOTES.HTM",
+      "date": "2016-04-20",
+      "date_precision": "day",
+      "instrument_id": "OK-HB-3098-2016",
+      "act": "yea",
+      "motion": "Third Reading, RCS# 531",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "OK Senate, third reading, 2016-04-20: yea (tally 37–9). The vote page prints the bill title only; the bill text was not read.",
+      "subjects": [
+        "self-defense act (carry licenses)"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -29,6 +55,21 @@
       "found": 0,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 21 pages listed, 10 opened and read, 11 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

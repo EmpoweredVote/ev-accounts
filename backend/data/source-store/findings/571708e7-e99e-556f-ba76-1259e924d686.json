@@ -1,6 +1,27 @@
 {
   "politician_id": "571708e7-e99e-556f-ba76-1259e924d686",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d18134ce02f9321a70bfc5ad0fc798716ca00df0bed1216cd7da5c618b0a8ceb",
+      "kind": "own-words",
+      "url": "https://liesapriddy.com/#:~:text=Protect%20Our%20Second%20Amendment%20Rights",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protect Our Second Amendment Rights",
+      "note": "Campaign site for Florida House District 82, list of priorities",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -104,6 +125,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 8 pages listed, 6 opened and read, 2 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

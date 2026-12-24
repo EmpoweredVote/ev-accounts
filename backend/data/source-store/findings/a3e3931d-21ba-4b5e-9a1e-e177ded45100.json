@@ -1,6 +1,27 @@
 {
   "politician_id": "a3e3931d-21ba-4b5e-9a1e-e177ded45100",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c768f355b2244c1f5f7ec6f2b547fed6844735ceb4685c7d8c86dc816a9569ce",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Keith_Gross#Campaign_themes",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "Constitutional Rights - including strong protections for our Second Amendment rights.",
+      "note": "Own answer to Ballotpedia Candidate Connection survey on policy areas he is passionate about",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -54,6 +75,21 @@
       "found": 0,
       "at": "2026-10-30T14:54:35.827Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 7 pages listed, 2 opened and read, 5 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

@@ -1,6 +1,29 @@
 {
   "politician_id": "55523050-7ac6-40c6-8f6b-7548344c2938",
-  "findings": [],
+  "findings": [
+    {
+      "id": "309dc984acd1749eb14bd92250b6bb71eb9de2fd976ed2f096724d3e295a95b0",
+      "kind": "own-words",
+      "url": "https://www.decillisforcongress.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Our Congress has failed to act on gun violence — the majority of Americans support universal background checks, gun licensing, and an assault weapons ban. Not only does Mike support these measures, but we need to reimagine how we cultivate safe communities.",
+      "note": "on the person's own campaign site, issues text",
+      "subjects": [
+        "background checks",
+        "permit to buy",
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +49,21 @@
       "found": 0,
       "at": "2026-10-30T15:01:03.896Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 7 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

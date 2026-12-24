@@ -1,6 +1,27 @@
 {
   "politician_id": "18e7df42-f9ff-4713-9f5d-4a598d818cef",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b5052993edd2a4406d4b455c5ebbf3d2e249893b0dc4250270583cc82b32c8e7",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/superintendent-of-public-instruction-2022-general-hcae4p",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "LOCAL DECISION. AND THERE ARE STATUTORY AUTHORITY FOR BOARD MEMBERS TO DO THAT.",
+      "note": "Idaho Debates, 2022 general election for Superintendent of Public Instruction; answer on letting school employees carry concealed weapons",
+      "subjects": [
+        "carrying in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -64,6 +85,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 21 pages listed, 10 opened and read, 11 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

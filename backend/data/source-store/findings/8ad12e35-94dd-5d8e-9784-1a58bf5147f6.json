@@ -1,6 +1,107 @@
 {
   "politician_id": "8ad12e35-94dd-5d8e-9784-1a58bf5147f6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "207ad5d97d81734f456dd90d6b1cbdff0bd1367d1abbfaef6cea96c20e8d7288",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/HNATRES-1411-20250130-32713-A-TIONGSON_CHRISTOPHER.pdf",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "Extreme Risk laws allow loved ones or law enforcement to intervene by petitioning a court for an order to temporarily prevent someone in crisis from accessing guns. Putting time and distance between a person in crisis and lethal means is an essential step in preventing suicide. I encourage you to recommend DO NOT PASS for HB 1411.",
+      "note": "Written legislative testimony as a Fargo pediatrician and private citizen, opposing HB 1411 on extreme risk orders",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "42927114f52b1d61d3d6b5b470d5c9d0048bd99f17f25a8ece56825a59ef8a7c",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/HNATRES-1411-20250130-32713-A-TIONGSON_CHRISTOPHER.pdf",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "In North Dakota, the majority of gun deaths for people of all ages are from suicide. Extreme Risk Protection Orders which can temporarily remove firearms from a person at risk of harm to self or others after due process, is a proven way to prevent deaths.",
+      "note": "Written testimony as a Fargo pediatrician opposing HB 1411, on extreme risk protection orders",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d9f5000f567be3ded4b02ba8a6216a673b73b0089cd5b19a3e22aa82bb917055",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/HNATRES-1411-20250130-32713-A-TIONGSON_CHRISTOPHER.pdf",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "An Extreme Risk Protection Law in North Dakota would be primarily a suicide prevention law. This bill poses several significant concerns: 1. HB 1411 would preemptively tie the hands of future legislatures and remove a proven means of reducing the number of children and adults who die by suicide.",
+      "note": "Written testimony as a Fargo pediatrician opposing HB 1411, on extreme risk laws",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c033e51cd7276ae1175882b8cf9e6ba740a25f7a90347fd60d61752959366172",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/HNATRES-1411-20250130-32713-A-TIONGSON_CHRISTOPHER.pdf",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "I am writing to oppose HB 1411. My name is Dr. Chris Tiongson, a pediatrician who has worked in Fargo for over 20 years.",
+      "note": "Opening of written testimony opposing HB 1411 (extreme risk orders), given as a private citizen",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a98e01202dd0aca023174dff26d950daa1cbb38e929ac1296e542a732590193f",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/HNATRES-1411-20250130-32713-A-TIONGSON_CHRISTOPHER.pdf",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "Firearms are now the leading cause of death for American children---more than cancer and more than car accidents. As a pediatrician, it is essential that I speak up on the leading cause of death for children.",
+      "note": "Written testimony as a pediatrician opposing HB 1411, on child firearm deaths",
+      "subjects": [
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -108,6 +209,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 5 pages listed, 4 opened and read, 1 not (refused, robots.txt, gone or skipped); 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

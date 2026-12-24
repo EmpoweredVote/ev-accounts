@@ -1,6 +1,27 @@
 {
   "politician_id": "672d84a9-26c8-4dad-a8be-6f68fc6f93d0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "366f8a4cc89afb931195d04219e22db74d747834a37aefb8c575f1bc109f9463",
+      "kind": "own-words",
+      "url": "https://broadandliberty.com/2026/04/07/delco-republican-nicholas-manganaro-is-running-for-pa-5-seat",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "They have no weapons. The Second Amendment is a good thing.",
+      "note": "Quoted by Broad + Liberty as congressional candidate, said while discussing Iran",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -24,6 +45,21 @@
       "found": 0,
       "at": "2026-10-30T22:42:40.439Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 6 pages listed, 4 opened and read, 2 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

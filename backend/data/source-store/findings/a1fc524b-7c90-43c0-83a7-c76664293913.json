@@ -1255,6 +1255,46 @@
         "fetched_at": "2024-12-29T09:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c2d416c875459b237c78ef60df8c6f3e334baaafd7d37833c214e011dbe5154b",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20221224152806/https://a43.asmdc.org/press-releases/20210107-assemblywoman-luz-rivas-statement-united-states-capitol-riots",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Yesterday’s actions were incited by an unhinged President, who has attempted to subvert the will of the people through encouraging civil unrest to overturn a lawful vote of the people to elect Joe Biden and Kamala Harris as the next President and Vice-President of this great country, were beyond disgraceful.",
+      "note": "Statement as a member of the State Assembly, on the own Assembly page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.099Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5840eeee0dcd680ee5a8add8ba35abf700efb042d00c551846744feaa3146b24",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20221224152806/https://a43.asmdc.org/press-releases/20210107-assemblywoman-luz-rivas-statement-united-states-capitol-riots",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "It is truly astonishing to witness the hypocrisy of these domestic terrorists as their government was in session to act on the same grievances that the protestors expressed about the validity of the election.",
+      "note": "Same statement.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.099Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1377,6 +1417,19 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20221224152806/https://a43.asmdc.org/press-releases/20210107-assemblywoman-luz-rivas-statement-united-states-capitol-riots"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:15:52.099Z",
+      "by": "source-collector"
     }
   ]
 }

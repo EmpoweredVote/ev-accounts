@@ -45,6 +45,27 @@
         "fetched_at": "2026-10-27T18:32:39.351Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6aec779d6e62bc105a0bb554eafca648d2a66b6828a147d0ca16d8f0249a1853",
+      "kind": "own-words",
+      "url": "https://theweektoday.com/node/77755",
+      "date": "2025-09-12",
+      "date_precision": "day",
+      "passage": "Being able to carry gives me that security and that safety that I need when I’m out in public, when I need to protect myself. We have great law enforcement officers, but as we saw with what happened yesterday [the Sept. 10 shooting], you call them after the fact.",
+      "note": "As state senator at a chamber luncheon, answering a question on the 2024 firearm law (Chapter 135)",
+      "subjects": [
+        "carrying a gun",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -208,6 +229,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 8 pages listed, 7 opened and read, 1 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

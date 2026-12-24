@@ -1,6 +1,27 @@
 {
   "politician_id": "a5a56f50-3d69-4aa2-9cd7-28dd92c1a50f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "313125acf4e3cf8c8fcf35c723e63010c46a98374ec054dab52e481810d07721",
+      "kind": "own-words",
+      "url": "https://www.jaystarkey.com/platform",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I firmly support the Second Amendment as a fundamental right that safeguards our freedoms.",
+      "note": "on the person's own campaign site, issues text",
+      "subjects": [
+        "second amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -100,6 +121,21 @@
       "found": 0,
       "at": "2026-12-24T09:45:48.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 5"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 5 pages listed, 3 opened and read, 2 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
   "politician_id": "550b73be-a04f-436e-8822-d4e37cd16dda",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9d5fe4cde375f0c01d4a1addfa9f64bcb75e643e126030c2b9027389b6f45ddf",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/lorena-betts-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Gun Violence Prevention. Will you vote YES to protect the 2024 gun safety bill on the ballot in November 2026? YES",
+      "note": "Progressive Massachusetts 2026 questionnaire answer on the 2024 gun law ballot question",
+      "subjects": [
+        "gun safety laws",
+        "repealing gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +38,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 9 opened and read, 1 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

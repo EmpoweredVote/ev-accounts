@@ -1,6 +1,90 @@
 {
   "politician_id": "ef9e3c00-1d7c-45fa-a972-e6145fb13a5a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c7e1c53be6d401d5b067786cd9176e0d94fe5cd1f3258b203aec1aac4cb05327",
+      "kind": "own-words",
+      "url": "https://www.buzzsprout.com/163601/episodes/19528035-forum-ri-attorney-general-democratic-primary-candidates",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "And so my top priority is keeping guns out of the hands of violent criminals, making sure that individuals that are committing crimes have no access point to weapons of war that should have no place on the streets of Providence or anywhere else. And making sure that on our first day in office, we're looking at the red flag law and making sure that we're finding ways and looking a meeting with local law enforcement to make sure that's as effective as we need it to be for those with documented mental health issues.",
+      "note": "Transcript, 2026 (party name removed) primary forum for attorney general, on assault weapons and the red flag law",
+      "subjects": [
+        "red-flag orders",
+        "assault weapons",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "296a9a3c122c2fca63db80ecb0fae002242ba4c1a33de13ad300d30c19b19cec",
+      "kind": "own-words",
+      "url": "https://www.buzzsprout.com/163601/episodes/19528035-forum-ri-attorney-general-democratic-primary-candidates",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Well, when we're talking about assault weapons, yeah.",
+      "note": "Transcript, 2026 attorney general primary forum, defining 'weapons of war' when asked",
+      "subjects": [
+        "assault weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7bdc6b628feb05d4cef75b1f6ebad2e3ca5d2555d48c9ce4a6ba0d13780256b0",
+      "kind": "own-words",
+      "url": "https://www.buzzsprout.com/163601/episodes/19528035-forum-ri-attorney-general-democratic-primary-candidates",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I commend the General Assembly for taking action after years of debate.",
+      "note": "Transcript, 2026 attorney general primary forum, answering whether Rhode Island gun laws go far enough",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bc2aa4d4092dc604ca7e67782242e2ba3c3fead0fe4ef7e4ed411f484b954dd2",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/one-on-one-with-ian-donnis-9292026-kmihze/",
+      "date": "2026-10-02",
+      "date_precision": "day",
+      "passage": "And so, a top priority for me is to keep Rhode Islanders safe. And so, making sure we're assessing how to make sure that dangerous weapons, and particular weapons of war, are not in the hands of criminals, not",
+      "note": "Interview transcript as attorney general candidate, on preventing mass shootings (passage cut off)",
+      "subjects": [
+        "assault weapons",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -29,6 +113,21 @@
       "found": 0,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 6 opened and read, 9 not (refused, robots.txt, gone or skipped); 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

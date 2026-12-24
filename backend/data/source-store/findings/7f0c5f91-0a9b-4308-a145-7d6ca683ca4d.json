@@ -266,6 +266,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ed2cd423a17560be4dff55864a17aec2aa768efc1a3e624f5125997273ad3b9a",
+      "kind": "record",
+      "url": "https://documents.house.mo.gov/billtracking/bills204/jrnpdf/jrn009.pdf",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "Special Committee on Government Oversight, to which was referred HR 2, begs leave to report it has examined the same and recommends that it Do Pass with House Committee Substitute, and pursuant to Rule 24(25)(c) be referred to the Committee on Rules - Legislative Oversight by the following vote: Ayes (6): Deaton, Eggleston, Ross, Schroer, Taylor and Veit Noes (3): Carpenter, Merideth and Price IV",
+      "act": "yea",
+      "motion": "Committee vote: Do Pass with House Committee Substitute, HR 2 (2020, second extraordinary session)",
+      "note": "House Journal, ninth day. A vote in committee, not a sponsorship. The substitute says that the House would \"have no faith in the validity of the results of the 2020 presidential election\" reported by six states (https://documents.house.mo.gov/billtracking/bills204/hlrbillspdf/1241H.04C.pdf). A newspaper reports that Veit said Veit would vote against it on the House floor; no words of Veit are on that page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.100Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -310,6 +332,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened by script: https://documents.house.mo.gov/billtracking/bills204/jrnpdf/jrn009.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:15:52.100Z",
+      "by": "source-collector"
     }
   ]
 }
