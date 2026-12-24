@@ -369,6 +369,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   cite the old one first.
 - **Floor debate as evidence.** Pennsylvania's journals print floor remarks as text; Georgia keeps video only.
   Read `robots.txt` before fetching from any video host (palegis' Sliq player says `Disallow: /`).
+- **Searches by name: read `robots.txt` before a script opens pages.** Read it at the bare and the `www` address; the
+  stricter one counts. A site that names ClaudeBot, Claude-User, Claude-Web or anthropic-ai is a refusal (iVoterGuide is
+  one). On a page about one person keep every passage: a questionnaire prints the name once, at the top.
 - **Reasoning text is voter-facing.** When a store fix changes a fact that seated reasoning repeats, search the
   codes for the phrase and fix each row with a guarded text-only migration (CA_0355, CA_0357), not a batch
   re-write, which would send the rows back to review.
