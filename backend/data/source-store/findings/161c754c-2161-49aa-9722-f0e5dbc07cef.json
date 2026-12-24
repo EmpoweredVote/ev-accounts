@@ -1,6 +1,27 @@
 {
   "politician_id": "161c754c-2161-49aa-9722-f0e5dbc07cef",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a41517befe981f8359eda71114c70d8c961cd451bfedf0139de8ae15ff6f2481",
+      "kind": "own-words",
+      "url": "https://www.sharondurkan.com/#:~:text=I%E2%80%99ve%20stood%20strong%20for%20reproductive%20freedom",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I’ve stood strong for reproductive freedom, for gender-affirming care, and for making sure Boston stays a city that welcomes and protects people, no matter where they’re from or who they are.",
+      "note": "Own website, about their record on the Boston City Council.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T12:22:36Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

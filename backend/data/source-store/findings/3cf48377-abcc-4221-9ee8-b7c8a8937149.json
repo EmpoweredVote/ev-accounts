@@ -1,6 +1,27 @@
 {
   "politician_id": "3cf48377-abcc-4221-9ee8-b7c8a8937149",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6bf7c59cf6a493adc5510f45bce5269e2dc9b09fdab4f4311ce1a5eabce50e0f",
+      "kind": "own-words",
+      "url": "https://www.kristinforwells.com/meetkristin",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Women's reproductive rights are a freedom and healthcare issue, not a partisan identity issue.",
+      "note": "Own campaign site, on health care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:50:42Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

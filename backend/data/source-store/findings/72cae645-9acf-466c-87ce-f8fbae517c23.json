@@ -1,6 +1,47 @@
 {
   "politician_id": "72cae645-9acf-466c-87ce-f8fbae517c23",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7fccbfe0fef80bcb6720170181c6910286e766c2224ba3027c3e7bafcee174b9",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/karen-liot-hill",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "51 years ago, the Supreme Court decided that women had the right to choose what happens to their bodies and their future. Today, this anniversary is a stark reminder that fundamental reproductive rights have been stripped away from women by an extremist, anti-abortion minority who do not reflect the overwhelming majority of Americans and Granite Staters.",
+      "note": "Candidate's Facebook post quoted by Citizens Count, on the anniversary of the Supreme Court's abortion rights decision.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T10:38:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1caf35c7337b0fb7f2e3eb72c0d6595e16238401d96e462a5e6a755d030a326a",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/karen-liot-hill",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "Protecting access to abortion and reproductive healthcare is one of the major reasons I am running for Executive Council in New Hampshire.",
+      "note": "Candidate's Facebook post quoted by Citizens Count, on running for Executive Council to protect abortion access.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T10:38:02Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

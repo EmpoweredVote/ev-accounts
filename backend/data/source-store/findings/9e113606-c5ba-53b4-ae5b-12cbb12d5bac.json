@@ -1,6 +1,27 @@
 {
   "politician_id": "9e113606-c5ba-53b4-ae5b-12cbb12d5bac",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1341f3b6aeb9fd7bcb52c00db6495601dae06f023dd73ababc2217257fe8a743",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Samuel_Vilchez_Santiago#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will work to expand Medicaid coverage, make access to mental health readily available for all, and defend women's reproductive rights, including expanding pre-natal and post-natal care options.",
+      "note": "Ballotpedia candidate survey response, District 48 race.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T05:03:31Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,27 @@
 {
   "politician_id": "fa00dc6f-1f5e-41ca-8f34-4710f8d46a9d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "51570e29ed13473ef934cac2d493070be172ace1376ba54e99109a0adc4aa561",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Allen_Long_(Alabama)#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a strong pro-life advocate, he is a proud member of Alabama Physicians for Life.",
+      "note": "Answer in a Ballotpedia candidate survey, written in the third person.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T04:44:04Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

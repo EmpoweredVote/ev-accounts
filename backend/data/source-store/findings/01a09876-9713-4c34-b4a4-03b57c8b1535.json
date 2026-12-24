@@ -641,6 +641,46 @@
         "fetched_at": "2026-12-03T23:40:41.398Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "bd36f5eadee5237f46051bcc7fae0fbfc5843079f007f48173c210e81039cdef",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/sessiondaily/Story/18040",
+      "date": "2023-12",
+      "date_precision": "month",
+      "passage": "This is a win for families, for children and for our seniors. This is a win for our education and healthcare systems. It’s a win for reproductive freedom. It’s a win for our environment. Our work is just beginning.",
+      "note": "Facebook post quoted by House Session Daily after winning a special election as Representative-elect; mentions reproductive freedom.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:28:22Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "53246d4fc8304b37c02cf3765375e051bda552494a5d8861b6178da82c95873b",
+      "kind": "own-words",
+      "url": "https://alphanews.org/special-election-pits-left-wing-school-board-member-against-gop-small-business-owner/",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "destigmatize access to abortion care",
+      "note": "Words quoted from the campaign platform in a news article on the special election, while a school board member.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:27:14Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

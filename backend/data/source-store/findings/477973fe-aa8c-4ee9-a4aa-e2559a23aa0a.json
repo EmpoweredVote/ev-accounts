@@ -1,6 +1,27 @@
 {
   "politician_id": "477973fe-aa8c-4ee9-a4aa-e2559a23aa0a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "775576397ac49de4b563e361839e679aebb6435cb49aa047159e2daa5b70eb13",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Dana_Barrett#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am pro-choice and pro-LGBTQ+ and I support the right to love and marry as we see fit, to have sole agency over our own bodies, and to have the right to privacy in our homes and in our bedrooms.",
+      "note": "Ballotpedia Candidate Connection survey response.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T05:10:23Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

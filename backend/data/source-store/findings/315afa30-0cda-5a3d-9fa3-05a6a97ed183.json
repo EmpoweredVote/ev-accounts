@@ -1,6 +1,27 @@
 {
   "politician_id": "315afa30-0cda-5a3d-9fa3-05a6a97ed183",
-  "findings": [],
+  "findings": [
+    {
+      "id": "970d7ba40f327b7ffb4fd804e2dfaba332e44f007cc6da39f766b9bf96df667f",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Colton_Bennett#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Sanctity of Life: I am grieved to say, I am the only 100% pro-life candidate in this race. I believe life begins at conception and ought to be protected and cherished from that moment on. I believe intentionally killing an innocent human being is always wrong. If elected I will fight tirelessly to uphold the right to Life for every person.",
+      "note": "Candidate survey answer for state house; on life beginning at conception.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T04:44:15Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

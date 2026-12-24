@@ -1,6 +1,27 @@
 {
   "politician_id": "7157dd95-0f1b-4e05-bd4f-39317345b47c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0d7e26119e69b97b56d931c486b839e38563e05385933d39a30d3b6fe30b4405",
+      "kind": "own-words",
+      "url": "https://www.marissaroy.com/the-people-s-platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Defend Los Angeles as a safe haven for reproductive healthcare",
+      "note": "Own campaign platform for City Attorney: a pledge on reproductive healthcare.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T02:58:02Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

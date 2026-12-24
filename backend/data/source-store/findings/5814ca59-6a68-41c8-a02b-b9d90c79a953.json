@@ -1,6 +1,27 @@
 {
   "politician_id": "5814ca59-6a68-41c8-a02b-b9d90c79a953",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d5f8cb3fd0e50730900b57c51a3edae1da66d62fe561dcb02a14b346a69d212c",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/congressional-district-4-nida-allam-2026/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As a member of the Planned Parenthood South Atlantic Votes Board of Directors (on temporary leave), I’ve helped guide endorsements and organize across four states to elect reproductive rights champions and expand access to care.",
+      "note": "INDY Week candidate questionnaire, congressional race, on reproductive rights work.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:19:07Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

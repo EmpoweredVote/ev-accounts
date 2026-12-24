@@ -1,6 +1,47 @@
 {
   "politician_id": "e1b4a190-aefe-54d5-9a22-c1220d65c41c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "16e19cf6de0d8322a4ba578c481e4feb2aa24cdf198f26c5b98d6000c0e00a86",
+      "kind": "own-words",
+      "url": "https://choicetracker.org/pa/people/meriam-sabih/217579520",
+      "date": "2024-06-02",
+      "date_precision": "day",
+      "passage": "We should not reverse the historic progress that has been made. I support the protection of women's reproductive rights in Pennsylvania which includes ensuring that all women can safely access the care they need.",
+      "note": "Quoted on a tracker page, attributed to the campaign, about reproductive rights in Pennsylvania.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-23T22:56:59Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a18ef8c65de4506e5779d395a82a221709805700fb2ae0702eff5e72c0cba0cd",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Meriam_Sabih#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Protect Reproductive Freedoms Family planning decisions such as IVF and contraception should be made with doctors, not politicians.",
+      "note": "Candidate survey key message as a state house candidate, about reproductive freedoms, IVF and contraception.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T12:41:05Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

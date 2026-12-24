@@ -1,6 +1,47 @@
 {
   "politician_id": "1c83fe10-a05d-44be-8b82-d5c47bb70c2e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "882bb62a5ff8347c416cfd67de2b611cc40593755c1105931dd2ee5d9667d8fa",
+      "kind": "own-words",
+      "url": "https://womenwinning.org/trailblazers-changemakers/local-races-to-watch-kelly-miller/",
+      "date": "2024-10-10",
+      "date_precision": "day",
+      "passage": "To me, Reproductive Justice means ensuring that everyone, regardless of their background, has the right and the resources to make decisions about their own bodies, health, and family life.",
+      "note": "Interview answer as candidate for Ramsey County Board, on reproductive justice.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T11:04:46Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1d0c6404239c7bb0cabd8ef786e7445b4a50e66398b5c989a6c9a782a22b1034",
+      "kind": "own-words",
+      "url": "https://womenwinning.org/trailblazers-changemakers/local-races-to-watch-kelly-miller/",
+      "date": "2024-10-10",
+      "date_precision": "day",
+      "passage": "In my district, some of the most pressing Reproductive Justice issues include ensuring access to comprehensive reproductive healthcare, including abortion services, for those who need it.",
+      "note": "Interview answer as candidate for Ramsey County Board, on abortion access.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T11:04:46Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
