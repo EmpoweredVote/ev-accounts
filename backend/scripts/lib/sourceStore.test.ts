@@ -158,6 +158,23 @@ describe('validateStore', () => {
     expect(problems[0].file).toBe('dead-ends.jsonl:3');
     expect(problems[0].error).toMatch(/duplicate of line 1/);
   });
+  it('refuses a new finding on a site that bars our tools, unless a person saved the page', () => {
+    const put = (url: string, at: string, method: string) => {
+      const f = { kind: 'own-words' as const, url, date: '2024', date_precision: 'year' as const, passage: 'No new limits.', note: 'n', subjects: ['guns'], topic_keys: ['gun-policy'], provenance: { ...prov(at), method } };
+      rmSync(root, { recursive: true, force: true });
+      upsertFindings(root, { politician_id: PID, findings: [{ id: findingId(f), ...f }], searches: [] } as unknown as PersonFindings);
+      return validateStore(root);
+    };
+    const late = '2026-12-25T00:00:00.000Z';
+    for (const host of ['ivoterguide.com', 'www.ivoterguide.com']) {
+      const bad = put(`https://${host}/candidate/1/race/2/election/3`, late, 'webfetch');
+      expect(bad).toHaveLength(1);
+      expect(bad[0].error).toMatch(/bars our tools/);
+    }
+    expect(put('https://ivoterguide.com/candidate/1/race/2/election/3', late, 'hand-saved')).toEqual([]);
+    expect(put('https://ivoterguide.com/candidate/1/race/2/election/3', '2026-11-05T00:00:00.000Z', 'webfetch')).toEqual([]);
+    expect(put('https://notivoterguide.com/a', late, 'webfetch')).toEqual([]);
+  });
   it('reports a new finding whose address holds a space, and leaves an older one alone', () => {
     const put = (url: string, at: string) => {
       const f = { kind: 'own-words' as const, url, date: '2024-01-02', date_precision: 'day' as const, passage: 'I support background checks.', note: 'n', subjects: ['guns'], topic_keys: ['gun-policy'], provenance: prov(at) };

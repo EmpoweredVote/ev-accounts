@@ -25,6 +25,22 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
   2026-12-22: evidence is a person's "own words or words they have signed their name to (press releases, campaign sites,
   etc.) or an actual action they took".
 - **Scope:** every topic, for coding done from this date. Nobody already coded changes until they are coded again.
+### A voter guide counts only where the person answered its questionnaire (stage5.guide-questionnaires)
+- **Ruling:** an answer the person gave to a voter guide's questionnaire is their own words, whoever runs the guide. It
+  is dated by the election the page is for, not by the day we read it. A tick ("Agree", "Strongly Disagree", "Yes")
+  counts only together with the full statement or question it answers.
+- **Never counts:** the guide's own rating, panel view, scorecard, summary, staff note or list of endorsements. Staff
+  notes can stand inside the questionnaire, under the answer ("iVoterGuide Notes:"), and may quote the campaign site:
+  cite the campaign site itself. "Did not answer" is evidence of nothing.
+- **Proof:** the saved page text shows the question and the exact answer. Wording that only a fetch tool returned is not
+  proof. Where a note says the answer was corrected at the candidate's request, use the corrected answer.
+- **A guide that bars our tools** (its robots.txt names ClaudeBot, Claude-User, Claude-Web or anthropic-ai; iVoterGuide
+  does): no tool opens it, not in a browser and not as an archive copy. Look for the same position elsewhere: the
+  person's own site, another questionnaire, an interview, a vote. The store refuses a new finding on such a site unless
+  a person saved the page (`hand-saved`).
+- **Date and source:** 2026-12-24, Chris Andrews: "I also worry that ivoterguide is not their own words. if its a
+  questionnaire that they filled out then its ok to use it".
+- **Scope:** every topic.
 ### Research inline, one politician per run (research-stances.inline-one-per-run)
 **Research inline, one politician per run** (ruling 2026-08-24, reaffirmed 2026-09-23). Never
 dispatch a sub-agent for research, for the 4a(ii) judgment pass, or for the 4e audit judgment.

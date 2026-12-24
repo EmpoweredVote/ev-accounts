@@ -93,7 +93,7 @@ export interface PolicyInput {
 export interface StoredContextState {
   /** What differs between the stored row and this batch's row; empty = nothing to refresh. */
   changed: RefreshField[];
-  /** The row's summary_sha256 is set: a Stage 7b position summary was written there. */
+  /** The row's summary_sha256 is the hash of its text: a Stage 7b position summary stands there (isWrittenSummary). */
   summaryWritten: boolean;
   /** A `pending` review row exists for the pair in this season. */
   pendingReview: boolean;
