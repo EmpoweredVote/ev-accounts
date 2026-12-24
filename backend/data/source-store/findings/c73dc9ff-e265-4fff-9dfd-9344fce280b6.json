@@ -766,6 +766,50 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6c288506dc0d20afe782e238309e6d4e1f9849cef4f7ca8c82e45237448bd5df",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/download/?apn=b2025_26/year2/ready_for_publication/sr_1706/sr1706_00_0000.pdf",
+      "date": "2025-01-28",
+      "date_precision": "day",
+      "passage": "we condemn the pardons and commutations of sentences for those involved in violence against law enforcement officers during the violent attack on the United States capitol building on January 6, 2021",
+      "act": "sponsor",
+      "motion": "KS SR 1706 (2025): condemns the pardons of people convicted over January 6",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.205Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -835,6 +879,20 @@
       ],
       "found": 1,
       "at": "2026-11-18T21:47:44.620Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+        "opened by script: https://www.kslegislature.gov/b2025_26/bills/download/?apn=b2025_26/year2/ready_for_publication/sr_1706/sr1706_00_0000.pdf"
+      ],
+      "found": 2,
+      "at": "2026-12-24T04:56:42.205Z",
       "by": "source-collector"
     }
   ]

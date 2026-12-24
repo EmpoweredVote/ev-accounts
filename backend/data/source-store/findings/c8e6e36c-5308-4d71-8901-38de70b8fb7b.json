@@ -736,6 +736,48 @@
           "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
         }
       }
+    },
+    {
+      "id": "043f699ca132fec0e233dd9165e2c8c60d11fbdcc0b10bdfd4d427536ff50cf4",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/24RS/sr50/orig_bill.pdf",
+      "date": "2024-01-05",
+      "date_precision": "day",
+      "passage": "many of the citizens who assembled on January 6, 2021, have been wrongfully detained for exercising their constitutional rights",
+      "act": "sponsor",
+      "motion": "KY SR 50 (2024): on people held over January 6",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.218Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6d220a522073617359e715d801f828d9cf9c8cab3d020b2776d9aee4d98aa906",
+      "kind": "own-words",
+      "url": "https://linknky.com/news/2024/01/09/some-republican-party-officials-in-kentucky-defend-jan-6-rioters-echoing-trump-rhetoric/",
+      "date": "2024-01-09",
+      "date_precision": "day",
+      "passage": "If they have their due process rights in place, those are going to — those truths are going to come out,",
+      "note": "Own words on people held over January 6.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.218Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -774,6 +816,20 @@
       ],
       "found": 2,
       "at": "2026-11-14T14:09:32.535Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://apps.legislature.ky.gov/recorddocuments/bill/24RS/sr50/orig_bill.pdf",
+        "opened by script: https://linknky.com/news/2024/01/09/some-republican-party-officials-in-kentucky-defend-jan-6-rioters-echoing-trump-rhetoric/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T04:56:42.218Z",
       "by": "source-collector"
     }
   ]

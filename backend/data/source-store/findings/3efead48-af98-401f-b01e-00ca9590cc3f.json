@@ -1517,6 +1517,28 @@
           "sha256": "8eb627400a4b96e199a2e3f28c2bf8afe86faec25851654467653a0dabcc942d"
         }
       }
+    },
+    {
+      "id": "586fa04f9a320fe47e508e1cecd8722e52cf1933eed4c64d263358fe308f8b4f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?211+ful+SR91ER",
+      "date": "2021-01-27",
+      "date_precision": "day",
+      "passage": "Following the 2020 presidential election, Senator Chase implicated both major political parties in baseless claims of a \"stolen\" election",
+      "act": "sponsor",
+      "motion": "VA SR 91 (2021): censure of a senator, in part over claims about the 2020 election",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.214Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1609,6 +1631,19 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.272Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://lis.virginia.gov/cgi-bin/legp604.exe?211+ful+SR91ER"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.214Z",
+      "by": "source-collector"
     }
   ]
 }

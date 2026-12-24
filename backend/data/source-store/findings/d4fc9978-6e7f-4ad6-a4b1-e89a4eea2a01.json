@@ -638,6 +638,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2501974b0300ba9764e3acbfe32d29d0da3e47efd3b4e5bbc4cde5a226fcbe30",
+      "kind": "own-words",
+      "url": "https://sentinelksmo.org/ks-lawmakers-anticipate-few-changes-to-state-election-laws/",
+      "date": "2021-01-28",
+      "date_precision": "day",
+      "passage": "We didn’t see a lot of the issues other states saw recently, but there are things we can do to fortify Kansas election laws to prevent the issues we saw in other states.”",
+      "note": "Own words as chair of the Kansas House elections committee.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.219Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -753,6 +773,19 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://sentinelksmo.org/ks-lawmakers-anticipate-few-changes-to-state-election-laws/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.219Z",
+      "by": "source-collector"
     }
   ]
 }
