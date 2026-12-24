@@ -1,6 +1,27 @@
 {
   "politician_id": "68e3e9e2-d6f4-5657-8202-4d602a8ea19a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "240e4b31484c5761acece0cd1217f6b0135d2151dccbc9235d3e1f8ed1bede6b",
+      "kind": "own-words",
+      "url": "https://www.basedinlafayette.com/p/banks-denies-deerys-accusation-calls",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Safeguards are already in place in today’s elections that use voting machines. If a voter shows photo identification, signs a pollbook – paper or electronic – is issued a code to vote on the county’s equipment, and then deposits the ballot in either a ballot box or a scanner, their ballot should count even if the two sets of initials are missing from the ballot.",
+      "note": "As county clerk, on ballots without the initials of poll workers.",
+      "subjects": [
+        "photo ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T15:26:54Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

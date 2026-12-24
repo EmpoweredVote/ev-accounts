@@ -1,6 +1,27 @@
 {
   "politician_id": "b6c533c4-66f1-4bff-bc02-ec4136f96538",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5062aa530a0c7dfa0c9c9ddd94995a832d0dd4e6d09d1840b5f79a1165df0621",
+      "kind": "own-words",
+      "url": "https://www.yourobserver.com/news/2024/jul/25/manatee-county-supervisor-elections-scott-farrington",
+      "date": "2024-07-25",
+      "date_precision": "day",
+      "passage": "Voter ID has been required by Florida for many decades. While the specific requirements have changed over time, Florida has implemented it in a uniform and standardized manner that balances security with accessibility. It serves to maintain the integrity of the process through enhanced confidence and security in the system while protecting against potential fraud or abuse.",
+      "note": "As supervisor of elections, answer to a newspaper question on whether voters should show ID to register.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T07:19:03Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

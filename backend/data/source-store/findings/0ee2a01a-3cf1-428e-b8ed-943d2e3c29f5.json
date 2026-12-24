@@ -1,6 +1,48 @@
 {
   "politician_id": "0ee2a01a-3cf1-428e-b8ed-943d2e3c29f5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f801be9dda4d84131d4b9d10ea2d50f37ca38743920cebb35c5e563e966919f4",
+      "kind": "own-words",
+      "url": "https://swark.today/articles/secretary-of-state-cole-jester-signs-on-to-letter-to-dhs-secretary-kristi-noem",
+      "date": "2025-03-01",
+      "date_precision": "day",
+      "passage": "One person voting illegally is one too many,\" said Secretary Jester. \"My administration will not settle for less than 100% election integrity. Accurate voter rolls are the foundation of that.",
+      "note": "As secretary of state, on a letter to the homeland security secretary.",
+      "subjects": [
+        "citizenship checks"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T14:01:59Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c4905a38eb633d615f5c288bbb18b874cc575bf02b89efb7cd423748d561c0f6",
+      "kind": "record",
+      "url": "https://swark.today/articles/secretary-of-state-cole-jester-signs-on-to-letter-to-dhs-secretary-kristi-noem",
+      "date": "2025-02-27",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Letter to the U.S. homeland security secretary on the federal database used to check citizenship",
+      "note": "Signed letter, as described in the release of the own office. The page says: The letter, signed by more than 20 Republican Secretaries of State, explains the crucial need for Secretary Noem to task the United States Citizenship and Immigration Services, a component of DHS, with prioritizing needed improvements to the Systematic Alien Verification for Entitlements (SAVE) program to better detect noncitizens attempting to vote or registering to vote in our elections.",
+      "subjects": [
+        "citizenship checks"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T14:01:59Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",

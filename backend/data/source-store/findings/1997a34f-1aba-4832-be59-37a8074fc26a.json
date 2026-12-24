@@ -1,6 +1,67 @@
 {
   "politician_id": "1997a34f-1aba-4832-be59-37a8074fc26a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "09d53ff60d01da3d560271620700c2be364ae39661f0e647a185637490168772",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/interview-with-lieutenant-governor-stavros-anthony-yykfwg",
+      "date": "2023-09-01",
+      "date_precision": "day",
+      "passage": "No. Absolutely not. I think there's nothing wrong with showing up at the voting place, showing your ID, checking it one more time, because we only want the person that's registered to vote voting. So why not show another piece of ID? I just don't see that as hard.",
+      "note": "As lieutenant governor, in a television interview.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T02:34:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "68d0c2d14ac3cc9bb41d6b9b491cc7c4315b28c56b3e367fb81cad8e8343088e",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/interview-with-lieutenant-governor-stavros-anthony-yykfwg",
+      "date": "2023-09-01",
+      "date_precision": "day",
+      "passage": "But I think it sends a signal to people in Nevada that we are, that we're really focused on making sure that our election integrity is number one. And when we have to show ID, people understand why that is important. So I would still recommend that. Absolutely.",
+      "note": "Same interview.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T02:34:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "54e7f47ed4728dd76639b4720464067295c1247bdba481ae311c23d3ee5b5e93",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/interview-with-lieutenant-governor-stavros-anthony-yykfwg",
+      "date": "2023-09-01",
+      "date_precision": "day",
+      "passage": "I have a lot of concerns about our election system, a lot. To me, the best system for having an election is you have election day, maybe a week of early voting. You show up to vote, you show your ID, we determine who you are, you're registered in advance, you vote, and it's done.",
+      "note": "Same interview, on the best way to hold an election.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T02:34:02Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
