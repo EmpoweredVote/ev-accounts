@@ -747,6 +747,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c3693b765b25bb8068e90e0e988adc1d67c7f577d0d76df0d9786c40d6ac3a2f",
+      "kind": "own-words",
+      "url": "https://www.iowapublicradio.org/ipr-news/2024-10-09/republican-nunn-democrat-lanon-baccam-abortion-rural-health-care-immigration-iowa-3rd-district-election-debate",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "I am pro-life. I have voted for exceptions for rape, incest and certainly for the health of the mother. I believe strongly that we should not have a federal abortion ban and take that away from Iowans.",
+      "note": "Said in a 2024 debate about his abortion position.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8195769a78e7451d83c874c4d9587f623bec075532fc9ac924ef6e843bdcea3b",
+      "kind": "record",
+      "url": "https://iowastartingline.com/2024/08/23/zach-nunn-abortion-record",
+      "date": "2024-08",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "voted in the Iowa legislature in 2018 for a heartbeat-based ban (bill number not printed), as stated by the page.",
+      "note": "voted in the Iowa legislature in 2018 for a heartbeat-based ban (bill number not printed), as stated by the page. The page says: Nunn did vote for Iowa’s near-total abortion ban in 2018 that would have banned abortion as early as six weeks—before most people know they’re pregnant—after electric pulses are detected in an embryo.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -819,6 +860,19 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.220Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Zachary Nunn\" Iowa Congress campaign website issues abortion life reproductive rights; \"Zachary Nunn\" Iowa Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Zachary Nunn\" Iowa Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 19 pages listed, 16 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

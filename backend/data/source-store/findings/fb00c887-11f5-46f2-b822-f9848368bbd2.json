@@ -1640,6 +1640,67 @@
           "sha256": "09791614c787e6dfa197fd86e1362a5362fd6fdeca16c40cb55f0c040227c2f8"
         }
       }
+    },
+    {
+      "id": "153780adb49b0949b79b2163db4d5c08f0f3858dcba45b8a21f062e34bf0565a",
+      "kind": "own-words",
+      "url": "https://cliffbentz.com/2023/06/life/",
+      "date": "2023-06",
+      "date_precision": "month",
+      "passage": "I am a right to life candidate. By “right to life” I mean that I believe that life begins at conception and that life should be protected until death by natural causes occurs. The only exception to the prohibition against abortion that I support is when the life of the mother is at risk.",
+      "note": "Campaign site, Life page, on abortion ban and the one exception he supports.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7281ce5a8009533ec1c01aa8f0d232914a1de735f4014baaf41393ad6a7abc31",
+      "kind": "own-words",
+      "url": "https://cliffbentz.com/2023/06/life/",
+      "date": "2023-06",
+      "date_precision": "month",
+      "passage": "I would vote to reverse Roe v. Wade were I on the Supreme Court.",
+      "note": "Campaign site, Life page, on Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9ad193527efb493ddbeb077c12d61cc6e001d3f08a8c4be5abfff98f9fa73af4",
+      "kind": "record",
+      "url": "https://flashalert.net/id/PPCW/148765",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "as U.S. Representative he opposed the Women's Health Protection Act in the House vote of Sept. 24, 2021, per a Planned Parenthood release.",
+      "note": "as U.S. Representative he opposed the Women's Health Protection Act in the House vote of Sept. 24, 2021, per a Planned Parenthood release. The page says: Unfortunately, Rep. Cliff Bentz opposed this critical legislation",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1692,6 +1753,19 @@
       "found": 5,
       "at": "2026-12-22T23:50:45.256Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cliff Bentz\" Oregon Congress campaign website issues abortion life reproductive rights; \"Cliff Bentz\" Oregon Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Cliff Bentz\" Oregon Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 21 pages listed, 16 opened, 5 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

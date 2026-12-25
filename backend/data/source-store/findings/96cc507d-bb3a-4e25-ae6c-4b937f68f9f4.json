@@ -1198,6 +1198,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4b53e5a63dc3aa33308452903fb3d489b4062437a8b017470779d5d73f485a23",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/555430-alan-cohn-pushes-laurel-lee-for-answer-on-whether-shed-back-a-federal-abortion-ban",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am pro-life. I do support exceptions for rape, incest and the life of the mother,",
+      "note": "Said in a July 31 TV interview during a congressional primary (year not printed on the passage; after Roe was overturned).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7cccd7dec908f595decc492a871cad5090fe74887f8a6b19f559de4f2b963367",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/565536-alan-cohn-laurel-lee-spar-on-abortion-immigration-as-accusations-fly",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The original Roe decision was the court engaging in policymaking and it goes back to a basic question of separation of powers,",
+      "note": "Said in a 2022 candidate debate about Roe v. Wade being overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1318,6 +1358,19 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.218Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Laurel Lee\" Florida Congress campaign website issues abortion life reproductive rights; \"Laurel Lee\" Florida Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Laurel Lee\" Florida Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 7 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

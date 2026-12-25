@@ -2382,6 +2382,27 @@
           "sha256": "f75f381480a4231c8ec01cccd7ad25ad0f7fcdfb15d1515d07c076c52ed6c0e3"
         }
       }
+    },
+    {
+      "id": "6976945c1ba78a379d986b0161747f9272c283784e13d25ddc9c8f8e79b1eb71",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/documents/19-3092-02000.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "ND-HCR-3029-2019",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of ND-HCR-3029-2019, A concurrent resolution urging Congress to pass a federal prohibition on abortions performed 20 weeks postfertilization (HCR 3029). What the bill does: It asks Congress to ban abortion from 20 weeks after fertilization.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2462,6 +2483,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Bert Anderson\" North Dakota state representative campaign website issues abortion life reproductive rights; \"Bert Anderson\" North Dakota state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Bert Anderson\" North Dakota state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 6 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

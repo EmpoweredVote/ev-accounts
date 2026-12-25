@@ -1275,6 +1275,67 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "350109ccc6e92aa4a8ef0f10397dd8d4b05f6c73fb13da789f14366b856a7939",
+      "kind": "own-words",
+      "url": "https://senatordanlauwers.com/senate-passes-radical-abortion-reforms-eliminating-basic-health-and-safety-requirements",
+      "date": "2023-10",
+      "date_precision": "month",
+      "passage": "Voters did not approve on-demand abortions with no questions asked and at any time — and they certainly did not approve of removing basic safety precautions or eliminating screening procedures meant to determine if a woman was being coerced.",
+      "note": "Statement on his Senate site about the 2023 Michigan Senate bills after Proposal 3.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f917b8e3ae4d98c2c8563944db939ebdc4d4af1016a3a61b564008ec2f2cf7fa",
+      "kind": "own-words",
+      "url": "https://josh-skrzypczak.squarespace.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Dan is also a firm believer in the sacredness of life at conception.",
+      "note": "On his campaign site issues page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0a5b2d197c576fa8c7979a275395122828ec5cce00033828ded26a04d4b63e4e",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2019-2020/billintroduced/Senate/htm/2019-SIB-0165.htm",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-165-2019",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of MI-SB-165-2019, Pain-Capable Unborn Child Protection Act (SB 165, 2019). What the bill does: It bans abortion from 20 weeks after fertilization, except to avert the pregnant person's death.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1342,6 +1403,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Dan Lauwers\" Michigan state senator campaign website issues abortion life reproductive rights; \"Dan Lauwers\" Michigan state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Dan Lauwers\" Michigan state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 10 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

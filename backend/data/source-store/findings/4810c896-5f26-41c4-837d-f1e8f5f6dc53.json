@@ -1131,6 +1131,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "652e682854428ac6c479ef8983cb702e935b2e618d9046e67544c919e6e87e95",
+      "kind": "record",
+      "url": "https://www.indianahousedemocrats.org/news/0y2ye5idfs6ln7efjhjnozujuxj6v0",
+      "date": "2025-03-13",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "offered amendment to SJR 21 (2025) to codify Roe v. Wade protections; it failed 26-56.",
+      "note": "offered amendment to SJR 21 (2025) to codify Roe v. Wade protections; it failed 26-56. The page says: Today, State Rep. Carey Hamilton (D-Indianapolis) offered an amendment to Senate Joint Resolution 21 that would codify the protections of Roe v. Wade in the United States Constitution.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f1fe0aa26ed44b2dcf5d8201b1da2e56bb4d6c68f73df3288894f75aab908346",
+      "kind": "own-words",
+      "url": "https://repcareyhamilton.substack.com/p/hamiltons-highlights-380",
+      "date": "2025-03-14",
+      "date_precision": "day",
+      "passage": "Two and a half years after Indiana passed a near-total abortion ban, we now know that this is hurting women, families and our state.",
+      "note": "Her newsletter on her amendment to restore reproductive health care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1329,6 +1370,19 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Carey Hamilton\" Indiana state representative campaign website issues abortion life reproductive rights; \"Carey Hamilton\" Indiana state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Carey Hamilton\" Indiana state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 25 pages listed, 21 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

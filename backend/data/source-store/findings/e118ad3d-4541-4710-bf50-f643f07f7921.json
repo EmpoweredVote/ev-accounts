@@ -1071,6 +1071,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0a5b2d197c576fa8c7979a275395122828ec5cce00033828ded26a04d4b63e4e",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2019-2020/billintroduced/Senate/htm/2019-SIB-0165.htm",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-165-2019",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of MI-SB-165-2019, Pain-Capable Unborn Child Protection Act (SB 165, 2019). What the bill does: It bans abortion from 20 weeks after fertilization, except to avert the pregnant person's death.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1225,6 +1246,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rick Outman\" Michigan state senator campaign website issues abortion life reproductive rights; \"Rick Outman\" Michigan state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Rick Outman\" Michigan state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 11 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

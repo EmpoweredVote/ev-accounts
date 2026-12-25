@@ -3133,6 +3133,47 @@
           "sha256": "6ff81909e11dccd5efdd1cf7a8262aa94b218e4754ccbe7a5c18cf028f356676"
         }
       }
+    },
+    {
+      "id": "f9a399e4cbb27cd80c71284490a1a5bf46ede17bade87769970006ba9ac8947d",
+      "kind": "own-words",
+      "url": "https://www.newschannel5.com/news/it-was-over-the-top-tn-gop-and-pro-life-group-at-odds-over-exceptions-to-tennessees-abortion-law",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I’m acceptable with rape and incest, that doesn’t mean that’s what we’re going to pass right? The wording has to be right for me to be there,",
+      "note": "Speaker of the House quoted on adding rape and incest exceptions to the state abortion ban (HB 883 debate).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7e46e0046bb406913837c3c81018b980c13f5ec4fcd37363489ea929d31d0e61",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB1189&ga=110",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "TN-HB-1189-2017",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of TN-HB-1189-2017. What the bill does: Bans abortion only once the fetus is viable; the twentieth-week rule only requires a viability determination.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3205,6 +3246,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cameron Sexton\" Tennessee state representative campaign website issues abortion life reproductive rights; \"Cameron Sexton\" Tennessee state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Cameron Sexton\" Tennessee state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 2 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

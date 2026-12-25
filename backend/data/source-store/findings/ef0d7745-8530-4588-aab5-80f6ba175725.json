@@ -120,6 +120,26 @@
         "fetched_at": "2026-12-23T22:02:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1919368725787ee8339c4ad77a5cba91b33b2fdfe63ba6128d6b5bc54af41cdd",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/on-the-record-republican-house-candidate-april-becker",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "exceptions for rape, incest, and the life of the mother",
+      "note": "Words from her campaign website as quoted by the paper; she supports these exceptions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -180,6 +200,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"April Becker\" Clark County Commissioner Nevada campaign website issues abortion life reproductive rights; \"April Becker\" Clark County Commissioner Nevada candidate questionnaire voter guide answers abortion exceptions weeks; \"April Becker\" Clark County Commissioner Nevada abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 10 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

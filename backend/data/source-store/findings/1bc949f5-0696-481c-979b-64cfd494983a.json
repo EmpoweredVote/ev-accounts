@@ -925,6 +925,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "592a2f6f32fb9c47a95582ab4e20257ef1b2135eac00159183a1090377020732",
+      "kind": "record",
+      "url": "https://insidernj.com/press-release/tom-kean-jr-scrubs-anti-choice-content-from-website",
+      "date": "2022-09",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "as state senator voted no in January 2022 on a bill codifying Roe in New Jersey, per a press release.",
+      "note": "as state senator voted no in January 2022 on a bill codifying Roe in New Jersey, per a press release. The page says: On his last day in New Jersey’s State Senate this January, Kean Jr. voted against a bill codifying the protections of Roe vs. Wade for women in New Jersey.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0f0340749f85c84c2e18658042088b2b6e2db065fc63cc01a758c64a100e2bff",
+      "kind": "own-words",
+      "url": "https://www.insidernj.com/tom-kean-jr-abortion-question/",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "Those include life and (the) physical and mental health of the mother and the baby, rape and incest for example ...",
+      "note": "Spoken at the same forum, naming the restrictions he supports.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1028,6 +1069,19 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.238Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Thomas Kean\" New Jersey Congress campaign website issues abortion life reproductive rights; \"Thomas Kean\" New Jersey Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Thomas Kean\" New Jersey Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 7 opened, 9 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

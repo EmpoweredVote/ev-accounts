@@ -614,6 +614,68 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "32b10617fe9fb164818543d5ed36453a2f3a6dd526b4e473b09d11e25d76f695",
+      "kind": "record",
+      "url": "https://api.politifact.com/factchecks/2023/may/17/tricia-cotham/after-switching-parties-tricia-cotham-flip-flops-o/",
+      "date": "2023-05-03",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted yes on the 2023 abortion bill (SB 20) in the NC House, as described by PolitiFact; the page says she later voted to override the veto on May 16.",
+      "note": "voted yes on the 2023 abortion bill (SB 20) in the NC House, as described by PolitiFact; the page says she later voted to override the veto on May 16. The page says: Cotham voted in favor of the GOP’s abortion bill when it first passed the House on May 3. The bill restricts most abortions after the 12th week of pregnancy, with exceptions for rape, incest, fetal viability and the mother’s health.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4c0911d4b365f7e3784d62b31b5935bdf08de3228bc4a0e87abd172d36637558",
+      "kind": "own-words",
+      "url": "https://api.politifact.com/factchecks/2023/may/17/tricia-cotham/after-switching-parties-tricia-cotham-flip-flops-o/",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "Now, more than ever, we need leaders who will be unwavering and unapologetic in their support of abortion rights. I’ll fight to codify Roe in the (North Carolina General Assembly) and continue my strong record of defending the right to choose.",
+      "note": "Her May 2022 tweet, earlier in her time as a House member of another party.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "47ce892deb93bd62805c9fc930e1b9f7145d97e1595db09bf14e7753816093ed",
+      "kind": "record",
+      "url": "https://api.politifact.com/factchecks/2023/may/17/tricia-cotham/after-switching-parties-tricia-cotham-flip-flops-o/",
+      "date": "2023",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "co-sponsored a bill to codify Roe protections in 2023, per PolitiFact (bill number not printed).",
+      "note": "co-sponsored a bill to codify Roe protections in 2023, per PolitiFact (bill number not printed). The page says: After winning her election and taking her seat in the Legislature, Cotham co-sponsored a bill that would have codified abortion protections previously granted by the Supreme Court’s Roe v. Wade decision.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -682,6 +744,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tricia Ann Cotham\" North Carolina state representative campaign website issues abortion life reproductive rights; \"Tricia Ann Cotham\" North Carolina state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Tricia Ann Cotham\" North Carolina state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 5 opened, 9 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

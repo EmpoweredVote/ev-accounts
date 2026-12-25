@@ -83,6 +83,46 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8a6609b8d8eee3fc679e111ca974a0f533fa9e5303ff1f23a634ce691f0ca6e0",
+      "kind": "own-words",
+      "url": "https://www.bennettforidaho.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Colton is committed to defending every single child from the violence of abortion. As a Christian, Colton believes that life begins at conception, and that preborn babies are human beings made in the image of God and deserving of equal protection under the law.",
+      "note": "Campaign site, issues page, on abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7ec7409880bf509ac92ebb63fac8d1773ecccc6e8175896ee29b2dd4348e088e",
+      "kind": "own-words",
+      "url": "https://www.bennettforidaho.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Colton will continue to champion the sanctity of life in Boise by advancing pro-adoption policies, requiring child support to start before birth to help pregnant mothers, opposing taxpayer funding for abortion, and continuing to push legislation to abolish abortion and enshrine the Right to Life in our State Constitution.",
+      "note": "Campaign site, issues page, on abolishing abortion and a state constitutional amendment.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -197,6 +237,19 @@
       "found": 3,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Colton Bennett\" Idaho state representative campaign website issues abortion life reproductive rights; \"Colton Bennett\" Idaho state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Colton Bennett\" Idaho state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 8 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

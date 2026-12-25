@@ -1367,6 +1367,26 @@
           "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
         }
       }
+    },
+    {
+      "id": "4a5dd7c47a07310443f2e89d043dd4c6ae26b961377719cc8618ea2e5b80cba9",
+      "kind": "own-words",
+      "url": "https://www.northcarolinahealthnews.org/govpack_profiles/donald-davis/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Congress must take action and codify Roe v. Wade. He firmly believes that a woman's health decisions should remain private between her and her doctor. Don recognizes that choosing when to start a family is deeply personal.",
+      "note": "Text of his campaign website priorities page, quoted by a news outlet, on federal abortion limits.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1504,6 +1524,19 @@
       "found": 3,
       "at": "2026-12-24T14:44:01.576Z",
       "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Donald Davis\" North Carolina Congress campaign website issues abortion life reproductive rights; \"Donald Davis\" North Carolina Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Donald Davis\" North Carolina Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 9 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

@@ -589,6 +589,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "04a097ddb45b2e76a902b0fb52abf2cc235746e71ff06280e163e4c13545394d",
+      "kind": "record",
+      "url": "https://www.pbs.org/newshour/politics/west-virginia-gov-jim-justice-signs-strict-abortion-ban-into-law",
+      "date": "2022-09-16",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "as West Virginia governor, signed into law a ban on abortion at all stages of pregnancy (Sept 16, 2022); bill number not printed.",
+      "note": "as West Virginia governor, signed into law a ban on abortion at all stages of pregnancy (Sept 16, 2022); bill number not printed. The page says: signed into law a ban on abortions at all stages of pregnancy",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1306df4af1e84565555e02afdd6aeab1141e3a91816770954c851989e19742e8",
+      "kind": "own-words",
+      "url": "https://www.fox9.com/news/west-virginias-senate-race-jim-justice-glenn-elliott",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "I’ve said many times that I very proudly stand for life and I am rock-solid against abortion, and I believe that every human life is a miracle worth protecting",
+      "note": "His statement as governor after the Supreme Court overturned Roe v. Wade in 2022.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -667,6 +708,19 @@
       "found": 5,
       "at": "2026-12-22T23:50:45.268Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jim Justice\" West Virginia U.S. Senate campaign website issues abortion life reproductive rights; \"Jim Justice\" West Virginia U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Jim Justice\" West Virginia U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 9 opened, 5 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

@@ -278,6 +278,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "58ee4fd57feaf7db94b67db5997927ab63319e233542a65ae1f43201111d1104",
+      "kind": "own-words",
+      "url": "https://www.paultakac.com/policy",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Let me be clear: reproductive rights are human rights. I strongly support the right of every woman to make her own healthcare decisions, without government interference or restriction. I will vote to codify Roe v. Wade into Pennsylvania Law to protect the reproductive rights of everyone in the Commonwealth, as well as make our state a safe haven for those seeking care from other states.",
+      "note": "His campaign site, Defender of Choice priority, after Roe was overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -456,6 +476,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Paul Takac\" Pennsylvania state representative campaign website issues abortion life reproductive rights; \"Paul Takac\" Pennsylvania state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Paul Takac\" Pennsylvania state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 18 pages listed, 15 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

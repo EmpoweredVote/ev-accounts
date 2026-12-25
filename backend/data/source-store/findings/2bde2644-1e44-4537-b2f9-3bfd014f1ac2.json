@@ -1024,6 +1024,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a9ae6f2b95d7cd4cab6606b204a462649ccdb35396c8cba45fc446b3905e5b43",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2023/jun/01/derrick-van-orden/van-orden-half-flips-opinion-on-abortion-ban",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "passage": "We should have a law in the state of Wisconsin right now that says we have exceptions for the life of the mother, rape and incest and we need to talk about a pain-capable, 15-week limit on abortion.",
+      "note": "Said in an April 13, 2023 radio interview about Wisconsin's abortion law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1080,6 +1100,19 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.203Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Derrick Van Orden\" Wisconsin Congress campaign website issues abortion life reproductive rights; \"Derrick Van Orden\" Wisconsin Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Derrick Van Orden\" Wisconsin Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 4 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

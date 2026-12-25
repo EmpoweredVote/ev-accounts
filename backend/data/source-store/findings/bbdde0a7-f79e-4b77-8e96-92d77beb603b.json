@@ -469,6 +469,47 @@
           "sha256": "7fc3655067fc70857e89cded650540a144cc50cad8ebdefc6885211b2a7be9e4"
         }
       }
+    },
+    {
+      "id": "d2ec5c5466d3d743fad35556bce1f7a48dc00459ca568dcd6376b8074586702c",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=37338",
+      "date": "2023-01-28",
+      "date_precision": "day",
+      "passage": "Today is a dark day. While it may have been pitched as a codification of Roe, the Democrats’ first abortion bill is shockingly extreme. It allows abortions for any reason, with no restrictions or safety measures for women and babies.",
+      "note": "His statement on Senate passage of House File 1 (2023)",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6b00e85f2c60c7755616132f00b34e84326ab27df88986ce8798e110942a05db",
+      "kind": "record",
+      "url": "https://www.alternet.org/minnesota-lawmakers-partial-birth-abortion",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "argued for his amendment to ban partial-birth abortions during a committee hearing on the 2023 reproductive rights bill",
+      "note": "argued for his amendment to ban partial-birth abortions during a committee hearing on the 2023 reproductive rights bill The page says: We have born alive individuals and we must protect the born alive. In this case, a partial-birth abortion. The child is in part born alive. Therefore, this amendment would merely remedy any possible language that would counteract that statement",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -510,6 +551,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Bill Lieske\" Minnesota state senator campaign website issues abortion life reproductive rights; \"Bill Lieske\" Minnesota state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Bill Lieske\" Minnesota state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 4 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

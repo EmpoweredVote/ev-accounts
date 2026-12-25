@@ -1118,6 +1118,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bd0355ca5a5784f72126f0ce0b8dd9b2897b4e06786a116c6e58f1cb2c9d4210",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/state-representative-district-9-candidate-forum-for-general-election-october-11-2024-pjaon1",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "I WOULD REPEAL THE SIX-WEEK ABORTION BAN AND GO BACK TO 15 WEEKS WITH SOME EXCEPTIONS.",
+      "note": "Candidate forum transcript, Oct 11, 2024.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4df5e94d6ad300c4d85b2a12496895129f7e81cda1370b346ff353009853556c",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/state-representative-district-9-candidate-forum-for-general-election-october-11-2024-pjaon1",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "AMENDMENT FOR IS A BALLOT INITIATIVE THAT IS CRUCIAL TO THE LIVES OF WOMEN IN THIS STATE. I SUPPORT THAT AMENDMENT AND THE REASON I SUPPORT THAT AMENDMENT IS THE SIX WEEK ABORTION BILL IS EXTREMELY LIMITING.",
+      "note": "Candidate forum transcript, Oct 11, 2024, on Amendment 4.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1234,6 +1274,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Allison Tant\" Florida state representative campaign website issues abortion life reproductive rights; \"Allison Tant\" Florida state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Allison Tant\" Florida state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 7 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

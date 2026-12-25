@@ -1760,6 +1760,26 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "92b07facaf3418afed41f58f2f1aa775f793522ce3c1e3cb2ec734d67c4a6b8c",
+      "kind": "own-words",
+      "url": "https://politifact.com/factchecks/2026/oct/16/mike-collins/collins-ossoff-abortion-georgia-roevwade/",
+      "date": "2026-10-13",
+      "date_precision": "day",
+      "passage": "I also believe that the Georgia Legislature got it right, that the governor and Legislature allow for three exceptions with the heinous rapes or incest or in the life of the mother.",
+      "note": "Senate debate remark, on Georgia's six-week law and its exceptions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1839,6 +1859,19 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.271Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mike Collins\" Georgia Congress campaign website issues abortion life reproductive rights; \"Mike Collins\" Georgia Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Mike Collins\" Georgia Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 10 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

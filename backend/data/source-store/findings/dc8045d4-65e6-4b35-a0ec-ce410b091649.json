@@ -352,6 +352,46 @@
           "sha256": "0adcdab5ef371577fbe5ee8aa27264ddbc3ce5617c240b4e0e3f01f04d1493a1"
         }
       }
+    },
+    {
+      "id": "fd69ee1894f82f06af5069b26d91828350680cc2658cc760901dc993e19b0047",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/2024/06/24/on-2nd-anniversary-of-dobbs-ruling-democrats-say-abortion-rights-still-key-issue/",
+      "date": "2024-06",
+      "date_precision": "month",
+      "passage": "Will they impose restrictions that Sen. Stroebel has advocated for in the past and recently, or will we proceed with the will of Wisconsinites to reinstate Roe v Wade protections?",
+      "note": "Said at a Dobbs anniversary event about the next Legislature and abortion law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e66b06776fbb53ba1b08971c34edd3e4a13b1088c51d275f3730955539961664",
+      "kind": "own-words",
+      "url": "https://upnorthnewswi.com/news/elections/jodi-habush-sinykin-sees-potential-in-a-newly-drawn-state-senate-district-where-voters-are-tired-of-the-same-old-extremism/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The majority of Wisconsinites support reproductive freedom and support Roe v. Wade-type safeguards and guarantees,",
+      "note": "Campaign interview, on abortion and her opponent's positions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -541,6 +581,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jodi Habush Sinykin\" Wisconsin state senator campaign website issues abortion life reproductive rights; \"Jodi Habush Sinykin\" Wisconsin state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Jodi Habush Sinykin\" Wisconsin state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 9 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

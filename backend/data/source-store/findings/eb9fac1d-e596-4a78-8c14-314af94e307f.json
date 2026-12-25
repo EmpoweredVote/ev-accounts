@@ -1494,6 +1494,26 @@
           "sha256": "832116ddc13ba8cf57fac2c730d06c52ba331aecfb7fb28daa99a7d4de0c557e"
         }
       }
+    },
+    {
+      "id": "984d5ee9658990fa99440e4d5b4174dd0598756f95f6e059d4774168fbd4803d",
+      "kind": "own-words",
+      "url": "https://apps.montanafreepress.org/election-guide-2024/candidates/ryan-zinke/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I have never opposed an outright ban and I vehemently oppose efforts by the Democrats to make abortion legal up to the moment of birth. Abortion should be regulated, safe and legal in the first trimester, but policymakers must recognize that the best way to prevent abortions in the first place is to make sure contraceptives are widely available and affordable.",
+      "note": "Answer on a 2024 election guide questionnaire about federal legislation.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1562,6 +1582,19 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.231Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ryan Zinke\" Montana Congress campaign website issues abortion life reproductive rights; \"Ryan Zinke\" Montana Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Ryan Zinke\" Montana Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 7 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

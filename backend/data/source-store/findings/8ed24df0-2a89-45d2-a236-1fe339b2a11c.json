@@ -1483,6 +1483,26 @@
           "sha256": "72df96ae1f3cf1681eeded64568703e552a16ce70c6a94aa90b8f3e08b68163b"
         }
       }
+    },
+    {
+      "id": "2e98f261c13842d96e153ce528e20eb71e588d61d41eb9ab39fa997e789ffe1a",
+      "kind": "own-words",
+      "url": "https://roanokerambler.com/roanoke-area-state-senate-candidate-david-suetterlein-interview-question-answer",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I support Governor [Glenn] Youngkin’s 15-week proposal that includes exceptions for rape and incest and life of the mother. I also do not believe that state tax dollars should be used for abortions. I strongly opposed Governor Northam’s legislation seeking to basically end any limits on abortion in the Commonwealth.",
+      "note": "Interview answer as a state senate candidate on what Virginia law should be.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1571,6 +1591,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"David Suetterlein\" Virginia state senator campaign website issues abortion life reproductive rights; \"David Suetterlein\" Virginia state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"David Suetterlein\" Virginia state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 7 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }
