@@ -1574,6 +1574,46 @@
           "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
         }
       }
+    },
+    {
+      "id": "ea85c73bd4ef07e4beaa280c16ae41855f5ae31434ea2a0f9b697eae6f1e034b",
+      "kind": "own-words",
+      "url": "https://www.tillis.senate.gov/2021/1/tillis-statement-on-electoral-college-certification",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "I share the concerns of many Americans regarding the lack of security of widespread mail-in voting and the partisan actions of activist Democratic lawyers who succeeded in making questionable changes to the voting process while Americans were already casting their ballots. Even if it wasn’t enough to change the outcome of the election, irregularities and fraud are never acceptable and they should be investigated and prosecuted when appropriate.",
+      "note": "From the full statement on certifying the 2020 result; only its last lines were on file.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.100Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97224d052d178e14a6e001ff2b705bd29c001b0bf8f003d0bff7bdec305d2469",
+      "kind": "own-words",
+      "url": "https://www.tillis.senate.gov/2021/1/tillis-statement-on-electoral-college-certification",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Although I certainly wish the results were different, Congress cannot change them without inflicting irreparable damage to our Constitutional Republic.",
+      "note": "Same statement.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.100Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1627,6 +1667,19 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.233Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened by script: https://www.tillis.senate.gov/2021/1/tillis-statement-on-electoral-college-certification"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:15:52.100Z",
+      "by": "source-collector"
     }
   ]
 }

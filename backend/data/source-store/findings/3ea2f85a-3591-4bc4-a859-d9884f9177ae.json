@@ -81,6 +81,26 @@
           "sha256": "02cd898b51e0ded74f685f5c34f8064269f5a91c69fcf5dabf2c391146d0ff2e"
         }
       }
+    },
+    {
+      "id": "0315f968aaebb31d2806e9b80c59e339397dc0595d2006b4cf85dec39c1f591d",
+      "kind": "own-words",
+      "url": "https://www.elections.alaska.gov/doc/oep/2024/Moore,%20Elexie_HD28_Eng_v4.pdf",
+      "date": "2024-07",
+      "date_precision": "month",
+      "passage": "I will continue to support Second Amendment",
+      "note": "Own candidate statement in 2024 state election pamphlet, House District 28; sentence continues 'rights for all Alaskans.' after interleaved column text",
+      "subjects": [
+        "second amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -202,6 +222,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 21 pages listed, 7 opened and read, 14 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

@@ -145,6 +145,11 @@ sessions load sitting members only, ADR 0010), members whose Open States vote ha
 with no LegiScan link in a LegiScan session. Those keep their hand finding. WA gun-policy, 2026-12-05: 117 roll calls
 paired, 0 not matched, 0 disagree, 32 findings added, 371 hand only (14 people, all of those three kinds).
 
+**Service dates (2026-12-24, fossil-fuels step 9).** Before a state is coded, run `service_dates.py --topic <key> --people
+<openstates-people/data> --roster <tsv> --states <xx>` (tools README). It compares each stored act with the chamber and
+years the person served. Roll calls that print a surname only had given 12 Mississippi members the votes of a namesake;
+the desk check passed them, because the printed name was right. Look up each WRONG by hand: the list has gaps.
+
 **Earlier offices (2026-12-24, fossil-fuels step 21).** The pre-fill matches a vote only to the people of its own unit, so
 a member of Congress who sat in a state legislature has none of those votes on file. After each state's bills are in the
 store, and before federal is coded or coded again, run `earlier_offices.py --topic <key> --stage5 <stage5> --homes <tsv>`
@@ -385,9 +390,15 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   one). On a page about one person keep every passage: a questionnaire prints the name once, at the top.
   Of a voter guide only the person's own questionnaire answers count (ruling `stage5.guide-questionnaires`), and the store
   refuses a new finding on a barred site unless a person saved the page.
+  **BallotReady** prints lines taken from elsewhere: open the page its "Learn more" link names (robots.txt first) and cite
+  that page, only when the same words stand there. No such page: a lead, not evidence.
+  On a one-page site, store the address of the section or a link that opens at the words
+  (`https://site/#:~:text=First%20words`): the save tool refuses a person whose only source is a front page.
   A stored finding that turns out not to be evidence, or cannot be proven, moves to the person's `set_aside` list in the
   store with its reason; a merge never brings it back, except from a page a person saved. Then judge everybody whose
   result cited it again, and take its passages out of the draft: `check-explained.ts` names every row that still quotes one.
+- **Look up our own votes and bills before any search** (gun-policy, 2026-12-24: 16 of 99 new finds, 8 of 23 placements).
+  A script that copies a roll call to another member must compare the chamber of the vote with the member's chamber.
 - **Ballotpedia words: check them before the readers.** After storing findings run `npx tsx
   scripts/stage5/check-survey-passages.ts --topic <key> --pages <saved page folders>`. It refuses campaign-site text that
   Ballotpedia only reprints. The gate does not see "fits no rung" rows, so nothing else checks those.
@@ -1218,4 +1229,35 @@ gaps, and a person can open them (Chris Andrews, 2026-12-24). So every topic end
    read that bill's text through `npm run bill-text` and list the page in `<batch>/closed-pages.json`
    (`scripts/lib/closedPages.ts`). The verifier then does not look for the page and prints `NOT OPENED`. The page still
    counts as not examined, so the blank waits for an approval by name. Say in the reasoning that the page was not opened.
-8. Report how many pages were opened, how many held words, and how many people moved.
+8. **The order on every page** (live session, 2020-election, 2026-12-24): open it, take a picture and **look**, scroll and
+   look again, and only then read the text by script, when no box asks to sign in, register or pay. A page often shows its
+   box only after scrolling. 🔴 A script reads text hidden under such a box: text read that way is not saved and not used.
+   - A newsletter or donation box with a plain Close button may be closed. A box that takes closing as agreeing to terms or
+     cookies is the runner's click.
+   - Use **one** working tab, and leave a page that waits for the runner in its own tab. Four pages loading at once froze
+     the browser for minutes.
+   - On a video page never run a script that scans the page over and over (it froze the player). Read the captions from
+     pictures, or ask the runner what is said. Never save a picture that shows the runner's own account.
+   - Read what **everyone** on the page says, not only the listed person, and match names against the roster. A survey or a
+     joint statement answered for several people at a time.
+   - Read what the draft already holds for each person first. The page may already be cited, and a full statement may hold a
+     sentence the cited article left out.
+   - Before leaving a page with words, take a picture that shows **each quoted paragraph and who says it**, and compare the
+     copied words with it. On 2026-12-24 only 8 of 24 quotes could be confirmed later, because the pictures showed the headline.
+     A quote with no such picture fails the quote check and stays off the voter page.
+   - Page gone: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that
+     is free to read (an official's own news room first), before closing the row.
+   - A blanket yes from the runner covers opening and reading. It never covers a name that is not on the paper.
+9. **Rows that ask to confirm a name.** Look in our own database first (`legislative_bill_cosponsors`,
+   `legislative_bills.sponsor_id`), then save the legislature's own sponsor list in `official-records.json` as the public
+   source. A bill's text may end its list with "and others"; the bill's page has them all. Three people waited for a page to
+   be opened by hand while our database named them.
+   - 🔴 Cite the **https** address. The checks take no other address as official, and an `http` one was refused as
+     "too short" (GA SR 5).
+   - A name missing from a court paper may be in a companion paper of the same filing: look there before giving up.
+   - A letter is the person's own act only when their name, letterhead or signature is on it. A website that says who wrote
+     it is not enough.
+   - Save the text of every bill cited: `npm run bill-text -- get`.
+10. **Keep a come-back list** (`.planning/todos/<topic>-COME-BACK-LIST.md`): each closed or gone page with the person, why it
+    failed, and where else the words may be. Remove a line when the words are found.
+11. Report how many pages were opened, how many held words, and how many people moved.

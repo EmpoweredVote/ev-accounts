@@ -208,6 +208,26 @@ def state_legiscan_reads_a_texas_special_session_and_its_third_reading(t):
 
 
 @check
+def state_legiscan_reads_two_copies_of_one_maine_roll_call(t):
+    """Maine, gun-policy me-s107 (2026-12-24): LD 2238's enactment stood twice for one day and tally, "Enactment RC #535"
+    from LegiScan and "House Enactment" with the legislature's own file .../041.535.131R2.pdf, so 6 votes were held. One
+    roll number is one vote, cited on the legislature's page. Two different roll numbers stay unmapped."""
+    U = 'https://legislature.maine.gov/legis/bills/display_ps.asp?snum=131&LD='
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [U + '2238', U + '9']}], ncols=2)
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    v = lambda n: {'kind': 'record', 'url': f'{U}{n}', 'act': 'yea', 'instrument_id': f'ME-LD-{n}-2023', 'date': '2024-04-17', 'note': 'ME House, House Enactment, 2024-04-17: yea (tally 73\u201370)', 'motion': 'House Enactment'}
+    json.dump({'findings': [v(2238), v(9)]}, open(f'{t}/f/a.json', 'w'))
+    ls = lambda rc, n, no: {'roll_call_id': rc, 'date': '2024-04-17', 'desc': f'Enactment RC #{no}', 'bill_url': f'https://legiscan.com/ME/bill/LD{n}/2023'}
+    os_ = lambda rc, n, no: {'roll_call_id': rc, 'date': '2024-04-17', 'desc': 'House Enactment', 'bill_url': '', 'openstates': True, 'special': 0, 'state_link': f'https://legislature.maine.gov/house/Repository/Documents/131/RollCalls/041.{no}.131R2.pdf#LD{n}'}
+    json.dump([{'url': 'ME-LD-2238-2023|H|2024-04-17|73-70', 'hits': [ls(1, 2238, 535), os_(2, 2238, 535)]},
+               {'url': 'ME-LD-9-2023|H|2024-04-17|73-70', 'hits': [ls(3, 9, 535), os_(4, 9, 536)]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'ME', '--host', 'legislature.maine.gov', '--topic', 'tp')
+    got = [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')]
+    assert got == ['https://legislature.maine.gov/house/Repository/Documents/131/RollCalls/041.535.131R2.pdf#LD2238'], got
+    assert [u[2] for u in json.load(open(f'{B}/legiscan/unmapped.json'))] == ['ME-LD-9-2023']
+
+
+@check
 def state_legiscan_reads_an_indiana_special_session(t):
     """Indiana, abortion in-01 (2026-12-24): SB 1 of the 2022 special session is stored as IN-SB-1-2022, and only its page,
     /legislative/2022ss1/, says which session it is. All 52 of its votes stayed unmapped, and a sponsorship would have

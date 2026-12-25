@@ -429,6 +429,26 @@
           "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
         }
       }
+    },
+    {
+      "id": "4a10cbe8bf531c2188454ba5f93f24d654c06e87cc60cc92ae09b84aee1fe19e",
+      "kind": "own-words",
+      "url": "https://archive.triblive.com/local/westmoreland/trump-house-creator-leslie-baum-rossi-seeks-nod-to-run-for-open-state-house-seat/",
+      "date": "2021-01-20",
+      "date_precision": "day",
+      "passage": "I feel, and will always feel, that he won and by a lot in our state. When we went to bed, he was winning by such a wide margin that I didn’t have a slightest concern, and then I woke up in the morning like everyone else to see that had flipped in every swing state after they stopped counting,",
+      "note": "Said to the newspaper when starting a campaign for the state House, as Leslie Baum Rossi. \"He\" is Donald Trump, \"our state\" is Pennsylvania.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.099Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -563,6 +583,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened by script: https://archive.triblive.com/local/westmoreland/trump-house-creator-leslie-baum-rossi-seeks-nod-to-run-for-open-state-house-seat/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:15:52.099Z",
+      "by": "source-collector"
     }
   ]
 }

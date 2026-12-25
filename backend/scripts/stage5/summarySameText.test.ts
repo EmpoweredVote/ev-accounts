@@ -51,6 +51,25 @@ describe('groupBySameText', () => {
   });
 });
 
+describe('surnames', () => {
+  const s = (n: number, name: string, sur: string, body = BODY) => person(n, name, `${body} ${sur} opposed it.`);
+  it('groups people whose texts use the surname after the first mention, and leaves out Jr. and numerals', () => {
+    expect(groupBySameText([s(1, 'Ann Price', 'Price'), s(2, 'Bo Diaz, Jr.', 'Diaz'), s(3, 'Cy Orr III', 'Orr')])).toHaveLength(1);
+  });
+  it('keeps a person apart when the surname stands in the bill text of everyone', () => {
+    const text = `${BODY} Introduced by Representative Price.`;
+    expect(groupBySameText([s(1, 'Ann Price', 'Price', text), s(2, 'Bo Diaz', 'Diaz', text)])).toHaveLength(2);
+  });
+  it('keeps a person apart when the text names someone else', () => {
+    expect(groupBySameText([s(1, 'Ann Price', 'Price'), s(2, 'Bo Diaz', 'Price')])).toHaveLength(2);
+  });
+  it('swaps whole words only, in a copied reason too', () => {
+    const [a, b] = [s(1, 'Ann Price', 'Price'), s(2, 'Bo Diaz', 'Diaz')];
+    const c = { ...check(a, 1), sentences: [{ index: 0, verdict: 'pass', reason: 'Ann Price: Price voted yes; Prices and price stay.' }] };
+    expect(copyCheck(c, a, b).sentences).toEqual([{ index: 0, verdict: 'pass', reason: 'Bo Diaz: Diaz voted yes; Prices and price stay.' }]);
+  });
+});
+
 describe('copyCheck', () => {
   it('refuses a check on an older text, a copy of a copy, and a different text', () => {
     expect(() => copyCheck({ ...check(A, 1), text_sha256: sha(9) }, A, B)).toThrow(/current text/);

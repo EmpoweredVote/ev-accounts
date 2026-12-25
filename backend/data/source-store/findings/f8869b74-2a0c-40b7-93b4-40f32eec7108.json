@@ -1,6 +1,48 @@
 {
   "politician_id": "f8869b74-2a0c-40b7-93b4-40f32eec7108",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a8b717cd4b072b90aa8b7d3cf9575260350f8b4d6a25d5663f33c872750aa5f2",
+      "kind": "own-words",
+      "url": "https://kowb1290.com/ixp/99/p/wyoming-senate-candidate-james-byrd/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I really don't care how many guns and how much ammunition you have. I only ask that you keep those guns locked up.",
+      "note": "Quoted in radio station article as U.S. Senate candidate in Wyoming, on gun control and safe storage",
+      "subjects": [
+        "safe storage",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ab1c8daed541d4df7a402d91d4559b51ae3bbdbf5af486d6fa7cde00b57789b9",
+      "kind": "own-words",
+      "url": "https://kowb1290.com/ixp/99/p/wyoming-senate-candidate-james-byrd/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I really feel the government is close to encroaching on some rights there.",
+      "note": "Quoted in same article as U.S. Senate candidate, on gun control and rights",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -30,6 +72,21 @@
       "found": 0,
       "at": "2026-12-02T21:54:46.914Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 7 opened and read, 3 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

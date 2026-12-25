@@ -1,6 +1,28 @@
 {
   "politician_id": "d794272f-47b4-55b6-a303-5164d259b29e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "20aea10d49cca7f14b25a20e59bc41dad6a774f8125768a44cbcbd294733cf5c",
+      "kind": "own-words",
+      "url": "https://winwithwindrow.com/#issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Honor the right to carry responsibly with reasonable regulations.",
+      "note": "on the person's own campaign site, issues text",
+      "subjects": [
+        "carrying a gun",
+        "gun regulation"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -102,6 +124,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 4 pages listed, 3 opened and read, 1 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

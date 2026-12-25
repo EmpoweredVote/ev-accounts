@@ -64,6 +64,9 @@ describe('names and jurisdictions', () => {
     expect(getNameVariants('Bernard')).toEqual(expect.arrayContaining(['bernard', 'bernie']));
     // LegiScan prints PA Sen. Art Haywood as "Arthur Haywood" (people_id 16957), 2026-12-23.
     expect(getNameVariants('Art')).toEqual(expect.arrayContaining(['art', 'arthur']));
+    // LegiScan prints MI Sen. Sam Singh as "Samir Singh" (people_id 14536), 2026-12-24; "Samuel" stays matched too.
+    expect(getNameVariants('Sam')).toEqual(expect.arrayContaining(['sam', 'samuel', 'samir']));
+    expect(getNameVariants('Samir')).toEqual(['samir', 'sam']);
     // LegiScan prints NC Rep. Phil Shepard as "Phillip" (2026-11-06); "Philip" stays matched too.
     expect(getNameVariants('Phil')).toEqual(expect.arrayContaining(['phil', 'philip', 'phillip']));
     expect(getNameVariants('Phillip')).toEqual(expect.arrayContaining(['phillip', 'phil']));

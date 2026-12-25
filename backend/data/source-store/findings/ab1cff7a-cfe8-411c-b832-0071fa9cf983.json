@@ -1279,6 +1279,26 @@
           "sha256": "a220939eba1862827f2f5dc08f16213a66ca51d84954eeb1fc8fbb3340c77b8f"
         }
       }
+    },
+    {
+      "id": "45a640520da5805e1da78c6b00a7ec6c2df71d79d98405d86859e2eefaf44226",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20221013230734/https://chathamnewsrecord.com/stories/deniers-where-chatham-candidates-stand-on-the-rigged-and-stolen-2020-election,14552",
+      "date": "2022-10-12",
+      "date_precision": "day",
+      "passage": "YES. Countless inquiries into so called election fraud have found nothing of the sort, and the narrative of a stolen election is obviously being used to undermine faith in our democratic process.",
+      "note": "Written answer to a newspaper that asked every candidate: \"Do you believe the 2020 Presidential election produced fair and legitimate results? (Please respond with a \"yes\" or \"no\" answer, then, if desired, you have 100 words to support your response.)\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.099Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1481,6 +1501,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20221013230734/https://chathamnewsrecord.com/stories/deniers-where-chatham-candidates-stand-on-the-rigged-and-stolen-2020-election,14552"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:15:52.099Z",
+      "by": "source-collector"
     }
   ]
 }

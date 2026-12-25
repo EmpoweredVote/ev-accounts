@@ -1,6 +1,27 @@
 {
   "politician_id": "f4b15198-88d8-5254-b5c9-8c3d6f422c97",
-  "findings": [],
+  "findings": [
+    {
+      "id": "198dcdf04e4623bd6b9813a7d1439f64269f707edeb360277245350793711a87",
+      "kind": "own-words",
+      "url": "https://www.captainscotttimko.com/#Issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "He will fully support reversing the Biden Criminal alien invasion while fighting to protect our 2nd Amendment so we can protect our families.",
+      "note": "on the person's own campaign site, issues text",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -103,6 +124,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 5 opened and read, 5 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

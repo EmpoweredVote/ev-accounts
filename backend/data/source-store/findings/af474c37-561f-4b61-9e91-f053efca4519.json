@@ -20,6 +20,110 @@
         "fetched_at": "2026-12-22T22:58:22.262Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cb5a1e62eb274e5cc6b7dc1c0d34c104a2573320a1f603e9beee3f6513ba09c7",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Defend the gun safety laws we have won against the court challenges and repeal efforts aimed at them, like restrictions on assault weapons and high-capacity magazines, extreme risk protection orders that let families and law enforcement step in when someone is in crisis, and the new permit-to-purchase system",
+      "note": "campaign site priorities; defending assault weapon and magazine limits, extreme risk orders and permit-to-purchase",
+      "subjects": [
+        "weapon bans",
+        "red-flag orders",
+        "permit to buy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ae8df65ea0968dd32270130232f9f4c6d39e759660c7ad78af641133944ff7f5",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Pass secure storage requirements for firearms in vehicles and homes, so guns are locked away from children, theft, and people in crisis Support policies that keep firearms out of the sensitive places where children and families gather, like playgrounds, parks, and public buildings",
+      "note": "campaign site priorities; secure storage and gun-free sensitive places",
+      "subjects": [
+        "safe storage",
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2bc04fd1e42fe4fa0112732faf4d9400730367d05e24e45c9f650a361e0b8049",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Hold irresponsible gun dealers accountable, and close the loopholes that let firearms go into the hands of people intent on causing harm Pass an excise tax on firearms and ammunition to fund gun violence prevention Limit bulk purchases of guns and ammunition, a loophole traffickers exploit",
+      "note": "campaign site priorities; dealers, firearm excise tax and bulk purchase limits",
+      "subjects": [
+        "gun sales rules",
+        "gun taxes"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "11caa1580640d5d639e9412c2d9b16745e3d0b84d60821fd755f77f094a0d469",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Keep our laws pro-active and ahead of emerging threats like 3D-printed firearms",
+      "note": "campaign site priorities; 3D-printed firearms",
+      "subjects": [
+        "ghost guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5769fd88875006c147761dc01bc39cc06f1b89b86c3d4a695bc6817c6a787978",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I am proud to stand with the Alliance for Gun Responsibility and the broad coalition of survivors, parents, educators, law enforcement, faith leaders, and responsible gun owners who have made our state a national leader.",
+      "note": "campaign site priorities; general statement on gun safety laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -80,6 +184,21 @@
       "found": 1,
       "at": "2026-12-22T22:58:22.262Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 8 pages listed, 4 opened and read, 4 not (refused, robots.txt, gone or skipped); 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

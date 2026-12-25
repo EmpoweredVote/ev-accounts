@@ -1,6 +1,29 @@
 {
   "politician_id": "029c0257-e2df-5875-88f7-4a623075cc38",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d851a2029bd761db9cfed4899e65a9c680ef3e9df9244290476a0361c644e0ba",
+      "kind": "own-words",
+      "url": "https://electmikefriend.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We need commonsense gun safety measures that protect our communities while respecting Second Amendment rights. Universal background checks, red flag laws, and safe storage requirements save lives. I'll work to reduce gun violence and keep our children safe in schools and neighborhoods.",
+      "note": "on the person's own campaign site",
+      "subjects": [
+        "background checks",
+        "red-flag orders",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -104,6 +127,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 4 pages listed, 3 opened and read, 1 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

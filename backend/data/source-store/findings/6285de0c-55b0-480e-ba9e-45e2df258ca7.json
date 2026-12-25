@@ -1,6 +1,27 @@
 {
   "politician_id": "6285de0c-55b0-480e-ba9e-45e2df258ca7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9ac24e49ae97291f95d2363732e4c9afe5d912aa50db8d1b6af8cd1140c57d2d",
+      "kind": "own-words",
+      "url": "https://elijahforcongress.com/issues.html",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "He is a staunch supporter of the Second Amendment and has earned an “A” rating with the NRA.",
+      "note": "on the person's own campaign site",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -29,6 +50,21 @@
       "found": 0,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 13 pages listed, 4 opened and read, 9 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

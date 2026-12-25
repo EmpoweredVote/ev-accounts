@@ -62,6 +62,66 @@
         "fetched_at": "2026-12-22T23:30:19.054Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "693673c1c10b239a83f8b2a83fc725aaf69cc4828fc8df0550cdf06b7368f5af",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/901-us-senate-alme-austin-bankhead-bodnar-7arefd/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "And then to protect Montana communities, I'll get on committees that'll protect our Second Amendment rights, protect our public lands, and protect our veterans, our agriculture community, and our Native American nations.",
+      "note": "Spoken in Montana Broadcasters' U.S. Senate candidate debate (titled 2026), on committee goals",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5ad57abb8fb6aa4e5f9881ac888d6fa955cd24cbede385cc08c88b8d4f0c863c",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Kurt_Alme#Campaign_themes",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "These values will guide me as I fight for commonsense policies: taking care of our veterans, defending the 2nd Amendment, keeping boys out of girls’ sports, supporting our farmers and ranchers, protecting public lands, and securing our elections.",
+      "note": "Own answer in Ballotpedia candidate survey, U.S. Senate campaign",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f1ac1bb6d20002d4e2471e37f0210e715949944c230731ee477aad81d51c4ddb",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/901-us-senate-alme-austin-bankhead-bodnar-7arefd/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I have an endorsement from the NRA and an A rating. My two liberal opponents have F ratings.",
+      "note": "Closing statement in the same U.S. Senate debate",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -207,6 +267,21 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 16 pages listed, 5 opened and read, 11 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

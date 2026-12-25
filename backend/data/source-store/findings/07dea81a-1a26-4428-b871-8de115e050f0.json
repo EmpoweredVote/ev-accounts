@@ -186,6 +186,107 @@
           "sha256": "9b9e7315ec04b60717009c75f00234dd44dfa9f557772795de352030747f1115"
         }
       }
+    },
+    {
+      "id": "8397d7eea7b6c67668336182a51c720a072893a3e234ba4758886d537448a8d9",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2238&snum=131",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-2238-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ME-LD-2238-2023 (Open States sponsor list): LD2238 (131st Legislature (2023-2024)): An Act To Address Gun Violence In Maine By Requiring A Waiting Period For Certain Firearm Purchases.",
+      "subjects": [
+        "72-hour waiting period before delivering a purchased firearm",
+        "exemptions for family, antique and relic sales"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2bb5842f69314d0af83fdfec5fdb4d3bbdf2382b2190d23b0a33e42f93204fdb",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2238&snum=131",
+      "date": "2024-04-17",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-2238-2023",
+      "act": "yea",
+      "motion": "House Enactment",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ME House, House Enactment, 2024-04-17: yea (tally 73–70); census gate: none.",
+      "subjects": [
+        "72-hour waiting period before delivering a purchased firearm",
+        "exemptions for family, antique and relic sales"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "58f0b48f8a7f4c35f5cea4d318e6d027a583092dc596837885ddac99fd09db03",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=60&snum=131",
+      "date": "2023-06-13",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-60-2023",
+      "act": "yea",
+      "motion": "House ACC MAJ OTP AS AMENDED REP",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ME House, House ACC MAJ OTP AS AMENDED REP, 2023-06-13: yea (tally 69–73); census gate: none.",
+      "subjects": [
+        "72-hour waiting period on firearm sales",
+        "civil fines for early delivery"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c4ec8bd52adade81ee8967ce13003533e006c2bd72685b043174aaed9f5607e7",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1557&snum=131",
+      "date": "2023-06-08",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1557-2023",
+      "act": "yea",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2023-06-08: yea (tally 78–62); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "concealed carry permit holders may have handguns on school property"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -259,6 +360,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 7 opened and read, 3 not (refused, robots.txt, gone or skipped); 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

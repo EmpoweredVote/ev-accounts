@@ -1,6 +1,92 @@
 {
   "politician_id": "7da2d134-4818-46a2-84a6-2c7b15ed6424",
-  "findings": [],
+  "findings": [
+    {
+      "id": "72ab81126037290d6b373c79e5f2b6767eb0f821238884347e0671bb62481a13",
+      "kind": "own-words",
+      "url": "https://www.ctpublic.org/post/parents-watch-connecticut-house-pass-ethans-law",
+      "date": "2019-05-07",
+      "date_precision": "day",
+      "passage": "In our state law, there is a gigantic loophole,",
+      "note": "As state Rep., sponsor of Ethan's Law (safe storage of unloaded firearms), House floor passage",
+      "subjects": [
+        "safe storage",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ccae2fddd16787ed2fd678af9eaef3ec149ffaa413b04cd053e23a037cf73f61",
+      "kind": "record",
+      "url": "https://www.ctpublic.org/post/parents-watch-connecticut-house-pass-ethans-law",
+      "date": "2019-05-07",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as state Rep., led and sponsored Ethan's Law safe-storage bill passed by the CT House 127-16",
+      "note": "as state Rep., led and sponsored Ethan's Law safe-storage bill passed by the CT House 127-16 The page says: a bipartisan effort led by two lawmakers who represent portions of Guilford: Scanlon and Rep. Vincent Candelora",
+      "subjects": [
+        "safe storage",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ca89bc3554ff6a8194cb040213423d65c27c4c91eabfccebfcf6d2a49801030c",
+      "kind": "own-words",
+      "url": "https://www.ctpublic.org/post/parents-watch-connecticut-house-pass-ethans-law",
+      "date": "2019-05-07",
+      "date_precision": "day",
+      "passage": "Out of an unspeakable tragedy has come something that I would describe as beautiful,",
+      "note": "As state Rep., speaking in favor of Ethan's Law safe-storage bill on the House floor",
+      "subjects": [
+        "safe storage",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "35b8d47064e8acf8f0360f8ac172e09122a82036b21139c5d97fc96644536aa9",
+      "kind": "own-words",
+      "url": "https://ctmirror.org/?p=995781",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "passage": "I don’t know whether what we did is the last of a dying thing or proof that it could work at a higher level if people tried more,",
+      "note": "As state Rep., on the bipartisan passage of Ethan's Law after the Uvalde shooting",
+      "subjects": [
+        "safe storage",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -61,6 +147,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 18 pages listed, 14 opened and read, 4 not (refused, robots.txt, gone or skipped); 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

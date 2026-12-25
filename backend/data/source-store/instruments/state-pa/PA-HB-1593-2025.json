@@ -1,0 +1,54 @@
+{
+  "id": "PA-HB-1593-2025",
+  "scope": "state:pa",
+  "title": "HB 1593 (2025-2026): repeals the rule that limits background-check provisions to handguns and short guns",
+  "urls": [
+    "https://www.palegis.us/legislation/bills/2025/hb1593",
+    "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1593/PN1905"
+  ],
+  "version": "as-filed",
+  "operative_text": "[The words in square brackets are repealed. Subsections (a) and (c) of section 6111 hold the waiting time and the background check for a gun sale or transfer.]\nSection 1.      Section 6111(f)(2) of Title 18 of the\nPennsylvania Consolidated Statutes is repealed:\n§ 6111.    Sale or transfer of firearms.\n* * *\n(f)    Application of section.--\n* * *\n[(2)    The provisions contained in subsections (a) and (c)\nshall only apply to pistols or revolvers with a barrel length\nof less than 15 inches, any shotgun with a barrel length of\nless than 18 inches, any rifle with a barrel length of less\nthan 16 inches or any firearm with an overall length of less\nthan 26 inches.]\n* * *\nSection 2.    This act shall take effect in 60 days.",
+  "sponsors": [],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.7",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [
+    {
+      "date": "2025-09-30",
+      "body": "PA House",
+      "motion": "House Floor: PN1905, Final Passage",
+      "kind": "roll-call",
+      "yes": 104,
+      "no": 99,
+      "note": "from our vote tables",
+      "members": [
+        {
+          "name": "Dan Goughnour",
+          "politician_id": "e787b1a7-9263-46bc-987d-8ff50b1d7c49",
+          "vote": "yea"
+        },
+        {
+          "name": "Jacklyn Rusnock",
+          "politician_id": "d2d7b00c-143b-4f7c-8132-a2c7c22e1acd",
+          "vote": "yea"
+        },
+        {
+          "name": "Nathan Davidson",
+          "politician_id": "22c7f2c8-1317-406d-bc7d-0e2ec8f35ca8",
+          "vote": "yea"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "fetched_by": "gun-policy Stage 5 step 46",
+    "fetched_at": "2026-12-24T22:56:38.000Z",
+    "method": "curl"
+  }
+}

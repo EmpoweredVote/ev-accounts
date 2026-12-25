@@ -1,6 +1,109 @@
 {
   "politician_id": "8ef5d7b4-bbde-4ea5-9802-1e7adf7e8324",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d1a729e9d545730186b2430b2d182cf4d07785fe1dfaae4bd93b69116f74a92b",
+      "kind": "own-words",
+      "url": "https://news2a.com/new-jersey/interview-with-gregg-mele-candidate-to-replace-corrupt-nj-senator-bob-menendez",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "Every criminal is deterred by the idea that the other person might also carry a gun and use it faster. Many will choose another line of work and earn an honest living. That is why I stand for full Constitutional carry and reciprocity.",
+      "note": "News2A interview as 2024 U.S. Senate candidate in NJ; on permitless carry and reciprocity",
+      "subjects": [
+        "permitless carry",
+        "reciprocity"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c349e46a251c3cae4c80fcf8a8fd2645c34f3363145dcf294e4552812657eb36",
+      "kind": "own-words",
+      "url": "https://news2a.com/new-jersey/interview-with-gregg-mele-candidate-to-replace-corrupt-nj-senator-bob-menendez",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "No. Even in the future, where there is sometimes some horse-trading to get this done, the Constitution is clear on 2A: shall not infringe.",
+      "note": "News2A interview as 2024 U.S. Senate candidate; asked whether he ever voted for gun-control legislation",
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "16764d0909fa1610722ce68cf9594376dd73b6d7d008e2a5c16b272606c77d07",
+      "kind": "own-words",
+      "url": "https://news2a.com/new-jersey/interview-with-gregg-mele-candidate-to-replace-corrupt-nj-senator-bob-menendez",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "It has been an absolute, proven truism that stricter gun laws have led to more gun violence, and the opposite has been similarly proven with experience.",
+      "note": "News2A interview as 2024 U.S. Senate candidate; on stricter gun laws",
+      "subjects": [
+        "gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "51ca02e8579ad22408ab78d3a0284da03a9b8c8016f660b30dd659a95d3ca3f7",
+      "kind": "own-words",
+      "url": "https://news2a.com/new-jersey/interview-with-gregg-mele-candidate-to-replace-corrupt-nj-senator-bob-menendez",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "I am in favor of concealed carry, with the idea that people have hopefully learned how to do so for their own safety. An allowance for it adds to the deterrent effect on bad actors I mentioned earlier.",
+      "note": "News2A interview as 2024 U.S. Senate candidate; on concealed carry",
+      "subjects": [
+        "concealed carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fc807ad920a0bdd2bbfd741844e7d0e50c41e99cecb2326bdd3a8b429db991ea",
+      "kind": "own-words",
+      "url": "https://news2a.com/new-jersey/interview-with-gregg-mele-candidate-to-replace-corrupt-nj-senator-bob-menendez",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "A defenseless populace leads to government oppression. It is the same every time throughout history: If the public is disarmed, soon after, the government starts shooting them.",
+      "note": "News2A interview as 2024 U.S. Senate candidate; on the Second Amendment and government",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -28,6 +131,21 @@
       "found": 0,
       "at": "2026-10-30T15:02:26.544Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 9 pages listed, 3 opened and read, 6 not (refused, robots.txt, gone or skipped); 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

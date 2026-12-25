@@ -1,6 +1,54 @@
 {
   "politician_id": "e2859ce2-0c2a-4876-a3cb-6699ca3b1322",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e34f1b1bf350b5320b782463f1fb062c0f2f9d01df5291fa0fdd62f5ae218f7d",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=652&snum=127",
+      "date": "2015-06-04",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-652-2015",
+      "act": "yea",
+      "motion": "concur (House Journal/Maine roll-call #152; page prints motion as \"concur\")",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ME House, concur (House Journal/Maine roll-call #152; page prints motion as \"concur\"), 2015-06-04: yea (tally 87–60); census gate: none.",
+      "subjects": [
+        "carry a concealed gun without a permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2b37548cb6a583d17c39882cdf389e7112096744dc6386183f216179a1b5b0f9",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1332&snum=128",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-1332-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ME-LD-1332-2017 (Open States sponsor list): LD1332 (128th Legislature (2017-2018)): An Act To Prohibit Possession Of Black Powder And Muzzle-Loading Firearms By Certain Persons.",
+      "subjects": [
+        "no black-powder firearm permit for people convicted of certain firearm crimes"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -114,6 +162,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 4 pages listed, 2 opened and read, 2 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

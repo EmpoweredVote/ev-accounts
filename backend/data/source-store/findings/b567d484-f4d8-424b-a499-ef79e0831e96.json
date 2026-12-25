@@ -1,6 +1,28 @@
 {
   "politician_id": "b567d484-f4d8-424b-a499-ef79e0831e96",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a26978678513199e51879dabfa95b74c4179d70ca008d18bf8ce9438ca2bb594",
+      "kind": "own-words",
+      "url": "https://livefreenh02.com/platform/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Back the National Constitutional Carry Act (H.R. 645), while upholding the existing federal law that strips carry rights from anyone convicted of a violent felony.",
+      "note": "on the person's own campaign site, issues text",
+      "subjects": [
+        "permitless carry",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +48,21 @@
       "found": 0,
       "at": "2026-10-30T15:01:01.160Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 8 pages listed, 4 opened and read, 4 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

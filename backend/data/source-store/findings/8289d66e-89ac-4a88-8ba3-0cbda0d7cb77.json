@@ -1,6 +1,27 @@
 {
   "politician_id": "8289d66e-89ac-4a88-8ba3-0cbda0d7cb77",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4d186cda440c5d745aee76673dc02cd2acf896f2aaff2b89ba5f6a21533a49d9",
+      "kind": "own-words",
+      "url": "https://www.joannamendoza.com/meet-jo/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "She’s committed to practical, unifying solutions that lower costs for families, expand access to healthcare and education, protect earned benefits, strengthen national security, and uphold responsible gun ownership.",
+      "note": "Campaign site for U.S. House (AZ-06), Meet Jo page, general commitments including gun ownership",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +37,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 31 pages listed, 23 opened and read, 8 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

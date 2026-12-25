@@ -1,6 +1,47 @@
 {
   "politician_id": "31deb169-0c74-546e-90cd-247087bd1e2d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a68aed6db80f6269ef9c3ca1f21f936f00cc9e7675309852150b366720bffed0",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Ian_Ross#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Improving public safety by tightening firearm regulations and shutting down illegal game rooms.",
+      "note": "Own answer in Ballotpedia candidate survey for State House District 26, key campaign messages",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "975f8954b8e47ed03d193b74930fc732156ed5ccdc5e6334c5306ebc6a02fd7d",
+      "kind": "own-words",
+      "url": "https://rossforhawaii.com/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Everyone deserves to feel safe where they live, so I’ll keep partnering with police and neighbors to strengthen safety, reduce gun violence, and support neighborhood watch programs.",
+      "note": "Campaign site for State House District 26, community safety section",
+      "subjects": [
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -97,6 +138,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 9 pages listed, 7 opened and read, 2 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

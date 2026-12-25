@@ -1,6 +1,48 @@
 {
   "politician_id": "4bb73fc7-13e0-4085-957f-673df733069b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2fbfc353689727181b054ac3571f54c34ff0a49ab4c06110204b7c18d6cf7127",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/cuestionan-medida-que-permitiria-portar-no-una-sino-dos-armas-de-fuego/",
+      "date": "2022-03-14",
+      "date_precision": "day",
+      "passage": "Independientemente, sigue siendo un arma de fuego… Hay una liberalización ahí que se está yendo…, se está poniendo muy liberal",
+      "note": "As Representative, quoted on a House Public Safety Committee substitute bill amending the Ley de Armas (raising from 5 to 15 the number of guns that must be kept locked)",
+      "subjects": [
+        "gun storage",
+        "repealing gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "54a915795da7e5de2d5c1228fee3712ba5ea8dc74c87e584166954a58fcc5358",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/cuestionan-medida-que-permitiria-portar-no-una-sino-dos-armas-de-fuego/",
+      "date": "2022-03-14",
+      "date_precision": "day",
+      "passage": "Lo que tenemos que prevenir son las armas ilegales que están allá afuera",
+      "note": "As Representative, quoted on the same Ley de Armas substitute bill; illegal guns",
+      "subjects": [
+        "general gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -108,6 +150,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 4 pages listed, 4 opened and read, 0 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

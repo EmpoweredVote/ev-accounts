@@ -1,6 +1,28 @@
 {
   "politician_id": "d8e04f97-9a7a-56e8-868f-c9f3a13d7845",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5eeeab13c70450b3fafd15cb100578c1097c310331dd37ff8c16a80033e20abc",
+      "kind": "own-words",
+      "url": "https://www.anthonybonna.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The right to keep and bear arms is a fundamental constitutional freedom. Anthony Bonna supports the Second Amendment and will oppose efforts to infringe upon the rights of law-abiding citizens to protect themselves, their families, and their property.",
+      "note": "on the person's own campaign site, issues text",
+      "subjects": [
+        "second amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -104,6 +126,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 6 pages listed, 5 opened and read, 1 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

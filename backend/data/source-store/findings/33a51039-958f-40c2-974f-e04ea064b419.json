@@ -226,6 +226,71 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "21280299171c7ddfcea2253e0f4dd262ed1bd5bdd5210c146fe2746760ebb34b",
+      "kind": "own-words",
+      "url": "https://justthenews.com/politics-policy/gun-rights/alaska-governor-signs-law-championed-2nd-amendment-advocates",
+      "date": "2023-07-29",
+      "date_precision": "day",
+      "passage": "\"We use them for protection and to feed our families, so during an emergency our Second Amendment rights become more important then ever,\" he told FoxNews. \"This bill reflects the constitutional right Alaskans have to keep and bear arms by protecting access to both firearms and ammunition when Alaskans need it the most.\"",
+      "note": "As governor, quoted on signing House Bill 61 protecting firearm access during emergencies",
+      "subjects": [
+        "gun rights",
+        "emergency powers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b6a9ce7c8a8e536fdcf5e59ec443772fa73f2762acff1e0ac61f98537d02dede",
+      "kind": "record",
+      "url": "https://justthenews.com/politics-policy/gun-rights/alaska-governor-signs-law-championed-2nd-amendment-advocates",
+      "date": "2023-07-29",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "as governor, signed House Bill 61 on gun stores and firearm access during declared disasters",
+      "note": "as governor, signed House Bill 61 on gun stores and firearm access during declared disasters The page says: Alaska Gov. Mike Dunleavy signed a law Saturday that blocks state and local officials from closing gun stores during declared disasters, unless all other businesses are also ordered shuttered.",
+      "subjects": [
+        "gun rights",
+        "emergency powers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ed1122ceea9047d13ac2ccc011ede673735a0b535980b8bdb0825485aafdec39",
+      "kind": "record",
+      "url": "https://juneauempire.com/news/guns-a-low-caliber-issue-at-capitol-this-session",
+      "date": "2023-02",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "as governor, joined a 24-state lawsuit against the federal stabilizing brace rule",
+      "note": "as governor, joined a 24-state lawsuit against the federal stabilizing brace rule The page says: Among such recent efforts is joining a coalition of 24 states filing a lawsuit against U.S. Attorney General Merrick Garland, and the Bureau of Alcohol, Tobacco, Firearms and Explosives, seeking to nullify rule governing stabilizing braces.",
+      "subjects": [
+        "federal gun rules",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -326,6 +391,21 @@
       "found": 1,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 20 pages listed, 6 opened and read, 14 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

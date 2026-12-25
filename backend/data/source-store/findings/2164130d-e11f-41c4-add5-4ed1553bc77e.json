@@ -44,6 +44,27 @@
         "fetched_at": "2026-12-22T20:40:03.298Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "52ddd6dc937d39691bf9953cff7c600bab45c92f4844dd9b330fff81384372c8",
+      "kind": "own-words",
+      "url": "https://edsurge.com/news/2025-03-25-linda-mcmahon-became-ed-secretary-without-discussing-schools-scariest-issue-guns",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "could easily be used to REMOVE Firearms from Law-Abiding Citizens. Chicago and NYC have some of the strictest ‘gun laws’ in the country and yet they also have some of the highest gun violence. Recently 9 people were killed in 24 hours in Chicago. A pregnant mom was seriously injured and her 11-year-old son who was trying to protect her was killed.”",
+      "note": "Social media post on red-flag protection orders, before she became Education Secretary; article (March 2025) says it was posted the year before",
+      "subjects": [
+        "red-flag orders",
+        "gun laws general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -205,6 +226,21 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 7 opened and read, 8 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

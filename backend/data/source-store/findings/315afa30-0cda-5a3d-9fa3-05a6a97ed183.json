@@ -20,6 +20,69 @@
         "fetched_at": "2026-12-24T04:44:15Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4ccf065a77ec17e35f56f5b452a4779574bb34369180851c2d35b4bb3c23616c",
+      "kind": "own-words",
+      "url": "https://www.bennettforidaho.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Colton is also fervently committed to protecting the 2nd amendment right to keep and bear arms. If elected he will oppose any current or future restrictions on your rights.",
+      "note": "campaign site issues page; Second Amendment and opposing gun restrictions",
+      "subjects": [
+        "Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b3664fda755baf209ade9212623fb1997e7964f135d6db180f5176597403d819",
+      "kind": "record",
+      "url": "https://www.bennettforidaho.com/record",
+      "date": "2026",
+      "date_precision": "year",
+      "act": "other",
+      "motion": "campaign site record page as state representative; bill being drafted on concealed carry license deadlines",
+      "note": "campaign site record page as state representative; bill being drafted on concealed carry license deadlines The page says: Concealed Carry for Service Members Being Drafted Extends concealed carry license deadlines for military members serving away from home",
+      "subjects": [
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97169dabe74959c1ad5ff6d83731bb709f68d867d449c26064bf2cb61dd66d30",
+      "kind": "record",
+      "url": "https://www.bennettforidaho.com/record",
+      "date": "2026",
+      "date_precision": "year",
+      "act": "other",
+      "motion": "campaign site record page as state representative; bill being drafted, includes gun ownership as a lawful choice",
+      "note": "campaign site record page as state representative; bill being drafted, includes gun ownership as a lawful choice The page says: Prohibiting Discriminatory CPS Investigations Being Drafted Stops CPS from opening investigations based on lawful choices: homeschooling, Christian faith, gun ownership, or not allowing a child to \"change genders.\"",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -119,6 +182,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 19 pages listed, 12 opened and read, 7 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }
