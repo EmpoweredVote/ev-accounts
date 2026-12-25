@@ -620,6 +620,46 @@
           "sha256": "e20678762c68251814cee4afa9e303b69a4d637e42f1b76db4a1da751c984615"
         }
       }
+    },
+    {
+      "id": "ed4d9754b328a9628d7a2f03aa7e14b71a8c032941d7f9cfc5cb357a554aa799",
+      "kind": "own-words",
+      "url": "https://www.marjformnhouse.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Like any individual in this country, an unborn child has the right to life which should not be infringed upon by others. Life is sacred from conception to natural death. It is my goal to sponsor a life at conception bill to end abortion.",
+      "note": "Campaign site issues page, under Pro-Life.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "af71ac30710288094bf5110fe816c2357718ca7aa9c019e5018e052fb818baa9",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15604/49649",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Fogelman said a bill that would ask voters to amend the state’s Constitution to allow abortions up to 40 weeks was approved by one vote in the Minnesota House but was not taken up by the Senate prior to adjournment.",
+      "note": "House office news release on the 2024 session, about a proposed constitutional amendment on abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -665,6 +705,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Marj Fogelman\" Minnesota state representative campaign website issues abortion life reproductive rights; \"Marj Fogelman\" Minnesota state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Marj Fogelman\" Minnesota state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 12 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

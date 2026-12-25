@@ -517,6 +517,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dce765482b44d7eb765372fedf132df804f1303d3299b6442d8c5424b27b11fd",
+      "kind": "own-words",
+      "url": "https://broadandliberty.com/2024/09/11/anti-bresnahan-ad-misinforms-on-abortion",
+      "date": "2024-08-14",
+      "date_precision": "day",
+      "passage": "Like President Trump, I do not support any proposed federal legislation that would impose a national abortion ban, nor do I support a ban after six weeks,",
+      "note": "Quoted in The Scranton Times-Tribune, Aug. 14, 2024, as candidate, on a national ban and a six-week ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -564,6 +584,19 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.258Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Robert Bresnahan\" Pennsylvania Congress campaign website issues abortion life reproductive rights; \"Robert Bresnahan\" Pennsylvania Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Robert Bresnahan\" Pennsylvania Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 10 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

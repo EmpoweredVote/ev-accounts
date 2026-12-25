@@ -415,6 +415,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "29495b45cb34de0ff57daa3dd2f2bc0848377a63bfa9db6fe7a1050f98e9fc9f",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/16/kansas-house-district-30-candidates-on-the-issues-abortion-244741",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "I will always support exceptions to accommodate heartbreaking and difficult situations such as rape, incest, and life of the mother.",
+      "note": "Her answer in a 2024 candidate questionnaire, as incumbent.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1bb3817a339032121354a9182af1904b4ad16791fe7af7e688ea4fa66911039d",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/16/kansas-house-district-30-candidates-on-the-issues-abortion-244741",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "I am one of many Kansans who has never advocated for a complete ban on abortion and who strongly believes that we should work to advance policies which find broad consensus amongst Kansans.",
+      "note": "Her 2024 questionnaire answer on a full ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -558,6 +598,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Laura Williams\" Kansas state representative campaign website issues abortion life reproductive rights; \"Laura Williams\" Kansas state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Laura Williams\" Kansas state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 10 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

@@ -792,6 +792,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ba574a0061b54e59ec5cc29e4ecb1aabd87e4e2643ea32ef813d5a1a3354f771",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25rs/hb523.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-523-2025",
+      "act": "sponsor",
+      "note": "Main sponsor of KY-HB-523-2025, AN ACT relating to unborn children (HB 523, 2025). What the bill does: It applies homicide law to ending a pregnancy from fertilization, with an exception for life-saving procedures and none for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "29664c906a2647a04af1618ee91d5a1d35392d2b5065075ec9a52be7cb5ea615",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26rs/hb714.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-714-2026",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of KY-HB-714-2026, AN ACT relating to unborn children (HB 714, 2026). What the bill does: It applies homicide law to ending a pregnancy from fertilization, with an exception for life-saving procedures and none for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -871,6 +913,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Richard White\" Kentucky state representative campaign website issues abortion life reproductive rights; \"Richard White\" Kentucky state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Richard White\" Kentucky state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 5 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ],
   "set_aside": [

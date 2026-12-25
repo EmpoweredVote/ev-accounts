@@ -843,6 +843,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "55a4ee5c90a30127c182520d4771706128395bbc40043406ed2a057673575cdb",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/elections/canddiate-questionnaire-maria-cervania-nc/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "There should be no restrictions on abortion. The issue is about taking away individual reproductive rights and removing the ability to control one’s reproductive healthcare and freedom. Individuals with their medical health professionals should make these decisions under the protection and right to privacy. It is now on each state if women can have those rights. I will always protect women’s rights and essential health care. I will always fight against government interference with intensely personal medical decisions.",
+      "note": "Her answer to a newspaper candidate questionnaire (NC House 41) on the 20-week cutoff.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1008,6 +1028,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Maria Cervania\" North Carolina state representative campaign website issues abortion life reproductive rights; \"Maria Cervania\" North Carolina state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Maria Cervania\" North Carolina state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 6 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

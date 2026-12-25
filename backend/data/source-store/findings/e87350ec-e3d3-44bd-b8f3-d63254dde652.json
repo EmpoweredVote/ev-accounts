@@ -1010,6 +1010,27 @@
           "sha256": "8d5abd46a2931f2fe9223ad0e8cfdfbe4664a2e55feee3e1fb8a3f269c917206"
         }
       }
+    },
+    {
+      "id": "3e7255777adb51d7853f3869a9d049dc5c904222dd97a3548ac808b03bdc7676",
+      "kind": "record",
+      "url": "https://www.mississippifreepress.org/mississippi-the-battleground-for-roe-v-wades-future/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "nay",
+      "motion": "voted against the Mississippi House fetal heartbeat bill (about six weeks); bill number and year not printed, article refers to Roe's past 46 years.",
+      "note": "voted against the Mississippi House fetal heartbeat bill (about six weeks); bill number and year not printed, article refers to Roe's past 46 years. The page says: One Republican, Rep. Missy McGee of Hattiesburg, voted against it. McGee explained her vote by citing the fact that, while the bill does include an exception for the life of the mother, it has no exceptions for rape, incest or severe fetal deformities.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1133,6 +1154,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Missy McGee\" Mississippi state representative campaign website issues abortion life reproductive rights; \"Missy McGee\" Mississippi state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Missy McGee\" Mississippi state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 10 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

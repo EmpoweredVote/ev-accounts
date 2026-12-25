@@ -1917,6 +1917,47 @@
           "sha256": "832116ddc13ba8cf57fac2c730d06c52ba331aecfb7fb28daa99a7d4de0c557e"
         }
       }
+    },
+    {
+      "id": "66cc27fd677899ee8c70bd626a31ec006cd86067f1331a788698a7083543547e",
+      "kind": "own-words",
+      "url": "https://www.fox5ny.com/news/rep-nicole-malliotakis-slams-max-roses-criticism-of-her-abortion-record",
+      "date": "2022-10-05",
+      "date_precision": "day",
+      "passage": "Certainly I support exceptions, rape, incest, life of the mother, there needs to be limits to abortion.",
+      "note": "Said in an October 2022 TV interview about her abortion position.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ba8a64a8aacd4c2417e14fef36d17607e889716d07c5e360698d2ffc65ee8c83",
+      "kind": "record",
+      "url": "https://indypendent.org/2022/10/21-controversial-votes-by-nycs-maga-congresswoman/",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted against H.R. 8296, Women's Health Protection Act of 2022, on 7/15/22, per the page.",
+      "note": "voted against H.R. 8296, Women's Health Protection Act of 2022, on 7/15/22, per the page. The page says: HR 8296 – Women’s Health Protection Act of 2022 Voted: Against 7/15/22",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2031,6 +2072,19 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.272Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Nicole Malliotakis\" New York Congress campaign website issues abortion life reproductive rights; \"Nicole Malliotakis\" New York Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Nicole Malliotakis\" New York Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 6 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

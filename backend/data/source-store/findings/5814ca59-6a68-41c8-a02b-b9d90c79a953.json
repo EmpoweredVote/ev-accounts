@@ -20,6 +20,46 @@
         "fetched_at": "2026-12-24T07:19:07Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3d635040a51ef9fb517ef60ec2df60b63b230321aa2d65b15102ced9380766b1",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/elections/candidate-questionnaire-nida-allam-primary-2022/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I support legislation like the Women’s Health Protection Act to codify Roe v. Wade, and the repeal of the Hyde Amendment, so we can safeguard people’s right to choose and make sure that cost is never a barrier in accessing those rights.",
+      "note": "Answer on a 2022 candidate questionnaire for US House (NC-4), on Roe v. Wade and what Congress must do.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5c697d1af2b25f27d77c001a8f7806a40bdb6f0533fd45ec1fcbe6cce2699cc0",
+      "kind": "own-words",
+      "url": "https://indyweek.com/?p=86741",
+      "date": "2022-05-06",
+      "date_precision": "day",
+      "passage": "My abortion saved my life, but the procedure I had is now illegal in many states,” Allam told the INDY. “With Roe v. Wade on the line, people like me could die. That’s what’s at stake in this election, and that’s why it’s important for people like me to talk about our experiences with abortion. No one will fight harder than me to protect our right to choose.”",
+      "note": "Told to the INDY in 2022 as a congressional candidate, on Roe v. Wade being overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -66,6 +106,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Nida Allam\" Durham County Commissioner North Carolina campaign website issues abortion life reproductive rights; \"Nida Allam\" Durham County Commissioner North Carolina candidate questionnaire voter guide answers abortion exceptions weeks; \"Nida Allam\" Durham County Commissioner North Carolina abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 9 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

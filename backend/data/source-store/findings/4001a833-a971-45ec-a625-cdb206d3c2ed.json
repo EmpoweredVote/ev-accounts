@@ -662,6 +662,26 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "679ad61f6aa2de94a8a1cbdd65b293611b5635c274d14a9e1f00bc1c6d972bc2",
+      "kind": "own-words",
+      "url": "https://www.tpr.org/government-politics/2024-09-27/texas-state-representative-said-he-would-force-women-to-give-birth-after-rape",
+      "date": "2024-09-26",
+      "date_precision": "day",
+      "passage": "As a Christian man, I'm very pro-life. But, man, I struggled with the rape and incest because, you know, I think if it was my daughter — I don't have any daughters, but if I had a daughter — and that would have been, you know, if it would have been a rape, I think we, as a personally, I would say, 'No, we're going to have the baby,'",
+      "note": "Said at a Texas Public Radio candidate forum, asked about Texas' abortion ban and rape and incest.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -715,6 +735,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"John Lujan\" Texas state representative campaign website issues abortion life reproductive rights; \"John Lujan\" Texas state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"John Lujan\" Texas state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 10 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

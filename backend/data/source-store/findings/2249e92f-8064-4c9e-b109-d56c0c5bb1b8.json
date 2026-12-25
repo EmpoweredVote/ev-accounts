@@ -494,6 +494,66 @@
           "sha256": "f7914dfe4caaa374a82227437ab751e2c4f41f3de6a09ef521ac6e13582f396f"
         }
       }
+    },
+    {
+      "id": "8db305ec52ff973b88a68556d7207a7c2e153a58a921996ad695e9497b7fab5a",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/bernie-moreno-abortion/",
+      "date": "2022-01-13",
+      "date_precision": "day",
+      "passage": "Absolute pro-life, no exceptions,",
+      "note": "Radio interview on 55WKRC when asked for his position on abortion, while a Republican primary candidate",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "89b096d391cbbf8bbcb7a77033e02d987813d90b4e8126e2dda0ef3809340b5f",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/bernie-moreno-abortion/",
+      "date": "2024-03-01",
+      "date_precision": "day",
+      "passage": "I have never said the word ‘ban,’ I don’t look at that at all that way,",
+      "note": "Told Statehouse News Bureau when asked about a 15-week proposal",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b7c4824f4603ad88a652d63fd95eb8f2d94bed8c3a34fbbb7704d0ca23e99112",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/bernie-moreno-abortion/",
+      "date": "2024-03-10",
+      "date_precision": "day",
+      "passage": "voted against the heartbeat bill. Right. So this is a guy who’s not on our side.",
+      "note": "Speaking to Dayton Republicans about an opponent's 2019 vote on Ohio's heartbeat bill (SB 23)",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -515,6 +575,19 @@
       "found": 5,
       "at": "2026-12-22T23:50:45.252Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Bernie Moreno\" Ohio U.S. Senate campaign website issues abortion life reproductive rights; \"Bernie Moreno\" Ohio U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Bernie Moreno\" Ohio U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 5 opened, 10 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

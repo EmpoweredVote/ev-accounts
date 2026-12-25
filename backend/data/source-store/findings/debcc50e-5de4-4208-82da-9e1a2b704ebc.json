@@ -547,6 +547,88 @@
           "sha256": "c06a46720d1b166dceaa0ef272ed74e5f4a8f5c4f1148b046a8eff645bdb1f21"
         }
       }
+    },
+    {
+      "id": "8c9d7093946173e294dd3627c6b17b9ddf0efdafc97846c84bd49337ee587dcc",
+      "kind": "record",
+      "url": "https://www.wfyi.org/news/articles/senate-debates-changes-to-abortion-ban-for-five-hours-keeps-rape-and-incest-exceptions",
+      "date": "2022-07-29",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "July 2022 Indiana Senate special session, his amendment to SB 1 to remove rape and incest exceptions; it failed.",
+      "note": "July 2022 Indiana Senate special session, his amendment to SB 1 to remove rape and incest exceptions; it failed. The page says: Sen. Mike Young proposed an amendment that would have limited exceptions in the ban only to when the life of the pregnant person is at risk.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1f0980cc09b31895b0a09c10ceda4baa6520bc77085692e169378be635004940",
+      "kind": "own-words",
+      "url": "https://www.wfyi.org/news/articles/senate-debates-changes-to-abortion-ban-for-five-hours-keeps-rape-and-incest-exceptions",
+      "date": "2022-07-29",
+      "date_precision": "day",
+      "passage": "And what you’re telling me is if they rape the woman, we oughta kill the baby",
+      "note": "His words on the Senate floor in debate on his amendment to remove rape and incest exceptions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "39db8beddf518c83c1f8927cf0412131a1a1dd68ce38a2503c41a1ece5fe09d4",
+      "kind": "own-words",
+      "url": "https://www.wfyi.org/news/articles/senate-debates-changes-to-abortion-ban-for-five-hours-keeps-rape-and-incest-exceptions",
+      "date": "2022-07-29",
+      "date_precision": "day",
+      "passage": "Exceptions, he said, equal death.",
+      "note": "Reporter's account of his statement on exceptions in the same debate.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "74cdbe97cf19e8a9ca5409f5a0336403b036c7ab2920cdf0756f781022cfd281",
+      "kind": "record",
+      "url": "https://www.ipm.org/2025-01-09/proposal-would-outlaw-use-of-abortion-pills-and-tighten-rape-exception",
+      "date": "2025-01-09",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "he filed SB 171 (2025), which the article says bans abortion pills and requires an affidavit of rape for the exception.",
+      "note": "he filed SB 171 (2025), which the article says bans abortion pills and requires an affidavit of rape for the exception. The page says: Its future is uncertain since it was filed by a Senate Republican — Indianapolis Sen. Mike Young — who has clashed with caucus leadership over Indiana’s abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -648,6 +730,19 @@
       "found": 7,
       "at": "2026-12-24T14:44:01.576Z",
       "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michael Young\" Indiana state senator campaign website issues abortion life reproductive rights; \"Michael Young\" Indiana state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Michael Young\" Indiana state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 8 opened, 6 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }
