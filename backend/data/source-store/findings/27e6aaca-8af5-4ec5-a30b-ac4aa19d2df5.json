@@ -199,7 +199,7 @@
       "date": "2026-07",
       "date_precision": "month",
       "passage": "While no single strategy can prevent every tragedy, we know these investments save lives.I will continue working alongside residents, community organizations, law enforcement, and leaders like Congresswoman Giffords to advocate for commonsense gun safety policies that help protect Tucson families.",
-      "note": "Statement at a public safety discussion after a downtown Tucson shooting",
+      "note": "Quoted as Mayor of Tucson after a downtown mass shooting; on advocating for gun safety policies",
       "subjects": [
         "gun safety laws"
       ],
@@ -207,8 +207,8 @@
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
-        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 47)",
+        "fetched_at": "2026-12-24T23:37:48.000Z",
         "method": "curl"
       }
     },
@@ -229,6 +229,68 @@
       "provenance": {
         "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
         "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f333419a7da21134ecf87e8553911d5df872227ceedd378c295dda05cc7f8c15",
+      "kind": "own-words",
+      "url": "https://blogforarizona.net/tucson-mayor-romero-signs-gun-safety-pledge",
+      "date": "2020-01-09",
+      "date_precision": "day",
+      "passage": "I will advocate for gun safety legislation at the local, state and federal levels. The vast majority of Americans, including gun owners, support common-sense gun safety legislation, such as universal background checks, red flag laws, and bans on extended gun magazines and military-grade assault weapons.",
+      "note": "Quoted as Mayor of Tucson when she joined Mayors Against Illegal Guns; on background checks, red-flag laws and magazine and assault weapon bans",
+      "subjects": [
+        "background checks",
+        "red-flag orders",
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 47)",
+        "fetched_at": "2026-12-24T23:37:48.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "49cc742b5ce9e5379e729e3e9713a25f607331469e98c5f0a82b3fc3ad6c4657",
+      "kind": "own-words",
+      "url": "https://www.abc15.com/news/region-central-southern-az/tucson/tucson-mayor-joins-push-for-background-checks-on-gun-purchases",
+      "date": "2021-04-09",
+      "date_precision": "day",
+      "passage": "Today, I joined more than 100 #Mayors across the country in asking the U.S. Senate to pass comprehensive background check legislation. It's time to take meaningful action on the gun violence epidemic in our nation.",
+      "note": "Tweet as Mayor of Tucson on signing a mayors' letter asking the Senate to pass background check legislation",
+      "subjects": [
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 47)",
+        "fetched_at": "2026-12-24T23:37:48.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e8dbeb025439ecaf59c003e826d7368a133717ab99161373410f9e29d161ad29",
+      "kind": "own-words",
+      "url": "https://blogforarizona.net/tucson-mayor-romero-signs-gun-safety-pledge",
+      "date": "2020-01-09",
+      "date_precision": "day",
+      "passage": "I want to show that in the absence of state and federal action, our cities will act,",
+      "note": "Quoted as Mayor of Tucson when she joined Mayors Against Illegal Guns; on local action on guns",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 47)",
+        "fetched_at": "2026-12-24T23:37:48.000Z",
         "method": "curl"
       }
     }
@@ -302,6 +364,21 @@
       "found": 2,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 16 pages listed, 9 opened and read, 7 not (refused, robots.txt, gone or skipped); 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T23:37:48.000Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 47)"
     }
   ]
 }
