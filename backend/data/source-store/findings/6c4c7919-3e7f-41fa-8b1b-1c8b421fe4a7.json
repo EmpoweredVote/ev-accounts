@@ -8,7 +8,7 @@
       "date": "2024",
       "date_precision": "year",
       "passage": "I'm running for reelection to uphold the progress we’ve made, from tenants’ rights to gun control to tackling wages and police funding.",
-      "note": "Ballotpedia candidate survey answer for 2024 Burbank council race, naming gun control among council progress",
+      "note": "Ballotpedia candidate survey answer, 2024 Burbank City Council at-large reelection campaign; names gun control as progress made",
       "subjects": [
         "gun safety laws"
       ],
@@ -16,8 +16,29 @@
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
-        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 47)",
+        "fetched_at": "2026-12-24T23:37:48.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "89b07a5482da17153ac4e8c8f54c8335c36f55630d3588c71ee5c90f3dce850d",
+      "kind": "own-words",
+      "url": "https://konstantineanthony.com/why-i-m-running",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Adopted Burbank’s first-ever gun control ordinance",
+      "note": "Own campaign site (LA County Supervisor campaign), list of votes and actions from first term on Burbank City Council",
+      "subjects": [
+        "gun safety laws",
+        "city ordinance"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 47)",
+        "fetched_at": "2026-12-24T23:37:48.000Z",
         "method": "curl"
       }
     }
@@ -66,6 +87,21 @@
       "found": 1,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 6 opened and read, 4 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:37:48.000Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 47)"
     }
   ]
 }

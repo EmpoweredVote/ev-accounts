@@ -392,6 +392,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   refuses a new finding on a barred site unless a person saved the page.
   **BallotReady** prints lines taken from elsewhere: open the page its "Learn more" link names (robots.txt first) and cite
   that page, only when the same words stand there. No such page: a lead, not evidence.
+  **A recording** (radio, podcast, video) with no transcript on its page is a lead for a person to hear, in `leads-not-coded.tsv`:
+  never "nothing found", and a machine transcript is never cited.
   On a one-page site, store the address of the section or a link that opens at the words
   (`https://site/#:~:text=First%20words`): the save tool refuses a person whose only source is a front page.
   A stored finding that turns out not to be evidence, or cannot be proven, moves to the person's `set_aside` list in the
