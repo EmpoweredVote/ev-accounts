@@ -327,7 +327,8 @@ def hi_introducer_line(cited, full_name):
     # The line runs from the page's own heading ("HB427 Measure details Measure Title: ...") through the Introducer(s)
     # list, so the snippet prints the bill number the gate looks for (hi-01 gate run 2: 46 instrument-not-cited).
     # The heading can carry the draft and a button: "SB308 SD2 Subscribe Measure details" (hi-01 replay 4: 61 short snippets).
-    hs = [h for h in re.finditer(r'\b[HS][BR]\d+\b[^.:]{0,40}?Measure details\b', t[:m.start()])]
+    # HCR and SCR too: without them a concurrent resolution's line held the bare name list (hi-r12, 2026-12-24: 14 gate highs).
+    hs = [h for h in re.finditer(r'\b[HS](?:B|C?R)\d+\b[^.:]{0,40}?Measure details\b', t[:m.start()])]
     st = hs[-1].start() if hs and m.start() - hs[-1].start() < 1500 else m.start()
     return cited, t[st:m.end(1)].strip(), None
 
