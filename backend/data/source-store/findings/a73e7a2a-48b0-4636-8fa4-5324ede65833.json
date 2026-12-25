@@ -1268,6 +1268,72 @@
         "fetched_at": "2026-12-24T16:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3b6301ad44163721f6300b53397b00b33e721f4a7b14276b5848968e386f71a7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/319",
+      "date": "2023-02-09",
+      "date_precision": "day",
+      "instrument_id": "US-S-319-2023",
+      "act": "sponsor",
+      "motion": "Cosponsored the bill",
+      "note": "S 319 (118th Congress): POWER Act. Cosponsored as a U.S. Senator; now governor.",
+      "subjects": [
+        "limits future pauses and withdrawals of federal land from leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 (head)",
+        "fetched_at": "2026-12-25T03:40:52.192Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0d3e432d5b4b90e331ee289bdea645f04102e0208119e0a00d4164abfece9cb8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3655",
+      "date": "2024-01-24",
+      "date_precision": "day",
+      "instrument_id": "US-S-3655-2024",
+      "act": "sponsor",
+      "motion": "Cosponsored the bill",
+      "note": "S 3655 (118th Congress): Strategically Lowering Gas Prices Act. Cosponsored as a U.S. Senator; now governor.",
+      "subjects": [
+        "bars sales from the oil reserve after land is withdrawn from leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 (head)",
+        "fetched_at": "2026-12-25T03:40:52.192Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2c7322e84c20496a888a97accec46d99ffb01a5ed3b22e638b562b00dc65aa20",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/3986",
+      "date": "2022-03-31",
+      "date_precision": "day",
+      "instrument_id": "US-S-3986-2022",
+      "act": "sponsor",
+      "motion": "Cosponsored the bill",
+      "note": "S 3986 (117th Congress): Gas Prices Relief Act of 2022. Cosponsored as a U.S. Senator; now governor.",
+      "subjects": [
+        "pauses new federal rules on oil and gas for a time"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 (head)",
+        "fetched_at": "2026-12-25T03:40:52.192Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
