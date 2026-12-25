@@ -75,6 +75,110 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4529621d9e3e02be029a5d0d963b6c4388d289bec9c27ac2bf1685284195e58a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab214",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-214-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-214-2017 (LegiScan sponsor list): Prohibiting certain mining and drilling activities that cause the destruction or filling in of a lake bed, reservoir, or flowage or that cause the withdrawal of water from a reservoir or flowage..",
+      "subjects": [
+        "Bans oil and gas drilling that requires taking water from a reservoir or flowage"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T04:11:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/WI-AB-214-2017.introduced.txt",
+          "sha256": "0879f232e2d9f5ccd8a54e3810cba2b4fa7dc3783e407e556bee3d112430920a"
+        }
+      }
+    },
+    {
+      "id": "bab79d5929e402a330766c8349044c30c395c0d25c7140f55e8dd3a952bf0136",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2015/proposals/reg/asm/bill/ab323",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-323-2015",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-323-2015 (LegiScan sponsor list): Prohibiting certain mining and drilling activities that cause the destruction or filling in of a lake bed, reservoir, or flowage or that cause the withdrawal of water from a reservoir or flowage..",
+      "subjects": [
+        "Bans oil and gas drilling that needs water withdrawn from a reservoir or flowage"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T04:11:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/WI-AB-323-2015.introduced.txt",
+          "sha256": "bb81d07c94491684cfafff996fe23b85525e06989075ef37126c6d4ece5e2dcc"
+        }
+      }
+    },
+    {
+      "id": "99f1a0e87c666dca171ea81c87b91d1d86f37b4cb637d3321155e97c3b3c0d19",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/asm/bill/ab778",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-778-2013",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-778-2013 (LegiScan sponsor list): Prohibiting certain mining and drilling activities that cause the destruction or filling in of a lake bed, reservoir, or flowage or that cause the withdrawal of water from a reservoir or flowage..",
+      "subjects": [
+        "Bans oil and gas drilling that requires taking water from a reservoir or flowage"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-22T20:16:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/WI-AB-778-2013.introduced.txt",
+          "sha256": "ea1b6a061128321b31166d8e837f6129edd7c7e11285e1163e24125bc2ff6347"
+        }
+      }
+    },
+    {
+      "id": "b084cb8b11b29362e6920b8ef26389321f468fb7807790b6505f56139d0a3b87",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb152",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-152-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-152-2017 (LegiScan sponsor list): Prohibiting certain mining and drilling activities that cause the destruction or filling in of a lake bed, reservoir, or flowage or that cause the withdrawal of water from a reservoir or flowage..",
+      "subjects": [
+        "Bans oil and gas drilling that needs water taken from a reservoir or flowage"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T04:12:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/WI-SB-152-2017.introduced.txt",
+          "sha256": "e9daf0f32e08a2ad02c2899aaab1ecfabd57e737fdf7823ac541012ca5c5de80"
+        }
+      }
     }
   ],
   "searches": [

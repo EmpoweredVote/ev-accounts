@@ -1,6 +1,34 @@
 {
   "politician_id": "221c0754-3b15-47d1-8904-887500a96f3f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "aea58d39daf009fe51f8ff9e71c92ed96d951388e172391e68951be07ea1249a",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=H&type=R&bn=106",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HR-106-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HR-106-2013 (LegiScan sponsor list): Memorializing the Congress of the United States to repeal the provision in the Federal Safe Drinking Water Act that exempts oil and gas industries from restrictions on hydraulic fracturing operations located near drinking water sources, and to require oil and gas industries to disclose all hydraulic fracturing chemicals and chemical constituents in the event of a medical emergency..",
+      "subjects": [
+        "Urges Congress to end the Safe Drinking Water Act exemption for fracking",
+        "Urges Congress to require disclosure of fracking chemicals in medical emergencies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:59:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HR-106-2013.introduced.txt",
+          "sha256": "c885819447312dd38e24ec0ef5e1004122b4b463b5d47da8c0a0231c08435cd5"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

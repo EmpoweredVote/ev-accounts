@@ -1,6 +1,91 @@
 {
   "politician_id": "e9f98cf0-4fc3-4307-950d-2fbe52117759",
-  "findings": [],
+  "findings": [
+    {
+      "id": "80febf2ac54d9149b7b3388d3802ff1e4b6f0cda9baf36c3dc2917be36c7ec51",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2014-SB-1122",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-1122-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-SB-1122-2013 (LegiScan sponsor list): Water; conservation; water withdrawals associated with oil or gas production; require water withdrawal assessment. Amends sec. 32727 of 1994 PA 451 (MCL 324.32727)..",
+      "subjects": [
+        "review of large water withdrawals for oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:13:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-SB-1122-2013.introduced.txt",
+          "sha256": "ad226c84b61026279614138d7c82fb7500cd9e8d6d2d2e8aacf0c4241e1bfbe3"
+        }
+      }
+    },
+    {
+      "id": "9c09009a24182c77a6beecf7604b84772ed4c7174d6402434ab0b4a41fc8b193",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2013-HB-4885",
+      "date": "2014-03-19",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4885-2013",
+      "act": "nay",
+      "motion": "Senate Third Reading: Given Immediate Effect Roll Call # 114",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Given Immediate Effect Roll Call # 114, 2014-03-19: nay (tally 25–13); census gate: none.",
+      "subjects": [
+        "cuts the severance tax to 4 percent for oil and gas from carbon dioxide recovery projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4885-2013.chaptered.txt",
+          "sha256": "1062edf50670243741d63cfa3f140bf921aefb697dfe6a14b8f32965a0b1c3ef"
+        }
+      }
+    },
+    {
+      "id": "f0df1ec43d4953e65ae768f1f0fdca11d9e5ed4119363864432234a21b4eb71d",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2014-SB-1026",
+      "date": "2014-12-11",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-1026-2013",
+      "act": "nay",
+      "motion": "Senate Third Reading: Defeated Roll Call # 756",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Defeated Roll Call # 756, 2014-12-11: nay (tally 10–27); census gate: none.",
+      "subjects": [
+        "longer distance between wells and homes, and a limit on wells in larger cities and townships"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4885-2013.chaptered.txt",
+          "sha256": "1062edf50670243741d63cfa3f140bf921aefb697dfe6a14b8f32965a0b1c3ef"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

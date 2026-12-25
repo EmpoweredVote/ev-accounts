@@ -100,6 +100,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8d255ce44bc9946c6f452fb2a8aa085f1c566ec12102bbdfa2f1ceaabf9cf320",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/239",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "FL-H-239-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-H-239-2019 (LegiScan sponsor list): Advanced Well Stimulation Treatment.",
+      "subjects": [
+        "Bans fracking, acid fracturing and matrix acidizing statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T00:57:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-H-239-2019.introduced.txt",
+          "sha256": "9efd8d728c90b7c51137329c35909a152ad194d23e5c641850be6740f305d2e5"
+        }
+      }
     }
   ],
   "searches": [

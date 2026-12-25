@@ -186,6 +186,87 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "50c547ba8011f6d5bd44ddfbf74c0ed55fed5d5383a7ea09c27d3d8d4b09b428",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71621",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2005-2019",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-02-14: nay (tally 31–29); census gate: none.",
+      "subjects": [
+        "Asks Congress not to create a national monument that would close the land to mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T00:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2005-2019.enrolled.txt",
+          "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
+        }
+      }
+    },
+    {
+      "id": "b7738e0d289709df13c6d6d3b081e37367899f979507d70554e395a2a46c8512",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74636",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2199-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-HB-2199-2021 (LegiScan sponsor list): Hydraulic fracturing; prohibitions.",
+      "subjects": [
+        "bans hydraulic fracturing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T00:29:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HB-2199-2021.introduced.txt",
+          "sha256": "6d5bd7569d26b41fbb1c70cc2d3dcb4528eba189c4d5c0787a12a0ac5c52529a"
+        }
+      }
+    },
+    {
+      "id": "ba6578e565f74f83a7b118ea6418ff6eff70aa109904a39d0cf8760f12ca901e",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/75156",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2520-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-HB-2520-2021 (LegiScan sponsor list): Hydraulic fracturing; prohibitions..",
+      "subjects": [
+        "bans hydraulic fracturing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T00:29:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HB-2520-2021.introduced.txt",
+          "sha256": "d70d0dd8dffd8e6cf3770b9f05346aa9b1aefad7b1383826f9c6072315943682"
+        }
+      }
     }
   ],
   "searches": [
