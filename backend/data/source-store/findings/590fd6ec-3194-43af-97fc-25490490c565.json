@@ -1,6 +1,47 @@
 {
   "politician_id": "590fd6ec-3194-43af-97fc-25490490c565",
-  "findings": [],
+  "findings": [
+    {
+      "id": "87a680a57fc25809af72f240c7796eaca1aaeea3245a7725fa338a4be231e395",
+      "kind": "own-words",
+      "url": "https://femmagazine.com/meet-kenneth-mejia-the-candidate-running-for-l-a-controller-on-a-radical-platform-doing-his-job/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "We’re endorsed by so many youth environmental organizations because we’re not afraid to go after big oil or fossil fuels, or to call out the city for not doing enough to protect the youth.",
+      "note": "Interview as a candidate for city controller.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
+        "fetched_at": "2026-12-24T13:15:12Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d8bbc04469be77bc6f4acfcd7182394e6326cec35ca4689b4cfd14a806e87861",
+      "kind": "own-words",
+      "url": "https://femmagazine.com/meet-kenneth-mejia-the-candidate-running-for-l-a-controller-on-a-radical-platform-doing-his-job/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "As City Controller, we’d provide a database and progress updates on moving away from fossil fuels, investing in green energy, and other similar actions.",
+      "note": "Same interview.",
+      "subjects": [
+        "energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
+        "fetched_at": "2026-12-24T13:15:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

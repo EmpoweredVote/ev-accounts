@@ -1,6 +1,28 @@
 {
   "politician_id": "a30a7ec8-f5fc-4c60-b55f-e3319088a3c0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5c4a6e489285b9edb485140fc20f50c7eeb6590baaaff826ca79a224727f0cb5",
+      "kind": "own-words",
+      "url": "https://bhsowl.org/8770/uncategorized/in-conversation-mayoral-candidates-taishya-adams-and-aaron-brockett-on-critical-youth-issues/",
+      "date": "2026-10-25",
+      "date_precision": "day",
+      "passage": "It’s cheaper to produce coal, but the consequences of producing coal and using coal and natural gas will not allow future generations to thrive. It’s really important that we invest with our values and prioritize the needs of Mama Earth.",
+      "note": "Interview as a candidate for mayor.",
+      "subjects": [
+        "coal",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
+        "fetched_at": "2026-12-24T11:54:35Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
