@@ -16,7 +16,7 @@ export type AutoSet = 'batch-write' | 'batch-approve' | 'summary-write' | 'sourc
 
 /** auto_yes.py CONDITIONS, by name and in order. */
 export const AUTO_CONDITIONS: Record<AutoSet, readonly string[]> = {
-  'batch-write': ['switch', 'recipe-checks', 'desk-check', 'draft-season', 'early-check-passed', 'no-held-person'],
+  'batch-write': ['switch', 'recipe-checks', 'desk-check', 'draft-season', 'early-check-passed', 'no-held-person', 'plain-words'],
   'batch-approve': ['switch', 'write-and-readback', 'draft-season', 'own-words-skipped-unless-blind-check-passed'],
   'summary-write': ['switch', 'check-db-after-assemble', 'check-db-counts-match-preview', 'two-claude-checks', 'code-unchanged-since-check'],
   'source-batch': ['switch', 'verifier-dry-run', 'stance-gate', 'audit-chair-evidence', 'draft-season'],
