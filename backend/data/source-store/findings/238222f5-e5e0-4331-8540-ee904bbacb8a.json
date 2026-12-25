@@ -83,6 +83,66 @@
         "fetched_at": "2026-10-30T19:44:38.810Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b312c28547e8bf966565a0a69c3739832f953587b39854cdae78bfa9b801e18f",
+      "kind": "own-words",
+      "url": "https://drannieandrews.com/issue/reproductive-freedom-trust-women/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Restore the protections of Roe v. Wade",
+      "note": "Campaign site platform on reproductive freedom, list of what she will fight for",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1ec900a998165bcc78539ff1fe0c1adeaf134217ca1e1355d3c8b09e00cf6b45",
+      "kind": "own-words",
+      "url": "https://drannieandrews.com/issue/reproductive-freedom-trust-women/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Republicans cheered on South Carolina politicians who are now pushing one of the most extreme bans in the country—one that would endanger women’s lives and criminalize doctors.",
+      "note": "Campaign site platform, about a South Carolina abortion ban (About a South Carolina proposal.)",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "230b08b1361e95357a421efda89954c81771e75b60bbdb05c3b3879cc2fe3faf",
+      "kind": "own-words",
+      "url": "https://drannieandrews.com/issue/reproductive-freedom-trust-women/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "No woman should have to leave her state or risk her life to get medical care.",
+      "note": "Campaign site platform on reproductive freedom",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -110,6 +170,19 @@
       "found": 4,
       "at": "2026-10-30T19:44:38.810Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Annie Andrews\" South Carolina U.S. Senate campaign website issues abortion life reproductive rights; \"Annie Andrews\" South Carolina U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Annie Andrews\" South Carolina U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 26 pages listed, 15 opened, 11 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

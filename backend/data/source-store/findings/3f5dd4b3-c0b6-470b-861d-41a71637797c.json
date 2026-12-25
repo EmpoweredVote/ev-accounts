@@ -105,6 +105,76 @@
         "fetched_at": "2026-11-01T01:43:21.076Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e895d156235b15585f24f7d211e614cbbaa606d84286846ff340f873fd879718",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2020_House_Rob-Consalvo.pdf",
+      "date": "2020-05-18",
+      "date_precision": "day",
+      "passage": "The most pressing reproductive health access issue is protecting a woman's right to choose at the state level. I support a woman's right to choose by putting legislative safeguards in place in the event that Roe v. Wade is overturned by the U.S. Supreme Court or federal restrictions are passed by Congress.",
+      "note": "Answer on 2020 Progressive Massachusetts questionnaire after YES to repealing parental consent for those under eighteen.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "663923d774355b66a31397856bd014117fbbb778666397604dcf27e6ab8c2d5e",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: yea (tally 119–33); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b769b850f89d9f977dabe4c860bd11f46d82554a193efcc5decd8a1109a12a48",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: yea (tally 121–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -257,6 +327,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rob Consalvo\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"Rob Consalvo\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Rob Consalvo\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 4 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

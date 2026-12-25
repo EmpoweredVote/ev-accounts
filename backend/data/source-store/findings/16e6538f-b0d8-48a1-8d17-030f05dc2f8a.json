@@ -325,6 +325,47 @@
           "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
         }
       }
+    },
+    {
+      "id": "6cb872967633422b945a63b8f7e5fe93aac840d61e71a7febbf7d7963ecf4686",
+      "kind": "own-words",
+      "url": "https://mustreadalaska.com/im-a-survivor-of-abortion-and-i-can-speak-for-myself",
+      "date": "2020-02-06",
+      "date_precision": "day",
+      "passage": "Because of my personal history, I value the sanctity of life to the very core of my being.",
+      "note": "Op-ed by her as Alaska state representative, about abortion and her own story.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4907096e8ec8b462e62ad141868c3dfd4cefaf1f7fa397c9c2fe69a8de16fc26",
+      "kind": "record",
+      "url": "https://mustreadalaska.com/im-a-survivor-of-abortion-and-i-can-speak-for-myself",
+      "date": "2020-02-06",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Op-ed as Alaska state representative describing her House Finance work removing abortion funding from the state budget (year before 2020; no bill number given).",
+      "note": "Op-ed as Alaska state representative describing her House Finance work removing abortion funding from the state budget (year before 2020; no bill number given). The page says: I told them about our House Finance team’s efforts last year that stripped abortion funding from the state budget – and how we fought and won the battle to keep that amendment in place through the entire budget process.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -427,6 +468,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kelly Merrick\" Alaska state senator campaign website issues abortion life reproductive rights; \"Kelly Merrick\" Alaska state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Kelly Merrick\" Alaska state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 4 opened, 13 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -251,6 +251,26 @@
         "fetched_at": "2026-12-24T04:20:28.010Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3ff8f41c3eb9625759ac9f5451bfcd7267fa9b6b33d54e83b36f1b88282dfe96",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15630/40740",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "It’s worth noting that the rest of our budget agreement largely protects the hard-won progress of the last few years - whether that’s LGBTQ+ rights (happy pride!), protections for working families like Earned Sick & Safe Time or Paid Family & Medical Leave, reproductive freedoms, PFAs bans, or popular programs like universal school meals.",
+      "note": "Legislative update from his office page about the state budget; mentions reproductive freedoms in passing.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -370,6 +390,19 @@
       "found": 1,
       "at": "2026-12-24T04:20:28.010Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Alex Falconer\" Minnesota state representative campaign website issues abortion life reproductive rights; \"Alex Falconer\" Minnesota state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Alex Falconer\" Minnesota state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 18 pages listed, 14 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

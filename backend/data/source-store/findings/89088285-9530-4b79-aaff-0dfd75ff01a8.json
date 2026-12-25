@@ -1,6 +1,48 @@
 {
   "politician_id": "89088285-9530-4b79-aaff-0dfd75ff01a8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8ed26e2565b3ab7d04b8372abac9324a0e36cc65c40363cbc5e5ba1b444bcd86",
+      "kind": "record",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/proyecto-de-la-camara-1644-sera-debidamente-abortado-sentencia-el-portavoz-angel-matos/",
+      "date": "2023-03-09",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "named as an author of Proyecto de la Cámara 1644 (2023), a bill with up to 25 years in prison for abortion.",
+      "note": "named as an author of Proyecto de la Cámara 1644 (2023), a bill with up to 25 years in prison for abortion. The page says: En medio del amplio rechazo que provocó la medida, el trío de autores de la explosiva pieza legislativa, -Wilson Román López, José “Memo” González Mercado y Er Yazzer Morales Díaz- brilló por su ausencia hoy en el Capitolio.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "553f9dfabc5096f67b30f94dbb85c6bb22092764b4a2347692f6dc33a09bb6f8",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/proyecto-de-la-camara-1644-sera-debidamente-abortado-sentencia-el-portavoz-angel-matos/",
+      "date": "2023-03-09",
+      "date_precision": "day",
+      "passage": "a retirar la medida de la Comisión de lo Jurídico… para entonces radicar las correcciones que son pertinentes",
+      "note": "His words in a NotiUno 630 interview, about withdrawing PC 1644 to refile it with corrections.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -123,6 +165,19 @@
       "found": 0,
       "at": "2026-12-24T12:56:53Z",
       "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Wilson Román\" Puerto Rico state representative página oficial campaña propuestas aborto vida; \"Wilson Román\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Wilson Román\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 10 pages listed, 5 opened, 5 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

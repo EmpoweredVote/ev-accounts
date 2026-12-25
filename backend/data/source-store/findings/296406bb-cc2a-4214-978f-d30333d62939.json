@@ -488,6 +488,56 @@
         "fetched_at": "2026-12-24T03:37:16.693Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "700276b5bd8911b76f8c2f9acb5db17630e11d7e28bfd13b87c2c691e0b86174",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "nay",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: nay (tally 119–33); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2850b6b69d1edf1a022b40f05ec29bc870034a4bd75e0026a852f46dfcf3b085",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "nay",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: nay (tally 121–35); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -550,6 +600,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kelly Pease\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"Kelly Pease\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Kelly Pease\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 3 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

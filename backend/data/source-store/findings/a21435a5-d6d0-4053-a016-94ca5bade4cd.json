@@ -21,6 +21,26 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e3070f1e5eac928fc0b3253b98e84a3f1e166c4b7efbefcfc8e2f4cc19cad559",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/stefany-shaheen/running/2026-primary-us-house",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Like millions of women I needed an abortion when a pregnancy went wrong. A few years ago, I decided to share my story, not because it's unique but because countless other women have faced the same experience. \"I would go on to give birth to my youngest daughter and my son. Without that abortion, they wouldn't be here today. You can know from my experience, exactly where I stand on abortion access and reproductive rights. I will always and tirelessly fight for both.\"",
+      "note": "Quoted from her campaign website on abortion access and reproductive rights, with her personal story.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -38,6 +58,19 @@
       "found": 1,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Stefany Shaheen\" New Hampshire Congress campaign website issues abortion life reproductive rights; \"Stefany Shaheen\" New Hampshire Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Stefany Shaheen\" New Hampshire Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 5 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

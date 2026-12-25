@@ -137,6 +137,67 @@
           "sha256": "bc8b1723a7cc80149f709b32d8f48866fb405115f8d68cdc8ee31edb538b6fa4"
         }
       }
+    },
+    {
+      "id": "1432c5ff0738744d2126229e60645f75b84dc41c1d9611950dc220fb87a7ab27",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1475",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As the Trump Administration ramps up attacks on reproductive care and abortion access nationwide, Massachusetts must continue closing gaps in care so that women have full autonomy over the care they need, when and where they need it,” said Senator Robyn Kennedy (D-Worcester). “The Prioritizing Patient Access to Care Act, ensures Massachusetts patients do not have to leave the Commonwealth to get the care they need, and empowers physicians to support their patients throughout their pregnancies. I am grateful to my colleagues for passing this bill.",
+      "note": "Statement in a legislature press release on passage of the Prioritizing Patient Access to Care Act.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0d30ea442c0dd013339430ab770f456da48155e1c14fa92eb69d1e90de2cb3c9",
+      "kind": "own-words",
+      "url": "https://radioworcester.com/robyn-kennedy-child-welfare-abortion-affordability-legislative-session/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Back in 2022 and 2021, my predecessor, Senator Chandler, led the charge knowing that the Dobbs decision was on its way,” Kennedy said. “Massachusetts had some of the most restricted abortion laws in the country.",
+      "note": "Radio interview about the bill removing the 24-week language and earlier Massachusetts abortion laws.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0d1d00923191cc28e0a1ecdf27e78fb45235a2c3aeb6dd701015074c4a3504be",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S1563",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MA-S-1563-2025",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of MA-S-1563-2025. What the bill does: It removes the state's limit at 24 weeks and leaves later abortions to the physician's judgment.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -296,6 +357,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Robyn Kennedy\" Massachusetts state senator campaign website issues abortion life reproductive rights; \"Robyn Kennedy\" Massachusetts state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Robyn Kennedy\" Massachusetts state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 13 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

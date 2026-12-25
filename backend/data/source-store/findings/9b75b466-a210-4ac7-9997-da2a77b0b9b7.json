@@ -234,6 +234,26 @@
           "sha256": "544972baa6036c5562942ce99f4d7bb9c7d3d420f9cad081c70e30600b0cb5e6"
         }
       }
+    },
+    {
+      "id": "4b2069596e28754c71e801e0b0814397ff2d4bd2ebf7ecef2f4e3d2665ca438c",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/Profile/News/15647/52187",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Codifying abortion up to the date of birth into the State Constitution.",
+      "note": "Item in a list of measures in his legislative update at end of the 2026 session.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -301,6 +321,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Scott Van Binsbergen\" Minnesota state representative campaign website issues abortion life reproductive rights; \"Scott Van Binsbergen\" Minnesota state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Scott Van Binsbergen\" Minnesota state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 17 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

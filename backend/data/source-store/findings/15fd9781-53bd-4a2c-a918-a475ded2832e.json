@@ -22,6 +22,46 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "17bcf140c22f0fa69339a1f98ed12a5591915660df78805c97e353a8b25fded9",
+      "kind": "own-words",
+      "url": "https://upnorthnewswi.com/news/rebecca-cooke-repealing-roe-opens-the-door-to-vigilantes-and-politicians-criminalizing-women-and-doctors/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We must act to codify the right to an abortion at the federal and state levels.",
+      "note": "Her own column written after the draft U.S. Supreme Court decision on Roe v. Wade leaked.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b3abf88a139f2d2a7a2b4a4b664f3b69ffc0dff027de42b8479c02233a06a93e",
+      "kind": "own-words",
+      "url": "https://upnorthnewswi.com/news/rebecca-cooke-repealing-roe-opens-the-door-to-vigilantes-and-politicians-criminalizing-women-and-doctors/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "And if I were raped or had a major life turn, I knew I would have the right to choose whether I would carry a child or seek an abortion. My body, my choice.",
+      "note": "Her own column after the draft U.S. Supreme Court decision on Roe v. Wade leaked.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -39,6 +79,19 @@
       "found": 1,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rebecca Cooke\" Wisconsin Congress campaign website issues abortion life reproductive rights; \"Rebecca Cooke\" Wisconsin Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Rebecca Cooke\" Wisconsin Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 3 opened, 5 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

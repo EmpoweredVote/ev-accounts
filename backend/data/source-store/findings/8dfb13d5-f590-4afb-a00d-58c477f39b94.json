@@ -163,6 +163,87 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "92c4092013ee442b0734f2dcb7f3a41b2470045bded114bf7e6d4a2bdd2551f5",
+      "kind": "record",
+      "url": "https://www.riaclu.org/campaigns-initiatives/campaign-2022-ri-general-election-candidate-surveys/",
+      "date": "2022",
+      "date_precision": "year",
+      "act": "other",
+      "motion": "Answer to ACLU of Rhode Island 2022 candidate survey for Lieutenant Governor on the Equality in Abortion Coverage Act (the page prints the opponent's non-response in the same line).",
+      "note": "Answer to ACLU of Rhode Island 2022 candidate survey for Lieutenant Governor on the Equality in Abortion Coverage Act (the page prints the opponent's non-response in the same line). The page says: Do you support passage of the Equality in Abortion Coverage Act, which would provide Medicaid funding and state employee health insurance coverage for abortion? Aaron Guckian (R): No response Sabina Matos (D): Yes",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "405660fd0c8189a19ae8a173be1d59cede0e433f14ca890534e8c1f13a4f28eb",
+      "kind": "own-words",
+      "url": "https://www.riaclu.org/campaigns-initiatives/campaign-2022-ri-general-election-candidate-surveys/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "And while my opponents have mixed records on reproductive rights, I used the full force of my office and my decades of work fighting for women’s healthcare to get Governor McKee to support an expansion of abortion rights after the disastrous Supreme Court ruling.",
+      "note": "Her own additional comment in the 2022 ACLU of Rhode Island survey, about abortion rights after the Supreme Court ruling.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b4d5d786f4e54a3d39e65c80b2b04c1b2b9c0a360d385967f6a74987568124c3",
+      "kind": "own-words",
+      "url": "https://steveahlquist.substack.com/p/lieutenant-governor-sabina-matos?sd=pf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "First of all, we have to continue to send people to Congress that believe a hundred percent in a women's right to choose, people who understand that abortion is healthcare and understand that we shouldn't be losing rights.",
+      "note": "Her answer in an interview with Steve Ahlquist, when running for Congress, about re-establishing Roe v. Wade protections.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7a056687097e6d6980769992d2c983cedf968a90ca327dabb1102725dc0d12c6",
+      "kind": "own-words",
+      "url": "https://steveahlquist.substack.com/p/lieutenant-governor-sabina-matos?sd=pf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "But we need to have the same protections at the federal level. We have to make sure that we codify abortion into law at the federal level to prevent states like Texas or other states that have been passing laws forcing a doctor to have to think twice before making a decision that could save a woman's life.",
+      "note": "Her answer in an interview with Steve Ahlquist, when running for Congress, on federal codification of abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -227,6 +308,19 @@
       "found": 6,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sabina Matos\" Rhode Island Lieutenant Governor campaign website issues abortion life reproductive rights; \"Sabina Matos\" Rhode Island Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Sabina Matos\" Rhode Island Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 5 opened, 9 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

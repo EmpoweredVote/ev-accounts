@@ -320,6 +320,119 @@
         "fetched_at": "2026-12-24T04:48:36Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b7a263c4968d30837dc15b09bbd346ea00bd8d7b991fb68efc25997f469d7389",
+      "kind": "record",
+      "url": "https://malegislature.gov/Legislators/Profile/AMS2/192",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "filed a petition with bill H.1760 relative to abortion (Massachusetts House); year not printed.",
+      "note": "filed a petition with bill H.1760 relative to abortion (Massachusetts House); year not printed. The page says: By Representatives Lombardo of Billerica and Sullivan of Abington, a petition (accompanied by bill, House, No. 1760) of Marc T. Lombardo, Alyson M. Sullivan and others relative to abortion. The Judiciary.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "796f89870232892f84c2ae1a3afebf0b919dafd83582f9d0adc95edf21469720",
+      "kind": "record",
+      "url": "https://malegislature.gov/Legislators/Profile/AMS2/192",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "filed a petition with bill H.2409 on unborn victims of Down Syndrome; year not printed.",
+      "note": "filed a petition with bill H.2409 on unborn victims of Down Syndrome; year not printed. The page says: By Ms. Sullivan of Abington, a petition (accompanied by bill, House, No. 2409) of Alyson M. Sullivan and others related to unborn victims of Down Syndrome. Public Health.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bec67d31dfc7f4b4529149779e0be11c24b028d68410ed5b005613acc12cd3c6",
+      "kind": "record",
+      "url": "https://malegislature.gov/Legislators/Profile/AMS2/Bills",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "filed a petition with bill H.2546 on unborn victims of Down Syndrome; year not printed.",
+      "note": "filed a petition with bill H.2546 on unborn victims of Down Syndrome; year not printed. The page says: By Representative Sullivan-Almeida of Abington, a petition (accompanied by bill, House, No. 2546) of Alyson M. Sullivan-Almeida relative to unborn victims of Down Syndrome. Public Health.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "700276b5bd8911b76f8c2f9acb5db17630e11d7e28bfd13b87c2c691e0b86174",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "nay",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: nay (tally 119–33); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2850b6b69d1edf1a022b40f05ec29bc870034a4bd75e0026a852f46dfcf3b085",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "nay",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: nay (tally 121–35); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -408,6 +521,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Alyson Sullivan-Almeida\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"Alyson Sullivan-Almeida\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Alyson Sullivan-Almeida\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 5 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -301,6 +301,107 @@
         "fetched_at": "2026-12-23T22:49:07.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "43c2340531bd55ca3bc26c2fb60d3f3148ff5c3fa52917e1993e0b8481a8a956",
+      "kind": "record",
+      "url": "https://apps.oregonlegislature.gov/liz/2023R1/Downloads/PublicTestimonyDocument/80252",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "Testimony in support of HB 2002 before an Oregon legislative committee (2023 session per page address).",
+      "note": "Testimony in support of HB 2002 before an Oregon legislative committee (2023 session per page address). The page says: I am here today in support of House Bill 2002. This bill would strengthen and expand access to our state’s protections around abortion and other reproductive health services, as well as gender- affirming care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fd83f99f278a125dca77b0c4dc37f46e5ec184e071ccfd27d81e04f9c60cc6ed",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2023R1/Downloads/PublicTestimonyDocument/80252",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We must protect providers who provide reproductive healthcare – such as birth control, family planning, and abortion – from disingenuous civil and criminal liability and recrimination, especially from out-of-state parties and governments.",
+      "note": "In testimony on HB 2002, about shielding abortion providers from liability.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1a68977f550416ae5c2b73c336b7c48c492d82b943f760285ccc9c80ce322d87",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/ORLEG/bulletins/3193a09",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I believe in protecting every person’s right to make their own reproductive choices, which includes ensuring that everyone has access to contraception and abortion.",
+      "note": "In a legislative newsletter after the leaked Supreme Court memo on Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0ca5d9cf4538fee66fbdcf8b9bb01aae6fb7e76021d62bc5e1f078def9f0bd8b",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/ORLEG/bulletins/3193a09",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Oregon needs to continue our history of protecting the right to abortion.",
+      "note": "In the same newsletter, about Oregon law, Measure 106 and the Reproductive Health Equity Act.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "65ceaf94ae4d4a99e815141441e7332e72e64b743f091b63c69242b3ecf9e182",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2023R1/Downloads/PublicTestimonyDocument/80252",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Oregon has done much to protect the right to choose, and in the wake of Roe v Wade being overturned, it is essential that we strengthen those protections even more.",
+      "note": "In testimony on HB 2002.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -413,6 +514,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Travis Nelson\" Oregon state representative campaign website issues abortion life reproductive rights; \"Travis Nelson\" Oregon state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Travis Nelson\" Oregon state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 11 opened, 2 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

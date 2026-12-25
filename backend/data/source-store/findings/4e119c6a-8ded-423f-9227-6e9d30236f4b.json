@@ -208,6 +208,46 @@
         "fetched_at": "2026-12-23T22:23:59Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "33ff23dabaec186d86482c0eb30929ca7f82a62c70d2be81deda76ebe6b5d30e",
+      "kind": "own-words",
+      "url": "https://www.berryforga.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Repeal Georgia’s Heartbeat Bill and return reproductive healthcare decisions to women and their doctors. Promote access to comprehensive reproductive healthcare services, including family planning, contraception, and safe and legal abortion services.",
+      "note": "Campaign site platform on reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "54d56cfd880611b11b5a5e51126cec3a3df333a74cd040ed9257339a0695740a",
+      "kind": "own-words",
+      "url": "https://www.hercampus.com/culture/bryce-berry-georgia-state-house-gen-z-interview/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Georgia has that big abortion ban that’s so archaic and so wrong — we need to get rid of that too.",
+      "note": "Interview quote as a candidate on Georgia's abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -340,6 +380,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Bryce Berry\" Georgia state representative campaign website issues abortion life reproductive rights; \"Bryce Berry\" Georgia state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Bryce Berry\" Georgia state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 9 opened, 6 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

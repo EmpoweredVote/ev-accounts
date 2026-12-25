@@ -61,6 +61,46 @@
         "fetched_at": "2026-12-22T22:31:23.619Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5268366b8638ce3483e7c685e9ab41f6dda0c7ca9c6b03fe291210817a66914f",
+      "kind": "own-words",
+      "url": "https://www.nwpb.org/nw-news/2024-11-05/nwpbs-listeners-ask-washington-state-house-candidates-respond-2",
+      "date": "2024-11",
+      "date_precision": "unknown",
+      "passage": "I'm a strong believer of reproductive freedom and reproductive rights. I have been a huge supporter of these. Several years ago, I held the first Women's March for reproductive freedom here in the Lower Yakima Valley. I've been a strong supporter of Planned Parenthood.",
+      "note": "Her answer to a Nov 2024 candidate question on women's health care including abortion access.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b8c9603a2a987a3a51e45d8dc7eafb74624a977ec04f04734ae474ecbeb93d43",
+      "kind": "own-words",
+      "url": "https://www.nwpb.org/nw-news/2024-11-05/nwpbs-listeners-ask-washington-state-house-candidates-respond-2",
+      "date": "2024-11",
+      "date_precision": "unknown",
+      "passage": "So, I believe in supporting reproductive freedom, gender affirming care and affordable healthcare, so I'm going to be a fierce supporter of all of these things.",
+      "note": "Her answer in the same Nov 2024 candidate Q&A.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -119,6 +159,19 @@
       "found": 1,
       "at": "2026-12-22T22:31:23.619Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Chelsea Dimas\" Washington state representative campaign website issues abortion life reproductive rights; \"Chelsea Dimas\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Chelsea Dimas\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 5 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -104,6 +104,46 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "08500f1a7a506ed496b7afd07a0d7e2470793c363c4f229fee8fa206eb6157ec",
+      "kind": "own-words",
+      "url": "https://www.iowapublicradio.org/ipr-news/2024-07-30/bohannan-goes-after-miller-meeks-over-iowa-abortion-ban",
+      "date": "2024-07",
+      "date_precision": "unknown",
+      "passage": "You cannot legislate every pregnancy and every situation. But Representative Miller-Meeks either doesn’t get that or she just doesn’t care,",
+      "note": "Said at a press conference as a congressional candidate, as Iowa's six-week ban took effect.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d197734db8f58a05edff9a4cde0cf7ab68cb25f7a3babd5a1fc8aa58188e842f",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/article/2022/oct/01/facts-behind-iowas-1st-district-congressional-deba",
+      "date": "2022-10",
+      "date_precision": "unknown",
+      "passage": "Mariannette Miller-Meeks is not telling the truth when she says that this (supporting abortions for rape, incest or mother’s health) has been her position all along. The fact is that she has sponsored not one, but two, nationwide abortion bans, one of which is called a life at conception bill, which bans all abortions from the moment of conception with no exceptions at all including not for rape, incest or to save the life of the mother.",
+      "note": "Debate remarks as a congressional candidate, opposing national abortion bans.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -136,6 +176,19 @@
       "found": 5,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Christina Bohannan\" Iowa Congress campaign website issues abortion life reproductive rights; \"Christina Bohannan\" Iowa Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Christina Bohannan\" Iowa Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 22 pages listed, 12 opened, 10 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

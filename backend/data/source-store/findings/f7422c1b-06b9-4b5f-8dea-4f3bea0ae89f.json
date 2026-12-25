@@ -248,6 +248,26 @@
           "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
         }
       }
+    },
+    {
+      "id": "e4d56c05ad40f3583528a1d1a0715f63eb1e621eefd850bbff4151189b755026",
+      "kind": "own-words",
+      "url": "https://alaskansforgenevieve.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Advocated for pro-choice and pro-LGBTQ+ policies",
+      "note": "Legislative accomplishments list on her campaign site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -353,6 +373,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Genevieve Mina\" Alaska state representative campaign website issues abortion life reproductive rights; \"Genevieve Mina\" Alaska state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Genevieve Mina\" Alaska state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 10 opened, 7 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -263,6 +263,116 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e9a53ab929c94f1c6aaddcc51f1913838b8bac7dc0255b4ace53ec81fe427be8",
+      "kind": "own-words",
+      "url": "https://www.jamesforstaterep.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am pro-choice and a staunch defender of women's reproductive freedom.",
+      "note": "Campaign site Issues page, Reproductive Freedom section.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "55c82455d8739a4edb527992394d9f411971d0fa7506219098f19bb364445b29",
+      "kind": "own-words",
+      "url": "https://www.jamesforstaterep.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I support the work of the Beyond Roe coalition and efforts to make the right to an abortion unassailable in Massachusetts.",
+      "note": "Campaign site Issues page, on the Beyond Roe coalition and a state right to abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f7e47a52dad546131e2298bb6c72e8a5af98fa0259778fdd23f23cb75c68a8c6",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/james-arena-derosa-questionnaire-2022",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I am appalled by the coming strike down of Roe by the SCOTUS .. this is only the opening gambit by the right wing.",
+      "note": "Answer on 2022 Progressive Massachusetts questionnaire, about the expected end of Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "663923d774355b66a31397856bd014117fbbb778666397604dcf27e6ab8c2d5e",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: yea (tally 119–33); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b769b850f89d9f977dabe4c860bd11f46d82554a193efcc5decd8a1109a12a48",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: yea (tally 121–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -351,6 +461,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"James Arena-DeRosa\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"James Arena-DeRosa\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"James Arena-DeRosa\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 11 opened, 3 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

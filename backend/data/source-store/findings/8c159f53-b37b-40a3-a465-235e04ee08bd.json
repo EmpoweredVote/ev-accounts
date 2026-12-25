@@ -20,6 +20,66 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d502f49c4f4ebbb1183a6f9c13c070d3cbd61125d4d90f7354ee5bf426d76334",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/luz-bay/running/2026-primary-nh-exec-council",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Should New Hampshire repeal the ban on abortion after 24 weeks gestation? \"For\"",
+      "note": "Her answer in the 2022 Citizens Count issue survey.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "89db06379c60986ab140a38fb865b4dfc9fd340ba6e550457ee43de03919e767",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/luz-bay/running/2026-primary-nh-exec-council",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Should New Hampshire guarantee the right to access abortion before 24 weeks? \"For\"",
+      "note": "Her answer in the 2022 Citizens Count issue survey.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7ed3ffe6f3931cd6e087d280b93b21277113f8a05ce423bb27c925e43f2b2e66",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/luz-bay/running/2026-primary-nh-exec-council",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Should New Hampshire ban abortions during the first trimester (e.g. after 6 weeks gestation)? \"Against\"",
+      "note": "Her answer in the 2022 Citizens Count issue survey.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -52,6 +112,19 @@
       "found": 1,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Luz Bay\" New Hampshire Executive Councilor campaign website issues abortion life reproductive rights; \"Luz Bay\" New Hampshire Executive Councilor candidate questionnaire voter guide answers abortion exceptions weeks; \"Luz Bay\" New Hampshire Executive Councilor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 6 opened, 4 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

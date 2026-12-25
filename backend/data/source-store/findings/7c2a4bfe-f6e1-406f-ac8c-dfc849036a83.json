@@ -582,6 +582,26 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "97ceeb00f26fee1b7fd0ca0aef485b91b468707595ab7d1ea5263783354dcfd6",
+      "kind": "own-words",
+      "url": "https://www.wfyi.org/news/articles/meet-the-candidate-running-for-indiana-house-district-32",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The most pressing issue lawmakers will continue to address will be reproductive freedom. The passage of Senate Enrolled Act 1 was careless and will no doubt be readdressed in session. Lawmakers must critically assess the implications of restricting health care to one particular segment of the population and the effects this has on the entire health care system. Indiana is nowhere near prepared to address the societal harms that ensue from restricting access to safe and legal abortions.",
+      "note": "Her answer on a candidate questionnaire for Indiana House, about Senate Enrolled Act 1 (near-total ban).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -742,6 +762,19 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Victoria Garcia Wilburn\" Indiana state representative campaign website issues abortion life reproductive rights; \"Victoria Garcia Wilburn\" Indiana state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Victoria Garcia Wilburn\" Indiana state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 5 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

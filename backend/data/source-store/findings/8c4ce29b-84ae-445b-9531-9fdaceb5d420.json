@@ -468,6 +468,47 @@
           "sha256": "b8b3f4d9546b87343d7cd975ab308865e5ceb6a073a4fa6d027b4a772350199e"
         }
       }
+    },
+    {
+      "id": "09d5749044aa346a474bea7f7a96af594156c91a3ba2ea42112fcbcb80d61d32",
+      "kind": "record",
+      "url": "https://theconservativeledger.com/candidates/clay-fuller/",
+      "date": "2026-06-04",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "page says his office's list shows he sponsored or cosponsored the Life at Conception Act (bill number not printed), as U.S. Representative.",
+      "note": "page says his office's list shows he sponsored or cosponsored the Life at Conception Act (bill number not printed), as U.S. Representative. The page says: His office’s June 4, 2026 list of legislation he had sponsored or cosponsored runs to 52 measures, among them the Life at Conception Act, the National Constitutional Carry Act",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5ecf7801806fc60ae19e80749dcb2ecd6e1711add8da77382b1102331e592412",
+      "kind": "own-words",
+      "url": "https://magareportcards.com/fuller/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "a Christian Conservative who will defend the unborn",
+      "note": "His own message in the 2020 Ballotpedia candidate survey for this seat, as quoted on an advocacy site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -603,6 +644,19 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.219Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Clay Fuller\" Georgia Congress campaign website issues abortion life reproductive rights; \"Clay Fuller\" Georgia Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Clay Fuller\" Georgia Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 10 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

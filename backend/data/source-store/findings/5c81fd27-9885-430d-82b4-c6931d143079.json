@@ -1,6 +1,27 @@
 {
   "politician_id": "5c81fd27-9885-430d-82b4-c6931d143079",
-  "findings": [],
+  "findings": [
+    {
+      "id": "feba77a7b4487f3f8adec3c92294bb15c6b2de739b18a6ed8230f78949e10c1f",
+      "kind": "own-words",
+      "url": "https://www.reneeforhouse.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will always fight to ensure Washington State is a 100 percent pro-choice state that keeps women’s health care decisions between a women and her doctor.",
+      "note": "Campaign site, section headed 100 percent pro-choice.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -79,6 +100,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Renee Hernandez Greenfield\" Washington state representative campaign website issues abortion life reproductive rights; \"Renee Hernandez Greenfield\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Renee Hernandez Greenfield\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 6 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -101,6 +101,26 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "66921d34ae1c8395ccfae3aa79145540dbe76a56c7211bbcda5be30cba85be8c",
+      "kind": "own-words",
+      "url": "https://senatorjaindc.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "He is also working to repeal existing restrictions on DC Home Rule, such as the congressional budget prohibitions on using our local tax dollars to help low-income women afford abortions",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -243,6 +263,19 @@
       "found": 3,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ankit Jain\" District of Columbia U.S. Senate campaign website issues abortion life reproductive rights; \"Ankit Jain\" District of Columbia U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Ankit Jain\" District of Columbia U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 7 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

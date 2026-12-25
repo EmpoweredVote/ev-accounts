@@ -43,6 +43,26 @@
         "fetched_at": "2026-10-30T15:02:30.750Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c9e19d8c6c7ca2fd5cd06ec39410c97d5c4b88e8ebfeefd4d458042288063f65",
+      "kind": "own-words",
+      "url": "https://punchbowl.news/wp-content/uploads/DSCC-Fact-Sheet.pdf",
+      "date": "2016-10",
+      "date_precision": "unknown",
+      "passage": "all stages of human life, from conception to natural death",
+      "note": "Words quoted from the Issues page of his campaign site for sheriff, captured October 2016.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -73,6 +93,19 @@
       "found": 2,
       "at": "2026-10-30T15:02:30.750Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mark Lamb\" Arizona Congress campaign website issues abortion life reproductive rights; \"Mark Lamb\" Arizona Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Mark Lamb\" Arizona Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 3 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

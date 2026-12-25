@@ -82,6 +82,26 @@
           "sha256": "6583a26352d7dd801d5679d0454237722879c64b737c755cd311799e779034dd"
         }
       }
+    },
+    {
+      "id": "705c61fd75e6c7c98dd8eda21694c52ee4d31c768edaa4a46a07080592a6ebad",
+      "kind": "own-words",
+      "url": "https://littleforcongress.com/key-issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will champion women's reproductive freedom, ensuring every woman can actually exercise her rights through accessible, affordable healthcare in every community.",
+      "note": "Campaign site key issues page, reproductive rights item.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -162,6 +182,19 @@
       "found": 3,
       "at": "2026-12-24T14:44:01.576Z",
       "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Matt Little\" Minnesota Congress campaign website issues abortion life reproductive rights; \"Matt Little\" Minnesota Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Matt Little\" Minnesota Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 24 pages listed, 20 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

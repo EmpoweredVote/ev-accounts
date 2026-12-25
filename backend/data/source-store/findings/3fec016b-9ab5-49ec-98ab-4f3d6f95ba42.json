@@ -1,6 +1,47 @@
 {
   "politician_id": "3fec016b-9ab5-49ec-98ab-4f3d6f95ba42",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8a80e4e2ef06523ceb1b04563b4c1d01dfebfa0cc7f6b3e5c132f31bc754f370",
+      "kind": "own-words",
+      "url": "https://cyrilforcongress.com/issues/healthcare-hunger-relief",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Keeping government out of the doctor’s office is essential to preserving individual liberties and human dignity. A person doesn’t have to agree with abortion to recognize that it’s someone else’s right to choose the healthcare that is most helpful to them.",
+      "note": "His words on his congressional campaign site, attributed to him as Mayor, on abortion and reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "364b34aedab00bef9605a7b4ab8c63fc5364e1e1fb55b49e1fc23f48a1276b70",
+      "kind": "own-words",
+      "url": "https://cyrilforcongress.com/issues/healthcare-hunger-relief",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Furthermore, I don’t know a person who makes the abortion decision lightly. I typically find that people are in desperate situations, and end up making a very personal and private decision that ultimately no one ever wants to make.",
+      "note": "His words on his congressional campaign site, attributed to him as Mayor, on abortion decisions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +72,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cyril Jefferson\" North Carolina Congress campaign website issues abortion life reproductive rights; \"Cyril Jefferson\" North Carolina Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Cyril Jefferson\" North Carolina Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 12 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

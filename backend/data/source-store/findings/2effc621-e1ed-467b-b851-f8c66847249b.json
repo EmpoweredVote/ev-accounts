@@ -1,6 +1,47 @@
 {
   "politician_id": "2effc621-e1ed-467b-b851-f8c66847249b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1f5bb740f5b34082365063cca042425e128097ff14da5cef7bd7453e059788a2",
+      "kind": "own-words",
+      "url": "https://petersenfornebraska.com/post/mail-in-ballots-pro-life-nebraska.html",
+      "date": "2026-04-25",
+      "date_precision": "day",
+      "passage": "The voices of Pro-Life Nebraska will have a level playing field in our fight to protect the unborn.",
+      "note": "His op-ed as Secretary of State candidate, on mail-in ballots and elections.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c2c707d793b5eb2825b6856ef458efb741435ca733a4c4dfe1f1cea0ba8d0c15",
+      "kind": "own-words",
+      "url": "https://petersenfornebraska.com/post/mail-in-ballots-pro-life-nebraska.html",
+      "date": "2026-04-25",
+      "date_precision": "day",
+      "passage": "If we don’t fix our elections, we won’t protect life.",
+      "note": "His op-ed as Secretary of State candidate.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +72,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Scott Petersen\" Nebraska Secretary of State campaign website issues abortion life reproductive rights; \"Scott Petersen\" Nebraska Secretary of State candidate questionnaire voter guide answers abortion exceptions weeks; \"Scott Petersen\" Nebraska Secretary of State abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 12 opened, 5 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

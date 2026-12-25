@@ -65,6 +65,26 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "730b0c4830b412318b8e508a086ec0f918604779fd7904da8d37e72c7935ff34",
+      "kind": "own-words",
+      "url": "https://19thnews.org/2024/11/trump-picks-linda-mcmahon-education-secretary",
+      "date": "2010",
+      "date_precision": "year",
+      "passage": "pro-choice",
+      "note": "Own words or label, as the page prints them.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -241,6 +261,19 @@
       "found": 1,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Linda McMahon\" Secretary of Education campaign website issues abortion life reproductive rights; \"Linda McMahon\" Secretary of Education candidate questionnaire voter guide answers abortion exceptions weeks; \"Linda McMahon\" Secretary of Education abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 7 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

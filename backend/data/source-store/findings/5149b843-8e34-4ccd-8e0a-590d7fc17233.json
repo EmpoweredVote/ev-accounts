@@ -1,6 +1,27 @@
 {
   "politician_id": "5149b843-8e34-4ccd-8e0a-590d7fc17233",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4731fddc75c19491444f7fb394f96d8a6c8cd47a38fb799e2fed4ad14b83b261",
+      "kind": "own-words",
+      "url": "https://ground.news/article/adam-hamilton-supports-abortion-in-kansas-senate-race",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "safe and legal access to abortion",
+      "note": "Phrase a news summary gives him, as a Senate candidate, on his abortion position; the page also says he voted against the 2022 Value Them Both amendment.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -89,6 +110,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Adam Hamilton\" Kansas U.S. Senate campaign website issues abortion life reproductive rights; \"Adam Hamilton\" Kansas U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Adam Hamilton\" Kansas U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 8 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

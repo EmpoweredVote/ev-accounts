@@ -316,6 +316,27 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "aca4442a41be761190219e391bafe342201d7327e882c85df55079815552b527",
+      "kind": "record",
+      "url": "https://www.electtomandersen.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "yea",
+      "motion": "voted for HB 2002 (year not printed) on reproductive healthcare and abortion rights; campaign site statement.",
+      "note": "voted for HB 2002 (year not printed) on reproductive healthcare and abortion rights; campaign site statement. The page says: I believe every Oregonian should be able to make their own healthcare decisions. That's why I voted for HB 2002 which will protect reproductive healthcare and ensure that Oregon remains a leader in abortion rights even as The U.S. Supreme Court has taken away women's reproductive rights at the Federal level, an ominous decision.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -429,6 +450,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tom Andersen\" Oregon state representative campaign website issues abortion life reproductive rights; \"Tom Andersen\" Oregon state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Tom Andersen\" Oregon state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 11 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

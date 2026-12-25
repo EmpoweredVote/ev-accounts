@@ -21,6 +21,26 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ea5227140af83577856a08670c9696b476e3f96a071c2995a3a320a073f901ab",
+      "kind": "own-words",
+      "url": "https://freebeacon.com/democrats/exclusive-left-wing-michigan-house-hopeful-william-lawrence-called-for-abolishing-the-institution-of-marriage/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "For women, and for everyone, the right to contraception and abortion is fundamental for people's health and safety, whether you're, whether you're a man or a woman or any other gender,",
+      "note": "Said in a college debate, as a congressional candidate, as reported by a news site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -53,6 +73,19 @@
       "found": 1,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"William Lawrence\" Michigan Congress campaign website issues abortion life reproductive rights; \"William Lawrence\" Michigan Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"William Lawrence\" Michigan Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 6 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

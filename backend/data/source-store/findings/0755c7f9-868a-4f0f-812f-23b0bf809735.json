@@ -1,6 +1,47 @@
 {
   "politician_id": "0755c7f9-868a-4f0f-812f-23b0bf809735",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7058b10d732054267e7e4a164bfd11183846870e7ed38c5c93d3f5117368d7ab",
+      "kind": "own-words",
+      "url": "https://tucson.com/news/local/government-politics/elections/article_57a30481-2118-4fd3-9ef3-03ca6c57f0a3.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We just had to fight to put abortion rights back into our own state Constitution,",
+      "note": "Said in a debate for Arizona House District 21, about the state constitution.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c88ec3252e5bd50d344c5012fc454128ecc3755fc68d8dbe99724f3dd79dcb96",
+      "kind": "own-words",
+      "url": "https://tucson.com/news/local/government-politics/elections/article_57a30481-2118-4fd3-9ef3-03ca6c57f0a3.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We cannot afford a Democrat in Phoenix helping Trump take them away again.",
+      "note": "Said in the same debate, about keeping abortion rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -42,6 +83,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Miranda Lopez\" Arizona state representative campaign website issues abortion life reproductive rights; \"Miranda Lopez\" Arizona state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Miranda Lopez\" Arizona state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 2 pages listed, 2 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

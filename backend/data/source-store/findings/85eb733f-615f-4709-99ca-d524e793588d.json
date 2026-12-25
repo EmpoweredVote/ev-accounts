@@ -883,6 +883,26 @@
         "fetched_at": "2026-12-23T03:43:36.284Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5cbaeba0b455361f4fc6feefa21e2449defbde82008df9b54a5ba8b3da52ce82",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2024/10/17/utah-house-district-35-rosalba/",
+      "date": "2024-10-17",
+      "date_precision": "day",
+      "passage": "Would you support banning abortion after six weeks? Bird: Did not answer. Dominguez: Did not answer. Would you support a state constitutional amendment to ban abortion? Bird: Did not answer. Dominguez: No. Should there be other restrictions on reproductive health care — especially fertility treatments like in vitro fertilization? Bird: Did not answer. Dominguez: No additional restrictions on reproductive health care are needed. Family planning decisions should remain between patients and their doctors.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1057,6 +1077,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rosalba Dominguez\" Utah state representative campaign website issues abortion life reproductive rights; \"Rosalba Dominguez\" Utah state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Rosalba Dominguez\" Utah state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 1 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

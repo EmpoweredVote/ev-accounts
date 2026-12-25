@@ -109,6 +109,67 @@
         "fetched_at": "2026-11-01T01:42:33.966Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d63d4e42867f1516a4253d51f28fcc306ef3ad67677063388cbc1fb3392ea853",
+      "kind": "record",
+      "url": "https://www.lydiaedwards.org/copy-of-transportation",
+      "date": "2025-06",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "helped drive Massachusetts Senate passage of S 2538 (Shield Act 2.0), 2025, per her office site.",
+      "note": "helped drive Massachusetts Senate passage of S 2538 (Shield Act 2.0), 2025, per her office site. The page says: In June 2025, Lydia helped drive Senate passage of S 2538, strengthening the original Shield Law. The legislation blocks state agencies and law enforcement from cooperating with external investigations into legally protected reproductive or transgender care, safeguards patient data, protects providers’ licensure, and ensures hospitals offer emergency abortion care without interference.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "443448faa9fa358925508e1059e6c405294e4c8dd2f65576141ffef66b47b9a3",
+      "kind": "own-words",
+      "url": "https://www.lydiaedwards.org/about",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Lydia was also a powerful voice for reproductive rights—working alongside then Attorney General Maura Healey, Congresswoman Ayanna Pressley, and Councilor Michelle Wu to support the passage of the ROE Act in Massachusetts.",
+      "note": "Her site's About page, on her earlier role on Boston City Council and the ROE Act.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "77be7a0eacb114425c29cdf3de63e94b1ec1a6b0824a035015f1c53343774d33",
+      "kind": "own-words",
+      "url": "https://www.lydiaedwards.org/issues-priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Lydia is a fierce defender of reproductive rights. She will always fight to protect and expand access to abortion care, contraception, and comprehensive reproductive health services in Massachusetts.",
+      "note": "Her campaign site Issues page, third person.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -268,6 +329,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lydia Edwards\" Massachusetts state senator campaign website issues abortion life reproductive rights; \"Lydia Edwards\" Massachusetts state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Lydia Edwards\" Massachusetts state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 21 pages listed, 18 opened, 3 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

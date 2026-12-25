@@ -183,6 +183,46 @@
           "sha256": "de187ef25cd5f47f0d297669b22a0cca53216d84d235bfbe721c8efdd61e379f"
         }
       }
+    },
+    {
+      "id": "f2f355a74788d211b6bce0909db0b9bc4f311364bdf132892efe2f3ffd38df81",
+      "kind": "own-words",
+      "url": "https://www.cinthiamoore.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Cinthia firmly believes that healthcare decisions should be made by individuals, not politicians. Protecting reproductive freedom means safeguarding access to abortion, contraception, and fertility care without stigma or interference.",
+      "note": "Her campaign site issues page on reproductive rights",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "15f5ebc635b18e638b7ba49946caee6d94e595f021b3d10a1ccf1ec31aac060a",
+      "kind": "own-words",
+      "url": "https://www.cinthiamoore.com/about",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I’m proud to live in a state that has strong reproductive rights, and I will fight to protect and expand them.",
+      "note": "Her campaign site about page",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -270,6 +310,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cinthia Zermeño Moore\" Nevada assembly member campaign website issues abortion life reproductive rights; \"Cinthia Zermeño Moore\" Nevada assembly member candidate questionnaire voter guide answers abortion exceptions weeks; \"Cinthia Zermeño Moore\" Nevada assembly member abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 10 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

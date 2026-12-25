@@ -154,6 +154,46 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cc43f386e3612f736a74f55b495c114b99f7d73f5519dd95de6b11691d39ebe8",
+      "kind": "own-words",
+      "url": "https://opb.org/article/2022/04/12/oregon-democratic-governor-candidate-tobias-read",
+      "date": "2022-04",
+      "date_precision": "unknown",
+      "passage": "No. Oregon will continue to be a leader in reproductive health policy and access to abortion services when I am Governor. As Governor I will make it clear that Oregon will continue to be a sanctuary for people seeking abortion care.",
+      "note": "Answer to a news outlet while a candidate for governor in 2022, asked about new restrictions if Roe is overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5b55e88397d5cc0b5954dc9499ff4c1d84a0ab90719642442b1cfd9e2574fb32",
+      "kind": "own-words",
+      "url": "https://wweek.com/news/2022/04/23/with-republicans-eyeing-the-governors-office-we-asked-about-reproductive-rights",
+      "date": "2022-04",
+      "date_precision": "unknown",
+      "passage": "I oppose these efforts to limit an individual’s reproductive rights.",
+      "note": "Answer while a candidate for governor in 2022 to question on a Texas-style ban with private right of action.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -236,6 +276,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tobias Read\" Oregon Secretary of State campaign website issues abortion life reproductive rights; \"Tobias Read\" Oregon Secretary of State candidate questionnaire voter guide answers abortion exceptions weeks; \"Tobias Read\" Oregon Secretary of State abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 12 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

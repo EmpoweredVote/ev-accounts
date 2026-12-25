@@ -825,6 +825,46 @@
           "sha256": "0ab518fbb1e49579d194b24c24ec6f072fb55833a0e412d8053d1b1a77fca2a2"
         }
       }
+    },
+    {
+      "id": "ae97006fb546eb03a62ce55e3a3a50cbf0b7f4cba5c4c83d17aa8a846443c77a",
+      "kind": "own-words",
+      "url": "https://mddems.org/news/lieutenant-governor-aruna-miller-warns-marylanders-about-the-threat-republican-larry-hogan-poses-to-abortion-rights/",
+      "date": "2024-08-25",
+      "date_precision": "day",
+      "passage": "Two years ago, the Supreme Court overturned Roe v. Wade, ending the constitutional right to abortion and opening the floodgates to a patchwork of abortion restrictions across the United States. Now, in Maryland, abortion rights are on the ballot. I’m not just talking about this November’s ballot initiative that would enshrine reproductive freedom into the Maryland state constitution.",
+      "note": "Her August 2024 column as Lieutenant Governor on Roe v. Wade and the Maryland reproductive freedom ballot measure.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "790c6ed6a5c611d41169e7e0a79585aab422fa173aabc79f063057b6e09bce2c",
+      "kind": "own-words",
+      "url": "https://mddems.org/news/lieutenant-governor-aruna-miller-warns-marylanders-about-the-threat-republican-larry-hogan-poses-to-abortion-rights/",
+      "date": "2024-08-25",
+      "date_precision": "day",
+      "passage": "Hogan has shown Marylanders time and again that he won’t protect abortion rights.",
+      "note": "Her August 2024 column as Lieutenant Governor on a U.S. Senate candidate's record on abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -908,6 +948,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Aruna Miller\" Maryland Lieutenant Governor campaign website issues abortion life reproductive rights; \"Aruna Miller\" Maryland Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Aruna Miller\" Maryland Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 13 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

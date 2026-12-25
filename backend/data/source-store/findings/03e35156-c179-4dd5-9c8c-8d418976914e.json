@@ -42,6 +42,96 @@
         "fetched_at": "2026-12-23T17:33:53.488Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "985afb219093ff1d6a31210c73768a38eec6be0dde018a753c43c936502e1aac",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/luddy-2024",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I also believe that a women's right to make her own healthcare choices and access abortion services, and gender affirming care for our LGBTQ+ community should be fully accessible and affordable.",
+      "note": "Answer on 2024 Progressive Massachusetts questionnaire, on health care access and equity.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5941d87920709bd23d7acda3512d4c9edf836002035c314c1adacc09ea90a4de",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/luddy-2024",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Would you support repealing this restriction on young people’s access to abortion? (Y/N) YES.",
+      "note": "Questionnaire answer on repealing parental consent or judicial authorization for abortion under sixteen.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "663923d774355b66a31397856bd014117fbbb778666397604dcf27e6ab8c2d5e",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: yea (tally 119–33); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b769b850f89d9f977dabe4c860bd11f46d82554a193efcc5decd8a1109a12a48",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: yea (tally 121–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -200,6 +290,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Hadley Luddy\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"Hadley Luddy\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Hadley Luddy\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 4 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

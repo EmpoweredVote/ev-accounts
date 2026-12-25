@@ -1,6 +1,27 @@
 {
   "politician_id": "350bc307-ab77-4eff-8632-e7fedb11b195",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2d94696c061d7468fb3195bc1c3cb330eee190e59a8315fe451ac82e0401f703",
+      "kind": "own-words",
+      "url": "https://electdemocraticwomen.org/elect-democratic-women-endorses-pia-dandiya-for-floridas-21st-congressional-district/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In Congress, I’ll fight to put people first by championing job creation, universal pre-K, reproductive freedom, and accountability for those who put politics ahead of progress,",
+      "note": "Own words or label, as the page prints them.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -43,6 +64,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Pia Dandiya\" Florida Congress campaign website issues abortion life reproductive rights; \"Pia Dandiya\" Florida Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Pia Dandiya\" Florida Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 6 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

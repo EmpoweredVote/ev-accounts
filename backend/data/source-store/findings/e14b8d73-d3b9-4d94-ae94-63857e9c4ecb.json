@@ -394,6 +394,27 @@
           "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
         }
       }
+    },
+    {
+      "id": "52f55e04ceda33e8063724cd371d3a72aed4ff4e7e5e4b2e84071c9685148c69",
+      "kind": "record",
+      "url": "https://www.alternet.org/mississippi-abortion-blackmon",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Statement on his 2025 bill, the \"Contraception Begins at Erection Act\", which he filed.",
+      "note": "Statement on his 2025 bill, the \"Contraception Begins at Erection Act\", which he filed. The page says: All across the country, especially here in Mississippi, the vast majority of bills relating to contraception and/or abortion focus on the woman’s role when men are 50% of the equation.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -544,6 +565,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Bradford Blackmon\" Mississippi state senator campaign website issues abortion life reproductive rights; \"Bradford Blackmon\" Mississippi state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Bradford Blackmon\" Mississippi state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 3 opened, 7 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -91,6 +91,26 @@
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
         }
       }
+    },
+    {
+      "id": "82ae5fd962fa21d79260cd7be37a7e9c2a46ab64aa581ed4248f4ca4137f1848",
+      "kind": "own-words",
+      "url": "https://www.arlenebeckles.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I'll continue to push back against every restrictive, politically motivated piece of legislation that seeks to strip away our rights and insert government into deeply personal medical decisions.",
+      "note": "Campaign site, on reproductive healthcare restrictions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -224,6 +244,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Arlene Beckles\" Georgia state representative campaign website issues abortion life reproductive rights; \"Arlene Beckles\" Georgia state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Arlene Beckles\" Georgia state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 5 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

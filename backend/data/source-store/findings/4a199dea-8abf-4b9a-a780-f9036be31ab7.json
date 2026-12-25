@@ -469,6 +469,27 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3c84e851aeab86c157b6d1ab5652567f22760d3496cc0cd6b8d8e9a965b0f14c",
+      "kind": "record",
+      "url": "https://housedems.com/mai-xiong/news/",
+      "date": "2024-11-15",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Introduced the Reproductive Health Data Privacy Act, HB 6077 (2024), per the House news page.",
+      "note": "Introduced the Reproductive Health Data Privacy Act, HB 6077 (2024), per the House news page. The page says: State Rep. Mai Xiong (D-Warren) introduced legislation protecting private reproductive health data stored on family planning software and applications.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -622,6 +643,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mai Xiong\" Michigan state representative campaign website issues abortion life reproductive rights; \"Mai Xiong\" Michigan state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Mai Xiong\" Michigan state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 9 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

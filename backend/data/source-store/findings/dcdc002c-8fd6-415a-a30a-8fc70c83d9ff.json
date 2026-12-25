@@ -503,6 +503,67 @@
         "fetched_at": "2026-12-24T08:49:28Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ae74b90b0a8da5fc432318ce922475cedd72d213eaa8ea25e5f0566d89c28fe4",
+      "kind": "record",
+      "url": "https://gov.oregonlive.com/legislators/Courtney-Neron_Misslin",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "yea",
+      "motion": "voted yes on HB 4127 in the Oregon Senate (year not printed on page), payment for nonprofit reproductive health providers.",
+      "note": "voted yes on HB 4127 in the Oregon Senate (year not printed on page), payment for nonprofit reproductive health providers. The page says: Voted yes on HB 4127, Requires the Oregon Health Authority to adopt a payment mechanism to pay certain nonprofit reproductive health care providers that are not eligible to receive federal Medicaid funds for services provided to medical assistance recipients. Passed, 18-11",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "80166fe8e2fc1b2756605063a726c2fee31e1b454fa7c968675a5544c57e33ff",
+      "kind": "own-words",
+      "url": "https://www.courtneyfororegon.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She is also a steadfast defender of reproductive freedom and bodily autonomy, and Oregonians can count on her to protect access to abortion care, gender-affirming care, menopause care, comprehensive insurance coverage, and personal medical privacy.",
+      "note": "Campaign site Priorities page, third person, on abortion care access.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ec16fec89dbdbd6ba20b8654e6c43a0bf531ee80bac6c8f84a01e12cb89c3a12",
+      "kind": "own-words",
+      "url": "https://www.courtneyfororegon.com/meet-courtney",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As an educator, parent, and legislator, I’m listening to our communities and focusing on our future. As your State Senator, I'm dedicated to investing in quality education, making childcare affordable, improving community safety, addressing the cost of living, and protecting access to reproductive healthcare.",
+      "note": "Quote on campaign site, on protecting access to reproductive healthcare.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -621,6 +682,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Courtney Neron Misslin\" Oregon state senator campaign website issues abortion life reproductive rights; \"Courtney Neron Misslin\" Oregon state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Courtney Neron Misslin\" Oregon state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 14 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

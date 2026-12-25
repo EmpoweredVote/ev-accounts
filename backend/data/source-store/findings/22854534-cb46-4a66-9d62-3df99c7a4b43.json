@@ -1,6 +1,27 @@
 {
   "politician_id": "22854534-cb46-4a66-9d62-3df99c7a4b43",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b2f47a61efdcb10b6dd584c7361d9e7f9c688b8c3807f5efaa1ebc1a8701d40b",
+      "kind": "own-words",
+      "url": "https://www.ayannadavis.com/priorities-1/standing-up-for-civil-rights",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will work tirelessly to safeguard access to safe and legal abortion, expand reproductive health services for women coming to California to seek care, and support policies that uphold a woman's right to choose.",
+      "note": "From the priorities page of her Assembly campaign site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -127,6 +148,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ayanna Davis\" California assembly member campaign website issues abortion life reproductive rights; \"Ayanna Davis\" California assembly member candidate questionnaire voter guide answers abortion exceptions weeks; \"Ayanna Davis\" California assembly member abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 13 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

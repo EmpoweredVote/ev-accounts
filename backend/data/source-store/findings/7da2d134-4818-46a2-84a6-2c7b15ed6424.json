@@ -85,6 +85,46 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "03237b91fe72726222dc419684e1c3a9fa99275112974f377b4a1e708e1c5517",
+      "kind": "own-words",
+      "url": "https://osc.ct.gov/wp-content/uploads/2023/08/2023-01-Comptroller-Scanlon-Roe-v-Wade.pdf",
+      "date": "2023-01-22",
+      "date_precision": "day",
+      "passage": "Fifty years ago today, the Supreme Court ensured that American women would have a constitutional right to make their own health care and reproductive decisions. Last year, that same Court took that right away, forever altering our country and the lives of millions of women.",
+      "note": "His statement as state Comptroller on the 50th anniversary of Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "01347a43b13505a83b815197f13201318a57a2e387d6dcbe64095b1369dba573",
+      "kind": "own-words",
+      "url": "https://osc.ct.gov/wp-content/uploads/2023/08/2023-01-Comptroller-Scanlon-Roe-v-Wade.pdf",
+      "date": "2023-01-22",
+      "date_precision": "day",
+      "passage": "As Comptroller and the administrator of the state’s largest health plan, I will always protect and defend Connecticut’s reproductive freedom law and ensure that the women of our state continue to have the right to make their own health care decisions.",
+      "note": "Same statement, on Connecticut's reproductive freedom law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -162,6 +202,19 @@
       "found": 4,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sean Scanlon\" Connecticut Comptroller campaign website issues abortion life reproductive rights; \"Sean Scanlon\" Connecticut Comptroller candidate questionnaire voter guide answers abortion exceptions weeks; \"Sean Scanlon\" Connecticut Comptroller abortion interview OR debate OR statement ban weeks exceptions Roe viability); 18 pages listed, 12 opened, 6 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

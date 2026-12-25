@@ -42,6 +42,71 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "81ace19fde4c625a8c415ba2164c7ca4c91eef1cfdd3ad85900ebe25c4df9a8e",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/proyecto-que-impone-restricciones-al-aborto-supero-el-tramite-en-comision-senatorial/",
+      "date": "2022-03-29",
+      "date_precision": "day",
+      "passage": "El estado de derecho debe permanecer como está, lo dictaminado por Rowe v. Wade y los casos que le han seguido. La idea de continuar criminalizando, llevando la idea de que se debe criminalizar el aborto es muy peligrosa y como se ha demostrado en tiempos pasados y en otras jurisdicciones solamente va a llevar al aumeno en terminaciones hechas de forma insalubre. Embarazos no deseados deben prevenirse y si se trata de detener los abortos la mejor idea es evitando los embarazos no deseados con educación sexual, con acceso pleno a salud reproductiva, a métodos anticonceptivos, pero no la criminalización",
+      "note": "Senate committee statement opposing the 22-week restriction bill; wants Roe v. Wade to remain the law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e761ea3bfe163cec0de44b707c34ac5f460f8f557bfd96982974d509079e5ea8",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/062122.pdf",
+      "date": "2022-06-21",
+      "date_precision": "day",
+      "instrument_id": "PR-P-del-S-693-2022",
+      "act": "nay",
+      "motion": "Votación Final, P. del S. 693 (segundo informe), as amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PR Senate, Votación Final, P. del S. 693 (segundo informe), as amended, 2022-06-21: nay (tally 16–9); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f20a00fa4442153b230a60303a755a3fa28bbf6658dfbc2b372d707170c3158d",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/proyecto-que-impone-restricciones-al-aborto-supero-el-tramite-en-comision-senatorial/",
+      "date": "2022-03-29",
+      "date_precision": "day",
+      "passage": "Votaron en contra los senadores María de Lourdes Santiago Negrón, del Partido Independentista Puertorriqueño (PIP), Ana Irma Rivera Lassén del Movimiento Victoria Ciudadana (MVC) y el senador independiente, José Vargas Vidot",
+      "note": "voted against the committee report on the Senate bill restricting abortion at 22 weeks (2022).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -168,6 +233,19 @@
       "found": 2,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"María de Lourdes Santiago Negrón\" Puerto Rico state senator página oficial campaña propuestas aborto vida; \"María de Lourdes Santiago Negrón\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"María de Lourdes Santiago Negrón\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 7 pages listed, 5 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -1,6 +1,67 @@
 {
   "politician_id": "84f33004-e145-4ea7-8c73-c68e2a1048c2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "70e1f2c1db016424c333bdd3a70dfbbc27f1e89eae601ef85b5ffb06715a3f09",
+      "kind": "own-words",
+      "url": "https://www.illinoistreasurer.gov/TWOCMS/media/doc/feb2024_ivf-tribune.pdf",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "passage": "Now Alabama, Florida and Missouri want to take away a woman’s right to use IVF to have a child, emboldened by the U.S. Supreme Court’s 2022 disastrous Dobbs decision that took away the constitutional right to abortion.",
+      "note": "Op-ed by him as Illinois treasurer, on IVF and the Dobbs decision",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f558e138c038455b04d6c7850b6899b46be234226a8b4d8f8b68648edc16ca41",
+      "kind": "own-words",
+      "url": "https://www.illinoistreasurer.gov/TWOCMS/media/doc/feb2024_ivf-tribune.pdf",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "passage": "We are relieved that we live in a state that gives women reproductive freedom. Government should not deny women the medical help they need.",
+      "note": "Op-ed by him as Illinois treasurer",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d7a94b5d413aa1273a9270cf3709d8de5d1288b5a223416f6d46dea9a9bbea0d",
+      "kind": "own-words",
+      "url": "https://www.illinoistreasurer.gov/TWOCMS/media/doc/nov2023_suntimes_com__2023_11_21_ivf.pdf",
+      "date": "2023-11",
+      "date_precision": "unknown",
+      "passage": "This is why government should not make health care decisions for women.",
+      "note": "Op-ed by him as Illinois treasurer, on IVF and reproductive freedom",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -75,6 +136,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mike Frerichs\" Illinois Treasurer campaign website issues abortion life reproductive rights; \"Mike Frerichs\" Illinois Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Mike Frerichs\" Illinois Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 8 opened, 7 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -528,6 +528,48 @@
         "fetched_at": "2026-12-24T10:39:49.442Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "38a8bcc3806c2eaf746b87673423667bc643c354b15620bfb7fc3feb81afd59c",
+      "kind": "record",
+      "url": "https://www.hawaiipublicradio.org/local-news/2023-03-08/hawaii-state-senate-votes-to-protect-abortion-rights",
+      "date": "2023-03",
+      "date_precision": "unknown",
+      "act": "nay",
+      "motion": "voted no on SB 1 (2023), which protects abortion care and out-of-state patients and providers, in the Senate floor vote.",
+      "note": "voted no on SB 1 (2023), which protects abortion care and out-of-state patients and providers, in the Senate floor vote. The page says: Democratic Sen. Mike Gabbard and the only two Republicans, Sens. Kurt Fevella and Brenton Awa, voted no.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c81d70fe6ce8c5f0943f6c5689c7953498aea63f8d59f3fbc50c877be93486ee",
+      "kind": "record",
+      "url": "https://www.hawaiipublicradio.org/local-news/2023-02-02/senate-advances-bill-that-would-protect-out-of-state-patients-seeking-abortions",
+      "date": "2023-02",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "lone no vote in committee on SB 896 and SB 1 (2023), bills protecting abortion providers and out-of-state patients.",
+      "note": "lone no vote in committee on SB 896 and SB 1 (2023), bills protecting abortion providers and out-of-state patients. The page says: Both bills passed the committee hearing with amendments, with four votes in favor and one in opposition. First-term Republican Sen. Brenton Awa of Oʻahu was the lone \"no\" vote.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -712,6 +754,19 @@
       "found": 1,
       "at": "2026-12-24T10:39:49.442Z",
       "by": "e33-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Brenton Awa\" Hawaii state senator campaign website issues abortion life reproductive rights; \"Brenton Awa\" Hawaii state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Brenton Awa\" Hawaii state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 9 opened, 7 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

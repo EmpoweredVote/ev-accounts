@@ -1,6 +1,47 @@
 {
   "politician_id": "59913e3d-e2fe-53bd-892f-241903245f03",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e30a512544d130f4c80fd6a51a7d0196b8814eb084e4f3e56132c9825bee149d",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/politics/election/bucks-county-2026-midterm-voter-issues-abortion-affordability-20260908.html",
+      "date": "2026-09",
+      "date_precision": "unknown",
+      "passage": "They want to protect reproductive freedom,",
+      "note": "Quoted in a news article on state Senate District 6 race, about voters and reproductive freedom.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "38ac707faf7c3138151331c336c4ec1537f5de67dfc298de18132c3873ef92d9",
+      "kind": "own-words",
+      "url": "https://player.captivate.fm/episode/b05c553b-91e1-45af-bf89-a6c6188b37ef",
+      "date": "2026-04-19",
+      "date_precision": "day",
+      "passage": "worry for my kids, I work for all kids, that they should have access to be able to do what they want to do with their own bodies and their own health needs.",
+      "note": "Podcast transcript line spoken by her, about reproductive health care access.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -118,6 +159,19 @@
       "found": 0,
       "at": "2026-12-24T12:56:53Z",
       "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Eileen Hartnett Albillar\" Pennsylvania state senator campaign website issues abortion life reproductive rights; \"Eileen Hartnett Albillar\" Pennsylvania state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Eileen Hartnett Albillar\" Pennsylvania state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 4 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

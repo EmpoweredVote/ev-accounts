@@ -557,6 +557,67 @@
           "sha256": "02cd898b51e0ded74f685f5c34f8064269f5a91c69fcf5dabf2c391146d0ff2e"
         }
       }
+    },
+    {
+      "id": "b6175d279eb0eaae40b4d3b9e741fca8a985e55a52863241943275b16935fede",
+      "kind": "own-words",
+      "url": "https://kevinjmccabe.com/issues-positions/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I believe that life begins at conception.",
+      "note": "Own campaign site, Life at Conception position.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b5408b72881aee798b4fef55e40ca31112e6cf3229574210e06502f946a68087",
+      "kind": "own-words",
+      "url": "https://kevinjmccabe.com/issues-positions/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I firmly believe in the sanctity of human life and I will operate from that belief, working to convince others of its veracity through my debates, policy discussions and voting positions.",
+      "note": "Own campaign site, Life at Conception position.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0da4ca2bd37060e689975555b5cbab9be3fa4b4c1c98fe637e1b70c385b5150d",
+      "kind": "record",
+      "url": "https://thealaskacurrent.com/?p=19167",
+      "date": "2024-02",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "Sponsored HB107 (2024), a bill defining life and person; quote is his remark about it as state representative.",
+      "note": "Sponsored HB107 (2024), a bill defining life and person; quote is his remark about it as state representative. The page says: It’s not the intent of this bill to send storm troopers into an abortionist’s office. That’s not the intent of this bill. This bill … is designed to define life and person.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -681,6 +742,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kevin McCabe\" Alaska state representative campaign website issues abortion life reproductive rights; \"Kevin McCabe\" Alaska state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Kevin McCabe\" Alaska state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 20 pages listed, 13 opened, 7 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "3951f2ba-ede0-5d9a-9922-c2e0d519ab63",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5d2d957f706f2317d18146f7471d6a8bca53862057c1b9734054c142f419b73b",
+      "kind": "own-words",
+      "url": "https://player.captivate.fm/episode/4c9d288a-f1e7-4c86-8207-dbcb2b0f9a43",
+      "date": "2026-05-31",
+      "date_precision": "day",
+      "passage": "No, and I'm proud to be endorsed by Planned Parenthood, PA, And I just think, you know, as a doctor, I'm sure you saw what was happening after Roe was overturned in some of these southern, you know, some of these states and women dying in emergency rooms. you know, we don't want to see It gets in the way of medicine and people's healthcare.",
+      "note": "Podcast interview answer on banning reproductive rights and Roe being overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -118,6 +139,19 @@
       "found": 0,
       "at": "2026-12-24T12:56:53Z",
       "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Bryan Allen\" Pennsylvania state representative campaign website issues abortion life reproductive rights; \"Bryan Allen\" Pennsylvania state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Bryan Allen\" Pennsylvania state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 4 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -102,6 +102,46 @@
         "fetched_at": "2026-12-24T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1ef68cabc93d68f94529eb119392267b98621a5e4dc7199277080861ce803170",
+      "kind": "own-words",
+      "url": "https://cbsnews.com/minnesota/news/wisconsin-senate-candidate-sarah-godlewski-slams-ron-johnson-on-abortion",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Overturning Roe v Wade. Reinstating Wisconsin's cruel abortion ban. And putting doctors in jail.",
+      "note": "Line in her own Senate campaign ad, spoken at the Supreme Court, about a possible Roe reversal and the state's 1849 ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5c6aae348b1f400757f4e1ff52fe8effb2251a7c154376b75ab5d59c09819597",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/?p=656571",
+      "date": "2022-05-02",
+      "date_precision": "day",
+      "passage": "We have had almost 50 years to codify Roe into law. Enough is enough.",
+      "note": "Her statement as a U.S. Senate candidate (then state treasurer) on codifying Roe.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -204,6 +244,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sarah Godlewski\" Wisconsin Lieutenant Governor campaign website issues abortion life reproductive rights; \"Sarah Godlewski\" Wisconsin Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Sarah Godlewski\" Wisconsin Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 5 opened, 9 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

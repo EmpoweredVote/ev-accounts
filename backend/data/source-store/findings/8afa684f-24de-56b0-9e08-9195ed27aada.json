@@ -260,6 +260,27 @@
         "fetched_at": "2026-12-24T12:56:53Z",
         "method": "api"
       }
+    },
+    {
+      "id": "232f0905af07cb4a0502dc14b83738b5e465c1c9991c6411495f0c9d793f840c",
+      "kind": "record",
+      "url": "https://mycharisma.com/culture/fellow-dems-attack-florida-rep-on-pro-life-stance/",
+      "date": "2011-05-06",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "as a freshman Florida House member from Miami, spoke on the House floor on April 21, 2011 in support of an ultrasound-before-abortion bill (reporter's account; no bill number printed).",
+      "note": "as a freshman Florida House member from Miami, spoke on the House floor on April 21, 2011 in support of an ultrasound-before-abortion bill (reporter's account; no bill number printed). The page says: Campbell, a wife and mother of five children—who just so happens to work as a nurse—rose in passionate support for the pro-life bill that requires ultrasounds before abortions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -380,6 +401,19 @@
       "found": 6,
       "at": "2026-12-24T12:56:53Z",
       "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Daphne Campbell\" Florida state representative campaign website issues abortion life reproductive rights; \"Daphne Campbell\" Florida state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Daphne Campbell\" Florida state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 5 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

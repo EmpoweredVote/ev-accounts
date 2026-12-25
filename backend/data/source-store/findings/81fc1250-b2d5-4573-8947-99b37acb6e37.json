@@ -70,6 +70,86 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bf592e6ae8699cfbc17d65ab51adc8f40ef5e3e554db4da55029088521a40f8c",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/elections/candidate-questionnaire-jonah-garson-primary-2022/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "No. As Representative, I will fight to defeat any new legislation undermining abortion rights. The right to an abortion should be guaranteed, without interference from politicians and regardless of a person’s background or ability to pay.",
+      "note": "2022 questionnaire answer as a candidate for NC House District 56, asked about limits on abortion after Roe.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c71158073cee1debb60add8556949f8d25fd61907181048d5e897eadbe42ba42",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/elections/candidate-questionnaire-jonah-garson-primary-2022/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will vehemently advocate for the repeal of recently-enacted anti-abortion laws, including pretextual restrictions on where abortions can be performed and by whom; dangerous restrictions on abortions to protect the health of the pregnant person; mandatory, state-directed “counseling” designed to discourage abortions and a 72-hour waiting period for receiving abortion care; a ban on the use of telemedicine to care for patients using oral medication for abortion; and insurance restrictions that broadly deny coverage for abortion care.",
+      "note": "Same 2022 questionnaire answer as a candidate for NC House, on repealing existing restrictions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "53a723bc659f67f3de2fcee208107abf74653fa40ee44d3d5cfcb556d03f9c11",
+      "kind": "own-words",
+      "url": "https://www.jonahgarson.com/on-the-issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Fight to guarantee the right to an abortion in our state constitution, and to repeal existing barriers to abortion enacted by the MAGA-controlled General Assembly.",
+      "note": "Campaign site for NC Senate, reproductive healthcare section.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d5a8b261340165eef0ae21106f464d54c7357877c9aaafa06b721e84f06654c",
+      "kind": "own-words",
+      "url": "https://www.jonahgarson.com/on-the-issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Work to defeat any legislation undermining the right to choose.",
+      "note": "Campaign site for NC Senate, reproductive healthcare section.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -171,6 +251,19 @@
       "found": 1,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jonah Garson\" North Carolina state senator campaign website issues abortion life reproductive rights; \"Jonah Garson\" North Carolina state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Jonah Garson\" North Carolina state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 8 opened, 3 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

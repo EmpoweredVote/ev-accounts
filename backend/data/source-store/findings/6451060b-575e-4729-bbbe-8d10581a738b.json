@@ -281,6 +281,46 @@
         "fetched_at": "2026-12-24T18:00:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cae60b251f3fe422d14214bae8747d28a3a2f8ee7f427306e0ca2bbbdc4b1883",
+      "kind": "own-words",
+      "url": "https://www.amishforarizona.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Amish believes that only a woman and her provider should make decisions about reproductive healthcare. That’s why he worked across the aisle in the Arizona State Legislature to protect access to the abortion drug mifepristone. Dr. Shah has a 100% pro-choice voting record, and he will continue protecting a woman’s right to choose in Congress by codifying Roe v. Wade.",
+      "note": "Campaign site issues page on reproductive care, mifepristone and codifying Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2b57c57a58c105c07c32133dce996ff5d2c82ee7b7299415e9f50a48db18c602",
+      "kind": "own-words",
+      "url": "https://coppercourier.com/news/politics/abortion-in-arizona-race/",
+      "date": "2026-08",
+      "date_precision": "unknown",
+      "passage": "In the state House, Shah voted against 2022 Republican-sponsored legislation that sought to ban abortion.",
+      "note": "as a state House member he voted against a 2022 abortion ban bill (bill number not printed).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -312,6 +352,19 @@
       "found": 10,
       "at": "2026-12-24T14:44:01.576Z",
       "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Amish Shah\" Arizona Congress campaign website issues abortion life reproductive rights; \"Amish Shah\" Arizona Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Amish Shah\" Arizona Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 11 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

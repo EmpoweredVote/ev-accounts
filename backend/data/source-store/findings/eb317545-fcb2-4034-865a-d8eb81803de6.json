@@ -41,6 +41,66 @@
         "fetched_at": "2026-10-31T00:47:58.405Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "fd921c332260087b46ab963f7620ef1dba0d7e5ee622a579c694d7247b2fb2ba",
+      "kind": "own-words",
+      "url": "https://jimowles.org/news/candidate-answers-to-joldc-brad-lander-for-us-congress-ny-10-2026",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In Congress, I will fight to codify a right to an abortion and repeal the Hyde Amendment",
+      "note": "His answer to a club questionnaire for the NY-10 race.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ccb0133aad0e047d86664c0c9e1723595c81eb388cbac99cfc34c7a0bb939543",
+      "kind": "own-words",
+      "url": "https://www.plannedparenthoodaction.org/planned-parenthood-greater-new-york-action-fund/take-action/nyc-mayoral-guide",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Sexual and reproductive healthcare – including access to abortion – is a human right. As Mayor, I’ll fight like hell to protect it.",
+      "note": "His answer to a mayoral voter guide questionnaire, while NYC Comptroller.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "24b9584111e8186eb7d912e81445c1abef30780320aa75166713bc0845a054be",
+      "kind": "own-words",
+      "url": "https://comptroller.nyc.gov/newsroom/statement-by-nyc-comptroller-lander-on-dobbs-v-jackson-supreme-court-decision/",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "The Supreme Court has turned back the clock on abortion access despite broad nationwide support for abortion rights. Overturning Roe jeopardizes the lives and futures of millions of people.",
+      "note": "Statement as NYC Comptroller on the Dobbs v. Jackson decision.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -70,6 +130,19 @@
       "found": 2,
       "at": "2026-10-31T00:47:58.405Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Brad Lander\" New York Congress campaign website issues abortion life reproductive rights; \"Brad Lander\" New York Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Brad Lander\" New York Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 18 pages listed, 18 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

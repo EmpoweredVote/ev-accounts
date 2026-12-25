@@ -20,6 +20,66 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "68e39aa919adfbf1310ce061ca356fec6fc314d6cf5a6e5b30e84c9af480cf85",
+      "kind": "own-words",
+      "url": "https://www.alfonsoforwisconsin.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Like our Founding Fathers, Michael believes every person has an inherent right to life—from conception to natural death. He applauds President Trump, without whom Roe v. Wade would not have been overturned, restoring states’ ability to protect the unborn.",
+      "note": "Campaign site issues page, third person, 'Pro Life' section.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d22c41b798e106e0ded72612b798aa0a8d5f856b9a9b05018235e379f0c828c8",
+      "kind": "own-words",
+      "url": "https://www.alfonsoforwisconsin.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Michael strongly opposes Democrats’ efforts to expand dangerous mail-in abortion pills.",
+      "note": "Campaign site issues page, about abortion pills by mail.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0d2a36b3663b16947367dec4c3ba9e3303b3ddb79bea749d4942562ba45c5966",
+      "kind": "own-words",
+      "url": "https://www.alfonsoforwisconsin.com/media/",
+      "date": "2026-10",
+      "date_precision": "unknown",
+      "passage": "Life is sacred, the people of Northern Wisconsin know it, and in Congress I will always vote to protect it.",
+      "note": "Quoted in campaign release on Wisconsin Right to Life endorsement, October 2026.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -52,6 +112,19 @@
       "found": 1,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michael Alfonso\" Wisconsin Congress campaign website issues abortion life reproductive rights; \"Michael Alfonso\" Wisconsin Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Michael Alfonso\" Wisconsin Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 18 pages listed, 12 opened, 6 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

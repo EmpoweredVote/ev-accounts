@@ -1,6 +1,27 @@
 {
   "politician_id": "75a41cdb-5de7-4d16-ac3d-1c03fb4705aa",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f1ef74c5f8ea866041797014390b81820939e39872e3123b8c5cc624c737f514",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/con-testimonios-de-lideres-religiosos-y-polemico-video-inician-vistas-sobre-el-aborto-en-la-camara/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "en contra del aborto en todas sus etapas",
+      "note": "Reported statement at a Puerto Rico House hearing on abortion bills (2022 article).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -123,6 +144,19 @@
       "found": 0,
       "at": "2026-12-24T12:56:53Z",
       "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Estrella Martínez Soto\" Puerto Rico state representative página oficial campaña propuestas aborto vida; \"Estrella Martínez Soto\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Estrella Martínez Soto\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 10 pages listed, 5 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "cd97be85-d6cf-4d08-ab0b-415a06d69d8c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "39ca97ada5ce4fd3eb1847c879f65ba5c3b7300d16b23b285b5b8bbbade6b850",
+      "kind": "own-words",
+      "url": "https://montanafreepress.org/2021/03/31/on-the-governors-behalf/",
+      "date": "2021-03-31",
+      "date_precision": "day",
+      "passage": "Native American children to wear braids in school, Sikhs to wear turbans in the military, and Christian employers to refuse to cover abortions under their health insurance policies.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -95,6 +116,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kristen Juras\" Montana Lieutenant Governor campaign website issues abortion life reproductive rights; \"Kristen Juras\" Montana Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Kristen Juras\" Montana Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 2 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -1,6 +1,72 @@
 {
   "politician_id": "43e43a91-9e39-4cf5-b8d6-6c0f857b8033",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8f5f12a7c6c91c1d5c9cc0ba4c6f0e7826e430b2b0a4bee4337dbdf7fdfd0990",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/proyecto-que-impone-restricciones-al-aborto-supero-el-tramite-en-comision-senatorial/",
+      "date": "2022-03-29",
+      "date_precision": "day",
+      "passage": "El fin de esta medida es que en Puerto Rico como nunca se ha regulado por la vía legislativa el tema del aborto, actualmente en nuestro país se llevan a cabo abortos ya cuando hay niños en el vientre que son viables, que pudiesen sobrevivir fuera del vientre de la madre",
+      "note": "Spoken as Senate committee chair about the Senate bill that restricts abortion at 22 weeks (viability).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "10e67396e5069b32a01b01b1f9782acddc8496924133308e963e99448661389d",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/062122.pdf",
+      "date": "2022-06-21",
+      "date_precision": "day",
+      "instrument_id": "PR-P-del-S-693-2022",
+      "act": "yea",
+      "motion": "Votación Final, P. del S. 693 (segundo informe), as amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PR Senate, Votación Final, P. del S. 693 (segundo informe), as amended, 2022-06-21: yea (tally 16–9); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1e485e5e12486244e0349d320a1d55e07c363f39cdf0a788b164a46e63f555df",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/proyecto-que-impone-restricciones-al-aborto-supero-el-tramite-en-comision-senatorial/",
+      "date": "2022-03-29",
+      "date_precision": "day",
+      "passage": "La senadora del Proyecto Dignidad, Joanne Rodríguez Veve, quien preside la Comisión de Asuntos de Familia y Vida, fue una de las autoras de la controvertible medida que busca limitar la terminación de los embarazos.",
+      "note": "photo caption names her as one of the authors of the Senate bill (Proyecto del Senado 693, 2022) restricting abortion at 22 weeks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -141,6 +207,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Joanne Rodríguez Veve\" Puerto Rico state senator página oficial campaña propuestas aborto vida; \"Joanne Rodríguez Veve\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Joanne Rodríguez Veve\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 13 pages listed, 7 opened, 6 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

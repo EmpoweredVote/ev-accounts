@@ -4279,6 +4279,46 @@
           "sha256": "8503247b77426fc2dcd0398f922feee742aa5caff2eb561efa292dafc4ed96f7"
         }
       }
+    },
+    {
+      "id": "a4836d128d7d9c7ac21538f5e64cfe281b8a3a37273df86937af17023ffeda07",
+      "kind": "own-words",
+      "url": "https://www.tehama.gov/wp-content/uploads/2026/03/Tehama-SOQ-2026-McGuire-Final-.pdf",
+      "date": "2026-03",
+      "date_precision": "unknown",
+      "passage": "In Congress, I’ll defend California, stand up for our Democracy, hold ICE accountable, repeal trillions in tax cuts for billionaires, fight for Healthcare for All, guarantee reproductive rights, and always stand up to Donald Trump.",
+      "note": "His statement of qualifications as a congressional candidate; reproductive rights named without details.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f5409177ed76a12ef918bf057dc621382e6946ec8f0e7274a5ce27674df91d2a",
+      "kind": "own-words",
+      "url": "https://www.tehama.gov/wp-content/uploads/2026/03/Tehama-SOQ-2026-McGuire-Final-.pdf",
+      "date": "2026-03",
+      "date_precision": "unknown",
+      "passage": "When Trump took healthcare away from working families, I took decisive action to keep rural hospitals and Planned Parenthood centers open.",
+      "note": "Same statement, about his actions as a state senator and Senate leader.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4310,6 +4350,19 @@
       "found": 141,
       "at": "2026-12-24T14:44:01.576Z",
       "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mike McGuire\" California Congress campaign website issues abortion life reproductive rights; \"Mike McGuire\" California Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Mike McGuire\" California Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 5 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

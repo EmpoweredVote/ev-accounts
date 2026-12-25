@@ -42,6 +42,46 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a12deb05946a22b61af9d536a0791f776055df396e486f6527228d0cacf7f94c",
+      "kind": "own-words",
+      "url": "https://www.sanjuandailystar.com/post/pip-governing-administration-wants-to-criminalize-abortion",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "This is not an isolated measure, but rather it joins other initiatives by the NPP that seek to impose state control over women’s bodies, disregarding public health and human rights considerations,",
+      "note": "Quoted in a news article on opposing the governor's bills (HB 1025, SB 923) to treat the unborn as a person under the murder law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a12327a88d6ed12b19ff3e4a858fb59ca7727381c73edfdac0a672b7adcbdd5e",
+      "kind": "own-words",
+      "url": "https://www.sanjuandailystar.com/post/pip-governing-administration-wants-to-criminalize-abortion",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Given the legal questions that would arise with the approval of these bills, the door is opened to judicial interpretations that could result in extremely serious restrictions on women’s rights. In any case, this possibility could have a deterrent effect, ultimately exposing women to clandestine abortions in unsanitary conditions, risking their lives.",
+      "note": "Quoted in a news article on HB 1025 and SB 923 (unborn as a person under the murder law).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -166,6 +206,19 @@
       "found": 2,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Adriana Gutiérrez Colón\" Puerto Rico state representative página oficial campaña propuestas aborto vida; \"Adriana Gutiérrez Colón\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Adriana Gutiérrez Colón\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 9 pages listed, 6 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

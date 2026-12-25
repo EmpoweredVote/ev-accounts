@@ -40,6 +40,66 @@
         "fetched_at": "2026-12-24T16:47:28Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0fa9caabd71cd8782dddf8b92ebc92609b31ed1c50013d07776363fbdc3ee733",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/David_Wasinger",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Passionate about 2nd Amendment rights, the Pro-Life movement, and Securing the Border",
+      "note": "His own answer to a candidate profile question on policy passions",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "caf77ce74a408ef88c57d059ff66dde93677aaf1eac786d1c178bd27d519c741",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/David_Wasinger",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "defending the rights of the unborn",
+      "note": "Campaign biography text on his candidacy",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3a90ca1d71010c9ec9e288048dcbe9f1ece6c5fd01371268ec95f4f61eaa80eb",
+      "kind": "own-words",
+      "url": "https://ltgov.mo.gov/?p=328",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "protecting the unborn",
+      "note": "Lieutenant Governor's office biography page, about his upbringing and values",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -158,6 +218,19 @@
       "found": 2,
       "at": "2026-12-24T16:47:28Z",
       "by": "person-pages test, three searches with no topic word (step 3)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"David Wasinger\" Missouri Lieutenant Governor campaign website issues abortion life reproductive rights; \"David Wasinger\" Missouri Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"David Wasinger\" Missouri Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 7 opened, 7 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

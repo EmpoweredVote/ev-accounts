@@ -1,6 +1,47 @@
 {
   "politician_id": "11277b0a-a4a9-4e44-a85e-b636473c1a36",
-  "findings": [],
+  "findings": [
+    {
+      "id": "88cad2f086984fdaf305907cf4cf7b48e23903d25d2c3167a785931f31a50288",
+      "kind": "own-words",
+      "url": "https://keystonenewsroom.com/story/stelson-wins-pa-10-primary/",
+      "date": "2024-04",
+      "date_precision": "unknown",
+      "passage": "That is one of the first things I will do in Congress, try to recodify Roe v. Wade,",
+      "note": "Said to supporters after winning the 2024 primary for Pennsylvania's 10th District.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4b616d9593c09ae0c6b69d9397307de518fb360cc5fadec2e0b44e945d29f0ab",
+      "kind": "own-words",
+      "url": "https://keystonenewsroom.com/story/stelson-wins-pa-10-primary/",
+      "date": "2024-04",
+      "date_precision": "unknown",
+      "passage": "This is not something that is negotiable.",
+      "note": "Said to supporters on primary night 2024, about protecting reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +72,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Janelle Stelson\" Pennsylvania Congress campaign website issues abortion life reproductive rights; \"Janelle Stelson\" Pennsylvania Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Janelle Stelson\" Pennsylvania Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 3 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

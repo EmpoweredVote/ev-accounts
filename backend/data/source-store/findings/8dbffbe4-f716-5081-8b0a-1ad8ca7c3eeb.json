@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0d00e053e0d084df93c5f9764c69fb5417457b4aeda836f6bf5db0a8aa1810d7",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2022/09/candidate-qa-state-house-district-39-corey-rosenlee/",
+      "date": "2022-09",
+      "date_precision": "unknown",
+      "passage": "The poll also found that 89% of respondents support affordable health care, 72% agree with a woman’s right to choose, and 88% support universal background checks for gun purchases.",
+      "note": "Civil Beat candidate Q&A, House District 39: cites a poll on a woman's right to choose",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -133,6 +153,19 @@
       "found": 1,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Corey Rosenlee\" Hawaii state representative campaign website issues abortion life reproductive rights; \"Corey Rosenlee\" Hawaii state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Corey Rosenlee\" Hawaii state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 8 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

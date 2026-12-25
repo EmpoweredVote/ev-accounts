@@ -123,6 +123,46 @@
         "fetched_at": "2026-12-24T13:39:55Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bb0a51cc75a5ddb89d1b8dcc604713f1bbd437d90e4ccd47937b750304d8307e",
+      "kind": "own-words",
+      "url": "https://votejohnwahl.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "John is proudly and unapologetically pro-life. He believes that every child — born and unborn — is a precious gift from God. He supports policies that protect the sanctity of life, support expecting mothers, and promote adoption as a life-affirming option.",
+      "note": "Text of his Lieutenant Governor campaign site, issues page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0d8af2a6669c8c9f5f38bf2005f756a0d8d3fc794726942d9dbf57be9806d1e3",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/algop-chair-dod-abortion-policy-disrespectful-to-the-taxpayer",
+      "date": "2023-08-11",
+      "date_precision": "day",
+      "passage": "For us this is a clear thing because it’s not just about protecting the lives of the unborn, which is probably the most important issue you have",
+      "note": "As Alabama Republican Party chairman, on a radio/TV show about military abortion-travel funding and the Hyde Amendment.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -155,6 +195,19 @@
       "found": 6,
       "at": "2026-12-24T13:39:55Z",
       "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"John Wahl\" Alabama Lieutenant Governor campaign website issues abortion life reproductive rights; \"John Wahl\" Alabama Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"John Wahl\" Alabama Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 8 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }
