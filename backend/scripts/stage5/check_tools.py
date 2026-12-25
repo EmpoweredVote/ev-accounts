@@ -1626,6 +1626,24 @@ def recipe_counts_disagreements_in_the_federal_crosscheck_file(t):
 
 
 @check
+def recipe_keeps_a_local_batch_to_the_states_of_its_unit(t):
+    """fossil-fuels step 13 (2026-12-24): a batch with the unit local:wa got every coded local person of every state in
+    pids.txt (65 for a batch of one). The state filter ran for level state only. A unit of several states keeps each of
+    them, and a unit that names no state (an old local batch) keeps the whole level."""
+    os.makedirs(f'{t}/codes'); os.makedirs(f'{t}/b'); sys.path.insert(0, TOOLS)
+    import importlib; rr = importlib.import_module('run_recipe'); importlib.reload(rr)
+    sys.path.remove(TOOLS)
+    people = [('p-wa', 'local', 'WA'), ('p-ca', 'local', 'CA'), ('p-or', 'local', 'OR'), ('p-wa-state', 'state', 'WA')]
+    open(f'{t}/r.tsv', 'w').write('politician_id\tlevel\tstate\n' + ''.join('\t'.join(x) + '\n' for x in people))
+    for i, _, _ in people: open(f'{t}/codes/{i}.json', 'w').write('{}')
+    got = lambda unit, level='local', state='WA': rr.write_pids({'codes': f'{t}/codes', 'stage5': t, 'roster': f'{t}/r.tsv', 'level': level, 'unit': unit, 'state': state}, f'{t}/b')
+    assert got('local:wa') == ['p-wa'], got('local:wa')
+    assert got('local:ca,local:or', state='US') == ['p-ca', 'p-or'], 'every state of the unit'
+    assert got('local') == ['p-wa', 'p-ca', 'p-or'], 'no state named: the whole level, as before'
+    assert got('state:wa', 'state') == ['p-wa-state']
+
+
+@check
 def recipe_keeps_an_earlier_pass_of_step_0_aside(t):
     """Colorado co-01 (2026-11-19): three codes changed in a round after the recipe had started; step 0 from the start
     stopped because the writer refuses to overwrite research-stage5-0.csv, and a session renamed files by hand. The

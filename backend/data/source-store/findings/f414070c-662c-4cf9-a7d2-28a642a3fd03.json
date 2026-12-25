@@ -208,6 +208,35 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d9bd07a57b90c63cc9b1a86050b47c60b4cd8f506e86ce37593a2aff9c8da469",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2021/bills/static/SCR008.html",
+      "date": "2021-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-SCR-8-2021",
+      "act": "nay",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2021-03-05: nay (tally 55–16); census gate: none.",
+      "subjects": [
+        "Presses the federal government to hold the lease sales the law requires"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-22T20:18:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SCR-8-2021.enrolled.txt",
+          "sha256": "173a70a2ed79a5c6a44b92147b524b5bf0b6d9b01387be9f6ff3842dfcb22d10"
+        }
+      }
     }
   ],
   "searches": [

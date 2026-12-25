@@ -25,6 +25,35 @@
         "fetched_at": "2026-12-24T09:16:23.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7ffcf83e7da88a9ec2d874f0207ee64b6de9d850f43c0960d23d5a58bd898c4c",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2013/bills/SRESF/SR0041.html",
+      "date": "2013-03-28",
+      "date_precision": "day",
+      "instrument_id": "IN-SR-41-2013",
+      "act": "yea",
+      "motion": "Senate - Second reading: adopted Roll Call 328: yeas 44, nays 4",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "IN Senate, Senate - Second reading: adopted Roll Call 328: yeas 44, nays 4, 2013-03-28: yea (tally 44–4); census gate: near-unanimous.",
+      "subjects": [
+        "Urges federal tax, regulatory and access policies that support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T00:35:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-SR-41-2013.introduced.txt",
+          "sha256": "a96beef6f3655a3dbe44e714422eb9d24716f00a03086798276df733d53f8b73"
+        }
+      }
     }
   ],
   "searches": [
