@@ -47,6 +47,9 @@ batch-write
                       rule), an id in <batch>/held.txt or moved.txt, or a person of an OPEN `bill-split` item in
                       <research>/waiting.jsonl (last line per id wins; open = closed is null; no file = no items).
                       <research> is --research, else the parent of <stage5>.
+  plain-words         no placed person's reasoning in research.csv holds one of our working words ("rung", "ladder",
+                      "counted act") outside a quotation. Voters read that text. Blanks are not judged: their explanation
+                      (section 7b) replaces it.
 batch-approve
   write-and-readback  today's standing_yes.py approve conditions, unchanged. examined = rows of the newest read-back.
   draft-season        as above.
@@ -497,6 +500,22 @@ def names_at_levels(x, levels, names):
     return {n for n in names if mine.get(n.strip(), at[n.strip()]) & set(levels)}
 
 
+OFFICE_WORDS = re.compile(r'\brungs?\b|\bladder\b|\bbill table\b|\bcounted (?:yes |no )?(?:acts?|votes?|record)\b|\bnear-unanimous\b|\bmulti-subject\b', re.I)
+def c_plain(x):
+    """OFFICE_WORDS is the list of officeWords() in scripts/lib/stage5RecordRule.ts; check_tools.py compares the two."""
+    import csv
+    p = os.path.join(x.b, 'research.csv')
+    if not os.path.exists(p): blind('research.csv is missing.')
+    rows = list(csv.DictReader(open(p, newline='')))
+    seated = [r for r in rows if (r.get('value') or '').strip() not in ('', '0')]
+    bad = []
+    for r in seated:
+        m = OFFICE_WORDS.search(re.sub(r'"[^"]*"|\u201c[^\u201d]*\u201d', '""', r.get('reasoning') or ''))
+        if m: bad.append(f'{r.get("full_name", "")} ("{m.group(0)}")')
+    return not bad, len(rows), (f'{len(bad)} placed text(s) use our working words, which voters would read; reword them in research.csv and run the recipe again: '
+                                + '; '.join(bad[:6])) if bad else f'none of {len(seated)} placed text(s) uses our working words'
+
+
 def c_own_words(x):
     import csv
     p = os.path.join(x.b, 'research.csv')
@@ -644,7 +663,8 @@ def c_audit(x):
 
 CONDITIONS = {
     'batch-write': [('switch', c_switch), ('recipe-checks', c_recipe), ('desk-check', c_desk), ('draft-season', c_draft),
-                    ('early-check-passed', c_early), ('no-held-person', c_held)],
+                    ('early-check-passed', c_early), ('no-held-person', c_held),
+                    ('plain-words', c_plain)],
     'batch-approve': [('switch', c_switch), ('write-and-readback', c_approve), ('draft-season', c_draft),
                       ('own-words-skipped-unless-blind-check-passed', c_own_words)],
     'summary-write': [('switch', c_switch), ('check-db-after-assemble', c_check_db_after), ('check-db-counts-match-preview', c_counts),
