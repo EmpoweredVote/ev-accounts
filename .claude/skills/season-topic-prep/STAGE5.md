@@ -95,7 +95,9 @@ No one else. The general election is 2026-11-03:
   are called. Georgia and Louisiana runoffs stay active until December. "Drop" means **do not search or code** them
   from here on. 🔴 Anything already written for a person who then loses **stays**: never remove their outcome, passage
   or review rows (RULINGS.md "A loser's written research stays"). A close race may be written before it is called on
-  the runner's say-so.
+  the runner's say-so. 🔴 Before a topic is closed, read every `<stage5>/<xx>/come-back.tsv` (`results_scope.py`): sitting
+  officials left out of the state list who won a federal seat, or whose race was not called. On fossil-fuels nobody had
+  taken them up again (2026-12-24).
 - `leaving = yes` only when the official's own seat has an upcoming race (before 2027) with live candidates on file
   and they are not one of them. `leaving = unknown` means the race data cannot say (no race on file for the seat,
   or no candidates loaded for it; 2026-10-22: Massachusetts has 200 state races on file and 4 candidates). Report
@@ -729,7 +731,7 @@ prints no party by the names. Otherwise cite a LegiScan line instead. The legisl
 |---|---|---|
 | WI | Assembly roll calls print a party letter by each name | LegiScan lines |
 | NC | roll calls print party headings and surnames only | LegiScan lines, matched by bill, date and motion |
-| AZ | the vote API prints `"Party":"R"` by each name (the sweep misses it) | LegiScan lines |
+| AZ | the vote API prints `"Party":"R"` by each name (the sweep misses it) | LegiScan lines. To compare a House vote with an official record: the House Journal of each year, a PDF at `azhouse.gov/HouseJournals/<year> House Journal.pdf`, open to bots (2026-12-24); `apps.azleg.gov` bars them |
 | MI | journal snippets mis-decoded, or cut from the attendance list | LegiScan lines |
 | IN | iga.in.gov is a JavaScript app to a plain fetch; the official MyIGA API reads it (2026-11-02) | official roll-call lines (`iga-votes.ts`, below); LegiScan as before when `IGA_API_KEY` is unset |
 | MA | House roll-call PDFs print a vote mark and a surname only (an initial where two share it); LegiScan has no record of some House roll calls | official roll-call lines (`ma-rollcall-votes.ts`, below). With `votes: ma`, sponsor lines are not looked up: when the gate says a co-sponsored bill page has no snippet, cite the same bill's official PDF (`/Bills/<court>/<bill>.pdf`), whose sponsor table names the person (2026-12-23) |

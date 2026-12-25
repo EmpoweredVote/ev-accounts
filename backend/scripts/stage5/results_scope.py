@@ -27,7 +27,8 @@ runner 2026-11-15); a candidate in an uncalled state race is close; a winner wit
              "not_up": {"<office id>": "<why this seat is not on the ballot>"}}
             Every entry is a judgment someone made: say who and when in a "_why" key beside it.
 
-Writes <out>/scope.tsv, <out>/keep-ids.txt, close-ids.txt, norecord-ids.txt, and <batches>/<xx>-ids.txt and
+Writes <out>/scope.tsv, <out>/keep-ids.txt, close-ids.txt, norecord-ids.txt, <out>/come-back.tsv (sitting members left
+out today who are owed a result later: won a federal seat, or race not called), and <batches>/<xx>-ids.txt and
 <xx>-roster.tsv (the keep rows; a new winner with no roster row gets one built from the race). Prints the counts and
 every line a person should read. Exit 2: no verdict (no general election found, no roster row for the state).
 """
@@ -152,6 +153,14 @@ def main():
         for x in sorted(rows, key=lambda x: (x[5], x[3], x[2], x[1])): f.write('\t'.join(x) + '\n')
     for dec in ('keep', 'close', 'norecord'):
         open(f'{M}/{dec}-ids.txt', 'w').write(''.join(x[0] + '\n' for x in rows if x[5] == dec))
+    # Sitting members left out today who are owed a result later. Nobody read this out of scope.tsv: on fossil-fuels, 10 members who
+    # won a federal seat were on no list at all, and those in uncalled races were never taken up again (2026-12-24).
+    back = [(x[0], x[1], 'won federal seat' if x[5] == 'drop' else 'race not called', x[6]) for x in rows
+            if x[3] == 'sitting' and (x[5] == 'close' or x[4].startswith('won federal seat'))]
+    with open(f'{M}/come-back.tsv', 'w') as f:
+        f.write('politician_id\tname\towed\twhy\n' + ''.join('\t'.join(b) + '\n' for b in back))
+    if back: print(f'COME BACK: {len(back)} sitting member(s) are left out today and still owed a result -> {M}/come-back.tsv '
+                   '(won a federal seat: code them with the federal unit; race not called: code them once it is)')
     print(f'results scope {ST}, "{election}":', dict(collections.Counter((x[5], x[3], x[4]) for x in rows)))
     for x in rows:
         if x[5] == 'close' or (x[5] == 'drop' and x[3] == 'sitting') or x[4].startswith('new winner, other'): print(x[5].upper(), *x[1:], sep='\t')
