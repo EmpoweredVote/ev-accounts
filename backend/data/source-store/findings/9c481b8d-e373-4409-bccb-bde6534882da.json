@@ -678,6 +678,148 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "50b425c4539991e6d64384f53e2fadc2e225eb93617876b6f8e33f62f126fd25",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84873",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1336-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "AZ House, House - Third Reading, 2026-06-12: yea (tally 51–3); census gate: multi-subject.",
+      "subjects": [
+        "lengthens state land exploration permits, defined to cover oil and gas, from one-year terms capped at five years to five-year terms capped at ten"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); member matched by full name and chamber (fossil-fuels Stage 5, step 26)",
+        "fetched_at": "2026-12-24T00:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SB-1336-2026.chaptered.txt",
+          "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
+        }
+      }
+    },
+    {
+      "id": "45ea60241f3e8b276faf34cf8160d149db1ef4edddbe14e3cb1e61787ce72201",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69612",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2003-2018",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2018-03-05: yea (tally 33–22); census gate: none.",
+      "subjects": [
+        "Widens a narrow coal-refining exemption so cities cannot tax any sale of coal, as part of wider coal sales tax relief"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); member matched by full name and chamber (fossil-fuels Stage 5, step 26)",
+        "fetched_at": "2026-12-24T00:26:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HB-2003-2018.chaptered.txt",
+          "sha256": "772f73c55f912fa19789b76754750f17ed84428151fff98ae50ff3d11837567e"
+        }
+      }
+    },
+    {
+      "id": "a3cb59ee1ed0de0669df8b1fcc578a82ec0448b7e1566bd2ad93d9c014da16a3",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71621",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2005-2019",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-02-14: yea (tally 31–29); census gate: none.",
+      "subjects": [
+        "Asks Congress not to create a national monument that would close the land to mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); member matched by full name and chamber (fossil-fuels Stage 5, step 26)",
+        "fetched_at": "2026-12-24T00:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2005-2019.enrolled.txt",
+          "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
+        }
+      }
+    },
+    {
+      "id": "919e8de384227a60f2d3a61f6278553d5dbe98938628d5ea336ffae3adb1bd0f",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84558",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2748-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-HB-2748-2026 (LegiScan sponsor list): Oil and gas commission; fees.",
+      "subjects": [
+        "Replaces the fixed fees of the oil and gas conservation commission with fees the commissioner sets"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); member matched by full name and chamber (fossil-fuels Stage 5, step 26)",
+        "fetched_at": "2026-12-24T00:30:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HB-2748-2026.introduced.txt",
+          "sha256": "73df407885ec84d7c7863cd1d93fccebd35077522b38e684f6c4693a1bbe0e23"
+        }
+      }
+    },
+    {
+      "id": "dc7f21ca0f820c5e2de1e7face5ad9ff9f793823464f9d2012528200013a3c94",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SCM1001",
+      "date": "2015-03-25",
+      "date_precision": "day",
+      "instrument_id": "AZ-SCM-1001-2015",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2015-03-25: yea (tally 36–23); census gate: none.",
+      "subjects": [
+        "Asks the President not to designate a monument that the text says would restrict mining and energy development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); member matched by full name and chamber (fossil-fuels Stage 5, step 26)",
+        "fetched_at": "2026-12-24T00:31:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SCM-1001-2015.enrolled.txt",
+          "sha256": "8c694436c4b408823d36436dceb114ff94d211910e9693c8ea324678a44c105c"
+        }
+      }
     }
   ],
   "searches": [

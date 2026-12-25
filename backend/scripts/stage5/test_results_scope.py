@@ -27,4 +27,32 @@ class NewWinner(unittest.TestCase):
             p, keep, close = run(res); self.assertEqual((p.returncode, keep, close), (0, [], ['new']), f'{res}: {p.stderr[-300:]}')
 
 
+def come_back(old_rows):
+    """The come-back list for one sitting member ('old') with the given candidate rows: (seat, position, district type, result)."""
+    with tempfile.TemporaryDirectory() as d:
+        json.dump([dict(election='2026 General', race_id=f'r{o}', office_id=o, position_name=pos, district_type=dt, politician_id=pid, full_name=n, result=res,
+                        result_certainty=None, candidate_status='active') for o, pos, dt, pid, n, res in old_rows], open(f'{d}/c.json', 'w'))
+        json.dump([dict(office_id=o, district_id='d' + o, district_type=dt) for o, dt in (('o1', 'STATE_LOWER'), ('o2', 'NATIONAL_LOWER'))], open(f'{d}/o.json', 'w'))
+        open(f'{d}/r.tsv', 'w').write('\t'.join(COLS) + '\n' + '\t'.join(['old', 'Old Member', 'o1', 'state', 'WA', 'sitting', 'no', '', 'Representative']) + '\n')
+        p = subprocess.run([sys.executable, '-I', TOOL, '--state', 'WA', '--roster', f'{d}/r.tsv', '--cands', f'{d}/c.json', '--offices', f'{d}/o.json',
+                            '--out', f'{d}/out', '--batches', f'{d}/b'], capture_output=True, text=True)
+        f = f'{d}/out/come-back.tsv'
+        return p, [l.split('\t')[0] + ':' + l.split('\t')[2] for l in open(f).read().split('\n')[1:] if l] if os.path.exists(f) else None
+
+
+class ComeBack(unittest.TestCase):
+    """fossil-fuels step 26: 10 state officials who won a federal seat and the members in uncalled races were coded by nobody."""
+    OPEN = ('o1', 'House 12', 'STATE_LOWER', 'x', 'Someone Else', 'won')
+
+    def test_a_member_who_won_a_federal_seat_is_listed(self):
+        p, got = come_back([self.OPEN, ('o2', 'U.S. House 3', 'NATIONAL_LOWER', 'old', 'Old Member', 'won')])
+        self.assertEqual(got, ['old:won federal seat'], p.stderr[-300:]); self.assertIn('COME BACK', p.stdout)
+
+    def test_a_member_in_an_uncalled_race_is_listed(self):
+        p, got = come_back([('o1', 'House 12', 'STATE_LOWER', 'old', 'Old Member', None)]); self.assertEqual(got, ['old:race not called'], p.stderr[-300:])
+
+    def test_a_member_who_lost_is_not(self):
+        p, got = come_back([('o1', 'House 12', 'STATE_LOWER', 'old', 'Old Member', 'lost')]); self.assertEqual(got, [], p.stderr[-300:])
+
+
 if __name__ == '__main__': unittest.main()
