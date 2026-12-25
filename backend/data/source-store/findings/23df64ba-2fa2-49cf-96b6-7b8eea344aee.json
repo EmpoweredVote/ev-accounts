@@ -379,6 +379,68 @@
           "sha256": "fc9f6dac8d162af5d1db2c35237ef9add6ad114367c011c8ceef01624edab4a1"
         }
       }
+    },
+    {
+      "id": "ca9f2dc534ea5f9fbd5d8b4e0b48ed5fda7fd0349e258bd5e50438a815b461a6",
+      "kind": "own-words",
+      "url": "https://www.weku.org/the-commonwealth/2024-10-10/45th-kentucky-legislative-race-features-two-first-time-candidates",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "I think there is a misnomer democrats want late-term abortions, that’s 8th month and ninth month, which is just patently false unless the mother is gonna die without the procedure. But, I think most of us fall in the 20 to 24 weeks, whatever the medical community says is that",
+      "note": "His 2024 candidate interview on abortion and viability; the page text is cut at this point.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8319d0ba96258a088bc794677ef11a8616fc70d678afbaac24e243f33762b3cf",
+      "kind": "record",
+      "url": "https://www.lex18.com/news/state-of-the-commonwealth/filed-bill-aims-to-provide-legal-abortion-care-in-medical-emergencies-state-rep-says",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "his office's release, as quoted, on HB 759, the Compassionate Care Act, which he filed.",
+      "note": "his office's release, as quoted, on HB 759, the Compassionate Care Act, which he filed. The page says: allows for legal abortion care in cases of medical emergencies, medical necessity, and nonviable pregnancies.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5777203aafea92486a9c6e1ccb8df0a177b0eb45f275d797125fd9da31f09fb2",
+      "kind": "record",
+      "url": "https://www.lex18.com/news/state-of-the-commonwealth/filed-bill-aims-to-provide-legal-abortion-care-in-medical-emergencies-state-rep-says",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "as quoted from his release on HB 759, for rape and incest survivors.",
+      "note": "as quoted from his release on HB 759, for rape and incest survivors. The page says: right to make a decision up to the point of viability.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -532,6 +594,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Adam Moore\" Kentucky state representative campaign website issues abortion life reproductive rights; \"Adam Moore\" Kentucky state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Adam Moore\" Kentucky state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 14 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

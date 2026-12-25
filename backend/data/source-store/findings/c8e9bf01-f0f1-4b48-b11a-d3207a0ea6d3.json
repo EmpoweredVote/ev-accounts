@@ -772,6 +772,46 @@
         "fetched_at": "2026-12-24T08:06:28.424Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "42510b860c05ffc70a733c2e741c77f81e352f2b46a8331ec94e4f7d096aff4e",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/16/kansas-senate-district-11-candidates-on-the-issues-abortion-244640/",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "Good people can have a different perspective on the right to an abortion and there is common ground that can be found, such as preventing tax dollars going to abortion, stopping late-term abortion, and for parental consent for minors. I support exceptions to accommodate heartbreaking and difficult situations such as rape, incest, and to save the life of the mother. I am committed to ensuring women receive the emergency care they desperately need for ectopic pregnancies, miscarriages, and other health complications.",
+      "note": "Her voter guide answer, Johnson County Post, Oct 2024, on exceptions and limits.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "70b34e18e61c52679ed57d9ea874877deab55945028edcf97cae065e36e9d3d3",
+      "kind": "own-words",
+      "url": "https://www.kcur.org/politics-elections-and-government/2024-10-24/johnson-county-republicans-downplay-attacks-on-abortion-rights-as-they-run-for-reelection",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "I’m not advocating for an abortion ban, and I have never voted for one. I fully support IVF and oppose a ban on it. Any ad that tells you otherwise is false.",
+      "note": "Quoted in KCUR, Oct 2024, on abortion bans and IVF.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -868,6 +908,19 @@
       "found": 2,
       "at": "2026-12-24T08:06:28.424Z",
       "by": "haiku search by name, step 28"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kellie Warren\" Kansas state senator campaign website issues abortion life reproductive rights; \"Kellie Warren\" Kansas state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Kellie Warren\" Kansas state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 7 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

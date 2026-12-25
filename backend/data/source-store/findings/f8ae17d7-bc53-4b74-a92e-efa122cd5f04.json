@@ -413,6 +413,66 @@
           "sha256": "ece7139fe937179a96325129a2c07ccd739285400110882a4cfd823a99159350"
         }
       }
+    },
+    {
+      "id": "107b4780371101842e3e471c9bcb94c188ceb015b7e2c67b0ba77912b503cc64",
+      "kind": "own-words",
+      "url": "https://wilmingtonapple.com/2018/09/02/a-voters-guide-to-democratic-state-rep-candidate-dave-robertson",
+      "date": "2018-09",
+      "date_precision": "month",
+      "passage": "While I personally am not a proponent of abortion, I understand the need for it due to medical reasons threatening the mother or child, as well as in the case of rape.",
+      "note": "His answer in a 2018 voter guide as a state representative candidate, on when abortion should be legal.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "25e1a3873aa132306c1cc4e247ab2ae49786daf107867c0bca3c405852b56011",
+      "kind": "own-words",
+      "url": "https://wilmingtonapple.com/2018/09/02/a-voters-guide-to-democratic-state-rep-candidate-dave-robertson",
+      "date": "2018-09",
+      "date_precision": "month",
+      "passage": "To ban it would put entire families in jeopardy of losing both mother and child, and would place the state at risk for legal action.",
+      "note": "Same 2018 voter guide answer, on a ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "92d06ff0b9dd4328c00c70bfe9108150095ae22744ad8da623a9658a6017c681",
+      "kind": "own-words",
+      "url": "https://wilmingtonapple.com/2018/09/02/a-voters-guide-to-democratic-state-rep-candidate-dave-robertson",
+      "date": "2018-09",
+      "date_precision": "month",
+      "passage": "Unless Roe v. Wade is overturned, I do not see this returning to the floor of the Massachusetts legislature in any degree.",
+      "note": "Same 2018 voter guide answer, on Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -477,6 +537,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"David Robertson\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"David Robertson\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"David Robertson\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 14 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

@@ -2165,6 +2165,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "379da292e394e957a8f87d81941f6f3455c0d6a0d7d7c1c3e06f35afe27857a0",
+      "kind": "own-words",
+      "url": "https://housedemocrats.wa.gov/callan/?p=447",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Voters have consistently upheld the right for individuals to make their own reproductive health choices and we won’t allow other states or private companies to take that away. In the last few weeks, the House passed bills to protect patients and providers here in Washington from hostile actions by other states (HB 1469); ensure Washington providers cannot be disciplined for providing reproductive care to their patients, regardless of where their patients reside (HB 1340); and block websites and apps from collecting and sharing health data (HB 1155).",
+      "note": "Her legislative site, on protecting reproductive care in Washington; bills HB 1469, HB 1340, HB 1155.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2246,6 +2266,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lisa Callan\" Washington state representative campaign website issues abortion life reproductive rights; \"Lisa Callan\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Lisa Callan\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 16 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

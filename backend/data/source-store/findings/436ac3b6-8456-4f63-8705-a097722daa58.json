@@ -449,6 +449,90 @@
           "sha256": "60316ed40aa9578ef9ee6bd8d4b4c0a502d0d7195575e34e750e8172160c4266"
         }
       }
+    },
+    {
+      "id": "fe25c0fd3ac2f3644eb70126a484e073f4ac74fb672821f264a0b970795934cc",
+      "kind": "record",
+      "url": "https://mocatholic.org/wp-content/uploads/rpt26ProtectHumanLife-2.pdf",
+      "date": "2026-01",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "Missouri House bill HB1682 (2026) sponsored by Whaley, listed by a Catholic conference report.",
+      "note": "Missouri House bill HB1682 (2026) sponsored by Whaley, listed by a Catholic conference report. The page says: Original Bill: HB1682 Amended Bill: Sponsor: Rep. Burt Whaley (R) Description: Establishes the \"Missouri Prenatal Equal Protection Act\".",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c7c8c5174a11294ed5428f94a0a9413b99d2e4afb20210febb44d440075e7e1f",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1682&year=2026&code=R",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1682-2026",
+      "act": "sponsor",
+      "note": "Main sponsor of MO-HB-1682-2026, Missouri Prenatal Equal Protection Act (HB 1682, 2026). What the bill does: It abolishes abortion by applying homicide law, with a defense only for procedures to avert the pregnant woman's death.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0afe3c603720b8946743be8a2514304bb4ca54ab0284c89fc3357b0e54cd5429",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1072&year=2025&code=R",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1072-2025",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of MO-HB-1072-2025, Missouri Prenatal Equal Protection Act (HB 1072, 2025). What the bill does: It abolishes abortion by applying homicide law, with a defense only for procedures to avert the pregnant woman's death.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "efc96c04ce150e46a90277913f226786912e9800dcec26b40d65d7ba61ba4569",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1417&year=2025&code=R",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1417-2025",
+      "act": "sponsor",
+      "note": "Main sponsor of MO-HB-1417-2025, Missouri Prenatal Equal Protection Act (HB 1417, 2025). What the bill does: It abolishes abortion by applying homicide law, with a defense only for procedures to avert the pregnant woman's death.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -543,6 +627,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Burt Whaley\" Missouri state representative campaign website issues abortion life reproductive rights; \"Burt Whaley\" Missouri state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Burt Whaley\" Missouri state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 2 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

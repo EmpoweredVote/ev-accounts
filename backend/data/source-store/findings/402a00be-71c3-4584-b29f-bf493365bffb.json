@@ -220,6 +220,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "712f746898e1ad2d13da8b7b2f07ca4c65eb94dfa93cd47ca4f2dbfbebe08161",
+      "kind": "own-words",
+      "url": "https://opb.org/article/2022/07/14/oregon-governor-candidate-christine-drazan-answers-opb-questions-on-abortion",
+      "date": "2022-07-14",
+      "date_precision": "day",
+      "passage": "I will not comment on legislation that has not reached my desk nor even been drafted yet, but I support common-sense regulations on abortion, including protecting life in the third trimester.",
+      "note": "Her written answer to OPB, asked about legislation banning abortion in Oregon.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1085a748c25ed03de174dfaf0bd178ee8fbd993279fd8217d842d3d47aa06252",
+      "kind": "own-words",
+      "url": "https://opb.org/article/2022/07/14/oregon-governor-candidate-christine-drazan-answers-opb-questions-on-abortion",
+      "date": "2022-07-14",
+      "date_precision": "day",
+      "passage": "Roe is codified into Oregon law. Regardless of my personal opinions on abortion, as governor, I will follow the law.",
+      "note": "Her written answer to OPB about Oregon after Roe was overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -360,6 +400,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Christine Drazan\" Oregon state senator campaign website issues abortion life reproductive rights; \"Christine Drazan\" Oregon state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Christine Drazan\" Oregon state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 13 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

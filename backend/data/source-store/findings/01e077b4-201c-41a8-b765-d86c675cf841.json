@@ -1015,6 +1015,26 @@
         "fetched_at": "2026-12-23T13:02:52Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b2d46a33b5b322d6ae842f79acef831a82590f3a59b4e561537bd3ee20c63b28",
+      "kind": "own-words",
+      "url": "https://fedorchaknd.com/national-pro-life-group-endorses-julie-fedorchak-highlighting-her-pro-life-stance/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Fedorchak has called for a federal ban on abortion of 16 weeks, allowing for Pro-Life states like North Dakota to enact more Pro-Life legislation if they so choose and preventing more pro-abortion states from expanding late-term abortion.",
+      "note": "Text on her campaign site (third person), in a post about an endorsement, about a federal 16-week limit.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1098,6 +1118,19 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.234Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Julie Fedorchak\" North Dakota Congress campaign website issues abortion life reproductive rights; \"Julie Fedorchak\" North Dakota Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Julie Fedorchak\" North Dakota Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 9 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

@@ -263,6 +263,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6dbbd1ab4241da430683470369d3debb9f53ab65921b52ab65c7e56bdf269e00",
+      "kind": "record",
+      "url": "https://themissouritimes.com/opinion-schwarz-say-no-to-steve-butz-st-louis-doesnt-need-another-republican-in-jefferson-city/",
+      "date": "2026-07-09",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "votes for HB 126 (2019) and HB 195 (2025) in the Missouri House, as stated in an opinion column by an abortion-rights group's leader.",
+      "note": "votes for HB 126 (2019) and HB 195 (2025) in the Missouri House, as stated in an opinion column by an abortion-rights group's leader. The page says: in 2019, Rep. Steve Butz joined House Republicans to vote for HB 126, Missouri’s near-total abortion ban. In 2025, he voted for HB 195, another abortion ban that would prohibit the very medication abortion care that just resumed in St. Louis this year.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "56cf73253c595c9f0c820b6d9e59358b2fcb753ac33ba49d898b45e1903785e6",
+      "kind": "own-words",
+      "url": "https://themissouritimes.com/opinion-schwarz-say-no-to-steve-butz-st-louis-doesnt-need-another-republican-in-jefferson-city/",
+      "date": "2026-07-09",
+      "date_precision": "day",
+      "passage": "voted against the no-exception abortion ban.",
+      "note": "Words the column attributes to his campaign mailer, about his own vote.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -369,6 +410,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Steve Butz\" Missouri state representative campaign website issues abortion life reproductive rights; \"Steve Butz\" Missouri state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Steve Butz\" Missouri state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 3 opened, 5 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

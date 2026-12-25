@@ -812,6 +812,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "38bdacc396472ea1161271495c3f2e00c030efe6eaaab1ef51d65c2b03b07eaa",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/?p=184641",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Yes, I am comfortable with the current policy on abortion. I believe access to abortion due to rape, incest, or life and health of the mother should stay in place.",
+      "note": "Candidate questionnaire answer in a newspaper series after the 2022 Kansas amendment vote.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "59e9031d797463f4d961c5670803d101139f06892bb6f58d5f961ce6fa8ff98b",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/?p=184641",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I do not believe we need further restrictions on abortion as they currently stand. As it is now, a fetus which appears normal, may only be aborted no later than 21 weeks (about 5 months) and 6 days unless complications exist which puts the mother’s or fetus’s life in danger.",
+      "note": "Same questionnaire answer, describing the current Kansas time limit.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -980,6 +1020,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cindy Neighbor\" Kansas state representative campaign website issues abortion life reproductive rights; \"Cindy Neighbor\" Kansas state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Cindy Neighbor\" Kansas state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 11 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

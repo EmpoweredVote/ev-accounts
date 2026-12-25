@@ -871,6 +871,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a77dee49327abfa8ada50704b0977716f09332c93ef18e68b14de345b17a1658",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/?p=184641",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I have major concerns with legislators and candidates who support abortion only in instances of rape, incest, and life of the mother. I do not think that Kansas women and girls should have to prove to the government that they were the victim of a crime, or to prove that they are dying in order to get health care.",
+      "note": "Candidate questionnaire answer on rape, incest and life exceptions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e4d6c222ef9bcf129ad8f78a19d4eb914134126baf54447384b56f8d3d7329a4",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/02/28/capitol-update-stephanie-clayton-abortion-rights-228097",
+      "date": "2024-02",
+      "date_precision": "month",
+      "passage": "Make no mistake, this bill is designed with one purpose in mind: to continue to add language to Kansas statutes that state that life begins at conception.",
+      "note": "Own column on a child-support-from-conception bill in the Kansas House.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1040,6 +1080,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Stephanie Sawyer Clayton\" Kansas state representative campaign website issues abortion life reproductive rights; \"Stephanie Sawyer Clayton\" Kansas state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Stephanie Sawyer Clayton\" Kansas state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 6 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }
