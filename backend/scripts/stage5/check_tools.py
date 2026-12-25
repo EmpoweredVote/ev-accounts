@@ -11080,6 +11080,26 @@ ay_tamper('auto_yes_batch_write_fails_a_person_in_an_open_bill_split', 'batch-wr
           lambda t, B: open(f'{t}/s3-prep-tp/waiting.jsonl', 'a').write(json.dumps({'id': 'bill-split.tp.xx.hb9', 'kind': 'bill-split', 'topic': 'tp', 'unit': 'xx',
                                                                                   'people': ['c'], 'bills': ['XX-HB-9'], 'closed': None}) + '\n'),
           lambda t, B: ay_has(f'{t}/s3-prep-tp/waiting.jsonl', '"people": ["c"]'))
+# Fossil fuels, 2026-12-24: a placed person's text said "shows no other rung"; only check-explained.ts, after the write, saw it.
+ay_tamper('auto_yes_batch_write_fails_a_placed_text_with_our_working_words', 'batch-write', ay_batch, 'plain-words',
+          lambda t, B: ay_w(f'{B}/research.csv', open(f'{B}/research.csv').read().replace('voted yes,', 'voted yes and shows no other rung,')),
+          lambda t, B: ay_has(f'{B}/research.csv', 'Ann A,tp,3,voted yes and shows no other rung,'))
+
+
+@check
+def auto_yes_batch_write_plain_words_skips_blanks_and_quotations(t):
+    """A blank's text is replaced by its explanation (section 7b), and a quotation is someone else's words. Control: the
+    same word outside the quotation fails (the tamper above). The two lists of words, here and in TypeScript, are one."""
+    B, env = ay_batch(t); s = open(f'{B}/research.csv').read()
+    ay_w(f'{B}/research.csv', s.replace('voted yes,', '"wrote ""the first rung of the ladder"" and voted yes",').replace('nothing found,', 'fits no rung,'))
+    assert ay_has(f'{B}/research.csv', '""the first rung') and ay_has(f'{B}/research.csv', 'fits no rung,'), 'both edits are in place'
+    p = ay('batch-write', B, env=env); assert p.returncode == 0, p.stdout + p.stderr
+    c = next(c for c in ay_log(B, 'batch-write')['conditions'] if c['name'] == 'plain-words'); assert c['examined'] == 3 and '2 placed' in c['detail'], c
+    ts = re.search(r'const OFFICE_WORDS = /(.+)/i;', open(os.path.join(TOOLS, '..', 'lib', 'stage5RecordRule.ts')).read()).group(1)
+    py = re.search(r"OFFICE_WORDS = re.compile\(r'(.+)', re.I\)", open(os.path.join(TOOLS, 'auto_yes.py')).read()).group(1)
+    assert ts == py, (ts, py)
+
+
 ay_tamper('auto_yes_batch_write_fails_an_open_season', 'batch-write', ay_batch, 'draft-season',
           lambda t, B: json.dump({'id': 's2', 'number': 2, 'status': 'open'}, open(f'{B}/season.json', 'w')),
           lambda t, B: json.load(open(f'{B}/season.json'))['status'] == 'open')
