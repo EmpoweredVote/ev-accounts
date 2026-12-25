@@ -771,6 +771,138 @@
         "fetched_at": "2026-12-23T21:14:37Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4cca2ccfd46227be02d838f59ae616c1257522f6443d549bf0a9b6afa5dd726f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 525)",
+      "note": "HR 1941 (116th Congress): Coastal and Marine Economies Protection Act: nay, 238-189. Cast as a U.S. Representative; now governor.",
+      "subjects": [
+        "bans new offshore leases in the Atlantic and Pacific"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 (head)",
+        "fetched_at": "2026-12-25T03:40:52.192Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6a3b825659acf81f93e42b088eae25cb50ec95dc234786970125d404e112b81f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-205-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 521)",
+      "note": "HR 205 (116th Congress): Protecting and Securing Florida's Coastline Act of 2019: nay, 248-180. Cast as a U.S. Representative; now governor.",
+      "subjects": [
+        "keeps the eastern Gulf closed to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 (head)",
+        "fetched_at": "2026-12-25T03:40:52.192Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c563eb4fb4a17ce28c75d3734253c8077ef23effe94013354293910577b043bd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/823",
+      "date": "2019-10-31",
+      "date_precision": "day",
+      "instrument_id": "US-HR-823-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 609)",
+      "note": "HR 823 (116th Congress): Colorado Outdoor Recreation and Economy Act: nay, 227-182. Cast as a U.S. Representative; now governor.",
+      "subjects": [
+        "closes named Colorado public lands to new leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 (head)",
+        "fetched_at": "2026-12-25T03:40:52.192Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "18cbcdff7b3427f7d10159ee25d276b9b143c5512dc5aa0369a350ab13583552",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 530)",
+      "note": "HR 1146 (116th Congress): Arctic Cultural and Coastal Plain Protection Act: nay, 225-193. Cast as a U.S. Representative; now governor.",
+      "subjects": [
+        "closes the Arctic refuge coastal plain to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 (head)",
+        "fetched_at": "2026-12-25T03:40:52.192Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3fc323f3e77a10ef99064ff9d56f2b347650694e13dfcc76a49ea3c2b685269d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 597)",
+      "note": "HR 2181 (116th Congress): Chaco Cultural Heritage Area Protection Act of 2019: nay, 245-174. Cast as a U.S. Representative; now governor.",
+      "subjects": [
+        "closes federal land around Chaco to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 (head)",
+        "fetched_at": "2026-12-25T03:40:52.192Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "904f1024a3069e178c9d6b45da2f3a415463f5b2ebf6841b86864d0c7e5b8636",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6088",
+      "date": "2018-06-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6088-2018",
+      "act": "sponsor",
+      "motion": "Cosponsored the bill",
+      "note": "HR 6088 (115th Congress): SPEED Act. Cosponsored as a U.S. Representative; now governor.",
+      "subjects": [
+        "replaces drilling permits with a faster notice on available federal land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 (head)",
+        "fetched_at": "2026-12-25T03:40:52.192Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
