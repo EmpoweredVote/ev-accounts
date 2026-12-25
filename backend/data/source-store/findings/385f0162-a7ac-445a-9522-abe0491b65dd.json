@@ -21,6 +21,32 @@
         "fetched_at": "2026-12-24T04:03:19Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "aa9472564a0980b00199452e73cd912d8219b5efac61b9e4c54f930e978a8fcb",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/462",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "FL-S-462-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-S-462-2018 (LegiScan sponsor list): Advanced Well Stimulation Treatment.",
+      "subjects": [
+        "Bans fracking and similar advanced well stimulation treatments statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:00:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-S-462-2018.introduced.txt",
+          "sha256": "5eb1b6b3dd18245812a5b827b3573c24254b59975e9e46f33b77a6e3b9289228"
+        }
+      }
     }
   ],
   "searches": [

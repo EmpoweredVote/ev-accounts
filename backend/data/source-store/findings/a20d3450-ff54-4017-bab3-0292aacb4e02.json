@@ -219,6 +219,123 @@
           "sha256": "5db45e1d9bd91a9911ccaa7daa447ffdc8af111cab13a372af066ee5879eb049"
         }
       }
+    },
+    {
+      "id": "ac77c6747b005cd89e617eedf0e9fa342c42ea4129e9509403f03ecef2aaef94",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0144.html",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-144-2023",
+      "act": "nay",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2023-02-22: nay (tally 55–14); census gate: none.",
+      "subjects": [
+        "Makes underground mine infrastructure eligible for a state tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-22T22:09:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-HB-144-2023.enrolled.txt",
+          "sha256": "55a788cc55f8b162a137c09a43239b3ff78cdc7df88999bc5a706f0e0043fbad"
+        }
+      }
+    },
+    {
+      "id": "47687d5ac90baabe224c2d4584ea20365f62f139d7006e7fed66b40f1d660b5e",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0144.html",
+      "date": "2023-03-03",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-144-2023",
+      "act": "yea",
+      "motion": "House concurs with Senate amendment",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "UT House, House concurs with Senate amendment, 2023-03-03: yea (tally 68–2); census gate: near-unanimous.",
+      "subjects": [
+        "Makes underground mine infrastructure eligible for a state tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-22T22:09:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-HB-144-2023.enrolled.txt",
+          "sha256": "55a788cc55f8b162a137c09a43239b3ff78cdc7df88999bc5a706f0e0043fbad"
+        }
+      }
+    },
+    {
+      "id": "679c90526818438b32a1c8f0965a17711a294e27db40d3dd14a6032d855147ce",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/SB0207.html",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-207-2025",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2025-03-06: yea (tally 69–0); census gate: near-unanimous.",
+      "subjects": [
+        "Creates a new state tax on oil and gas production to pay for road impacts",
+        "Bars counties from charging their own oil or gas mitigation fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-22T22:10:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-SB-207-2025.enrolled.txt",
+          "sha256": "1f95e3972561daeaa0fcf61d18ab6a018cea21b8b2d8b211cc1c65e42c301fd7"
+        }
+      }
+    },
+    {
+      "id": "d9bd07a57b90c63cc9b1a86050b47c60b4cd8f506e86ce37593a2aff9c8da469",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2021/bills/static/SCR008.html",
+      "date": "2021-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-SCR-8-2021",
+      "act": "nay",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2021-03-05: nay (tally 55–16); census gate: none.",
+      "subjects": [
+        "Presses the federal government to hold the lease sales the law requires"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-22T20:18:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SCR-8-2021.enrolled.txt",
+          "sha256": "173a70a2ed79a5c6a44b92147b524b5bf0b6d9b01387be9f6ff3842dfcb22d10"
+        }
+      }
     }
   ],
   "searches": [

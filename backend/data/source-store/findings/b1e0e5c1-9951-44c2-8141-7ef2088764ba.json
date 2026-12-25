@@ -1,6 +1,27 @@
 {
   "politician_id": "b1e0e5c1-9951-44c2-8141-7ef2088764ba",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2c446e80cd1c17cb4f2c1029fb3b04c5e7ee469ab214a166813cd52a51572591",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Mike_Siegel#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "We must prioritize a 3-part strategy to (1) decarbonize City programs and resources, (2) develop a “just transition” for fossil fuel workers to obtain good jobs in a renewable energy economy, and (3) remedy the legacy of environmental pollution and injustice.",
+      "note": "Answer in a candidate survey, city council.",
+      "subjects": [
+        "moving away from fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
+        "fetched_at": "2026-12-22T20:15:30Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

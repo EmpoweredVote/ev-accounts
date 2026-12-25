@@ -378,6 +378,33 @@ def massachusetts_signer_is_cited_on_the_petitioner_list_the_bill_prints(t):
 
 
 @check
+def hawaii_introducer_line_starts_at_the_measure_heading_for_every_kind_of_measure(t):
+    """Hawaii (fossil-fuels hi-r12, 2026-12-24): the line runs from the page's own heading, so it prints the bill number
+    the gate looks for. HCR and SCR were not in the heading pattern: their lines held the bare name list (14 gate highs)."""
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': []}])
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/pages'); fs = []
+    d = f'{t}/ds/HI-1/HI/2020_Regular_Session/bill'; os.makedirs(d); open(f'{t}/ds/HI-1/.openstates.json', 'w').write('{}')
+    for ty, no in (('HB', 1), ('SB', 2), ('HCR', 57), ('SCR', 43), ('HR', 42), ('SR', 22)):
+        u = f'https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype={ty}&billnumber={no}&year=2020'
+        fs.append({'kind': 'record', 'url': u, 'act': 'sponsor', 'instrument_id': f'HI-{ty}-{no}-2020'})
+        json.dump({'bill': {'bill_number': f'{ty}{no}', 'state_link': u, 'session': {'year_start': 2020, 'year_end': 2020, 'special': 0}, 'texts': []}}, open(f'{d}/{ty}{no}.json', 'w'))
+        open(f'{B}/pages/{hashlib.sha1(u.replace("//www.", "//data.").encode()).hexdigest()}.txt', 'w').write(
+            f'Hawaii State Legislature Archives {ty}{no} SD1 Measure details Measure Title: DECLARING A CLIMATE EMERGENCY. Description: Companion: '
+            'Current Referral: EEP Introducer(s): BAKER, ABLE Act: Sort by Date')
+    json.dump({'findings': fs}, open(f'{t}/f/a.json', 'w'))
+    rows = read_csv(f'{B}/research.csv'); uc = [c for c in rows[0] if c.startswith('source_url_')]
+    for r in rows: r.update({f'source_url_{i + 1}': x['url'] for i, x in enumerate(fs)})
+    with open(f'{B}/research.csv', 'w', newline='') as h:
+        w = csv.DictWriter(h, [c for c in rows[0] if c not in uc] + [c for c in rows[0] if c.startswith('source_url_') ]); w.writeheader(); w.writerows(rows)
+    env = {'LEGISCAN_DATASETS': f'{t}/ds'}
+    run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'HI', '--host', 'www.capitol.hawaii.gov', env=env)
+    json.dump([], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'HI', '--host', 'www.capitol.hawaii.gov', '--topic', 'tp', env=env)
+    got = sorted(r['snippet'].split(' ')[0] for r in read_csv(f'{B}/legiscan/sponsor-text-lines.csv'))
+    assert got == ['HB1', 'HCR57', 'HR42', 'SB2', 'SCR43', 'SR22'], got
+
+
+@check
 def oregon_sponsorship_is_cited_on_the_introduced_text_and_initials_decide(t):
     """Oregon (runner, 2026-11-21): a sponsorship on a converted bill is cited on its introduced text, not the OLIS
     Overview. "LEVY B" names Bobby Levy and never Emerson Levy; a sponsor the introduced text does not print is
@@ -1596,6 +1623,24 @@ def recipe_counts_disagreements_in_the_federal_crosscheck_file(t):
     assert rr.disagree(t, 'fed-bad.json') == 3, 'every disagreement in every block is counted'
     assert rr.disagree(t, 'list.json') == 1, 'the LegiScan list shape still counts'
     assert rr.disagree(t, 'missing.json') == 0
+
+
+@check
+def recipe_keeps_a_local_batch_to_the_states_of_its_unit(t):
+    """fossil-fuels step 13 (2026-12-24): a batch with the unit local:wa got every coded local person of every state in
+    pids.txt (65 for a batch of one). The state filter ran for level state only. A unit of several states keeps each of
+    them, and a unit that names no state (an old local batch) keeps the whole level."""
+    os.makedirs(f'{t}/codes'); os.makedirs(f'{t}/b'); sys.path.insert(0, TOOLS)
+    import importlib; rr = importlib.import_module('run_recipe'); importlib.reload(rr)
+    sys.path.remove(TOOLS)
+    people = [('p-wa', 'local', 'WA'), ('p-ca', 'local', 'CA'), ('p-or', 'local', 'OR'), ('p-wa-state', 'state', 'WA')]
+    open(f'{t}/r.tsv', 'w').write('politician_id\tlevel\tstate\n' + ''.join('\t'.join(x) + '\n' for x in people))
+    for i, _, _ in people: open(f'{t}/codes/{i}.json', 'w').write('{}')
+    got = lambda unit, level='local', state='WA': rr.write_pids({'codes': f'{t}/codes', 'stage5': t, 'roster': f'{t}/r.tsv', 'level': level, 'unit': unit, 'state': state}, f'{t}/b')
+    assert got('local:wa') == ['p-wa'], got('local:wa')
+    assert got('local:ca,local:or', state='US') == ['p-ca', 'p-or'], 'every state of the unit'
+    assert got('local') == ['p-wa', 'p-ca', 'p-or'], 'no state named: the whole level, as before'
+    assert got('state:wa', 'state') == ['p-wa-state']
 
 
 @check

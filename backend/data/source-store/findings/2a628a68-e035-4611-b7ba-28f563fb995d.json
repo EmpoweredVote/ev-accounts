@@ -1,6 +1,29 @@
 {
   "politician_id": "2a628a68-e035-4611-b7ba-28f563fb995d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a330fa1ac07cc2732df6bfacfad13efab87adeafaf1cd399f4daef60d949e869",
+      "kind": "own-words",
+      "url": "https://signalakron.org/emily-durway-fran-wilson-sam-deshazior-run-for-ward-1-akron-city-council-seat/",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "In 2021, Fran organized with residents to shut down a bill authored by then-Mayor Horrigan and Councilor At-Large Fusco for a mineral rights lease near LaDue Reservoir. As councilor, Fran will keep tabs on mineral rights leasing and be vocal against all oil and gas fracking.",
+      "note": "Answer as a candidate for city council, under the heading \"Fracking\". Written in the third person.",
+      "subjects": [
+        "fracking",
+        "drilling permits, leases and royalties",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
+        "fetched_at": "2026-12-24T12:18:03Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -2440,6 +2440,474 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7b4d35f3ef039f6f6a4e774d245a8ab37de02db0f8111d86b269ee21dc30e6a0",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1472",
+      "date": "2017-07-03",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1472-2017",
+      "act": "yea",
+      "motion": "Consent Calendar 2nd AB1472",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA Senate, Consent Calendar 2nd AB1472, 2017-07-03: yea (tally 33–0); census gate: near-unanimous.",
+      "subjects": [
+        "lets the commission weigh a new leaseholder's fitness before approving a lease transfer"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:46:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1472-2017.enrolled.txt",
+          "sha256": "dab499d6a24dce94b8bd0180840dd700d194060369a97e513f6ee339e3ec2461"
+        }
+      }
+    },
+    {
+      "id": "b37503a2067573119da6dd3dfec45fa5d2b0017e8d001afcef17e00b2eec6f06",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1775",
+      "date": "2018-08-28",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1775-2017",
+      "act": "yea",
+      "motion": "Assembly 3rd Reading AB1775 Muratsuchi et al. By Jackson",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB1775 Muratsuchi et al. By Jackson, 2018-08-28: yea (tally 26–9); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1775-2017.chaptered.txt",
+          "sha256": "1fb79c73eabf3ac70f8fa31abe846a2642586f6e904638d684ae625e93507253"
+        }
+      }
+    },
+    {
+      "id": "8cc4591c2b8360519ef88fa4f893962efd62e159cab43d03f63aa5f00b508d1b",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB218",
+      "date": "2024-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-218-2023",
+      "act": "nay",
+      "motion": "Assembly 3rd Reading AB218 BUDGET (Gabriel) By Wiener",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB218 BUDGET (Gabriel) By Wiener, 2024-08-31: nay (tally 30–9); census gate: none.",
+      "subjects": [
+        "delays health, safety and environmental requirements for wells and facilities near homes until July 2026",
+        "allows a temporary extra charge on oil and gas production to fund regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:46:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-218-2023.chaptered.txt",
+          "sha256": "2f2443cc34eb1a65f61a8392acdf32e68ea173588e8f12f7879e81da3194863b"
+        }
+      }
+    },
+    {
+      "id": "c694931fbee749d1acf06dd8c407b21df25876da5ff1db225281c02823d59577",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2257",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2257-2021",
+      "act": "yea",
+      "motion": "AB 2257 Boerner Horvath Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 2257 Boerner Horvath Assembly Third Reading, 2022-05-25: yea (tally 54–12); census gate: none.",
+      "subjects": [
+        "Orders a cost study of voluntarily giving up producing offshore leases, with recommendations to advance the end of offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-2257-2021.chaptered.txt",
+          "sha256": "e4860f0d4084ae011fda1b24816afab6f49674f63da48b85e62799ca04872b89"
+        }
+      }
+    },
+    {
+      "id": "df09ff9726331ca70bb81f8cb90159bfbf8bbe315dab6ea3ed13f6c74ab11b84",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2257",
+      "date": "2022-08-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2257-2021",
+      "act": "yea",
+      "motion": "AB 2257 Boerner Horvath Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 2257 Boerner Horvath Concurrence in Senate Amendments, 2022-08-25: yea (tally 56–14); census gate: none.",
+      "subjects": [
+        "Orders a cost study of voluntarily giving up producing offshore leases, with recommendations to advance the end of offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-2257-2021.chaptered.txt",
+          "sha256": "e4860f0d4084ae011fda1b24816afab6f49674f63da48b85e62799ca04872b89"
+        }
+      }
+    },
+    {
+      "id": "78e0beaaa7f185e2c55ee3636cb9f265f3ebb0700fb72bee27771a38c68134b0",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2716",
+      "date": "2024-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2716-2023",
+      "act": "nay",
+      "motion": "Assembly 3rd Reading AB2716 Bryan et al. By Smallwood-Cuevas",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB2716 Bryan et al. By Smallwood-Cuevas, 2024-08-31: nay (tally 29–9); census gate: none.",
+      "subjects": [
+        "requires all wells in the covered Los Angeles County oil field to be plugged by the end of 2030"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:46:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-2716-2023.chaptered.txt",
+          "sha256": "80ec8dc3d2de42b2b79873e3748408e44cf847ab432bc58072a2f1a9f688e8e2"
+        }
+      }
+    },
+    {
+      "id": "8e09b7a21fad065c062d9f6638935ed3a92fb91cd2e2305823f7aa323cf2d128",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AJR29",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "instrument_id": "CA-AJR-29-2017",
+      "act": "yea",
+      "motion": "Assembly 3rd Reading AJR29 Limón et al. By Jackson",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AJR29 Limón et al. By Jackson, 2018-03-05: yea (tally 27–5); census gate: none.",
+      "subjects": [
+        "Supports keeping the federal ban on new drilling in federal waters off California",
+        "Urges the Interior Secretary to take California out of the proposed offshore leasing plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AJR-29-2017.chaptered.txt",
+          "sha256": "5bfd80970d1b1cc4b9874936b8fb0011e41eeaa16ca7d5b12207160d16f9e943"
+        }
+      }
+    },
+    {
+      "id": "9b99ee8cf28a2509fdd10d0163f508e37325270c71ce247fd8858bf530afcd6c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1137",
+      "date": "2022-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1137-2021",
+      "act": "nay",
+      "motion": "SB 1137 Gonzalez Senate Third Reading By BRYAN",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 1137 Gonzalez Senate Third Reading By BRYAN, 2022-08-30: nay (tally 46–24); census gate: none.",
+      "subjects": [
+        "bars most new well approvals within health protection zones around homes and other sensitive sites"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1137-2021.chaptered.txt",
+          "sha256": "2f20f5484df732f64d403e578c51aa32cc6b4addaf5438d0597f62e66db701ec"
+        }
+      }
+    },
+    {
+      "id": "564d85fe44944fec023d334f0adf7ffecde766adfaedfcbd05caff2b6449792d",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB1304",
+      "date": "2024-05-21",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1304-2023",
+      "act": "nay",
+      "motion": "Senate 3rd Reading SB1304 Limón",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB1304 Limón, 2024-05-21: nay (tally 28–10); census gate: none.",
+      "subjects": [
+        "Adds a report, public comment and a state water board decision before an aquifer exemption for injection wells can be proposed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:46:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1304-2023.chaptered.txt",
+          "sha256": "7b66f34b524992524f84eb8d1bce8c8a2278a69c0162dec06fa6ff3d4ff1300c"
+        }
+      }
+    },
+    {
+      "id": "9dc5782d8720161d6e3b498dbe74b0fdf3959d4712a5c2bcd87dc7a8bc151158",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB1304",
+      "date": "2024-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1304-2023",
+      "act": "nay",
+      "motion": "Unfinished Business SB1304 Limón Concurrence",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Unfinished Business SB1304 Limón Concurrence, 2024-08-30: nay (tally 29–10); census gate: none.",
+      "subjects": [
+        "Adds a report, public comment and a state water board decision before an aquifer exemption for injection wells can be proposed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:46:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1304-2023.chaptered.txt",
+          "sha256": "7b66f34b524992524f84eb8d1bce8c8a2278a69c0162dec06fa6ff3d4ff1300c"
+        }
+      }
+    },
+    {
+      "id": "fcaf27c1c7e30aec0c3c5361608f3d701c52d436f5f3349446f47f3355307591",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1314",
+      "date": "2022-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1314-2021",
+      "act": "nay",
+      "motion": "SB 1314 Limón Senate Third Reading By Cristina Garcia",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 1314 Limón Senate Third Reading By Cristina Garcia, 2022-08-30: nay (tally 47–23); census gate: none.",
+      "subjects": [
+        "Bans injecting carbon dioxide from capture projects into wells to recover more oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:46:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1314-2021.chaptered.txt",
+          "sha256": "dc9456cccc4b33389442ffb18fab7011247f8079215fc53547276d98a7dddde8"
+        }
+      }
+    },
+    {
+      "id": "a01047ed4978e19dcfe9dc5904072ad3e201d6bba5265eb14cd8df64cbb824fb",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB188",
+      "date": "2017-04-06",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-188-2017",
+      "act": "yea",
+      "motion": "Consent Calendar 2nd SB188 Jackson",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA Senate, Consent Calendar 2nd SB188 Jackson, 2017-04-06: yea (tally 39–0); census gate: near-unanimous.",
+      "subjects": [
+        "bars new state tideland and submerged land leases that would increase oil or gas production from federal waters",
+        "bars lease renewals, extensions or changes that allow added production from federal waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:46:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-188-2017.amended-assembly.txt",
+          "sha256": "07d3d113d31921b1a5fcd68bda2c51954895047b81064b81659f236002248dce"
+        }
+      }
+    },
+    {
+      "id": "5016d47a697b1f5e1bd401809b089c654c513e4cc94caa7177b9ab504096b9f0",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB834",
+      "date": "2018-08-29",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-834-2017",
+      "act": "yea",
+      "motion": "Unfinished Business SB834 Jackson et al. Concurrence",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Unfinished Business SB834 Jackson et al. Concurrence, 2018-08-29: yea (tally 28–7); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-834-2017.chaptered.txt",
+          "sha256": "92b1f44012b3d3bcd15d39a86c9883df8d621c8d4be6e117e51a8babeee459be"
+        }
+      }
+    },
+    {
+      "id": "a08f7eb69b7d329e31d7e27f87e75bcd4a52fdbb5201ea6117a577d51e97c751",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SJR2",
+      "date": "2023-05-15",
+      "date_precision": "day",
+      "instrument_id": "CA-SJR-2-2023",
+      "act": "nay",
+      "motion": "Senate 3rd Reading SJR2 Gonzalez et al",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SJR2 Gonzalez et al, 2023-05-15: nay (tally 28–7); census gate: none.",
+      "subjects": [
+        "affirms the need for a plan to phase out existing fossil fuel production",
+        "agrees that expansion of coal, oil and gas production must end"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:46:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SJR-2-2023.chaptered.txt",
+          "sha256": "bdfe88e6fece30bdbfbc2773654afe360c4a2b07570ff7de062adf3d56b77650"
+        }
+      }
+    },
+    {
+      "id": "23fe7cb0aabee424513eb7b045f64fdae187faad57aa79d7a2b91fe7136bafe2",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SR35",
+      "date": "2017-05-04",
+      "date_precision": "day",
+      "instrument_id": "CA-SR-35-2017",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SR35 Jackson et al",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SR35 Jackson et al, 2017-05-04: yea (tally 29–5); census gate: none.",
+      "subjects": [
+        "Supports keeping the federal ban on new drilling in federal waters off California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SR-35-2017.enrolled.txt",
+          "sha256": "10ba5f6893ebedd57848e967da4dfff4c605cc0c6c896492b90e7070de80c0c3"
+        }
+      }
+    },
+    {
+      "id": "30182dbea5ff641537f368a89d2b90ac5e1007520db5e47c86252a40f724d735",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SR73",
+      "date": "2018-02-05",
+      "date_precision": "day",
+      "instrument_id": "CA-SR-73-2017",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SR73 McGuire et al",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SR73 McGuire et al, 2018-02-05: yea (tally 30–4); census gate: none.",
+      "subjects": [
+        "Urges permanent protection of the Pacific Outer Continental Shelf from new oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:46:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SR-73-2017.enrolled.txt",
+          "sha256": "469836ae81486d86284ee35953b33da894e7d960ae8e919061adac25491d2e17"
+        }
+      }
     }
   ],
   "searches": [

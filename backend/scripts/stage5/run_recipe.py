@@ -158,8 +158,10 @@ def write_pids(c, b):
     # One-person seat cases (spec 6.4): a held person is never written, even with a code file on disk (one_person.py held).
     import one_person
     held |= set(one_person.held(c['stage5']))
+    # A local unit names its states (local:wa, or local:ca,local:or); one that names none keeps the whole level.
+    states = {c['state'].upper()} if c['level'] == 'state' else {u.split(':')[1].strip().upper() for u in (c.get('unit') or '').split(',') if u.strip().startswith('local:')}
     rows = [r for r in csv.DictReader(open(c['roster']), delimiter='\t')
-            if r['level'] == c['level'] and (c['level'] != 'state' or r['state'].upper() == c['state'].upper())]
+            if r['level'] == c['level'] and (not states or r['state'].upper() in states)]
     ids = [r['politician_id'] for r in rows if r['politician_id'] in have and r['politician_id'] not in held]
     open(os.path.join(b, 'pids.txt'), 'w').write('\n'.join(ids) + '\n')
     return ids

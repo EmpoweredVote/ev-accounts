@@ -75,6 +75,93 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9c09009a24182c77a6beecf7604b84772ed4c7174d6402434ab0b4a41fc8b193",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2013-HB-4885",
+      "date": "2014-03-19",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4885-2013",
+      "act": "nay",
+      "motion": "Senate Third Reading: Given Immediate Effect Roll Call # 114",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Given Immediate Effect Roll Call # 114, 2014-03-19: nay (tally 25–13); census gate: none.",
+      "subjects": [
+        "cuts the severance tax to 4 percent for oil and gas from carbon dioxide recovery projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4885-2013.chaptered.txt",
+          "sha256": "1062edf50670243741d63cfa3f140bf921aefb697dfe6a14b8f32965a0b1c3ef"
+        }
+      }
+    },
+    {
+      "id": "f0df1ec43d4953e65ae768f1f0fdca11d9e5ed4119363864432234a21b4eb71d",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2014-SB-1026",
+      "date": "2014-12-11",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-1026-2013",
+      "act": "nay",
+      "motion": "Senate Third Reading: Defeated Roll Call # 756",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Defeated Roll Call # 756, 2014-12-11: nay (tally 10–27); census gate: none.",
+      "subjects": [
+        "longer distance between wells and homes, and a limit on wells in larger cities and townships"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4885-2013.chaptered.txt",
+          "sha256": "1062edf50670243741d63cfa3f140bf921aefb697dfe6a14b8f32965a0b1c3ef"
+        }
+      }
+    },
+    {
+      "id": "cee05c2e6dc2bee01840e763984e6133f69caa4d1937c21e1c7c86199c955c1f",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-HB-6485",
+      "date": "2018-12-20",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-6485-2017",
+      "act": "nay",
+      "motion": "Senate Third Reading: Given Immediate Effect Roll Call # 1009",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Given Immediate Effect Roll Call # 1009, 2018-12-20: nay (tally 27–11); census gate: none.",
+      "subjects": [
+        "Clarifies, back to 2012, that exploration and development costs are not among the production expenses removed from taxable income, so they can stay deductible"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-6485-2017.enrolled.txt",
+          "sha256": "5af130801df90de5b9697b3c75c703a58d94530f30a2072ca37e2bdf263cdd7e"
+        }
+      }
     }
   ],
   "searches": [

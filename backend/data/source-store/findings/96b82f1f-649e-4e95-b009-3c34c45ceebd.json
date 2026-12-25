@@ -125,6 +125,35 @@
         "fetched_at": "2026-12-24T08:33:54.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3968b0b0a25e580d9ad4035721bf73b1fc4dcf1ddd9247d261c3f740afd45e48",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_356&sess=1516&house=A",
+      "date": "2015-06-04",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-356-2015",
+      "act": "yea",
+      "motion": "AB 356 WILLIAMS Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 356 WILLIAMS Assembly Third Reading, 2015-06-04: yea (tally 28–33); census gate: none.",
+      "subjects": [
+        "Lets the state require monitoring for leaks at underground tanks and at disposal and injection wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:45:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-356-2015.amended-assembly.txt",
+          "sha256": "f9138583af8f703438cac9b6e374b8a1dd22dc53eb31c2b6820e8399c0da147f"
+        }
+      }
     }
   ],
   "searches": [
