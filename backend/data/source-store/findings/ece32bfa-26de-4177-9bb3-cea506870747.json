@@ -1,6 +1,29 @@
 {
   "politician_id": "ece32bfa-26de-4177-9bb3-cea506870747",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5f12509de7a284caa7848ac0af93b2abd1346b30e931af014d5fe336ec876d85",
+      "kind": "own-words",
+      "url": "https://www.planningreport.com/2022/10/12/councilmember-marqueece-harris-dawson-housing-homelessness-priorities",
+      "date": "2022-10-12",
+      "date_precision": "day",
+      "passage": "Pivoting from homelessness, please comment on the City Council's recent passage of an ordinance to ban new oil and gas drilling in LA. I think it's huge. This is an area where Los Angeles continues to lead. Our economy was largely driven by oil and gas for upwards of a century, if not more. Now, it's been clear for some time that we have to transition away from this energy source. The question is, how do you do that without losing a lot of the benefits that we've gotten? I think the approach that activists have taken has been good.",
+      "note": "Interview as a city council member, on the city ordinance that bans new oil and gas drilling. The first sentences are the interviewer's question.",
+      "subjects": [
+        "drilling permits, leases and royalties",
+        "moving away from fossil fuels",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
+        "fetched_at": "2026-12-24T13:15:15Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

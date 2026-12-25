@@ -1,6 +1,27 @@
 {
   "politician_id": "55d5862a-80f1-4e46-96f4-88727eaade10",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1272a8d3520dab6b3cff32ac952d6d9fc049f78c0016dc06d0c697af39c4d391",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/ill-shoot-down-bidens-green-new-deal-public-service-commissioner-jeremy-oden-launches-ad-campaign/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I was proud to fight Obama’s original Green New Deal agenda, I was proud to support President Trump’s policies of America First energy dominance, and I’m proud to be combatting Joe Biden’s radical America Last energy agenda right now",
+      "note": "Statement on an ad campaign, as Public Service Commissioner seeking re-election. The words name no fuel.",
+      "subjects": [
+        "energy mix"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
+        "fetched_at": "2026-12-24T10:36:59Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
