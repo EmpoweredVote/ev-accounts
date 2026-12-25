@@ -325,6 +325,26 @@
           "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
         }
       }
+    },
+    {
+      "id": "a71fc928e7670a07ee04c9cddf87f984013efafec52c6870959c40ff8983c430",
+      "kind": "own-words",
+      "url": "https://www.tananachiefs.org/?p=45609",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Alaskan women live and work in remote communities and having access to a 12 month supply of contraceptives will help improve the health of Alaskan women and can create a drastic reduction in unplanned pregnancies and abortions.",
+      "note": "His candidate profile answer on HB 17, a contraceptive coverage bill; mentions abortions only as an outcome.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -447,6 +467,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Scott Kawasaki\" Alaska state senator campaign website issues abortion life reproductive rights; \"Scott Kawasaki\" Alaska state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Scott Kawasaki\" Alaska state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 2 opened, 9 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -718,6 +718,27 @@
           "sha256": "1b6a93965680863452473637602042e938aa13b98788bf8983093bc0b5190cad"
         }
       }
+    },
+    {
+      "id": "8d55b844b2daa9f64d17a98709ee63cf78db471cd5b7a6e75d10331b3fd9ef29",
+      "kind": "record",
+      "url": "https://gov.oregonlive.com/legislators/Kathleen-Taylor",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "Senate vote on HB 4127 (year not printed on page), funding for reproductive health care providers; passed 18-11.",
+      "note": "Senate vote on HB 4127 (year not printed on page), funding for reproductive health care providers; passed 18-11. The page says: Voted yes on HB 4127, Requires the Oregon Health Authority to adopt a payment mechanism to pay certain nonprofit reproductive health care providers that are not eligible to receive federal Medicaid funds for services provided to medical assistance recipients.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -831,6 +852,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kathleen Taylor\" Oregon state senator campaign website issues abortion life reproductive rights; \"Kathleen Taylor\" Oregon state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Kathleen Taylor\" Oregon state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 8 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -1,6 +1,77 @@
 {
   "politician_id": "17035eb6-e7d3-4372-9b96-0741adb57468",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f60b7e043a334806133e59a9a9b9670920b1675e5a9af2c4e38a41047fbb7e36",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/health/2026/08/14/even-democrat-lawmakers-opposed-barbaric-massachusetts-abortion-law/",
+      "date": "2026-08",
+      "date_precision": "unknown",
+      "passage": "At that point in a pregnancy, if the health of the mother is fine and the baby’s health is fine, I just think alternatives should be encouraged for that baby,",
+      "note": "Told Fox News Digital, as quoted by Breitbart, about the Massachusetts law on abortion after 24 weeks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "700276b5bd8911b76f8c2f9acb5db17630e11d7e28bfd13b87c2c691e0b86174",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "nay",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: nay (tally 119–33); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2850b6b69d1edf1a022b40f05ec29bc870034a4bd75e0026a852f46dfcf3b085",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "nay",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: nay (tally 121–35); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -171,6 +242,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Dennis Gallagher\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"Dennis Gallagher\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Dennis Gallagher\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 8 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

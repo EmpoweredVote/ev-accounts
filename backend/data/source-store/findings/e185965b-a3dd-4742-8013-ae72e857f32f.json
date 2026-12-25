@@ -439,6 +439,46 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6b3ee5aa2d349bf822276920ac9a10b0e6a6616d3a04fcf5d62bd339277b83ab",
+      "kind": "own-words",
+      "url": "https://www.salon.com/2026/08/07/trumps-attorney-general-pick-hints-at-making-national-abortion-restrictions-a-priority",
+      "date": "2026-08",
+      "date_precision": "unknown",
+      "passage": "If states have said we are going to protect the unborn and we’re going to protect every life from the moment of conception, we’re putting practices and policies in place so that other states and other organizations can’t attack that,",
+      "note": "Said on a call organized by the White House Faith Office, as acting Attorney General, reported by news site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0171c9d4f0583aa55797f31aa1cd5d822283e596e4058e5d2508a43287fca5dc",
+      "kind": "own-words",
+      "url": "https://www.democracynow.org/2026/8/7/blanche_abortion_restrictions",
+      "date": "2026-08",
+      "date_precision": "unknown",
+      "passage": "so that the Dobbs decision becomes permanent in every single state",
+      "note": "Quoted words from the same call, as acting Attorney General, about Dobbs.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -566,6 +606,19 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Todd Blanche\" Acting Attorney General campaign website issues abortion life reproductive rights; \"Todd Blanche\" Acting Attorney General candidate questionnaire voter guide answers abortion exceptions weeks; \"Todd Blanche\" Acting Attorney General abortion interview OR debate OR statement ban weeks exceptions Roe viability); 19 pages listed, 12 opened, 7 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

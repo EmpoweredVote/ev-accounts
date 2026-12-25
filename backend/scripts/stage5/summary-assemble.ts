@@ -18,12 +18,15 @@
  *                       check; they differ only in the output they name (claude-checks/<politician_id>.1.json and
  *                       .2.json), and summary-write needs both to pass. Files are named by person, never by position, so a rewrite changes
  *                       only that person's files. checker/ is rebuilt each run; claude-checks/ is never touched.
+ * It also names each summary whose every source is a bare site address: summary-write refuses a new row like that, and
+ * ten were found only after both checks had run (abortion step 14, 2026-12-24).
  * Exit 0 always; it prints the counts. A bad draft never stops the run.
  */
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isBareRoot } from '../lib/bareSource.js';
 import type { Finding } from '../lib/sourceStore.js';
 import { Stage5CodeSchema } from '../lib/stage5Code.js';
 import { SummaryDraftSchema, buildSummary, lintSummary, pronounProblems, type SummaryDraft } from '../lib/stage5Summary.js';
@@ -61,7 +64,7 @@ export function readRewriteReasons(draftsDir: string): Set<string> {
   return out;
 }
 
-export interface AssembleResult { drafted: number; lintedOut: number; toCheck: number; replaced: string[] }
+export interface AssembleResult { drafted: number; lintedOut: number; toCheck: number; replaced: string[]; bareOnly: string[] }
 
 export function assemble(o: { profile: Profile; batch: string; store?: string }): AssembleResult {
   const { profile } = o;
@@ -155,7 +158,10 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
   for (const p of prompts) writeFileSync(join(checkerDir, p.file), p.text);
   writeFileSync(join(dir, 'summaries.jsonl'), lines.map((l) => `${l}\n`).join(''));
   writeFileSync(join(dir, 'lint-refused.jsonl'), refused.map((r) => `${JSON.stringify(r)}\n`).join(''));
-  return { drafted, lintedOut: refused.length, toCheck: lines.length, replaced };
+  // summary-write refuses a new row whose every source is a bare site address. Say so here, before the two checks are paid for.
+  const bareOnly = lines.map((l) => JSON.parse(l) as { politician_id: string; sources: string[] })
+    .filter((x) => x.sources.length > 0 && x.sources.every(isBareRoot)).map((x) => x.politician_id);
+  return { drafted, lintedOut: refused.length, toCheck: lines.length, replaced, bareOnly };
 }
 
 export function main(argv: string[]): void {
@@ -167,6 +173,7 @@ export function main(argv: string[]): void {
   const profile = JSON.parse(readFileSync(profilePath, 'utf8')) as Profile;
   const r = assemble({ profile, batch, store: last('store') });
   for (const id of r.replaced) console.log(`rewrite replaced the earlier draft for ${id}`);
+  for (const id of r.bareOnly) console.log(`BARE SOURCES ${id}: every source is a bare site address; summary-write refuses a new row like this. Cite the page or section before the checks.`);
   console.log(`drafted ${r.drafted}, linted out ${r.lintedOut}, to check ${r.toCheck}`);
 }
 

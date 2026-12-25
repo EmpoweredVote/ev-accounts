@@ -81,6 +81,46 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0f02b32aff0a0d0ae70ba12553e3be0e5917615cfdbc84383e919f86fc0d0818",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/2022/10/12/politics/christian-civic-league-lepage-abortion/",
+      "date": "2022-10",
+      "date_precision": "unknown",
+      "passage": "“Yes,” LePage answered.",
+      "note": "As a candidate for governor in a debate, asked if he would veto a bill replacing Maine's viability standard with a 15-week limit.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "763041539f1b8814d956fdf979a11dbe06e4e7bf17c3c5e4c31b4ba5751c582a",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/2022/07/01/politics/paul-lepage-doesnt-rule-out-signing-abortion-restrictions-into-law/",
+      "date": "2022-07",
+      "date_precision": "unknown",
+      "passage": "no reason whatsoever to challenge that,",
+      "note": "As a candidate for governor, on Roe v. Wade protections codified in Maine law in 1993.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -98,6 +138,19 @@
       "found": 4,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Paul LePage\" Maine Congress campaign website issues abortion life reproductive rights; \"Paul LePage\" Maine Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Paul LePage\" Maine Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 8 opened, 5 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

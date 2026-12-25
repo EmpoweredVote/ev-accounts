@@ -20,6 +20,66 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "390eddb8109b00deec38074c325553b578387807cf9444d1f1de3a26989c1348",
+      "kind": "own-words",
+      "url": "https://shannontaylorva.com/prosecutor-shannon-taylor-issues-statement-on-fourth-anniversary-of-dobbs-decision-vows-to-fight-for-abortion-rights-in-congress/",
+      "date": "2026-06-24",
+      "date_precision": "day",
+      "passage": "In Congress, I will fight to restore the protections of Roe v. Wade, protect access to contraception and IVF, and stop extremists from criminalizing women or their doctors.",
+      "note": "Campaign press release on the fourth anniversary of Dobbs, about Roe v. Wade and criminalization.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a3ac47fcf0b0c37972defea5d399021d99e4c351bfc203845e3a0c7d535d1088",
+      "kind": "own-words",
+      "url": "https://www.vpm.org/elections/2026-09-23/va01-taylor-wittman-candidate-survey/",
+      "date": "2026-09",
+      "date_precision": "unknown",
+      "passage": "I stand firmly with a woman’s right to make choices about her own body. When Roe was overturned, I was one of the first elected prosecutors across the country to say that I would never prosecute a woman for choosing to have an abortion.",
+      "note": "Her answer to a news-outlet candidate survey, September 2026, about her abortion stance; speaks as Commonwealth's Attorney.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fe6a46bfd76d7cc12cac4cf4e85b076d3152da2acfa40d06c0e9beb453bbf5f6",
+      "kind": "own-words",
+      "url": "https://shannontaylorva.com/emilys-list-endorses-shannon-taylor-for-congress-in-va-01/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In Congress, I’ll fight to lower costs for Virginia families, keep our communities safe, and defend reproductive freedom.",
+      "note": "Her quoted statement on her campaign site about a group's endorsement; general words on reproductive freedom.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -52,6 +112,19 @@
       "found": 1,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Shannon Taylor\" Virginia Congress campaign website issues abortion life reproductive rights; \"Shannon Taylor\" Virginia Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Shannon Taylor\" Virginia Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 10 opened, 7 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -20,6 +20,66 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ef38194b52bdaf24ad90942e0f1722372a3b2975fa7acd6359a5d4c552045299",
+      "kind": "own-words",
+      "url": "https://DelmayForFlorida.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Todd is ready to ensure everyone has access to an abortion in Florida, regardless of their income, and will work to reverse regressive anti-abortion laws in Florida.",
+      "note": "His campaign site, issues section.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e581a8bcb0adb0d2ca36895fc2fdcf15756affdd3f4186c858e98f1fb7f2c72d",
+      "kind": "own-words",
+      "url": "https://DelmayForFlorida.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "He will oppose attacks on reproductive rights, fight to restore abortion protections in Florida, and ensure that politicians have no place in personal medical decisions.",
+      "note": "His campaign site, third person.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1e88a26c66f0f557ddf8b7ede82aef48969b72eb32ac7fa1143c42fa0c076dd7",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/720686-steadfast-advocate-todd-delmay-launches-bid-to-unseat-hillary-cassel-in-hd-101",
+      "date": "2025-02",
+      "date_precision": "unknown",
+      "passage": "I will be a steadfast advocate for the issues that matter to South Florida families — lowering costs, protecting reproductive freedom, and standing up for every community that calls this district home.",
+      "note": "Statement launching his House District 101 campaign.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -140,6 +200,19 @@
       "found": 1,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Todd Delmay\" Florida state representative campaign website issues abortion life reproductive rights; \"Todd Delmay\" Florida state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Todd Delmay\" Florida state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 7 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

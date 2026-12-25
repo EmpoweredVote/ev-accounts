@@ -1,6 +1,87 @@
 {
   "politician_id": "df63051a-aef0-4c43-a17b-85b899642d72",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9975381842b466cff690d10a3fa60200f264772ce2724b7240f9324980976354",
+      "kind": "own-words",
+      "url": "https://clairevaldezforcongress.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Safe, accessible abortion is a right that should be afforded to everyone, without exception.",
+      "note": "Campaign site issues page, Reproductive Justice section.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3faa90e4975f3f8cf78ac826b7e274eddbceb0a7aac82763a401a96d72712626",
+      "kind": "own-words",
+      "url": "https://clairevaldezforcongress.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a member of Congress, Claire will fight to codify the right to an abortion nationwide, and make sure everyone has access to sexual and reproductive health care under Medicare for All.",
+      "note": "Campaign site issues page, about codifying abortion rights in Congress.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c7b485c887eb003a670a91fe45c70b731a6717e6e3e191299a7a165df0a43488",
+      "kind": "own-words",
+      "url": "https://jimowles.org/news/candidate-answers-to-joldc-claire-valdez-for-us-congress-ny-07-2026",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "6. Do you support the unrestricted right to reproductive care and abortion? Yes.",
+      "note": "Answer to Jim Owles Liberal Democratic Club candidate questionnaire.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0bc2b9ea5d651947327ec0ad8dda8fc0cc59cd0428c1a2e949ca11f8e73811de",
+      "kind": "own-words",
+      "url": "https://docs.google.com/document/d/1kcnRYDJJouRGbCabl2sw8j6pnH6Zza7j/export?format=pdf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "repealing the Hyde Amendment and re-establishing abortion rights nationwide",
+      "note": "Answer to Central Brooklyn Independent Democrats questionnaire, in list of health care goals.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +112,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Claire Valdez\" New York Congress campaign website issues abortion life reproductive rights; \"Claire Valdez\" New York Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Claire Valdez\" New York Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 14 opened, 3 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

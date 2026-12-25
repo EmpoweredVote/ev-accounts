@@ -127,6 +127,46 @@
         "fetched_at": "2026-12-24T12:56:53Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ac57f75d7bb7393a7cc054e7345193fd5693594db6ca8f652db214cc3af2886c",
+      "kind": "own-words",
+      "url": "https://www.protectabortionca.com/?p=582",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The AAPI Caucus is committed to ensuring the AAPI community has equal access to essential services, including health care like abortion and contraceptives, which is why we are proud to stand strong in our support of Proposition 1,",
+      "note": "Quote as California state senator on the caucus endorsing Proposition 1, the state abortion rights ballot measure.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0b03ef22d17db629451950c506ca615cdc5973203410c198f138cde8678817a4",
+      "kind": "own-words",
+      "url": "https://www.protectabortionca.com/?p=582",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a physician, I know how important it is that medical decisions like abortion stay between a person and their provider, not driven by political agendas.",
+      "note": "Quote as California state senator in support of Proposition 1.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -159,6 +199,19 @@
       "found": 1,
       "at": "2026-12-24T12:56:53Z",
       "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Richard Pan\" California Congress campaign website issues abortion life reproductive rights; \"Richard Pan\" California Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Richard Pan\" California Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 6 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -23,6 +23,116 @@
         "fetched_at": "2026-10-27T01:20:32.328Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "874a6441970fa7cfdfa0ae8ae631be23c78cce66ae938fafae3a34b444d5c13e",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/badger-2024",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Would you support requiring health insurance plans to cover all pregnancy care (including prenatal care, childbirth, and postpartum care), without any kind of cost-sharing, building on the recent mandate to require coverage for abortion and abortion-related care? (Y/N) YES.",
+      "note": "Her answer on a 2024 Progressive Massachusetts questionnaire on insurance coverage.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "47ec698b4ddc74ca473ba2c87e810690378b47528c258600e98b234f91d06290",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/badger-2024",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Would you support repealing this restriction on young people’s access to abortion? (Y/N) PAGE 18 YES.",
+      "note": "Her answer on the 2024 questionnaire: repeal parental consent or judicial authorization for those under sixteen.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "005cb8b76e7db5a9a76465e71554e2bc6d630b1cfb5b6351b83b082a5e13d03c",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/badger-2024",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Would you commit to opposing any Massachusetts government support and funding for such centers? (Y/N) YES.",
+      "note": "Her answer on the 2024 questionnaire on state funding for anti-abortion centers.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "663923d774355b66a31397856bd014117fbbb778666397604dcf27e6ab8c2d5e",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: yea (tally 119–33); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b769b850f89d9f977dabe4c860bd11f46d82554a193efcc5decd8a1109a12a48",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: yea (tally 121–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -197,6 +307,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michelle Badger\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"Michelle Badger\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Michelle Badger\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 12 opened, 3 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

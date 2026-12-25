@@ -415,6 +415,112 @@
           "sha256": "9e5094cfd74d197b691e1b47b5b2ddb180a234e4d308b95163580d23639f0e2e"
         }
       }
+    },
+    {
+      "id": "f3a116e6b3d8b13a7e3acb062c01f27145f2498d6baddfa7fa18caa9ddf59e3b",
+      "kind": "own-words",
+      "url": "https://alphanews.org/?p=40545",
+      "date": "2023-02",
+      "date_precision": "unknown",
+      "passage": "The bill does not speak to allowing abortions in the third trimester, an exceptionally rare occurrence in the state of Minnesota which occurs only in dire circumstances. I do not personally support late-term elective abortion and will work to ensure we safeguard against that practice,",
+      "note": "Email to a constituent before his vote for the PRO Act, quoted in a news report.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "be033d805f56556b5d7094422382677415d2ef1421bb406124d3c56d4e433fd0",
+      "kind": "record",
+      "url": "https://alphanews.org/?p=40545",
+      "date": "2023-03",
+      "date_precision": "unknown",
+      "act": "yea",
+      "motion": "news report that as a state senator he voted for the 2023 PRO Act and against amendments, including limits at 32 or 36 weeks (no bill number printed).",
+      "note": "news report that as a state senator he voted for the 2023 PRO Act and against amendments, including limits at 32 or 36 weeks (no bill number printed). The page says: Klein voted against dozens of GOP amendments to the bill, including a ban on partial birth abortions and abortions after 32 or 36 weeks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "feb008bc60130e9b842e16d3944ccc5d453296e3c222073656e6cbe607eebb12",
+      "kind": "own-words",
+      "url": "https://alphanews.org/?p=40545",
+      "date": "2023-03",
+      "date_precision": "unknown",
+      "passage": "Third-trimester abortions in the state of Minnesota are incredibly rare and they occur only in circumstances of significant medical distress for the mother or for the child,",
+      "note": "Spoken at a town hall about the PRO Act, per a video quoted in the report.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5622da117b47f4c736b6481b385800bd0e1798c0bd162770cb329134e44d71c8",
+      "kind": "own-words",
+      "url": "https://alphanews.org/?p=40545",
+      "date": "2023-03",
+      "date_precision": "unknown",
+      "passage": "I’m convinced that there are adequate protections against what you are describing, which is just willy nilly, I’m 38 weeks and I’d like to have an abortion,” Klein responded. “There’s adequate protections in sort of medical practice, medical ethics and in women’s sort of autonomy. So I’m satisfied with that and I think the legislature is the wrong way to adjudicate this question.",
+      "note": "Town hall reply to a constituent asking for limits to be written into the PRO Act.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f98055d9659ecf9307a532ec34e695b6955ed40c3b68aa891fe3457392e92419",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=house&f=HF1&ssn=0&y=2023",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "yea",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN Senate, Final passage, 2023-01-27: yea (tally 34–33); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -517,6 +623,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Matt Klein\" Minnesota state senator campaign website issues abortion life reproductive rights; \"Matt Klein\" Minnesota state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Matt Klein\" Minnesota state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 6 opened, 4 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

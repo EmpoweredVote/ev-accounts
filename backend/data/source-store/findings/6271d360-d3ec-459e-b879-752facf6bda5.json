@@ -54,6 +54,26 @@
           "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
         }
       }
+    },
+    {
+      "id": "555bdb8900d49c621bf9badc61b7274c4b2d5264f23c1f202dc040366b2f233f",
+      "kind": "own-words",
+      "url": "https://tedforalaska.com/priorities/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In the wake of the Supreme Court’s decision to overturn Roe v. Wade, Ted will fight for Alaskan women’s access to safe, affordable healthcare. Ted believes that all people should have the freedom and privacy to make choices about their bodies and health. The government should not be telling people how to live their lives!",
+      "note": "Campaign site, priority headed \"Protect women’s right to choose\".",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -172,6 +192,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ted Eischeid\" Alaska state representative campaign website issues abortion life reproductive rights; \"Ted Eischeid\" Alaska state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Ted Eischeid\" Alaska state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 9 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

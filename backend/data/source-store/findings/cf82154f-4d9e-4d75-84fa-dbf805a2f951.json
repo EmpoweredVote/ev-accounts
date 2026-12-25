@@ -288,6 +288,67 @@
           "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
         }
       }
+    },
+    {
+      "id": "e89fda6ffeda45ca7c7d48bfdf90d5e4dab12fac07b4ce9eb086ce94faeca31e",
+      "kind": "own-words",
+      "url": "https://magnoliatribune.com/?p=145077",
+      "date": "2026-05-18",
+      "date_precision": "day",
+      "passage": "Our legislation was carefully written to prohibit the unlawful sale, transfer, distribution, or prescribing of abortion-inducing drugs for the purpose of ending an unborn life in Mississippi,",
+      "note": "Her statement as state representative on Mississippi's 2026 law on abortion-inducing drugs.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cc6199bf5d3a8485fbadef6843931c7d2432140673b19f4152ec9cb5f5b363e1",
+      "kind": "own-words",
+      "url": "https://magnoliatribune.com/?p=145077",
+      "date": "2026-05-18",
+      "date_precision": "day",
+      "passage": "The SCOTUS decision does not invalidate Mississippi law or prevent our state from enforcing the protections we passed this session,",
+      "note": "Her statement on the Supreme Court order and the 2026 Mississippi abortion pill law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ec8e47684463001eba7fa8acd54196f01569bf98335bfa7be5478e9fdd1f1504",
+      "kind": "record",
+      "url": "https://magnoliatribune.com/?p=145077",
+      "date": "2026-05-18",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "photo caption says she introduced the amendment adding abortion-inducing drugs to HB 1613 (2026), adopted; she also spoke in support of HB 2.",
+      "note": "photo caption says she introduced the amendment adding abortion-inducing drugs to HB 1613 (2026), adopted; she also spoke in support of HB 2. The page says: Wednesady, she introduced an amendment to include abortion inducing drugs to HB 1613, which was adopted.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -436,6 +497,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Celeste Hurst\" Mississippi state representative campaign website issues abortion life reproductive rights; \"Celeste Hurst\" Mississippi state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Celeste Hurst\" Mississippi state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 5 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

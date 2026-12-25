@@ -199,6 +199,46 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "48a591d5fa03008fde720f7c05ea4d9ea4bc8fe163c1da2069109856f1f9debb",
+      "kind": "own-words",
+      "url": "https://emersonvotes.com/priorities/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am the only pro-choice candidate in this race. Since Roe v. Wade was overturned, state legislatures have become a battleground for reproductive rights. I will always protect a woman’s freedom to make her own healthcare decisions. Oregonians have made it clear time and time again that they overwhelmingly support a person’s right to make their own reproductive healthcare choices without government interference.",
+      "note": "From the Reproductive Rights priority on her campaign site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e22e2c57109da874035eebdd1ae094c0d6278ab9f08f3984b4567c87ac2f663f",
+      "kind": "own-words",
+      "url": "https://news.ballotpedia.org/2022/10/25/all-candidates-for-oregon-house-of-representatives-district-53-complete-ballotpedias-candidate-connection-survey",
+      "date": "2022-10",
+      "date_precision": "unknown",
+      "passage": "Reproductive Rights: I am the only pro-choice candidate in this race.",
+      "note": "Her answer in the 2022 Ballotpedia candidate survey as candidate for Oregon House District 53.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -313,6 +353,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Emerson Levy\" Oregon state representative campaign website issues abortion life reproductive rights; \"Emerson Levy\" Oregon state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Emerson Levy\" Oregon state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 19 pages listed, 14 opened, 5 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

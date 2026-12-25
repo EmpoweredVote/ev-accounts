@@ -104,6 +104,46 @@
         "fetched_at": "2026-12-03T01:05:46Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "42b3b86ba45bfdec8f2517aa68c56298fca3f32fb7f3736e90d02fd02fb866dc",
+      "kind": "own-words",
+      "url": "https://www.fox32chicago.com/news/illinois-lt-gov-stratton-advocates-for-abortion-rights-in-dc-after-roe-v-wade-overturned",
+      "date": "2022-07-12",
+      "date_precision": "day",
+      "passage": "It's contradictory to what so much of what we've heard today. This is not about helping. This is only gonna harm and cause immeasurable suffering",
+      "note": "As Illinois Lieutenant Governor, speaking in Washington about abortion bans and restrictions after Dobbs.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "88d83ce622c78432333699467e83f08b8838a3e609eb8a0bb63e5d0f8a4946c2",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg56947/html/CHRG-117shrg56947.htm",
+      "date": "2022-07",
+      "date_precision": "unknown",
+      "passage": "First and foremost, I would think, as we look at the disproportionate impact that abortion bans and restrictions have on Black women in particular, and the harm that has been caused, it is cruel to deny that access to abortion is actually what is l",
+      "note": "As Illinois Lieutenant Governor, testimony at Senate Judiciary hearing on Dobbs; passage cuts off mid-word.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -186,6 +226,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Juliana Stratton\" Illinois U.S. Senate campaign website issues abortion life reproductive rights; \"Juliana Stratton\" Illinois U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Juliana Stratton\" Illinois U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 14 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

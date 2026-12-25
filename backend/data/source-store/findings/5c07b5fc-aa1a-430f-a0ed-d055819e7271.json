@@ -234,6 +234,26 @@
           "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
         }
       }
+    },
+    {
+      "id": "6577a9005f9129bde60bcc5a907f8f2b2c623d57b84c40fb8764816ea48a8732",
+      "kind": "own-words",
+      "url": "https://andvsa.storage.googleapis.com/wp-content/uploads/2022/10/28133642/Loki-Gale-Tobin-SI.pdf",
+      "date": "2022-10",
+      "date_precision": "unknown",
+      "passage": "I am a pro-choice/pro-privacy candidate.",
+      "note": "Own questionnaire answer on whether reproductive rights should be the individual's choice.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -349,6 +369,19 @@
       "found": 1,
       "at": "2026-12-24T06:20:34.261Z",
       "by": "stage5-step25"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Loki Tobin\" Alaska state senator campaign website issues abortion life reproductive rights; \"Loki Tobin\" Alaska state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Loki Tobin\" Alaska state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 3 opened, 10 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

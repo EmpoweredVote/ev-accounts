@@ -544,6 +544,31 @@
         "fetched_at": "2026-12-24T05:37:09.614Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4a56931ccaf2dcd08b81d9641602bdf2780ff9c2f74145a5336b1018ba353387",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/HB2002/Enrolled",
+      "date": "2023-06-15",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2002-2023",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading. Passed.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OR Senate, Rules suspended. Third reading. Passed., 2023-06-15: yea (tally 17–3); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -697,6 +722,19 @@
       "found": 1,
       "at": "2026-12-24T05:37:09.614Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sara Gelser Blouin\" Oregon state senator campaign website issues abortion life reproductive rights; \"Sara Gelser Blouin\" Oregon state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Sara Gelser Blouin\" Oregon state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 7 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

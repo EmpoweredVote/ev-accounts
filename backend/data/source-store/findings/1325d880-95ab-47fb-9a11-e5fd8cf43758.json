@@ -1,6 +1,47 @@
 {
   "politician_id": "1325d880-95ab-47fb-9a11-e5fd8cf43758",
-  "findings": [],
+  "findings": [
+    {
+      "id": "78e7ef63b34d8f8348dfd378bca0097200c7b84ede857155d32c3920e9533c94",
+      "kind": "own-words",
+      "url": "https://wisdems.org/wisdems-news/state-assembly-candidate-yee-leng-xiong-and-local-activists-fight-for-womens-reproductive-freedom",
+      "date": "2024-10-11",
+      "date_precision": "day",
+      "passage": "Here’s the bottom of the line: Wisconsin Democrats will fight to protect women’s reproductive freedom in Wisconsin, while Republicans won’t.",
+      "note": "As a State Assembly candidate, at a roundtable on reproductive freedom.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8ffb36262bcc8924724189422e8a6185c0b024b014020b5a3909ad17889f6b38",
+      "kind": "own-words",
+      "url": "https://wisdems.org/wisdems-news/state-assembly-candidate-yee-leng-xiong-and-local-activists-fight-for-womens-reproductive-freedom",
+      "date": "2024-10-11",
+      "date_precision": "day",
+      "passage": "My opponent, Pat Snyder, has spent his career voting against women’s reproductive freedom while Republicans in the Wisconsin State Legislature support inhumane laws such as the 1849 abortion ban.",
+      "note": "As a State Assembly candidate, at a roundtable, on Wisconsin's 1849 abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -42,6 +83,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Yee Leng Xiong\" Wisconsin Treasurer campaign website issues abortion life reproductive rights; \"Yee Leng Xiong\" Wisconsin Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Yee Leng Xiong\" Wisconsin Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 5 opened, 10 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

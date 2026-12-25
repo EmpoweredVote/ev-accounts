@@ -1,6 +1,32 @@
 {
   "politician_id": "7e1fb830-2b8d-446b-a074-bc14630c1077",
-  "findings": [],
+  "findings": [
+    {
+      "id": "10e67396e5069b32a01b01b1f9782acddc8496924133308e963e99448661389d",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/062122.pdf",
+      "date": "2022-06-21",
+      "date_precision": "day",
+      "instrument_id": "PR-P-del-S-693-2022",
+      "act": "yea",
+      "motion": "Votación Final, P. del S. 693 (segundo informe), as amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PR Senate, Votación Final, P. del S. 693 (segundo informe), as amended, 2022-06-21: yea (tally 16–9); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -123,6 +149,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Marissa Jiménez\" Puerto Rico state senator página oficial campaña propuestas aborto vida; \"Marissa Jiménez\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Marissa Jiménez\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 5 pages listed, 2 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "adabd9f7-53b5-4aad-a029-57c69e50e18f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "782bbb4a032a211a2735c303977966ca76ec2b342368dd0b62f3394291bc656c",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/encaminada-una-regulacion-al-aborto-para-menores-de-15-anos/",
+      "date": "2025-05-13",
+      "date_precision": "day",
+      "passage": "Este proyecto básicamente lo que busca es llevar a estatuto de ley el protocolo que ya está existente con respecto a la regulación del aborto en el entorno a las menores de 15 años, donde entonces se les requiera el consentimiento de, al menos, uno de los padres con patria potestad de la menor y también establece el protocolo de cómo se va a ir trabajando",
+      "note": "As House Judiciary Committee chair, describing the bill on parental consent for abortion for girls under 15 (May 2025 hearing); he did not state his own vote.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -123,6 +144,19 @@
       "found": 0,
       "at": "2026-12-24T12:56:53Z",
       "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"José Pérez Cordero\" Puerto Rico state representative página oficial campaña propuestas aborto vida; \"José Pérez Cordero\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"José Pérez Cordero\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 6 pages listed, 5 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

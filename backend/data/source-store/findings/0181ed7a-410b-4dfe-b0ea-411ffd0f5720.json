@@ -183,6 +183,67 @@
           "sha256": "de187ef25cd5f47f0d297669b22a0cca53216d84d235bfbe721c8efdd61e379f"
         }
       }
+    },
+    {
+      "id": "fd7e68415e7be807e31820e4699eec54707ca34e970a71b26f73ceee77fdf38f",
+      "kind": "own-words",
+      "url": "https://www.voteericaroth.com/reproductive-freedom",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will never stop fighting to protect our right to choose!",
+      "note": "Campaign site, reproductive freedom page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cb885accdbe4dd782906e943e1be38d76d057c2ec1664c1854a887a169393d20",
+      "kind": "record",
+      "url": "https://www.voteericaroth.com/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "campaign site says she drafted the 2022 Nevada Executive Order protecting abortion patients and providers from prosecution.",
+      "note": "campaign site says she drafted the 2022 Nevada Executive Order protecting abortion patients and providers from prosecution. The page says: The day Roe v. Wade was overturned, I immediately got to work for all Nevadans by drafting the 2022 Executive Order protecting abortion providers, non-profits, patients, and women in Nevada seeking reproductive care from criminal prosecution.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5cf1e41d5438a040875698cab3c0cb0d38afb0b74acd905024bb2e245fe7383f",
+      "kind": "own-words",
+      "url": "https://www.voteericaroth.com/reproductive-freedom",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Reproductive freedom is about more than just abortion, it’s about our right to control our own bodies!",
+      "note": "Campaign site, reproductive freedom page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -298,6 +359,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Erica Roth\" Nevada assembly member campaign website issues abortion life reproductive rights; \"Erica Roth\" Nevada assembly member candidate questionnaire voter guide answers abortion exceptions weeks; \"Erica Roth\" Nevada assembly member abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 14 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

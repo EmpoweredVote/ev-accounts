@@ -1,6 +1,27 @@
 {
   "politician_id": "cec00ebb-8cc0-4859-a2fd-b18a4d857598",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1b4bf79431954bd547345325c633624ae049fe08277b6a00989543d54028d381",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Jon_Bonck#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Protect Life Life begins at conception. No compromise.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +52,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jon Bonck\" Texas Congress campaign website issues abortion life reproductive rights; \"Jon Bonck\" Texas Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Jon Bonck\" Texas Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 1 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

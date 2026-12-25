@@ -65,6 +65,26 @@
         "fetched_at": "2026-12-24T05:13:20.455Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6576f735d4004d0dbc84276b69a9f1dc9c1775ea9c821c91569866d6df9ea0db",
+      "kind": "own-words",
+      "url": "https://vigarchive.sos.ca.gov/2022/general/candidates/controller-candidate-statements.htm",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As Controller, I will ensure our tax dollars address the homelessness crisis, protect our environment, and provide access to healthcare and reproductive freedom.",
+      "note": "Her candidate statement in the 2022 California voter guide for Controller.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -183,6 +203,19 @@
       "found": 1,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Malia Cohen\" California Controller campaign website issues abortion life reproductive rights; \"Malia Cohen\" California Controller candidate questionnaire voter guide answers abortion exceptions weeks; \"Malia Cohen\" California Controller abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 11 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

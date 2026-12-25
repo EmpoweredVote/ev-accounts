@@ -1,6 +1,27 @@
 {
   "politician_id": "c6973125-95c1-4ec4-aa96-69cc8d08cdfe",
-  "findings": [],
+  "findings": [
+    {
+      "id": "30ac6221e9cdbb03cbb63fc74c04c8996823c8acff936b839a2940dc44fef9e9",
+      "kind": "own-words",
+      "url": "https://www.buzzsprout.com/466738/episodes/18728252-democratic-ballot-candidate-forum-for-the-us-house-of-representatives-district-13",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Yes.",
+      "note": "Candidate forum, House District 13 primary: answer to 'Do you support a woman's right to choose?'",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +52,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Paul Barringer\" North Carolina Congress campaign website issues abortion life reproductive rights; \"Paul Barringer\" North Carolina Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Paul Barringer\" North Carolina Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 2 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

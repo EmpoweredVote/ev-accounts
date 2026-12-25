@@ -311,6 +311,66 @@
           "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
         }
       }
+    },
+    {
+      "id": "c59e31b07ef1098982c121c82cc2b1c466e666fd0f1bb341a492e3875db94aa0",
+      "kind": "own-words",
+      "url": "https://house-press.com/?p=10847",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "The landmark U.S. Supreme Court decision regarding Roe v. Wade in 1973 created a pathway across the United States to give women access to safe, affordable reproductive health care. The loss of this fundamental human right creates a health crisis in communities of color and criminalizes women who travel across state lines for accessible, quality reproductive health care. The majority of Americans do not agree with this restrictive decision. This about-face cannot be final. We will have a future with options for safe reproductive health care.",
+      "note": "Her statement of Jun 24, 2022 on the Supreme Court overturning Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f117f7c7ecccc00f2c9db3017602193ffdd14b65a9c1dd0ee29ea6cd0e8e6003",
+      "kind": "own-words",
+      "url": "https://house-press.com/?p=10847",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "Today’s Supreme Court decision to overturn Roe v. Wade reverses years of progress gained by women. Restrictions on reproductive care impact mostly women of color, those with low incomes and those living in rural areas. Together, as a country, we must continue the fight to achieve reproductive freedoms, full voting rights and access to quality health care.",
+      "note": "Same Jun 24, 2022 statement.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "60992e360f92d5ecd90dd56ebccd987a6237c73ae26fcd296f7673b685a6025c",
+      "kind": "own-words",
+      "url": "https://house-press.com/?p=10847",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "No one should be criminalized for pregnancy outcomes",
+      "note": "Same Jun 24, 2022 statement, after a story about a friend's pregnancy.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -459,6 +519,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Regina Lewis-Ward\" Georgia state representative campaign website issues abortion life reproductive rights; \"Regina Lewis-Ward\" Georgia state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Regina Lewis-Ward\" Georgia state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 2 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

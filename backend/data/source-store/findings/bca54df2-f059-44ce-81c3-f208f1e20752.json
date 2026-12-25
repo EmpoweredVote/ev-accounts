@@ -59,6 +59,116 @@
           "sha256": "7636c314559d7c4f2e70edf43f46a29d2a4d2e9a2891fd2c034a70a61f92ffd1"
         }
       }
+    },
+    {
+      "id": "ddd5928b1daa8d79b7b22fa388f9f16ecffffdc8952e50bde75d2ed1c41864bb",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/christopher-worrell-questionnaire-2022",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Would you support repealing this restriction on young people’s access to abortion? YES.",
+      "note": "Answer on 2022 Progressive Massachusetts questionnaire, about repealing parental consent or judicial authorization for those under sixteen.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "583feaef4c6251d20f63a39a4dfcab11d5dcd16373eb3a998f678945479aa105",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/christopher-worrell-questionnaire-2022",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Do you support requiring health insurance plans to cover all pregnancy care, including abortion care, prenatal care, childbirth, and postpartum care, without any kind of cost-sharing? YES.",
+      "note": "Answer on 2022 Progressive Massachusetts questionnaire, about insurance coverage of abortion care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e1c3556aaddc603bf7c16b132faf94948dac4848ffdc3dac30c9032d5b7a8882",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/christopher-worrell-questionnaire-2022",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Would you support the creation of an uncompensated care program to reimburse abortion providers for services they provide to individuals without other means of paying for care, including those individuals traveling from out of state who would have qualified for MassHealth if they lived in the state? YES.",
+      "note": "Answer on 2022 Progressive Massachusetts questionnaire, about funding abortion providers.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "663923d774355b66a31397856bd014117fbbb778666397604dcf27e6ab8c2d5e",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: yea (tally 119–33); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b769b850f89d9f977dabe4c860bd11f46d82554a193efcc5decd8a1109a12a48",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: yea (tally 121–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -212,6 +322,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Christopher Worrell\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"Christopher Worrell\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Christopher Worrell\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 8 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

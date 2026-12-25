@@ -1,6 +1,27 @@
 {
   "politician_id": "78a528a9-4557-474e-aa44-d7a9819fe050",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1040e0026c04b552b6dfc296e3df5f7465552f245512726c2d7ee51405111352",
+      "kind": "own-words",
+      "url": "https://www.kunm.org/local-news/2024-10-09/leger-fernandez-touts-climate-laws-as-challenger-clahchischilliage-supports-fossil-fuels",
+      "date": "2024-10",
+      "date_precision": "unknown",
+      "passage": "I don't support abortion, period,",
+      "note": "Quoted in an Oct 2024 interview report while she was a US House candidate.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -60,6 +81,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sharon Clahchischilliage\" New Mexico Public Education Commissioner campaign website issues abortion life reproductive rights; \"Sharon Clahchischilliage\" New Mexico Public Education Commissioner candidate questionnaire voter guide answers abortion exceptions weeks; \"Sharon Clahchischilliage\" New Mexico Public Education Commissioner abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 3 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

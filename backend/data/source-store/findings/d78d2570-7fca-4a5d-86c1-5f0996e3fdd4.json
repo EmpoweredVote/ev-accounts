@@ -186,6 +186,51 @@
           "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
         }
       }
+    },
+    {
+      "id": "5a1676ea18a557ee3c853598ad03907a107879c5944c5022d0c5637e67c9f0b1",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/miller-statement-on-dobbs-decision-from-scotus/",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "Today is a victory for every unborn child, affirming their life has value and is worth protecting. Senate Republicans are committed to working together to find consensus on protections for babies, and support for moms and families who choose life.",
+      "note": "Statement as Senate Majority Leader on the Dobbs decision.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f3dd0fbeb4847f07ca67a563890d3ede767b97e67f39fed0735b5f1be6196801",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=house&f=HF1&ssn=0&y=2023",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "nay",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN Senate, Final passage, 2023-01-27: nay (tally 34–33); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -281,6 +326,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jeremy Miller\" Minnesota state senator campaign website issues abortion life reproductive rights; \"Jeremy Miller\" Minnesota state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Jeremy Miller\" Minnesota state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 5 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

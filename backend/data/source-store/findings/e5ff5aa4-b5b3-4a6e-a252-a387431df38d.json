@@ -22,6 +22,27 @@
         "fetched_at": "2026-12-24T13:39:55Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ff59f7072f81d8f2587eae8b5f631dea7184eba9500d59a6917a0cf422067865",
+      "kind": "record",
+      "url": "https://www.elnuevodia.com/noticias/legislatura/notas/lisie-burgos-presento-un-proyecto-que-pretendia-imponer-99-anos-de-carcel-a-las-mujeres-que-se-realizaran-un-aborto/",
+      "date": "2022-06",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "news report that as a Puerto Rico House member she filed a measure on June 25, 2022 setting a 99-year sentence for women who have an abortion, then withdrew it hours later (no bill number printed).",
+      "note": "news report that as a Puerto Rico House member she filed a measure on June 25, 2022 setting a 99-year sentence for women who have an abortion, then withdrew it hours later (no bill number printed). The page says: La portavoz de Proyecto Dignidad en la Cámara, la representante Lisie Burgos, presentó ayer, sábado, una medida legislativa –que horas después retiró– para castigar con una pena fija de 99 años a aquellas mujeres que se realicen o consientan un aborto.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -154,6 +175,19 @@
       "found": 1,
       "at": "2026-12-24T13:39:55Z",
       "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lisie Burgos\" Puerto Rico state representative página oficial campaña propuestas aborto vida; \"Lisie Burgos\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Lisie Burgos\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 2 pages listed, 1 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

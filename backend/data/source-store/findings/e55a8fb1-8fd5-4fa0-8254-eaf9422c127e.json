@@ -483,6 +483,47 @@
           "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
         }
       }
+    },
+    {
+      "id": "037d0728a2df0543f42079f04b0eb4d9e34a02c8f6f65400fa209d4dc32b8885",
+      "kind": "own-words",
+      "url": "https://stangunterforgeorgia.com/issues/defend-our-conservative-mountain-values/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Stan is pro-life, believing that life begins at conception and should be treated that way.",
+      "note": "Text on his campaign website issues page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b63ad2b140e17febed67e9dbaeb2cfebfbb36d0e8d1364a05441ae153700cb30",
+      "kind": "record",
+      "url": "https://mycharisma.com/news/group-of-georgia-lawmakers-joins-in-the-fight-to-overturn-roe-v-wade/",
+      "date": "2021-08-17",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "page lists N. Stanley Gunter (Blairsville) among the lawmakers who added names to an amicus brief in the Mississippi 15-week case saying Roe is wrongly decided (2021).",
+      "note": "page lists N. Stanley Gunter (Blairsville) among the lawmakers who added names to an amicus brief in the Mississippi 15-week case saying Roe is wrongly decided (2021). The page says: Georgia Right to Life today praised four state lawmakers who joined more than 300 colleagues from 34 other states in petitioning the U.S. Supreme Court to overturn Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -645,6 +686,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Stan Gunter\" Georgia state representative campaign website issues abortion life reproductive rights; \"Stan Gunter\" Georgia state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Stan Gunter\" Georgia state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 11 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

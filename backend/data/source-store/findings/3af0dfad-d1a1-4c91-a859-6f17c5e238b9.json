@@ -221,6 +221,67 @@
         "fetched_at": "2026-12-23T07:44:40Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5ed923e9f1cc78b39cefbdd980c484b839b4a7224ba0040641cf1dd10fa1054d",
+      "kind": "record",
+      "url": "https://gov.oregonlive.com/legislators/Anthony-Broadman",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "Senate vote on HB 4127 (year not printed on the page), payment to reproductive health care providers.",
+      "note": "Senate vote on HB 4127 (year not printed on the page), payment to reproductive health care providers. The page says: Voted yes on HB 4127, Requires the Oregon Health Authority to adopt a payment mechanism to pay certain nonprofit reproductive health care providers that are not eligible to receive federal Medicaid funds for services provided to medical assistance recipients. Passed, 18-11",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "efb3a0f22a23e9a844bc85adf01ef2d67c24aecaf9da0b5a6ed94a568cb6cac5",
+      "kind": "own-words",
+      "url": "https://broadmanfororegon.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will be a champion in Salem for the environment, wildfire resiliency, working families, reproductive healthcare, gun safety, and civil rights.",
+      "note": "Text on his campaign website for State Senate.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e03e97529602433d77a637be08792817bd95227bee868f59e2967045e2d22798",
+      "kind": "own-words",
+      "url": "https://broadmanfororegon.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Central Oregon needs a State Senator who reflects our values on human rights, reproductive health care, and protecting our democracy.",
+      "note": "Text on his campaign website for State Senate.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -336,6 +397,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Anthony Broadman\" Oregon state senator campaign website issues abortion life reproductive rights; \"Anthony Broadman\" Oregon state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Anthony Broadman\" Oregon state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 9 opened, 3 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

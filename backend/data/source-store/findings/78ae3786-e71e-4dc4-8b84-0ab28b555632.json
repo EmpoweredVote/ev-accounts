@@ -175,6 +175,47 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "148fe80f393c36c1ab9f8d91a267bc27ff9d32fcfeb75808a65e3d5ed21644e3",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2020_Senate_Adam-Gomez.pdf",
+      "date": "2020-08-03",
+      "date_precision": "day",
+      "passage": "Would you support repealing this restriction? Yes",
+      "note": "Answer on 2020 Progressive Massachusetts questionnaire, about repealing parental consent or judicial authorization for women under eighteen.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0d1d00923191cc28e0a1ecdf27e78fb45235a2c3aeb6dd701015074c4a3504be",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S1563",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MA-S-1563-2025",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of MA-S-1563-2025. What the bill does: It removes the state's limit at 24 weeks and leaves later abortions to the physician's judgment.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -331,6 +372,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Adam Gómez\" Massachusetts state senator campaign website issues abortion life reproductive rights; \"Adam Gómez\" Massachusetts state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Adam Gómez\" Massachusetts state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 14 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

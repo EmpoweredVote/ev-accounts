@@ -793,6 +793,27 @@
           "sha256": "b94112cecf9ef64fb89dfe7e428b9453a5d7fd679f57105542730327c483e971"
         }
       }
+    },
+    {
+      "id": "c1fe96d91d2976d10bbae2cc62b376bd1531fb7d831ef42eb1b3947606da86bc",
+      "kind": "record",
+      "url": "https://gov.oregonlive.com/legislators/Lew-Frederick",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "Senate vote for HB 4127 on payment to nonprofit reproductive health providers; year not printed",
+      "note": "Senate vote for HB 4127 on payment to nonprofit reproductive health providers; year not printed The page says: Voted yes on HB 4127, Requires the Oregon Health Authority to adopt a payment mechanism to pay certain nonprofit reproductive health care providers that are not eligible to receive federal Medicaid funds for services provided to medical assistance recipients. Passed, 18-11",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -900,6 +921,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lew Frederick\" Oregon state senator campaign website issues abortion life reproductive rights; \"Lew Frederick\" Oregon state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Lew Frederick\" Oregon state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 8 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

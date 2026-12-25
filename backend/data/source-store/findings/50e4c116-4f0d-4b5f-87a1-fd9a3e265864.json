@@ -104,6 +104,66 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4ce65e909fd467908edfa933e793092d5c749f255cd338c93d4d1f73ca640f0b",
+      "kind": "own-words",
+      "url": "https://rebeccabennettforcongress.com/planned-parenthood-action-fund-endorses-rebecca-bennett-for-congress/",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "We need to codify Roe, expand access to reproductive healthcare across NJ-07 and this country, and make sure my daughters, and every family here, have a representative who will fight for them.",
+      "note": "Statement in a campaign release on an endorsement by a reproductive health group.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "de6cb41de6eec76c118128de4bd691daaa6732347ecc8e58fab7386c7f1aec83",
+      "kind": "own-words",
+      "url": "https://rebeccafornj07.substack.com/p/our-daughters-are-watching",
+      "date": "2026-06-24",
+      "date_precision": "day",
+      "passage": "In Congress, I will fight to codify Roe at the federal level, protect birth control, IVF, and contraception, and expand maternal care and postpartum support across New Jersey and this country.",
+      "note": "Campaign Substack post on the fourth anniversary of Dobbs.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1a42c50aa94c4e963e0611f2ba0c86dcb8b93589996db379128b06b5cd05bded",
+      "kind": "own-words",
+      "url": "https://rebeccabennettforcongress.com/priorities/defending-our-freedoms/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Restore a woman’s right to choose at the federal level and ensure that New Jersey women’s reproductive rights and health are not infringed upon.",
+      "note": "Her campaign site, list of what she will do in Congress.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -121,6 +181,19 @@
       "found": 5,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rebecca Bennett\" New Jersey Congress campaign website issues abortion life reproductive rights; \"Rebecca Bennett\" New Jersey Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Rebecca Bennett\" New Jersey Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 24 pages listed, 19 opened, 5 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

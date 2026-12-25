@@ -316,6 +316,26 @@
           "sha256": "02cd898b51e0ded74f685f5c34f8064269f5a91c69fcf5dabf2c391146d0ff2e"
         }
       }
+    },
+    {
+      "id": "7ba4e190f5011cef1cbef0db3f6f75f14fbb1f77bab6f8c7768a2ffbb3ecf95b",
+      "kind": "own-words",
+      "url": "https://www.willstappforalaska.com/about",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am Pro-Life",
+      "note": "About page of his campaign site for Alaska House, general statement.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -418,6 +438,19 @@
       "found": 2,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Will Stapp\" Alaska state representative campaign website issues abortion life reproductive rights; \"Will Stapp\" Alaska state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Will Stapp\" Alaska state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 13 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-24T12:56:53Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ad07a1e4ea112a22e6a112be0a6fb7aff3e3c9e267e63c1a654897cbd9999fed",
+      "kind": "own-words",
+      "url": "https://www.clairefororegon.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Pro-Life: Claire believes deeply in the sanctity and value of life.",
+      "note": "Her campaign website priorities page",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -52,6 +72,19 @@
       "found": 1,
       "at": "2026-12-24T12:56:53Z",
       "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Claire Lynn\" Oregon state representative campaign website issues abortion life reproductive rights; \"Claire Lynn\" Oregon state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Claire Lynn\" Oregon state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 7 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

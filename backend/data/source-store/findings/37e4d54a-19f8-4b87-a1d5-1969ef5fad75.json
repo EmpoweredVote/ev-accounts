@@ -1,6 +1,27 @@
 {
   "politician_id": "37e4d54a-19f8-4b87-a1d5-1969ef5fad75",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d9ffa1abdad6c9b784fd702f9d34604456b70ccc529808fde2a6df087230562b",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/jim-oconnell/running/2026-primary-nh-exec-council",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "While the Supreme Court did the right thing today by rejecting the extremist lawsuit seeking to limit the availability of Mifepristone, we can’t rest. Here in New Hampshire and around the country, nearly two years after the disastrous Dobbs decision, reproductive freedom is under sustained attack. On the Executive Council, I’ll never stop fighting back to protect Granite State women and families.",
+      "note": "His Facebook post from 2024 as a candidate for Executive Council, about mifepristone and Dobbs.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +52,19 @@
       "found": 0,
       "at": "2026-12-24T12:56:53Z",
       "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jim O'Connell\" New Hampshire Executive Councilor campaign website issues abortion life reproductive rights; \"Jim O'Connell\" New Hampshire Executive Councilor candidate questionnaire voter guide answers abortion exceptions weeks; \"Jim O'Connell\" New Hampshire Executive Councilor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 5 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

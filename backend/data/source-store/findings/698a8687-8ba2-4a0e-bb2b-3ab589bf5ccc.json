@@ -88,6 +88,31 @@
       }
     },
     {
+      "id": "cb82500a835d6cd86182476ea91be96d3e0d3529f61ce2d1ec06272df158e7e6",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/38294",
+      "date": "2014-03-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-98-2014",
+      "act": "nay",
+      "motion": "Passage: House Vote #795",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, Passage: House Vote #795, 2014-03-18: nay (tally 105–64); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
       "id": "1f3accae20388b5ce82b84627ca29dbce5c81f2d774be3deeb7238564f25b992",
       "kind": "record",
       "url": "https://www.legis.ga.gov/legislation/50136",
@@ -144,6 +169,19 @@
       "found": 4,
       "at": "2026-11-12T01:42:02.074Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Keisha Sean Waites\" Georgia Insurance and Safety Fire Commissioner campaign website issues abortion life reproductive rights; \"Keisha Sean Waites\" Georgia Insurance and Safety Fire Commissioner candidate questionnaire voter guide answers abortion exceptions weeks; \"Keisha Sean Waites\" Georgia Insurance and Safety Fire Commissioner abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 6 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

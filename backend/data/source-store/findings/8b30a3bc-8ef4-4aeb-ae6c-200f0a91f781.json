@@ -1,6 +1,112 @@
 {
   "politician_id": "8b30a3bc-8ef4-4aeb-ae6c-200f0a91f781",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5edbb373d3b59b2cffeaa62f7a349c1fc08c82347bde14fb18be3d05b3e52240",
+      "kind": "own-words",
+      "url": "https://primerahora.com/noticias/gobierno-politica/notas/presidente-del-senado-cataloga-el-aborto-de-menos-de-22-semanas-como-asesinato/",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "¿Nosotros tenemos que velar porque la mujer decida si puede matar a una persona o no? Eso es asesinato",
+      "note": "Said as Senate president at a press conference about abortions before 22 weeks and Senate bill 693.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ce19ebfea3df6487fbd1067e6fbf6750649dda592bdebb52584a0c43a09e23a2",
+      "kind": "own-words",
+      "url": "https://primerahora.com/noticias/gobierno-politica/notas/presidente-del-senado-cataloga-el-aborto-de-menos-de-22-semanas-como-asesinato/",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "Los que están a favor de asesinar a una criatura viable después de las cinco meses y medio que voten en contra. Si el bebé está vivo y está viable para desarrollarse, eso es atentar contra una vida",
+      "note": "Said as Senate president at a press conference about Senate bill 693 and viable fetuses.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "87b365e80f7e97376ce138263be5a825f21e52bcdd0437819c0b8fbe87c6d8d2",
+      "kind": "own-words",
+      "url": "https://primerahora.com/noticias/gobierno-politica/notas/presidente-del-senado-cataloga-el-aborto-de-menos-de-22-semanas-como-asesinato/",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "Si sale viable o está viable, hacer que muera es asesinato",
+      "note": "Answer to a reporter's question at a press conference as Senate president, about abortion of a viable fetus.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "10e67396e5069b32a01b01b1f9782acddc8496924133308e963e99448661389d",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/062122.pdf",
+      "date": "2022-06-21",
+      "date_precision": "day",
+      "instrument_id": "PR-P-del-S-693-2022",
+      "act": "yea",
+      "motion": "Votación Final, P. del S. 693 (segundo informe), as amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PR Senate, Votación Final, P. del S. 693 (segundo informe), as amended, 2022-06-21: yea (tally 16–9); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "235c08fefbf32b3aa4dc84a9343c3757ce289022ddade2cb7860abd0a3af005b",
+      "kind": "own-words",
+      "url": "https://primerahora.com/noticias/gobierno-politica/notas/presidente-del-senado-cataloga-el-aborto-de-menos-de-22-semanas-como-asesinato/",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "Proyecto 693, de la autoría de la senadora del Proyecto Dignidad y presidenta de la Comisión de Asuntos de Vida y Familia, Joanne Rodríguez Veve, y la coautoría de los populares Dalmau Santiago, Ramón Ruiz Nieves, Ru",
+      "note": "page names him as a coauthor of Senate bill 693 (2022), which bars abortion from 22 weeks; text is cut off by the page extract.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -142,6 +248,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"José Dalmau Santiago\" Puerto Rico state senator página oficial campaña propuestas aborto vida; \"José Dalmau Santiago\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"José Dalmau Santiago\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 19 pages listed, 10 opened, 9 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -1,6 +1,47 @@
 {
   "politician_id": "674a492b-43f5-45c5-85e8-c302d4a3fd91",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a3eb4d7354f1264ed375b2824a61912127b9b1a85178d676880ef275efaf5eb3",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Erick_Russell",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Even before the Supreme Court’s decision overturning Roe, which reversed nearly five decades of legal precedent and eliminated an individual’s constitutional right to an abortion, states across the country, in anticipation of that decision, had enacted legislation banning or restricting access to abortions and other healthcare procedures, even in instances of rape, incest or medical necessity.",
+      "note": "Text of his 2022 treasurer campaign website on a proposed abortion travel fund.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cabff3f9f5a0b13648f891f36dc0beee020ba7a6ed889545815cbaa22ef821ff",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Erick_Russell",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "across the country to encourage the establishment of similar funds in those states and to coordinate a nationwide coalition of pro-choice states that are willing to pay travel and lodging expenses for those traveling to their state from anti-choice states for legal and safe abortion care.",
+      "note": "Text of his 2022 treasurer campaign website on a proposed abortion travel fund.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -80,6 +121,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Erick Russell\" Connecticut Treasurer campaign website issues abortion life reproductive rights; \"Erick Russell\" Connecticut Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Erick Russell\" Connecticut Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 16 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

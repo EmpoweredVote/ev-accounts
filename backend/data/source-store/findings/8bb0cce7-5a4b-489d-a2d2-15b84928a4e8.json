@@ -127,6 +127,66 @@
         "fetched_at": "2026-10-30T23:33:10.293Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ba1f624bf912c8757033e16f8a92b146a6185de03f40c299531582a1b60130fe",
+      "kind": "own-words",
+      "url": "https://www.thereadingobserver.com/community-news/reproductive-freedom-for-all-endorses-dan-koh",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Reproductive freedom is a fundamental right, and in Congress, I’ll fight to restore the protections once guaranteed by Roe, protect access to contraception, and ensure every person can make their own decisions about their body and their future.",
+      "note": "His statement as a congressional candidate on receiving a reproductive rights group's endorsement.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b013ccd7c2389872d82a3418c3fc73cad98a7a9d73c85765ea91d1448bdcfd58",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2018_CD03_Dan-Koh.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "Would you supporting legislation to repeal the Hyde Amendment, which bars the use of federal funds to pay for abortion except to save the life of the woman, or if the pregnancy arises from incest or rape? a. Yes.",
+      "note": "His answer 'Yes' on a 2018 congressional endorsement questionnaire (candidate, Massachusetts Third District) about repealing the Hyde Amendment.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a6e20e341985430fe5a245ba91c3e5cd9aaee9cfa4253b262d194d53287e15a3",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2018_CD03_Dan-Koh.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "Would you oppose any legislation that seeks to roll back a woman’s fundamental right to choose an abortion as set out in",
+      "note": "Question on his 2018 endorsement questionnaire (about Roe v. Wade), to which his answer is 'Yes'; Roe citation cut here because of hidden characters in the text.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -207,6 +267,19 @@
       "found": 3,
       "at": "2026-10-30T23:33:10.293Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Dan Koh\" Massachusetts Congress campaign website issues abortion life reproductive rights; \"Dan Koh\" Massachusetts Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Dan Koh\" Massachusetts Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 4 opened, 5 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

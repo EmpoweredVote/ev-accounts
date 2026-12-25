@@ -110,6 +110,116 @@
         "fetched_at": "2026-11-01T01:57:07.901Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c7ee13e367ad393ce9a15eadd0d573766f38e2d077f3ef45824cda80a1d7f40d",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/simon-cataldo-questionnaire-2022",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Having just returned from serving as a marshal at a pro-choice rally in Concord, the issue of reproductive justice is top of mind for me and many other residents of our district.",
+      "note": "Additional comments on 2022 Progressive Massachusetts questionnaire, after the draft Dobbs opinion leak.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2088d312bc9a4733cbbc0334ccc4efe488de2c702cfb3377080745c5bb6027ad",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/simon-cataldo-questionnaire-2022",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Would you support repealing this restriction on young people’s access to abortion? YES.",
+      "note": "Answer on 2022 questionnaire, about parental consent or judicial authorization for those under sixteen.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dff38096b63cd564e994322b99f273dfb6fa1678deb61feb2e6eea46da95e034",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/simon-cataldo-questionnaire-2022",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Would you support the creation of an uncompensated care program to reimburse abortion providers for services they provide to individuals without other means of paying for care, including those individuals traveling from out of state who would have qualified for MassHealth if they lived in the state? YES.",
+      "note": "Answer on 2022 questionnaire, about funding abortion providers.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "663923d774355b66a31397856bd014117fbbb778666397604dcf27e6ab8c2d5e",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: yea (tally 119–33); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b769b850f89d9f977dabe4c860bd11f46d82554a193efcc5decd8a1109a12a48",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: yea (tally 121–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -288,6 +398,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Simon Cataldo\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"Simon Cataldo\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Simon Cataldo\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 9 opened, 3 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

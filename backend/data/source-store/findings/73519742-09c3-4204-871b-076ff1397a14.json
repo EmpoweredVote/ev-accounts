@@ -114,6 +114,67 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "febc2df0efb3902e2787a0458f77e4050ea46f716932b689afcac8c8ef5ad8fb",
+      "kind": "own-words",
+      "url": "https://www.danielfororegon.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In Oregon, abortion is legal, accessible and safe – and Daniel is committed to keeping it that way.",
+      "note": "Campaign site priorities page, on reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b711384a88f2eb2b5ac87ee832de3c6cf4c66d0ca5dfd72d9df9a6d9e8604290",
+      "kind": "record",
+      "url": "https://www.danielfororegon.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "Campaign site says he sponsored the Reproductive Health Equity Act (no bill number or year given).",
+      "note": "Campaign site says he sponsored the Reproductive Health Equity Act (no bill number or year given). The page says: Daniel sponsored the Reproductive Health Equity Act – which makes Oregon a national leader in protecting reproductive rights and gender affirming care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6dcfc45566c2619255f05502b881bf24f6854a06b1d961f85cf4db28d18686ea",
+      "kind": "own-words",
+      "url": "https://www.danielfororegon.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Personal healthcare decisions should always be between a woman and her medical provider, not the government.",
+      "note": "Campaign site priorities page, on reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -231,6 +292,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Daniel Nguyễn\" Oregon state representative campaign website issues abortion life reproductive rights; \"Daniel Nguyễn\" Oregon state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Daniel Nguyễn\" Oregon state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 8 opened, 3 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

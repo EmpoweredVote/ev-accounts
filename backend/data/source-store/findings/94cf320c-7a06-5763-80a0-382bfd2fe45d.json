@@ -1,6 +1,47 @@
 {
   "politician_id": "94cf320c-7a06-5763-80a0-382bfd2fe45d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "de53945602f1e53a88a120d736140d23be4f1ba7d3023a60fc3edadf925aab08",
+      "kind": "own-words",
+      "url": "https://archive.fullerproject.org/story/she-ended-her-pregnancy-a-year-before-florida-would-have-banned-it-now-shes-running-for-congress/",
+      "date": "2024-06-24",
+      "date_precision": "day",
+      "passage": "If it had happened this year, we would have had to travel, with our two-year-old daughter, out of state to get the same care we received one year ago right here at home,",
+      "note": "Her words as congressional candidate on ending her pregnancy and Florida's six-week abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "282460c60c24ccfc56db770b49221acd3a155d2753d683534f2eb112dd1c25ce",
+      "kind": "own-words",
+      "url": "https://archive.fullerproject.org/?p=13804",
+      "date": "2024-06-24",
+      "date_precision": "day",
+      "passage": "Here in Florida, especially, our freedoms are under attack like no other,",
+      "note": "Her words as congressional candidate about abortion and freedoms in Florida.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -119,6 +160,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lucia Baez-Geller\" Florida state representative campaign website issues abortion life reproductive rights; \"Lucia Baez-Geller\" Florida state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Lucia Baez-Geller\" Florida state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 4 opened, 5 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

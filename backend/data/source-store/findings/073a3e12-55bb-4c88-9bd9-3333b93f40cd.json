@@ -1,6 +1,68 @@
 {
   "politician_id": "073a3e12-55bb-4c88-9bd9-3333b93f40cd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e657e8c8999ee6ff1fdcb903dcbd6eb9675e080a69b4fda8734508357e67a17d",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/ben-ewen-campen-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Would you support expanding abortion access after 24 weeks of pregnancy when in the best professional judgement of a licensed physician? YES",
+      "note": "His answer on a 2026 endorsement questionnaire, as a candidate.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "13767a4f1927366378345365e4928f1f34a475dd7898f6be64ad23d6905a5fea",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/ben-ewen-campen-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Would you support repealing this restriction on young people’s access to abortion? YES",
+      "note": "His answer on a 2026 endorsement questionnaire, on parental consent for under sixteen.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5b95a20dc92d881cc6645a23c8003a2cf832fdd664d95d24aad9c9a78d86b42b",
+      "kind": "record",
+      "url": "https://www.progressivemass.com/ben-ewen-campen-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "yea",
+      "motion": "His answer on a 2026 questionnaire; says he voted for a Somerville ordinance (earlier role, city councilor) on anti-abortion centers.",
+      "note": "His answer on a 2026 questionnaire; says he voted for a Somerville ordinance (earlier role, city councilor) on anti-abortion centers. The page says: YES. I voted for an Ordinance in Somerville to ban these fake “pregnancy centers” in city limits.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +107,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ben Ewen-Campen\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"Ben Ewen-Campen\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Ben Ewen-Campen\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 14 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

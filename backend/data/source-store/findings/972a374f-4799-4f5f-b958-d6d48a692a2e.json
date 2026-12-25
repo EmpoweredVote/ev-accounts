@@ -185,6 +185,26 @@
         "fetched_at": "2026-12-24T12:56:53Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "08ddb020786cdd46afd96885e20df03807baad50f182e5cb70c69f36602954bb",
+      "kind": "own-words",
+      "url": "https://www.rrc.texas.gov/about-us/commissioners/wayne-christian/christian-press-room/?p=2024",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "After the Dobbs decision that overturned Roe v. Wade, this is the most consequential decision out of the court in years.",
+      "note": "As Texas Railroad Commissioner, press statement on the Chevron deference ruling, mentioning Dobbs.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -282,6 +302,19 @@
       "found": 3,
       "at": "2026-12-24T12:56:53Z",
       "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Wayne Christian\" Texas Railroad Commissioner campaign website issues abortion life reproductive rights; \"Wayne Christian\" Texas Railroad Commissioner candidate questionnaire voter guide answers abortion exceptions weeks; \"Wayne Christian\" Texas Railroad Commissioner abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 16 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

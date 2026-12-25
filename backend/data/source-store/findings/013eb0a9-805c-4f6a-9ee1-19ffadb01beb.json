@@ -84,6 +84,46 @@
         "fetched_at": "2026-12-24T02:54:31Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d24c97e3a323386189459aa88550205c46bbb7f0eb0c52fdfe0f9376ac8a901d",
+      "kind": "own-words",
+      "url": "https://vivekmalek.com/viveks-priorities.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Vivek is a firm believer that life begins at conception and is dedicated to defending the unborn. He will advocate for policies that protect the sanctity of life and support measures that provide care and assistance to mothers and families.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9a669e5acbd89edc8db649b4b8a0b42a608e352b1b503af4f3e017208ddb41fb",
+      "kind": "own-words",
+      "url": "https://vivekmalek.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "He is also firmly pro-life and will always protect the unborn.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -204,6 +244,19 @@
       "found": 1,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Vivek Malek\" Missouri Treasurer campaign website issues abortion life reproductive rights; \"Vivek Malek\" Missouri Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Vivek Malek\" Missouri Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 5 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

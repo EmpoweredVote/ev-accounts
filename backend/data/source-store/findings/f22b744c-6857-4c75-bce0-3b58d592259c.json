@@ -183,6 +183,46 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ad3b7f3a4edf2f4c065a35b7704870f7ae4946f106cecc994fec45b34c04077f",
+      "kind": "own-words",
+      "url": "https://portal.ct.gov/governor/news/press-releases/2019/05-2019/governor-lamont-and-lt-governor-bysiewicz-condemn-alabama-legislature-for-passing-abortion-ban",
+      "date": "2019-05-15",
+      "date_precision": "day",
+      "passage": "It is outrageous that the Alabama legislature has banned abortions even in cases involving rape and incest,",
+      "note": "Statement as Lieutenant Governor on Alabama's 2019 abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "083c928e3937ee33f067de06827d55e67a729f5a00144bc1ebf01232135b533c",
+      "kind": "own-words",
+      "url": "https://portal.ct.gov/governor/news/press-releases/2019/05-2019/governor-lamont-and-lt-governor-bysiewicz-condemn-alabama-legislature-for-passing-abortion-ban",
+      "date": "2019-05-15",
+      "date_precision": "day",
+      "passage": "Connecticut is proud to have a statute that codifies Roe v. Wade and we will not remain silent as women across this country are being punished for exercising their constitutional right to make decisions about their healthcare.",
+      "note": "Statement as Lieutenant Governor on Roe v. Wade and Connecticut law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -268,6 +308,19 @@
       "found": 7,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Susan Bysiewicz\" Connecticut Lieutenant Governor campaign website issues abortion life reproductive rights; \"Susan Bysiewicz\" Connecticut Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Susan Bysiewicz\" Connecticut Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 13 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

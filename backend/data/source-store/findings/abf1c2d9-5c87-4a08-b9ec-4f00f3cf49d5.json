@@ -20,6 +20,46 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c131c567a52ee0444f6e5c55b56f47769a3798f1ccd0f5c4324c0028c0fa0047",
+      "kind": "own-words",
+      "url": "https://donnaforcongress.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In Congress, my focus will be to codify Roe v. Wade and ensure every woman can make her own health care decisions.",
+      "note": "Campaign site priorities page, congressional campaign.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "df33907abb68e6eb555417c9df19d1e9f5b399cc4c29a89668c6932d10e65918",
+      "kind": "own-words",
+      "url": "https://donnaforcongress.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "No one should die from preventable pregnancy complications or be forced to give birth.",
+      "note": "Campaign site priorities page, under maternal health and reproductive justice.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -52,6 +92,19 @@
       "found": 1,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Donna Miller\" Illinois Congress campaign website issues abortion life reproductive rights; \"Donna Miller\" Illinois Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Donna Miller\" Illinois Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 5 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

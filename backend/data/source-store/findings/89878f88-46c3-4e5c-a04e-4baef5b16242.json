@@ -1,6 +1,47 @@
 {
   "politician_id": "89878f88-46c3-4e5c-a04e-4baef5b16242",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7701cd76e6fa4d458b878a8ce8b33fa4ae4068f99e307dc1c097131f6a6cf9c1",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/con-testimonios-de-lideres-religiosos-y-polemico-video-inician-vistas-sobre-el-aborto-en-la-camara/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "no hay una crisis",
+      "note": "Said at a Puerto Rico House hearing on abortion bills, as minority spokesperson, about abortions in Puerto Rico.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6aab7d3fa2940180d1e74769fe6616034b4a67b43db10253005a4c9b241627af",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/con-testimonios-de-lideres-religiosos-y-polemico-video-inician-vistas-sobre-el-aborto-en-la-camara/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "No hay que arreglar lo que no está dañado",
+      "note": "Said at the same House hearing on abortion bills, about whether the law should change.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -123,6 +164,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Gabriel Rodríguez Aguiló\" Puerto Rico state representative página oficial campaña propuestas aborto vida; \"Gabriel Rodríguez Aguiló\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Gabriel Rodríguez Aguiló\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 4 pages listed, 3 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

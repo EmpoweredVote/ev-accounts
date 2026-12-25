@@ -1,6 +1,27 @@
 {
   "politician_id": "1ebe7012-91e1-446f-be13-ced4e8c31e09",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f541407d3ee2822bbf8e720adcb086c3d360228b3437b7d8892c493a72a6abae",
+      "kind": "own-words",
+      "url": "https://KristinaMoorhead.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I believe in reproductive freedom as the human right to control your own body, fertility, and reproductive health without political interference or coercion. We must protect access to abortion, contraception, fertility treatment, maternal healthcare, and safe childbirth for all Hoosiers.",
+      "note": "Her campaign site, reproductive freedom section",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -115,6 +136,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kristina Moorhead\" Indiana state senator campaign website issues abortion life reproductive rights; \"Kristina Moorhead\" Indiana state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Kristina Moorhead\" Indiana state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 5 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

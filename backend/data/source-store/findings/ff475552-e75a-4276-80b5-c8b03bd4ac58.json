@@ -1,6 +1,27 @@
 {
   "politician_id": "ff475552-e75a-4276-80b5-c8b03bd4ac58",
-  "findings": [],
+  "findings": [
+    {
+      "id": "60af29693f07d388a14657bf29f546b7bad880d02b4a84eda26ffff12a7b6ca7",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/cuestionan-primeros-testimonios-en-las-vistas-sobre-proyecto-que-anade-limitaciones-al-aborto/",
+      "date": "2022-04-26",
+      "date_precision": "day",
+      "passage": "Hasta ahora no se ha presentado un testimonio real de una mujer que en unas circunstancias haya querido hacerse un aborto. Son testimonios de mamás de niños prematuros... son situaciones completamente ajenas a lo que estipula el proyecto. Ahora, la senadora Rodríguez Veve lo que hace es minimizar lo que ha sucedido hoy diciendo que lo que han querido proyectar es la viabilidad del bebé",
+      "note": "Said after a Senate hearing on Senate Bill 693 (22-week limit); she did not say how she would vote.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -123,6 +144,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Nitza Morán\" Puerto Rico state senator página oficial campaña propuestas aborto vida; \"Nitza Morán\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Nitza Morán\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 5 pages listed, 5 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

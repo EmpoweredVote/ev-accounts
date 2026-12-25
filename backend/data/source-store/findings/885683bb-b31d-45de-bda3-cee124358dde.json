@@ -265,6 +265,26 @@
         "fetched_at": "2026-11-12T21:23:45.826Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "79c1ec13419ad13a23a7a24008bd0f2fd9887742f936145bee93717d266d971f",
+      "kind": "own-words",
+      "url": "https://www.kbia.org/missouri-news-network/2024-11-01/adrian-plank-seeks-second-term-in-house-district-47",
+      "date": "2024-11",
+      "date_precision": "unknown",
+      "passage": "I think the turnout with women’s reproductive health on the ballot is important for the people to have a say in what’s theirs and what’s not,",
+      "note": "Quoted by KBIA on Missouri Amendment 3, which would remove the state abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -426,6 +446,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Adrian Plank\" Missouri state representative campaign website issues abortion life reproductive rights; \"Adrian Plank\" Missouri state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Adrian Plank\" Missouri state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 2 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

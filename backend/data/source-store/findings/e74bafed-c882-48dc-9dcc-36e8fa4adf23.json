@@ -85,6 +85,26 @@
         "fetched_at": "2026-12-23T03:43:36.284Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5ff8d8e8081f273207263e2b6dbf15f473ea8274af080a06f17f61eca42ab9e5",
+      "kind": "own-words",
+      "url": "https://www.stephenforslc.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Restore reproductive rights",
+      "note": "Campaign site, listed under Improve Healthcare Access.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -210,6 +230,19 @@
       "found": 1,
       "at": "2026-12-23T03:43:36.284Z",
       "by": "head session (old sources, ut-01)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Stephen Otterstrom\" Utah state representative campaign website issues abortion life reproductive rights; \"Stephen Otterstrom\" Utah state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Stephen Otterstrom\" Utah state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 2 pages listed, 1 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

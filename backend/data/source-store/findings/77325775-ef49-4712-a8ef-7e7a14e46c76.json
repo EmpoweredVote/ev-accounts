@@ -167,6 +167,26 @@
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
         }
       }
+    },
+    {
+      "id": "0633e3586c2a778b9cc8911019041f8d014471846c918d6dad758cbfe3a2ca21",
+      "kind": "own-words",
+      "url": "https://imani4ga.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Dr. Barnes strongly defends a woman’s right to choose and supports the expansion of services to help improve the health and well-being of woman across the state of GA.",
+      "note": "Text on her campaign site, section on women's reproductive health.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -315,6 +335,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Imani Barnes\" Georgia state representative campaign website issues abortion life reproductive rights; \"Imani Barnes\" Georgia state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Imani Barnes\" Georgia state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 13 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

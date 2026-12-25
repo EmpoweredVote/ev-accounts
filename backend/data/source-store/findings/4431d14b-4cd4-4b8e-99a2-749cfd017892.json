@@ -1,6 +1,27 @@
 {
   "politician_id": "4431d14b-4cd4-4b8e-99a2-749cfd017892",
-  "findings": [],
+  "findings": [
+    {
+      "id": "419d1b7f073027ea20d357150512b28ecd3575c2427bcbbff0d1e54177c9cdbf",
+      "kind": "own-words",
+      "url": "https://kirosforco.com/priorities-2",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "REPRODUCTIVE JUSTICE",
+      "note": "Listed as an issue heading on her campaign site; no further text in the passage.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +52,19 @@
       "found": 0,
       "at": "2026-12-24T12:56:53Z",
       "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Melat Kiros\" Colorado Congress campaign website issues abortion life reproductive rights; \"Melat Kiros\" Colorado Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Melat Kiros\" Colorado Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 18 pages listed, 12 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

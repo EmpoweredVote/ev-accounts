@@ -25,6 +25,106 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7d4f7d95adb7fab39402009ff213c2ada07635d00bd5adb7115d1f7b667c1235",
+      "kind": "own-words",
+      "url": "https://www.iowapublicradio.org/political-news/2026-05-15/josh-turek-zach-wahls-u-s-senate-democratic-primary-debate",
+      "date": "2026-05",
+      "date_precision": "unknown",
+      "passage": "The very first thing that we've got to do, and what I give you my pledge on, is that in the United States Senate, I will work to codify Roe v. Wade for every single woman, not only Iowa women, but American women, have access to reproductive freedom that she deserves,",
+      "note": "Spoken in a U.S. Senate primary debate about codifying Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d3906fc4dcd7a363e717f7e924df4db48741877281ee36335bdc8cf1f76a7dde",
+      "kind": "own-words",
+      "url": "https://turek4iowa.com/news/on-dobbs-anniversary-josh-turek-slams-hinson-for-her-record-of-ripping-away-iowans-reproductive-freedom",
+      "date": "2026-06-24",
+      "date_precision": "day",
+      "passage": "I believe health care is a human right, and that includes reproductive health care. Ashley Hinson has repeatedly cosponsored a total abortion ban without exceptions for rape, incest, or life of the mother, despite the fact that the 93% of Iowans think that’s too extreme. She does not represent Iowa’s values, and is only worsening our OBGYN shortage. As Iowa’s next U.S. Senator, I will do everything I can to restore Roe v. Wade so every woman has access to the care they need,",
+      "note": "Statement in a campaign press release on the Dobbs anniversary; opposes a ban without rape, incest or life exceptions and says he will restore Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "448ce80afdffe371913aed6fe04c3646c05b00e62363e13cbe51b21440fbb6ec",
+      "kind": "own-words",
+      "url": "https://turek4iowa.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Make Roe v. Wade the law of the land again and protect access to contraception and IVF.",
+      "note": "Campaign site platform page, listing what he will fight for in the Senate.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e889e590bbdb75b98d909b0a40d5e587f1956d4dc4f82d702c1a68bbfeae766b",
+      "kind": "own-words",
+      "url": "https://www.kjan.com/?p=556759",
+      "date": "2026-01",
+      "date_precision": "unknown",
+      "passage": "And I think that gives us hope to actually see real change in being able to codify Roe v Wade.",
+      "note": "Radio interview on the anniversary of the Roe v. Wade decision.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "171c8b10b86c68ec015084051da81af1d84dba54725c300231e1bbabdfa68b7e",
+      "kind": "own-words",
+      "url": "https://turek4iowa.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "he wrote and sponsored legislation to repeal Iowa’s extreme, near-total abortion ban.",
+      "note": "Campaign site platform page says he wrote and sponsored a bill to repeal Iowa's abortion ban as a state legislator (no bill number given).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -56,6 +156,19 @@
       "found": 0,
       "at": "2026-12-24T14:44:01.576Z",
       "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Josh Turek\" Iowa U.S. Senate campaign website issues abortion life reproductive rights; \"Josh Turek\" Iowa U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Josh Turek\" Iowa U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 13 opened, 2 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

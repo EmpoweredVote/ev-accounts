@@ -25,6 +25,69 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a29f7646ad57141fac3f24089e6f7062fee60364914bccd341713f95bd42ea4b",
+      "kind": "record",
+      "url": "https://arkadelphian.com/2026/04/01/arkansas-advocate-hammer-wins-republican-nomination-for-arkansas-secretary-of-state/",
+      "date": "2026-04",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "sponsored 2023 Arkansas law for a Monument to the Unborn, as state senator",
+      "note": "sponsored 2023 Arkansas law for a Monument to the Unborn, as state senator The page says: Hammer is also the sponsor of the 2023 law that requires the state to allow a privately-funded anti-abortion monument on the Capitol grounds.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6d0850796d612c135f1d113921170212095ab2b4e1992ffbe89918c1953f8b3f",
+      "kind": "record",
+      "url": "https://senate.arkansas.gov/wp-content/uploads/2025/08/Senator-Hammer-Senator-Bio.pdf",
+      "date": "2025-08",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "Senate biography, 2023 monument legislation, as state senator",
+      "note": "Senate biography, 2023 monument legislation, as state senator The page says: Senator Hammer co-sponsored legislation to create a monument to the unborn on the state capitol grounds.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e5c9da05a60043e30d1739db0896f50db387fab1d2c78704fbb01ba17ccf4a3a",
+      "kind": "record",
+      "url": "https://www.ed88radio.com/news-2/tag/Senator+Kim+Hammer",
+      "date": "2024-02-14",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "bill sponsor of the 2023 monument law, as state senator",
+      "note": "bill sponsor of the 2023 monument law, as state senator The page says: The “Monument to the Unborn” was created through a law the legislature passed in 2023. Bill sponsor Sen. Kim Hammer, R-Benton, said the monument would be “tastefully done.”",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -57,6 +120,19 @@
       "found": 1,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kim Hammer\" Arkansas Secretary of State campaign website issues abortion life reproductive rights; \"Kim Hammer\" Arkansas Secretary of State candidate questionnaire voter guide answers abortion exceptions weeks; \"Kim Hammer\" Arkansas Secretary of State abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 4 opened, 5 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

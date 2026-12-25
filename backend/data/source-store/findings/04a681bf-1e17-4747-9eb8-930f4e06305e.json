@@ -1,6 +1,27 @@
 {
   "politician_id": "04a681bf-1e17-4747-9eb8-930f4e06305e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "36346b63d13d52aa4c4a2600f2cd82659eccd25eadde8364a81077c0dba804bc",
+      "kind": "own-words",
+      "url": "https://mcgowanforiowa.com/vision",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am proud of my faith, devoted to my family, and committed to advancing freedom at home and abroad, including defending life from conception to natural death.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -89,6 +110,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Chris McGowan\" Iowa Congress campaign website issues abortion life reproductive rights; \"Chris McGowan\" Iowa Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Chris McGowan\" Iowa Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 5 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

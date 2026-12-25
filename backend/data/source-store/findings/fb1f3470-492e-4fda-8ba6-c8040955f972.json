@@ -25,6 +25,26 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "035e4aefb4ad1aa0e0c0f772a4914b39bb5c9a13953d9f3078e7a206f6cdc578",
+      "kind": "own-words",
+      "url": "https://ground.news/article/iowa-2nd-district-democratic-candidates-debate-healthcare-immigration",
+      "date": "2026-05",
+      "date_precision": "unknown",
+      "passage": "everything we can to fight to restore Roe v. Wade",
+      "note": "Quoted at a Democratic primary debate for Iowa's 2nd District, as reported by a news summary.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -42,6 +62,19 @@
       "found": 1,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lindsay James\" Iowa Congress campaign website issues abortion life reproductive rights; \"Lindsay James\" Iowa Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Lindsay James\" Iowa Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 6 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

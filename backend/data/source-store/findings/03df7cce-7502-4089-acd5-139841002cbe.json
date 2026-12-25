@@ -81,6 +81,87 @@
         "fetched_at": "2026-12-24T05:13:20.455Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "908226d3ed3b49b462d3ef53d82e0ed19bc1c1e85895a4e1bb307cc2e1ca101b",
+      "kind": "own-words",
+      "url": "https://ltg.ca.gov/2022/06/14/lieutenant-governor-kounalakis-statement-on-constitutional-amendment-to-enshrine-right-to-abortion-passing-first-legislative-hurdle/",
+      "date": "2022-06-14",
+      "date_precision": "day",
+      "passage": "With the right to abortion guaranteed by Roe v. Wade for almost half a century at risk of being overturned any day, California will continue to lead the nation to ensure that Californians, and those who come here to seek care, are able to access safe and legal abortions.",
+      "note": "Her June 2022 statement as Lieutenant Governor on SCA-10, a constitutional amendment on abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "411c9166bf82a62375ff6bb4c0221ea01b90d74829609a9517afff6fd9214e84",
+      "kind": "own-words",
+      "url": "https://ltg.ca.gov/2022/06/14/lieutenant-governor-kounalakis-statement-on-constitutional-amendment-to-enshrine-right-to-abortion-passing-first-legislative-hurdle/",
+      "date": "2022-06-14",
+      "date_precision": "day",
+      "passage": "Abortion is a decision that should be between a woman or pregnant person, and their healthcare provider.",
+      "note": "Her June 2022 statement as Lieutenant Governor on SCA-10.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "32244517d07b64eeadfdcdc651c25ac7d99dbe65009fae5b75215e1c4797ea48",
+      "kind": "record",
+      "url": "https://ltg.ca.gov/2022/06/14/lieutenant-governor-kounalakis-statement-on-constitutional-amendment-to-enshrine-right-to-abortion-passing-first-legislative-hurdle/",
+      "date": "2022-06-14",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Her June 2022 office press release (as Lieutenant Governor) naming her co-sponsor of SCA-10 (2022), amending the California Constitution on abortion and contraception.",
+      "note": "Her June 2022 office press release (as Lieutenant Governor) naming her co-sponsor of SCA-10 (2022), amending the California Constitution on abortion and contraception. The page says: Lieutenant Governor Kounalakis is a proud co-sponsor of SCA-10, joining Planned Parenthood Affiliates of California, NARAL Pro-Choice California, ACCESS REPRODUCTIVE JUSTICE, Black Women for Wellness Action Project, Essential Access Health and the National Health Law Program.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2960d4ab5f6e28c0e5397f07426c35eca430f162aa0ea4f0875e8093cc701408",
+      "kind": "own-words",
+      "url": "https://ltg.ca.gov/equity/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Since the Supreme Court’s decision in the Dobbs case this summer, California has refused to accept that anyone except an individual and their healthcare provider should be involved in making decisions about their bodies.",
+      "note": "Her quoted words on her Lieutenant Governor office site on Dobbs, written after the 2022 ruling.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -199,6 +280,19 @@
       "found": 2,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Eleni Kounalakis\" California Treasurer campaign website issues abortion life reproductive rights; \"Eleni Kounalakis\" California Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Eleni Kounalakis\" California Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 15 opened, 1 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

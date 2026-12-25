@@ -62,6 +62,46 @@
         "fetched_at": "2026-12-22T22:58:11.354Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "db8ce003865a14efbd57b043c11aa2b26a658071217594b0b26d3692331eb8b7",
+      "kind": "own-words",
+      "url": "https://www.electvanessakritzer.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In the Legislature, Vanessa will take every action necessary to protect our residents from federal threats to our democracy, reproductive rights and access to healthcare, and civil liberties, while safeguarding voting rights and democratic institutions.",
+      "note": "Campaign site, priorities page, about reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f35d1d88908318cc02ce314c1d5cacce10d9febf868667fa7a7c67dfeef1f885",
+      "kind": "own-words",
+      "url": "https://www.electvanessakritzer.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Standing up for reproductive rights after Roe v. Wade was overturned",
+      "note": "Campaign site lists this as local action already taken.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -151,6 +191,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Vanessa Kritzer\" Washington state representative campaign website issues abortion life reproductive rights; \"Vanessa Kritzer\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Vanessa Kritzer\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 5 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

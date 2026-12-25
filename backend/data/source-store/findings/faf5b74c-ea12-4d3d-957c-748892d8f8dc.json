@@ -843,6 +843,26 @@
           "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
         }
       }
+    },
+    {
+      "id": "74e48a7864870d3d0bbab6844f928f675e0a4541a0b7c77c322a1909aa40ad65",
+      "kind": "own-words",
+      "url": "https://www.mississippifreepress.org/candidate-questionnaire-ronnie-crudup-jr-house-district-71/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "This is always a touchy subject and tough decision but, I believe that decision needs to be left in the hands of that family. I am always for life, but I think every family’s situation is different.",
+      "note": "Questionnaire answer on the six-week abortion ban passed by the Mississippi Legislature.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1020,6 +1040,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ronnie Crudup\" Mississippi state representative campaign website issues abortion life reproductive rights; \"Ronnie Crudup\" Mississippi state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Ronnie Crudup\" Mississippi state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 2 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

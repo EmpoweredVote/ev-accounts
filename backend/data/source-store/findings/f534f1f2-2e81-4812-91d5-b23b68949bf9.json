@@ -437,6 +437,47 @@
           "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
         }
       }
+    },
+    {
+      "id": "605553ad704139d1aa32881a02176ab7502b8887a4a1c8306dd9739c6e9caafa",
+      "kind": "own-words",
+      "url": "https://www.kunc.org/npr-news/2012-03-05/georgia-lawmaker-womens-voices-not-being-heard",
+      "date": "2012-03-05",
+      "date_precision": "day",
+      "passage": "And I just feel that whether it's abortion or anything else dealing with an invasion of a person's private decisions with their body, I don't think that's something that a legislature should even entertain or deal with.",
+      "note": "Radio interview transcript, 2012, when asked about her vasectomy bill and the abortion debate in Georgia.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "346b593143ff53d5f42fe60ee334f4d99d423b1b3bc57352bab39550528d7ae0",
+      "kind": "record",
+      "url": "https://thecandidate.com/states/ga/legislature/house/79/yasmin-neal",
+      "date": "2012-02",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "introduced HB 1116 (2012), a bill to ban vasectomies, described by the page as a satirical response to a 20-week abortion bill.",
+      "note": "introduced HB 1116 (2012), a bill to ban vasectomies, described by the page as a satirical response to a 20-week abortion bill. The page says: Neal gained national attention for introducing House Bill 1116 in February 2012.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -585,6 +626,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Yasmin Neal\" Georgia state representative campaign website issues abortion life reproductive rights; \"Yasmin Neal\" Georgia state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Yasmin Neal\" Georgia state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 4 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

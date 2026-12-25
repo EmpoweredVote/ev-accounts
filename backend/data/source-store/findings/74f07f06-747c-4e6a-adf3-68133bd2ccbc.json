@@ -183,6 +183,26 @@
           "sha256": "de187ef25cd5f47f0d297669b22a0cca53216d84d235bfbe721c8efdd61e379f"
         }
       }
+    },
+    {
+      "id": "af4ad98ee600aef5345d4985677a84d625ccccbdbaf955c111e0a3122f9298fe",
+      "kind": "own-words",
+      "url": "https://www.voteheatherg.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She will continue to fight attempts to restrict access to reproductive health care and vaccines.",
+      "note": "Text on her campaign website issues page, about her priorities.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -294,6 +314,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Heather Goulding\" Nevada assembly member campaign website issues abortion life reproductive rights; \"Heather Goulding\" Nevada assembly member candidate questionnaire voter guide answers abortion exceptions weeks; \"Heather Goulding\" Nevada assembly member abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 14 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -64,6 +64,47 @@
         "fetched_at": "2026-12-01T22:33:19.044Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "170f1bc1f22789d4919e3804887ae727ab11a6357af5a2eb1bed678a63f49f21",
+      "kind": "record",
+      "url": "https://www.bangordailynews.com/2019/10/10/politics/former-lisbon-lawmaker-is-the-3rd-republican-to-enter-the-2020-race-in-maines-2nd-district/",
+      "date": "2019-10",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "As a state legislator (earlier office) he sponsored a bill requiring parental notification for minors' abortions; bill number and year not printed",
+      "note": "As a state legislator (earlier office) he sponsored a bill requiring parental notification for minors' abortions; bill number and year not printed The page says: backed several bills that would have restricted Maine abortion laws, including one sponsored by Crafts that would have mandated parental notification before underage women have abortions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c6f3b92329bbe257d503eb2fa29d384d16632bd3deae280298e643c379826489",
+      "kind": "own-words",
+      "url": "https://themainemonitor.org/?p=17442",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "100 percent pro-life",
+      "note": "His self-description in a campaign video interview during the Republican primary for Congress; he also said he would vote against public financing of Planned Parenthood",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -182,6 +223,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Dale John Crafts\" Maine state representative campaign website issues abortion life reproductive rights; \"Dale John Crafts\" Maine state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Dale John Crafts\" Maine state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 5 opened, 7 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

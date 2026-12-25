@@ -1,6 +1,27 @@
 {
   "politician_id": "aef06c48-6403-46eb-bd83-3b638f59ef8e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "84643008068c085af4d32743a16c7a321928f3c5bc1ebf7c66c4552d1e6f386a",
+      "kind": "own-words",
+      "url": "https://ojedafornc.com/ensuring-quality-healthcare/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will codify Roe v. Wade, protect the right to choose, and defend access to birth control, cancer screenings, and prenatal care. Healthcare decisions belong to patients and doctors, not politicians.",
+      "note": "Campaign site, Reproductive Freedom section of healthcare page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +52,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Richard Ojeda\" North Carolina Congress campaign website issues abortion life reproductive rights; \"Richard Ojeda\" North Carolina Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Richard Ojeda\" North Carolina Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 6 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

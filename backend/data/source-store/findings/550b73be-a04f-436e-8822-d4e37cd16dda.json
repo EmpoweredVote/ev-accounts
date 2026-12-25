@@ -21,6 +21,86 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "55ec6e96c2905f5173798a146597b7065c4a52f0de6cdc22d404fbafd17ad756",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/lorena-betts-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Despite recent overdue updates to abortion care protections in Massachusetts, dozens of patients have to travel out of state every year for necessary care. Would you support expanding abortion access after 24 weeks of pregnancy when in the best professional judgement of a licensed physician? YES",
+      "note": "Answer on 2026 Progressive Massachusetts questionnaire.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f8be5406e23a6eb0c1d3c77e5d31a1c2882154ccfbc9041ce4edb6d02ebeed57",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/lorena-betts-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Would you support repealing this restriction on young people’s access to abortion? YES",
+      "note": "Answer on 2026 questionnaire, about parental consent or judicial authorization for those under sixteen.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a65f44906c3af36d066f6091709e9268c8dbef790eea31148e23abe9810c50e5",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/lorena-betts-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Would you support requiring health insurance plans to cover all pregnancy care (including prenatal care, childbirth, and postpartum care), without any kind of cost-sharing, building on the recent mandate to require coverage for abortion and abortion-related care? YES",
+      "note": "Answer on 2026 questionnaire, about insurance coverage.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dfc15df118ef99406554ac47b5da4a1484bc7231df369bc643ee8f5655de81dc",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/lorena-betts-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Would you commit to opposing any Massachusetts government support and funding for such centers? YES",
+      "note": "Answer on 2026 questionnaire, about anti-abortion centers (crisis pregnancy centers).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -53,6 +133,19 @@
       "found": 1,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lorena Betts\" Massachusetts state representative campaign website issues abortion life reproductive rights; \"Lorena Betts\" Massachusetts state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Lorena Betts\" Massachusetts state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 1 pages listed, 1 opened, 0 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -42,6 +42,26 @@
         "fetched_at": "2026-10-22T22:16:31.569Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e39f66c40e1055abc63075182816abdbff344863416833a46bbc8ab4f4f9efc6",
+      "kind": "own-words",
+      "url": "https://www.insidernj.com/press-release/zack-mullock-wins-democratic-primary-in-new-jerseys-second-congressional-district/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "While our cost-of-living has skyrocketed, Van Drew continues to back policies that threaten healthcare, reproductive rights, and Social Security while doing nothing to make life more affordable for the people he represents.",
+      "note": "Primary-win press release quote; he speaks about his opponent's record and reproductive rights in general terms.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -124,6 +144,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Zack Mullock\" New Jersey Congress campaign website issues abortion life reproductive rights; \"Zack Mullock\" New Jersey Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Zack Mullock\" New Jersey Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 9 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

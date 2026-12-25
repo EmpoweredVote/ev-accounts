@@ -105,6 +105,46 @@
           "sha256": "40e53d7ae3a5f8da35cb38ebd5e3cc683e93f493dbb1a441ec504dc03c4c69f7"
         }
       }
+    },
+    {
+      "id": "938dbccd8275c71663b4ede438c574966fea6f3dbf7fa73314485949c4a95a75",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/politics/2026-01-12/abortion-as-homicide-debate-in-south-carolina-exposes-gop-rift-as-states-weigh-new-restrictions",
+      "date": "2026-01",
+      "date_precision": "unknown",
+      "passage": "move this pro-life football down the field and to save as many babies as we can.",
+      "note": "Said at a November subcommittee hearing on a South Carolina abortion bill that he did not support as written.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "95ef21c45f4cfa4954fa61019af28e84981ce062f7eed2b250eaa93ddcb551e4",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/politics/2026-01-12/abortion-as-homicide-debate-in-south-carolina-exposes-gop-rift-as-states-weigh-new-restrictions",
+      "date": "2026-01",
+      "date_precision": "unknown",
+      "passage": "they’re not interested in this bill right now or this issue right now.",
+      "note": "Said at the same hearing about the bill that would penalize women who obtain abortions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -189,6 +229,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jeff Zell\" South Carolina state senator campaign website issues abortion life reproductive rights; \"Jeff Zell\" South Carolina state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Jeff Zell\" South Carolina state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 5 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "a9e1385c-5281-5305-a04a-e3224ff44b13",
-  "findings": [],
+  "findings": [
+    {
+      "id": "74024e2d79a5f41b2bfe5e8d385ee02d6897147292a3187026715f1afb49bafb",
+      "kind": "own-words",
+      "url": "https://www.brittany4pa.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "It’s vital that we protect the fundamental right to access reproductive healthcare without interference, ensuring decisions are made between a woman and her doctor — not politicians or lawyers.",
+      "note": "Campaign site priorities page, on reproductive healthcare.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -118,6 +139,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Brittany Bloam\" Pennsylvania state representative campaign website issues abortion life reproductive rights; \"Brittany Bloam\" Pennsylvania state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Brittany Bloam\" Pennsylvania state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 9 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

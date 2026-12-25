@@ -30,6 +30,26 @@
           "sha256": "e22844c07418474b6644fed433c3eacaa0fdb0affdf8e16dd3b8f62d5c118ad9"
         }
       }
+    },
+    {
+      "id": "998a292024e4387dd0399cf85656fe213c9afc798ec38115e951d9150b605c10",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/ORLEG/bulletins/3fc61a9",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "This week, I joined advocates at a Planned Parenthood press conference to highlight the urgent need to protect reproductive freedom in Oregon, and especially here in House District 48, where many families rely on these clinics for essential, affordable care.",
+      "note": "Legislative newsletter from his office (autumn legislative days), about reproductive freedom and Planned Parenthood.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -143,6 +163,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lamar Wise\" Oregon state representative campaign website issues abortion life reproductive rights; \"Lamar Wise\" Oregon state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Lamar Wise\" Oregon state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 4 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

@@ -494,6 +494,71 @@
         "fetched_at": "2026-12-24T04:20:28.006Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "740e672e2ad1dccf177709fe415a6957cf54526c5b39bed214bd03fa513ab035",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/senator-westrom-responds-to-the-passage-of-the-democrats-extreme-abortion-bill/",
+      "date": "2023-01-29",
+      "date_precision": "day",
+      "passage": "It is a devastating time for Minnesotans. The Democrats’ extreme, up-until-the-moment-of-birth abortion legislation passed out of the Senate, putting our state on par with just seven radical countries in the world. From the numerous emails I have received from constituents, it is evident that this is not what the majority of Minnesotans want. I stand committed to fighting for life and pushing back against the Democrats’ ongoing, extremist abortion agenda.",
+      "note": "Statement on Senate passage of the 2023 state abortion bill (HF 1), Jan 28, 2023.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c6ca852e3a85d3055c67fbb16b0e6ceb53cfd5c7453e4fc9330c03894c3e1445",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/senator-westrom-reacts-to-minnesota-senates-blue-dog-caucus/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "This includes supporting out-of-the-mainstream abortion policies–with up-to-the-moment-of-birth abortions of babies",
+      "note": "Statement on a Senate caucus of other members and their votes on abortion policy.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f3dd0fbeb4847f07ca67a563890d3ede767b97e67f39fed0735b5f1be6196801",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=house&f=HF1&ssn=0&y=2023",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "nay",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN Senate, Final passage, 2023-01-27: nay (tally 34–33); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -580,6 +645,19 @@
       "found": 1,
       "at": "2026-12-24T04:20:28.006Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Torrey Westrom\" Minnesota state senator campaign website issues abortion life reproductive rights; \"Torrey Westrom\" Minnesota state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Torrey Westrom\" Minnesota state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 8 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

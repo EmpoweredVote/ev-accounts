@@ -437,6 +437,69 @@
           "sha256": "d34499369afc0b31894988bfa0a7a0439de7d26cbc89f4f500b5dff7b4740241"
         }
       }
+    },
+    {
+      "id": "dfc8110248e15fd1587e38fe1f1eeff7efb30213bc3911680243a9ef9103d8f1",
+      "kind": "record",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2023-01-16/republicans-try-to-fix-confusion-over-ectopic-pregnancies-and-abortion",
+      "date": "2023-01-16",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Voted in committee in favor of a bill to remove the rape and incest exceptions from Idaho's abortion ban, January 2023",
+      "note": "Voted in committee in favor of a bill to remove the rape and incest exceptions from Idaho's abortion ban, January 2023 The page says: Herndon’s attempt to cut out those abortion exceptions failed, with only Sen. Ben Toews (R-Coeur d’Alene) supporting it.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "58e7e79c478fc4c07b2e822db9f2c61304fadaed169de2c5354e9bcc10f57fb9",
+      "kind": "record",
+      "url": "https://cdapress.com/news/2023/jan/17/committee-advances-bill-change-legal-definition-ab/",
+      "date": "2023-01-17",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Voted against the motion to return to the sponsor the bill removing rape and incest defenses from Idaho's abortion ban, January 2023",
+      "note": "Voted against the motion to return to the sponsor the bill removing rape and incest defenses from Idaho's abortion ban, January 2023 The page says: Toews was the only “no” vote",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "31912ccc06ef95a278f59658b4cfbfa15b64b9a9126f6b15a38f03b744ed54d0",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/standingcommittees/230116_ssta_0800AM-Minutes.pdf",
+      "date": "2023-01-16",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Official minutes of the Idaho Senate State Affairs Committee. A vote against sending back to its sponsor a proposal (RS 29974) that would remove the rape and incest exceptions from Idaho's abortion bans. It was a vote on",
+      "note": "Official minutes of the Idaho Senate State Affairs Committee. A vote against sending back to its sponsor a proposal (RS 29974) that would remove the rape and incest exceptions from Idaho's abortion bans. It was a vote on whether to go on with the proposal, not on the proposal itself. The page says: Senator Ruchti moved that RS 29974 be returned to the sponsor. Senator Wintrow seconded the motion. The motion carried by voice vote with Senator Toews requesting to be recorded as voting no.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -468,6 +531,19 @@
       "found": 6,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ben Toews\" Idaho state senator campaign website issues abortion life reproductive rights; \"Ben Toews\" Idaho state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Ben Toews\" Idaho state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 3 opened, 11 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

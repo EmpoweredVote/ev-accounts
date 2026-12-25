@@ -1,6 +1,47 @@
 {
   "politician_id": "91d6f83e-b11d-4acc-929a-fdbddc4cbca4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "eac0c120b3a64b8b4f1dd0e524b5248dc571df3c3ec8cfe09e989b0210f290e2",
+      "kind": "own-words",
+      "url": "https://treasury.ms.gov/2022/06/24/treasurer-mcraes-statement-on-dobbs-decision/",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "Our constitution states clearly that all people, no matter how small, are created equal.",
+      "note": "Statement as State Treasurer on the Dobbs decision",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "754d1b0f7c9d819bcd359584218c924b26e99894caaeb7c0b12493b424776391",
+      "kind": "own-words",
+      "url": "https://treasury.ms.gov/2022/06/24/treasurer-mcraes-statement-on-dobbs-decision/",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "I thank the citizens of Mississippi, our legislature, and our leaders for being bold enough to push our nation toward this life-affirming decision.",
+      "note": "Statement as State Treasurer on the Dobbs decision overturning Roe and Casey",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -117,6 +158,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"David McRae\" Mississippi Treasurer campaign website issues abortion life reproductive rights; \"David McRae\" Mississippi Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"David McRae\" Mississippi Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 11 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }

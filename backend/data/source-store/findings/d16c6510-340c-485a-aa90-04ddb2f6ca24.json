@@ -1,6 +1,67 @@
 {
   "politician_id": "d16c6510-340c-485a-aa90-04ddb2f6ca24",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c806beebb73f995c91473db34f586aad01e23a561c6382dd4fdc69f91cdb04a8",
+      "kind": "own-words",
+      "url": "https://www.wsoctv.com/news/local/2026-south-carolina-political-beat-candidate-runoff-guide/UZCN7SZBTZDSNAPUMAL23ICVCE/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Together with the State Legislature, we passed the historic Heartbeat Bill.",
+      "note": "Runoff guide answer on abortion, as Lieutenant Governor (South Carolina's heartbeat laws, S 1 of 2021 and S 474 of 2023, ban abortion once a fetal heartbeat is detected, at about six weeks, with exceptions for rape, incest and the woman's life.)",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "75b55f4bd22b081fca4d394e6560952d90918befde35aa4be3da2c557c74e427",
+      "kind": "own-words",
+      "url": "https://www.wsoctv.com/news/local/2026-south-carolina-political-beat-candidate-runoff-guide/UZCN7SZBTZDSNAPUMAL23ICVCE/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a woman of faith, mother of three, and proven defender of the unborn, I am unapologetically pro-life.",
+      "note": "Runoff guide answer on abortion, as Lieutenant Governor (South Carolina's heartbeat laws, S 1 of 2021 and S 474 of 2023, ban abortion once a fetal heartbeat is detected, at about six weeks, with exceptions for rape, incest and the woman's life.)",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b1343ab46b0892c5d775f2108ba3f012c854908459f2627944e21270495ba369",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/candidate-conversations-26o91n/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I'm very pro-life. That is no secret to anybody out there.",
+      "note": "Candidate conversation, South Carolina",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -82,6 +143,19 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Pamela Evette\" South Carolina Lieutenant Governor campaign website issues abortion life reproductive rights; \"Pamela Evette\" South Carolina Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Pamela Evette\" South Carolina Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 2 opened, 4 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
     }
   ]
 }
