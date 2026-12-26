@@ -301,11 +301,15 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Proof:** the saved page text shows the question and the exact answer. Wording that only a fetch tool returned is not
   proof. Where a note says the answer was corrected at the candidate's request, use the corrected answer.
 - **A guide that bars our tools** (its robots.txt names ClaudeBot, Claude-User, Claude-Web or anthropic-ai; iVoterGuide
-  does): no tool opens it, not in a browser and not as an archive copy. Look for the same position elsewhere: the
-  person's own site, another questionnaire, an interview, a vote. The store refuses a new finding on such a site unless
-  a person saved the page (`hand-saved`).
+  does): no unattended session, script or fetch tool opens it. Look for the same position elsewhere first: the person's
+  own site, another questionnaire, an interview, a vote. What is left goes on the topic's list (STAGE5.md section 9). With
+  the runner present the session opens those pages one at a time in the visible browser and saves the whole page; the
+  finding gets the method `hand-saved`, and its note says who was present and when. The store refuses any other new finding
+  on such a site.
 - **Date and source:** 2026-12-24, Chris Andrews: "I also worry that ivoterguide is not their own words. if its a
-  questionnaire that they filled out then its ok to use it".
+  questionnaire that they filled out then its ok to use it". 2026-12-26, Chris Andrews, on opening the site together: "I
+  thought we could open ivoterguide, we just have to make sure the data is their own words, not just the site's rating on
+  a topic".
 - **Scope:** every topic.
 ## Local rulings
 
