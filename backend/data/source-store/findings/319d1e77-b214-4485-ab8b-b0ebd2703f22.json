@@ -1,6 +1,27 @@
 {
   "politician_id": "319d1e77-b214-4485-ab8b-b0ebd2703f22",
-  "findings": [],
+  "findings": [
+    {
+      "id": "be5efb65bac476a1663540f43983afee4fb26ecf8529d5056d5a3b36a209ce99",
+      "kind": "own-words",
+      "url": "https://www.wgbh.org/news/local/2023-10-18/worcester-city-council-votes-against-regulating-anti-abortion-clinics",
+      "date": "2023-10-18",
+      "date_precision": "day",
+      "passage": "“I have consistently stated that this does not belong before our body. It belongs at the [state] Legislature,” Councilor Kate Toomey said. “I think that they are far more suited to address this and to do so on a state level so that there is consistent legislation and rules and regulations as opposed to cities, small cities and towns trying to take this on.”",
+      "note": "Said as a Worcester city councilor when the council ended its debate on rules for anti-abortion pregnancy centers. The words are about who should regulate those centers, not about a limit on abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 26 (city council votes)",
+        "fetched_at": "2026-12-27T01:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -62,6 +62,48 @@
         "fetched_at": "2026-12-24T12:08:52.021Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e796b6a2d9dcc520cc128d63965f1ad0f4cb442220a638a732c0c554738630c1",
+      "kind": "record",
+      "url": "https://seattle.legistar.com/HistoryDetail.aspx?ID=25038317&GUID=9FF3A00E-F083-4193-9EE2-0F232CC7211C",
+      "date": "2022-05-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Voted In Favor of Seattle City Council Resolution 32054, adopted 8 to 0. The city record lists the votes by name. The resolution names no point in pregnancy.",
+      "note": "Voted In Favor of Seattle City Council Resolution 32054, adopted 8 to 0. The city record lists the votes by name. The resolution names no point in pregnancy. The page says: A RESOLUTION in support of abortion rights and other reproductive rights, in opposition to the U.S. Supreme Court draft majority opinion in Dobbs v. Jackson Women’s Health Organization; and urging state and federal elected officials to codify abortion rights and other reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 26 (city council votes)",
+        "fetched_at": "2026-12-27T01:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7dc559fbfc7cecb7990ab64b7d591199b58fec4f3f48b54a9dd5ae61ee0858c0",
+      "kind": "record",
+      "url": "https://council.seattle.gov/2022/08/09/council-passes-councilmembers-morales-and-herbolds-legislation-to-protect-abortions-and-gender-affirming-care-in-seattle/",
+      "date": "2022-08-09",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "A sponsor of two Seattle council bills, CB 120374 and CB 120376. The council page names Strauss as a sponsor. They set no point in pregnancy.",
+      "note": "A sponsor of two Seattle council bills, CB 120374 and CB 120376. The council page names Strauss as a sponsor. They set no point in pregnancy. The page says: The first, Council Bill (CB) 120374, is an ordinance that would add people who have received or are seeking abortions as a protected class, ensuring their civil rights protections. The second, CB 120376, would create a misdemeanor charge for people who encroach on individuals seeking abortions or gender-affirming care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 26 (city council votes)",
+        "fetched_at": "2026-12-27T01:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
