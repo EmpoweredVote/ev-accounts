@@ -122,13 +122,27 @@ roll calls on file, search each person once (own words for everyone), code from 
 early check after federal and two or three contrasting states. 🔴 No database write before the early check passes;
 then `desk.py write --auto` writes each batch when its check sets hold.
 
+## Who runs the steps: a slim head and one fresh session per step
+
+Chris Andrews, 2026-12-26: "a slim session head that just keeps going until it absolutely needs me, which is usually just
+reserved for rung wording changes … it can start a new sub session for each new step."
+
+- A topic's open steps stand in `.planning/todos/<topic>-NEXT.md` in the workspace root (`N. [ ] **Short plain name.**`).
+- 🔴 A head session that is handed such a file does not do the steps in the chat, and never hands the next one back to Chris.
+  It checks that no runner is on the topic (`.planning/runs/<topic>/lock`) and no `STOP` file is there, then starts
+  `.planning/tools/run-topic-steps.py <topic>` detached (its own process session, output to a file). The runner opens a
+  fresh session for each step, changes login at a usage limit, and stops only for a `NEEDS CHRIS:` line or when done.
+- Only a rung wording change, or something voters see, is a question for Chris. Everything else: decide, log, go on.
+- Record what a step taught in the same session: the topic's own facts in its NEXT file and TRAIL, and anything true for
+  every topic here, as a lesson (`npm run lessons -- add`) and as a change to the rule or tool it concerns.
+
 ## The list
 
 What waits on Chris is one list, `npm run waiting --prefix backend`; nothing waits in a chat. File an item with
 `scripts/stage5/waiting.py add` (write and reader tools file their own) and carry on with work that does not
 depend on it. Answers: a proposal, `rulings answer`; a `bill-split`, `bill_table.py settle --answer "<his words>" --by
 "<Chris …>"`; a one-person group, `one_person.py recode` once its ruling is active; `batch-held` or `fault`, fix the
-cause, re-run the step, then `waiting.py close` (the desk closes only a batch's own items, on approval); a hand-check `row-held`, Chris's `--hand-checked` or `--unverifiable-blank`; a `question` or `decision`,
+cause, re-run the step, then `waiting.py close` (the desk closes only a batch's own items, on approval); a hand-check `row-held`, first STAGE5.md section 9 "First, try the page yourself", then `--hand-checked` or Chris's `--unverifiable-blank`; a `question` or `decision`,
 his words, then `waiting.py close`. A topic with a blocking item searches but does not code or write.
 
 ## How to ask for a ruling

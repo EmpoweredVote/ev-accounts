@@ -18,7 +18,9 @@
  * cannot tie the passage to the person (the name is too far from it on the page). That page is passed as a
  * human-verified source, the same path the admin review page uses, and is stored with the snippet
  * "[Human verified during review]". A row citing no page or more than one is refused (handCheckedUrl). Use it only
- * on the runner's own statement that they checked that page (ruling 2026-11-11, Joe White, sc-01).
+ * on the runner's own statement that they checked that page (ruling 2026-11-11, Joe White, sc-01), or, on a draft season,
+ * for a page the session opened itself and saw the quote on (ruling 2026-12-26; STAGE5.md section 9). The stored snippet
+ * says "Human verified" either way, so the topic's TRAIL must say that Claude opened the page.
  *
  * --auto <batch dir>/auto-yes-batch-approve.json (stance-skills project 2, spec 2026-12-12 §5.2) stands in for the
  * runner's "approve" on a DRAFT-season batch, on auto_yes.py's batch-approve check set. Refused, before the database
