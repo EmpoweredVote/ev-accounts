@@ -1,0 +1,30 @@
+{
+  "politician_id": "90342c06-b82a-4e86-8d89-152ab07a4c66",
+  "findings": [
+    {
+      "id": "c3d5a92ad47ceac47e3cf2499db31ce58c31e2249d2eba8b45966942543eab8e",
+      "kind": "own-words",
+      "url": "https://www.therepublic.com/2024/08/31/6th-district-candidates-discuss-energy-transition-israel-palestine-conflict-gun-violence/",
+      "date": "2024-08-31",
+      "date_precision": "day",
+      "passage": "Expanding background checks on all firearm sales by unlicensed sellers, such as gun sales at gun shows and online gun sales, we can ensure that guns are in the right hands — in the hands of responsible, trained individuals.",
+      "note": "Answer to the question \"Should the federal government play a role in reducing gun violence? Why or why not? If so, what policies would you support to reduce gun violence?\", printed under the name in The Republic, as a candidate for U.S. House, Indiana District 6, 2024. Read by Claude in the Playwright browser on 2026-12-26 (the site refuses our plain tools).",
+      "subjects": [
+        "background checks on private sales"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-2026-12-26/09-therepublic-com-2024-08-31-6th-district-candidates-discuss-energy-tran.txt",
+          "sha256": "896b614c1c69ac239ee1212b29fed4666d45b26ee8925ea60e1b0d2580733ffc"
+        }
+      }
+    }
+  ],
+  "searches": []
+}

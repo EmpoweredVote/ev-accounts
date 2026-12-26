@@ -43,6 +43,47 @@
         "fetched_at": "2026-12-24T05:10:16Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f8ffa047d7c9ebc7c6701c751fdca431ca5f966b3c4c2e5b2ee56e30cb8ed2ae",
+      "kind": "record",
+      "url": "https://d8-dev2.boston.gov/sites/default/files/file/2023/02/0156.pdf",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "City Council member is listed among the councilors who offered and filed this order for a hearing on crisis pregnancy centers (Boston City Council, Jan. 11, 2023).",
+      "note": "City Council member is listed among the councilors who offered and filed this order for a hearing on crisis pregnancy centers (Boston City Council, Jan. 11, 2023). The page says: WHEREAS, The City of Boston must go on record in its commitment to the protection of abortion rights, reproductive health care rights, and individuals’ rights to make reproductive decisions about their own bodies; NOW, THEREFORE BE IT ORDERED, That the appropriate committee of the Boston City Council hold a hearing to discuss crisis pregnancy centers in the City of Boston",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "960ea8c2b1faca8a8c5625077bb67779e6e33495bb8448ff007b29efb4eedf70",
+      "kind": "own-words",
+      "url": "https://d8-dev2.boston.gov/sites/default/files/file/2023/02/0156.pdf",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "passage": "WHEREAS, The landscape of reproductive freedom in the United States has dangerously shifted with the Supreme Court decision to overturn Roe v. Wade",
+      "note": "Text of the order offered by several councilors including this person, on the Roe v. Wade reversal.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -104,6 +145,19 @@
       "found": 1,
       "at": "2026-12-24T13:39:55Z",
       "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Brian Worrell\" Boston City Councillor Massachusetts campaign website issues abortion life reproductive rights; \"Brian Worrell\" Boston City Councillor Massachusetts candidate questionnaire voter guide answers abortion exceptions weeks; \"Brian Worrell\" Boston City Councillor Massachusetts abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 6 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }

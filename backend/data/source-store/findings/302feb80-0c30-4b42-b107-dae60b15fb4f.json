@@ -357,6 +357,39 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4621683645142ff38b3831828487eb163026ef2d15c533c1c4e8700710fad78c",
+      "kind": "record",
+      "url": "https://www.mnsenate.gov/journals/2025-2026/20260504068.pdf#Page9705",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-4067-AMDT-A50-2025",
+      "act": "yea",
+      "motion": "Senate motion to adopt amendment A50 (delete the parts above from S.F. 4067)",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MN Senate, roll call on amendment A50 to S.F. 4067, 2026-05-04: yea (tally 33–34, rejected). A Yes was a vote to delete the ban on sales of assault weapons and large magazines and the other gun rules from the bill; a No was a vote to keep them.",
+      "subjects": [
+        "ban on sales of assault weapons and large-capacity magazines",
+        "certificates for owners",
+        "ghost guns",
+        "extreme risk protection orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52: Senate Journal of 2026-05-04, pages 9705 and 9706, and the 2nd Engrossment (PDF, official)",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s111/mn/j.pdf",
+          "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
+        }
+      }
     }
   ],
   "searches": [

@@ -16,6 +16,7 @@ import { isStateRollCallUrl, parseStateRollCallLine } from './stateRollCallEvide
 import { isOfficialHost, isOfficialLine, parseOfficialLine, parseSignedLine } from './officialRecordEvidence.js';
 import { BLANK_REASONS, isBlankReason } from './blankReasons.js';
 import { namesParty } from './partyLabels.js';
+import { menuLike } from './menuText.js';
 // Type-only: erased at runtime, so it does not pull db.js in before a test's mock (see below).
 import type { Queryable } from './seasonService.js';
 
@@ -180,7 +181,7 @@ export function buildReviewRowForInsert(args: {
  *
  * A snippet carrying a party label is skipped, never edited, and never reaches voters (RULINGS.md "Party labels
  * never reach a reader": the builder picks a label-free stretch of the page, or the snippet is dropped). Each
- * skip is logged, and is not counted as inserted.
+ * skip is logged, and is not counted as inserted. A snippet that is only a website menu is skipped the same way (DE-256).
  */
 export async function accumulateEvidence(
   rows: EvidenceInsertRow[], db?: Queryable, opts: { seasonId?: string } = {},
@@ -196,6 +197,10 @@ export async function accumulateEvidence(
   for (const r of rows) {
     if (namesParty(r.snippet)) {
       console.warn(`accumulateEvidence: skipped a snippet with a party label (${r.politician_id}, ${r.source_url} #${r.snippet_index}); pick a label-free stretch`);
+      continue;
+    }
+    if (menuLike(r.snippet)) {
+      console.warn(`accumulateEvidence: skipped a snippet that is only a website menu (${r.politician_id}, ${r.source_url} #${r.snippet_index}); if the page has no other snippet, add its words with approve-batch --hand-quote`);
       continue;
     }
     // CA_0301's columns are named only when the row carries a date, so a row without one writes

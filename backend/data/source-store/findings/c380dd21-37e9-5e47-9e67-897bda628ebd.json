@@ -1,6 +1,47 @@
 {
   "politician_id": "c380dd21-37e9-5e47-9e67-897bda628ebd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2dc00944fbfc939d13b6dcfc2b1ef23d83396aac5220635ea6a37e8e23b78e1e",
+      "kind": "own-words",
+      "url": "https://archive.inkfreenews.com/?p=195923",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Another focus of Cates’ campaign is saving lives, both by fighting the opioid crisis and opposing abortion.",
+      "note": "Campaign announcement for Indiana House District 22 (earlier campaign); written in the third person, apparently campaign-issued.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2325c5690d50db987f31348219769eb92ec8de2149087d57a5e9c7b882bc19e2",
+      "kind": "own-words",
+      "url": "https://archive.inkfreenews.com/?p=195923",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Cates is an active member of the pro-life movement, supporting Right to Life, Susan B. Anthony List and the Heartline Pregnancy Center in Warsaw.",
+      "note": "Same campaign announcement for Indiana House District 22, on pro-life involvement.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -63,6 +104,19 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kim Cates\" Kosciusko County Council - Indiana campaign website issues abortion life reproductive rights; \"Kim Cates\" Kosciusko County Council - Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Kim Cates\" Kosciusko County Council - Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 10 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }

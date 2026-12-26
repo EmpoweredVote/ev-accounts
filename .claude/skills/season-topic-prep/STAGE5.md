@@ -345,6 +345,11 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   said they carried it (#1289). Check the journal for the version and for separate votes on the topic part
   (W3-R25). A House-added part was never in the Senate-passed or as-introduced version, so its sponsors did not
   sponsor it.
+- **A failed amendment can place people when the bill cannot** (gun policy, step 52, 2026-12-26). A bill on many
+  subjects shows a direction only, but a roll call on an amendment to delete its topic part is a vote on that part.
+  MN SF 4067, amendment A50: 34 senators voted to keep the assault-weapon and magazine sales ban, and 16 moved to
+  that rung. For each multi-subject bill look in the journal for such amendments. Store the amendment as its own
+  instrument with `against_bill: true`: a Nay on the amendment is a vote for the part.
 - **What counts as evidence** (Chris Andrews, 2026-12-22): the person's own words, words they signed, or an act they
   took. Never someone else's description: a reporter, a group's list, or minutes that paraphrase a speaker (the
   clerk's words). A person with only such accounts is recorded as nothing found, and the entry says so.
@@ -688,6 +693,12 @@ fetched page, party labels skipped). Every page it could not read goes in `evide
 by host. A state legislature site that answers with a "please enable JavaScript" page or a bot check will fail the
 verifier too: its votes and sponsorships need step 7, and its bill text needs step 8. PDF sources: run
 `pdf_pages.py <batch>` (it uses `pdftotext`; a raw PDF must never become a snippet).
+
+🔴 **A website menu is never a passage** (DE-256, 2026-12-26: 1,008 draft passages were a page's title and menu, because
+the tool cut around the first place the page prints the name). The tools now take the first place that is real text, and
+`accumulateEvidence` refuses to publish a menu (`backend/src/lib/menuText.ts`). When only a menu names the person, the run
+prints the page: the menu still ties the page to them for the verifier, but voters would see no passage, so check that the
+quote itself verifies, or approve the row with `--hand-quote` (section 9).
 
 **5. Old Season 1 sources.** Do this now, not at the end. A blank that would replace an answer voters see in an
 earlier season must show that the old answer's sources were examined (`checkBlankExaminedFallback`). Reading them

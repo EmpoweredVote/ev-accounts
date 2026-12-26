@@ -1,6 +1,27 @@
 {
   "politician_id": "6e63a642-91f7-4c2b-949d-b3a936e6343e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0900bb37ce263a5ef8e2e98b2e966acd2fe8f1c45255e04a85b78ad63c9401bf",
+      "kind": "own-words",
+      "url": "https://www.liz4ab.com/about",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Councilor Breadon strongly believes that Boston must continue to lead by protecting immigrants, advancing racial and economic justice, investing in public education, by treating housing as a human right, and by standing firmly for LGBTQ+ equality, reproductive freedom, and the dignity of all people.",
+      "note": "Text of her campaign site (third person), general statement on reproductive freedom",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Liz Breadon\" Boston City Councillor Massachusetts campaign website issues abortion life reproductive rights; \"Liz Breadon\" Boston City Councillor Massachusetts candidate questionnaire voter guide answers abortion exceptions weeks; \"Liz Breadon\" Boston City Councillor Massachusetts abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 5 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }

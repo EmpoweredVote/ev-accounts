@@ -145,6 +145,111 @@
         "fetched_at": "2026-12-24T12:24:02Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e368709f904e79a4007ecfca410c4b29c7c47c7898e9c904db676d6b1d010935",
+      "kind": "record",
+      "url": "https://kslegislature.gov/li_2012/b2011_12/members/rep_howell_jim_1",
+      "date": "2011",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "listed as sponsor of this bill (2011-2012 sessions) as Kansas state representative",
+      "note": "listed as sponsor of this bill (2011-2012 sessions) as Kansas state representative The page says: HB2218 - Abortion regulation based on capacity of unborn child to feel pain.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "04ed534728fe8b488afa1d5cb5242396d985a5be731ad479be9c04ea9929562b",
+      "kind": "record",
+      "url": "https://kslegislature.gov/li_2012/b2011_12/members/rep_howell_jim_1",
+      "date": "2011",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "listed as sponsor of this bill (also SB34, same title), 2011-2012 sessions, as Kansas state representative",
+      "note": "listed as sponsor of this bill (also SB34, same title), 2011-2012 sessions, as Kansas state representative The page says: HB2035 - Amending statutes regulating late-term and partial birth abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aedfd32eb173f336d7aee8d6508fc36eb30740c70179b4e1b6348849f50ea1e3",
+      "kind": "record",
+      "url": "https://kslegislature.gov/li_2012/b2011_12/members/rep_howell_jim_1",
+      "date": "2012",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "listed as sponsor of this resolution, 2012 session, as Kansas state representative",
+      "note": "listed as sponsor of this resolution, 2012 session, as Kansas state representative The page says: HCR5029 - State constitutional amendment; human life amendment.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a188dd569fc1c76ad8e4d2145fca66774dc93cb13ca64fd16897253da83cff5a",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2014/b2013_14/measures/documents/hb2324_00_0000.pdf",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "KS-HB-2324-2013",
+      "act": "sponsor",
+      "note": "As a state legislator, signed on as a sponsor of KS-HB-2324-2013. What the bill does: It bans abortion once a heartbeat is detected, except for the pregnant woman's life or a serious health risk. It has no exception for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9b02c25a1beac7d809720777b52b32c1a85a6aa63adfe0aeadc10306a1b62457",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2012/b2011_12/measures/documents/hb2218_00_0000.pdf",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "KS-HB-2218-2011",
+      "act": "sponsor",
+      "note": "As a state legislator, signed on as a sponsor of KS-HB-2218-2011. What the bill does: It bans abortion from 22 weeks of pregnancy, with an exception for serious health risks.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -206,6 +311,19 @@
       "found": 1,
       "at": "2026-12-24T16:47:28Z",
       "by": "person-pages test, three searches with no topic word (step 3)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jim Howell\" Sedgwick County County Commissioner Kansas campaign website issues abortion life reproductive rights; \"Jim Howell\" Sedgwick County County Commissioner Kansas candidate questionnaire voter guide answers abortion exceptions weeks; \"Jim Howell\" Sedgwick County County Commissioner Kansas abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 10 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }

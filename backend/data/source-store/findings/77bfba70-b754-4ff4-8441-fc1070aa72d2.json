@@ -451,6 +451,30 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "95dd28f614d52e7f200e36f03c0edbfd513ec0cca820207a282e3feb6bbd701d",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/ashley-bryant-bailey/news/rep-bryant-bailey-condemns-east-end-mass-shooting-calls-for-action-to-prevent-gun-violence-142439",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "passage": "We cannot continue to show up only after the worst happens. We need guns off our streets. We need real investment in wraparound services for our young people.",
+      "note": "The person's own press release on the Ohio House site, copied from the picture of the page. Read by Claude in the Playwright browser on 2026-12-26 (the site refuses our plain tools).",
+      "subjects": [
+        "guns off the streets"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-2026-12-26/26-ohiohouse-gov-members-ashley-bryant-bailey-news-rep-bryant-bailey-cond-1.png",
+          "sha256": "156385e35b8fe048d5dad6183c506aca9ec67bc2099e4b06877335d53be633e3"
+        }
+      }
     }
   ],
   "searches": [

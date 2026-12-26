@@ -77,6 +77,12 @@ describe('verifiableWindow', () => {
   it('returns null for a page that never names the person', () => {
     expect(verifiableWindow(filler(80), { fullName: 'Mark Warner' })).toBeNull();
   });
+  it('passes over the menu at the top for real text further down, and keeps the menu only when nothing else names the person', () => {
+    const nav = 'Statement on Voting | Senator Mark Warner Skip to main content About Mark Biography Committees Issues News Press Releases Contact Donate Newsletter Services Photos Videos Events Privacy Volunteer Home Search Subscribe ' + 'Home About Issues News Events Contact Donate '.repeat(12);
+    const body = 'Senator Mark Warner said today that every eligible voter should be able to cast a ballot and that he will keep working with the members of both chambers until the bill is passed.';
+    expect(verifiableWindow(`${nav} ${filler(120)} ${body}`, { fullName: 'Mark Warner' })).toContain('every eligible voter');
+    expect(verifiableWindow(`${nav} ${filler(120)}`, { fullName: 'Mark Warner' })).toContain('Warner');
+  });
 });
 
 describe('unverifiableNote', () => {
