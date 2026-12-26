@@ -183,6 +183,27 @@
           "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
         }
       }
+    },
+    {
+      "id": "72c88a68f407caac8d978de5039a69334c3dea40d2c0105a1930aa8d939d63f7",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/Sessions/2013/Bills/Senate/HTML/S353v5.html",
+      "date": "2013-07-25",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "As a state senator, voted No on North Carolina Senate Bill 353 (2013), the final Senate vote, 32 to 13. The bill set rules for clinics, insurance cover and doctors, barred abortion because of the sex of the fetus, and ra",
+      "note": "As a state senator, voted No on North Carolina Senate Bill 353 (2013), the final Senate vote, 32 to 13. The bill set rules for clinics, insurance cover and doctors, barred abortion because of the sex of the fetus, and raised penalties in a traffic law. It sets no point in pregnancy. The page says: AN ACT to modify certain laws pertaining to abortion, TO LIMIT ABORTION COVERAGE UNDER HEALTH INSURANCE PLANs OFFERED UNDER A HEALTH BENEFIT EXCHANGE",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -229,6 +250,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Malcolm Graham\" Charlotte Council Member North Carolina campaign website issues abortion life reproductive rights; \"Malcolm Graham\" Charlotte Council Member North Carolina candidate questionnaire voter guide answers abortion exceptions weeks; \"Malcolm Graham\" Charlotte Council Member North Carolina abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 1 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

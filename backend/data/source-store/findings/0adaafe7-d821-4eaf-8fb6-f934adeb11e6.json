@@ -1,6 +1,27 @@
 {
   "politician_id": "0adaafe7-d821-4eaf-8fb6-f934adeb11e6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "539885cf409b89ac81672fe422cf74d0efaf444a99fa0dd6e7747fc5bad29139",
+      "kind": "own-words",
+      "url": "https://danecounty.gov/PressDetail/11147",
+      "date": "2022-09",
+      "date_precision": "month",
+      "passage": "access to health care, including abortion care, is a human right. This ordinance amendment shows that the Dane County Board will use its power to fight back against this dangerous attack on human rights.",
+      "note": "Statement as Dane County supervisor and committee chair on an ordinance amendment limiting county contracts with entities investigating or prosecuting abortion care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Heidi Wegleitner\" Dane County County Board Supervisor Wisconsin campaign website issues abortion life reproductive rights; \"Heidi Wegleitner\" Dane County County Board Supervisor Wisconsin candidate questionnaire voter guide answers abortion exceptions weeks; \"Heidi Wegleitner\" Dane County County Board Supervisor Wisconsin abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 8 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

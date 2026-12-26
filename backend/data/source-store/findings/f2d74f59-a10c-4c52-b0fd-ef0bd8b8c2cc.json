@@ -144,6 +144,87 @@
         "fetched_at": "2026-12-24T08:33:54.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "82bc5bb8262587880eaaeed34c98edc0813969d084bb9cfe076cabaa6f349d73",
+      "kind": "own-words",
+      "url": "https://www.stlouis-mo.gov/government/departments/aldermen/president/news/2025-legislative-report-of-the-president.cfm",
+      "date": "2025-02",
+      "date_precision": "month",
+      "passage": "no matter what President Trump says, abortion is legal, crime is down, and facts do matter.",
+      "note": "Written in her 2025 Legislative Report as President of the Board of Aldermen.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b23f30507c58595a6cecf8242a7083f873e07f823a3f9b79271959d0f87d7fb2",
+      "kind": "own-words",
+      "url": "https://green4stl.com/?p=775",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Megan has been a long-time advocate of abortion rights, passing legislation at the local level to protect access to abortion and fighting to include abortion rights in the Missouri Democratic Party platform.",
+      "note": "Her campaign site (green4stl.com), healthcare page, describing her work as alderwoman.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "554de8a6b039845c37382190b9501194d97848607ab37ce15dbbeae1721b2f8c",
+      "kind": "own-words",
+      "url": "https://green4stl.com/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "fighting for a higher minimum wage, civilian oversight of our police department, reproductive rights for women, protections for victims of domestic violence, marijuana legalization, and responsible development with community benefits.",
+      "note": "Her campaign site home page, on her work as 15th Ward alderwoman.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "111a4d055a993185d7a2ebb52aca1d9d7e37d281ec60b8bf3ae7261b3ed2d5db",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/ordinances/ordinance.cfm?ord=71880",
+      "date": "2024",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Co-sponsor of St. Louis Board Bill 36 of 2024 (Ordinance 71880), which ended the old city rules on abortion. The page names no point in pregnancy.",
+      "note": "Co-sponsor of St. Louis Board Bill 36 of 2024 (Ordinance 71880), which ended the old city rules on abortion. The page names no point in pregnancy. The page says: repeals Chapter 11.28 of the Revised Code of the City of St. Louis pertaining to Abortions",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -190,6 +271,19 @@
       "found": 7,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Megan Green\" St. Louis President of the Board of Aldermen Missouri campaign website issues abortion life reproductive rights; \"Megan Green\" St. Louis President of the Board of Aldermen Missouri candidate questionnaire voter guide answers abortion exceptions weeks; \"Megan Green\" St. Louis President of the Board of Aldermen Missouri abortion interview OR debate OR statement ban weeks exceptions Roe viability); 25 pages listed, 20 opened, 5 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

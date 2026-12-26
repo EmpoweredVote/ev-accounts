@@ -1,6 +1,28 @@
 {
   "politician_id": "63c8f6aa-8f87-4795-ae4b-982374605bed",
-  "findings": [],
+  "findings": [
+    {
+      "id": "55ff9e39f541b4883ca1ca57029ffbd149485343b8b8464dae38ad6ccdefc949",
+      "kind": "record",
+      "url": "https://southportland.gov/DocumentCenter/View/1718/Resolve---Supporting-Safe-and-Legal-Access-to-Reproductive-Health-June-21-2022-PDF",
+      "date": "2022-06",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "moved passage of South Portland City Council Resolve #41-21/22 (2022) supporting safe and accessible reproductive health care (cut off on the page)",
+      "note": "moved passage of South Portland City Council Resolve #41-21/22 (2022) supporting safe and accessible reproductive health care (cut off on the page) The page says: Motion for passage by Councilor Pride, second b",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +68,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Misha Pride\" South Portland Council Member Maine campaign website issues abortion life reproductive rights; \"Misha Pride\" South Portland Council Member Maine candidate questionnaire voter guide answers abortion exceptions weeks; \"Misha Pride\" South Portland Council Member Maine abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 2 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

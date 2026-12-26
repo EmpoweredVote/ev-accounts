@@ -22,6 +22,48 @@
         "fetched_at": "2026-12-24T08:33:54.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1dd4c041e78ea04201f78ce633382a1ffddcfc0a55f096b109ecfea64d8c3d1b",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/ordinances/alderman.cfm?profileID=1324",
+      "date": "2017-07",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "Listed as co-sponsor of Board Bill 203 (Ordinance 70459, 2017) on pregnancy and reproductive health decisions as protected classes, St. Louis Board of Aldermen.",
+      "note": "Listed as co-sponsor of Board Bill 203 (Ordinance 70459, 2017) on pregnancy and reproductive health decisions as protected classes, St. Louis Board of Aldermen. The page says: BOARD BILL NO. 203 INTRODUCED BY: ALDERWOMAN MEGAN-ELLYIA GREEN AND ALDERMEN AND ALDERWOMEN INGRASSIA, CARTER, SPENCER, AND COHN An ordinance to prohibit discrimination based on a person’s reproductive health decisions or pregnancy; and containing a severability clause and an emergency clause.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "111a4d055a993185d7a2ebb52aca1d9d7e37d281ec60b8bf3ae7261b3ed2d5db",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/ordinances/ordinance.cfm?ord=71880",
+      "date": "2024",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Co-sponsor of St. Louis Board Bill 36 of 2024 (Ordinance 71880), which ended the old city rules on abortion. The page names no point in pregnancy.",
+      "note": "Co-sponsor of St. Louis Board Bill 36 of 2024 (Ordinance 71880), which ended the old city rules on abortion. The page names no point in pregnancy. The page says: repeals Chapter 11.28 of the Revised Code of the City of St. Louis pertaining to Abortions",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -68,6 +110,19 @@
       "found": 1,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Shane Cohn\" St. Louis Alderman Missouri campaign website issues abortion life reproductive rights; \"Shane Cohn\" St. Louis Alderman Missouri candidate questionnaire voter guide answers abortion exceptions weeks; \"Shane Cohn\" St. Louis Alderman Missouri abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 12 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

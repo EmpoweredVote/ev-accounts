@@ -66,6 +66,47 @@
         "fetched_at": "2026-12-24T08:33:54.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e7282c8e91a93c0b4a25d40fae844681cd6a2a9a123849e08bdefc80da6d1c18",
+      "kind": "own-words",
+      "url": "https://archives.lincolndailynews.com/2022/Jun/25/NEWS/news_g.shtml",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "recognize the rights of women that were trampled on by the Supreme Court.",
+      "note": "As alderwoman, asked for a moment of silence at the Board of Aldermen after the Roe v. Wade reversal.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "33f39b06df49447b6252f8880731d16b00b1436254f5ac6f41c35ca8ea12bc54",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/ordinances/ordinance.cfm?ord=71880",
+      "date": "2024",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Main sponsor of St. Louis Board Bill 36 of 2024 (Ordinance 71880), which ended the old city rules on abortion. The page names no point in pregnancy.",
+      "note": "Main sponsor of St. Louis Board Bill 36 of 2024 (Ordinance 71880), which ended the old city rules on abortion. The page names no point in pregnancy. The page says: repeals Chapter 11.28 of the Revised Code of the City of St. Louis pertaining to Abortions",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -112,6 +153,19 @@
       "found": 3,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cara Spencer\" St. Louis Mayor Missouri campaign website issues abortion life reproductive rights; \"Cara Spencer\" St. Louis Mayor Missouri candidate questionnaire voter guide answers abortion exceptions weeks; \"Cara Spencer\" St. Louis Mayor Missouri abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 8 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

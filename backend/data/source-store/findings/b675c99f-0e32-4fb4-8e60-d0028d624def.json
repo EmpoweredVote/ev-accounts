@@ -1,6 +1,68 @@
 {
   "politician_id": "b675c99f-0e32-4fb4-8e60-d0028d624def",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e6f5811a1c75db2aef18567ae05f214cc1885a431588dee08f3e8e018820f434",
+      "kind": "record",
+      "url": "https://www.bridgedetroit.com/?p=209789",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "introduced the Detroit City Council ordinance setting buffer zones for protests at health care clinics (abortion-related); no bill number printed.",
+      "note": "introduced the Detroit City Council ordinance setting buffer zones for protests at health care clinics (abortion-related); no bill number printed. The page says: Council Member Gabriela Santiago-Romero introduced the ordinance after collecting stories of healthcare providers and patients being verbally harassed by anti-abortion demonstrators.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b9e1813ecd3f90424019b76a00353f73f3d2d88ea64f18c09765030f7a6ee813",
+      "kind": "own-words",
+      "url": "https://www.bridgedetroit.com/does-protest-buffer-limit-free-speech/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "When it comes to someone using the right to receive a medical service and there are protesters blocking them from receiving that service, that’s different. We are creating the opportunity for people to come into these facilities safely.",
+      "note": "Quoted in a phone call about her clinic buffer-zone ordinance near abortion clinics.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a337ae8d4769ad70723eb8263356c1f10ed4cd1632cd7b6ac5295612a0c5e5fd",
+      "kind": "own-words",
+      "url": "https://www.michiganpublic.org/politics-government/2024-10-01/detroit-advances-ordinance-setting-protest-restrictions-at-health-clinics",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "So we do have people from outside of the city coming and telling our residents what to do with their bodies,",
+      "note": "Quoted at a council meeting on the ordinance restricting protests at health clinics.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +108,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Gabriela Santiago-Romero\" Detroit Council Member Michigan campaign website issues abortion life reproductive rights; \"Gabriela Santiago-Romero\" Detroit Council Member Michigan candidate questionnaire voter guide answers abortion exceptions weeks; \"Gabriela Santiago-Romero\" Detroit Council Member Michigan abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 12 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

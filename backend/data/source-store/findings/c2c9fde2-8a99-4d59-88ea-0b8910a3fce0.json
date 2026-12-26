@@ -1,6 +1,27 @@
 {
   "politician_id": "c2c9fde2-8a99-4d59-88ea-0b8910a3fce0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b2f492ab0d2b8f848c971fc22075a34fa5e5ddf4e3a501b5dc9364485d3de505",
+      "kind": "own-words",
+      "url": "https://www.goodwill4wi.com/issues-and-solutions",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Goodwill believes in equality and that everyone should be given the right to their bodies.",
+      "note": "From the Issues page of his campaign site (2024 Assembly run), under Abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Goodwill Obieze\" Dane County County Board Supervisor Wisconsin campaign website issues abortion life reproductive rights; \"Goodwill Obieze\" Dane County County Board Supervisor Wisconsin candidate questionnaire voter guide answers abortion exceptions weeks; \"Goodwill Obieze\" Dane County County Board Supervisor Wisconsin abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 7 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

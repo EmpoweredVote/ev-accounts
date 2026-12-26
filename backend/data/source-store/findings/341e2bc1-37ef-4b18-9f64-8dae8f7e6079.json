@@ -42,6 +42,66 @@
         "fetched_at": "2026-12-24T12:08:52.021Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "98814d0c7c6377409e435de9fceeb4eb4f050b6eec79c94b96b265a26894bcd7",
+      "kind": "own-words",
+      "url": "https://council.seattle.gov/2022/06/24/mosqueda-decries-supreme-court-decision-ending-roe-v-wade-reaffirms-seattles-commitment-to-reproductive-justice/",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "Cities like Seattle will continue to be a safe haven for individuals looking for access to comprehensive healthcare which includes abortions, and value reproductive freedom.",
+      "note": "Statement as Seattle Councilmember after the Supreme Court overturned Roe and Casey.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e4a564151325458d63476d7c46fa58450aa26e15e5e88db567a936b0f2818815",
+      "kind": "own-words",
+      "url": "https://council.seattle.gov/2022/06/24/mosqueda-decries-supreme-court-decision-ending-roe-v-wade-reaffirms-seattles-commitment-to-reproductive-justice/",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "We need to make sure we protect people seeking care by implementing and enforcing policies to prevent harassment and disruption at abortion clinics, including safety regulations and anti-nuisance regulations.",
+      "note": "Statement as Seattle Councilmember on clinic protections after Roe was overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0cb202794f4122b9cd3648f5ed3beace38a15b9c53287f550e1a7aa6c118d7a9",
+      "kind": "own-words",
+      "url": "https://council.seattle.gov/2019/02/25/mosqueda-statement-on-trump-administrations-announcement-impacting-family-planning-providers/",
+      "date": "2019-02-25",
+      "date_precision": "day",
+      "passage": "When women have access to safe and legal abortions, we prevent death and trauma.",
+      "note": "Statement as Seattle Councilmember on the Title X gag rule.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -102,6 +162,19 @@
       "found": 1,
       "at": "2026-12-24T12:08:52.021Z",
       "by": "claude-opus-5-6"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Teresa Mosqueda\" King County Councilmember Washington campaign website issues abortion life reproductive rights; \"Teresa Mosqueda\" King County Councilmember Washington candidate questionnaire voter guide answers abortion exceptions weeks; \"Teresa Mosqueda\" King County Councilmember Washington abortion interview OR debate OR statement ban weeks exceptions Roe viability); 2 pages listed, 2 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "e8eac569-988f-431f-a84c-b6463ee91419",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f758863e46afb076c90b6f4a35e52b99c752b84aafc929d77c9b9f3789cdde71",
+      "kind": "own-words",
+      "url": "https://www.newschannel5.com/news/metro-council-supports-call-for-employee-health-coverage-to-include-abortion-access",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "There's not one single person on this planet that should have dominion over any person's body.",
+      "note": "Said as a Nashville council member about health cover for city employees who travel for an abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Emily Benedict\" Nashville Council Member Tennessee campaign website issues abortion life reproductive rights; \"Emily Benedict\" Nashville Council Member Tennessee candidate questionnaire voter guide answers abortion exceptions weeks; \"Emily Benedict\" Nashville Council Member Tennessee abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 7 opened, 8 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

@@ -1,6 +1,67 @@
 {
   "politician_id": "9fb47aff-9128-4214-af78-a4d8321f9f83",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0fec9e0643881c5fbe2568ee41967d4030ec5beb65a5b9c7c087526706a1dd2d",
+      "kind": "own-words",
+      "url": "https://womenofgrace.com/blog/62625",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I’m certainly a believer in life starts at conception,",
+      "note": "Quoted by a Catholic outlet citing an interview, as mayor of Quincy.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4e0ab551fd64bda327129ff1ccd8d0552ac187a6a930854aee6f6091d2b076df",
+      "kind": "own-words",
+      "url": "https://www.catholicworldreport.com/2021/06/22/massachusetts-mayor-challenges-local-pro-abortion-catholic-politicians/",
+      "date": "2021-06",
+      "date_precision": "month",
+      "passage": "the Gospel of life is at the heart of Jesus’ message and I am so proud that our city hosted the Night for Life affirming respect for every human being from conception to natural death.",
+      "note": "Email to a news agency after a pro-life rally in Quincy, as mayor.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e277e1b70c7210d4b266b3a36caca28481aea53224a27f73e55a8dffa639367a",
+      "kind": "own-words",
+      "url": "https://www.catholicworldreport.com/2021/06/22/massachusetts-mayor-challenges-local-pro-abortion-catholic-politicians/",
+      "date": "2021-06-17",
+      "date_precision": "day",
+      "passage": "Where are the consciences today of our elected politicians – particularly the Catholic and Christian ones?",
+      "note": "Speech at a pro-life rally in Quincy, as mayor, in the context of the state legislature's override on the ROE Act.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +106,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Thomas Koch\" Quincy Mayor Massachusetts campaign website issues abortion life reproductive rights; \"Thomas Koch\" Quincy Mayor Massachusetts candidate questionnaire voter guide answers abortion exceptions weeks; \"Thomas Koch\" Quincy Mayor Massachusetts abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 3 opened, 7 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

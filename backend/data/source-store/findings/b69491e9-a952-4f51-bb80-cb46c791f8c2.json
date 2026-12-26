@@ -1,6 +1,68 @@
 {
   "politician_id": "b69491e9-a952-4f51-bb80-cb46c791f8c2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "87094b05ea535ba2bbcbe989884c5c32ebcce24f9f55d64c787553fa28aab5de",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/talk1370/news/local/vela-proposes-measure-to-decriminalize-abortion-in-austin",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "Banning necessary medical care like abortion endangers women’s health. The City of Austin will not be complicit.",
+      "note": "Austin council member's statement after the Supreme Court overturned Roe v. Wade, introducing the GRACE Act.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9e85c13b813dfd58ab2299f9ffb67b06c65678f1cf55826c0365ddeb873391b9",
+      "kind": "record",
+      "url": "https://austinchronicle.com/daily/news/2022-06-24/in-wake-of-scotus-decision-overturning-roe-v-wade-austin-city-council-fast-tracks-abortion-decriminalization-act",
+      "date": "2022-06",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "authored the GRACE Act resolution on abortion enforcement in Austin, 2022.",
+      "note": "authored the GRACE Act resolution on abortion enforcement in Austin, 2022. The page says: Council Members Chito Vela and Vanessa Fuentes have requested a special called meeting of the Austin City Council to approve a resolution, authored by Vela, that attempts to effectively decriminalize abortion in Austin.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ab3bea0df0d2babf0b2ec7d8d136d1cca3ea8748e8e0b522ae89a75ed0778896",
+      "kind": "own-words",
+      "url": "https://austincouncilforum.org/viewtopic.php?t=1607",
+      "date": "2022-06-14",
+      "date_precision": "day",
+      "passage": "The Texas trigger ban on abortion will devastate our residents and violate their bodily autonomy.",
+      "note": "Written on the message board of the Austin City Council, as the author of the GRACE Act, a 2022 city resolution on abortion investigations.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +108,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Chito Vela\" Austin Council Member Texas campaign website issues abortion life reproductive rights; \"José Vela\" Austin Council Member Texas candidate questionnaire voter guide answers abortion exceptions weeks; \"Chito Vela\" Austin Council Member Texas abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 11 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

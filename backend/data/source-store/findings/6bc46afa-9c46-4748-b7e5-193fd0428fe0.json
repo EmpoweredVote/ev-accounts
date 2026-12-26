@@ -1,6 +1,27 @@
 {
   "politician_id": "6bc46afa-9c46-4748-b7e5-193fd0428fe0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0de28a0ac4f35f79ce3253b642651316384f0b932b285e6af904dd425a17f73a",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/politics/2026-06-04/charlottes-first-gen-z-council-member-talks-leadership-and-change",
+      "date": "2026-06",
+      "date_precision": "month",
+      "passage": "an attack on our fundamental freedoms and rights as individuals – whether you are a woman fighting for reproductive rights, whether you’re a member of the LGBTQ+ community",
+      "note": "Interview with Charlotte council member on challenges facing her generation, mentions reproductive rights",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"JD Mazuera Arias\" Charlotte Council Member North Carolina campaign website issues abortion life reproductive rights; \"JD Mazuera Arias\" Charlotte Council Member North Carolina candidate questionnaire voter guide answers abortion exceptions weeks; \"JD Mazuera Arias\" Charlotte Council Member North Carolina abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 7 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

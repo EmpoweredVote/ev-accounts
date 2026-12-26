@@ -144,6 +144,27 @@
         "fetched_at": "2026-12-24T07:50:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a63643705a2fc9866587ef21d911afd35cf19f9c0d27bc7c07783cb607b4ddb1",
+      "kind": "record",
+      "url": "https://fairandjustprosecution.org/staging/wp-content/uploads/2022/06/FJP-Post-Dobbs-Abortion-Joint-Statement-Press-Release.pdf",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Signed the June 2022 joint statement of elected prosecutors, as County Attorney of Ramsey County, Minnesota; the page lists the signer by name. The page reports what the signers pledged.",
+      "note": "Signed the June 2022 joint statement of elected prosecutors, as County Attorney of Ramsey County, Minnesota; the page lists the signer by name. The page reports what the signers pledged. The page says: 90 elected prosecutors from around the nation committed to use their well-established discretion and refuse to prosecute those who seek, assist in or provide abortions, calling the criminalization of abortion care “a mockery of justice.”",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -203,6 +224,19 @@
       "found": 6,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"John Choi\" Ramsey County County Attorney Minnesota campaign website issues abortion life reproductive rights; \"John Choi\" Ramsey County County Attorney Minnesota candidate questionnaire voter guide answers abortion exceptions weeks; \"John Choi\" Ramsey County County Attorney Minnesota abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 7 opened, 9 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

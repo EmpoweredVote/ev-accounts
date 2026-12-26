@@ -1,6 +1,48 @@
 {
   "politician_id": "a8a4a392-37c8-470a-a389-889f4f41911e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5fa3524c6d7985d9541456fda24cac03b0fa8f530056200aa05acd4f1017f38a",
+      "kind": "own-words",
+      "url": "https://da.danecounty.gov/documents/pdf/pr/2022-Jun-24---Dane-County-District-Attorney-s-Response-to-United-States-Supreme-Court-s-Decision-to-Overturn-Roe-v.-Wade.pdf",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "If the voters want a district attorney who prosecutes women for seeking an abortion or licensed providers who are acting in the best interest of their patients, they will need to elect someone else.",
+      "note": "Press release by Dane County District Attorney on the Supreme Court decision overturning Roe v. Wade",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ca861f9e3daf6f95d52835d160edec2f63a8d473151efda8406f4692f3406792",
+      "kind": "record",
+      "url": "https://acefiling.wicourts.gov/document/eFiled/2023AP002362/851005",
+      "date": "2024-09-11",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "response brief to Wisconsin Supreme Court, case 2023AP002362, filed 2024-09-11, on whether Wis. Stat. 940.04(1) bans consensual abortion",
+      "note": "response brief to Wisconsin Supreme Court, case 2023AP002362, filed 2024-09-11, on whether Wis. Stat. 940.04(1) bans consensual abortion The page says: Ozanne has his own opinion as well, and as set forth in this brief, his position is that Urmanski’s interpretation of the statute is unavailing, and that the circuit court’s interpretation of Section 940.04(1) as only prohibiting feticide and not consensual abortions, which has been the law in effect since (at least) December 2023, is the most appropriate interpretation of that statute",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +88,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ismael Ozanne\" Dane County District Attorney Wisconsin campaign website issues abortion life reproductive rights; \"Ismael Ozanne\" Dane County District Attorney Wisconsin candidate questionnaire voter guide answers abortion exceptions weeks; \"Ismael Ozanne\" Dane County District Attorney Wisconsin abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 6 opened, 6 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

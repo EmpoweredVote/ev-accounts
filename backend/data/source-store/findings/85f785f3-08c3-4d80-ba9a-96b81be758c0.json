@@ -1,6 +1,27 @@
 {
   "politician_id": "85f785f3-08c3-4d80-ba9a-96b81be758c0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8acae25fb6d9fea5000f14bf68a35ff33f5aef3ff0620edd8dfbfbf0f86e88a6",
+      "kind": "own-words",
+      "url": "https://board.danecounty.gov/Supervisors/Detail/11?postId=41",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "And although the ballot referenda were advisory only, I appreciate seeing the overwhelming support of legal cannabis and abortion rights (over 80% in support for all 3 questions on the ballot).",
+      "note": "Her county supervisor newsletter on advisory ballot questions in Madison, Wisconsin.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Richelle Andrae\" Dane County County Board Supervisor Wisconsin campaign website issues abortion life reproductive rights; \"Richelle Andrae\" Dane County County Board Supervisor Wisconsin candidate questionnaire voter guide answers abortion exceptions weeks; \"Richelle Andrae\" Dane County County Board Supervisor Wisconsin abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 15 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

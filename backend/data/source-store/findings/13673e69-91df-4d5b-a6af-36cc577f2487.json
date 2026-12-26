@@ -1,6 +1,27 @@
 {
   "politician_id": "13673e69-91df-4d5b-a6af-36cc577f2487",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2caf8c5e861dfeb7928d8bbbb27bc42ab8c818817aea87b7e9b249f9f723bfd4",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2020_Senate_Moises-Rodrigues.pdf",
+      "date": "2020-05-05",
+      "date_precision": "day",
+      "passage": "Yes but not expanding the term of abortions.",
+      "note": "His answer on a 2020 questionnaire (Senate run) asking if he would repeal the parental consent or judicial authorization rule for minors seeking abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Moises Rodrigues\" Brockton Mayor Massachusetts campaign website issues abortion life reproductive rights; \"Moises Rodrigues\" Brockton Mayor Massachusetts candidate questionnaire voter guide answers abortion exceptions weeks; \"Moises Rodrigues\" Brockton Mayor Massachusetts abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 10 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

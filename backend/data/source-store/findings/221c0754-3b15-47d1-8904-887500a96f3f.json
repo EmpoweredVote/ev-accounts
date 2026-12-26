@@ -27,6 +27,27 @@
           "sha256": "c885819447312dd38e24ec0ef5e1004122b4b463b5d47da8c0a0231c08435cd5"
         }
       }
+    },
+    {
+      "id": "c9d6d0ec8e80507b17e0fc2427f416b349adc28e5c65695596d787a5aba485a7",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=H&type=B&bn=818",
+      "date": "2013-04-23",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "As a state representative, voted No on Pennsylvania House Bill 818 (2013), final passage in the House, 144 to 53. The bill barred most abortion cover in health plans sold on the insurance exchange. It sets no point in pr",
+      "note": "As a state representative, voted No on Pennsylvania House Bill 818 (2013), final passage in the House, 144 to 53. The bill barred most abortion cover in health plans sold on the insurance exchange. It sets no point in pregnancy. The page says: Opt-out for abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -76,6 +97,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cherelle Parker\" Philadelphia Mayor Pennsylvania campaign website issues abortion life reproductive rights; \"Cherelle Parker\" Philadelphia Mayor Pennsylvania candidate questionnaire voter guide answers abortion exceptions weeks; \"Cherelle Parker\" Philadelphia Mayor Pennsylvania abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 7 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

@@ -1,6 +1,49 @@
 {
   "politician_id": "a25f862d-26f5-41f0-a32b-c4d59c7769c8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fdbd1fe42338af01d510561d21efecd64faa779b832f9ac89617ae7ea06d3363",
+      "kind": "record",
+      "url": "https://www.wgbh.org/news/local/2022-07-20/worcester-considers-regulating-anti-abortion-pregnancy-centers",
+      "date": "2022-07",
+      "date_precision": "month",
+      "act": "yea",
+      "motion": "Voted for a Worcester council proposal to regulate anti-abortion pregnancy centers; no bill number printed.",
+      "note": "Voted for a Worcester council proposal to regulate anti-abortion pregnancy centers; no bill number printed. The page says: Mayor Joseph Petty joined Nguyen, King, Sean Rose, Etel Haxhiaj and George Russell in supporting the proposal.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "37f1bb400ce9d90f88ff2071e3554b990576f8240772c0b9b40654ffe964d061",
+      "kind": "record",
+      "url": "https://reproequitynow.org/press/mayors-for-the-roe-act",
+      "date": "2019",
+      "date_precision": "year",
+      "act": "signed",
+      "motion": "Signed, as mayor of Worcester, a letter of 17 Massachusetts mayors, each listed by name and city, asking lawmakers to pass Massachusetts bill S.1209 of 2019, the ROE Act. The text of that bill let a physician perform an ",
+      "note": "Signed, as mayor of Worcester, a letter of 17 Massachusetts mayors, each listed by name and city, asking lawmakers to pass Massachusetts bill S.1209 of 2019, the ROE Act. The text of that bill let a physician perform an abortion within 24 weeks of pregnancy, and later only when \"necessary to protect the patient’s life or physical or mental health, or in cases of lethal fetal anomalies, or where the fetus is incompatible with sustained life outside the uterus\". The page says: we support the ROE Act and declare that abortion is health care, plain and simple.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -47,6 +90,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Joseph Petty\" Worcester Mayor Massachusetts campaign website issues abortion life reproductive rights; \"Joseph Petty\" Worcester Mayor Massachusetts candidate questionnaire voter guide answers abortion exceptions weeks; \"Joseph Petty\" Worcester Mayor Massachusetts abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 10 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "a35ef7a5-448a-4e54-aab0-d24832472172",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9f1c063fc263a716320aa8ccf1b0004e0fe41b31f479daed4975e6325401b381",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/arde-la-pava-piden-reunion-de-emergencia-ante-crisis-del-ppd/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "No puedo quedarme callada por la manera en que se atropella a las mujeres por expresarse en ese tema. Independientemente de la posición de alguien sobre el tema del aborto, no podemos caer en fusilar a quienes no piensan igual o llamar asesinas a las mujeres.",
+      "note": "Written statement as party vice president about the abortion bill debate in the Puerto Rico Senate (about 2022); takes no stated position on abortion itself.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -47,6 +68,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Carmen Irene Maldonado González\" Mayor Puerto Rico página oficial campaña propuestas aborto vida; \"Carmen Irene Maldonado González\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Carmen Irene Maldonado González\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 9 pages listed, 3 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

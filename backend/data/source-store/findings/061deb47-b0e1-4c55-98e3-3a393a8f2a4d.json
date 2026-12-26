@@ -1,6 +1,89 @@
 {
   "politician_id": "061deb47-b0e1-4c55-98e3-3a393a8f2a4d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8472b91f143460b31899eae2d69270d1d6c5750225f21a68074535f0166bc24c",
+      "kind": "own-words",
+      "url": "https://todayinaustin.blogspot.com/2022/05/austin-city-council-passes-fight-back.html",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "As various state and national entities continue to encroach on and restrict reproductive freedom, it is our responsibility to do everything we can at the local level to defend reproductive rights. We hope to set an example for other cities in Texas to take action",
+      "note": "Austin council member, on the council's reproductive health agenda passed in May 2022.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bef295893773bd86a78f477f9308543fa75a9f7cbc130588dee5fe60a2b3fce8",
+      "kind": "own-words",
+      "url": "https://www.austinchronicle.com/news/2024-11-15/austin-fund-allots-100000-for-nonprofit-helping-teens-access-abortion",
+      "date": "2024-11",
+      "date_precision": "month",
+      "passage": "Women’s health and what we do with our bodies has been a topic of conversation nationally, and it has been politicized,” Fuentes said. “So I wasn’t surprised by the lawsuit or efforts to continue to undermine our rights.",
+      "note": "On state lawsuits against Austin's abortion fund.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "54459abb2c8a94eb17c07b928315a098fe024e24471afff701e1297086647041",
+      "kind": "record",
+      "url": "https://austinchronicle.com/daily/news/2022-06-24/in-wake-of-scotus-decision-overturning-roe-v-wade-austin-city-council-fast-tracks-abortion-decriminalization-act",
+      "date": "2022-06",
+      "date_precision": "month",
+      "act": "yea",
+      "motion": "with Vela, requested a special council meeting in June 2022 to vote on the GRACE Act resolution on abortion enforcement.",
+      "note": "with Vela, requested a special council meeting in June 2022 to vote on the GRACE Act resolution on abortion enforcement. The page says: Council Members Chito Vela and Vanessa Fuentes have requested a special called meeting of the Austin City Council to approve a resolution, authored by Vela, that attempts to effectively decriminalize abortion in Austin.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b4b0b88283a9ee0d18a461cca629ab92406ab0499ee50214b804ff3ebed245f0",
+      "kind": "record",
+      "url": "https://communityimpact.com/central-austin/government/austin-city-council-votes-to-limit-abortion-ban-enforcement/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "proposed a resolution adding reproductive health decisions to city anti-discrimination rules (passed May 2022, per page).",
+      "note": "proposed a resolution adding reproductive health decisions to city anti-discrimination rules (passed May 2022, per page). The page says: That action was proposed by a resolution from District 2 Council Member Vanessa Fuentes, which passed through council in May.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +129,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Vanessa Fuentes\" Austin Council Member Texas campaign website issues abortion life reproductive rights; \"Vanessa Fuentes\" Austin Council Member Texas candidate questionnaire voter guide answers abortion exceptions weeks; \"Vanessa Fuentes\" Austin Council Member Texas abortion interview OR debate OR statement ban weeks exceptions Roe viability); 18 pages listed, 13 opened, 5 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

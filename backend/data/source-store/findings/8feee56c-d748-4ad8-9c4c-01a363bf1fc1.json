@@ -82,6 +82,68 @@
         "fetched_at": "2026-12-24T06:20:34.260Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8399e3ec6996d8503164c4246dbefaa6c490e0589df74ee59316741b5a5f42ca",
+      "kind": "record",
+      "url": "https://www.fox7austin.com/news/travis-county-da-texas-supreme-court-roe-v-wade-decision",
+      "date": "2022-06",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "As district attorney, announced after the Roe v. Wade reversal that his office will not prosecute abortion charges under the state trigger law.",
+      "note": "As district attorney, announced after the Roe v. Wade reversal that his office will not prosecute abortion charges under the state trigger law. The page says: It’s important to understand why this is the right choice for our community — because we do not want women in our community suffering at home or dying because they are too afraid to go to the hospital to get the care that they need.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "df829226e2511b55fc477f4e353943a90fa28c4f54d89cfaf71cd13fb36b5e15",
+      "kind": "own-words",
+      "url": "https://communityimpact.com/south-central-austin/election/qa-meet-the-democratic-candidates-running-for-travis-county-district-attorney/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Together, we stood up to Greg Abbott when he sought to criminalize people who seek abortions and we stood up to Ken Paxton when he sought to remove transgender children from their parents.",
+      "note": "Answer in a candidate Q&A for district attorney.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ab4d044346c8ba6376d7c4e7aba457132434715a791aa214d3ad0fd48b42d8b3",
+      "kind": "record",
+      "url": "https://fairandjustprosecution.org/staging/wp-content/uploads/2022/06/FJP-Post-Dobbs-Abortion-Joint-Statement-Press-Release.pdf",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Signed the June 2022 joint statement of elected prosecutors, as District Attorney of Travis County, Texas; the page lists the signer by name. The page reports what the signers pledged.",
+      "note": "Signed the June 2022 joint statement of elected prosecutors, as District Attorney of Travis County, Texas; the page lists the signer by name. The page reports what the signers pledged. The page says: 90 elected prosecutors from around the nation committed to use their well-established discretion and refuse to prosecute those who seek, assist in or provide abortions, calling the criminalization of abortion care “a mockery of justice.”",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -141,6 +203,19 @@
       "found": 1,
       "at": "2026-12-24T06:20:34.260Z",
       "by": "stage5-step25"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"José Garza\" Travis County District Attorney Texas campaign website issues abortion life reproductive rights; \"José Garza\" Travis County District Attorney Texas candidate questionnaire voter guide answers abortion exceptions weeks; \"José Garza\" Travis County District Attorney Texas abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 4 opened, 8 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

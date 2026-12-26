@@ -43,6 +43,67 @@
         "fetched_at": "2026-12-24T13:39:55Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "da5d17be801cbcb40e3f05ae50e4d3018dceefd787b8f12a7313fab3346cc905",
+      "kind": "record",
+      "url": "https://council.seattle.gov/2025/03/25/council-president-sara-nelson-celebrates-passage-of-shield-law-and-other-state-protections/",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Seattle City Council news release; she co-sponsored the 2025 ordinance (no bill number printed) shielding reproductive and gender-affirming care from out-of-state enforcement.",
+      "note": "Seattle City Council news release; she co-sponsored the 2025 ordinance (no bill number printed) shielding reproductive and gender-affirming care from out-of-state enforcement. The page says: The amended bill, co-sponsored with Councilmember Cathy Moore (District 5) and Councilmember Maritza Rivera (District 4), creates a firewall preventing City employees from being used to enforce harmful and restrictive laws from other jurisdictions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "45897c400ab11a6c73ffae187767a16eeab021632e5d941407c032099a7c5d7c",
+      "kind": "own-words",
+      "url": "https://council.seattle.gov/2025/03/25/council-president-sara-nelson-celebrates-passage-of-shield-law-and-other-state-protections/",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "passage": "“Today we took an unequivocal stance in support of reproductive health and gender affirming treatment in Seattle,”",
+      "note": "Her quoted statement in the Seattle City Council release on passage of the shield ordinance.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c683625a6c6154cfb79e13a582b3faffa623cbb1abdddcc9faf0e02eebb828d7",
+      "kind": "own-words",
+      "url": "https://council.seattle.gov/2025/03/25/council-president-sara-nelson-celebrates-passage-of-shield-law-and-other-state-protections/",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "passage": "During this difficult time, we must reaffirm our commitment to our Trans community and those seeking reproductive care.",
+      "note": "Her quoted statement in the same release, on the shield ordinance.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -104,6 +165,19 @@
       "found": 2,
       "at": "2026-12-24T13:39:55Z",
       "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Maritza Rivera\" Seattle Councilmember Washington campaign website issues abortion life reproductive rights; \"Maritza Rivera\" Seattle Councilmember Washington candidate questionnaire voter guide answers abortion exceptions weeks; \"Maritza Rivera\" Seattle Councilmember Washington abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 10 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }
