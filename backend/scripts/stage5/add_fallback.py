@@ -25,7 +25,7 @@ B = positional(1, USAGE)[0]; F = f'{B}/fallback'
 TOPIC, GLOSS = opt('--topic', required=True, usage=USAGE), opt('--gloss', required=True, usage=USAGE)
 HELD, SEEN = set(opts('--hold')), set(opts('--seen')); DATE = opt('--date', datetime.date.today().isoformat())
 from _party import names_party  # the one party test the sweep and the writer use (party-check.ts)
-from _window import verifiable_window  # a passage the verifier itself accepts (window-check.ts)
+from _window import menu_like, verifiable_window  # a passage the verifier itself accepts (window-check.ts)
 from _ballotpedia import ballotpedia_non_survey  # survey answers only (ruling 2026-11-02)
 req = json.load(open(f'{F}/fallback-required.json')); rd = json.load(open(f'{F}/fallback-read.json'))
 idx = json.load(open(f'{F}/pages/index.json'))
@@ -38,10 +38,13 @@ ev, ec = read_csv(f'{B}/evidence.csv')
 if not ec: ec = ['full_name', 'topic_key', 'source_url', 'snippet', 'snippet_index']
 def snip(t, sur, n=34):
     w = t.split(); ats = [len(t[:m.start()].split()) for m in re.finditer(re.escape(sur), t)]
+    menu = None
     for a in [max(0, x - k) for x in ats for k in (n // 2, 8, 1, -2)] + list(range(0, max(1, len(w) - n), 8)):
         s = ' '.join(w[a:a + n])
-        if len(s.split()) >= 25 and not names_party(s): return s
-    return None
+        if len(s.split()) >= 25 and not names_party(s):
+            if not menu_like(s): return s
+            menu = menu or s
+    return menu
 held, none, nowin, unver, unread, done, log = [], [], [], [], [], 0, []
 for name, q in req.items():
     # A blank the reader agent never read (no entry in fallback-read.json) is not touched: read it first.

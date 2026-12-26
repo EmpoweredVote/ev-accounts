@@ -1,5 +1,6 @@
 /** Pure helpers for the Stage 5 batch tools (scripts/stage5/README.md). */
 import { namesParty } from '../../src/lib/partyLabels.js';
+import { menuLike } from '../../src/lib/menuText.js';
 import {
   NAME_PROXIMITY_CHARS, aliasesFrom, checkNameProximity, lastNameOf, matchSnippet, matchedSpan,
 } from '../../src/lib/researchVerifier.js';
@@ -60,6 +61,8 @@ export function verifiableWindow(pageText: string, names: WindowNames, size = 30
     for (let i = lower.indexOf(needle); i !== -1; i = lower.indexOf(needle, i + 1)) hits.push(i);
   }
   const tried = new Set<number>();
+  // A menu names the person too, and is kept only when no real text does. It is never published (menuText.ts).
+  let menu: string | null = null;
   // The proximity window is measured in normalized characters; stay well inside it in raw ones.
   const reach = Math.floor(NAME_PROXIMITY_CHARS * 0.8);
   for (const hit of hits) {
@@ -76,10 +79,12 @@ export function verifiableWindow(pageText: string, names: WindowNames, size = 30
       const span = matchedSpan(w, pageText);
       if (!span || span.words < 25 || sweepHit(span.text)) continue;
       const v = checkNameProximity({ ...verdictNames, pageText, matchOffsetInNormalized: span.offset });
-      if (v.verdict === 'verified') return w;
+      if (v.verdict !== 'verified') continue;
+      if (!menuLike(w)) return w;
+      menu ??= w;
     }
   }
-  return null;
+  return menu;
 }
 
 /**
