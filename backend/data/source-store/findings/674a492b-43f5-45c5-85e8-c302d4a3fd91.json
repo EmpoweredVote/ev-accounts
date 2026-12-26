@@ -2,13 +2,13 @@
   "politician_id": "674a492b-43f5-45c5-85e8-c302d4a3fd91",
   "findings": [
     {
-      "id": "a3eb4d7354f1264ed375b2824a61912127b9b1a85178d676880ef275efaf5eb3",
+      "id": "d06fc22691ad74bb549c0ea5cd29d00f3271d2c6db9aa4cdb1f9dd605d841f32",
       "kind": "own-words",
-      "url": "https://ballotpedia.org/Erick_Russell",
+      "url": "https://web.archive.org/web/20230124115653/https://www.erickforct.com/platform/connecticut-safe-harbor-fund/",
       "date": "2022",
       "date_precision": "year",
       "passage": "Even before the Supreme Court’s decision overturning Roe, which reversed nearly five decades of legal precedent and eliminated an individual’s constitutional right to an abortion, states across the country, in anticipation of that decision, had enacted legislation banning or restricting access to abortions and other healthcare procedures, even in instances of rape, incest or medical necessity.",
-      "note": "Text of his 2022 treasurer campaign website on a proposed abortion travel fund.",
+      "note": "Page of the 2022 treasurer campaign site on a proposed abortion travel fund, read in the web archive because the live site no longer has it.",
       "subjects": [
         "abortion"
       ],
@@ -16,19 +16,19 @@
         "abortion"
       ],
       "provenance": {
-        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
-        "fetched_at": "2026-12-25T00:30:00Z",
+        "fetched_by": "abortion Stage 5, step 23",
+        "fetched_at": "2026-12-26T19:05:00Z",
         "method": "curl"
       }
     },
     {
-      "id": "cabff3f9f5a0b13648f891f36dc0beee020ba7a6ed889545815cbaa22ef821ff",
+      "id": "820301e61ee022da9d50f18735763c4847bec341b1c6a1c8ee395828b7038f32",
       "kind": "own-words",
-      "url": "https://ballotpedia.org/Erick_Russell",
+      "url": "https://web.archive.org/web/20230124115653/https://www.erickforct.com/platform/connecticut-safe-harbor-fund/",
       "date": "2022",
       "date_precision": "year",
       "passage": "across the country to encourage the establishment of similar funds in those states and to coordinate a nationwide coalition of pro-choice states that are willing to pay travel and lodging expenses for those traveling to their state from anti-choice states for legal and safe abortion care.",
-      "note": "Text of his 2022 treasurer campaign website on a proposed abortion travel fund.",
+      "note": "Page of the 2022 treasurer campaign site on a proposed abortion travel fund, read in the web archive because the live site no longer has it.",
       "subjects": [
         "abortion"
       ],
@@ -36,8 +36,8 @@
         "abortion"
       ],
       "provenance": {
-        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
-        "fetched_at": "2026-12-25T00:30:00Z",
+        "fetched_by": "abortion Stage 5, step 23",
+        "fetched_at": "2026-12-26T19:05:00Z",
         "method": "curl"
       }
     }
@@ -134,6 +134,56 @@
       "found": 2,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "a3eb4d7354f1264ed375b2824a61912127b9b1a85178d676880ef275efaf5eb3",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Erick_Russell",
+        "date": "2022",
+        "date_precision": "year",
+        "passage": "Even before the Supreme Court’s decision overturning Roe, which reversed nearly five decades of legal precedent and eliminated an individual’s constitutional right to an abortion, states across the country, in anticipation of that decision, had enacted legislation banning or restricting access to abortions and other healthcare procedures, even in instances of rape, incest or medical necessity.",
+        "note": "Text of his 2022 treasurer campaign website on a proposed abortion travel fund.",
+        "subjects": [
+          "abortion"
+        ],
+        "topic_keys": [
+          "abortion"
+        ],
+        "provenance": {
+          "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+          "fetched_at": "2026-12-25T00:30:00Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia's reprint of a campaign site; the campaign's own page with the same words is now the source.",
+      "at": "2026-12-26T19:05:00Z"
+    },
+    {
+      "finding": {
+        "id": "cabff3f9f5a0b13648f891f36dc0beee020ba7a6ed889545815cbaa22ef821ff",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Erick_Russell",
+        "date": "2022",
+        "date_precision": "year",
+        "passage": "across the country to encourage the establishment of similar funds in those states and to coordinate a nationwide coalition of pro-choice states that are willing to pay travel and lodging expenses for those traveling to their state from anti-choice states for legal and safe abortion care.",
+        "note": "Text of his 2022 treasurer campaign website on a proposed abortion travel fund.",
+        "subjects": [
+          "abortion"
+        ],
+        "topic_keys": [
+          "abortion"
+        ],
+        "provenance": {
+          "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+          "fetched_at": "2026-12-25T00:30:00Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia's reprint of a campaign site; the campaign's own page with the same words is now the source.",
+      "at": "2026-12-26T19:05:00Z"
     }
   ]
 }

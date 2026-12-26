@@ -65,6 +65,48 @@
         "fetched_at": "2026-12-24T13:39:55Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8082249c8360ee7bdfccf4594caa0d9608d24e0ac9a18f1ac091dc7dfdf5604a",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2003/roll242.xml",
+      "date": "2003-06-04",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "H R 760, Partial-Birth Abortion Ban Act: On Passage",
+      "note": "U.S. House, H R 760 (Partial-Birth Abortion Ban Act), On Passage, 2003-06-04: Nay, on the official page of the House clerk.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "39bb32ce468bb6518fb399ef1ef09369b56eac6b24015874f8f0a07615dc5fca",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2003/roll530.xml",
+      "date": "2003-10-02",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "S 3, Partial-Birth Abortion Ban Act: On Agreeing to the Conference Report",
+      "note": "U.S. House, S 3 (Partial-Birth Abortion Ban Act), On Agreeing to the Conference Report, 2003-10-02: Nay, on the official page of the House clerk.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

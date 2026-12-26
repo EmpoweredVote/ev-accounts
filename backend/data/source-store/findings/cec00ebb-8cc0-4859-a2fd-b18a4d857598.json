@@ -2,13 +2,13 @@
   "politician_id": "cec00ebb-8cc0-4859-a2fd-b18a4d857598",
   "findings": [
     {
-      "id": "1b4bf79431954bd547345325c633624ae049fe08277b6a00989543d54028d381",
+      "id": "13ad2ed9e7e37f860e11a0c5e0fcf7b162cd108bb8674631309b818c990160a6",
       "kind": "own-words",
-      "url": "https://ballotpedia.org/Jon_Bonck#Campaign_themes",
+      "url": "https://www.jonbonck.com/#:~:text=Life%20begins%20at%20conception.%20No%20compromise.",
       "date": "unknown",
       "date_precision": "unknown",
       "passage": "Protect Life Life begins at conception. No compromise.",
-      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "note": "Home page of the 2026 campaign site for Congress.",
       "subjects": [
         "abortion"
       ],
@@ -16,8 +16,8 @@
         "abortion"
       ],
       "provenance": {
-        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
-        "fetched_at": "2026-12-25T00:30:00Z",
+        "fetched_by": "abortion Stage 5, step 23",
+        "fetched_at": "2026-12-26T19:05:00Z",
         "method": "curl"
       }
     }
@@ -65,6 +65,32 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "1b4bf79431954bd547345325c633624ae049fe08277b6a00989543d54028d381",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Jon_Bonck#Campaign_themes",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Protect Life Life begins at conception. No compromise.",
+        "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+        "subjects": [
+          "abortion"
+        ],
+        "topic_keys": [
+          "abortion"
+        ],
+        "provenance": {
+          "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+          "fetched_at": "2026-12-25T00:30:00Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia's reprint of a campaign site; the campaign's own page with the same words is now the source.",
+      "at": "2026-12-26T19:05:00Z"
     }
   ]
 }

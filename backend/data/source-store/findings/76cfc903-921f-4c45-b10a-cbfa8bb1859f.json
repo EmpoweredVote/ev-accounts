@@ -358,46 +358,6 @@
           "sha256": "1b28d72b2753920685fb39b2bd2b9ac692fccaef9cd200444a309274514dc425"
         }
       }
-    },
-    {
-      "id": "364c05699604be51c035bd648f3e902dc9a3e4b97291006dbb3f20c067182745",
-      "kind": "own-words",
-      "url": "https://ballotpedia.org/Christian_Menefee#Campaign_themes",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "The right to abortion, birth control, and fertility treatments shouldn’t depend on where you live—it should be protected under federal law. In Congress, Christian will fight to restore abortion rights, defend contraception and IVF, and block a national abortion ban.",
-      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
-      "subjects": [
-        "abortion"
-      ],
-      "topic_keys": [
-        "abortion"
-      ],
-      "provenance": {
-        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
-        "fetched_at": "2026-12-25T00:30:00Z",
-        "method": "curl"
-      }
-    },
-    {
-      "id": "c890c197959f4da7007af63b1bcb16f9c8183a6e2608e082f988b23c2eb6f5ab",
-      "kind": "own-words",
-      "url": "https://ballotpedia.org/Christian_Menefee#Campaign_themes",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Decisions about birth control, abortion, and IVF should be made by families—not politicians. I’ve fought back in court against Texas’s extreme abortion bans and defended access to reproductive healthcare in other court cases",
-      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
-      "subjects": [
-        "abortion"
-      ],
-      "topic_keys": [
-        "abortion"
-      ],
-      "provenance": {
-        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
-        "fetched_at": "2026-12-25T00:30:00Z",
-        "method": "curl"
-      }
     }
   ],
   "searches": [
@@ -539,6 +499,56 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "364c05699604be51c035bd648f3e902dc9a3e4b97291006dbb3f20c067182745",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Christian_Menefee#Campaign_themes",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "The right to abortion, birth control, and fertility treatments shouldn’t depend on where you live—it should be protected under federal law. In Congress, Christian will fight to restore abortion rights, defend contraception and IVF, and block a national abortion ban.",
+        "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+        "subjects": [
+          "abortion"
+        ],
+        "topic_keys": [
+          "abortion"
+        ],
+        "provenance": {
+          "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+          "fetched_at": "2026-12-25T00:30:00Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia's reprint of a campaign site, not a survey answer; the campaign's own site bars Claude, so the words are not confirmed there.",
+      "at": "2026-12-26T19:05:00Z"
+    },
+    {
+      "finding": {
+        "id": "c890c197959f4da7007af63b1bcb16f9c8183a6e2608e082f988b23c2eb6f5ab",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Christian_Menefee#Campaign_themes",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Decisions about birth control, abortion, and IVF should be made by families—not politicians. I’ve fought back in court against Texas’s extreme abortion bans and defended access to reproductive healthcare in other court cases",
+        "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+        "subjects": [
+          "abortion"
+        ],
+        "topic_keys": [
+          "abortion"
+        ],
+        "provenance": {
+          "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+          "fetched_at": "2026-12-25T00:30:00Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia's reprint of a campaign site, not a survey answer; the campaign's own site bars Claude, so the words are not confirmed there.",
+      "at": "2026-12-26T19:05:00Z"
     }
   ]
 }
