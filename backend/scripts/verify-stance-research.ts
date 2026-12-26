@@ -113,6 +113,7 @@ import { markHumanSaved } from '../src/lib/humanSavedCopy.js';
 import { loadHumanSavedCopies } from './lib/humanSavedCopies.js';
 import { examineOldSources, handOpenedCited, loadHandOpenedPages } from './lib/handOpenedPages.js';
 import { isClosedPage, loadClosedPages } from './lib/closedPages.js';
+import { refusingBarred } from './lib/barredSites.js';
 import { withOtrTranscripts } from '../src/lib/otrTranscript.js';
 import { createLegiscanRecordFetcher, withLegiscanRecords } from '../src/lib/legiscanEvidence.js';
 import { loadGovernorTerms } from '../src/lib/governorTerms.js';
@@ -578,7 +579,7 @@ const fetchSession = createVerificationFetchSession();
 // API instead (src/lib/legiscanEvidence.ts), every call counted against the monthly cap.
 const legiscanKey = process.env.LEGISCAN_API_KEY ?? '';
 const fetcher = withLegiscanRecords(
-  withOtrTranscripts(createPageFetcher(fetchSession.fetch)),
+  withOtrTranscripts(createPageFetcher(refusingBarred(fetchSession.fetch))),
   createLegiscanRecordFetcher(async (op, params) => {
     if (!legiscanKey) throw new Error('LEGISCAN_API_KEY is not set');
     return legiscanQuery(legiscanKey, op, params);
@@ -608,7 +609,7 @@ const { pushable, needsReResearch } = await verifyEvidence({
   // Minnesota Revisor author lists: attribution by the member link (ruling 2026-11-19).
   memberLinkCheck: createRevisorAuthorCheck(),
   // Questionnaires and interviews that name the person once, in a heading or a speaker label.
-  headingCheck: createHeadingCheck(async (url) => (await fetchRawHtml(url)).html),
+  headingCheck: createHeadingCheck(refusingBarred(async (url) => (await fetchRawHtml(url)).html)),
   officialRecords,
 });
 

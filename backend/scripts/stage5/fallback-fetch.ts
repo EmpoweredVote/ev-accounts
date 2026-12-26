@@ -11,17 +11,19 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { createVerificationFetchSession } from '../../src/lib/verificationFetch.js';
+import { refusingBarred } from '../lib/barredSites.js';
 
 const dir = process.argv[2];
 if (!dir) { console.error('usage: fallback-fetch.ts <batch dir>/fallback'); process.exit(2); }
 mkdirSync(`${dir}/pages`, { recursive: true });
 const s = createVerificationFetchSession() as any;
+const read = refusingBarred<any>((u) => s.fetch(u));
 const idx: Record<string, string> = {}; const failed: Record<string, string> = {};
 for (const u of readFileSync(`${dir}/urls.txt`, 'utf8').split('\n').map((l) => l.trim()).filter(Boolean)) {
   const f = createHash('sha1').update(u).digest('hex') + '.txt';
   if (existsSync(`${dir}/pages/${f}`)) { idx[u] = f; continue; }
   try {
-    const r = await s.fetch(u);
+    const r = await read(u);
     const t = typeof r === 'string' ? r : (r?.text ?? '');
     writeFileSync(`${dir}/pages/${f}`, t); idx[u] = f;
     console.log(t.length, u);

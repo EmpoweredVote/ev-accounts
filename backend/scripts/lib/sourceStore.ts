@@ -13,6 +13,7 @@ import { createHash } from 'node:crypto';
 import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { z } from 'zod';
+import { isBarredSite } from './barredSites.js';
 
 // ---------- shared pieces ----------
 
@@ -566,15 +567,13 @@ function addressProblems(root: string): { file: string; error: string }[] {
  * (method hand-saved). On 2026-12-24, 142 of 390 stored iVoterGuide findings had no page text to prove them: a fetch tool had
  * returned the wording. Older findings are sorted and repaired by hand, not here.
  */
-const BARRED_SITES = ['ivoterguide.com'];
 const BARRED_FROM = '2026-12-24T21:00:00.000Z';
 
 function barredSiteProblems(root: string): { file: string; error: string }[] {
   return walkJson(join(root, 'findings')).flatMap((f) => {
     let findings: { id?: string; url?: string; provenance?: { fetched_at?: string; method?: string } }[];
     try { findings = JSON.parse(readFileSync(f, 'utf8')).findings ?? []; } catch { return []; }
-    const barred = (u: string) => { try { const h = new URL(u).hostname.toLowerCase(); return BARRED_SITES.some((b) => h === b || h.endsWith(`.${b}`)); } catch { return false; } };
-    return findings.filter((x) => barred(x.url ?? '') && (x.provenance?.fetched_at ?? '') >= BARRED_FROM && x.provenance?.method !== 'hand-saved')
+    return findings.filter((x) => isBarredSite(x.url ?? '') && (x.provenance?.fetched_at ?? '') >= BARRED_FROM && x.provenance?.method !== 'hand-saved')
       .map((x) => ({ file: relative(root, f), error: `finding ${(x.id ?? '').slice(0, 12)}: ${x.url} is on a site that bars our tools (robots.txt); find the same words elsewhere, or cite a page a person saved (method hand-saved)` }));
   });
 }

@@ -1221,6 +1221,9 @@ gaps, and a person can open them (Chris Andrews, 2026-12-24). So every topic end
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
    speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
    was read with the runner on that date, then `done --result words`. Other results: `nothing`, `not-them`, `closed`, `gone`.
+   A site that bars our tools stays barred at save time too: the fetchers refuse it before any request
+   (`scripts/lib/barredSites.ts` and `scripts/stage5/_barred.py`; add a new barred site to both). Put the text from the
+   saved page in `<batch>/pages`, and count the quote check in the token estimate.
 6. **Code, write and explain** these people as any others: two blind readers, never the person who opened the page. Our
    checker cannot fetch the page again, so a placement goes through `approve-batch.ts --hand-checked`. That flag says a
    person saw the words on the page: use it only for rows of this list with result `words`.
