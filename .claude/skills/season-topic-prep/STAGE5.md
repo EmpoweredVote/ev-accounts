@@ -396,11 +396,11 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   stricter one counts. A site that names ClaudeBot, Claude-User, Claude-Web or anthropic-ai is a refusal (iVoterGuide is
   one). On a page about one person keep every passage: a questionnaire prints the name once, at the top.
   Of a voter guide only the person's own questionnaire answers count (ruling `stage5.guide-questionnaires`), and the store
-  refuses a new finding on a barred site unless a person saved the page.
+  refuses a new finding on a barred site unless a person, or a session with the runner present (section 9), saved the page.
   **BallotReady** prints lines taken from elsewhere: open the page its "Learn more" link names (robots.txt first) and cite
   that page, only when the same words stand there. No such page: a lead, not evidence.
   **A recording** (radio, podcast, video) with no transcript on its page is a lead for a person to hear, in `leads-not-coded.tsv`:
-  never "nothing found", and a machine transcript is never cited.
+  never "nothing found". A machine transcript is never cited as it comes: first separate the voices (section 9, point 8).
   On a one-page site, store the address of the section or a link that opens at the words
   (`https://site/#:~:text=First%20words`): the save tool refuses a person whose only source is a front page.
   A stored finding that turns out not to be evidence, or cannot be proven, moves to the person's `set_aside` list in the
@@ -1223,6 +1223,8 @@ cannot confirm (`below-threshold`), in this order:
 - **Name too far away:** cite a longer unbroken passage from the same page that holds the full name. Mark the person's own
   site `own-site` in `<batch>/sources.json`. Use the address the page redirects to.
 - **Page empty to our fetcher:** check the site's robots file, then open the page in Playwright, one page at a time.
+- **A 200 is not the page.** Look at the title and the final address: an old link can land on the paper's front page, and a
+  "not found" page or an expired site can answer normally.
 - 🔴 **Read everything the page says about the person, not only the quote.** On 2026-12-26 the page of a confirmed quote also
   reported an older, stricter signed form that three searches had missed. Give both acts to the blind readers.
 - **Quote seen, and still not confirmable:** `approve-batch.ts --hand-checked "Name" --hand-quote "Name" "exact words"`. Always
@@ -1250,6 +1252,11 @@ cannot confirm (`below-threshold`), in this order:
    `unread_pages.py next` gives the page; open it in the visible Playwright browser, one page, then wait. The runner
    says go on, skip or stop. A sign-in, a payment or a "prove you are human" page is the runner's to do or to leave;
    never get round one, and never loop over the list by script.
+   - 🔴 **Sites that bar Claude are on this list too, voter guides included.** Tell the runner that those sites ask Claude to
+     stay out; when they still say to open them together, open them (Chris Andrews, 2026-12-26). Never without the runner,
+     and never by script. A rule in a note that says "never" is Chris's only when it quotes Chris: that day a session's own
+     words were taken for Chris's, and eight useful pages were left closed.
+   - **Browser in use by another session:** never stop it. Open a second visible window with its own profile folder.
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
    speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
    was read with the runner on that date, then `done --result words`. Other results: `nothing`, `not-them`, `closed`, `gone`.
@@ -1269,23 +1276,42 @@ cannot confirm (`below-threshold`), in this order:
    read that bill's text through `npm run bill-text` and list the page in `<batch>/closed-pages.json`
    (`scripts/lib/closedPages.ts`). The verifier then does not look for the page and prints `NOT OPENED`. The page still
    counts as not examined, so the blank waits for an approval by name. Say in the reasoning that the page was not opened.
-8. **The order on every page** (live session, 2020-election, 2026-12-24): open it, take a picture and **look**, scroll and
-   look again, and only then read the text by script, when no box asks to sign in, register or pay. A page often shows its
-   box only after scrolling. 🔴 A script reads text hidden under such a box: text read that way is not saved and not used.
-   - A newsletter or donation box with a plain Close button may be closed. A box that takes closing as agreeing to terms or
-     cookies is the runner's click.
-   - Use **one** working tab, and leave a page that waits for the runner in its own tab. Four pages loading at once froze
-     the browser for minutes.
-   - On a video page never run a script that scans the page over and over (it froze the player). Read the captions from
-     pictures, or ask the runner what is said. Never save a picture that shows the runner's own account.
-   - Read what **everyone** on the page says, not only the listed person, and match names against the roster. A survey or a
-     joint statement answered for several people at a time.
+8. **The order on every page** (live sessions, 2020-election 2026-12-24 and gun-policy 2026-12-26): open it, take a picture
+   and **look**, scroll and look again, and only then read the text by script, when no box asks to sign in, register or
+   pay. A page often shows its box only after scrolling. 🔴 A script reads text hidden under such a box: text read that way
+   is not saved and not used.
+   - **The picture is only for this look.** Keep it in the scratch folder and throw it away. **The proof is the saved page**:
+     the HTML and the text, with `Address:` and `Opened:` lines (who was present), in `<stage5>/pages-opened-<date>/`. A saved
+     page can be searched, a script can compare every quote with it, and it shows who says what. It costs no tokens until it
+     is read, and then only the matching lines are read; every picture is paid for in full. (Chris Andrews, 2026-12-26. It
+     replaces the rule to keep a picture of each quote, made when pictures were the only record and showed headlines.)
+   - Before leaving a page with words, check by script that each copied quote stands in the saved text, next to the speaker's
+     name or under the question it answers. A quote that fails this check stays off the voter page. Keep a picture as proof
+     only where the words are inside an image.
+   - **Save the whole page, not only this topic's lines.** A questionnaire answers many topics; name them in the finding's note.
+   - **Folded sections** are missing from the visible text: read them from the saved HTML. That is allowed for a plain fold,
+     never for text under a sign-in or payment box.
+   - **Check who is speaking before you use a statement.** Read the byline: one listed page held another member's statement.
+     Some news sites change the address while you scroll, and load the next story below: save the address you opened, and take
+     words only from the story you opened.
+   - A newsletter, prize or donation box with a plain Close button may be closed. A box that takes closing as agreeing to
+     terms or cookies is the runner's click.
+   - Use **one** working tab (two at most), and leave a page that waits for the runner in its own tab. Four pages loading at
+     once froze the browser for minutes. A script that finds its tab by address must stop when the tab is gone, never fall
+     back to another one: that saved the wrong page under a person's name.
+   - On a video page never run a script that scans the page over and over (it froze the player). Never save a picture that
+     shows the runner's own account.
+   - **A recording with several speakers:** separate the voices with On the Record's own step (`src/diarize.py` in the
+     `on-the-record` repo, run locally from its `.venv`). Publish nothing and enroll no voice. Name each voice from places
+     where the host calls a guest by name and the same voice answers, check it at a second place, and run once with the number
+     of speakers and once without: both must agree. Only that person's lines count, never a line where two voices overlap. The
+     words come from a machine transcript, so have a person listen before a quote is shown to voters.
+   - Read what **everyone** on the page says, not only the listed person, and match names against the roster. A survey, a
+     signed letter or a joint statement speaks for many people at a time: one letter had 71 signers, and 25 of them had no
+     position. For an old letter match on name and on the district of that year.
    - Read what the draft already holds for each person first. The page may already be cited, and a full statement may hold a
      sentence the cited article left out.
-   - Before leaving a page with words, take a picture that shows **each quoted paragraph and who says it**, and compare the
-     copied words with it. On 2026-12-24 only 8 of 24 quotes could be confirmed later, because the pictures showed the headline.
-     A quote with no such picture fails the quote check and stays off the voter page.
-   - Page gone: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that
+   - Page gone or site expired: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that
      is free to read (an official's own news room first), before closing the row.
    - A blanket yes from the runner covers opening and reading. It never covers a name that is not on the paper.
 9. **Rows that ask to confirm a name.** Look in our own database first (`legislative_bill_cosponsors`,
