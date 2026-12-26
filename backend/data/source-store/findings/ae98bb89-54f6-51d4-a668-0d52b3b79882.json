@@ -54,6 +54,106 @@
           "sha256": "a96beef6f3655a3dbe44e714422eb9d24716f00a03086798276df733d53f8b73"
         }
       }
+    },
+    {
+      "id": "ecab257b7d6ca586a04b6fbfea99e986407701b4e4b318ca62676694345fb25e",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Srollcal/0402.PDF.pdf",
+      "date": "2011-04-19",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1210-2011",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Third reading, 2011-04-19: yea (tally 35–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8bc85dc569e4b42fd6e47bda37baeb73b9b27193806c26423f63396911ffbb0f",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2021/bills/house/1577/",
+      "date": "2021-04-06",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1577-2021",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2021-04-06: yea (tally 36–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ea9320c9a4c413026b5571d6b3510cba1e66ffe3691c527a81c5d93d5f4b34f3",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2019/bills/house/1211/",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1211-2019",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2019-04-02: yea (tally 38–10); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f174ee06b41ad57b3368b85860acb73598fec658af5e1f9b62ba77c2318da9b6",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2020/bills/senate/299/",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-299-2020",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2020-02-04: yea (tally 40–9); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -100,6 +200,19 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ron Grooms\" Clark County Council - Indiana campaign website issues abortion life reproductive rights; \"Ron Grooms\" Clark County Council - Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Ron Grooms\" Clark County Council - Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 0 pages listed, 0 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }

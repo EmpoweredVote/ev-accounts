@@ -1,6 +1,27 @@
 {
   "politician_id": "df7397a9-5735-4d08-b113-e1684e11a144",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2a420b82677be7cf9de9382cd4faf0e3c645307c2c0ebb124f17c9745dd53d9a",
+      "kind": "own-words",
+      "url": "https://zacbears.com/platform/",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "The Gender-Affirming Care and Reproductive Health Ordinance fights back against federal attacks on our most basic rights and ensures that Medford residents will have access to health care they need",
+      "note": "Text of his 2025 campaign platform site, about Medford's reproductive health ordinance",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Isaac Bears\" Medford City Councilor Massachusetts campaign website issues abortion life reproductive rights; \"Isaac Bears\" Medford City Councilor Massachusetts candidate questionnaire voter guide answers abortion exceptions weeks; \"Isaac Bears\" Medford City Councilor Massachusetts abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 6 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }

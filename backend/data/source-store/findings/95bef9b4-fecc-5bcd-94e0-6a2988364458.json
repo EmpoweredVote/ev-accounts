@@ -80,6 +80,106 @@
           "sha256": "069fb6b602bd35b31aaf75b44aaedd8d8d0b1d7c5937eef2832bec13bee0e75d"
         }
       }
+    },
+    {
+      "id": "05c8e8d02772d4aee684d293c2151965a5ead42d23f68017c46392fb6ed1cff4",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Hrollcal/0378.PDF.pdf",
+      "date": "2011-03-30",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1210-2011",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading, 2011-03-30: yea (tally 72–23); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a4bed9663423a1f59778c71be7c6e377efa5a45e955f0e080be6479701196d96",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Hrollcal/0684.PDF.pdf",
+      "date": "2011-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1210-2011",
+      "act": "yea",
+      "motion": "House concurred in Senate amendments",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House concurred in Senate amendments, 2011-04-27: yea (tally 66–32); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c484d4b6f40fed697634f89601fecc854cd044c6659438920c4e8c4a706906ad",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2019/bills/house/1211/",
+      "date": "2019-02-21",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1211-2019",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading, 2019-02-21: yea (tally 71–25); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ce62b481b4e7fbd2f2fb254ee5c56ff4d76bbcf93067ad9afd668b5c66fd158c",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2020/bills/senate/299/",
+      "date": "2020-02-27",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-299-2020",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2020-02-27: yea (tally 78–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -126,6 +226,19 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Dave Wolkins\" Kosciusko County Council - Indiana campaign website issues abortion life reproductive rights; \"Dave Wolkins\" Kosciusko County Council - Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Dave Wolkins\" Kosciusko County Council - Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 7 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }

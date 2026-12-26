@@ -1,6 +1,47 @@
 {
   "politician_id": "d7da6dba-28ca-4600-9a21-e6cc9f11677e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "17ec55842189395b82551f3da87bfd0a0f203fa3a3d4122c7ad29e4138be252c",
+      "kind": "own-words",
+      "url": "https://www.ipm.org/2022-10-19/democrat-tom-mcdermott-talks-about-inflation-abortion-other-key-issues-in-senate-race",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "The way I feel on this issue and the way I believe most women feel on this issue is precedent. It was precedentand it should’ve been respected, and it wasn’t respected. So, I think the extreme agenda was the anti-Roe overturning of Roe v. Wade. I think that's extreme, personally.",
+      "note": "Interview answer, Oct. 2022, while Hammond mayor and U.S. Senate candidate, on Roe v. Wade being overturned",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2252c96ccd82bf6fea262d2447224cd82eac85c9a3d38a9c0230f6ec33ac555f",
+      "kind": "own-words",
+      "url": "https://www.ibj.com/articles/top-ticket-decision-time",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I think there’s a lot of women that have voted Republican for years that are probably not going to vote for Republicans ever again because of what happened,",
+      "note": "Quoted in IBJ, 2022 Senate campaign, about the overturning of Roe v. Wade",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +86,19 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Thomas McDermott\" Hammond Mayor Indiana campaign website issues abortion life reproductive rights; \"Thomas McDermott\" Hammond Mayor Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Thomas McDermott\" Hammond Mayor Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 8 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }

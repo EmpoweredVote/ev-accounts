@@ -1,6 +1,28 @@
 {
   "politician_id": "9abe66cb-eea8-4f6c-afa1-9ee7297473e5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "706965d307dd620e0a2e54ee435fba71b2810e2e6e8d1fdd64dc8a4ed1bcb3e2",
+      "kind": "record",
+      "url": "https://www.progressivemass.com/emily-lazzaro-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "act": "other",
+      "motion": "own answer on 2025 municipal questionnaire; says she crafted and passed Medford's Reproductive Healthcare Ordinance (City Council)",
+      "note": "own answer on 2025 municipal questionnaire; says she crafted and passed Medford's Reproductive Healthcare Ordinance (City Council) The page says: I have done this by crafting and passing the Gender Affirming Care and Reproductive Healthcare Ordinance and by voting in favor of the Welcoming City Ordinance.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Emily Lazzaro\" Medford City Councilor Massachusetts campaign website issues abortion life reproductive rights; \"Emily Lazzaro\" Medford City Councilor Massachusetts candidate questionnaire voter guide answers abortion exceptions weeks; \"Emily Lazzaro\" Medford City Councilor Massachusetts abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 9 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }
