@@ -1254,6 +1254,31 @@
           "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
         }
       }
+    },
+    {
+      "id": "9ddbd78f85fd5c4a679dee1d943539e8f0cacfad6481c6d4c2604c51c4da1748",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/63-2013/regular/journals/sr-dailyjnl-46.pdf",
+      "date": "2013-03-15",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1456-2013",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ND Senate, final passage, 2013-03-15: yea (tally 26–17); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

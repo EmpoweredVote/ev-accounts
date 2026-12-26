@@ -415,6 +415,31 @@
           "sha256": "bc16a61a75ca013980d7679ed737e33506d608fc23d649c16d46656db6796d0f"
         }
       }
+    },
+    {
+      "id": "7d2b7ea2ed23420287fb88ad1ce4480054ad0946fade61cfc56359ba0e839d6a",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/6922",
+      "date": "2016-03-07",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-72-2016",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, final passage, 2016-03-07: yea (tally 59–7); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

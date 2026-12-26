@@ -470,6 +470,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "776619fdeaf42363a49fd1a556be0aed4d1dde426c56e93380d6566653914024",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2015/related/votes/assembly/av0113",
+      "date": "2015-07-09",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-179-2015",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Assembly, final passage, 2015-07-09: yea (tally 61–34); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

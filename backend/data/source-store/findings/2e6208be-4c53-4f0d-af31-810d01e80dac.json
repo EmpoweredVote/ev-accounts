@@ -284,6 +284,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e23b5c8c136da51709120b765af76c6757ff9d139a304cf2ae2d449364d0b52e",
+      "kind": "record",
+      "url": "https://kslegislature.gov/li_2014/b2013_14/measures/hb2324/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "KS-HB-2324-2013",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of KS-HB-2324-2013. What the bill does: It bans abortion once a heartbeat is detected, with exceptions for the life or serious health risks of the woman and none for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -826,6 +826,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "74dabe9383f8631f0613e896b2da3c7e3deabd9f81580dda57da2983aed8c893",
+      "kind": "record",
+      "url": "https://kslegislature.gov/li_2012/b2011_12/measures/odt_view/je_20110323161816_311015.odt",
+      "date": "2011-03-23",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2218-2011",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, final passage, 2011-03-23: yea (tally 24–15); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

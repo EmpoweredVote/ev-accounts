@@ -1,0 +1,47 @@
+{
+  "id": "IA-SF-253-2013",
+  "scope": "state:ia",
+  "title": "SF 253 (2013): Prohibiting terminations of pregnancy and abortions",
+  "urls": [
+    "https://www.legis.iowa.gov/docs/publications/LGI/85/SF253.pdf"
+  ],
+  "version": "as-filed",
+  "operative_text": "to provide for application of the elements of the crime of feticide at any point in the pregnancy rather than only after the end of the second trimester. [...] This section shall not apply to the termination of a human pregnancy performed by a physician licensed in this state to practice medicine or surgery or osteopathic medicine or surgery when in the best clinical judgment of the physician the termination is performed to preserve the life or health of the pregnant person or of the fetus and every reasonable medical effort not inconsistent with preserving the life of the pregnant person is made to preserve the life of a viable fetus.",
+  "sponsors": [
+    {
+      "name": "SORENSON",
+      "role": "prime",
+      "version": "sponsor list on the official page"
+    },
+    {
+      "name": "FEENSTRA",
+      "role": "co",
+      "version": "sponsor list on the official page",
+      "politician_id": "c25acca0-f280-469c-b708-c314d8036036"
+    },
+    {
+      "name": "SEGEBART",
+      "role": "co",
+      "version": "sponsor list on the official page"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+    "fetched_at": "2026-12-26T23:55:00Z",
+    "method": "curl",
+    "saved_copy": {
+      "path": "src/ia253t.html",
+      "sha256": "c4620c5712148a5e90b972ba315fa1052bfafd32d284e1b59cb8c6ea466bf345"
+    }
+  }
+}

@@ -1235,6 +1235,31 @@
           "sha256": "8d5abd46a2931f2fe9223ad0e8cfdfbe4664a2e55feee3e1fb8a3f269c917206"
         }
       }
+    },
+    {
+      "id": "d8ad14678a58622a31f330bf6581c9374e7668f69dd94610c9d0b51631973651",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/2014/pdf/votes/house/0850021.pdf",
+      "date": "2014-04-01",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1400-2014",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, final passage, 2014-04-01: yea (tally 91–20); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

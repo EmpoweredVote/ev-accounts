@@ -1355,6 +1355,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "243b2abaeb96d485ef0a997824f0391fb95d86507c5b3f867b090cb898abdf80",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2015/related/votes/senate/sv0061",
+      "date": "2015-06-09",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-179-2015",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Senate, final passage, 2015-06-09: yea (tally 19–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

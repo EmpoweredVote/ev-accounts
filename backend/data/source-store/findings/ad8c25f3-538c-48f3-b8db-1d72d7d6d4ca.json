@@ -185,6 +185,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "382310d6714a9ddc7e537b2e6b2d89ac16f2b2d8fb9273acf00b55f501e7aa9c",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/50leg/2r/bills/hb2036.hfinal.1.asp",
+      "date": "2012-04-10",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2036-2012",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, final passage, 2012-04-10: yea (tally 37–22); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -525,6 +525,27 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "403590b116f9428a9a639830be9e5a7aed98ae4db8e4ff63a5331bb52a4bf46f",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0649&ssn=0&y=2011",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MN-SF-649-2011",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of MN-SF-649-2011. What the bill does: It bans abortion from 20 weeks after fertilization, with an exception for the life or serious health risks of the woman.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

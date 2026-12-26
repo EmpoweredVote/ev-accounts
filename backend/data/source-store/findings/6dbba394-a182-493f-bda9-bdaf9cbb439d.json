@@ -1029,6 +1029,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b2764d746cd3fc3559bbfc60b337d23109642e2bb558b989f22d85c259924bdc",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/131/sb127/votes",
+      "date": "2015-06-24",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-127-2015",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH Senate, final passage, 2015-06-24: yea (tally 23–9); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

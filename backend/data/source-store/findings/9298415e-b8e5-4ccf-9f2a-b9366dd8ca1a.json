@@ -365,6 +365,31 @@
         "fetched_at": "2026-12-24T16:23:10Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "19927daad87c27498504d077f0e84b78d032f74cc529bd42e7e07ffab2369e37",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2013/roll251.xml",
+      "date": "2013-06-18",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1797-2013",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2013-06-18: yea (tally 228–196); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
