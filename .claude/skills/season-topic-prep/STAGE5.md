@@ -165,6 +165,9 @@ abortion, more placements than 130 searches did (18 of the 24 new placements). F
 
 ### 3. Search, one unit at a time
 
+🔴 **Look in the pages already saved for every topic before the first search** (`saved_pages.py find`,
+[SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). It takes no model call.
+
 Order: **federal** as one batch; then **states one at a time**, the first two or three chosen to differ on the topic
 (they are the early check); then the rest; then **local**; then candidates' remaining gaps.
 Federal own words: first read, by script, the Congressional Record for the days the topic's bills or amendments were
@@ -1288,7 +1291,8 @@ cannot confirm (`below-threshold`), in this order:
    - Before leaving a page with words, check by script that each copied quote stands in the saved text, next to the speaker's
      name or under the question it answers. A quote that fails this check stays off the voter page. Keep a picture as proof
      only where the words are inside an image.
-   - **Save the whole page, not only this topic's lines.** A questionnaire answers many topics; name them in the finding's note.
+   - **Save the whole page, not only this topic's lines,** and add it to the shared list for all topics (`saved_pages.py add`,
+     [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). A questionnaire answers many topics: store each answer under its own.
    - **Folded sections** are missing from the visible text: read them from the saved HTML. That is allowed for a plain fold,
      never for text under a sign-in or payment box.
    - **Check who is speaking before you use a statement.** Read the byline: one listed page held another member's statement.
