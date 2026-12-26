@@ -1087,6 +1087,31 @@
           "sha256": "a1a85937b4407bd96b898b53ba7c933f5c14040892fc614fc66dbac90b027c6e"
         }
       }
+    },
+    {
+      "id": "6ee241e225324c71db33a11b6625a037b9061aa8ad4d7da4995927ddd4a6cbb5",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/Sessions/2019/Bills/House/PDF/H86v1.pdf",
+      "date": "2019-02-18",
+      "date_precision": "day",
+      "instrument_id": "NC-H-86-2019",
+      "act": "sponsor",
+      "note": "Printed on the bill: \"Sponsors: Representatives Clark, Morey, Harrison, and Willingham (Primary Sponsors).\"",
+      "subjects": [
+        "ban on types of guns or magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 55",
+        "fetched_at": "2026-12-26T23:18:14.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s114/bills/NC-HB-86-2019.amended.txt",
+          "sha256": "21c1da79a95b0c4873e9c3158d44a8137331b1847d37a280f482f684ec3ccd3b"
+        }
+      }
     }
   ],
   "searches": [

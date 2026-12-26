@@ -1,6 +1,31 @@
 {
   "politician_id": "7e09d11d-b6cf-5d7d-b90b-8a84838cc9d9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a24d642075e2644c54b50217915de20a14add1549d2c515d1bd7d015674f6bb3",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20260227132458/https://brendawilsonin.com/",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "a strong defender of the Second Amendment",
+      "note": "Own campaign site for State Senate District 38, archived copy of 2026-02-27 (the site has expired). Names no gun law. Opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "Second Amendment, no law named"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 55",
+        "fetched_at": "2026-12-26T23:18:14.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/02-wilson-archive.txt",
+          "sha256": "e2cb81c69db0609c0a42140a2449746f22f4942d4c3dfd84d47f73fb7bdfbbba"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

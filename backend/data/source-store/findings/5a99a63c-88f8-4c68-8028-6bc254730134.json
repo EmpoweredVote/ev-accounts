@@ -1,6 +1,27 @@
 {
   "politician_id": "5a99a63c-88f8-4c68-8028-6bc254730134",
-  "findings": [],
+  "findings": [
+    {
+      "id": "cbe927dd1a4cafc284bc20795e6929936563b70867d618675b33252a2f44ffaf",
+      "kind": "own-words",
+      "url": "https://thehayride.com/2024/01/skrmetta-obviously-im-for-trump-heres-why-you-should-be-too/",
+      "date": "2024-01-25",
+      "date_precision": "day",
+      "passage": "As President of the Louisiana electoral college in 2020, I was thrilled to be able to publicly declare my vote for Donald Trump for President.",
+      "note": "Own opinion piece. Trump had won Louisiana.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "voter guides and debates (2020-election step 56)",
+        "fetched_at": "2026-12-24T07:06:42.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
