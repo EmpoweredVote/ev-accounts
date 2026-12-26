@@ -2,6 +2,10 @@ import { describe, expect, it } from 'vitest';
 import { bracketEditProblem, namesParty } from './partyLabels.js';
 
 describe('namesParty', () => {
+  // DE-256 repair, 2026-12-26: \bDFL\b let "DFLers" through.
+  it('sees a member noun built on a party abbreviation', () => {
+    expect(namesParty('House DFLers defeated these bills')).toBe(true);
+  });
   it('finds party names, cased names, minor parties and colours', () => {
     for (const t of ['The Republicans in this chamber blocked it.', 'the GOP plan', 'Democratic lawmakers blocked it.',
       'the Dems want this', 'the DFL caucus', 'Tea Party members', 'red states do this', 'a blue district']) {
