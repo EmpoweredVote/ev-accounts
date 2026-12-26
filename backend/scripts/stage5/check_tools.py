@@ -786,6 +786,33 @@ def evidence_cites_only_this_topics_roll_calls(t):
 
 
 @check
+def evidence_never_cites_a_page_menu(t):
+    """build_evidence.py added a passage around the FIRST place a page prints the surname: its title, then its menu.
+    1,011 draft passages were menus (DE-256, 2026-12-26). It takes the first place that is real text instead."""
+    import hashlib as _h
+    B = f'{t}/b'; os.makedirs(f'{B}/pages'); os.makedirs(f'{t}/store/findings')
+    json.dump([{'politician_id': 'p1', 'full_name': 'Ann Poe'}, {'politician_id': 'p2', 'full_name': 'Bo Roe'}], open(f'{B}/politicians.json', 'w'))
+    open(f'{t}/r.tsv', 'w').write('politician_id\tfull_name\tlevel\tstate\np1\tAnn Poe\tfederal\tIL\np2\tBo Roe\tfederal\tIL\n')
+    nav = lambda n: f'Voting | Congresswoman {n} Skip to main content About Biography Committees Issues News Press Releases Contact Donate Newsletter Services Photos Videos Events Privacy Volunteer Home Search Subscribe '
+    filler = 'The house was called to order and the members took up the calendar of the day in the usual way. ' * 12
+    quote = 'I will always defend the right of every eligible citizen to vote without fear and without needless barriers in the way.'
+    said = 'On Tuesday Congresswoman Poe told the committee that the bill was needed and that the members of the house should pass it before the end of the year.'
+    pages = {'p1': ('https://poe.example/a', nav('Ann Poe') + filler + quote + ' ' + filler + said), 'p2': ('https://roe.example/a', nav('Bo Roe') + filler + quote)}
+    for p, (u, text) in pages.items():
+        open(f'{B}/pages/{_h.sha1(u.encode()).hexdigest()}.txt', 'w').write(text)
+        json.dump({'politician_id': p, 'findings': [{'id': 'f' + p, 'kind': 'statement', 'url': u, 'passage': quote, 'topic_keys': ['tp']}]}, open(f'{t}/store/findings/{p}.json', 'w'))
+    write_csv(f'{B}/research.csv', [{'full_name': n, 'topic_key': 'tp', 'value': '1', 'reasoning': 'Said it.', 'evidence_type': 'statement', 'blank_reason': '', 'source_url_1': pages[p][0]} for p, n in (('p1', 'Ann Poe'), ('p2', 'Bo Roe'))])
+    out = run('build_evidence.py', B, f'{t}/r.tsv', f'{t}/store/findings').stdout
+    ev = list(csv.DictReader(open(f'{B}/evidence.csv')))
+    poe = [e['snippet'] for e in ev if e['full_name'] == 'Ann Poe']; roe = [e['snippet'] for e in ev if e['full_name'] == 'Bo Roe']
+    assert any('right of every eligible' in s for s in poe) and any('told the committee' in s for s in poe), poe
+    assert not any('Skip to main' in s for s in poe), poe
+    # The page names this person only in its menu: that passage still ties the page to them for the verifier (which never publishes it), and is listed.
+    assert any('Skip to main' in s for s in roe) and any('right of every eligible' in s for s in roe), roe
+    assert 'only a menu names' in out and 'Bo Roe' in out, out
+
+
+@check
 def evidence_bill_anchor_reads_a_zero_padded_number(t):
     """Maryland md-01 (2026-11-18): a sponsorship cited on the bill's own page (mgaleg .../Details/hb0083) got only the
     sponsor-list window; the page heads itself "Legislation - HB0083", which the anchor missed, and the gate held 89

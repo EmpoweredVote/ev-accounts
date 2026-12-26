@@ -136,6 +136,19 @@ describe('accumulateEvidence', () => {
     warn.mockRestore();
   });
 
+  // DE-256 (2026-12-26): 1,011 draft passages were a page's title and menu, cut there because the name is there.
+  it('skips a snippet that is only a website menu, and names the way to publish the quote', async () => {
+    const { accumulateEvidence } = await import('./researchEvidenceService.js');
+    const r = { politician_id: 'p', topic_id: 't', source_url: 'u', snippet: 'He voted for the bill.', snippet_index: 0, batch_id: 'b' };
+    mockQuery.mockResolvedValueOnce({ rows: [], rowCount: 1 });
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    const n = await accumulateEvidence([r, { ...r, snippet: 'Congressman Dan Newhouse Skip to main content ABOUT About Dan on the Issues Committees and Caucuses CONTACT Email Dan', snippet_index: 1 }]);
+    expect(n).toBe(1);
+    expect(mockQuery.mock.calls.filter((c: any[]) => /INSERT INTO inform\.politician_context_evidence/.test(String(c[0])))).toHaveLength(1);
+    expect(warn).toHaveBeenCalledWith(expect.stringMatching(/menu.*--hand-quote/));
+    warn.mockRestore();
+  });
+
   it('returns the number of rows actually inserted (sum of rowCount), not the number attempted', async () => {
     const { accumulateEvidence } = await import('./researchEvidenceService.js');
     const r = { politician_id: 'p', topic_id: 't', source_url: 'u', snippet: 's', snippet_index: 0, batch_id: 'b' };

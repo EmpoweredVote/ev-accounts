@@ -689,6 +689,12 @@ by host. A state legislature site that answers with a "please enable JavaScript"
 verifier too: its votes and sponsorships need step 7, and its bill text needs step 8. PDF sources: run
 `pdf_pages.py <batch>` (it uses `pdftotext`; a raw PDF must never become a snippet).
 
+🔴 **A website menu is never a passage** (DE-256, 2026-12-26: 1,008 draft passages were a page's title and menu, because
+the tool cut around the first place the page prints the name). The tools now take the first place that is real text, and
+`accumulateEvidence` refuses to publish a menu (`backend/src/lib/menuText.ts`). When only a menu names the person, the run
+prints the page: the menu still ties the page to them for the verifier, but voters would see no passage, so check that the
+quote itself verifies, or approve the row with `--hand-quote` (section 9).
+
 **5. Old Season 1 sources.** Do this now, not at the end. A blank that would replace an answer voters see in an
 earlier season must show that the old answer's sources were examined (`checkBlankExaminedFallback`). Reading them
 early finds a new on-topic item while the person can still be re-coded, before the gate work is spent on them.
