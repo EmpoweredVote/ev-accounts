@@ -1258,6 +1258,12 @@ cannot confirm (`below-threshold`), in this order:
 
    `--words` are words that show a page may hold the person's view on **this question**, not words that only name the
    subject. Keep them in `<stage5>/unread-words.txt`. People already on a rung are left out.
+   Write the words with a quoted heredoc: zsh's `echo` turns `\b` into a control character, and the pages lose their priority.
+   🔴 **"Only on a tracker page" is a lead, not an end.** A tracker is never evidence, but it often links to the original: a
+   signed candidate form, the person's own page, a bill. Save the tracker pages (robots file first), run
+   `tracker_originals.py`, open each original, and check name, office and signature. On 2026-12-26 a public list of signed
+   candidate forms was one click behind pages that seven searches had dropped. Look for the publisher's own list too:
+   it holds forms of people the search never reached.
 3. **Clear the plain misses first.** Read the titles of priorities 0 and 1 and mark the ones about something else
    `done --result skip`. Aim for 60 pages or fewer. Tell the runner the number, with the best five.
 4. **Open them together.** This part needs the runner present. An unattended run finishes everything else first, then ends

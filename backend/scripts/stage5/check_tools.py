@@ -13978,6 +13978,24 @@ def check_unread_pages_lists_what_could_not_be_read_and_keeps_what_is_done(t):
     for i in 'ab': json.dump(dict(outcome='seated', value=2), open(f'{t}/codes/{i * 36}.json', 'w'))
     run('unread_pages.py', *args); assert [r['note'] for r in rows() if r['result'] == 'words'] == ['copied'], rows()   # on a rung now, still on the list as done
     p = run('unread_pages.py', 'list', '--topic', 'typo', '--words', 'x', '--out', f'{t}/no.tsv', '--store', f'{t}/store', ok=False); assert p.returncode == 2 and 'NOTHING LISTED' in p.stderr, p
+    p = run('unread_pages.py', *[w if w != 'bike lanes?' else '\bbike lanes?\b' for w in args], ok=False)   # 2026-12-26: zsh's echo turned \\b into a backspace, and half the pages lost their priority
+    assert p.returncode == 2 and 'control character' in p.stderr, p
+
+
+@check
+def check_tracker_originals_gives_the_address_behind_each_statement(t):
+    """2026-12-26: a candidate's signed form was one click behind a tracker page, and seven searches had dropped it as "only on a tracker"."""
+    item = lambda text, link: f'<div class="feed-item x1 "><div class="feed-item-description-and-context-box"><p>{text}</p></div><div class="feed-item-details">\n<p>Mar 22, 2022</p>{link}</div></div>'
+    os.makedirs(f'{t}/html'); page = 'https://tracker.org/ga/people/ann/1'
+    open(f"{t}/html/{hashlib.sha256(page.encode()).hexdigest()[:24]}.html", 'w').write('<body><a href="https://tracker.org/about">About</a>' + item('In a survey Ann said &quot;none&quot;.', '<p><a href="https://cdn.org/Ann-Survey.pdf" target="_blank">View Full Response</a></p>')
+                                      + item('No link here.', '') + item('A post.', '<p><a href="https://social.org/ann/1?a=1&amp;b=2">See Post</a></p>') + '</body>')
+    open(f'{t}/pages.tsv', 'w').write(f'politician_id\tname\turl\na1\tAnn\t{page}\nb1\tBob\thttps://tracker.org/ga/people/bob/2\n')
+    p = run('tracker_originals.py', '--pages', f'{t}/pages.tsv', '--html', f'{t}/html', '--out', f'{t}/o.tsv'); R = list(csv.DictReader(open(f'{t}/o.tsv'), delimiter='\t'))
+    assert [(r['name'], r['statement'], r['date'], r['label'], r['original']) for r in R] == [('Ann', 'In a survey Ann said "none".', 'Mar 22, 2022', 'View Full Response', 'https://cdn.org/Ann-Survey.pdf'),
+                                                                                              ('Ann', 'A post.', 'Mar 22, 2022', 'See Post', 'https://social.org/ann/1?a=1&b=2')], R
+    assert '1 page not saved' in p.stdout and '1 statement without a link' in p.stdout, p.stdout
+    open(f'{t}/pages.tsv', 'w').write('politician_id\tname\turl\nb1\tBob\thttps://tracker.org/ga/people/bob/2\n')
+    p = run('tracker_originals.py', '--pages', f'{t}/pages.tsv', '--html', f'{t}/html', '--out', f'{t}/n.tsv', ok=False); assert p.returncode == 2 and 'NOTHING READ' in p.stderr, p
 
 
 @check
