@@ -1,6 +1,31 @@
 {
   "politician_id": "1f82a702-d3b6-493c-a3d5-d789a2caa1fd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "69f75b923233dd3463df81969eceb68e460191a5fdf8adff203cb4b494150446",
+      "kind": "own-words",
+      "url": "https://bcd4mo.com/#:~:text=Absolute%20right%20to%20bear%20arms",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Pro 2A. Absolute right to bear arms. “The right of the people to keep and bear arms,” does not come with exceptions.",
+      "note": "The person's own campaign site (BCD For MO2, U.S. House, Missouri District 2; the BallotReady profile of the person links it), first page, 2026 race. Read by Claude in the Playwright browser on 2026-12-26 (the site refuses our plain tools).",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-2026-12-26/14-bcd4mo-com.txt",
+          "sha256": "bc457f58ce4639e815ae2502276200a724391ef9e70f542163ec6bce237f4389"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

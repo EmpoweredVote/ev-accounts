@@ -345,6 +345,11 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   said they carried it (#1289). Check the journal for the version and for separate votes on the topic part
   (W3-R25). A House-added part was never in the Senate-passed or as-introduced version, so its sponsors did not
   sponsor it.
+- **A failed amendment can place people when the bill cannot** (gun policy, step 52, 2026-12-26). A bill on many
+  subjects shows a direction only, but a roll call on an amendment to delete its topic part is a vote on that part.
+  MN SF 4067, amendment A50: 34 senators voted to keep the assault-weapon and magazine sales ban, and 16 moved to
+  that rung. For each multi-subject bill look in the journal for such amendments. Store the amendment as its own
+  instrument with `against_bill: true`: a Nay on the amendment is a vote for the part.
 - **What counts as evidence** (Chris Andrews, 2026-12-22): the person's own words, words they signed, or an act they
   took. Never someone else's description: a reporter, a group's list, or minutes that paraphrase a speaker (the
   clerk's words). A person with only such accounts is recorded as nothing found, and the entry says so.
