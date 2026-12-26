@@ -1,6 +1,28 @@
 {
   "politician_id": "29a8c85b-2572-463c-8034-8986615d7717",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4a8a03259340c9f55eabd29f997b0654798faa888ce6aa609c38dd5edf31aae2",
+      "kind": "record",
+      "url": "https://www.foxla.com/news/la-city-leaders-unveil-resolution-backing-abortion-rights.amp",
+      "date": "2022-09-20",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Seconded a Los Angeles City Council resolution to support Proposition 1, which put a right to abortion in the California constitution.",
+      "note": "Seconded a Los Angeles City Council resolution to support Proposition 1, which put a right to abortion in the California constitution. The page says: Council President Nury Martinez and Council President Pro Tempore Mitch O'Farrell introduced a resolution Tuesday to support Proposition 1, a November ballot initiative that would establish a right to reproductive freedom -- including the right to an abortion -- in the state constitution. The resolution was seconded by Councilwoman Heather Hutt.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Heather Hutt\" Los Angeles Council Member California campaign website issues abortion life reproductive rights; \"Heather Hutt\" Los Angeles Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Heather Hutt\" Los Angeles Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 7 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

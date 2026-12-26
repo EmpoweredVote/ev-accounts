@@ -20,6 +20,27 @@
         "fetched_at": "2026-12-24T04:52:50.063Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b7f1b40cf680ce2dcaaf5bdc077692d3b947d69e0d3af2d456a031fd10e45ee7",
+      "kind": "record",
+      "url": "https://lbpost.com/newsletter/city-may-fine-anti-abortion-centers-for-misleading-tactics",
+      "date": "2026-08-10",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Long Beach City Council member co-introduced a proposed ordinance on pregnancy centers misrepresenting services including abortion (no bill number printed).",
+      "note": "Long Beach City Council member co-introduced a proposed ordinance on pregnancy centers misrepresenting services including abortion (no bill number printed). The page says: The proposed ordinance, introduced by members Tunua Thrash-Ntuk, Roberto Uranga and Megan Kerr, would allow the city to fine a pregnancy center between $2,500 and $10,000 if it’s caught falsely advertising the services it provides, such as prenatal care, abortions and emergency contraceptives.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -66,6 +87,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tunua Thrash-Ntuk\" Long Beach Councilmember California campaign website issues abortion life reproductive rights; \"Tunua Thrash-Ntuk\" Long Beach Councilmember California candidate questionnaire voter guide answers abortion exceptions weeks; \"Tunua Thrash-Ntuk\" Long Beach Councilmember California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 15 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

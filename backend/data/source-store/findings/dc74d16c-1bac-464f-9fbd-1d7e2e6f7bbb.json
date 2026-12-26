@@ -21,6 +21,26 @@
         "fetched_at": "2026-12-24T07:50:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a5c5e8d2cc6ba4f3f2f1127c1fcc608fea1a2295ecd00f2395bb6bc9714aaedd",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/522887-leon-commissioner-rick-minor-talks-27m-stadium-vote-at-campaign-event",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "I trust women to make that decision for themselves and I urge everyone, on this Mother’s Day, to stand up for the reproductive rights of all women,",
+      "note": "Campaign ad statement for Mother's Day 2022 after the leaked Supreme Court opinion that could overturn Roe v. Wade",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -68,6 +88,19 @@
       "found": 1,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rick Minor\" Leon County Commissioner Florida campaign website issues abortion life reproductive rights; \"Rick Minor\" Leon County Commissioner Florida candidate questionnaire voter guide answers abortion exceptions weeks; \"Rick Minor\" Leon County Commissioner Florida abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 7 opened, 7 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

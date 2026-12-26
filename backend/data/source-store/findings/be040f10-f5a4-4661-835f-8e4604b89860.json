@@ -1,6 +1,49 @@
 {
   "politician_id": "be040f10-f5a4-4661-835f-8e4604b89860",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b6bc7c6599fe73619b26990d060aa913a3cba488ea361071108f31c4c1fde129",
+      "kind": "record",
+      "url": "https://tallahasseereports.com/?p=223180",
+      "date": "2021-10",
+      "date_precision": "month",
+      "act": "yea",
+      "motion": "As Mayor, voted for the Tallahassee City Commission resolution supporting legislative efforts to protect reproductive health care, including abortion (3-2, October 2021).",
+      "note": "As Mayor, voted for the Tallahassee City Commission resolution supporting legislative efforts to protect reproductive health care, including abortion (3-2, October 2021). The page says: Mayor John Dailey and City Commissioners Jeremy Matlow and Jack Porter supported the resolution.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3b0ead17f8604cdf1a6fce6b29e913221ddeb0f82db841491f23c898862ad17a",
+      "kind": "record",
+      "url": "https://floridapolitics.com/archives/468365-tallahassee-commission-passes-resolution-urging-legislators-to-protect-abortion-rights",
+      "date": "2021-10",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "Named in Resolution 21-R-30 as supporting legal efforts to protect the right to abortion in Florida.",
+      "note": "Named in Resolution 21-R-30 as supporting legal efforts to protect the right to abortion in Florida. The page says: Resolution No. 21-R-30 states that Mayor John Dailey and Commissioners Jeremy Matlow and Jacqueline Porter support all legal efforts to protect Florida citizens’ right to abortion and strengthen reproductive health care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +89,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"John Dailey\" Tallahassee Mayor Florida campaign website issues abortion life reproductive rights; \"John Dailey\" Tallahassee Mayor Florida candidate questionnaire voter guide answers abortion exceptions weeks; \"John Dailey\" Tallahassee Mayor Florida abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 10 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

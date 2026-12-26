@@ -1,6 +1,27 @@
 {
   "politician_id": "232cf97b-09a9-4cf6-8913-e767b9d09a11",
-  "findings": [],
+  "findings": [
+    {
+      "id": "520ee8e089eb83e9aeffbd144052a815cbd63b88c36b3ba35aeacb46097f99aa",
+      "kind": "own-words",
+      "url": "https://amisun.com/siddique-discusses-county-commission-campaign/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I’m pro-life, pro-Second Amendment and I support Donald Trump.",
+      "note": "Interview answer from county commission candidate describing his positions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tal Siddique\" Manatee County Commissioner Florida campaign website issues abortion life reproductive rights; \"Tal Siddique\" Manatee County Commissioner Florida candidate questionnaire voter guide answers abortion exceptions weeks; \"Tal Siddique\" Manatee County Commissioner Florida abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 8 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

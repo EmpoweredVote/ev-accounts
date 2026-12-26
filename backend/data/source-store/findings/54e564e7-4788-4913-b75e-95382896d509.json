@@ -1,6 +1,67 @@
 {
   "politician_id": "54e564e7-4788-4913-b75e-95382896d509",
-  "findings": [],
+  "findings": [
+    {
+      "id": "942f65b15a083d45344d2e472ca60934e4df42febeb9e8e5d67b0a8febe23497",
+      "kind": "own-words",
+      "url": "https://votestephensherrill.com/about",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Unwavering support for reproductive healthcare access — District 2 is home to Planned Parenthood Northern California, and Stephen has worked directly with clinic leadership on safety protocols and rapid response",
+      "note": "Text of the supervisor's campaign site, About page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "318518a31fccd894dae0fdbcb2788320f3d9f01a20a8e0d2a054943060b3e894",
+      "kind": "own-words",
+      "url": "https://votestephensherrill.com/Priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Protect reproductive healthcare access and keep fighting to ensure providers in D2 can operate safely",
+      "note": "Text of the supervisor's campaign site, Priorities page, under What's Next.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d8d751441c39508d60e71ef5931969788d4ffa3c4a77f98342b26c15fb06ac75",
+      "kind": "own-words",
+      "url": "https://assets.nationbuilder.com/theleaguesf/pages/557/attachments/original/1786911361/D2_Supervisor_Stephen_Sherrill.pdf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Planned Parenthood Northern California, because protecting reproductive freedom is a core San Francisco value;",
+      "note": "Supervisor's answer on a 2026 questionnaire, naming an endorsement he is proud of.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +107,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Stephen Sherrill\" San Francisco Supervisor California campaign website issues abortion life reproductive rights; \"Stephen Sherrill\" San Francisco Supervisor California candidate questionnaire voter guide answers abortion exceptions weeks; \"Stephen Sherrill\" San Francisco Supervisor California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 14 opened, 3 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

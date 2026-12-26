@@ -1,6 +1,28 @@
 {
   "politician_id": "f7826942-64bb-41bf-9588-407a2bc11e31",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b8c083d3c2453be2e17b002ee6e451a437404f956db04ea495276060634843f6",
+      "kind": "record",
+      "url": "https://www.pasadenanow.com/main/council-passes-resolution-supporting-reproductive-rights",
+      "date": "2022-02-15",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Asked for an amendment to the Pasadena reproductive freedom resolution at the February 2022 council meeting (page does not say how he voted).",
+      "note": "Asked for an amendment to the Pasadena reproductive freedom resolution at the February 2022 council meeting (page does not say how he voted). The page says: Councilmember Tyron Hampton called for an amendment that would also mention a woman’s right to place a child up for adoption.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tyron Hampton\" Pasadena Council Member California campaign website issues abortion life reproductive rights; \"Tyron Hampton\" Pasadena Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Tyron Hampton\" Pasadena Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 8 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

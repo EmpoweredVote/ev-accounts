@@ -1,6 +1,27 @@
 {
   "politician_id": "dc3d8a98-07ce-4797-bc84-957a72fd854f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a98de14bf36652ae23145ac787307ef7438aa7587165ef53655d876449d9ae55",
+      "kind": "own-words",
+      "url": "https://sandiego.gov/sites/default/files/2024-07/elo-rivera-soq-online.pdf",
+      "date": "2024-07",
+      "date_precision": "month",
+      "passage": "Expanding protections for those seeking reproductive care",
+      "note": "Candidate statement of qualifications as City Council President, listed among safety and services accomplishments",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sean Elo-Rivera\" San Diego Council Member California campaign website issues abortion life reproductive rights; \"Sean Elo-Rivera\" San Diego Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Sean Elo-Rivera\" San Diego Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 6 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

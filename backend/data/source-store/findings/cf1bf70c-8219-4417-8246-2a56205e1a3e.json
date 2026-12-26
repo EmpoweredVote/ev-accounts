@@ -1,6 +1,48 @@
 {
   "politician_id": "cf1bf70c-8219-4417-8246-2a56205e1a3e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4778c233d0a92e511312fd0ff99f050a3be6b627e06952a52ab18548994a1b8b",
+      "kind": "record",
+      "url": "https://opb.org/article/2022/07/20/city-boise-passes-resolution-minimize-impact-idaho-abortion-ban",
+      "date": "2022-07",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "Voted no as Boise City Council member on the July 2022 resolution not to prioritize investigating abortion cases under Idaho's ban; passed 3-2 (no bill number printed).",
+      "note": "Voted no as Boise City Council member on the July 2022 resolution not to prioritize investigating abortion cases under Idaho's ban; passed 3-2 (no bill number printed). The page says: Both she and Luci Willits voted against the resolution.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f9b26fad24af4ab252d460a31201580a3a7d956721cf05dc15c703210e18f5c3",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/news/2022-07-19/city-of-boise-passes-resolution-to-minimize-the-impact-of-idaho-abortion-ban",
+      "date": "2022-07",
+      "date_precision": "month",
+      "passage": "Not charge into these issues that nationalize our City Council that hyperpolarize local government.",
+      "note": "Said at the council meeting explaining her no vote on the abortion-related resolution.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +87,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Luci Willits\" Boise Council Member Idaho campaign website issues abortion life reproductive rights; \"Luci Willits\" Boise Council Member Idaho candidate questionnaire voter guide answers abortion exceptions weeks; \"Luci Willits\" Boise Council Member Idaho abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 9 opened, 6 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

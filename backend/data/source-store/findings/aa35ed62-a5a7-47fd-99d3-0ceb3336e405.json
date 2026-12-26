@@ -1,6 +1,67 @@
 {
   "politician_id": "aa35ed62-a5a7-47fd-99d3-0ceb3336e405",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1990148b73401056f2260816da2a6cb14f39687ef5b4551c4e28f415b550d611",
+      "kind": "own-words",
+      "url": "https://sfpublicdefender.org/2022/06/30/sf-public-defender-reacts-to-u-s-supreme-court-abortion-ruling/",
+      "date": "2022-06-30",
+      "date_precision": "day",
+      "passage": "The recent Supreme Court ruling that in effect overturned Roe v. Wade is outrageous and unjust.",
+      "note": "Statement by the Public Defender on his office site about the Dobbs ruling.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d81fbf6b66724e8009957dff44dd0b3f979d169a07a04507e9d01a086773c2f7",
+      "kind": "own-words",
+      "url": "https://sfpublicdefender.org/2022/06/30/sf-public-defender-reacts-to-u-s-supreme-court-abortion-ruling/",
+      "date": "2022-06-30",
+      "date_precision": "day",
+      "passage": "Bans on abortion are gender-based and racial violence.",
+      "note": "Same statement as Public Defender on abortion bans.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f7a67582d43c65b0322c5be33e34615f29e31901550bc2dc88b3f8f8b447070b",
+      "kind": "own-words",
+      "url": "https://sfpublicdefender.org/2022/06/30/sf-public-defender-reacts-to-u-s-supreme-court-abortion-ruling/",
+      "date": "2022-06-30",
+      "date_precision": "day",
+      "passage": "We must normalize and protect the health choices for everyone in this country, including people from immigrant communities, who deserve to live free of stigma and with full access to safe, legal, and affordable abortion and other reproductive health care from medical providers who understand cultural and linguistic needs.",
+      "note": "Same statement as Public Defender on access to abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +107,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Manohar Raju\" San Francisco Public Defender California campaign website issues abortion life reproductive rights; \"Manohar Raju\" San Francisco Public Defender California candidate questionnaire voter guide answers abortion exceptions weeks; \"Manohar Raju\" San Francisco Public Defender California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 8 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
   "politician_id": "5140aae6-5065-43f0-8b5d-533b2651875b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5d1c120f81990bf22a7863b241607b75467af0f23e421a8575e9ae5ae4da6ee1",
+      "kind": "record",
+      "url": "https://www.dailyfly.com/?p=85428",
+      "date": "2025-07-18",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Ada County prosecutor party to a 2025 court settlement not to enforce Idaho's abortion ban against out-of-state referrals by a Planned Parenthood affiliate and two doctors.",
+      "note": "Ada County prosecutor party to a 2025 court settlement not to enforce Idaho's abortion ban against out-of-state referrals by a Planned Parenthood affiliate and two doctors. The page says: Under the recent agreement, Labrador along with two Idaho local prosecutors — Ada County Prosecuting Attorney Jan Bennetts and Valley County Prosecuting Attorney Brian Naugle — will not enforce Idaho’s abortion ban against the organization and two doctors for out-of-state referrals.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jan Bennetts\" Ada County Prosecuting Attorney Idaho campaign website issues abortion life reproductive rights; \"Jan Bennetts\" Ada County Prosecuting Attorney Idaho candidate questionnaire voter guide answers abortion exceptions weeks; \"Jan Bennetts\" Ada County Prosecuting Attorney Idaho abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 3 opened, 9 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

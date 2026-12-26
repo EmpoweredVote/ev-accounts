@@ -20,6 +20,87 @@
         "fetched_at": "2026-12-22T17:00:47Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "efe7f51aeb578c231cc77e7d83fe3934018712b11e9f6bc469249a563d6f74fc",
+      "kind": "record",
+      "url": "https://www.kjzz.org/2024-04-16/content-1877278-pima-county-supervisors-pass-resolution-against-1864-abortion-ban",
+      "date": "2024-04",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "Drafted the Pima County Board of Supervisors resolution against the 1864 abortion law; passed 4-1 on April 16, 2024 (no bill number printed).",
+      "note": "Drafted the Pima County Board of Supervisors resolution against the 1864 abortion law; passed 4-1 on April 16, 2024 (no bill number printed). The page says: The resolution against it was drafted by Pima County Supervisor Matt Heinz.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ac89db3d0a21b70e46d382afd6c51537cfba73515134b1d9164c66a959759584",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-04-16/content-1877278-pima-county-supervisors-pass-resolution-against-1864-abortion-ban",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "And yeah, disobedience, disobedience to a confederate-era law? I’m absolutely fine encouraging that.",
+      "note": "Said at a supervisors meeting about the 1864 Arizona abortion law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1b90637b9f3ab3e05bd507dd3f23a3c8b560b873cd58fecfbe86ea9e6020457c",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-04-16/content-1877278-pima-county-supervisors-pass-resolution-against-1864-abortion-ban",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "The age of consent was 10, 10 years old, in 1864",
+      "note": "Said at a supervisors meeting about the 1864 Arizona abortion law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2e134481864f13616701a25ea20aa2f91672672dcb48328e2ca5e1875bd642d7",
+      "kind": "own-words",
+      "url": "https://tucson.com/news/local/government-politics/abortion-arizona-pima-county-supervisors-resolution/article_e641fa44-fc06-11ee-a1f3-c3c06a18c425.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In Arizona we all do something that is not done in some other states, and that is we vote on our judges, and two of the four justices who are responsible for this terrible decision are up for retention",
+      "note": "Said at a supervisors meeting on the resolution about the Arizona Supreme Court ruling upholding the 1864 abortion law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -67,6 +148,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Matt Heinz\" Pima County Supervisor Arizona campaign website issues abortion life reproductive rights; \"Matt Heinz\" Pima County Supervisor Arizona candidate questionnaire voter guide answers abortion exceptions weeks; \"Matt Heinz\" Pima County Supervisor Arizona abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 16 opened, 1 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

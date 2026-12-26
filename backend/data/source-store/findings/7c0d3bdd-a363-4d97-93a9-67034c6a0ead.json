@@ -1,6 +1,28 @@
 {
   "politician_id": "7c0d3bdd-a363-4d97-93a9-67034c6a0ead",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8874c34a9789f39d6b8bca20587141c18c34824b46ab3e8d81d2e1738b52831f",
+      "kind": "record",
+      "url": "https://heysocal.com/2022/05/20/la-city-council-calls-for-legislation-to-codify-abortion-in-california-u-s",
+      "date": "2022-05-20",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "co-introduced Los Angeles City Council resolution calling for legislation to codify the right to safe abortion, May 2022",
+      "note": "co-introduced Los Angeles City Council resolution calling for legislation to codify the right to safe abortion, May 2022 The page says: The resolution, which passed 11-0, was introduced by Council President Nury Martinez and Councilwomen Monica Rodriguez and Nithya Raman.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Monica Rodriguez\" Los Angeles Council Member California campaign website issues abortion life reproductive rights; \"Monica Rodriguez\" Los Angeles Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Monica Rodriguez\" Los Angeles Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 7 opened, 10 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

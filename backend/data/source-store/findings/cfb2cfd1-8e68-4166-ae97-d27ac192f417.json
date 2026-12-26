@@ -1,6 +1,48 @@
 {
   "politician_id": "cfb2cfd1-8e68-4166-ae97-d27ac192f417",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1e14fd95093565dc6b98d984d71345bd21e861286b0b78aa58b67cb52b3209b3",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/468365-tallahassee-commission-passes-resolution-urging-legislators-to-protect-abortion-rights",
+      "date": "2021-10",
+      "date_precision": "month",
+      "passage": "Today, the city of Tallahassee joins 10 other Florida local governments in supporting a woman’s right to choose,",
+      "note": "Said at the October 2021 City Commission vote on a resolution asking the Legislature to protect abortion rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3750777ddce429e48ca1954f05f034c40efeb15faa7ee1e5fc787a009616215e",
+      "kind": "record",
+      "url": "https://tallahasseereports.com/?p=223180",
+      "date": "2021-10",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "Moved to adopt Tallahassee Resolution 21-R-30 on abortion rights; passed 3-2, October 2021.",
+      "note": "Moved to adopt Tallahassee Resolution 21-R-30 on abortion rights; passed 3-2, October 2021. The page says: After public comment on the resolution, Commissioner Matlow made a motion to adopt the resolution, and Commissioner Porter seconded the motion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +87,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jeremy Matlow\" Tallahassee City Commissioner Florida campaign website issues abortion life reproductive rights; \"Jeremy Matlow\" Tallahassee City Commissioner Florida candidate questionnaire voter guide answers abortion exceptions weeks; \"Jeremy Matlow\" Tallahassee City Commissioner Florida abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 10 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

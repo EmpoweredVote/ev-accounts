@@ -1,6 +1,27 @@
 {
   "politician_id": "c526a928-ab27-424f-a809-c6ed26bf26d3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "dd2caada3f0e1433576f40eccdf0406eb704662b617bee0be04043034d02e982",
+      "kind": "own-words",
+      "url": "https://beverlypress.com/2026/04/nazarian-seeks-reelection-to-beverly-hills-council/",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "That said, I have been clear and consistent in my support of a woman’s right to choose.",
+      "note": "Beverly Hills council member, quoted in a news story on her reelection bid, on the DuPont Clinic matter.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sharona Nazarian\" Beverly Hills Council Member California campaign website issues abortion life reproductive rights; \"Sharona Nazarian\" Beverly Hills Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Sharona Nazarian\" Beverly Hills Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 5 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

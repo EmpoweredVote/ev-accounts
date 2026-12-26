@@ -1,6 +1,88 @@
 {
   "politician_id": "e831875e-c406-4b9e-9180-f420446622bf",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3e69b21b7806fceac43c1b180967e46b4de652837704bc725575ee8963cb7cdc",
+      "kind": "own-words",
+      "url": "https://georgekruse.substack.com/p/the-full-funding-of-half-truths",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I voted in favor of banning funding for abortions.",
+      "note": "On his own Substack, as County Commissioner, about county funding for abortions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "606cc9e1371dd0764981010493660ddcacf30a71edf090a49fdde21d30526bf4",
+      "kind": "record",
+      "url": "https://georgekruse.substack.com/p/the-full-funding-of-half-truths",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "yea",
+      "motion": "On his Substack he says he voted yes on the 25 July 2023 county motion to write a resolution barring county funds for Planned Parenthood or any abortion provider.",
+      "note": "On his Substack he says he voted yes on the 25 July 2023 county motion to write a resolution barring county funds for Planned Parenthood or any abortion provider. The page says: That motion passed unanimously, with me voting in favor.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "260ee3b77c6eb40350a08878d57aaf38b3e69a4a037a021cb31e993d400cdb90",
+      "kind": "own-words",
+      "url": "https://georgekruse.substack.com/p/the-full-funding-of-half-truths",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I’m Pro-Choice and Pro-Planned Parenthood",
+      "note": "Heading on his own Substack, as County Commissioner, on the county funding resolution.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "030bd1dfef8b5eb1317ecacc9382ec86f9b422a11fd24fdc19e991399de275ba",
+      "kind": "own-words",
+      "url": "https://georgekruse.substack.com/p/the-full-funding-of-half-truths",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I’m not going to vote in favor of banning funding for hard working and necessary organizations in our community because they direct people to low-cost medical care.",
+      "note": "On his own Substack, about the September 2023 county resolution on groups tied to Planned Parenthood.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +128,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"George Kruse\" Manatee County Commissioner Florida campaign website issues abortion life reproductive rights; \"George Kruse\" Manatee County Commissioner Florida candidate questionnaire voter guide answers abortion exceptions weeks; \"George Kruse\" Manatee County Commissioner Florida abortion interview OR debate OR statement ban weeks exceptions Roe viability); 20 pages listed, 14 opened, 6 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

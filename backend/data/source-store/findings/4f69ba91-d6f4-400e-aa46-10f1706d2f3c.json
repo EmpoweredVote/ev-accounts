@@ -1,6 +1,27 @@
 {
   "politician_id": "4f69ba91-d6f4-400e-aa46-10f1706d2f3c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "80c48b234696ad79860a057ec9d0c3f1f554cac371422c529e3d9e8211a4c28f",
+      "kind": "own-words",
+      "url": "https://laist.com/news/health/beverly-hills-settles-after-allegedly-blocking-abortion-clinic",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The city reaffirms and pledges that it did not and will not discriminate against any reproductive healthcare provider and strongly supports a woman’s right to choose.",
+      "note": "Statement by Mayor Lester Friedman of Beverly Hills after the city's settlement with the state attorney general over the DuPont Clinic.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lester Friedman\" Beverly Hills Council Member California campaign website issues abortion life reproductive rights; \"Lester Friedman\" Beverly Hills Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Lester Friedman\" Beverly Hills Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 19 pages listed, 15 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

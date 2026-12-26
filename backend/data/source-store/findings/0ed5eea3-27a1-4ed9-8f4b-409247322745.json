@@ -1,6 +1,28 @@
 {
   "politician_id": "0ed5eea3-27a1-4ed9-8f4b-409247322745",
-  "findings": [],
+  "findings": [
+    {
+      "id": "334d54f7e22993317571ec8118c0cefa37fe531a315586893cd1a14102e0c7de",
+      "kind": "record",
+      "url": "https://bsquarebulletin.com/expected-start-of-abortion-ban-prompts-vigil-on-monroe-county-courthouse-lawn/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "Attended a vigil held as Indiana's near-total abortion ban was about to take effect, as a nominee for city office. The page prints no words of this person.",
+      "note": "Attended a vigil held as Indiana's near-total abortion ban was about to take effect, as a nominee for city office. The page prints no words of this person. The page says: Vigil attendees also included other Democratic Party nominees for city office in the fall election: Hopi Stosberg (District 3 city council); Sydney Zulich (District 6 city council); and Kerry Thomson (Bloomington mayor).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sydney Zulich\" Bloomington City Common Council - Indiana campaign website issues abortion life reproductive rights; \"Sydney Zulich\" Bloomington City Common Council - Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Sydney Zulich\" Bloomington City Common Council - Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 8 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

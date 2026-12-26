@@ -1,6 +1,27 @@
 {
   "politician_id": "a6893dff-7151-4dd2-8b5f-fb9124ee3c96",
-  "findings": [],
+  "findings": [
+    {
+      "id": "133d6c5caf18e18f38024cc6aeac8bbb591bc78e48313a8a9b79686a33c093cf",
+      "kind": "own-words",
+      "url": "https://sigtrib.com/?p=79920",
+      "date": "2022-02",
+      "date_precision": "month",
+      "passage": "What we face is a potentially dangerous Supreme Court ruling against women’s health and against women, period,",
+      "note": "Long Beach councilmember, at a council meeting on support for reproductive health care should Roe v. Wade be overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cindy Allen\" Long Beach Councilmember California campaign website issues abortion life reproductive rights; \"Cindy Allen\" Long Beach Councilmember California candidate questionnaire voter guide answers abortion exceptions weeks; \"Cindy Allen\" Long Beach Councilmember California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 16 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

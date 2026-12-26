@@ -1,6 +1,68 @@
 {
   "politician_id": "b66b8326-2578-4ae5-8240-c6768588df99",
-  "findings": [],
+  "findings": [
+    {
+      "id": "65fd771cbf59477ec96e8b5949f6770f622bd33de0f521b262b44d9845c11b62",
+      "kind": "own-words",
+      "url": "https://www.wtxl.com/news/local-news/commissioners-adopt-reproductive-rights-resolution",
+      "date": "2021-10",
+      "date_precision": "month",
+      "passage": "I fully support a person's choice of what to do with their body, and I don’t want anybody to mistake my statements or my position on that",
+      "note": "Said about the October 2021 City Commission vote on a resolution on abortion rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e1ceb5896f91abdf218fe5d96a672230e56a9b0d71de73ccf4def49dc736dd1a",
+      "kind": "own-words",
+      "url": "https://www.wtxl.com/news/local-news/commissioners-adopt-reproductive-rights-resolution",
+      "date": "2021-10",
+      "date_precision": "month",
+      "passage": "I just do not think that we had a role or the authority to do anything meaningful that the legislature would even listen to or take seriously.",
+      "note": "Her reason for opposing the City Commission's October 2021 resolution on abortion rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "716150d46634ec9a3f63e1b48bd3f325721d386ca74784325c2fc2f8c6a9b179",
+      "kind": "record",
+      "url": "https://georgeteixeirs.blogspot.com/2021/10/tallahassee-commission-backs-abortion.html",
+      "date": "2021-10",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "Voted against the Tallahassee City Commission resolution urging state lawmakers to protect access to reproductive health care, including abortion (3-2, October 2021).",
+      "note": "Voted against the Tallahassee City Commission resolution urging state lawmakers to protect access to reproductive health care, including abortion (3-2, October 2021). The page says: Commissioners Dianne Williams-Cox and Curtis Richardson voted against.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +107,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Dianne Williams-Cox\" Tallahassee City Commissioner Florida campaign website issues abortion life reproductive rights; \"Dianne Williams-Cox\" Tallahassee City Commissioner Florida candidate questionnaire voter guide answers abortion exceptions weeks; \"Dianne Williams-Cox\" Tallahassee City Commissioner Florida abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 12 opened, 3 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

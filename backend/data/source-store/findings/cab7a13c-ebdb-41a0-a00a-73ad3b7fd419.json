@@ -1,6 +1,27 @@
 {
   "politician_id": "cab7a13c-ebdb-41a0-a00a-73ad3b7fd419",
-  "findings": [],
+  "findings": [
+    {
+      "id": "de17eed6bc3741c3ee6d4c691463cea350464635c5b11de1565f69b4c9413469",
+      "kind": "own-words",
+      "url": "https://beverlypress.com/2026/11/stephen-post-shares-plans-for-weho-city-council/",
+      "date": "2026-11",
+      "date_precision": "month",
+      "passage": "That West Hollywood should not be contributing to a system that is trapping and harming immigrants, that is trapping and harming our LGBTQ folks and even trapping and harming women seeking abortions.",
+      "note": "West Hollywood council candidate, quoted on ending the city's Flock Safety surveillance contracts.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Stephen Post\" West Hollywood Council Member California campaign website issues abortion life reproductive rights; \"Stephen Post\" West Hollywood Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Stephen Post\" West Hollywood Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 5 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }
