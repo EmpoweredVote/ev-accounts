@@ -1,0 +1,50 @@
+import { spawnSync } from 'node:child_process';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+
+const TOOL = fileURLToPath(new URL('./saved_pages.py', import.meta.url));
+let dir: string;
+const run = (...a: string[]) => spawnSync('python3', ['-I', TOOL, ...a, '--research', dir], { encoding: 'utf8' });
+const page = (name: string, body: string) => { writeFileSync(join(dir, name), body); return join(dir, name); };
+const manifest = (...r: string[][]) => page('m.tsv', [['file', 'url', 'people', 'topic', 'how', 'date'], ...r].map((x) => x.join('\t')).join('\n') + '\n');
+
+beforeEach(() => { dir = mkdtempSync(join(tmpdir(), 'saved-pages-')); mkdirSync(join(dir, 'person-pages')); });
+afterEach(() => rmSync(dir, { recursive: true, force: true }));
+
+describe('saved_pages.py', () => {
+  it('finds a page saved for one topic by the words of another, for the asked person only, once', () => {
+    const f = page('a.html', '<html><script>gun</script><p>Should teachers carry guns?</p><p>Yes</p></html>');
+    const m = manifest([f, 'https://x.org/a', 'p1', 'abortion', 'opened with the runner present', '2026-12-26']);
+    expect(run('add', '--manifest', m).stdout).toMatch(/^1 added, 1 in/);
+    expect(run('add', '--manifest', m).stdout).toMatch(/^0 added, 1 in/);
+    const hit = run('find', '--words', 'guns', '--person', 'p1').stdout.trim().split('\n');
+    expect(hit).toHaveLength(2);
+    expect(hit[1]).toContain('Should teachers carry guns? / Yes');
+    expect(run('find', '--words', 'guns', '--person', 'p2').stdout.trim().split('\n')).toHaveLength(1);
+    expect(run('find', '--words', 'script|abortion', '--person', 'p1').stdout.trim().split('\n')).toHaveLength(1);
+  });
+
+  it('reads a scanned page only when robots.txt let us, and a hand-added page always', () => {
+    const f = page('b.txt', 'guns');
+    const head = ['address', 'file', 'topic', 'people', 'robots', 'state', 'best'];
+    const line = (u: string, robots: string) => [u, 'b.txt', 'abortion', 'p1', robots, 'text', 'yes'].join('\t');
+    writeFileSync(join(dir, 'person-pages/pages.tsv'), [head.join('\t'), line('https://open.org', 'allowed'), line('https://shut.org', 'bars Claude by name')].join('\n') + '\n');
+    run('add', '--manifest', manifest([f, 'https://hand.org', 'p1', 'gun-policy', 'saved by a person', '2026-12-26']));
+    const out = run('find', '--words', 'guns', '--person', 'p1').stdout;
+    expect(out).toContain('https://open.org');
+    expect(out).toContain('https://hand.org');
+    expect(out).not.toContain('https://shut.org');
+  });
+
+  it('refuses a page without a person, without text or outside the research folder, and writes nothing', () => {
+    const ok = page('c.txt', 'guns');
+    for (const [file, people] of [[ok, ' '], [page('empty.txt', ''), 'p1'], [TOOL, 'p1']]) {
+      expect(run('add', '--manifest', manifest([file, 'https://x.org', people, 't', 'h', 'd'])).status).toBe(1);
+    }
+    expect(existsSync(join(dir, 'person-pages/hand-pages.tsv'))).toBe(false);
+    expect(readFileSync(ok, 'utf8')).toBe('guns');
+  });
+});
