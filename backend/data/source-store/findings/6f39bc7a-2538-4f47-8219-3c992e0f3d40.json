@@ -1,6 +1,49 @@
 {
   "politician_id": "6f39bc7a-2538-4f47-8219-3c992e0f3d40",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f906cffadd8969f138831ada59885222eb7ddf5caca662ca7564a4ef485f0a7e",
+      "kind": "record",
+      "url": "https://nashville.legistar.com/LegislationDetail.aspx?ID=5711955&GUID=FFA95C79-0930-48CB-AA94-54E000CAFF18&FullText=1",
+      "date": "2022-07-05",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "As a council member, sponsored Nashville Metro Council Resolution RS2022-1635, which opposes the Supreme Court decision that overturned Roe v. Wade and asks city police to make abortion investigations their lowest priori",
+      "note": "As a council member, sponsored Nashville Metro Council Resolution RS2022-1635, which opposes the Supreme Court decision that overturned Roe v. Wade and asks city police to make abortion investigations their lowest priority. It names no point in pregnancy. The city record lists the sponsors by name. The page says: WHEREAS, the Metropolitan Council supports the right to abortion for all Americans and objects to the Court’s stunning and unprecedented reversal of Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 26 (city council votes)",
+        "fetched_at": "2026-12-27T01:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "352fdc9c8de637a95c13b53a84b627f86d35a909e2754b72c5f35e7f07779bd0",
+      "kind": "record",
+      "url": "https://nashville.legistar.com/HistoryDetail.aspx?ID=25777860&GUID=40E431A0-32B7-4CFA-B4A0-FAF6ABF9D2DA",
+      "date": "2022-07-05",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "As a council member, voted Yes on Nashville Metro Council Resolution RS2022-1635, which opposes the Supreme Court decision that overturned Roe v. Wade and asks city police to make abortion investigations their lowest pri",
+      "note": "As a council member, voted Yes on Nashville Metro Council Resolution RS2022-1635, which opposes the Supreme Court decision that overturned Roe v. Wade and asks city police to make abortion investigations their lowest priority. It names no point in pregnancy. Adopted 26 to 0, with one abstention. The page says: Yes (26): Mendes, Hurt, Allen, Suara, Parker, Withers, Benedict, VanReece, Young, Hagar, Evans, Bradford, Syracuse, Welsch, Cash, O'Connell, Roberts, Taylor, Hausser, Murphy, Pulley, Porterfield, Sepulveda, Rutherford, Henderson, and Rosenberg; No (0); Abstain (1): Nash.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 26 (city council votes)",
+        "fetched_at": "2026-12-27T01:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
