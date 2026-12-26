@@ -666,6 +666,30 @@ describe('resolveResearchReview — citations written on approval, not at queue 
     expect(evidenceCalls).toHaveLength(1);
     expect(evidenceCalls[0][1]).toEqual(['p1', 't1', 'https://b.example', '[Human verified during review]', 'human-review-rev-1']);
   });
+  // 2026-12-26: 60 draft placements showed "[Human verified during review]" where the quote belongs.
+  describe('humanQuotes', () => {
+    const handRow = { ...reviewRow, evidence: [{ url: 'https://a.example', snippets: [
+      { snippet_index: 0, snippet: 'queued words', verdict: 'name_not_present' },
+    ] }] };
+    const run = async (quotes: { url: string; snippet: string }[]) => {
+      const { resolveResearchReview } = await import('./researchEvidenceService.js');
+      mockQuery.mockResolvedValueOnce({ rows: [handRow] });
+      return resolveResearchReview('rev-1', 'editor-1', ['https://a.example'], undefined, undefined, undefined, { humanQuotes: quotes });
+    };
+    it('stores the words the person saw instead of the note', async () => {
+      await run([{ url: 'https://a.example', snippet: '  We had a free and fair election  ' }]);
+      const calls = mockClientQuery.mock.calls.filter((c) => String(c[0]).includes('politician_context_evidence'));
+      expect(calls.map((c) => c[1])).toEqual([['p1', 't1', 'https://a.example', 'We had a free and fair election', 'human-review-rev-1']]);
+    });
+    it.each([
+      ['a party label', { url: 'https://a.example', snippet: 'Republicans continued their attack' }, /party label/],
+      ['no words', { url: 'https://a.example', snippet: '  ' }, /empty/],
+      ['a page nobody checked', { url: 'https://other.example', snippet: 'words' }, /not hand-checked/],
+    ])('refuses %s before writing', async (_n, quote, message) => {
+      await expect(run([quote])).rejects.toMatchObject({ code: 'INCOMPLETE', message: expect.stringMatching(message) });
+      expect(mockConnect).not.toHaveBeenCalled();
+    });
+  });
   it.each([7, 2.5])('refuses (INCOMPLETE) a valueOverride of %j that is not an integer 1-5', async (bad) => {
     const { resolveResearchReview } = await import('./researchEvidenceService.js');
     mockQuery.mockResolvedValueOnce({ rows: [reviewRow] });
