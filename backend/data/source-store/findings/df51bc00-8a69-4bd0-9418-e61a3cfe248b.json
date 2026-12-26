@@ -1771,6 +1771,27 @@
           "sha256": "f8f6392c4965075f10df7939b603d1ad24c630aaee68b3f943fa6c0d0b53486c"
         }
       }
+    },
+    {
+      "id": "04656ff7c82e6cb671e8180a7c0afbf8dcce84898b71fcbcd8aac34f106b1db7",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?151+ful+HB2321",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "VA-HB-2321-2015",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of VA-HB-2321-2015. What the bill does: It bans abortion from 20 weeks after fertilization, with an exception for the life or serious health risks of the woman.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

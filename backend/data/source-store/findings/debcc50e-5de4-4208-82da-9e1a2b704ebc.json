@@ -629,6 +629,31 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ecab257b7d6ca586a04b6fbfea99e986407701b4e4b318ca62676694345fb25e",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Srollcal/0402.PDF.pdf",
+      "date": "2011-04-19",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1210-2011",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Third reading, 2011-04-19: yea (tally 35–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

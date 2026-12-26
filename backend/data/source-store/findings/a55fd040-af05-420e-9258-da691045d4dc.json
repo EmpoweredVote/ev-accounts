@@ -342,6 +342,31 @@
           "sha256": "d34499369afc0b31894988bfa0a7a0439de7d26cbc89f4f500b5dff7b4740241"
         }
       }
+    },
+    {
+      "id": "fe6c278a2478519bcdb6cc6f711ae2a54cb7da94888d65ea0eb3075ad77e2124",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2011/legislation/S1165/",
+      "date": "2011-04-05",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1165-2011",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID House, final passage, 2011-04-05: yea (tally 54–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

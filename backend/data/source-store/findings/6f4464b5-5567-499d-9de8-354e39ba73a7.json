@@ -799,6 +799,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "da64aa730f4a198be7e2ee038af73e846e03dc4e4d93f4d1005a4173a3d8c5f5",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2016/865",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "FL-H-865-2016",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of FL-H-865-2016. What the bill does: It strikes the words \"in the third trimester of pregnancy\" from the law. It bans abortion at any point, except to prevent the death of the patient or to treat a disease that already threatens life.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

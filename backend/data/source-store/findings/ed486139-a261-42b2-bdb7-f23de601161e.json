@@ -865,6 +865,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "50c04a4da615fdc7cb2e6365f2076cc91fd965eafbb492b830188674624f91f4",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2014/545",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "FL-H-545-2014",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of FL-H-545-2014. What the bill does: It bans abortion at any point, except to prevent the death of the patient or to treat a disease that already threatens life.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

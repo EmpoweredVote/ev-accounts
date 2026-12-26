@@ -47,6 +47,31 @@
           "sha256": "5eb1b6b3dd18245812a5b827b3573c24254b59975e9e46f33b77a6e3b9289228"
         }
       }
+    },
+    {
+      "id": "27444a5386dd685e96f6083a2bbcca8cf1b5150fc3500f38d1bd264f27643ac8",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2014/1047/Vote/SenateVote_h1047c1020.PDF",
+      "date": "2014-04-25",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1047-2014",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL Senate, final passage, 2014-04-25: yea (tally 24–15); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

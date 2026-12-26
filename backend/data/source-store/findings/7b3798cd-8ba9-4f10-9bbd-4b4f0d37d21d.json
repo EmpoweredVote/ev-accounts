@@ -361,6 +361,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "150aef3eec914d1613c2faa5bf0112e393e4ecf596a2e62ba54653c89f47709e",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/129/hb125/votes",
+      "date": "2011-06-28",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-125-2011",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, final passage, 2011-06-28: yea (tally 54–44); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

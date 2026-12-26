@@ -1675,6 +1675,27 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "f2d2dd44214d86bd030724c5876306d4353041875f4628759baafa41b3c23bb2",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/LGI/85/SF253.pdf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "IA-SF-253-2013",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of IA-SF-253-2013. What the bill does: It makes ending a pregnancy a crime at any point, except to preserve the life or health of the pregnant person or the fetus.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
