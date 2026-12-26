@@ -562,6 +562,8 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   committee chairs) counts as each signer's own words (codebook V1). A statement from a whole party or caucus, or a
   letter signed by dozens of members, is a group statement: it is not any one signer's own words. When such a quote
   is shown blinded, "we" becomes "I" (and "our" becomes "my" where it means the signers).
+- **Not own words, but still an act** (added 2026-12-26, to match codebook Q8): signing an official letter or a court
+  brief is a `record` for each signer, on what the paper asks for. Do not drop it because it is not own words.
 - **Date and source:** 2026-10-29, Chris Andrews, voting-rights W3-R13 ("Joint statements are ok when it's a small
   group of individuals, but not when it's the entire party"; line drawn the same day: a caucus letter is "too
   large"). `.planning/research/s3-prep-voting-rights/stage5/wave3/rulings.md`.

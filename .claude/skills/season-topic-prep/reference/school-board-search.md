@@ -38,8 +38,8 @@ searches that found nothing. Make the script exit 1 if anyone is missing. On thi
 
 **Filing in the source store.** Direct words go in `findings/` as `own-words`. A reporter's or the minutes' summary goes
 in `people/` with `useful: false`: it is a lead. A vote read in the board's own minutes, with a count, goes on an
-instrument (`school:<geoid>`). A vote known only from news or a guide is a `record` finding with the motion named and no
-instrument. When one record holds several members' words, give each text to its speaker and check the name on the page.
+instrument (`school:<geoid>`). A vote known only from news or a guide is a lead (`useful: false`) until the minutes
+show it. When one record holds several members' words, give each text to its speaker and check the name on the page.
 
 **Coding.** A coder's brief leaves out the "Local rulings" part of RULINGS.md, and the generic template says a local
 record never seats alone. So before `coder-inputs.ts`, add a school section to the topic's `coder-notes.md` (LR1: a
