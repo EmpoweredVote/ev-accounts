@@ -20,6 +20,47 @@
         "fetched_at": "2026-12-24T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ab744414050e901c7cde15428ac6b2299ac52c3b3c55d2effeeff136546900b1",
+      "kind": "own-words",
+      "url": "https://www.cambridgeday.com/2022/06/28/two-orders-articulate-officials-shock-and-disgust-at-overturning-of-roe-with-more-fights-to-come/",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "Placing guns ahead of women’s autonomy, it’s just disgusting,",
+      "note": "Said as a Cambridge councillor about the Dobbs decision and a court ruling on guns.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a2c647ea407b0fd40e9c25896cc5e75db9a3d2e45ffecf804ce9faee73ab2d18",
+      "kind": "record",
+      "url": "https://reproequitynow.org/press/mayors-for-the-roe-act",
+      "date": "2019",
+      "date_precision": "year",
+      "act": "signed",
+      "motion": "Signed, as mayor of Cambridge, a letter of Massachusetts mayors asking lawmakers to pass Massachusetts bill S.1209 of 2019, the ROE Act. The text of that bill let a physician perform an abortion within 24 weeks of pregna",
+      "note": "Signed, as mayor of Cambridge, a letter of Massachusetts mayors asking lawmakers to pass Massachusetts bill S.1209 of 2019, the ROE Act. The text of that bill let a physician perform an abortion within 24 weeks of pregnancy, and later only when \"necessary to protect the patient’s life or physical or mental health, or in cases of lethal fetal anomalies, or where the fetus is incompatible with sustained life outside the uterus\". The page says: we support the ROE Act and declare that abortion is health care, plain and simple.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -66,6 +107,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Marc McGovern\" Cambridge City Councillor Massachusetts campaign website issues abortion life reproductive rights; \"Marc McGovern\" Cambridge City Councillor Massachusetts candidate questionnaire voter guide answers abortion exceptions weeks; \"Marc McGovern\" Cambridge City Councillor Massachusetts abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 13 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }

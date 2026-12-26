@@ -1,6 +1,28 @@
 {
   "politician_id": "022ec1b6-59e5-4227-95fc-45f2b7102a15",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6c9d3fa5b46d13aea5725e4d39d2533c1cc0300e578b877dffa7689414114664",
+      "kind": "record",
+      "url": "https://www.wgbh.org/news/local/2022-07-20/worcester-considers-regulating-anti-abortion-pregnancy-centers",
+      "date": "2022-07",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "voted against a Worcester council proposal to begin drafting an ordinance regulating anti-abortion pregnancy centers (July 2022).",
+      "note": "voted against a Worcester council proposal to begin drafting an ordinance regulating anti-abortion pregnancy centers (July 2022). The page says: Colorio, Toomey, Mero-Carlson, Rivera and Morris Bergman voted against it.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +68,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Morris Bergman\" Worcester City Councilor Massachusetts campaign website issues abortion life reproductive rights; \"Morris Bergman\" Worcester City Councilor Massachusetts candidate questionnaire voter guide answers abortion exceptions weeks; \"Morris Bergman\" Worcester City Councilor Massachusetts abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 10 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }

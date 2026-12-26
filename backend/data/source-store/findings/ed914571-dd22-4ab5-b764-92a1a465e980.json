@@ -1,6 +1,47 @@
 {
   "politician_id": "ed914571-dd22-4ab5-b764-92a1a465e980",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6f0f41ed9bb224e0f98426f095d279f4878d60ae199500b7f2992b8ab78be3ea",
+      "kind": "own-words",
+      "url": "https://www.ipm.org/2022-06-28/monroe-county-prosecutor-comments-on-abortion-cases",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "deeply saddened and disappointed by the Supreme Court’s decision.",
+      "note": "Quoted from her statement to Indiana Public Media, June 2022, on the ruling overturning Roe v. Wade (Monroe County Prosecutor)",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b223f15028689f8887f533a72196eaf4df87234c0b8d0193fe10b07bf151b95f",
+      "kind": "own-words",
+      "url": "https://www.ipm.org/2022-06-28/monroe-county-prosecutor-comments-on-abortion-cases",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "The prosecuting attorney has broad discretion in prosecuting individual cases,",
+      "note": "Quoted from her June 2022 statement, about whether she would prosecute abortion cases (Monroe County Prosecutor)",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +87,19 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Erika Oliphant\" Monroe County Prosecuting Attorney Indiana campaign website issues abortion life reproductive rights; \"Erika Oliphant\" Monroe County Prosecuting Attorney Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Erika Oliphant\" Monroe County Prosecuting Attorney Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 4 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }

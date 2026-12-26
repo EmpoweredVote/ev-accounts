@@ -63,6 +63,67 @@
         "fetched_at": "2026-12-24T13:39:55Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4c02f9a1024c9574396384fba63857af02324fd1c9e5a64be812e661dea0d64b",
+      "kind": "record",
+      "url": "https://theindianalawyer.com/?p=200779",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "signed",
+      "motion": "As Marion County prosecutor, signed a joint statement of 90 prosecutors (2022) declining to prosecute abortion.",
+      "note": "As Marion County prosecutor, signed a joint statement of 90 prosecutors (2022) declining to prosecute abortion. The page says: we decline to use our offices’ resources to criminalize reproductive health decisions and commit to exercise our well-settled discretion and refrain from prosecuting those who seek, provide, or support abortions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "42eee8ea0302a0c725d9ae27fb32bf6bb445852e7608256ede33268ae115a91f",
+      "kind": "own-words",
+      "url": "https://theindianalawyer.com/?p=200779",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "That is an incredible violation of someone’s right to privacy.",
+      "note": "Says this as county prosecutor about police and court use of medical records in abortion-related cases (2022).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fdaba3e1b390a58ce43924e6cf4220df1816aa150a1cc4c3f423927cb6bd1b45",
+      "kind": "own-words",
+      "url": "https://www.wfyi.org/news/articles/marion-county-prosecutor-candidates-discuss-homicide-rate-abortion-ban-at-public-forum",
+      "date": "2022-09",
+      "date_precision": "month",
+      "passage": "We as a community need to stand up for women and make sure that we send a clear message to the rest of the legislature in the rest of the state of Indiana, that we love women, we respect women",
+      "note": "Spoken at a 2022 prosecutor candidate forum, about the state's near-total abortion ban; sentence is cut off in the passage.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -138,6 +199,19 @@
       "found": 2,
       "at": "2026-12-24T13:39:55Z",
       "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ryan Mears\" Marion County Prosecuting Attorney Indiana campaign website issues abortion life reproductive rights; \"Ryan Mears\" Marion County Prosecuting Attorney Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Ryan Mears\" Marion County Prosecuting Attorney Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 18 pages listed, 7 opened, 11 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }

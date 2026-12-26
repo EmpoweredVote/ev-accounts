@@ -21,6 +21,66 @@
         "fetched_at": "2026-12-24T07:50:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0be0a89146698549cfb447b29d78e4de31acdb4446223f7281f4d353d69ea67d",
+      "kind": "own-words",
+      "url": "https://www.lex18.com/news/covering-kentucky/mayor-gorton-takes-position-against-abortion-amendment",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "That is why on November 8, I am voting no on Amendment 2 and I want you to do the same",
+      "note": "Campaign video (2022 mayoral race) on Kentucky Amendment 2, the No Right to Abortion amendment.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4ecf225aa25e95fffd8c8d9ff78c57905585f01b64b4531ca4ed82bd709ec519",
+      "kind": "own-words",
+      "url": "https://www.lex18.com/news/covering-kentucky/mayor-gorton-takes-position-against-abortion-amendment",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "It is sacred to me for a patient and a physician to go in the exam room together, close the door, and make those important health decisions. The government has no business in that exam room,",
+      "note": "Campaign video (2022 mayoral race), on abortion and Amendment 2.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "eb9457679472c95ff16e013a03f23a0f62eb250810b9f8e2ee3defb69f8aae90",
+      "kind": "own-words",
+      "url": "https://www.weku.org/lexington-richmond/2022-06-28/lexington-mayor-linda-gorton-says-abortion-should-be-between-a-woman-and-her-health-care-provider",
+      "date": "2022-06-28",
+      "date_precision": "day",
+      "passage": "The Supreme Court decision to overturn Roe vs. Wade after almost 50 years has distressed and angered many people in our country.",
+      "note": "Statement as mayor after the Roe v. Wade reversal.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -67,6 +127,19 @@
       "found": 1,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Linda Gorton\" Lexington-Fayette Urban County Government Mayor Kentucky campaign website issues abortion life reproductive rights; \"Linda Gorton\" Lexington-Fayette Urban County Government Mayor Kentucky candidate questionnaire voter guide answers abortion exceptions weeks; \"Linda Gorton\" Lexington-Fayette Urban County Government Mayor Kentucky abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 9 opened, 5 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }

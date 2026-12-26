@@ -54,6 +54,77 @@
           "sha256": "0dde4b1ad1936885ca9f9174c1d584d61ee3a2d01c4210dec131ff2fa3931813"
         }
       }
+    },
+    {
+      "id": "424c97bbe54bade396b41ff232795d2d1f733ba3d2d76458d79cf9e2d318b7a5",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Hrollcal/0378.PDF.pdf",
+      "date": "2011-03-30",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1210-2011",
+      "act": "nay",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading, 2011-03-30: nay (tally 72–23); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "28314d870347520a8a91a1862ea9bd2e7486375582e61079f9b8ef77e6754090",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Hrollcal/0684.PDF.pdf",
+      "date": "2011-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1210-2011",
+      "act": "nay",
+      "motion": "House concurred in Senate amendments",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House concurred in Senate amendments, 2011-04-27: nay (tally 66–32); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7fa5f5fffbbf1a0dff5fa9e3c24fe0a30650d6456d6bf680869f96dd5ed99216",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2013/bills/PDF/Hrollcal/0389.PDF.pdf",
+      "date": "2013-04-02",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "As a state representative, voted No on Indiana Senate Bill 371 (2013), third reading in the House. The official roll call lists \"Brown, C\" among those voting No. The bill limited abortion-inducing drugs to nine weeks aft",
+      "note": "As a state representative, voted No on Indiana Senate Bill 371 (2013), third reading in the House. The official roll call lists \"Brown, C\" among those voting No. The bill limited abortion-inducing drugs to nine weeks after fertilization unless the federal drug agency approved later use, and set licence rules for clinics that give them. It does not limit abortion by other methods. The page says: Indiana House of Representatives 118th General Assembly First Regular Session MEETING DAY 39 04-02-13 Roll Call 389: PASSED SB 371 Negele Yeas: 70 Abortion inducing drugs and abortion Nays: 26 clinics. Excused: 4 3rd Reading N/Voting: 0",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -100,6 +171,19 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Charlie Brown\" Lake County Council Member Indiana campaign website issues abortion life reproductive rights; \"Charlie Brown\" Lake County Council Member Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Charlie Brown\" Lake County Council Member Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 7 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     }
   ]
 }
