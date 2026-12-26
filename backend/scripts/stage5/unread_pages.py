@@ -27,6 +27,7 @@ def saved(d, url): return os.path.join(d, hashlib.sha256(url.encode()).hexdigest
 
 
 def cmd_list(a):
+    if re.search(r'[\x00-\x1f]', a.words): print('--words holds a control character: zsh\'s echo turns \\b into one. Write the file with a quoted heredoc or printf \'%s\'.', file=sys.stderr); return 2
     words = re.compile(a.words, re.I); names, codes, pages, seen = {}, {}, {}, 0
     if a.roster:
         for r in csv.DictReader(open(a.roster), delimiter='\t'):
