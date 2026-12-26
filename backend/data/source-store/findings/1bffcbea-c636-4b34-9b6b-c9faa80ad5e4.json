@@ -63,13 +63,13 @@
       }
     },
     {
-      "id": "27c71bfd76a0e061b9e5357bd53f00f17f3f8e5548cedd288641106308a08c7f",
+      "id": "cfe4ed1ece94276c6d5fdfc4d0d37ce837f2f76c51b766dfc8dc3864faf6417f",
       "kind": "own-words",
-      "url": "https://ballotpedia.org/Jace_Yarbrough#Campaign_themes",
+      "url": "https://www.jaceforcongress.com/priorities",
       "date": "unknown",
       "date_precision": "unknown",
       "passage": "Jace Yarbrough is 100% pro-life. Jace fought abortion providers in court who tried to market and provide abortions to minors. President Trump delivered the biggest win to the pro-life movement in 2022, and the radical left will always find an enemy in Jace in any effort to expand abortion.",
-      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "note": "Priorities page of the 2026 campaign site for Congress.",
       "subjects": [
         "abortion"
       ],
@@ -77,8 +77,8 @@
         "abortion"
       ],
       "provenance": {
-        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
-        "fetched_at": "2026-12-25T00:30:00Z",
+        "fetched_by": "abortion Stage 5, step 23",
+        "fetched_at": "2026-12-26T19:05:00Z",
         "method": "curl"
       }
     }
@@ -121,6 +121,32 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "27c71bfd76a0e061b9e5357bd53f00f17f3f8e5548cedd288641106308a08c7f",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Jace_Yarbrough#Campaign_themes",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Jace Yarbrough is 100% pro-life. Jace fought abortion providers in court who tried to market and provide abortions to minors. President Trump delivered the biggest win to the pro-life movement in 2022, and the radical left will always find an enemy in Jace in any effort to expand abortion.",
+        "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+        "subjects": [
+          "abortion"
+        ],
+        "topic_keys": [
+          "abortion"
+        ],
+        "provenance": {
+          "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+          "fetched_at": "2026-12-25T00:30:00Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia's reprint of a campaign site; the campaign's own page with the same words is now the source.",
+      "at": "2026-12-26T19:05:00Z"
     }
   ]
 }
