@@ -1638,6 +1638,55 @@
         "fetched_at": "2026-12-24T04:56:42.205Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6ee241e225324c71db33a11b6625a037b9061aa8ad4d7da4995927ddd4a6cbb5",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/Sessions/2019/Bills/House/PDF/H86v1.pdf",
+      "date": "2019-02-18",
+      "date_precision": "day",
+      "instrument_id": "NC-H-86-2019",
+      "act": "sponsor",
+      "note": "Printed on the bill: \"Sponsors: Representatives Clark, Morey, Harrison, and Willingham (Primary Sponsors).\"",
+      "subjects": [
+        "ban on types of guns or magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 55",
+        "fetched_at": "2026-12-26T23:18:14.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s114/bills/NC-HB-86-2019.amended.txt",
+          "sha256": "21c1da79a95b0c4873e9c3158d44a8137331b1847d37a280f482f684ec3ccd3b"
+        }
+      }
+    },
+    {
+      "id": "73c6c76029f8042adcdf715b0e971399396cc9dc208c3907223cfec46c45ebff",
+      "kind": "own-words",
+      "url": "https://ncnewsline.com/2019/02/28/gun-violence-debate-renewed-with-introduction-of-competing-bills-in-the-nc-house/",
+      "date": "2019-02-28",
+      "date_precision": "day",
+      "passage": "This state has gone in the exact opposite direction we need to be going",
+      "note": "Quoted words in NC Newsline, in a story on House Bill 86 (2019), which names Harrison as a sponsor. The sentence around the quote, on laws that widen where guns may be carried, is the reporter's. Opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "direction of state gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 55",
+        "fetched_at": "2026-12-26T23:18:14.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/19-harrison.txt",
+          "sha256": "903dedf740325f396353cbf6807d47e5227ad62513c46b1096d2249d77583f67"
+        }
+      }
     }
   ],
   "searches": [
