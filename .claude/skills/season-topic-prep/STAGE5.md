@@ -42,6 +42,9 @@ open) is in its legislature profile, `backend/data/legislatures/<xx>.json` (`leg
 shared by every topic: the cards print it, and it fills the write recipe and the per-state notes. Session A writes
 or refreshes it at hand-over. 🔴 It holds facts about the legislature only: never a topic, a rung, a ruling or a person.
 
+**Who runs what:** the step runner (SKILL.md "Who runs the steps") drives a topic; inside a step, the desk and its legs
+drive one state.
+
 **Slim sessions (ruling 2026-12-03, RULINGS.md "Stage 5 runs only as slim sessions").** Every Stage 5 run is a slim
 session, never a desktop one, started and resumed by a small desk session that runs in a terminal (`desk.py slim`): `session_card.py desk` writes the desk's card, and `leg.py` starts each leg (tools README,
 "slim"). A slim session cannot ask the runner anything: it ends with a question file, which the desk puts on
@@ -55,6 +58,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
 
 ## Hard rules
 
+- 🔴 **At the start of each step, read its part of [reference/stage5-checks.md](reference/stage5-checks.md)**: the checks by
+  moment, from 173 lessons.
 - 🔴 **No database write before the early check passes.** Findings and codes stay in the research folder and the
   source store until then, so a rung fix or a split leaves no draft-season rows to undo (the `batch-write` check set
   enforces it). After it passes, each batch is written and approved when its check sets hold (`auto_yes.py`, ruling
@@ -70,7 +75,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   them `doesnt-fit` (class `nay-only`, tag `direction-only`) before anyone is called `no-stance`. On ranked-choice-voting
   464 people were about to read as "we found nothing" while we held their No votes. Check each No against the saved
   official page. On a motion to accept a report **against** a bill, a No keeps the bill alive: say so in those words.
-- **Search each person once per topic per season.** Everyone on the roster gets an own-words search, including
+- **One search round per person, per topic, per season.** A round can hold several differently worded searches; the topic's
+  NEXT file says how many (guns: three for state and federal people, because one search missed 25 of 100). Everyone on the roster gets an own-words search, including
   people a vote on file already places: a vote saves the record search, not the own-words search.
   Before leaving someone out because another person won the seat, match winners whose race row has no politician id by
   name within the same government: gun-policy had left out 12 re-elected officials as "seat won by ?" (2026-12-24).
@@ -165,6 +171,9 @@ abortion, more placements than 130 searches did (18 of the 24 new placements). F
 
 ### 3. Search, one unit at a time
 
+🔴 **Look in the pages already saved for every topic before the first search** (`saved_pages.py find`,
+[SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). It takes no model call.
+
 Order: **federal** as one batch; then **states one at a time**, the first two or three chosen to differ on the topic
 (they are the early check); then the rest; then **local**; then candidates' remaining gaps.
 Federal own words: first read, by script, the Congressional Record for the days the topic's bills or amendments were
@@ -178,8 +187,9 @@ School board members: follow [reference/school-board-search.md](reference/school
 npm run topic:stage5-find --prefix backend -- next --topic <key> --season draft --unit federal --size 20 --roster <abs>/stage5/roster.tsv --out <abs>/stage5/batches/federal-01.tsv
 ```
 
-Brief one `source-collector` subagent per person with [templates/BRIEF-stage5-find.md](templates/BRIEF-stage5-find.md),
-each writing `stage5/raw/find/<politician_id>.json`. Run them in parallel. Then import:
+For many people, searchers save addresses and a script opens the pages. For federal and single people, brief one
+`source-collector` subagent per person with [templates/BRIEF-stage5-find.md](templates/BRIEF-stage5-find.md),
+each writing `stage5/raw/find/<politician_id>.json`. Start two, read the token count, then go on in groups. Then import:
 
 ```bash
 npm run topic:stage5-find --prefix backend -- import --topic <key> --season draft --dir <abs>/stage5/raw/find --roster <abs>/stage5/roster.tsv
@@ -1222,6 +1232,9 @@ cannot confirm (`below-threshold`), in this order:
   500 characters of the start of the passage, and a common surname needs the full name.
 - **Name too far away:** cite a longer unbroken passage from the same page that holds the full name. Mark the person's own
   site `own-site` in `<batch>/sources.json`. Use the address the page redirects to.
+- **Only the home page as the source:** link the page or section that carries the words. A placement that cites nothing but
+  a home page turns master red (`check:stance-sources`), so `topic-stage5-write` refuses it. A site with one page and no
+  section links gets one row in `backend/data/stance-source-baseline.json`, merged before the write.
 - **Page empty to our fetcher:** check the site's robots file, then open the page in Playwright, one page at a time.
 - **A 200 is not the page.** Look at the title and the final address: an old link can land on the paper's front page, and a
   "not found" page or an expired site can answer normally.
@@ -1288,7 +1301,8 @@ cannot confirm (`below-threshold`), in this order:
    - Before leaving a page with words, check by script that each copied quote stands in the saved text, next to the speaker's
      name or under the question it answers. A quote that fails this check stays off the voter page. Keep a picture as proof
      only where the words are inside an image.
-   - **Save the whole page, not only this topic's lines.** A questionnaire answers many topics; name them in the finding's note.
+   - **Save the whole page, not only this topic's lines,** and add it to the shared list for all topics (`saved_pages.py add`,
+     [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). A questionnaire answers many topics: store each answer under its own.
    - **Folded sections** are missing from the visible text: read them from the saved HTML. That is allowed for a plain fold,
      never for text under a sign-in or payment box.
    - **Check who is speaking before you use a statement.** Read the byline: one listed page held another member's statement.

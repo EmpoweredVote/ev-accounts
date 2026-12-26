@@ -321,7 +321,8 @@ Fill the brief's `{{STORE_ROOT}}` with `<abs city>/store-staging`.
 Bloomington cost about 9–10 million agent tokens, mostly re-runs after topic-edge disagreements and long collector
 agents resumed for fixes. From Charlotte on:
 
-- **Script the collection where the city publishes a bulk API** (Legistar Web API, Socrata). A script writes the
+- **Script the collection where the city publishes a bulk API** (Legistar Web API, Socrata): one request at a time,
+  only for a city known to use it, and stop at the first refusal. A script writes the
   entries, the saved texts, the roster and the calendar; agents only tag. Keep the scripts in `<city>/tools/`.
 - **Compare the feed with the clerk's minutes by script before tagging.** Parse every motion and vote in the minutes,
   match them to the feed's entries, and give only the unclear cases to one fresh reader. A motion only the minutes

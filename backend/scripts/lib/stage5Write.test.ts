@@ -53,6 +53,23 @@ describe('planBatch', () => {
     }]);
   });
 
+  // 2026-12-26: a placement citing only a campaign home page passed every step and turned master red for hours.
+  it('refuses a placement whose every source is a bare home page, unless it is a recorded exception', () => {
+    const home = mk({ ...words, url: 'https://janedoe.example/' });
+    const seat = code({ outcome: 'seated', value: 2, blank_class: undefined, tags: [], open_note: undefined, finding_ids: [home.id] } as Partial<Stage5Code>);
+    const run = (c: Stage5Code, fs: Finding[], bareAllowed?: Set<string>) =>
+      planBatch([c], new Map([[PID, person(PID, fs)]]), fs.map((f) => check(f)), { seasonId: SEASON, names, bareAllowed });
+    const r = run(seat, [home]);
+    expect(r.refused).toEqual([{ politician_id: PID, kind: 'code', reason: expect.stringMatching(/bare home page.*janedoe\.example/) }]);
+    expect(r.outcomes).toEqual([]);
+    expect(applyBlocker(r)).not.toBeNull();
+    expect(run(seat, [home], new Set([`${PID} voting-rights`])).outcomes).toHaveLength(1);
+    expect(run(seat, [home], new Set([`${PID2} voting-rights`])).outcomes).toEqual([]);
+    // One precise source is enough, and a blank is not covered by the check.
+    expect(run({ ...seat, finding_ids: [home.id, words.id] }, [home, words]).refused).toEqual([]);
+    expect(run(code({ finding_ids: [home.id] }), [home]).outcomes).toHaveLength(1);
+  });
+
   it('a failed check keeps the outcome and refuses the passage', () => {
     const r = plan([code({})], [person(PID, [words])], [check(words, { verdict: 'failed', on_page: false, reason: 'Not on the page.' })]);
     expect(r.outcomes).toHaveLength(1);
