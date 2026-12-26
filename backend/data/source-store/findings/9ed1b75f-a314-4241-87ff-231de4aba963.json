@@ -964,6 +964,27 @@
           "sha256": "3a861220d9b1e570aacec1bb9f9cf43d5cabca7aa0f7b8e99cbe7281f100efb2"
         }
       }
+    },
+    {
+      "id": "e0a856f2ed85999d943b04e048b2e6e21df5c074384e343c10d06582d2d994ff",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H2370/Cosponsor",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MA-H-2370-2025",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of MA-H-2370-2025. What the bill does: It removes the state's limit at 24 weeks and leaves later abortions to the physician's judgment.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -226,6 +226,14 @@ describe('a governor\'s signature on a saved official page', () => {
     expect(reads('Enacted under Article II, \u00a7 17(c) of the Maryland Constitution, April 25, 2024.')).toBe(false);
     expect(reads('Not approved by the Governor, April 25, 2024.')).toBe(false);
   });
+  it('reads the row of a Massachusetts bill history, where the day stands first, and never the day of the row before', () => {
+    // H.5595 of 2026, chapter 188, 2026-12-26
+    const H5595 = '7/31/2026 Senate Enacted and laid before the Governor 8/10/2026 Executive Signed by the Governor, Chapter 188 of the Acts of 2026';
+    expect(printsSignature(H5595, '2026-08-10')).toBe(true);
+    expect(printsSignature(H5595, '2026-07-31')).toBe(false);
+    expect(printsSignature(H5595.replace('Signed by', 'Returned by'), '2026-08-10')).toBe(false);
+    expect(printsSignature(H5595.replace('Executive Signed', 'Senate Not signed'), '2026-08-10')).toBe(false);
+  });
   it.each([
     ['a governor of another state', { terms: [{ state: 'TX', start: '2019-01-07', end: null }] }, 'governor-then'],
     ['someone who took office later', { terms: [{ state: 'ID', start: '2024-03-28', end: null }] }, 'governor-then'],

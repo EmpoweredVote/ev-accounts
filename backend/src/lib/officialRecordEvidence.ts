@@ -207,9 +207,11 @@ async function dateProblem(r: OfficialRecord, date: string, text: string, read: 
   return printsDate(page.text, date) ? null : `the date page does not print ${date}`;
 }
 
-/** Does the page print a governor's signature on this day? The day must stand right after the words, not elsewhere on the page. */
+/** Does the page print a governor's signature on this day? The day must stand right after the words, or open the same history row, not elsewhere on the page. */
 export const printsSignature = (text: string, date: string): boolean => {
   const t = text.replace(/\s+/g, ' ');
+  // Massachusetts' bill history is a table of day, branch, action: "8/10/2026 Executive Signed by the Governor, Chapter 188 of the Acts of 2026".
+  if ([...t.matchAll(/(?<![\d/])(\d{1,2}\/\d{1,2}\/\d{4}) Executive Signed by the Governor, Chapter \d+ of the Acts of \d{4}/g)].some((m) => printsDate(m[1], date))) return true;
   return [...t.matchAll(/(?<!\bnot )\b(?:signed|approved) by (?:the )?governor(?: on|,)? /gi)].some((m) => {
     const rest = t.slice(m.index + m[0].length);
     const day = /^(?:\d{1,2}[/-]\d{1,2}[/-]\d{2,4}|\d{4}-\d{2}-\d{2}|[A-Z][a-z]+\.? \d{1,2}, \d{4})/.exec(rest);
