@@ -22,6 +22,46 @@
         "fetched_at": "2026-12-24T06:20:34.261Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "54bcd6295f4e1bf2b8a1ed78415409560a9a182d1b92fc7e7be7158d14cfc8ae",
+      "kind": "own-words",
+      "url": "https://terrytaplin.com/news",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am shocked and saddened by today’s news of the US Supreme Court overturning the Roe decision.",
+      "note": "Statement on his own site as Councilmember on the Supreme Court overturning Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d988c18c08a3258fb6f8f919f2293e5b162783ebc6260f99a8e5883d3c4a5a3",
+      "kind": "own-words",
+      "url": "https://terrytaplin.com/news",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "It was always clear that this Trumpist-majority Supreme Court would move swiftly to end reproductive rights and many other important civil rights, but even for those who saw it coming, this is devastating.",
+      "note": "Same statement on his own site, as Councilmember, on the Roe decision.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -82,6 +122,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Terry Taplin\" Berkeley Council Member California campaign website issues abortion life reproductive rights; \"Terry Taplin\" Berkeley Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Terry Taplin\" Berkeley Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 10 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

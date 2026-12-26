@@ -1,6 +1,27 @@
 {
   "politician_id": "f886f6da-d08f-4294-81bc-faf4a1eaad4d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "304220ebcfa3c196d138bbc8dad5fa26bf227a84416d8600486939a0176bc899",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Kathy_Kimberlin",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Upholding constitutional democracy is his foundation that guides him to protect LGBTQ rights, reproductive freedom, voting rights, civil rights & liberties, environmental protections, and separation of church & state.",
+      "note": "Her Ballotpedia survey answer, describing Jamie Raskin as the official she looks up to; names reproductive freedom as a value",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kathy Kimberlin\" Fremont Council Member California campaign website issues abortion life reproductive rights; \"Kathy Kimberlin\" Fremont Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Kathy Kimberlin\" Fremont Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 4 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

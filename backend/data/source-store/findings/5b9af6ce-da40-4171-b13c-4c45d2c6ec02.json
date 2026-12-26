@@ -20,6 +20,27 @@
         "fetched_at": "2026-12-22T18:24:56Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f6e0b322679fb7ecf2cdfb3c274c16c250f560677438707ed54820af2dd74bbb",
+      "kind": "record",
+      "url": "https://floridapolitics.com/archives/468365-tallahassee-commission-passes-resolution-urging-legislators-to-protect-abortion-rights",
+      "date": "2021-10",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "Voted no on Tallahassee Resolution 21-R-30 asking the Legislature to protect abortion rights (3-2, October 2021); reasons as reported.",
+      "note": "Voted no on Tallahassee Resolution 21-R-30 asking the Legislature to protect abortion rights (3-2, October 2021); reasons as reported. The page says: The two Commissioners who opposed the resolution — Curtis Richardson and Dianne Williams-Cox — said they supported abortion rights but did not think the City Commission should pass a resolution requesting action from the state Legislature because the Commission has no authority over it.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -66,6 +87,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Curtis Richardson\" Tallahassee City Commissioner Florida campaign website issues abortion life reproductive rights; \"Curtis Richardson\" Tallahassee City Commissioner Florida candidate questionnaire voter guide answers abortion exceptions weeks; \"Curtis Richardson\" Tallahassee City Commissioner Florida abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 9 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

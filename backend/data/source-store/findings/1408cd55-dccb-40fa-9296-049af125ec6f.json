@@ -1,6 +1,47 @@
 {
   "politician_id": "1408cd55-dccb-40fa-9296-049af125ec6f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4fef37147c5e3080165f4933fb483850d95c1e254e721a551323b8941dc9cd54",
+      "kind": "own-words",
+      "url": "https://culvercitycrossroads.com/2022/05/09/culver-city-protests-against-scotus-draft-opinion/",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "The rally, organized by McMorrin with CCUSD Board member Dr. Kelly Kent, featured speakers Kaya Kurtz of the Reproductive Rights Club at Culver City High School, along with Nicole Martinez, Co-President of the CCHS organization POC For Change.",
+      "note": "She organized a May 2022 rally for reproductive rights after the draft Supreme Court opinion on Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d49dc0d13068112119a8c3cff367368c14c94a472fa98ad3efa383de2bff21cf",
+      "kind": "own-words",
+      "url": "https://culvercitycrossroads.com/2022/05/09/culver-city-protests-against-scotus-draft-opinion/",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "I was watching my daughter play soccer when I heard the news,",
+      "note": "Council member's remarks at the rally on the draft opinion to overturn Roe v. Wade (next words: \"and my heart just broke.\").",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +86,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Yasmine-Imani McMorrin\" Culver City Council Member California campaign website issues abortion life reproductive rights; \"Yasmine-Imani McMorrin\" Culver City Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Yasmine-Imani McMorrin\" Culver City Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 6 opened, 8 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

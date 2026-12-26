@@ -1,6 +1,28 @@
 {
   "politician_id": "91f6d45d-5e7e-48f6-aab1-9476d81946b5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "511cb0c7283bc9c324c5e119b8a389176e412f7d837e706eaf602dcb06f94fa7",
+      "kind": "record",
+      "url": "https://bloomington.in.gov/council/legislation/Resolution/2022/22-15",
+      "date": "2022-08-17",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Bloomington council member (named by surname only) co-sponsored Resolution 22-15 (2022), supporting protection of reproductive rights after Dobbs and Indiana SB 1; passed 9-0-0.",
+      "note": "Bloomington council member (named by surname only) co-sponsored Resolution 22-15 (2022), supporting protection of reproductive rights after Dobbs and Indiana SB 1; passed 9-0-0. The page says: This resolution is sponsored by Councilmember Sandberg, Councilmember Sgambelluri, Councilmember Piedmont-Smith, Councilmember Smith, and Councilmember Volan.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Isabel Piedmont-Smith\" Bloomington City Common Council - Indiana campaign website issues abortion life reproductive rights; \"Isabel Piedmont-Smith\" Bloomington City Common Council - Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Isabel Piedmont-Smith\" Bloomington City Common Council - Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 12 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

@@ -42,6 +42,67 @@
         "fetched_at": "2026-12-24T07:50:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "12d4202d4dfadb5c639f85b7278e0a795dc529b99f102585419c3dacacafa4a3",
+      "kind": "own-words",
+      "url": "https://ajc.com/news/local/local-das-say-they-won-prosecute-women-under-heartbeat-abortion-law/hxaZuVoBODQBBZfSb8kLoK",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "That choice is informed by a wide variety of factors, and government should not have a role in denying that choice.",
+      "note": "Atlanta mayor's statement after the Supreme Court overturned Roe v. Wade, on the choice to have an abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f7b97037ac91544a3a99efcbbc1a165fcf526ef2a5ca86868c19ecf42855d832",
+      "kind": "record",
+      "url": "https://metroatlantaceo.com/news/2022/08/mayor-dickens-signs-legislation-donate-300000-abortion-fund",
+      "date": "2022-08-10",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Atlanta mayor signed legislation funding an abortion assistance fund, Aug. 2022. No bill number printed.",
+      "note": "Atlanta mayor signed legislation funding an abortion assistance fund, Aug. 2022. No bill number printed. The page says: Mayor Andre Dickens today signed legislation — introduced by District 5 Councilmember Liliana Bakhtiari — to allocate $300,000 to support the efforts of Access Reproductive Care (ARC) Southeast.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "afbd85a5ecbcbbbe95646e6e4579a19347cd992bdb2cfe98a2787ca381e966a3",
+      "kind": "own-words",
+      "url": "https://metroatlantaceo.com/news/2022/08/mayor-dickens-signs-legislation-donate-300000-abortion-fund",
+      "date": "2022-08-10",
+      "date_precision": "day",
+      "passage": "As attacks on access to safe and legal abortions are underway, I am proud that Atlanta is standing firmly behind reproductive justice for our residents.",
+      "note": "Atlanta mayor's statement on signing the abortion fund legislation.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -88,6 +149,19 @@
       "found": 2,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Andre Dickens\" Atlanta Mayor Georgia campaign website issues abortion life reproductive rights; \"Andre Dickens\" Atlanta Mayor Georgia candidate questionnaire voter guide answers abortion exceptions weeks; \"Andre Dickens\" Atlanta Mayor Georgia abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 4 opened, 5 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

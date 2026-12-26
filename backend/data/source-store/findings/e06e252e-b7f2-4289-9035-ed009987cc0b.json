@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-22T23:55:00Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "e962233cae5a4c3d0a4b0000bf40cdb50a350679c0052b6f6a7194da5e873de2",
+      "kind": "own-words",
+      "url": "https://gazette.com/?p=1130891",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "They taught me to value life,",
+      "note": "Colorado Springs mayoral candidate, in a runoff debate, answering a question on abortion; he also said he would support adoption and foster care groups.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -66,6 +86,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Yemi Mobolade\" Colorado Springs Mayor campaign website issues abortion life reproductive rights; \"Yemi Mobolade\" Colorado Springs Mayor candidate questionnaire voter guide answers abortion exceptions weeks; \"Yemi Mobolade\" Colorado Springs Mayor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 4 opened, 8 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

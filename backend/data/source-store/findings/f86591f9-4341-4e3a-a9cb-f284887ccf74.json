@@ -85,6 +85,67 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "40d838df8a02ef4795be2484c43b673c25dd4008f9236874b39ab017110e882a",
+      "kind": "own-words",
+      "url": "https://timesofsandiego.com/politics/2022/05/24/council-declares-san-diego-safe-city-for-reproductive-freedom/",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "No matter what happens with the Supreme Court ruling, no matter who you are or where you come from, no matter the color of your skin or your socioeconomic status, I want everyone to know that you are welcome in the city of San Diego to exercise your reproductive rights",
+      "note": "Quoted at the City Council vote on a resolution declaring San Diego a safe city for reproductive freedom and abortion access, ahead of the expected Roe v. Wade ruling.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cbefecc0fc558d6e0b220b2b069d38fae6b8ce179e8744afaa0a8f6e4205baa7",
+      "kind": "own-words",
+      "url": "https://www.sandiego.gov/sites/default/files/2022.05.24_press_release_-_safe_access.pdf",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "I want all San Diegans who are scared and frustrated about this potential ruling to know that you have members of this city council and a Mayor that have your back, and we will not back down.",
+      "note": "Quoted in a City Council press release on the May 2022 resolution on reproductive freedom and abortion access.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d7d63d13d9ea2a964cf3bcf41d766b5727451e8413bd79f2c33a8373dc710d58",
+      "kind": "record",
+      "url": "https://www.sandiego.gov/sites/default/files/2022.05.24_press_release_-_safe_access.pdf",
+      "date": "2022-05",
+      "date_precision": "month",
+      "act": "yea",
+      "motion": "Led the City Council resolution declaring San Diego a safe city for reproductive freedom and access to abortion; vote 8-0, May 24, 2022.",
+      "note": "Led the City Council resolution declaring San Diego a safe city for reproductive freedom and access to abortion; vote 8-0, May 24, 2022. The page says: In an effort led by Councilmember Stephen Whitburn, the San Diego City Council voted 8-0 to declare that San Diego is a safe city for reproductive freedom and access to abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -131,6 +192,19 @@
       "found": 3,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Stephen Whitburn\" San Diego Council Member California campaign website issues abortion life reproductive rights; \"Stephen Whitburn\" San Diego Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Stephen Whitburn\" San Diego Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 9 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

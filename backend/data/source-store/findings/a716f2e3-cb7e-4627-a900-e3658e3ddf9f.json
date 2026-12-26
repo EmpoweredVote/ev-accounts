@@ -1,6 +1,28 @@
 {
   "politician_id": "a716f2e3-cb7e-4627-a900-e3658e3ddf9f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "dc41c4b93d9f746fb3cf45d9228152eb113d5f44ea69b9ff440948a6d52e6918",
+      "kind": "record",
+      "url": "https://www.boisestatepublicradio.org/news/2022-07-19/city-of-boise-passes-resolution-to-minimize-the-impact-of-idaho-abortion-ban",
+      "date": "2022-07",
+      "date_precision": "month",
+      "act": "yea",
+      "motion": "Voted yes as Boise City Council member on the July 2022 resolution that the city will not prioritize investigating abortion providers under Idaho's ban; passed 3-2 (no bill number printed).",
+      "note": "Voted yes as Boise City Council member on the July 2022 resolution that the city will not prioritize investigating abortion providers under Idaho's ban; passed 3-2 (no bill number printed). The page says: council members Holli Woodings, Jimmy Hallyburton and Lisa Sanchez voting in favor.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jimmy Hallyburton\" Boise Council Member Idaho campaign website issues abortion life reproductive rights; \"Jimmy Hallyburton\" Boise Council Member Idaho candidate questionnaire voter guide answers abortion exceptions weeks; \"Jimmy Hallyburton\" Boise Council Member Idaho abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 9 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

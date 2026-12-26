@@ -143,6 +143,26 @@
         "fetched_at": "2026-12-24T06:20:34.260Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2c53cd2fa87c85e931cefe598baa3ad8ebec5c8e7418a3a12b4e8d3c0dceefa3",
+      "kind": "own-words",
+      "url": "https://jeffrosen.org/champion4women",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "DA Jeff Rosen is 100% Pro-Choice",
+      "note": "Text on his campaign site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -202,6 +222,19 @@
       "found": 1,
       "at": "2026-12-24T06:20:34.260Z",
       "by": "stage5-step25"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jeffrey Rosen\" Santa Clara County District Attorney California campaign website issues abortion life reproductive rights; \"Jeffrey Rosen\" Santa Clara County District Attorney California candidate questionnaire voter guide answers abortion exceptions weeks; \"Jeffrey Rosen\" Santa Clara County District Attorney California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 24 pages listed, 20 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

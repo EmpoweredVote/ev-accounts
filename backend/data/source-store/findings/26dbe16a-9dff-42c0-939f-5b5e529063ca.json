@@ -20,6 +20,47 @@
         "fetched_at": "2026-12-24T04:52:50.063Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "f38e1b2616dba823b6a60c5101bcd929434f8121ef1137eb7c7a9bd9c3a68702",
+      "kind": "own-words",
+      "url": "https://heysocal.com/2022/05/20/la-city-council-calls-for-legislation-to-codify-abortion-in-california-u-s",
+      "date": "2022-05-04",
+      "date_precision": "day",
+      "passage": "We are witnessing an unequivocal attack on a fundamental human right, setting us back decades",
+      "note": "Said in a statement after introducing a Los Angeles City Council resolution calling for legislation to codify the right to safe abortion, as a council member.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6e0af593dc7da02973b8d39ab6d3a26d565a852621b5510d23839b8bea08485a",
+      "kind": "record",
+      "url": "https://heysocal.com/2022/05/20/la-city-council-calls-for-legislation-to-codify-abortion-in-california-u-s",
+      "date": "2022-05-20",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Co-introduced a Los Angeles City Council resolution calling for legislation to codify the right to safe abortion.",
+      "note": "Co-introduced a Los Angeles City Council resolution calling for legislation to codify the right to safe abortion. The page says: The resolution, which passed 11-0, was introduced by Council President Nury Martinez and Councilwomen Monica Rodriguez and Nithya Raman.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -67,6 +108,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Nithya Raman\" Los Angeles Mayor California campaign website issues abortion life reproductive rights; \"Nithya Raman\" Los Angeles Mayor California candidate questionnaire voter guide answers abortion exceptions weeks; \"Nithya Raman\" Los Angeles Mayor California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 22 pages listed, 15 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

@@ -1,6 +1,47 @@
 {
   "politician_id": "ff0dc6f0-f5c8-4266-b70a-3fcc183da5c7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fe2887b146712924cacbee51da8d6a104ccb21c9fc0ff435de9eb08509637a1d",
+      "kind": "own-words",
+      "url": "https://www.maiforus.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Reproductive freedom is non-negotiable. I will fight to codify abortion rights into federal law and oppose any national ban or restrictions on contraception.",
+      "note": "Text of her congressional campaign platform page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4711caf97d780426e12c6b2bbc34a3329044eab6924f9a8e7ec568051b5cd574",
+      "kind": "own-words",
+      "url": "https://www.maiforus.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need federal protections that guarantee the right to choose for everyone, no matter what state they live in.",
+      "note": "Text of her congressional campaign platform page, under Reproductive Freedom.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +86,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mai Vang\" Sacramento Council Member California campaign website issues abortion life reproductive rights; \"Mai Vang\" Sacramento Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"Mai Vang\" Sacramento Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 29 pages listed, 25 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

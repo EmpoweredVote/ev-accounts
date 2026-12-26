@@ -252,6 +252,48 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "53c46f2624e203bb48fed923ef09b3df9b004e26c92f5f00d5894c700677cf70",
+      "kind": "record",
+      "url": "https://www.kgun9.com/news/local-news/pima-county-board-of-supervisors-vote-on-resolution-opposing-1864-abortion-ban",
+      "date": "2024-04",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "Voted no on the April 2024 Pima County resolution calling on the Legislature to repeal the 1864 abortion ban.",
+      "note": "Voted no on the April 2024 Pima County resolution calling on the Legislature to repeal the 1864 abortion ban. The page says: The board voted 4-1 to pass the resolution, with Board member Steve Christy casting the sole opposition vote.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fa8dc8310a4923590aac4ced4c1776975039ed20207bfcc5f1a7188fd9a8cdfc",
+      "kind": "record",
+      "url": "https://www.kgun9.com/news/local-news/pima-supervisors-support-abortion-rights",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "nay",
+      "motion": "Voted no on a Pima County Board resolution supporting abortion rights after the Supreme Court ruling overturning Roe v. Wade.",
+      "note": "Voted no on a Pima County Board resolution supporting abortion rights after the Supreme Court ruling overturning Roe v. Wade. The page says: Supervisors supported the resolution four to one with District 4 Supervisor Christy opposing.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -324,6 +366,19 @@
       "found": 2,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Steve Christy\" Pima County Supervisor Arizona campaign website issues abortion life reproductive rights; \"Steve Christy\" Pima County Supervisor Arizona candidate questionnaire voter guide answers abortion exceptions weeks; \"Steve Christy\" Pima County Supervisor Arizona abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 12 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

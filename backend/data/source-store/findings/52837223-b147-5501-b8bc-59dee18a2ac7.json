@@ -1,6 +1,28 @@
 {
   "politician_id": "52837223-b147-5501-b8bc-59dee18a2ac7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2c019272ddf01ef29b0a1d51103f551927f6e23a23b29924e5bdd72daf9c34e5",
+      "kind": "record",
+      "url": "https://news.wnin.org/local-news/2021-08-09/council-votes-down-another-national-issue-resolution",
+      "date": "2021-08-09",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "as Evansville Fifth Ward councilor, brought a pro-life resolution to the city council, Aug. 2021; it was voted down; resolution text not shown",
+      "note": "as Evansville Fifth Ward councilor, brought a pro-life resolution to the city council, Aug. 2021; it was voted down; resolution text not shown The page says: Citing their inability to influence what is essentially a national issue, Evansville City Council members voted down a pro-life resolution Monday evening. For the second time in the past three council meetings, Fifth Ward Councilor Justin Elpers brought a national issue before the council.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Justin Elpers\" Vanderburgh County Commission - Indiana campaign website issues abortion life reproductive rights; \"Justin Elpers\" Vanderburgh County Commission - Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Justin Elpers\" Vanderburgh County Commission - Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 6 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

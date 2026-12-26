@@ -1,6 +1,27 @@
 {
   "politician_id": "4a716e44-ecb7-4c4e-9d98-39575a93038e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2c887c660761f518b27879432c0998b0bd4c7eecf2e4d6e86a289e3acf1a9e89",
+      "kind": "own-words",
+      "url": "https://www.coryapplegate.com/blank",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Life starts at conception. It's important we value the sanctity of life.",
+      "note": "On the Life section of his campaign site's Issues page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cory Applegate\" El Paso County Commissioner Colorado campaign website issues abortion life reproductive rights; \"Cory Applegate\" El Paso County Commissioner Colorado candidate questionnaire voter guide answers abortion exceptions weeks; \"Cory Applegate\" El Paso County Commissioner Colorado abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 6 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

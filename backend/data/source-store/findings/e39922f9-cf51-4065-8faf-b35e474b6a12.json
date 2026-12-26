@@ -1,6 +1,47 @@
 {
   "politician_id": "e39922f9-cf51-4065-8faf-b35e474b6a12",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4e7f7c5bd94c8a4265f9ccffc3361fbfc1df68a61e5f729e2aa130194e419b2a",
+      "kind": "own-words",
+      "url": "https://georgiademocrat.org/?p=17842",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Kemp’s abortion ban will have an even more harmful impact on Black women, who are over three times more likely to die due to childbirth. Georgia women are terrified, knowing if they have a complicated pregnancy they may run into not just health care challenges, but could face prosecution if something goes wrong.",
+      "note": "Columbus councilwoman's statement at a 2022 Democratic day of action, on Georgia's abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2610a1c5edad101fd1adc63bc86915c6a8cf16129a57d34f58371c80f204f9b4",
+      "kind": "own-words",
+      "url": "https://georgiademocrat.org/?p=17842",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We can protect reproductive rights here, too – but we’ve got to elect pro-choice candidates this November – people like Stacey Abrams for Governor, Jen Jordan for Attorney General, and Reverend Warnock for U.S. Senate.",
+      "note": "Columbus councilwoman's statement at a 2022 Democratic day of action on reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +86,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Toyia Tucker\" Columbus Council Member Georgia campaign website issues abortion life reproductive rights; \"Toyia Tucker\" Columbus Council Member Georgia candidate questionnaire voter guide answers abortion exceptions weeks; \"Toyia Tucker\" Columbus Council Member Georgia abortion interview OR debate OR statement ban weeks exceptions Roe viability); 2 pages listed, 2 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

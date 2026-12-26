@@ -83,6 +83,26 @@
         "fetched_at": "2026-12-24T13:39:55Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "83a1e6c7e9c70df12eae2d51c93f27f9eabee74741579a13361e5416399a969f",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kcbsradio/news/local/ad-targets-san-jose-mayoral-candidates-abortion-stance",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She's conflating my personal political views with the policies of my company as an internet platform that needs to maintain free speech",
+      "note": "Said in response to a 2022 opponent's ad on abortion rights, about his company's lack of a stance versus his personal views; no limit named.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -144,6 +164,19 @@
       "found": 1,
       "at": "2026-12-24T13:39:55Z",
       "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Matt Mahan\" San Jose Mayor California campaign website issues abortion life reproductive rights; \"Matt Mahan\" San Jose Mayor California candidate questionnaire voter guide answers abortion exceptions weeks; \"Matt Mahan\" San Jose Mayor California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 7 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
   "politician_id": "e68e4bc0-65b4-40f6-be8b-2a7d01df6690",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5f5dcd1d0369623a91152db0b908ab985c7d4dae9ba8b0c24c693fa506f6487a",
+      "kind": "record",
+      "url": "https://fairandjustprosecution.org/staging/wp-content/uploads/2022/06/FJP-Post-Dobbs-Abortion-Joint-Statement-Press-Release.pdf",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Signed the June 2022 joint statement of elected prosecutors, as District Attorney; the page lists the signer by name. The page reports what the signers pledged.",
+      "note": "Signed the June 2022 joint statement of elected prosecutors, as District Attorney; the page lists the signer by name. The page reports what the signers pledged. The page says: 90 elected prosecutors from around the nation committed to use their well-established discretion and refuse to prosecute those who seek, assist in or provide abortions, calling the criminalization of abortion care “a mockery of justice.”",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +68,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Alexis King\" Jefferson County District Attorney Colorado campaign website issues abortion life reproductive rights; \"Alexis King\" Jefferson County District Attorney Colorado candidate questionnaire voter guide answers abortion exceptions weeks; \"Alexis King\" Jefferson County District Attorney Colorado abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 4 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

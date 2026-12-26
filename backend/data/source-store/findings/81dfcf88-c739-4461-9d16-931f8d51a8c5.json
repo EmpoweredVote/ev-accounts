@@ -126,6 +126,87 @@
         "fetched_at": "2026-12-24T13:15:11Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7a25e5310c2d9fb6a130a9ce378208c53fa2a3ffc24945d3f28021989791f944",
+      "kind": "record",
+      "url": "https://lindseyhorvath.lacounty.gov/lacounty-expands-abortion-safe-haven-program/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "Her office's page says she moved the county board motion creating an abortion safe haven for Arizona residents after the Arizona Supreme Court upheld an 1864 ban (also backs SB 233).",
+      "note": "Her office's page says she moved the county board motion creating an abortion safe haven for Arizona residents after the Arizona Supreme Court upheld an 1864 ban (also backs SB 233). The page says: Board Chair Horvath’s motion to create an “Abortion Safe Haven for Arizona Residents” fills an essential gap in abortion access and reproductive healthcare before the Arizona legislature’s repeal of the ruling takes effect.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c868f0dc8b294319f4cbbe349d619b1837d039254f50a2ece9e96f5b52bb57b4",
+      "kind": "own-words",
+      "url": "https://lindseyhorvath.lacounty.gov/lacounty-expands-abortion-safe-haven-program/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As women’s reproductive freedoms remain under attack and further limited in states across the country, Los Angeles County is here to welcome and support anyone seeking reproductive healthcare. We’ll offer our full support to our neighbors in Arizona until Governor Hobbs and the Arizona Legislature’s historic repeal is in place. Arizona residents and physicians are encouraged to engage the County as we uphold every person’s fundamental right to abortion care.",
+      "note": "Board chair's statement on her motion for an abortion safe haven for Arizona residents.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5649d7cbaa1dbb32f9447ce52d14a3851f2df689c912cd79aff3407441795e5e",
+      "kind": "own-words",
+      "url": "https://lindseyhorvath.lacounty.gov/lacounty-expands-abortion-safe-haven-program/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The Arizona Supreme Court’s ruling is absurd. Who in their right mind wants to bring us back to 1864?",
+      "note": "Board chair's statement on the Arizona Supreme Court upholding an 1864 abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "073e3c571968564ee0ae528c7d16b52f456cdd255369cc1c27def53275070896",
+      "kind": "own-words",
+      "url": "https://www.smdp.com/supreme-court-decision-on-mifepristone.md",
+      "date": "2023-04",
+      "date_precision": "month",
+      "passage": "Los Angeles County remains an abortion safe haven, where everyone’s right to safe, comprehensive, culturally-competent healthcare, including abortion, is protected.",
+      "note": "Statement to a newspaper on the Supreme Court order on mifepristone.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -189,6 +270,19 @@
       "found": 3,
       "at": "2026-12-24T13:39:55Z",
       "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lindsey Horvath\" Los Angeles County Supervisor California campaign website issues abortion life reproductive rights; \"Lindsey Horvath\" Los Angeles County Supervisor California candidate questionnaire voter guide answers abortion exceptions weeks; \"Lindsey Horvath\" Los Angeles County Supervisor California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 14 opened, 1 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

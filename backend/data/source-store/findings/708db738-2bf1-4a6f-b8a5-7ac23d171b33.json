@@ -1,6 +1,67 @@
 {
   "politician_id": "708db738-2bf1-4a6f-b8a5-7ac23d171b33",
-  "findings": [],
+  "findings": [
+    {
+      "id": "10d70cf85a4510179b4610e968248449c83b8ea44b25d66b662cd64cea76ed7b",
+      "kind": "own-words",
+      "url": "https://www.sf.gov/news-mayor-daniel-lurie-san-francisco-department-on-the-status-of-women-and-reproductive-justice-leaders-commit-to-reproductive-freedom",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "Every person should have the right to make decisions about their own body and their own future,",
+      "note": "Spoken by the Mayor at a City Hall rally marking the Roe v. Wade anniversary.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "851cd4e91078bed3671b4920a62c763c790adc95f2cf75068c86b2a25f73279e",
+      "kind": "own-words",
+      "url": "https://www.sf.gov/news-mayor-daniel-lurie-san-francisco-department-on-the-status-of-women-and-reproductive-justice-leaders-commit-to-reproductive-freedom",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "San Francisco is—and will remain—a city that protects and expands reproductive freedom.",
+      "note": "Mayor's quote in a city press release on the Roe v. Wade anniversary rally.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0b1c4653c446314513db9c32e3ee3407ae77e0588a4627d800aca7754b80a1f2",
+      "kind": "own-words",
+      "url": "https://www.sf.gov/news-mayor-daniel-lurie-san-francisco-department-on-the-status-of-women-and-reproductive-justice-leaders-commit-to-reproductive-freedom",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "San Francisco will continue to lead, to protect, and to fight for reproductive rights—those are our city’s values and they are my values as mayor.",
+      "note": "Mayor's quote in the same city press release.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -47,6 +108,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Daniel Lurie\" San Francisco Mayor California campaign website issues abortion life reproductive rights; \"Daniel Lurie\" San Francisco Mayor California candidate questionnaire voter guide answers abortion exceptions weeks; \"Daniel Lurie\" San Francisco Mayor California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 9 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }

@@ -20,6 +20,66 @@
         "fetched_at": "2026-12-22T23:55:00Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "7d6e6dc74df374448192a55c097eef293b02a0101d9738a70df1613f2c5eb525",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/news/2022-07-19/city-of-boise-passes-resolution-to-minimize-the-impact-of-idaho-abortion-ban",
+      "date": "2022-07",
+      "date_precision": "month",
+      "passage": "The decision to terminate a pregnancy is deeply personal and private. This decision by the Supreme Court will have devastating consequences on the health, privacy and economic independence of women throughout our community, state, and nation.",
+      "note": "Tweet by the mayor after the Supreme Court overturned Roe v. Wade in June 2022.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "653ea42de8a0743c4465aea407f85f0fc0e6424c552cddd89b78e8cb71b53e1f",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/news/2022-07-19/city-of-boise-passes-resolution-to-minimize-the-impact-of-idaho-abortion-ban",
+      "date": "2022-07",
+      "date_precision": "month",
+      "passage": "There's an expectation that we will divert public safety resources from other priorities to investigate claims and to investigate doctors, to investigate individuals",
+      "note": "Said before the council vote on the 2022 resolution not to prioritize investigating abortion providers under Idaho's ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "33556e8944b35a52e284422ee7fbee1f2667010b095e9e6b3f0dd40f641d7d93",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2023-10-06/boise-mayor-campaign-race-city-club",
+      "date": "2023-10",
+      "date_precision": "month",
+      "passage": "When we have a state that says they will criminalize our doctors, criminalize our daughters, maybe even us, if we have problems with our pregnancy",
+      "note": "Said at a 2023 mayoral forum about Idaho's abortion law and the city resolution.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -66,6 +126,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lauren McLean\" Boise Mayor Idaho campaign website issues abortion life reproductive rights; \"Lauren McLean\" Boise Mayor Idaho candidate questionnaire voter guide answers abortion exceptions weeks; \"Lauren McLean\" Boise Mayor Idaho abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 6 opened, 9 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
     }
   ]
 }
