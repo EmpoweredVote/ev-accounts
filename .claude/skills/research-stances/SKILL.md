@@ -40,7 +40,8 @@ Read `../season-topic-prep/sheets/researcher.md` first: it is generated from the
    snippets to clear a finding: re-research the pair. **One row per (full_name, topic_key)**: a
    re-research REPLACES the pair's rows in research.csv and evidence.csv; never append a second row.
 5. **Search to find, fetch to cite.** Every cited page is fetched and backed in evidence.csv by a
-   verbatim snippet of 25+ contiguous words. A search result is only a lead. No Playwright.
+   verbatim snippet of 25+ contiguous words. A search result is only a lead. No Playwright while searching;
+   a page the checker cannot confirm afterwards follows `../season-topic-prep/STAGE5.md` section 9.
 6. **Party is never evidence.** Never name a party, label or party-typical position in reasoning.
 7. **No vote411.org or thevoterguide.org URL in any source_url** (LWV terms) — pointer only.
 8. **Ballotpedia only as a Candidate Connection deep link** — a dated ruling; full text in `../season-topic-prep/sheets/researcher.md`.
