@@ -1191,7 +1191,10 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    readings and the findings cited.
 4. **Decide.** At **95% or more**, open one PR that releases the hold for this topic (a line ``**Retired for
    `<key>`**`` in `rulings/stage5.own-words-hold.md`, which `auto_yes.py` reads) and updates CLAUDE.md's
-   "separate reliability stratum" rule (ruling 2b); merging it is the runner's yes. Below 95%, the hold stays (its
+   "separate reliability stratum" rule (ruling 2b); merging it is the runner's yes. Once it passes, a draft-season
+   placement on own words is not a question for Chris: two blind readers agree, the quote is seen on its page, then write
+   it with `--yes "<his standing yes, quoted>"` (2026-12-26, abortion: "a blanket yes … for everything except rung wording
+   changes"). The automatic check set still refuses own words, by design. Below 95%, the hold stays (its
    seats stay `row-held` items) and a `fault` item names the misses and the fix you recommend: the coder prompt, the
    annex, or the rungs.
 
@@ -1199,6 +1202,23 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
 
 Many pages refuse our tools: a site bars automated readers, answers 403, or gives a script no text. Those pages are
 gaps, and a person can open them (Chris Andrews, 2026-12-24). So every topic ends with one list, opened one page at a time.
+
+**First, try the page yourself** (Chris Andrews, 2026-12-26: "on pages the checker can't confirm, we should try to use
+playwright where possible and make a list of sites that need checking when everything is done"). For each page the checker
+cannot confirm (`below-threshold`), in this order:
+
+- **Find out why.** The quote may be missing, or it may be there with the name too far away. The name must stand within
+  500 characters of the start of the passage, and a common surname needs the full name.
+- **Name too far away:** cite a longer unbroken passage from the same page that holds the full name. Mark the person's own
+  site `own-site` in `<batch>/sources.json`. Use the address the page redirects to.
+- **Page empty to our fetcher:** check the site's robots file, then open the page in Playwright, one page at a time.
+- 🔴 **Read everything the page says about the person, not only the quote.** On 2026-12-26 the page of a confirmed quote also
+  reported an older, stricter signed form that three searches had missed. Give both acts to the blind readers.
+- **Quote seen, and still not confirmable:** `approve-batch.ts --hand-checked "Name" --hand-quote "Name" "exact words"`. Always
+  give the words: the profile prints them. Without them it stores and prints "Human verified during review". Either way
+  write in the TRAIL that Claude opened the page, when, and under which yes.
+- 🔴 **Barred by robots, refused, or a sign-in or human check:** do not try another way. Put it on the list below, hold only
+  what rests on that page, and go on. Never ask Chris page by page: the list goes out once, when the topic is done.
 
 1. **Keep the list as you go.** Every page that could not be read is saved when it happens: `blocked: <url> <title> (<why>)`
    in the search's `places`, or in the searcher file and the closed list when a script opens the pages. A lead without a
@@ -1214,16 +1234,21 @@ gaps, and a person can open them (Chris Andrews, 2026-12-24). So every topic end
    subject. Keep them in `<stage5>/unread-words.txt`. People already on a rung are left out.
 3. **Clear the plain misses first.** Read the titles of priorities 0 and 1 and mark the ones about something else
    `done --result skip`. Aim for 60 pages or fewer. Tell the runner the number, with the best five.
-4. **Open them together.** An unattended run stops here with a `NEEDS CHRIS` line: this step needs the runner present.
+4. **Open them together.** This part needs the runner present. An unattended run finishes everything else first, then ends
+   with the list and one `NEEDS CHRIS` line for it; no other step waits for it.
    `unread_pages.py next` gives the page; open it in the visible Playwright browser, one page, then wait. The runner
    says go on, skip or stop. A sign-in, a payment or a "prove you are human" page is the runner's to do or to leave;
    never get round one, and never loop over the list by script.
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
    speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
    was read with the runner on that date, then `done --result words`. Other results: `nothing`, `not-them`, `closed`, `gone`.
+   A site that bars our tools stays barred at save time too: the fetchers refuse it before any request
+   (`scripts/lib/barredSites.ts` and `scripts/stage5/_barred.py`; add a new barred site to both). Put the text from the
+   saved page in `<batch>/pages`, and count the quote check in the token estimate.
 6. **Code, write and explain** these people as any others: two blind readers, never the person who opened the page. Our
    checker cannot fetch the page again, so a placement goes through `approve-batch.ts --hand-checked`. That flag says a
-   person saw the words on the page: use it only for rows of this list with result `words`.
+   person saw the words on the page: use it only for rows of this list with result `words`, or for a page a session opened
+   itself under "First, try the page yourself", with the TRAIL line.
 7. **A blank over an old rung whose own source is such a page** (ruling 2026-12-24, voting-rights): open that exact address
    by hand, save it with its `Address:` and `Opened:` lines, list it in a manifest, and run the verifier with
    `--hand-opened <manifest>`. The program takes the page as examined, never visits it, and writes the date on the review

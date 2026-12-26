@@ -18,7 +18,11 @@
  * cannot tie the passage to the person (the name is too far from it on the page). That page is passed as a
  * human-verified source, the same path the admin review page uses, and is stored with the snippet
  * "[Human verified during review]". A row citing no page or more than one is refused (handCheckedUrl). Use it only
- * on the runner's own statement that they checked that page (ruling 2026-11-11, Joe White, sc-01).
+ * on the runner's own statement that they checked that page (ruling 2026-11-11, Joe White, sc-01), or, on a draft season,
+ * for a page the session opened itself and saw the quote on (ruling 2026-12-26; STAGE5.md section 9). The stored snippet
+ * says "Human verified" either way, so the topic's TRAIL must say that Claude opened the page.
+ * --hand-quote "Full Name" "exact words" stores those words as the snippet instead of that note, because the profile prints
+ * the snippet. Give one unbroken stretch, seen on the page, without a party label.
  *
  * --auto <batch dir>/auto-yes-batch-approve.json (stance-skills project 2, spec 2026-12-12 §5.2) stands in for the
  * runner's "approve" on a DRAFT-season batch, on auto_yes.py's batch-approve check set. Refused, before the database
@@ -47,9 +51,9 @@ import { resolveSeasonTarget } from '../lib/seasonTarget.js';
 
 refuseWriteInSlimSession('approve-batch');
 
-const USAGE = 'usage: approve-batch.ts <editor uuid> <batch,...> [--skip "Full Name"]... [--unverifiable-blank "Full Name"]... [--hand-checked "Full Name"]... [--topic <key>] [--auto <batch dir>/auto-yes-batch-approve.json]';
+const USAGE = 'usage: approve-batch.ts <editor uuid> <batch,...> [--skip "Full Name"]... [--unverifiable-blank "Full Name"]... [--hand-checked "Full Name" [--hand-quote "Full Name" "exact words"]]... [--topic <key>] [--auto <batch dir>/auto-yes-batch-approve.json]';
 
-export interface ApproveArgs { editor: string; batches: string[]; skip: string[]; unverifiable: string[]; handChecked: string[]; topic?: string; auto?: { recorded: string; log: string } }
+export interface ApproveArgs { editor: string; batches: string[]; skip: string[]; unverifiable: string[]; handChecked: string[]; handQuotes?: Record<string, string>; topic?: string; auto?: { recorded: string; log: string } }
 
 /** The pending rows this run may approve: one topic's. See the header: a batch name is shared by topics. */
 export function ownTopicRows<R extends { topic_key: string }>(rows: R[], opts: { topic?: string; researchCsv?: string }):
@@ -72,6 +76,14 @@ export function parseApproveArgs(argv: string[]): { ok: true; args: ApproveArgs 
   if (!editor || !batches || editor.startsWith('--') || batches.startsWith('--')) return { ok: false, problems: [USAGE] };
   const listed = (flag: string) => argv.flatMap((a, i) => (a === flag ? [argv[i + 1]] : []));
   const args: ApproveArgs = { editor, batches: batches.split(','), skip: listed('--skip'), unverifiable: listed('--unverifiable-blank'), handChecked: listed('--hand-checked') };
+  for (const [i, a] of argv.entries()) {
+    if (a !== '--hand-quote') continue;
+    const [name, words] = argv.slice(i + 1, i + 3);
+    if (!name || !words?.trim() || name.startsWith('--') || words.startsWith('--')) return { ok: false, problems: ['--hand-quote needs a name and the exact words seen on the page'] };
+    if (!args.handChecked.includes(name)) return { ok: false, problems: [`--hand-quote ${name} needs --hand-checked for the same name`] };
+    if (args.handQuotes?.[name]) return { ok: false, problems: [`--hand-quote names ${name} twice; one unbroken stretch per page`] };
+    args.handQuotes = { ...args.handQuotes, [name]: words };
+  }
   if (argv.includes('--topic')) {
     const [topic] = listed('--topic');
     if (!topic || topic.startsWith('--')) return { ok: false, problems: ['--topic needs a topic key'] };
@@ -104,7 +116,7 @@ async function main(): Promise<void> {
     console.error(parsed.problems.length === 1 && parsed.problems[0] === USAGE ? USAGE : `--auto refused; nothing approved:\n- ${parsed.problems.join('\n- ')}`);
     process.exit(2);
   }
-  const { editor, batches, skip, unverifiable, handChecked, topic, auto } = parsed.args;
+  const { editor, batches, skip, unverifiable, handChecked, handQuotes, topic, auto } = parsed.args;
   const { pool } = await import('../../src/lib/db.js');
   const { resolveResearchReview } = await import('../../src/lib/researchEvidenceService.js');
   const pending = (await pool.query(
@@ -135,7 +147,8 @@ async function main(): Promise<void> {
     const note = unverifiable.includes(r.full_name_raw) ? unverifiableNote(r.evidence) : undefined;
     try {
       const hand = handChecked.includes(r.full_name_raw) ? [handCheckedUrl(r.evidence)] : [];
-      await resolveResearchReview(r.id, editor, hand, undefined, undefined, undefined, { unverifiableBlankNote: note });
+      await resolveResearchReview(r.id, editor, hand, undefined, undefined, undefined, {
+        unverifiableBlankNote: note, humanQuotes: hand.length && handQuotes?.[r.full_name_raw] ? [{ url: hand[0], snippet: handQuotes[r.full_name_raw] }] : [] });
       ok++; console.log(note ? 'DONE (no verified source)' : hand.length ? `DONE (hand-checked ${hand[0]})` : 'DONE', r.batch_id, r.full_name_raw);
     }
     catch (e: any) { bad++; console.log('FAIL', r.batch_id, r.full_name_raw, e.code, e.message); }

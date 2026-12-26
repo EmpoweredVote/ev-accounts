@@ -36,6 +36,11 @@ describe('approve-batch --auto (stance-skills project 2)', () => {
     expect(parseApproveArgs([ED, 'a,b', '--skip', 'Bo B'])).toEqual({ ok: true, args: { editor: ED, batches: ['a', 'b'], skip: ['Bo B'], unverifiable: [], handChecked: [] } });
     expect(parseApproveArgs([ED])).toMatchObject({ ok: false });
   });
+  it('--hand-quote gives the words for a hand-checked name, and is refused without one or without words', () => {
+    expect(parseApproveArgs([ED, 'a', '--hand-checked', 'Bo B', '--hand-quote', 'Bo B', 'It was fair.'])).toMatchObject({ ok: true, args: { handChecked: ['Bo B'], handQuotes: { 'Bo B': 'It was fair.' } } });
+    for (const a of [['--hand-quote', 'Bo B', 'It was fair.'], ['--hand-checked', 'Bo B', '--hand-quote', 'Bo B'], ['--hand-checked', 'Bo B', '--hand-quote', 'Bo B', '--topic'],
+      ['--hand-checked', 'Bo B', '--hand-quote', 'Bo B', 'one', '--hand-quote', 'Bo B', 'two']]) expect(parseApproveArgs([ED, 'a', ...a])).toMatchObject({ ok: false });
+  });
   it('a good log and the automatic editor id: allowed, and the recorded text is auto: batch-approve <sha>', () => {
     const r = parseApproveArgs([AE, 'xx-01', '--auto', L, '--skip', 'Bo B']);
     expect(r).toEqual({ ok: true, args: { editor: AE, batches: ['xx-01'], skip: ['Bo B'], unverifiable: [], handChecked: [], auto: { recorded: `auto: batch-approve ${sha(L)}`, log: L } } });

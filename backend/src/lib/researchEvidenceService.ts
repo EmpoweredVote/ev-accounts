@@ -742,6 +742,9 @@ function cleanHumanVerifiedUrls(urls: string[]): string[] {
     });
 }
 
+/** The snippet of a hand-checked page when the checker gave no words. A note, never a quote. */
+export const HUMAN_VERIFIED_NOTE = '[Human verified during review]';
+
 /**
  * Approve a queued review row: write its stance, then its machine-verified citations, then any
  * human-verified URLs, then mark it resolved.
@@ -770,6 +773,10 @@ function cleanHumanVerifiedUrls(urls: string[]): string[] {
  * appended to the review row's notes. stage5/approve-batch.ts --unverifiable-blank is the caller; the admin
  * route never passes it.
  *
+ * `opts.humanQuotes`: the exact words the checker saw on a hand-checked page. They are stored as the page's snippet, which
+ * the profile prints; without them the snippet is only the note HUMAN_VERIFIED_NOTE. Refused (INCOMPLETE): a page that is not
+ * in `humanVerifiedUrls`, empty words, or words with a party label. stage5/approve-batch.ts --hand-quote is the caller.
+ *
  * Also refuses (CONFLICT → 409, LADDER_CHANGED_MESSAGE) a row whose stored ladder revision is known
  * and is not the open season's current pin for the topic (CA_0264): the proposed value answers a
  * sentence the open season no longer asks. A legacy row (revision NULL, queued before CA_0264) is
@@ -782,7 +789,7 @@ export async function resolveResearchReview(
   valueOverride?: number | null,
   reasoningOverride?: string,
   blankReasonOverride?: string,
-  opts: { unverifiableBlankNote?: string } = {},
+  opts: { unverifiableBlankNote?: string; humanQuotes?: { url: string; snippet: string }[] } = {},
 ): Promise<{ ladderRevisionUnknown: boolean }> {
   // Lazy, for the same reason as accumulateEvidence above: a static import of
   // seasonService drags db.js in before the test mock is installed.
@@ -836,6 +843,14 @@ export async function resolveResearchReview(
   }
 
   const cleanedHumanVerifiedUrls = cleanHumanVerifiedUrls(humanVerifiedUrls);
+  const humanSnippet = new Map(cleanedHumanVerifiedUrls.map((u) => [u, HUMAN_VERIFIED_NOTE]));
+  for (const quote of opts.humanQuotes ?? []) {
+    const url = quote.url.trim(), words = quote.snippet.trim();
+    const problem = !humanSnippet.has(url) ? 'its page is not hand-checked' : !words ? 'it is empty'
+      : namesParty(words) ? 'it carries a party label; pick a label-free stretch' : null;
+    if (problem) throw Object.assign(new Error(`a hand-checked quote was refused: ${problem} (${url})`), { code: 'INCOMPLETE' });
+    humanSnippet.set(url, words);
+  }
 
   // I6 (ruling 2026-09-24): a machine-verified snippet is published as its matched on-page span,
   // never as the researcher's full snippet. The span was derived at verification time (matchedSpan)
@@ -946,7 +961,7 @@ export async function resolveResearchReview(
              FROM inform.politician_context c
             WHERE c.politician_id = $1 AND c.topic_id = $2 AND c.season_id = $6::uuid
            ON CONFLICT (politician_id, topic_id, source_url, snippet_index) DO NOTHING`,
-          [politicianId, topicId, url, '[Human verified during review]', batchId, draftSeasonId],
+          [politicianId, topicId, url, humanSnippet.get(url), batchId, draftSeasonId],
         );
         continue;
       }
@@ -961,7 +976,7 @@ export async function resolveResearchReview(
           ORDER BY s.number DESC
           LIMIT 1
          ON CONFLICT (politician_id, topic_id, source_url, snippet_index) DO NOTHING`,
-        [politicianId, topicId, url, '[Human verified during review]', batchId],
+        [politicianId, topicId, url, humanSnippet.get(url), batchId],
       );
     }
 

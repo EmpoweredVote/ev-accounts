@@ -81,6 +81,7 @@ def text_of(url):
     f = f'{B}/pages/{hashlib.sha1(url.encode()).hexdigest()}.txt'
     if not os.path.exists(f):
         if not FETCH: return None
+        if is_barred(url): return None  # a page a person saved is read from pages/, never fetched
         if is_iga(url): return iga_text(url, f'{B}/pages')
         if is_congress(url): return congress_text(url, f'{B}/pages')
         time.sleep(1)
@@ -155,6 +156,7 @@ norm = lambda s: re.sub(r'\s+', ' ', s.replace('’', "'").replace('‘', "'").r
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir; _party.py sits beside this file
 from _party import names_party  # the one party test the sweep and the writer use (party-check.ts)
 from _window import verifiable_window  # a passage the verifier itself accepts (window-check.ts)
+from _barred import is_barred  # a site that bars our tools: never requested
 from _iga import is_iga, iga_text  # iga.in.gov through the official API, never the browser UA
 from _congress import is_congress, congress_text  # congress.gov through api.congress.gov, never the browser UA
 from _ballotpedia import ballotpedia_non_survey  # survey answers only (ruling 2026-11-02)
