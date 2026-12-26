@@ -1,6 +1,88 @@
 {
   "politician_id": "16d09097-5d60-4209-8bb0-a1646df912c8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "449d3cbca06c512a87386cabceec4b04bef093834dab16beaefc004a949561b1",
+      "kind": "own-words",
+      "url": "https://www.newschannel5.com/news/metro-councilwoman-files-resolution-to-make-abortion-investigations-low-priority-in-nashville",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "We want this fight taken to the state level until our reproductive rights are restored",
+      "note": "Nashville council member, after Roe v. Wade was overruled, on a resolution about abortion investigations.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ccd3166e770f4cdcd6227bdd652af6e3bb0b59f2d7ad3d6faf423c8de1d14de2",
+      "kind": "own-words",
+      "url": "https://www.newschannel5.com/news/metro-councilwoman-files-resolution-to-make-abortion-investigations-low-priority-in-nashville",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "This is a Nashville for everyone. We want to make sure everyone in our community is protected. We want to make sure Nashville supports health decisions that are best for them, and that they make those decisions themselves. We want to make sure city resources aren't being used to investigate abortions when there are so many needs in Nashville. We should not be minding the business of another person's uterus.",
+      "note": "Same story, on city resources and abortion investigations.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dc1cb36ca9d7b5d7ebd4752efdc5a67d6e2b28834962d65cd18d761c68d57bb7",
+      "kind": "own-words",
+      "url": "https://www.newschannel5.com/news/metro-councilwoman-files-resolution-to-make-abortion-investigations-low-priority-in-nashville",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "When you're pro-life, you're pro-education, pro-health care and to good-paying jobs",
+      "note": "Her answer on the governor's praise of the Tennessee heartbeat law ruling.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5a36b59ba8f2f81ba3a206f92a5f653c3f4e10200abb5dbfc20ae35c1ef902fd",
+      "kind": "record",
+      "url": "https://www.newschannel5.com/news/metro-councilwoman-files-resolution-to-make-abortion-investigations-low-priority-in-nashville",
+      "date": "2022-06",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "page headline says she filed this Metro Council resolution in 2022 (description of the resolution).",
+      "note": "page headline says she filed this Metro Council resolution in 2022 (description of the resolution). The page says: It requests that the Metro Nashville Police Department make abortion investigations and arrests a low priority and limit city funds and city staff from being used to investigate, catalog or report suspected abortions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +128,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Delishia Porterfield\" Nashville Council Member at-Large Tennessee campaign website issues abortion life reproductive rights; \"Delishia Porterfield\" Nashville Council Member at-Large Tennessee candidate questionnaire voter guide answers abortion exceptions weeks; \"Delishia Porterfield\" Nashville Council Member at-Large Tennessee abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 9 opened, 2 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

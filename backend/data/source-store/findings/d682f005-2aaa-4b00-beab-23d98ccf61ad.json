@@ -1,6 +1,28 @@
 {
   "politician_id": "d682f005-2aaa-4b00-beab-23d98ccf61ad",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2851471500356b8bb31966b1fde3272117cb8de747b156b381bc42c30438bf9b",
+      "kind": "record",
+      "url": "https://www.ksl.com/article/46547937",
+      "date": "2019-05",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "As Riverton city councilwoman, abstained on the council's \"Resolution in Support of Human Life,\" which opposed reducing existing abortion restrictions; no bill number printed.",
+      "note": "As Riverton city councilwoman, abstained on the council's \"Resolution in Support of Human Life,\" which opposed reducing existing abortion restrictions; no bill number printed. The page says: The only other present councilwoman, Tish Buroker, abstained from voting, while councilwoman Tricia Tingey was absent.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tish Buroker\" Riverton Mayor Utah campaign website issues abortion life reproductive rights; \"Tish Buroker\" Riverton Mayor Utah candidate questionnaire voter guide answers abortion exceptions weeks; \"Tish Buroker\" Riverton Mayor Utah abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 4 opened, 9 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

@@ -344,6 +344,27 @@
           "sha256": "1258475e9ba5cd8eeb29a6941807ef7c32477e79fc24ad2bbea96b4808a6d276"
         }
       }
+    },
+    {
+      "id": "3ede777505778a1644afd3a275b341e9f7ef01d39a448dfc10d2b1617387be29",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=1851&year=2021",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "As a state senator, voted Yes on Washington House Bill 1851 (2022), final passage in the Senate, 28 to 21. The bill lets more kinds of health workers provide abortions and changes the wording of the state abortion law. T",
+      "note": "As a state senator, voted Yes on Washington House Bill 1851 (2022), final passage in the Senate, 28 to 21. The bill lets more kinds of health workers provide abortions and changes the wording of the state abortion law. The line at viability quoted here was already state law; the bill did not set or move it. The page says: right to choose to have an abortion prior to viability of the fetus, or to protect",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -391,6 +412,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Christine Rolfes\" Kitsap County Commissioner Washington campaign website issues abortion life reproductive rights; \"Christine Rolfes\" Kitsap County Commissioner Washington candidate questionnaire voter guide answers abortion exceptions weeks; \"Christine Rolfes\" Kitsap County Commissioner Washington abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 7 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

@@ -1,6 +1,67 @@
 {
   "politician_id": "8d547c7a-9ad0-4b99-8302-e5980687c3e4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "93a355a5e4b22014d44ca348e56a90b77837fce7a060b7cd00d00dbfbf312650",
+      "kind": "own-words",
+      "url": "https://www.newschannel5.com/news/metro-council-supports-call-for-employee-health-coverage-to-include-abortion-access",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Women in Nashville and the state of Tennessee shouldn't have less access.",
+      "note": "Said at a Metro Council meeting on health coverage for employees seeking out-of-state abortion care after the Roe v. Wade reversal.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3305d2eefe003d68968354b1300848460b984ed07ade710514f840363213bee1",
+      "kind": "own-words",
+      "url": "https://www.newschannel5.com/news/metro-council-passes-resolution-to-oppose-roe-v-wade-reversal",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a woman who has had an abortion, I know how important it is to make my own reproductive health decisions,",
+      "note": "Said at a Metro Council meeting on a resolution opposing the Roe v. Wade reversal.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a525efe12a37e843f59fd9e856d93016140e768f2d2bff528d6ae1ac5823848b",
+      "kind": "own-words",
+      "url": "https://www.newschannel5.com/news/metro-council-passes-resolution-to-oppose-roe-v-wade-reversal",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "It was the only decision that was right to me. Women's rights are human rights. When we give away one right we give I will not see my daughter have fewer rights than me.",
+      "note": "Same meeting, continuing her remarks on the resolution; the sentence is printed this way on the page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +107,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ginny Welsch\" Nashville Council Member Tennessee campaign website issues abortion life reproductive rights; \"Ginny Welsch\" Nashville Council Member Tennessee candidate questionnaire voter guide answers abortion exceptions weeks; \"Ginny Welsch\" Nashville Council Member Tennessee abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 5 opened, 5 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

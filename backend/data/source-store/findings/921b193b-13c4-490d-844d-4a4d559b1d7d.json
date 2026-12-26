@@ -1,6 +1,27 @@
 {
   "politician_id": "921b193b-13c4-490d-844d-4a4d559b1d7d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e5925e776a7886be1820738ca2746c2974e38d3819a1b3179e4207b8f9363628",
+      "kind": "own-words",
+      "url": "https://www.newschannel5.com/news/metro-council-supports-call-for-employee-health-coverage-to-include-abortion-access",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As we know, there's a limit on reproductive health procedures. As a city that values life, we should respond to the Supreme Court ruling. There are times women have to make difficult choices. And that is sad. But they should do that safely.",
+      "note": "Quoted at a Metro Council meeting on employee health coverage for out-of-state abortion care after the Dobbs ruling.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Burkley Allen\" Nashville Council Member at-Large Tennessee campaign website issues abortion life reproductive rights; \"Burkley Allen\" Nashville Council Member at-Large Tennessee candidate questionnaire voter guide answers abortion exceptions weeks; \"Burkley Allen\" Nashville Council Member at-Large Tennessee abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 13 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

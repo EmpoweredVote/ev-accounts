@@ -1,6 +1,67 @@
 {
   "politician_id": "24b26b30-e763-4b18-a422-b3e1b321ffaa",
-  "findings": [],
+  "findings": [
+    {
+      "id": "78c83b58b71fc1d2eae900290b4dbdd2a9582c999ecb5dc14a0c27a531f28e39",
+      "kind": "own-words",
+      "url": "https://www.blackenterprise.com/wisconsin-sheriff-says-his-department-doesnt-have-resources-to-enforce-abortion-ban",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "The Dane County Sheriff’s Office does not have the resources nor expertise to investigate medical professionals conducting medical procedures in medical facilities.",
+      "note": "Dane County Sheriff's statement after the Roe v. Wade ruling, on enforcing Wisconsin's 1849 abortion law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "86bda0fd40e8ec1f3b374a2167b8fc2f037f08d45f9913fc92adf4ff9fb5d0fe",
+      "kind": "own-words",
+      "url": "https://www.blackenterprise.com/wisconsin-sheriff-says-his-department-doesnt-have-resources-to-enforce-abortion-ban",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "I do have to prioritize my limited resources to focus on crimes that most directly affect the people I serve",
+      "note": "Sheriff's statement on why his office would not enforce Wisconsin's 1849 abortion law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "265df33137a6d26b5180e2b4aab87bafbac9dc3367f32351550bf8f719b50a37",
+      "kind": "own-words",
+      "url": "https://www.danesheriff.com/PressDetail/11102",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "As law enforcement, we have a constitutional obligation to enforce the law, despite our personal opinions.",
+      "note": "Sheriff's Office press release on the Supreme Court decision overturning Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +107,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kalvin Barrett\" Dane County Sheriff Wisconsin campaign website issues abortion life reproductive rights; \"Kalvin Barrett\" Dane County Sheriff Wisconsin candidate questionnaire voter guide answers abortion exceptions weeks; \"Kalvin Barrett\" Dane County Sheriff Wisconsin abortion interview OR debate OR statement ban weeks exceptions Roe viability); 19 pages listed, 12 opened, 7 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
   "politician_id": "d75ce0d5-3213-427b-a7ce-dea04115d7a6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1db2334d485d58319bdd80e7770c7d80683decbce426351812915e34f7ba791b",
+      "kind": "record",
+      "url": "https://bendbulletin.com/?p=532444",
+      "date": "2022-10",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "voted against excluding abortion from the county employee health plan (October 2022).",
+      "note": "voted against excluding abortion from the county employee health plan (October 2022). The page says: On Wednesday, in a 2-1 vote, the commission voted to exclude abortions in the county health care plan, except for those caused by rape or incest or that threaten the life of the mother. Adair and DeBone voted in favor of the exclusion, while Commissioner Phil Chang voted against it.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -48,6 +70,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Phil Chang\" Deschutes County Commissioner Oregon campaign website issues abortion life reproductive rights; \"Phil Chang\" Deschutes County Commissioner Oregon candidate questionnaire voter guide answers abortion exceptions weeks; \"Phil Chang\" Deschutes County Commissioner Oregon abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 10 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

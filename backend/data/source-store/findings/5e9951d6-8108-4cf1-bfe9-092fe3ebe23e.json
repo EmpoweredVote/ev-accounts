@@ -1,6 +1,49 @@
 {
   "politician_id": "5e9951d6-8108-4cf1-bfe9-092fe3ebe23e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "47ec77ff917bad9bfff190a8ab27a7401a4ce2a7a5fa3a9ec6444f4cd541600b",
+      "kind": "record",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/miguel-romero-no-ira-por-encima-del-veto-del-gobernador/",
+      "date": "2019-03-27",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "as Puerto Rico senator, voted for Senate Bill 950 (abortion limits for minors under 18) in 2019 but said he would not vote to override the governor's veto",
+      "note": "as Puerto Rico senator, voted for Senate Bill 950 (abortion limits for minors under 18) in 2019 but said he would not vote to override the governor's veto The page says: Romero aclaró que votó a favor para que el proyecto pasara a la evaluación de la Cámara de Representantes, pero no para ir por encima del veto del gobernador.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f97689ffdfde62837a49cc8f8258f1eb2b76ca2f442bcb952b1fc4c8a36baa24",
+      "kind": "record",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/miguel-romero-no-ira-por-encima-del-veto-del-gobernador/",
+      "date": "2019-03-27",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "as Puerto Rico senator, interview on Senate Bill 950 limiting abortion for minors; says he will not vote to override the veto (cut off on the page)",
+      "note": "as Puerto Rico senator, interview on Senate Bill 950 limiting abortion for minors; says he will not vote to override the veto (cut off on the page) The page says: Romero insistió en que no votará a favor de la medida para ir sobre el veto del gobernador aun cuando votó a favor de la misma cua",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -47,6 +90,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Miguel Romero\" Mayor Puerto Rico página oficial campaña propuestas aborto vida; \"Miguel Romero\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Miguel Romero\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 13 pages listed, 8 opened, 5 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

@@ -43,6 +43,26 @@
         "fetched_at": "2026-12-24T13:39:55Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "04316dadc11a62508946d640e7e645d824a3cbc0fba399e2d62f5306c75157c0",
+      "kind": "own-words",
+      "url": "https://www.portland.gov/rubio/news/2022/6/24/portland-city-council-reacts-us-supreme-court-decision-overturning-roe-v-wade",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "Today’s Supreme Court decision overturning Roe v. Wade is an attack on women, and it is devastating to all Americans. Abortion and reproductive healthcare are legal in Portland and the State of Oregon. We will not allow this current Supreme Court to violate human rights in our community. Portland City Council took action last year when we allocated funds for reproductive healthcare—we will continue to work with our local partners and serve our neighbors in states implementing abortion bans. Portland is a safe harbor for human rights.",
+      "note": "Statement as Portland commissioner on the day Roe v. Wade was overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -104,6 +124,19 @@
       "found": 1,
       "at": "2026-12-24T13:39:55Z",
       "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Dan Ryan\" Portland City Councilor Oregon campaign website issues abortion life reproductive rights; \"Dan Ryan\" Portland City Councilor Oregon candidate questionnaire voter guide answers abortion exceptions weeks; \"Dan Ryan\" Portland City Councilor Oregon abortion interview OR debate OR statement ban weeks exceptions Roe viability); 20 pages listed, 19 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
   "politician_id": "82f30af3-7ad4-4fcc-9117-cb45bbe58343",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4f5f3e9f21d967d7eb4f3aa1c9ceaa38841519ca441d9b3fe88433fd320d2156",
+      "kind": "record",
+      "url": "https://www.jacksonfreepress.com/news/2019/oct/01/jackson-restricts-anti-abortion-activists-new-buff",
+      "date": "2019-10",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "voted against the Jackson ordinance creating a buffer zone and noise limits around the abortion clinic (2019).",
+      "note": "voted against the Jackson ordinance creating a buffer zone and noise limits around the abortion clinic (2019). The page says: The council voted 3-1 for the ordinance, with only Ward 1 Councilman Ashby Foote voting against it.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ashby Foote\" Jackson Council Member Mississippi campaign website issues abortion life reproductive rights; \"Ashby Foote\" Jackson Council Member Mississippi candidate questionnaire voter guide answers abortion exceptions weeks; \"Ashby Foote\" Jackson Council Member Mississippi abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 9 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "0cb0bffc-efea-4e0b-93e0-7a53eae10a42",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b7dd4721a9a644fcfc64fcd5b3f25de2891e2b4626eb9e9643c299f76a3f059b",
+      "kind": "own-words",
+      "url": "https://washingtoncountyor.gov/bcc/news/board-members-statement-supporting-roe-v-wade",
+      "date": "2022-05-10",
+      "date_precision": "day",
+      "passage": "we encourage the U.S. Congress to take appropriate legislative action to uphold our constitutional right and not overturn a law that has been upheld in our country for close to 50 years.",
+      "note": "Said in a joint statement of four named county leaders, signed as a member of the Washington County board in Oregon, a statement on the leaked Supreme Court draft that would overturn Roe v. Wade; the page lists the signers by name. \"A law that has been upheld\" is Roe v. Wade, so the statement asks Congress to pass a law that keeps Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Pam Treece\" Washington County Commissioner Oregon campaign website issues abortion life reproductive rights; \"Pam Treece\" Washington County Commissioner Oregon candidate questionnaire voter guide answers abortion exceptions weeks; \"Pam Treece\" Washington County Commissioner Oregon abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 5 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

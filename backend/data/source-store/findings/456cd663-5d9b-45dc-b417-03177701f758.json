@@ -1,6 +1,48 @@
 {
   "politician_id": "456cd663-5d9b-45dc-b417-03177701f758",
-  "findings": [],
+  "findings": [
+    {
+      "id": "dac0dd34ca891e6b572d87b3734bfcc3331b7069cb50a160ef842d37e3c50b7a",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kmox/news/local/sam-page-hopes-to-use-arpa-funds-for-reproductive-healthcare",
+      "date": "2022-06-29",
+      "date_precision": "day",
+      "passage": "legal, safe, accessible and affordable.",
+      "note": "As St. Louis County Executive, quoted on how he believes abortion should be, after Roe was overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fc904040d21d6fc8f77e512ff987d698eaedbb7cca464ade695861206b534de3",
+      "kind": "record",
+      "url": "https://www.audacy.com/kmox/news/local/sam-page-hopes-to-use-arpa-funds-for-reproductive-healthcare",
+      "date": "2022-06-29",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "As County Executive, announced plan to use $1 million of ARPA funds for travel, lodging and child care for out-of-state abortion care; needed County Council approval.",
+      "note": "As County Executive, announced plan to use $1 million of ARPA funds for travel, lodging and child care for out-of-state abortion care; needed County Council approval. The page says: St. Louis County Executive Sam Page announced plans to release $1 million in ARPA funds to aid women seeking abortion services out of state.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +88,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sam Page\" St. Louis County County Executive Missouri campaign website issues abortion life reproductive rights; \"Sam Page\" St. Louis County County Executive Missouri candidate questionnaire voter guide answers abortion exceptions weeks; \"Sam Page\" St. Louis County County Executive Missouri abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 6 opened, 9 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

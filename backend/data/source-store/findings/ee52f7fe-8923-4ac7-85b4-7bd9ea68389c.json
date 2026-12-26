@@ -42,6 +42,46 @@
         "fetched_at": "2026-12-24T07:50:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c459e8bfc53cec4076d7a965834e86b5329378b6729dc81155d544f530f7145b",
+      "kind": "own-words",
+      "url": "https://danecounty.gov/PressDetail/11168",
+      "date": "2022-11",
+      "date_precision": "month",
+      "passage": "The US Supreme Court's decision to overturn Roe v. Wade combined with Wisconsin’s arcane, 1849 abortion ban has created confusion for people’s reproductive health care decisions,",
+      "note": "Statement as Dane County Board Chair on budget funding for reproductive health patient navigators.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cf0b68800dd74763fd3a385ddb4cec9b91e9f5718c953a0b0b7c1647c0ffc12f",
+      "kind": "own-words",
+      "url": "https://danecounty.gov/PressDetail/11147",
+      "date": "2022-09",
+      "date_precision": "month",
+      "passage": "The unprecedented actions by the Supreme Court earlier this year have taken away reproductive care rights. We need to do what we can to fight for these rights, including by not condoning the actions of others the County works with,",
+      "note": "Statement as Dane County Board Chair on an ordinance amendment limiting county contracts with entities investigating or prosecuting abortion care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -89,6 +129,19 @@
       "found": 2,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Patrick Miles\" Dane County County Board Supervisor Wisconsin campaign website issues abortion life reproductive rights; \"Patrick Miles\" Dane County County Board Supervisor Wisconsin candidate questionnaire voter guide answers abortion exceptions weeks; \"Patrick Miles\" Dane County County Board Supervisor Wisconsin abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 10 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

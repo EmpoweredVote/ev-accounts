@@ -1,6 +1,68 @@
 {
   "politician_id": "96e0a7f2-ed52-4248-9bd6-f9dea38ddf3d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e2700785cb53f0c077910c43d8d2593790ea4dbb92aa06c97de0b9078f49855b",
+      "kind": "own-words",
+      "url": "https://www.nashville.gov/departments/mayor/news/mayor-cooper-calls-new-measures-support-womens-health-care-metro-employees",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A week ago, every woman in the Metropolitan Government enjoyed medical benefits that guaranteed access to safe and legal abortion services whenever medically necessary,",
+      "note": "Statement in a Nashville mayor's office release on Metro employee health coverage after the Dobbs decision.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2fc3873b0da9bbc7a34f3c4c87604163f5eb3c53c91d545068ff1d24573d87ef",
+      "kind": "own-words",
+      "url": "https://www.nashville.gov/departments/mayor/news/mayor-cooper-calls-new-measures-support-womens-health-care-metro-employees",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "No one ever wants to endure an agonizing choice, but knowing there was access to reproductive healthcare was of enormous comfort to women everywhere. Last Friday, the Supreme Court unilaterally removed that right and that security. If the Council can provide alternatives for thousands of Metro Government employees who no longer have that choice, we should do just that.",
+      "note": "Same statement, continuing, on the Supreme Court ruling and employee coverage for care out of state.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d2041a514846de1e47d3cc9c821720e955005272d5219e3fe430fc21ea9c3488",
+      "kind": "record",
+      "url": "https://www.nashville.gov/departments/mayor/news/mayor-cooper-calls-new-measures-support-womens-health-care-metro-employees",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "Named as a sponsor of a Metro Council resolution on employee health coverage for out-of-state abortion care; no bill number printed.",
+      "note": "Named as a sponsor of a Metro Council resolution on employee health coverage for out-of-state abortion care; no bill number printed. The page says: Council Members Allen, Porterfield and Evans will sponsor a resolution for Council to consider codifying this request.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +108,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Erin Evans\" Nashville Council Member Tennessee campaign website issues abortion life reproductive rights; \"Erin Evans\" Nashville Council Member Tennessee candidate questionnaire voter guide answers abortion exceptions weeks; \"Erin Evans\" Nashville Council Member Tennessee abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 10 opened, 5 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

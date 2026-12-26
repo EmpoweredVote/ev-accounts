@@ -81,6 +81,27 @@
         "fetched_at": "2026-12-24T08:33:54.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d694a54f72b2e940bea0d06eb1a3f8129586faf94a2621e388fb292929dec24b",
+      "kind": "record",
+      "url": "https://www.audacy.com/kmox/news/local/st-louis-county-abortion-travel-bill-fails",
+      "date": "2022-07-20",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted no on the St. Louis County Council bill funding out-of-state travel for abortion (failed 4-3, 2022); page spells first name Sholanda; no bill number printed.",
+      "note": "voted no on the St. Louis County Council bill funding out-of-state travel for abortion (failed 4-3, 2022); page spells first name Sholanda; no bill number printed. The page says: While the Republican men all voted no, so did Democrat Councilwoman Sholanda Webb, who expressed concern about tying up money for infant nutrition in what she thinks is a likely lawsuit over using federal ARPA money in support of abortions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -128,6 +149,19 @@
       "found": 4,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Shalonda Webb\" St. Louis County Council Member Missouri campaign website issues abortion life reproductive rights; \"Shalonda Webb\" St. Louis County Council Member Missouri candidate questionnaire voter guide answers abortion exceptions weeks; \"Shalonda Webb\" St. Louis County Council Member Missouri abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 1 opened, 8 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

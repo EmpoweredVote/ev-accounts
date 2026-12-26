@@ -22,6 +22,47 @@
         "fetched_at": "2026-12-24T08:33:54.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8d93451d3f423056c44013365914657357a40493d608af3e1321a2ec4fe39568",
+      "kind": "own-words",
+      "url": "https://www.stlamerican.com/?p=216562",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "“I do not want to go back to the days where poor pregnant people are doing abor",
+      "note": "Quoted in St. Louis American on Board of Aldermen resolution declaring a reproductive health care safe zone; the page text is cut off mid-word.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "111a4d055a993185d7a2ebb52aca1d9d7e37d281ec60b8bf3ae7261b3ed2d5db",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/ordinances/ordinance.cfm?ord=71880",
+      "date": "2024",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Co-sponsor of St. Louis Board Bill 36 of 2024 (Ordinance 71880), which ended the old city rules on abortion. The page names no point in pregnancy.",
+      "note": "Co-sponsor of St. Louis Board Bill 36 of 2024 (Ordinance 71880), which ended the old city rules on abortion. The page names no point in pregnancy. The page says: repeals Chapter 11.28 of the Revised Code of the City of St. Louis pertaining to Abortions",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -68,6 +109,19 @@
       "found": 1,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sharon Tyus\" St. Louis Alderman Missouri campaign website issues abortion life reproductive rights; \"Sharon Tyus\" St. Louis Alderman Missouri candidate questionnaire voter guide answers abortion exceptions weeks; \"Sharon Tyus\" St. Louis Alderman Missouri abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 10 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

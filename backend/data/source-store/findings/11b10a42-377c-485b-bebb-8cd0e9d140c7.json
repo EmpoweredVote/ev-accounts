@@ -1,6 +1,48 @@
 {
   "politician_id": "11b10a42-377c-485b-bebb-8cd0e9d140c7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "78177453e5ac9b4839df7e5492cb9a061d508e91f2d5bbd00835b47968880349",
+      "kind": "record",
+      "url": "https://www.newschannel5.com/news/metro-council-supports-call-for-employee-health-coverage-to-include-abortion-access",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "yea",
+      "motion": "abstained from the Metro Council vote on a resolution asking for employee health coverage to include out-of-state abortion care (after Dobbs decision).",
+      "note": "abstained from the Metro Council vote on a resolution asking for employee health coverage to include out-of-state abortion care (after Dobbs decision). The page says: Councilwoman Joy Styles abstained from the vote because of a board affiliation.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fe83e18e8bcf646a6b8cc06b11dc5210c3b985a3deb612db2dfa57ba72e8d889",
+      "kind": "own-words",
+      "url": "https://www.nashvillescene.com/news/pithinthewind/on-first-reading-reproductive-rights-and-infighting/article_f0dfb190-08a5-11ed-bb64-c3a862ef3774.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "women that need a voice and need assistance,",
+      "note": "Words quoted in a news recap of her floor speech before she abstained on the resolution on employee coverage for care unavailable in Tennessee, including abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +88,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Joy Styles\" Nashville Council Member Tennessee campaign website issues abortion life reproductive rights; \"Joy Styles\" Nashville Council Member Tennessee candidate questionnaire voter guide answers abortion exceptions weeks; \"Joy Styles\" Nashville Council Member Tennessee abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 6 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

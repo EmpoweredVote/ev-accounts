@@ -44,6 +44,27 @@
         "fetched_at": "2026-12-24T08:33:54.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "111a4d055a993185d7a2ebb52aca1d9d7e37d281ec60b8bf3ae7261b3ed2d5db",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/ordinances/ordinance.cfm?ord=71880",
+      "date": "2024",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Co-sponsor of St. Louis Board Bill 36 of 2024 (Ordinance 71880), which ended the old city rules on abortion. The page names no point in pregnancy.",
+      "note": "Co-sponsor of St. Louis Board Bill 36 of 2024 (Ordinance 71880), which ended the old city rules on abortion. The page names no point in pregnancy. The page says: repeals Chapter 11.28 of the Revised Code of the City of St. Louis pertaining to Abortions",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -90,6 +111,19 @@
       "found": 2,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Daniela Velazquez\" St. Louis Alderman Missouri campaign website issues abortion life reproductive rights; \"Daniela Velazquez\" St. Louis Alderman Missouri candidate questionnaire voter guide answers abortion exceptions weeks; \"Daniela Velazquez\" St. Louis Alderman Missouri abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 11 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

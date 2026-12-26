@@ -223,6 +223,48 @@
         "fetched_at": "2026-12-24T12:56:53Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "77d88bc6f430c502927b5f093d3abdd37da2fd8340cfc7d715084e389652aaaa",
+      "kind": "record",
+      "url": "https://www.inquirer.com/news/nation-world/abortion-laws-prosecutors-will-not-criminalize-larry-krasner-josh-shapiro-20201015.html",
+      "date": "2020-10",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "signed, as Philadelphia District Attorney, a joint statement of prosecutors saying they would not prosecute under new antiabortion laws; statement cites Roe.",
+      "note": "signed, as Philadelphia District Attorney, a joint statement of prosecutors saying they would not prosecute under new antiabortion laws; statement cites Roe. The page says: women have a right to make decisions about their own medical care including, but not limited to, seeking an abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f662ca33f706f17f7f65c205b7fd01db5f59c02d5acf2d324047373b37df1049",
+      "kind": "record",
+      "url": "https://www.inquirer.com/news/nation-world/abortion-laws-prosecutors-will-not-criminalize-larry-krasner-josh-shapiro-20201015.html",
+      "date": "2020-10",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "same joint prosecutors' statement he signed, on the decision not to prosecute abortions.",
+      "note": "same joint prosecutors' statement he signed, on the decision not to prosecute abortions. The page says: would hold even if the protections of Roe v. Wade were to be eroded or overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -308,6 +350,19 @@
       "found": 4,
       "at": "2026-12-24T12:56:53Z",
       "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Larry Krasner\" Philadelphia District Attorney Pennsylvania campaign website issues abortion life reproductive rights; \"Larry Krasner\" Philadelphia District Attorney Pennsylvania candidate questionnaire voter guide answers abortion exceptions weeks; \"Larry Krasner\" Philadelphia District Attorney Pennsylvania abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 7 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

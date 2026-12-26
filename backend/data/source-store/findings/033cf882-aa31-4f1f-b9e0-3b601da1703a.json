@@ -1,6 +1,27 @@
 {
   "politician_id": "033cf882-aa31-4f1f-b9e0-3b601da1703a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "76823bf6e5e1d0333a8c53afe421762929aa483b9498cb7526217aa7c32e87c4",
+      "kind": "own-words",
+      "url": "https://thenevadaglobe.com/?p=87327",
+      "date": "2024-11-04",
+      "date_precision": "day",
+      "passage": "take away your right to a safe and legal abortion.",
+      "note": "Phrase from his 2024 campaign mailers as described by a news site, saying his opponent wants to do this.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michael Naft\" Clark County Commissioner Nevada campaign website issues abortion life reproductive rights; \"Michael Naft\" Clark County Commissioner Nevada candidate questionnaire voter guide answers abortion exceptions weeks; \"Michael Naft\" Clark County Commissioner Nevada abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 7 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }

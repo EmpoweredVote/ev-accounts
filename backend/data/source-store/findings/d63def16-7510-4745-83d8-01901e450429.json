@@ -81,6 +81,86 @@
         "fetched_at": "2026-12-22T19:35:44Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9f3fa5994ca16c696cb2bbf41bab6bed5f9d75afb7cef2f944eecddab09435d9",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/boston/news/boston-mayor-michelle-wu-abortion-roe-vs-wade",
+      "date": "2022-05-03",
+      "date_precision": "day",
+      "passage": "Laws restricting reproductive rights aren't effective in reducing the number of abortions, they only make them less safe,",
+      "note": "Said as Mayor of Boston at State House event after leaked draft opinion on Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "28be4624b28b26502636b0297b953e9c3d14e9641bd0a89794ea93f3277e762f",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/boston/news/boston-mayor-michelle-wu-abortion-roe-vs-wade",
+      "date": "2022-05-03",
+      "date_precision": "day",
+      "passage": "Abortion care is health care. Reproductive justice is gender justice, is queer justice, is justice. It has been a fight to get here and it will take a fight to keep going.",
+      "note": "Said as Mayor of Boston at State House event on the leaked draft opinion on Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cd8848df2a45f7d512d630e4bb3054818ae1e2ece6f3745b9220d539a31c2673",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/boston/news/boston-mayor-michelle-wu-abortion-roe-vs-wade",
+      "date": "2022-05-03",
+      "date_precision": "day",
+      "passage": "Reproductive freedom touches each and every one of us,",
+      "note": "Said as Mayor of Boston at State House event on the leaked draft opinion on Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "84578fd66d19cfebec60de0d130a88e105601ee96b53ccf16749f7bc4b8f0fee",
+      "kind": "own-words",
+      "url": "https://freebeacon.com/elections/leading-boston-mayoral-candidate-backs-paid-family-leave-for-abortions/",
+      "date": "2021-08-30",
+      "date_precision": "day",
+      "passage": "[City council members] are revising those rules to make sure we are clear about including pregnancy loss and termination as well,",
+      "note": "Said as Boston city councilor and mayoral candidate at a campaign event, about extending paid family leave to cover abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -127,6 +207,19 @@
       "found": 1,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michelle Wu\" Boston Mayor Massachusetts campaign website issues abortion life reproductive rights; \"Michelle Wu\" Boston Mayor Massachusetts candidate questionnaire voter guide answers abortion exceptions weeks; \"Michelle Wu\" Boston Mayor Massachusetts abortion interview OR debate OR statement ban weeks exceptions Roe viability); 20 pages listed, 15 opened, 5 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
     }
   ]
 }
