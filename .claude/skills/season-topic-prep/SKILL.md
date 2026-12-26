@@ -118,7 +118,7 @@ one that does not plainly carry is a one-person case), propose RULINGS.md lines 
 ## Stage 5 — code everyone
 
 After Stage 4, follow [STAGE5.md](STAGE5.md): build the roster of everyone the topic applies to, pre-fill from the
-roll calls on file, search each person once (own words for everyone), code from the saved findings, and stop at the
+roll calls on file, one search round per person (own words for everyone), code from the saved findings, and stop at the
 early check after federal and two or three contrasting states. 🔴 No database write before the early check passes;
 then `desk.py write --auto` writes each batch when its check sets hold.
 

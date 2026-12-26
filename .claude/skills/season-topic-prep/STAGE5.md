@@ -42,6 +42,9 @@ open) is in its legislature profile, `backend/data/legislatures/<xx>.json` (`leg
 shared by every topic: the cards print it, and it fills the write recipe and the per-state notes. Session A writes
 or refreshes it at hand-over. 🔴 It holds facts about the legislature only: never a topic, a rung, a ruling or a person.
 
+**Who runs what:** the step runner (SKILL.md "Who runs the steps") drives a topic; inside a step, the desk and its legs
+drive one state.
+
 **Slim sessions (ruling 2026-12-03, RULINGS.md "Stage 5 runs only as slim sessions").** Every Stage 5 run is a slim
 session, never a desktop one, started and resumed by a small desk session that runs in a terminal (`desk.py slim`): `session_card.py desk` writes the desk's card, and `leg.py` starts each leg (tools README,
 "slim"). A slim session cannot ask the runner anything: it ends with a question file, which the desk puts on
@@ -55,6 +58,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
 
 ## Hard rules
 
+- 🔴 **At the start of each step, read its part of [reference/stage5-checks.md](reference/stage5-checks.md)**: the checks by
+  moment, from 173 lessons.
 - 🔴 **No database write before the early check passes.** Findings and codes stay in the research folder and the
   source store until then, so a rung fix or a split leaves no draft-season rows to undo (the `batch-write` check set
   enforces it). After it passes, each batch is written and approved when its check sets hold (`auto_yes.py`, ruling
@@ -70,7 +75,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   them `doesnt-fit` (class `nay-only`, tag `direction-only`) before anyone is called `no-stance`. On ranked-choice-voting
   464 people were about to read as "we found nothing" while we held their No votes. Check each No against the saved
   official page. On a motion to accept a report **against** a bill, a No keeps the bill alive: say so in those words.
-- **Search each person once per topic per season.** Everyone on the roster gets an own-words search, including
+- **One search round per person, per topic, per season.** A round can hold several differently worded searches; the topic's
+  NEXT file says how many (guns: three for state and federal people, because one search missed 25 of 100). Everyone on the roster gets an own-words search, including
   people a vote on file already places: a vote saves the record search, not the own-words search.
   Before leaving someone out because another person won the seat, match winners whose race row has no politician id by
   name within the same government: gun-policy had left out 12 re-elected officials as "seat won by ?" (2026-12-24).
@@ -181,8 +187,9 @@ School board members: follow [reference/school-board-search.md](reference/school
 npm run topic:stage5-find --prefix backend -- next --topic <key> --season draft --unit federal --size 20 --roster <abs>/stage5/roster.tsv --out <abs>/stage5/batches/federal-01.tsv
 ```
 
-Brief one `source-collector` subagent per person with [templates/BRIEF-stage5-find.md](templates/BRIEF-stage5-find.md),
-each writing `stage5/raw/find/<politician_id>.json`. Run them in parallel. Then import:
+For many people, searchers save addresses and a script opens the pages. For federal and single people, brief one
+`source-collector` subagent per person with [templates/BRIEF-stage5-find.md](templates/BRIEF-stage5-find.md),
+each writing `stage5/raw/find/<politician_id>.json`. Start two, read the token count, then go on in groups. Then import:
 
 ```bash
 npm run topic:stage5-find --prefix backend -- import --topic <key> --season draft --dir <abs>/stage5/raw/find --roster <abs>/stage5/roster.tsv

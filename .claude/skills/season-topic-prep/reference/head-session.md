@@ -25,7 +25,7 @@ things that were built (trail D128).
 - Start evidence collectors two at a time and read the token count after each pair. Six started at once on 2026-12-22
   passed their stop by 95,000 tokens, because a stop cannot act on work already running. The same holds for coders and
   checkers: seven coders at once used 1.13 million tokens against an estimate of 420,000 (2026-12-23), because each
-  re-reads the codebook and rulings. Count about 160,000 tokens for each Opus coder batch, whatever its size, and put
+  re-reads the codebook and rulings. Count 220,000 to 330,000 tokens for each Opus coder batch, whatever its size (cost table: [stage5-checks.md](stage5-checks.md)), and put
   small units together in fewer batches. The first lines of every
   collector brief are the fetch rules: one known document at a time, no loops over a portal, robots respected.
 - Before a model wave, write its retry file and size the wave to the usage window. On 2026-12-16, 104 of 502 reader
