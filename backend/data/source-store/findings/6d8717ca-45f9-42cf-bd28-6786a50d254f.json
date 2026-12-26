@@ -260,6 +260,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0d1d00923191cc28e0a1ecdf27e78fb45235a2c3aeb6dd701015074c4a3504be",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S1563",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MA-S-1563-2025",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of MA-S-1563-2025. What the bill does: It removes the state's limit at 24 weeks and leaves later abortions to the physician's judgment.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
