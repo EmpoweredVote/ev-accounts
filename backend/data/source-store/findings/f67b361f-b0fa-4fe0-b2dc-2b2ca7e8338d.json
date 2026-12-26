@@ -1,6 +1,29 @@
 {
   "politician_id": "f67b361f-b0fa-4fe0-b2dc-2b2ca7e8338d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "641b39a8c1415ec02b92b9d66a30de69087df02abe0fc2e16a308fade519c90f",
+      "kind": "record",
+      "url": "https://smcacre.gov/system/files/migrated/acre/38_sov.pdf",
+      "date": "2020-12-03",
+      "date_precision": "day",
+      "passage": "I did canvass the results of the votes cast in the General Election held in said County on November 3, 2020, for measures and contests that were submitted to the vote of the voters, and that the Statement of Votes Cast, to which this certificate is attached is full, true, and correct.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Certificate of the county's own results, signed as registrar of voters of San Mateo County.",
+      "note": "Certificate of the county's own results, signed as registrar of voters of San Mateo County.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "voter guides and debates (2020-election step 56)",
+        "fetched_at": "2026-12-24T13:18:16.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

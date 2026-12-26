@@ -1,6 +1,47 @@
 {
   "politician_id": "2efb2f25-ca8b-4fd6-b733-891e27724e67",
-  "findings": [],
+  "findings": [
+    {
+      "id": "34d025a5bb9cd3622d812726aa3ace707f80c35e1485fe13fedb63ad589c86c8",
+      "kind": "own-words",
+      "url": "https://thephiladelphiacitizen.org/how-lisa-deeley-saved-democracy/",
+      "date": "2020-11",
+      "date_precision": "month",
+      "passage": "It’s how the chips fell",
+      "note": "As chair of the city commissioners who ran the count in Philadelphia, about the days in which its votes were counted.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "voter guides and debates (2020-election step 56)",
+        "fetched_at": "2026-12-23T22:56:59.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "351dbd234a201461a102414c31f8243c825618a63b21422b37c3efa5574b57d8",
+      "kind": "own-words",
+      "url": "https://thephiladelphiacitizen.org/how-lisa-deeley-saved-democracy/",
+      "date": "2020-11",
+      "date_precision": "month",
+      "passage": "We were just churning it out, and we turned the votes in and how they come out, they come out.",
+      "note": "As chair of the city commissioners who ran the count in Philadelphia, about the days in which its votes were counted.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "voter guides and debates (2020-election step 56)",
+        "fetched_at": "2026-12-23T22:56:59.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
