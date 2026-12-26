@@ -39,6 +39,7 @@ import { readQuoteChecks } from './lib/stage5QuoteCheck.js';
 import { parseRosterTsv } from './lib/stage5Roster.js';
 import { applyBatch, applyBlocker, assertDraftSeason, planBatch, refusePassagesNotOnPage } from './lib/stage5Write.js';
 import { refuseWriteInSlimSession } from './lib/noWriteGuard.js';
+import { refusingBarred } from './lib/barredSites.js';
 
 const backendDir = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 loadBackendEnv(backendDir);
@@ -115,7 +116,7 @@ async function main(): Promise<number> {
 
     const planned = planBatch(codes, findings, checks, { seasonId: season.id, names });
     const verify = !hasFlag(process.argv, '--no-verify-pages');
-    const plan = verify ? await refusePassagesNotOnPage(planned, fetchPage) : { ...planned, unchecked: [] };
+    const plan = verify ? await refusePassagesNotOnPage(planned, refusingBarred(fetchPage)) : { ...planned, unchecked: [] };
     if (csvOut) writeFileSync(csvOut, plan.researchCsv, { flag: 'wx' });
 
     const by = (o: string) => plan.outcomes.filter((x) => x.outcome === o).length;
