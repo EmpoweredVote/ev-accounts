@@ -771,6 +771,31 @@
           "sha256": "6937364286e58926c3c64513576e0ea4422375df4269ddd576d44e3c556c08b1"
         }
       }
+    },
+    {
+      "id": "3acc1294c1a6eb83dc3ef121fdbfda8316a83e38bc18bcdfe42a1efe7a43cd09",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20152016/154275",
+      "date": "2016-01-11",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-731-2015",
+      "act": "sponsor",
+      "note": "Named as a sponsor on the first page of the bill as introduced (\"Kendrick of the 93rd\").",
+      "subjects": [
+        "ban on types of guns or magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 55",
+        "fetched_at": "2026-12-26T23:18:14.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s114/bills/GA-HB-731-2015.introduced.txt",
+          "sha256": "389f6b69cf942b8805c1b55dd3b784bd148d4edd8f96ffbb57c9f60d004b2b27"
+        }
+      }
     }
   ],
   "searches": [

@@ -1,0 +1,37 @@
+{
+  "id": "TX-SB-163-2021",
+  "scope": "state:tx",
+  "title": "SB 163 (2021): national instant criminal background check for certain firearm transfers",
+  "urls": [
+    "https://capitol.texas.gov/tlodocs/87R/billtext/html/SB00163I.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "{+A person may not sell or otherwise transfer a firearm to another person unless:+}\n{+the person is a licensed firearms dealer;+}\n{+the person sells or transfers the firearm to a licensed firearms dealer; or+}\n{+before the firearm is delivered to the person to whom the firearm is being sold or transferred, the person selling or transferring the firearm delivers the firearm to a licensed firearms dealer to retain possession of the firearm until the dealer conducts a national instant criminal background check+}",
+  "sponsors": [
+    {
+      "name": "César Blanco",
+      "politician_id": "32608fd7-5038-4474-bfa9-7392b5e0eb80",
+      "role": "author",
+      "version": "as filed, printed on the bill"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.7",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "gun-policy Stage 5 step 55",
+    "fetched_at": "2026-12-26T23:18:14.000Z",
+    "method": "curl",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s114/bills/TX-SB-163-2021.introduced.txt",
+      "sha256": "81f0069bde1ed431f6a8e423e5c8f72ec52141fd6ebb5a245f025e2224569917"
+    }
+  }
+}

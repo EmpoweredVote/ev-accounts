@@ -1,0 +1,59 @@
+{
+  "id": "GA-HB-731-2015",
+  "scope": "state:ga",
+  "title": "HB 731 (2016): prohibit certain assault weapons, large capacity magazines, armor-piercing bullets and incendiary .50 caliber bullets",
+  "urls": [
+    "https://www.legis.ga.gov/api/legislation/document/20152016/154275"
+  ],
+  "version": "as-filed",
+  "operative_text": "{+No person shall possess, distribute, transport, transfer, or sell any assault weapon.+}\n{+Any person who possesses a large capacity magazine on or after January 1, 2017, that was obtained by such person on or after July 1, 2016, shall be guilty of a felony.+}\n{+Notwithstanding Code Sections 16-11-115 and Code Section 16-11-116, any person who possesses any assault weapon or large capacity magazine on July 1, 2016, shall have until October 31, 2016, to accomplish any of the following actions without any prosecution under the law:+}",
+  "sponsors": [
+    {
+      "name": "Mary Margaret Oliver",
+      "politician_id": "96b4b0dd-d110-4c17-9554-f17b05d03604",
+      "role": "prime",
+      "version": "as filed, printed on the bill"
+    },
+    {
+      "name": "Stacey Abrams",
+      "role": "prime",
+      "version": "as filed, printed on the bill"
+    },
+    {
+      "name": "Carolyn Hugley",
+      "politician_id": "f2434780-8004-48e5-a1e8-27e9dcfe41ce",
+      "role": "prime",
+      "version": "as filed, printed on the bill"
+    },
+    {
+      "name": "Pat Gardner",
+      "role": "prime",
+      "version": "as filed, printed on the bill"
+    },
+    {
+      "name": "Dar'shun Kendrick",
+      "politician_id": "a5d958a7-ea85-4abb-a02b-66d3fa20d2f1",
+      "role": "prime",
+      "version": "as filed, printed on the bill"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.7",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "gun-policy Stage 5 step 55",
+    "fetched_at": "2026-12-26T23:18:14.000Z",
+    "method": "curl",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s114/bills/GA-HB-731-2015.introduced.txt",
+      "sha256": "389f6b69cf942b8805c1b55dd3b784bd148d4edd8f96ffbb57c9f60d004b2b27"
+    }
+  }
+}
