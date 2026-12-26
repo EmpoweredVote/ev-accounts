@@ -570,6 +570,31 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5ccad62113b4bcf9a5360aba0ba025d17798fc6c5010bcb23b55cf4af371f189",
+      "kind": "record",
+      "url": "https://data.capitol.hawaii.gov/sessions/session2023/bills/SB1_.PDF",
+      "date": "2023-03-07",
+      "date_precision": "day",
+      "instrument_id": "HI-SB-1-2023",
+      "act": "nay",
+      "motion": "Third Reading of SB 1 SD 2 (Stand. Com. Rep. No. 1079)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI Senate, Third Reading of SB 1 SD 2 (Stand. Com. Rep. No. 1079), 2023-03-07: nay (tally 22–3); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

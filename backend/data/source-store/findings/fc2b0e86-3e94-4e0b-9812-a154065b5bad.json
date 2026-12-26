@@ -81,6 +81,31 @@
         "fetched_at": "2026-12-24T12:56:53Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "32d5fdf9ece1846487fc64bbe36dde4bec63346d606db131535f62bb95888bac",
+      "kind": "record",
+      "url": "https://legislature.vermont.gov/bill/status/2020/H.57",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "VT-H-57-2019",
+      "act": "sponsor",
+      "motion": "Listed sponsor of H.57 (2019), Act 47",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "As a state representative, listed sponsor of Vermont H.57 (2019), which became Act 47. It declares a fundamental right to have an abortion and forbids public bodies to restrict it. The act names no point in pregnancy, and says that Vermont then had no legal restrictions on abortion.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

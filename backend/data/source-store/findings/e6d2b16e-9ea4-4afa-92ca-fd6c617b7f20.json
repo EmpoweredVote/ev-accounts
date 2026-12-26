@@ -1,6 +1,27 @@
 {
   "politician_id": "e6d2b16e-9ea4-4afa-92ca-fd6c617b7f20",
-  "findings": [],
+  "findings": [
+    {
+      "id": "342d64e182dd97e936c9baac4cf9f8acb67ce8447935cf6460acaba6f5c2861c",
+      "kind": "own-words",
+      "url": "https://wellmanformo.com/policy",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Whether someone is deciding when and how to build a family or working with doctors to determine the right care for their child, those decisions belong with families, patients, and their doctors, not politicians.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-26. The page does not use the word abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

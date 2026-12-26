@@ -1,6 +1,27 @@
 {
   "politician_id": "09a94867-ea68-4a53-89cb-c89485119a9c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7b4c558b056a54d1f7a86a300a45ff955c15eaf59c182298bb65f98355127c10",
+      "kind": "own-words",
+      "url": "https://www.eileenforcolorado.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Keep the government out of your personal healthcare decisions and your doctor’s office, because I believe in our right to privacy and the freedom to make our own decisions",
+      "note": "Own words on the campaign platform page, opened on 2026-12-26. The page does not use the word abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

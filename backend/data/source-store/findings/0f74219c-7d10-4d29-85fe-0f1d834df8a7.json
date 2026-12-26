@@ -109,6 +109,48 @@
         "fetched_at": "2026-11-13T01:27:26.497Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6a6353d029530de56185503f8f00f1c548f08ad1b455536d19c00e11e89b948c",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2015223",
+      "date": "2015-05-13",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "H R 36, Pain-Capable Unborn Child Protection Act: On Passage",
+      "note": "Voted No in the U.S. House on H.R. 36, the Pain-Capable Unborn Child Protection Act, a ban on abortion at 20 weeks after fertilization, 2015-05-13, on the official page of the House clerk.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "35f3587d7eeb529192fa8f49b2413443ff9664db05a295c2ddae1b2187336f40",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2013251",
+      "date": "2013-06-18",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "H R 1797, Pain-Capable Unborn Child Protection Act: On Passage",
+      "note": "Voted No in the U.S. House on H.R. 1797, the Pain-Capable Unborn Child Protection Act, a ban on abortion at 20 weeks after fertilization, 2013-06-18, on the official page of the House clerk.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
