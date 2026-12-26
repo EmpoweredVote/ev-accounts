@@ -24,6 +24,7 @@
 import { stringify } from 'csv-stringify/sync';
 import type { BlankReason } from '../../src/lib/blankReasons.js';
 import { checkCode, type Stage5Code } from './stage5Code.js';
+import { isBareRoot } from './bareSource.js';
 import { bracketEditProblem, namesParty, pageText, passageOnPage, shownSha256, type QuoteCheck } from './stage5QuoteCheck.js';
 import type { SeasonTarget } from './seasonTarget.js';
 import type { Finding, PersonFindings } from './sourceStore.js';
@@ -116,7 +117,8 @@ export function planBatch(
   codes: Stage5Code[],
   findingsByPerson: Map<string, PersonFindings>,
   checks: QuoteCheck[],
-  opts: { seasonId: string; names: Map<string, string> },
+  /** `bareAllowed`: `<politician_id> <topic_key>` of the one-page sites recorded in stance-source-baseline.json. */
+  opts: { seasonId: string; names: Map<string, string>; bareAllowed?: Set<string> },
 ): BatchPlan {
   const outcomes: OutcomeRow[] = [];
   const passages: PassageRow[] = [];
@@ -138,10 +140,16 @@ export function planBatch(
     if (problems.length) { refuse(problems.join('; ')); continue; }
     const name = opts.names.get(pid);
     if (!name) { refuse('not on the roster (no name for research.csv)'); continue; }
-    seen.add(key);
 
     const byId = new Map(pf.findings.map((f) => [f.id, f]));
     const cited = code.finding_ids.map((id) => byId.get(id)!);
+    // CI's check:stance-sources fails such a row on master (PRIMARY_SITE_NO_PATH), after the write; refuse it before.
+    if (code.outcome === 'seated' && cited.length > 0 && cited.every((f) => isBareRoot(f.url)) && !opts.bareAllowed?.has(key)) {
+      refuse(`every source is a bare home page (${[...new Set(cited.map((f) => f.url))].join(', ')}); cite the page or section that carries the words. `
+        + 'If the site has only one page, add the row to data/stance-source-baseline.json (PRIMARY_SITE_NO_PATH) through a PR first');
+      continue;
+    }
+    seen.add(key);
     const searches = pf.searches.filter((s) => s.topic_key === code.topic_key && s.season === code.season);
     const lastSearch = searches.map((s) => s.at).sort().at(-1);
     const researchedOn = day(lastSearch ?? code.coded_at);

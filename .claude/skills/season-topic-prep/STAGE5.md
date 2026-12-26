@@ -1222,6 +1222,9 @@ cannot confirm (`below-threshold`), in this order:
   500 characters of the start of the passage, and a common surname needs the full name.
 - **Name too far away:** cite a longer unbroken passage from the same page that holds the full name. Mark the person's own
   site `own-site` in `<batch>/sources.json`. Use the address the page redirects to.
+- **Only the home page as the source:** link the page or section that carries the words. A placement that cites nothing but
+  a home page turns master red (`check:stance-sources`), so `topic-stage5-write` refuses it. A site with one page and no
+  section links gets one row in `backend/data/stance-source-baseline.json`, merged before the write.
 - **Page empty to our fetcher:** check the site's robots file, then open the page in Playwright, one page at a time.
 - **A 200 is not the page.** Look at the title and the final address: an old link can land on the paper's front page, and a
   "not found" page or an expired site can answer normally.

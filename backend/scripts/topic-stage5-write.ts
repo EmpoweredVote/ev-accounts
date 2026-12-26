@@ -43,6 +43,7 @@ import { refusingBarred } from './lib/barredSites.js';
 
 const backendDir = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 loadBackendEnv(backendDir);
+const BASELINE = join(backendDir, 'data', 'stance-source-baseline.json');
 const flag = (name: string) => readFlag(process.argv, name);
 /** A page as text for the re-check. Not HTML or text (a PDF, say) → throw, so it is listed, never refused. */
 async function fetchPage(url: string): Promise<string> {
@@ -114,7 +115,13 @@ async function main(): Promise<number> {
     const season = await resolveSeasonTarget(seasonSpec, q).finally(() => q('ROLLBACK'));
     assertDraftSeason(season);
 
-    const planned = planBatch(codes, findings, checks, { seasonId: season.id, names });
+    // One-page sites already recorded as exceptions, so a repeat run of such a row is not refused.
+    const baseline = JSON.parse(readFileSync(BASELINE, 'utf8')) as { rows: Record<string, string[]> };
+    const { rows: topicRows } = await q('SELECT id::text AS id FROM inform.compass_topics WHERE topic_key = $1', [topic]);
+    const suffixes = topicRows.map((r) => `:${r.id}:${season.id}`);
+    const bareAllowed = new Set((baseline.rows.PRIMARY_SITE_NO_PATH ?? [])
+      .filter((k) => suffixes.some((s) => k.endsWith(s))).map((k) => `${k.split(':')[0]} ${topic}`));
+    const planned = planBatch(codes, findings, checks, { seasonId: season.id, names, bareAllowed });
     const verify = !hasFlag(process.argv, '--no-verify-pages');
     const plan = verify ? await refusePassagesNotOnPage(planned, refusingBarred(fetchPage)) : { ...planned, unchecked: [] };
     if (csvOut) writeFileSync(csvOut, plan.researchCsv, { flag: 'wx' });
