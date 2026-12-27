@@ -228,6 +228,30 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7d1f2347a8ab68d3fc6b11296b01f0ca747a4043a20acf823e65d77d8f54c655",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2020_House_Meg-Kilcoyne.pdf",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "Do you oppose the expansion of gas pipelines in the state? MK: YES.",
+      "note": "Own answer in the Progressive Massachusetts questionnaire of 2020, as candidate for the Massachusetts House. It is the only question in the questionnaire near drilling or mining.",
+      "subjects": [
+        "gas pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 45",
+        "fetched_at": "2026-12-27T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/search-14/pages/45b572f6d2ae939fff36012b.txt",
+          "sha256": "99624c320a5e854aca33e7246c014db2e7b4dd4f6254906c7cc04f1a8b555b5e"
+        }
+      }
     }
   ],
   "searches": [

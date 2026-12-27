@@ -1,6 +1,32 @@
 {
   "politician_id": "03b5c16a-00c4-4011-9c47-a572453bbb88",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6ab7e804c25acabe68e07fe8f5c22c1c803f83858aba05185c96a3061c7fcbba",
+      "kind": "own-words",
+      "url": "https://www.kiernanformaine.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "He supports an immediate ban on coal as an energy source in Maine.",
+      "note": "Climate Change section of the issues page of the campaign site, as candidate for the Maine House. The page does not speak of mining or drilling.",
+      "subjects": [
+        "ban on coal as an energy source",
+        "climate change"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 45",
+        "fetched_at": "2026-12-27T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step45/pages/050b4ac9cbde31a80691631a.txt",
+          "sha256": "56ec7bfb86423db88d45501d120147797b8626515d533142cca950c2c9ac28d0"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
