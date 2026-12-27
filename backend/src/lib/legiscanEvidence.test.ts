@@ -277,6 +277,36 @@ describe('verifyLegiscanLine', () => {
     expect(verifyLegiscanLine(line('Pat ONeill'), BILL_URL, rec, { fullName: "Pat O'Neill", lastName: "O'Neill" }).verdict).toBe('verified');
     expect(verifyLegiscanLine(line('Kaialii Kahele'), BILL_URL, rec, { fullName: "Gil Kahele", lastName: 'Kahele' }).verdict).toBe('name_not_present');
   });
+  it('takes a checked former surname (Akilah Weber Pierson, printed "Akilah Weber" before 2025) and no other person of it', () => {
+    const sess = '89th Legislature Regular Session';
+    const sp = (id: number, first: string, last: string) => ({ ...person(id, first, last), sponsor_type_id: 2, sponsor_order: id });
+    const bill = (...sponsors: unknown[]) => JSON.stringify({ kind: 'bill', state: 'TX', bill_number: 'HB5337', bills: [{ session_name: sess, sponsors, signed: [] }] });
+    const fits = (rec: string, printed: string, fullName: string, lastName: string) =>
+      verifyLegiscanLine(`LegiScan TX ${sess} HB5337: ${printed} is listed as a cosponsor.`, BILL_URL, rec, { fullName, lastName }).verdict;
+    const rec = bill(sp(1, 'Akilah', 'Weber'), sp(2, 'Shirley', 'Weber'), sp(3, 'Mary', 'Pierson'));
+    expect(fits(rec, 'Akilah Weber', 'Akilah Weber Pierson', 'Pierson')).toBe('verified');
+    expect(fits(rec, 'Shirley Weber', 'Akilah Weber Pierson', 'Pierson')).toBe('name_not_present');
+    expect(fits(rec, 'Mary Pierson', 'Akilah Weber Pierson', 'Pierson')).toBe('name_not_present');
+    expect(fits(rec, 'Akilah Weber', 'Akilah Jones Pierson', 'Pierson')).toBe('name_not_present');
+  });
+
+  it('fits a first name the record splits in two, or prints after an initial, only when no one else of that surname fits (PA 2026-12-26)', () => {
+    const sess = '89th Legislature Regular Session';
+    const sp = (id: number, first: string, last: string, extra: Record<string, unknown> = {}) =>
+      ({ ...person(id, first, last, extra), sponsor_type_id: 2, sponsor_order: id });
+    const bill = (...sponsors: unknown[]) => JSON.stringify({ kind: 'bill', state: 'TX', bill_number: 'HB5337', bills: [{ session_name: sess, sponsors, signed: [] }] });
+    const line = (name: string) => `LegiScan TX ${sess} HB5337: ${name} is listed as a cosponsor.`;
+    const fits = (rec: string, printed: string, fullName: string, lastName: string) => verifyLegiscanLine(line(printed), BILL_URL, rec, { fullName, lastName }).verdict;
+    const rec = bill(sp(1, 'Mary', 'Isaacson', { middle_name: 'Louise' }), sp(2, 'H. Scott', 'Conklin', { name: 'Scott Conklin' }), sp(3, 'Ann', 'Lee'));
+    expect(fits(rec, 'Mary Isaacson', 'MaryLouise Isaacson', 'Isaacson')).toBe('verified');
+    expect(fits(rec, 'Scott Conklin', 'Scott Conklin', 'Conklin')).toBe('verified');
+    // Another second name, and a bare initial, still fit no one; a second Conklin who fits makes it a guess.
+    expect(fits(rec, 'Mary Isaacson', 'MaryAnn Isaacson', 'Isaacson')).toBe('name_not_present');
+    expect(fits(rec, 'Scott Conklin', 'Henry Conklin', 'Conklin')).toBe('name_not_present');
+    const two = bill(sp(2, 'H. Scott', 'Conklin', { name: 'Scott Conklin' }), sp(4, 'Scott', 'Conklin', { name: 'Scott A. Conklin' }));
+    expect(fits(two, 'Scott Conklin', 'Scott Conklin', 'Conklin')).toBe('name_not_present');
+  });
+
   it('fits a person who goes by a middle name, only when no one else of that surname in the record fits (SC 2026-11-14)', () => {
     const sess = '89th Legislature Regular Session';
     const sp = (id: number, first: string, last: string, extra: Record<string, unknown> = {}) =>

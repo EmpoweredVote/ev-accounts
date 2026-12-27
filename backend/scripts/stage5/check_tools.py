@@ -1080,6 +1080,22 @@ def add_fallback_grows_the_source_columns_and_says_what_each_old_page_was(t):
 
 
 @check
+def add_hand_rows_fills_a_batch_that_holds_blanks_only(t):
+    """Fossil fuels, Texas, 2026-12-26: two blanks written again as their own batch. The dry run gives a header and no row,
+    and the tool read the columns from the first row, so it crashed."""
+    os.makedirs(f'{t}/b'); os.makedirs(f'{t}/s/codes'); os.makedirs(f'{t}/f')
+    open(f'{t}/b/research.csv', 'w').write('full_name,topic_key,value,reasoning,evidence_type,blank_reason,source_url_1\n')
+    json.dump({'p1': 'direction-only'}, open(f'{t}/b/hand-rows.json', 'w'))
+    open(f'{t}/s/roster.tsv', 'w').write('politician_id\tfull_name\np1\tAnn Alder\n')
+    json.dump({'reasoning': 'No vote counts.', 'finding_ids': ['a', 'b']}, open(f'{t}/s/codes/p1.json', 'w'))
+    json.dump([{'id': i, 'url': f'https://x.example.org/{i}'} for i in 'abc'], open(f'{t}/f/p1.json', 'w'))
+    run('add_hand_rows.py', f'{t}/b', f'{t}/s', f'{t}/f', '--topic', 'x')
+    r, = read_csv(f'{t}/b/research.csv')
+    assert r['full_name'] == 'Ann Alder' and r['value'] == '0' and r['blank_reason'] == 'direction-only', r
+    assert urls(r) == ['https://x.example.org/a', 'https://x.example.org/b'], urls(r)
+
+
+@check
 def bill_scan_list_for_homelessness_finds_the_bills_that_name_only_the_tool(t):
     """Checked on the 35 bills that match a rung. A first list missed "encamped" (WA SB 5662) and Hawaii's "ohana zones"."""
     os.makedirs(t); titles = {
