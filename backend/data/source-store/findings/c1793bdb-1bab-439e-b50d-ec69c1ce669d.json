@@ -1,6 +1,28 @@
 {
   "politician_id": "c1793bdb-1bab-439e-b50d-ec69c1ce669d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "723a690338efc626431b43f0d44315e49a32b84877b120ff55d36c98801943cc",
+      "kind": "own-words",
+      "url": "https://www.tehachapinews.com/news/officials-say-county-elections-are-safe/article_03cc2292-897e-11ef-9358-8391b5f9176f.html",
+      "date": "2024-10-10",
+      "date_precision": "day",
+      "passage": "Every county that uses Dominion in California, they're all selecting their samples randomly, and so I don't know how — if everything's random — I don't know how only those random items are selected to have votes not change,",
+      "note": "Said to reporters on a tour of the Kern County elections department on October 10, 2024, quoted in the Tehachapi News, a newspaper. Espinoza was answering doubts about the Dominion voting machines that the county uses. The passage does not name the 2020 election. Page read in the browser with Chris on 2026-12-27.",
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "Dominion voting machines"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "page opened in the browser with Chris Andrews (2020-election, T84)",
+        "fetched_at": "2026-12-27T17:02:15Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
