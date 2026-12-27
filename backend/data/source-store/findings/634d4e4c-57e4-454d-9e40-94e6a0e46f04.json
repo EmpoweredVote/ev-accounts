@@ -694,6 +694,26 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5dbc320711a2d399f5a66235864aec4b28c3b94e0868ddde2cfb9136e4bedd7f",
+      "kind": "own-words",
+      "url": "https://www.indianahouserepublicans.com/news/press-releases/culp-pressel-statements-on-gov.-holcomb-deploying-indiana-national-guard-for-texas-border-security-mission/",
+      "date": "2024-02-09",
+      "date_precision": "day",
+      "passage": "The Biden Administration's decision to open the southern border is undermining national security and Texas is on the front lines of this crisis. With illegal immigration reaching a record high, and more and more lethal drugs entering the country, I stand in support of Governor Holcomb's decision to deploy the Indiana National Guard to aid Texas as they work tirelessly to secure and protect their state",
+      "note": "Own quoted statement, as a member of the Indiana House, in a release of the Indiana House caucus on the governor's decision to send 50 members of the Indiana National Guard to the Texas border for ten months.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -826,6 +846,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages saved for other topics",
+        "press releases of the Indiana House caucus",
+        "the page of each quote"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:16:00Z",
+      "by": "border-security closing step, unread leads in saved pages (step 38)"
     }
   ]
 }

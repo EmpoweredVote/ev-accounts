@@ -719,6 +719,26 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d7460f9ac9d132b07bad5f83d6c1069a295957be241804e05389af757adab8a9",
+      "kind": "own-words",
+      "url": "https://www.indianahouserepublicans.com/news/press-releases/sweet-snow-statements-on-gov.-holcomb-deploying-indiana-national-guard-for-texas-border-security-mission/",
+      "date": "2024-02-09",
+      "date_precision": "day",
+      "passage": "I'm proud that Governor Holcomb is sending a strong message that Indiana supports Texas, their sovereignty and their efforts to address the record number of illegal border crossings. Sending some of our dedicated Hoosier guardsmen to help address this national security concern is the right call, especially as the problem continues to negatively affect U.S. taxpayers, law enforcement, government services and more",
+      "note": "Own quoted statement, as a member of the Indiana House, in a release of the Indiana House caucus on the governor's decision to send 50 members of the Indiana National Guard to the Texas border for ten months.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -840,6 +860,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages saved for other topics",
+        "press releases of the Indiana House caucus",
+        "the page of each quote"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:16:00Z",
+      "by": "border-security closing step, unread leads in saved pages (step 38)"
     }
   ]
 }

@@ -1168,6 +1168,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "842f5073dd79a4242ecb36b9ff4f0a0cb099aae43b633d0ab903e88e9c53ba12",
+      "kind": "own-words",
+      "url": "https://patrickhaddon.com/my-vision-mission/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I will work tirelessly to stop illegal immigration, securing our borders to maintain safety and order.",
+      "note": "Own campaign site, for the state House.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1275,6 +1295,22 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages saved for other topics",
+        "press releases of the Indiana House caucus",
+        "the page of each quote"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:16:00Z",
+      "by": "border-security closing step, unread leads in saved pages (step 38)"
     }
   ]
 }
