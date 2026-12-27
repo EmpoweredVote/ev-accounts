@@ -1,6 +1,32 @@
 {
   "politician_id": "bf1901df-040d-4005-86e9-ef3e975295b7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3c9f544b296aad32a05fd0043d09067d708851d68ffaa60cd65297da9d5f3a1c",
+      "kind": "own-words",
+      "url": "https://www.mirandaforward6.com/about/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Explore strategies to increase Tucson’s use of renewable energy and divest from fossil fuels.",
+      "note": "A line in the list of priorities on the campaign site, as candidate for the Tucson City Council.",
+      "subjects": [
+        "fossil fuel divestment",
+        "renewable energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 45",
+        "fetched_at": "2026-12-27T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step27/pages/site-https___www_mirandaforward6_com_about_priorities.txt",
+          "sha256": "2afb2f8fc64dba4f4664e3475362cf88a1f77361d96bd554b16f79059988a64a"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",

@@ -296,6 +296,32 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0e378b9f5bd2ba963f8a75116fa0b6207cdf4ef4726c6ca714cddd4f9f6a38a7",
+      "kind": "record",
+      "url": "https://oag.maryland.gov/News/Documents/pdfs/Washington_v_Trump.pdf",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Washington v. Trump, No. 2:25-cv-00869 (W.D. Wash.): joined the suit against Executive Order 14156, the national energy emergency",
+      "note": "As attorney general of Wisconsin, joined the complaint of 2025-05-09 (15 states) against the national energy emergency order. The court is asked to declare Executive Order 14156 unlawful, to declare that the actions of the Army Corps of Engineers and the Advisory Council on Historic Preservation under it are not in accordance with law, and to stop them \"from issuing permits or other authorizations and/or actions on an emergency basis in implementation of Executive Order 14156\". It does not ask to close any place to drilling or mining. The amended complaint of 2026-01-30 asks the same and adds the Interior Department's emergency procedures; the attorney general is on it too.",
+      "subjects": [
+        "lawsuit against the energy emergency order",
+        "faster energy permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 45",
+        "fetched_at": "2026-12-27T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step45/pages/0b3ccedca4de68a36aed1dbd.txt",
+          "sha256": "49954f5bd71a65c4468ed621046655aa5faf194c6d54be7cad66741f1e3b5de2"
+        }
+      }
     }
   ],
   "searches": [

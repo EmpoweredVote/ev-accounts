@@ -1,6 +1,31 @@
 {
   "politician_id": "5c98f25c-4d32-450c-8428-4e3647cbde4d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "de10ef32c11c81f3c29619504ce1e4dc578eaf82875227a6cd3166b227d04d0f",
+      "kind": "own-words",
+      "url": "https://seattle.gov/council/members/alexis-mercedes-rinck/about-alexis",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "During her time at Syracuse, she became an outspoken advocate for progressive causes, successfully leading efforts to ban hydrofracking in New York State and improve consumer protections.",
+      "note": "Official biography on the council member's own page of the City of Seattle site. It describes work done as a student at Syracuse, before any office. The page gives no year for it and names no bill.",
+      "subjects": [
+        "ban on fracking in New York State"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 45",
+        "fetched_at": "2026-12-27T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step45/pages/72e7b995a76260d20153c84a.txt",
+          "sha256": "415603e8d0447e000cc7d346be890aa51a133e3cff25d74bca70058818053559"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
