@@ -1202,6 +1202,13 @@ summaries". Everything is written to the **draft** season; voters see it when th
 Run from `backend/` with `--profile <stage5>/topic-profile.json`. `<batch>` is a name such as `tx-01`. Each step
 leaves files in `<stage5>/summaries/<batch>/`.
 
+🔴 **Before the two checks are paid for** (fossil-fuels step 39, 2026-12-27: each of these was found after them):
+- **Open every cited link by script.** A "not found" page gets an archived copy on which the quote was seen, a bare home page
+  gets a precise link, and a quote that stands only on Ballotpedia needs `check-survey-passages.ts` or the original page.
+  A changed link changes the finding id, so the codes and drafts must be updated before the texts are assembled.
+- **Read the older pages** that the dry run of `topic-stage5-write.ts` names under "OLDER SEASON PLACED THEM". A council vote
+  or signed act there that is not in our store holds the person: store the official record first.
+
 **When many people did the same thing** (ranked-choice-voting, 2026-12-22: 607 blanks, 41 bills), a script may write the
 draft from one sentence per bill that a person has read against the bill's text, with the name, year and citations filled
 in from the findings. The lint runs on every person. Both checks run on every **different text**: when two checker prompts are

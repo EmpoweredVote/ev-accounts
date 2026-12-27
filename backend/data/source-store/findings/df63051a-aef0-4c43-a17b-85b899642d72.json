@@ -142,27 +142,6 @@
       }
     },
     {
-      "id": "00a46099953f83c843e1af67fec4cbbbdbcbd2bd222b46e78a654a6fe937441e",
-      "kind": "own-words",
-      "url": "https://ballotpedia.org/Claire_Valdez#Campaign_themes",
-      "date": "",
-      "date_precision": "unknown",
-      "passage": "Claire will fight to cut pollution and lower costs by winning a Green New Deal that puts working people in charge of our energy system.",
-      "note": "Campaign platform text quoted on Ballotpedia, livable planet section, as candidate.",
-      "subjects": [
-        "Green New Deal",
-        "fossil fuel pollution"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "fossil-fuels Stage 5 step 23 search",
-        "fetched_at": "2026-12-27T08:14:20.053Z",
-        "method": "curl"
-      }
-    },
-    {
       "id": "4091174b66f05d384b5dca8ee7889963b50981f8f64db9b837e8073692225456",
       "kind": "own-words",
       "url": "https://clairevaldezforcongress.com/",
@@ -179,6 +158,46 @@
       "provenance": {
         "fetched_by": "fossil-fuels Stage 5 step 23 search",
         "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4dc9541d52a1d9ceab6c4a416f689c8a6f99982917adc9b3794b33a59de06e52",
+      "kind": "own-words",
+      "url": "https://clairevaldezforcongress.com/issues/memo/climate",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Retire all fossil fuel-burning power plants by 2035.",
+      "note": "Own campaign site, climate memo, as candidate for Congress. It is about power plants.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 39, page behind a Ballotpedia reprint",
+        "fetched_at": "2026-12-27T15:16:09.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8aff33bcdf5f930f7a8e524b6238f6b35bf92e15312b8d2516fa71150fcbcd31",
+      "kind": "own-words",
+      "url": "https://clairevaldezforcongress.com/issues/memo/climate",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This practice risks increasingly privatizing what should be publicly owned , and could lock in a dependency on coal and natural gas sources that need to be phased out, undermining the just transition to renewable energy that we desperately need.",
+      "note": "Own campaign site, climate memo, as candidate for Congress, on power for data centers.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 39, page behind a Ballotpedia reprint",
+        "fetched_at": "2026-12-27T15:16:09.000Z",
         "method": "curl"
       }
     }
@@ -289,6 +308,33 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "00a46099953f83c843e1af67fec4cbbbdbcbd2bd222b46e78a654a6fe937441e",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Claire_Valdez#Campaign_themes",
+        "date": "",
+        "date_precision": "unknown",
+        "passage": "Claire will fight to cut pollution and lower costs by winning a Green New Deal that puts working people in charge of our energy system.",
+        "note": "Campaign platform text quoted on Ballotpedia, livable planet section, as candidate.",
+        "subjects": [
+          "Green New Deal",
+          "fossil fuel pollution"
+        ],
+        "topic_keys": [
+          "fossil-fuels"
+        ],
+        "provenance": {
+          "fetched_by": "fossil-fuels Stage 5 step 23 search",
+          "fetched_at": "2026-12-27T08:14:20.053Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia only reprints this text; it is not a survey answer. Words from the person's own campaign site are filed from the original page (fossil-fuels Stage 5 step 39).",
+      "at": "2026-12-27T15:16:18Z"
     }
   ]
 }
