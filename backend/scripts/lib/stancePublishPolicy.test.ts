@@ -31,6 +31,16 @@ describe('decidePublish', () => {
   it('sends an unverified row back to research', () => {
     expect(decidePublish({ ...base, verifiedSourceCount: 0 })).toEqual({ action: 're-research', reasons: ['below-threshold'] });
   });
+  it('holds a row whose rung-carrying page did not verify, though another page did (border-security, 2026-12-23)', () => {
+    const held = { action: 're-research', reasons: ['rung-page-unverified'] };
+    expect(decidePublish({ ...base, rungPage: 'unproven' })).toEqual(held);
+    // also a refresh, which would drop the unproven page from the stored row
+    expect(decidePublish({ ...base, existingOpenSeasonValue: 2, rungPage: 'unproven',
+      storedContext: { changed: ['sources'], summaryWritten: false, pendingReview: false } })).toEqual(held);
+    expect(decidePublish({ ...base, verifiedSourceCount: 0, rungPage: 'unproven' })).toEqual({ action: 're-research', reasons: ['below-threshold'] });
+    expect(decidePublish({ ...base, rungPage: 'proven' })).toEqual({ action: 'auto-push' });
+    expect(decidePublish({ ...base, rungPage: 'by-hand' })).toEqual({ action: 'review', reasons: ['rung-page-checked-by-hand'] });
+  });
   it('treats a matching open-season value as a no-op', () => {
     expect(decidePublish({ ...base, existingOpenSeasonValue: 2 })).toEqual({ action: 'unchanged' });
   });

@@ -9,9 +9,10 @@
  *
  * Pure filesystem helpers: no db.js import, no network.
  */
+import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { basename, dirname, join, relative } from 'node:path';
 import { z } from 'zod';
 import { isBarredSite } from './barredSites.js';
 
@@ -490,18 +491,58 @@ export function topicListHash(topicKeys: string[]): string {
 // ---------- merging a staging store ----------
 
 /**
+ * Findings the merge would add to a person's file that the file already held once and no longer holds: somebody took them
+ * out on purpose, and a staging store copied earlier would bring them back (2026-12-23: 7 such entries). Read from the git
+ * history of `toRoot`. `history` is false when the store is in no git folder, so a removal cannot be seen.
+ * A finding a person proved since (method hand-saved) may come back, as from `set_aside`.
+ */
+export function removedOnPurpose(fromRoot: string, toRoot: string): { ids: Map<string, Set<string>>; history: boolean } {
+  const ids = new Map<string, Set<string>>();
+  const adds = new Map<string, Set<string>>();
+  for (const f of walkJson(join(fromRoot, 'findings'))) {
+    const to = join(toRoot, 'findings', basename(f));
+    if (!existsSync(to)) continue;
+    const have = JSON.parse(readFileSync(to, 'utf8')) as PersonFindings;
+    const known = new Set([...have.findings.map((x) => x.id), ...(have.set_aside ?? []).map((x) => x.finding.id)]);
+    const next = (JSON.parse(readFileSync(f, 'utf8')) as PersonFindings).findings.filter((x) => !known.has(x.id) && x.provenance.method !== 'hand-saved');
+    if (next.length) adds.set(basename(f, '.json'), new Set(next.map((x) => x.id)));
+  }
+  if (!adds.size) return { ids, history: true };
+  const git = (...a: string[]) => execFileSync('git', a, { cwd: toRoot, encoding: 'utf8', maxBuffer: 2 ** 30, stdio: ['ignore', 'pipe', 'ignore'] });
+  try { git('rev-parse', 'HEAD'); } catch { return { ids, history: false }; }
+  // The whole folder's history in one read (8 seconds for the repo store), so the size of the batch does not matter.
+  let pid = '';
+  for (const line of git('log', '-p', '--no-renames', '--format=', '-U0', '--', 'findings').split('\n')) {
+    const file = /^diff --git .*\/([^/]+)\.json$/.exec(line);
+    if (file) { pid = file[1]; continue; }
+    const id = /^[-+]\s+"id": "([0-9a-f]{64})"/.exec(line)?.[1];
+    if (id && adds.get(pid)?.has(id)) ids.set(pid, (ids.get(pid) ?? new Set()).add(id));
+  }
+  return { ids, history: true };
+}
+
+/**
  * Merge a staging store (a dry run, or a run that could not commit, writes one with `--root`) into the
  * repo store, by the same rules as the upserts. Dead ends already present (same fields apart from `at`)
  * are not appended again. Validate both first: a broken staging file throws before anything is written
  * for it.
+ *
+ * `removed` (removedOnPurpose) names findings that stay out; `people` limits the findings files to those politician ids,
+ * because a staging store copied from a whole store once rewrote about 3,000 files of other topics (2026-12-23).
  */
-export function mergeStore(fromRoot: string, toRoot: string): { instruments: number; people: number; jurisdictions: number; findings: number; laws: number; deadEnds: number } {
+export function mergeStore(fromRoot: string, toRoot: string, opts: { removed?: Map<string, Set<string>>; people?: Set<string> } = {}): { instruments: number; people: number; jurisdictions: number; findings: number; laws: number; deadEnds: number } {
   const n = { instruments: 0, people: 0, jurisdictions: 0, findings: 0, laws: 0, deadEnds: 0 };
   const load = (f: string) => JSON.parse(readFileSync(f, 'utf8'));
   for (const f of walkJson(join(fromRoot, 'instruments'))) { upsertInstrument(toRoot, InstrumentSchema.parse(load(f))); n.instruments++; }
   for (const f of walkJson(join(fromRoot, 'people'))) { upsertPerson(toRoot, PersonSourcesSchema.parse(load(f))); n.people++; }
   for (const f of walkJson(join(fromRoot, 'jurisdictions'))) { upsertJurisdiction(toRoot, JurisdictionSchema.parse(load(f))); n.jurisdictions++; }
-  for (const f of walkJson(join(fromRoot, 'findings'))) { upsertFindings(toRoot, PersonFindingsSchema.parse(load(f))); n.findings++; }
+  for (const f of walkJson(join(fromRoot, 'findings'))) {
+    const pf = PersonFindingsSchema.parse(load(f));
+    if (opts.people && !opts.people.has(pf.politician_id)) continue;
+    const gone = opts.removed?.get(pf.politician_id);
+    upsertFindings(toRoot, gone ? { ...pf, findings: pf.findings.filter((x) => !gone.has(x.id)) } : pf);
+    n.findings++;
+  }
   for (const f of walkJson(join(fromRoot, 'law'))) { upsertLaw(toRoot, LawSchema.parse(load(f))); n.laws++; }
   const from = storePaths(fromRoot).deadEnds;
   if (existsSync(from)) {
@@ -587,6 +628,12 @@ function setAsideProblems(root: string): { file: string; error: string }[] {
     return (d.findings ?? []).filter((x) => out.has(x.id))
       .map((x) => ({ file: relative(root, f), error: `finding ${(x.id ?? '').slice(0, 12)} is set aside and in use at once; take it out of findings` }));
   });
+}
+
+/** How many files of the store `validateStore` reads. 0 for a folder that is missing or is not a store. */
+export function storeFileCount(root: string): number {
+  return ['instruments', 'people', 'jurisdictions', 'findings', 'law'].reduce((n, d) => n + walkJson(join(root, d)).length, 0)
+    + (existsSync(storePaths(root).deadEnds) ? 1 : 0);
 }
 
 /** Check every file in the store against its schema. Returns one entry per problem file (or line). */

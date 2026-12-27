@@ -72,6 +72,10 @@
  * <dir>/closed-pages.json (ruling 2026-12-24; DRAFT season only, else exit 2): a blank's old-rung pages on a site that
  *   refuses us, whose bill text was read instead, are not looked for (scripts/lib/closedPages.ts). They count as not
  *   examined, so the blank still waits for an approval that names it.
+ * <dir>/rung-carriers.json (topic-stage5-write.ts, 2026-12-26): what carries each seat's rung. A seat whose rung-carrying
+ *   bill or page did not verify is held as re-research (`rung-page-unverified`), even when another page of it verified.
+ *   It is not queued. --rung-page-checked "<Full Name>" (repeatable) says a person opened that page: the row goes to
+ *   review with the reason `rung-page-checked-by-hand`. A name that is not in the batch exits 2.
  * Exit: 0 ok, 1 --apply finished with row errors, 2 usage / unreadable / refused batch.
  *
  * Idempotent: re-running the same batch is safe. Stance writes are season-aware
@@ -137,6 +141,8 @@ import {
 import {
   resolveSeasonTarget, seasonSpecFromArgv, assertBundleSeason, SeasonTargetError, type SeasonTarget,
 } from './lib/seasonTarget.js';
+import { rungProven, type RungCarrier } from './lib/stage5RungCheck.js';
+import { flags as readFlags } from './lib/cliEnv.js';
 import { decidePublish, type Decision, type StoredContextState } from './lib/stancePublishPolicy.js';
 import { planRefresh, textOnlyPlan, applyRefresh, isWrittenSummary, type RefreshPlan, type StoredEvidence } from './lib/stanceRefresh.js';
 import { GATE_CHECK_IDS, checkBlankExaminedFallback, type GateFinding } from './lib/stanceGate.js';
@@ -570,6 +576,12 @@ if (duplicatePairs.length) {
   process.exit(2);
 }
 
+{
+  const known = new Set(stanceRows.map((s) => s.full_name));
+  const strange = process.argv.flatMap((a, i) => (a === '--rung-page-checked' ? [process.argv[i + 1]] : [])).filter((n) => !known.has(n));
+  if (strange.length) { console.error(`ERROR: --rung-page-checked names nobody with a scored row in this batch: ${strange.join(', ')}`); await pool.end(); process.exit(2); }
+}
+
 // ---------------------------------------------------------------- verify
 // Tiered fetch ladder (HTTP → Wayback). No LLM in the loop.
 const fetchSession = createVerificationFetchSession();
@@ -751,6 +763,23 @@ const storedState = new Map<VerifiedRow, StoredContextState>();
   }
 }
 
+// ---------------------------------------------------------------- the page that carries the rung
+const readJson = <T>(f: string): T | null => (existsSync(join(DIR, f)) ? JSON.parse(readFileSync(join(DIR, f), 'utf8')) as T : null);
+const carriers = readJson<({ full_name: string; topic_key: string; value: number } & RungCarrier)[]>('rung-carriers.json');
+if (!carriers) console.log('no rung-carriers.json: whether the page behind each rung verified is NOT checked (topic-stage5-write.ts writes it)');
+const carrierByKey = new Map((carriers ?? []).map((c) => [stanceKey(c.full_name, c.topic_key), c]));
+// A LegiScan or bill-text address that stands for an official page names its bill here (state_legiscan.py).
+const needs = readJson<Record<string, { url: string; instrument?: string }[]>>('legiscan/needs.json') ?? {};
+const rungByHand = new Set(readFlags(process.argv, '--rung-page-checked'));
+function rungPageOf(row: VerifiedRow): 'proven' | 'unproven' | 'by-hand' | undefined {
+  const c = carrierByKey.get(stanceKey(row.stance.full_name, row.stance.topic_key));
+  if (!c || c.value !== row.stance.value) return undefined;
+  const mapped = (needs[row.stance.full_name] ?? []).filter((v) => v.instrument && c.bills.includes(v.instrument)).map((v) => v.url);
+  const verified = row.verifiedSources.map((s) => ({ url: s.url, lines: s.snippets.filter((x) => x.verdict.verdict === 'verified').map((x) => x.snippet) }));
+  if (rungProven({ bills: c.bills, pages: [...c.pages, ...mapped] }, verified)) return 'proven';
+  return rungByHand.has(row.stance.full_name) ? 'by-hand' : 'unproven';
+}
+
 type Decided = { row: VerifiedRow; pid: string | null; tid: string | null; decision: Decision };
 const decided: Decided[] = [...pushable, ...needsReResearch].map((row) => {
   const pid = idByName.get(row.stance.full_name) ?? null;
@@ -768,6 +797,7 @@ const decided: Decided[] = [...pushable, ...needsReResearch].map((row) => {
     autoPushEnabled: AUTO_PUSH,
     humanSavedSourceCount: humanSavedCount.get(row) ?? 0,
     storedContext: storedState.get(row) ?? null,
+    rungPage: rungPageOf(row),
     textOnly: TEXT_ONLY,
   });
   return { row, pid, tid, decision };

@@ -55,6 +55,7 @@
     "The dump splits some members across records: Skip Daly is \"Richard Daly\" in the Assembly (2017-2019) and \"Skip Daly\" in the Senate; Shea Backus and Michelee Cruz-Crawford each have two or three records. Link every record a member votes under.",
     "Members move between chambers often (Dina Neal, Edgar Flores, John Ellison, Lisa Krasner, Robin Titus, Rochelle Nguyen: Assembly, then Senate): match by chamber and years, not by name alone.",
     "The newest Open States dump names the 36th special session (November 2025) folder \"36th_2026_Special_Session\" (NV-900147), not 2025. Members appointed after the 2025 regular session sit in that folder only, so they have no regular-session vote (2026-11-20).",
-    "robots.txt read again 2026-11-20 on www.leg.state.nv.us and archive.leg.state.nv.us (same file): it disallows */Reports/*, */ExhibitDocument/*, *.axd, /AppCF/FiscalNote/29th2015Special and /79th2017, /App/Opinions/* and a lobbyist test page; /App/NELIS and /Session are allowed. One member list fetched: HTTP 200."
+    "robots.txt read again 2026-11-20 on www.leg.state.nv.us and archive.leg.state.nv.us (same file): it disallows */Reports/*, */ExhibitDocument/*, *.axd, /AppCF/FiscalNote/29th2015Special and /79th2017, /App/Opinions/* and a lobbyist test page; /App/NELIS and /Session are allowed. One member list fetched: HTTP 200.",
+    "Votes of 2017, 2026-12-25: Open States links pages under /Reports/, which the site closes to our bot, and the Assembly Journal names only the No votes. The bill site is open for 2017: Bill/AB159/Votes gives the bill key and GetBillVotes the vote key. Put the GetBillVoteMembers address in pairs.csv; the state reader writes the lines."
   ]
 }

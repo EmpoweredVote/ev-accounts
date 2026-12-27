@@ -10,6 +10,8 @@ usage: python3 -I scripts/stage5/rule_impact.py unsupported --stage5 <dir> --sid
 
 --changes  one line per bill: `<bill id><TAB><new rung | none>`; `#` lines are notes. Every bill must be in a
            <stage5>/bill-table-xx.json (backups and parts are not read).
+The topic profile's `"middle_beside_upper": "further-act"` says rung 3 beside 4 or 5 is not two sides: the further act
+decides. A vote named in a row's `per_vote.votes` is read at that vote's own rung, never at the row's.
 --sides    the ladder's two sides, as the topic profile's `sides` ("1,2,3/4,5"). They must split 1..n with no gap and no
            overlap: the plain rule has no middle rung, so sides that leave one (1,2/4,5) are refused (exit 2).
 
@@ -57,7 +59,7 @@ verify  The learning measurement, run after the re-code round: for each person t
 The thresholds below are starting values (2026-12-12). The learning step moves them through step lessons, never by a
 silent edit: a lesson seen in two runs becomes a pull request that changes the number and says why.
 """
-import csv, datetime, glob, json, os, sys
+import csv, datetime, glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, opts
 import bill_table
@@ -88,8 +90,28 @@ def parse_sides(s):
     return lo, hi
 
 
-def plain_seat(rungs, sides):
+def further_act(S):
+    """True when <stage5>/topic-profile.json says `"middle_beside_upper": "further-act"`: rung 3 beside 4 or 5 is not two
+    sides on this topic, the further act decides (2026-12-24: 63 of 86 missed predictions). No setting = two sides."""
+    p = os.path.join(S, 'topic-profile.json')
+    v = json.load(open(p)).get('middle_beside_upper') if os.path.exists(p) else None
+    if v not in (None, 'two-sided', 'further-act'): raise NoVerdict(f'{p}: middle_beside_upper is {v!r}; write "two-sided" or "further-act"')
+    return v == 'further-act'
+
+
+def named_vote(f, row):
+    """The entry of the row's `per_vote.votes` a Yea fits, when it fits exactly one (stage5RecordRule.ts perVoteEntry)."""
+    if (f.get('act') or '').lower() != 'yea': return None
+    note = f.get('note') or ''; ch = re.match(r'\S+ (House|Senate),', note); tally = re.search(r'\(tally ([^)]*)\)', note)
+    key = lambda t: re.sub(r'[^0-9]+', '-', t or '').strip('-')
+    fits = [v for v in (row.get('per_vote') or {}).get('votes') or [] if v.get('date') == f.get('date') and ch and v.get('chamber') == ch.group(1)
+            and (not v.get('tally') or key(v['tally']) == key(tally and tally.group(1)))]
+    return fits[0] if len(fits) == 1 else None
+
+
+def plain_seat(rungs, sides, further=False):
     lo = [r for r in rungs if r in sides[0]]; hi = [r for r in rungs if r in sides[1]]
+    if lo and hi and further: lo = [r for r in lo if r != max(sides[0])]   # the middle rung gives way to a further act
     if lo and hi: return 'two-sided'
     if lo: return min(lo)
     if hi: return max(hi)
@@ -160,13 +182,13 @@ def impact(rows, changes, sides, findings, S, topic, uncoded=frozenset()):
     rung = lambda b: changes[b] if b in changes else rows[b][0].get('rung')
     people, backers, gated = [], {b: [] for b in changes}, {b: [0, 0] for b in changes}
     on_topic, dropped, sg = 0, out_of_scope(S), sponsor_gated(findings, topic)
-    left_out, closed = 0, []
+    left_out, closed, further = 0, [], further_act(S)
     for pid, fs in findings:
         shut = pid in dropped; on_topic += len(fs)
         if shut:
             left_out += 1
             if not isinstance(code_on_file(S, pid), int): continue   # nothing saved that shows
-        counted = set()
+        counted, named = set(), []   # named: rungs of votes the row reads apart, which no change to the row moves
         for f in fs:
             b = f.get('instrument_id')
             a = act_for_bill({**f, 'act': (f.get('act') or '').lower()}) or ''
@@ -175,11 +197,13 @@ def impact(rows, changes, sides, findings, S, topic, uncoded=frozenset()):
             if bill_table.gated(f, topic) or (a in SPONSOR_ACTS and b in sg):
                 if b in changes and not shut: gated[b][0] += 1
                 continue
+            v = named_vote(f, rows[b][0])
+            if v: named.append(v.get('rung')); continue
             counted.add(b)
         hit = sorted(counted & set(changes))
         if not hit: continue
-        before = plain_seat([rows[b][0].get('rung') for b in counted], sides)
-        after = plain_seat([rung(b) for b in counted], sides)
+        before = plain_seat([rows[b][0].get('rung') for b in counted] + named, sides, further)
+        after = plain_seat([rung(b) for b in counted] + named, sides, further)
         code = None if counted & set(uncoded) else code_on_file(S, pid)
         per_vote = any(rows[b][0].get('per_vote') for b in counted)
         p = {'pid': pid, 'changed': hit, 'acts': {b: rows[b][0].get('rung') for b in sorted(counted)}, 'code': code,

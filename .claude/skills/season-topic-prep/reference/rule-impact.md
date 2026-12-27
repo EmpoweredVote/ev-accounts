@@ -19,6 +19,9 @@ changed no seat. Rung review 2 (2026-11-21) had found the same way that one word
      --out <research>/rule-impact-<date>/run.json --log <research>/rule-impact-log.tsv
    ```
 
+   Where the topic reads rung 3 beside 4 or 5 as "the further act decides", put `"middle_beside_upper": "further-act"` in
+   its topic profile first; without it the check calls each such record two-sided.
+
    Exit 0: no warning sign. Exit 1: at least one. Exit 2: bad input.
 3. The first time on a topic, and after any change to the tool, run a positive control first: move one well-backed
    rung 2 bill to rung 4 in a scratch changes file. It must exit 1 with `two-sided`. A check that has never been seen

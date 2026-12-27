@@ -308,6 +308,9 @@ export function aliasesFrom(value: unknown): string[] {
   return out;
 }
 
+/** Words that can stand between two names without being a middle name ("Anthony and Brown"). */
+const NOT_A_MIDDLE_NAME = new Set(['and', 'as', 'at', 'by', 'for', 'from', 'in', 'of', 'on', 'or', 'said', 'says', 'to', 'told', 'versus', 'vs', 'vs.', 'with']);
+
 export function checkNameProximity(args: {
   fullName: string;
   lastName: string;
@@ -343,6 +346,17 @@ export function checkNameProximity(args: {
   const plain = /^([\p{L}'’-]{2,}) \p{L}\.? ([\p{L}'’-]{2,})$/u.exec(fullName.trim());
   if (plain && ` ${window.replace(/[^\p{L}\p{N}]+/gu, ' ')} `.includes(` ${normalizeText(`${plain[1]} ${plain[2]}`).replace(/[^\p{L}\p{N}]+/gu, ' ')} `)) {
     return { verdict: 'verified', matchOffset: matchOffsetInNormalized };
+  }
+
+  // The page prints a middle initial or name that the record shortens or leaves out ("Anthony Brown" / "Anthony G.
+  // Brown", "Anthony G. Brown" / "Anthony Gerald Brown"). A record that knows the middle name must agree with its first
+  // letter; one that does not accepts an initial only, since a full middle name could be another person's.
+  const parts = /^([\p{L}'’-]{2,}) (?:(\p{L})[\p{L}'’-]*\.? )?([\p{L}'’-]{2,})$/u.exec(fullName.trim());
+  if (parts) {
+    const esc = (s: string) => normalizeText(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const middle = parts[2] ? `${esc(parts[2])}(?:[\\p{L}'’-]*\\.?)` : '\\p{L}\\.?';
+    const m = new RegExp(`(?<![\\p{L}\\p{N}])${esc(parts[1])} (${middle}) ${esc(parts[3])}(?![\\p{L}\\p{N}])`, 'u').exec(window);
+    if (m && !NOT_A_MIDDLE_NAME.has(m[1])) return { verdict: 'verified', matchOffset: matchOffsetInNormalized };
   }
 
   // An alternate full name counts the same, and for the same reason: it identifies the person as

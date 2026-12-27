@@ -16,12 +16,18 @@ describe('check-explained', () => {
     expect(missing(row({ reasoning: 'The bar decides it, so rung 1 holds.' }))).toMatch(/working words/);
     expect(missing(row({ reasoning: 'Ann Lee said "one more rung on the ladder".' }))).toBeNull();
   });
-  it('a blank with evidence needs an explanation and a source, or their own words', () => {
+  it('a blank with evidence needs an explanation and a source', () => {
     const blank = { outcome: 'doesnt-fit', has_answer: false };
     expect(missing(row(blank))).toBeNull();
     expect(missing(row({ ...blank, sources: 0 }))).toMatch(/no source/);
     expect(missing(row({ ...blank, has_explanation: false, sources: 0 }))).toMatch(/no explanation/);
-    expect(missing(row({ ...blank, has_explanation: false, sources: 0, passages: 1 }))).toBeNull();
+  });
+  it('a blank that shows their own words still needs the sentence that says why they fit no rung (193 people, 2026-12-23)', () => {
+    const blank = { outcome: 'doesnt-fit', has_answer: false };
+    expect(missing(row({ ...blank, has_explanation: false, sources: 0, passages: 1 }))).toMatch(/quotation but no reason/);
+    expect(missing(row({ ...blank, passages: 1 }))).toBeNull();
+    // the passage carries its own source, so the explanation beside it needs no second one
+    expect(missing(row({ ...blank, sources: 0, passages: 1 }))).toBeNull();
   });
   it('no-stance is explained by the outcome itself; an unknown outcome is never a pass', () => {
     expect(missing(row({ outcome: 'no-stance', has_answer: false, has_explanation: false, sources: 0 }))).toBeNull();
