@@ -443,6 +443,12 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - **Reasoning text is voter-facing.** When a store fix changes a fact that seated reasoning repeats, search the
   codes for the phrase and fix each row with a guarded text-only migration (CA_0355, CA_0357), not a batch
   re-write, which would send the rows back to review.
+- 🔴 **A state with no `bill-table-<xx>.json` has not been searched for votes.** Before "nothing found" stands, list the states of
+  the roster that have no bill table and look for the topic's main bills there, back through each person's earlier offices
+  (abortion step 31, 2026-12-26: Oklahoma had no table; two corporation commissioners stood as "nothing found" with two
+  Yes votes each, as senators, for a ban with only a life exception). When the bill text is closed to our tools, the
+  chamber's own journal, its session summary, or a veto message that quotes the bill can carry the deciding words. Say so in
+  `version`.
 
 ### 4b. One-person cases (spec 2026-12-11 §6.4)
 

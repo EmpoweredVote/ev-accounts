@@ -25,6 +25,81 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "051f81979487d611c3c134e3b6d1230fd5bb3ea7fc2c74c811dd38af0cfc98b2",
+      "kind": "record",
+      "url": "https://oksenate.gov/sites/default/files/journals/sj20110405.pdf",
+      "date": "2011-04-05",
+      "date_precision": "day",
+      "instrument_id": "OK-HB-1888-2011",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OK Senate, third reading, passed, 2011-04-05: yea (tally 38–8); census gate: none. What the bill does: It bans abortion from 20 weeks after fertilization, unless the woman's life is at risk or she faces serious lasting harm to her body.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3767eaf0950702c833582b126e753cee6378ed80c381dcf1c28d02579ab6ec7c",
+      "kind": "record",
+      "url": "https://oksenate.gov/sites/default/files/journals/sj20160308.pdf",
+      "date": "2016-03-08",
+      "date_precision": "day",
+      "instrument_id": "OK-SB-1552-2016",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OK Senate, third reading, passed, 2016-03-08: yea (tally 40–7); census gate: none. What the bill does: It makes it a crime for anyone, doctors too, to perform an abortion for any reason other than when it is necessary to preserve the mother's life. It has no exception for rape or incest. It passed both chambers and the governor vetoed it.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "593c9a21f64c5561992f1b2cab9e15da58da889f19be08bb8df0486fcb72f46a",
+      "kind": "record",
+      "url": "https://oksenate.gov/sites/default/files/journals/sj20160519.pdf",
+      "date": "2016-05-19",
+      "date_precision": "day",
+      "instrument_id": "OK-SB-1552-2016",
+      "act": "yea",
+      "motion": "final passage, with the changes of the House",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OK Senate, final passage, with the changes of the House, 2016-05-19: yea (tally 33–12); census gate: none. What the bill does: It makes it a crime for anyone, doctors too, to perform an abortion for any reason other than when it is necessary to preserve the mother's life. It has no exception for rape or incest. It passed both chambers and the governor vetoed it.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

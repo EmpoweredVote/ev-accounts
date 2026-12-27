@@ -80,6 +80,31 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a79a3792c0207af80c29e27b6c867fdfd0c897f1fdeddb98911635f23d8e21d5",
+      "kind": "record",
+      "url": "https://www.oklegislature.gov/cf/2011-12%20SUPPORT%20DOCUMENTS/votes/House/HB1888_VOTES.HTM",
+      "date": "2011-03-09",
+      "date_precision": "day",
+      "instrument_id": "OK-HB-1888-2011",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "OK House, third reading, passed, 2011-03-09: yea (tally 94–2); census gate: near-unanimous. What the bill does: It bans abortion from 20 weeks after fertilization, unless the woman's life is at risk or she faces serious lasting harm to her body.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

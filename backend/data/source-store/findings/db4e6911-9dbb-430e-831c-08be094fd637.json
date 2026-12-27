@@ -1,6 +1,27 @@
 {
   "politician_id": "db4e6911-9dbb-430e-831c-08be094fd637",
-  "findings": [],
+  "findings": [
+    {
+      "id": "df9c0fa75041406b8d132bf24adb9853b902fff56b8bc1842483fa5f16f43551",
+      "kind": "own-words",
+      "url": "https://www.idsnews.com/article/2020/10/voter-guide-monroe-county-council-at-large-election",
+      "date": "2020-10",
+      "date_precision": "month",
+      "passage": "What is your position on abortion rights?\n\nI support women’s ability to make decisions about their bodies and reproductive choices.",
+      "note": "Own answer to a newspaper voter guide as a candidate for county council in 2020. First the question, then the answer.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
