@@ -816,6 +816,26 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3647fb00c39471b30329e2c8b0f5a3654b58dd4dd047db0829e2221a3e246dd9",
+      "kind": "own-words",
+      "url": "https://texasscorecard.com/state/in-their-own-words-runoff-candidates-on-solutions-for-border-crisis/",
+      "date": "2024-03-25",
+      "date_precision": "day",
+      "passage": "Every illegal crossing is a crime, and these criminal aliens must be deported at the first available opportunity after they are apprehended.",
+      "note": "Own written answer to a news site that asked candidates what more the state should do at the border. Read on the page opened with Chris on 2026-12-27.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security pages opened with Chris Andrews (steps 30 and 33)",
+        "fetched_at": "2026-12-27T14:52:26.000Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -951,6 +971,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages opened together with Chris Andrews in a visible browser, 2026-12-27"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:52:26.000Z",
+      "by": "border-security pages opened with Chris Andrews (steps 30 and 33)"
     }
   ]
 }

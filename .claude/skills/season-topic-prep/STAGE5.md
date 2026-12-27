@@ -96,6 +96,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   `--one-state` for lists that print no state code), read every line, and check the city; (3) file **one** finding per signer
   and letter with the deciding request as its passage: the store keeps one finding per signed paper, so a second passage
   replaces the first. A news story or a third party's list of signers is a lead, not the letter.
+  Read the filed quote alone before you go on: it must say what is asked, and for which place or fuel. The letter's subject line is
+  sometimes the best quote. The letter is one act; weigh it with the person's whole record (section 8, checks (c) and (d)).
   When many pages or agents fail in the same minutes, test the internet connection first: a page that failed because the Mac was
   offline is not "would not open". Delete those failures and fetch again before you count unread pages.
 - **Searching and coding are separate passes.** The searcher saves what it finds and decides nothing; the coder
@@ -1386,7 +1388,16 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    (c) No result was set by a script from one letter or act alone when the person has other acts or own words on file: a reader sees the
    whole record, so the coder must too. (d) The quote filed for a letter carries its request by itself; a reader sees only that quote and
    the note. Fossil-fuels run 4 (2026-12-27: 103 of 111, mark 106) failed on both: one weak quote cost both signers drawn, and 28 share it.
+   (e) Every coder note added since the last run was read against **all** waiting codes, the old ones too, not only against the people who
+   prompted it. Fossil-fuels run 5 (2026-12-27: 34 of 36 own-words seats, mark 35) failed on this: the note "praise for a bill or an order
+   places nobody by itself" was written the step before, and two older codes still rested on praise. The readers followed the note; the
+   codes did not. (f) The pack also marks a sponsorship of a bill our table reads as "several subjects".
+   Have the script refuse to start a pack that would pass the token stop, and plan who is read in which run: after four runs only 3 of
+   79 waiting own-words seats were new to the readers.
    Count one token per 2.5 characters of a pack in the estimate, not one per 4.
+   A re-read of whole records (not the blind check itself) can print each bill as its agreed reading instead of its text, which
+   cuts the pack to a third. Then print the bill's title too, and any place it names: "closes a named offshore area" hid that the
+   area was off the person's own state (fossil-fuels step 37). Plant two or three invented people with known answers.
    A batch whose people have no vote on file cannot pass the automatic write check (it needs two roll calls compared). Leave them
    waiting and say so; do not add a person with votes only to pass it.
 1. **Draw the sample.** List the topic's own-words-only seats: codes with outcome `seated` and
@@ -1499,6 +1510,10 @@ cannot confirm (`below-threshold`), in this order:
      stay out; when they still say to open them together, open them (Chris Andrews, 2026-12-26). Never without the runner,
      and never by script. A rule in a note that says "never" is Chris's only when it quotes Chris: that day a session's own
      words were taken for Chris's, and eight useful pages were left closed.
+   - 🔴 **A voter guide has one questionnaire for each race.** The bare address of a person (`ivoterguide.com/candidate/<id>`) shows
+     one race only. Before you write "did not answer", open the page of every other race the person ran in
+     (`/race/<n>/election/<n>`), primaries too. On abortion (2026-12-27) one member of Congress had left three questionnaires
+     empty and had answered the fourth, and that answer gave the placement.
    - **Browser in use by another session:** never stop it. Open a second visible window with its own profile folder.
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
    speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
@@ -1510,6 +1525,8 @@ cannot confirm (`below-threshold`), in this order:
    checker cannot fetch the page again, so a placement goes through `approve-batch.ts --hand-checked`. That flag says a
    person saw the words on the page: use it only for rows of this list with result `words`, or for a page a session opened
    itself under "First, try the page yourself", with the TRAIL line.
+     It takes a row that cites **one** page only. Before the import, cut such a row to the page with the deciding words; the other
+     pages stay in the store. A row with two pages is refused after the import, and must be closed and sent again.
    - **A placed person who now fits no rung** needs two files in the write batch, or the old rung stays in the draft beside the new
      outcome: `blank-replaces-chair.json` (["<Full Name>"]) and `blank-required-urls.json` ({"<Full Name>": [the pages both the old
      and the new code rest on]}). Without them the blank row has no source and `approve-batch.ts` refuses it. Read the answer row back

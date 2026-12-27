@@ -204,6 +204,26 @@
         "fetched_at": "2026-12-27T04:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bd547d89fe75adea6d12f45d38963298d1bf508d555c35388cbf4d32c52d78d6",
+      "kind": "own-words",
+      "url": "https://ktar.com/arizona-news/mark-lamb-says-remain-in-mexico-policy-would-help-border-patrol-on-fox-news",
+      "date": "2023-12-24",
+      "date_precision": "day",
+      "passage": "“The easiest thing to do is to go back to the Trump era policies,” Lamb said. “We’ve got to shut the border down, secure the border and we’ve got to restore the ‘Remain in Mexico’ program.”",
+      "note": "Television interview, as a county sheriff and a candidate for the U.S. Senate; the article prints the words. Read on the page opened with Chris on 2026-12-27.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security pages opened with Chris Andrews (steps 30 and 33)",
+        "fetched_at": "2026-12-27T14:52:26.000Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -300,6 +320,20 @@
       "found": 1,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages opened together with Chris Andrews in a visible browser, 2026-12-27"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:52:26.000Z",
+      "by": "border-security pages opened with Chris Andrews (steps 30 and 33)"
     }
   ]
 }
