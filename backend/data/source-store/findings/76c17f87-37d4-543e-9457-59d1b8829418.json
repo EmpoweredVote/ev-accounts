@@ -1,6 +1,27 @@
 {
   "politician_id": "76c17f87-37d4-543e-9457-59d1b8829418",
-  "findings": [],
+  "findings": [
+    {
+      "id": "daa8edf0e73012c4645690d686a4d0af756461d9e0fed43e09c938251c17c8ad",
+      "kind": "own-words",
+      "url": "https://www.lkldnow.com/florida-house-of-representatives-general2024/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "No, abortion should be legal.",
+      "note": "Own answer as a candidate for the Florida House in 2024 to a local news site. The question: \"Do you support Florida’s current six-week abortion law? If not, what changes would you like to see?\"",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 38 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T17:38:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -175,6 +196,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Octavio Hernandez Florida state representative campaign website issues abortion; Octavio Hernandez Florida candidate questionnaire forum abortion Roe v. Wade; What has state representative Octavio Hernandez of Florida said about abortion?); 13 pages listed or crawled, 6 opened, 4 barred by the site's robots file, 3 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
     },
     {
       "topic_key": "border-security",

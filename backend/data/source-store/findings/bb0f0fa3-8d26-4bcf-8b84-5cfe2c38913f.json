@@ -1,6 +1,29 @@
 {
   "politician_id": "bb0f0fa3-8d26-4bcf-8b84-5cfe2c38913f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0479e4add76b6a1eb17d5a8bd74cefed54557178bf33b80f37cd843d9ad8ac45",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/020325.pdf",
+      "date": "2025-02-03",
+      "date_precision": "day",
+      "passage": "VOTOS NEGATIVOS Senadores: Adrián González Costa, Eliezer Molina Pérez y María de L. Santiago Negrón.",
+      "act": "nay",
+      "motion": "Voted no on the final passage of Senate Bill 297 (Proyecto del Senado 297), passed 23 to 3 with 2 abstentions",
+      "note": "Voted no as a senator on the final passage of Puerto Rico Senate Bill 297, from the official record of the session. The bill sets a protocol for abortions of girls of fifteen or younger and requires the informed written consent of a parent or legal guardian before the abortion. It sets no time limit for abortion.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 38 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T17:38:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -165,6 +188,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Eliezer Molina Puerto Rico state senator página oficial propuestas aborto; Eliezer Molina Puerto Rico cuestionario candidato debate aborto; ¿Qué ha dicho Eliezer Molina de Puerto Rico sobre el aborto?); 16 pages listed or crawled, 10 opened, 5 barred by the site's robots file, 1 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
     }
   ]
 }

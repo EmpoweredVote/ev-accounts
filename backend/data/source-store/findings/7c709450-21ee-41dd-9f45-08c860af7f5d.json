@@ -1,6 +1,27 @@
 {
   "politician_id": "7c709450-21ee-41dd-9f45-08c860af7f5d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5d692b5a90f21447ec8a44da8cf41dea463aa5255177e7c40753402fa86189ea",
+      "kind": "own-words",
+      "url": "https://www.allissaimpink.com/home#priorties",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will work to repeal Indiana’s draconian abortion law.",
+      "note": "Own campaign website as a candidate for the Indiana Senate, undated (read in December 2026). Indiana law bans abortion with a few exceptions. The words do not say what law should replace it.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 38 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T17:38:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -156,6 +177,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Allissa Impink Indiana state senator campaign website issues abortion; Allissa Impink Indiana candidate questionnaire forum abortion Roe v. Wade; What has state senator Allissa Impink of Indiana said about abortion?); 21 pages listed or crawled, 11 opened, 6 barred by the site's robots file, 4 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
     }
   ]
 }

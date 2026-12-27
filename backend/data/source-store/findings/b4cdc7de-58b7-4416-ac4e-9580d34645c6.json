@@ -1,6 +1,27 @@
 {
   "politician_id": "b4cdc7de-58b7-4416-ac4e-9580d34645c6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2180c37071d3458745c6888767b505d25ce90aaac68b51271e7f52a28bc827b0",
+      "kind": "own-words",
+      "url": "https://www.sos.wa.gov/sites/default/files/2026-10/Voters%20Pamphlet%202026%20-%20Edition%2015%20-%20Clark.pdf",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "I’m Pro-Choice,",
+      "note": "Own statement as a candidate for the Washington House in the state's official voters' pamphlet for the 2026 general election.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 38 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T17:38:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -126,6 +147,19 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Deken Letinich Washington state representative campaign website issues abortion; Deken Letinich Washington candidate questionnaire forum abortion Roe v. Wade; What has state representative Deken Letinich of Washington said about abortion?); 16 pages listed or crawled, 5 opened, 6 barred by the site's robots file, 5 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
     }
   ]
 }

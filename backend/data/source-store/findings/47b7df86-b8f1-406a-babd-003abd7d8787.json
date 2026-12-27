@@ -147,6 +147,26 @@
         "fetched_at": "2026-12-27T08:14:20.053Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c7c0e8aa5c64d77c6fe5b5413bcdfb8f3a47afc6df5b5ea68810ae0f56076e5e",
+      "kind": "own-words",
+      "url": "https://www.foxla.com/news/the-issue-is-supreme-court-overturns-roe-v-wade",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "This is a very sad day because this is not the end of abortion, this is the end of safe and legal abortion for so many women, particularly in the 13 states with trigger laws [...] This is a new radicalism in the country, overturning 50 years of precedent",
+      "note": "Said on a television program on the day the Supreme Court overturned Roe v. Wade, before holding office; printed by the station.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 38 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T17:38:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -311,6 +331,19 @@
       "found": 1,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Brian Goldsmith California state senator campaign website issues abortion; Brian Goldsmith California candidate questionnaire forum abortion Roe v. Wade; What has state senator Brian Goldsmith of California said about abortion?); 15 pages listed or crawled, 8 opened, 2 barred by the site's robots file, 5 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
     },
     {
       "topic_key": "border-security",

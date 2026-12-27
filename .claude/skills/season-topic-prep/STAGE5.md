@@ -84,6 +84,10 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   question.** The search finds one member's words; the vote belongs to all of them. Fossil-fuels step 23 (2026-12-27):
   4 pages about Los Angeles, San Diego, Arlington and Boulder County would have left about 200 colleagues "nothing found".
   Read that vote first, then code the members. Six search jobs at once at most: at eight the search service refused 1 in 60.
+  **After several rounds, measure before you search again.** Abortion step 38 (2026-12-27): people with "nothing found" were drawn
+  at random, with 20 known people hidden among them (17 came back). Three new searches each found words or an act for 16 of 100 state
+  and federal people, and for 0 of 100 local people. So search the state and federal group again, and stop for the local group.
+  A printed questionnaire answers for every candidate in it: match the whole table to the roster, and read its columns by position.
   **A letter one search finds belongs to every signer.** Fossil-fuels step 23 (2026-12-27): one legislator's search found a letter
   signed by 28 members of a state legislature; four of them stood in the draft as "nothing found". Open the letter, match all its
   names to the roster (`letter_signers.py`, or by hand when it prints districts), and file it for each of them at once.
@@ -216,6 +220,13 @@ roll call whole with the Clerk's XML, then file the acts. Also:
 - 🔴 **Before "nothing found" stands, run `database-acts.ts --codes <stage5>/codes --words "<wide regex>" --out <tsv>`** (tools README). It lists the votes and
   sponsorships of those people on every bill in our database whose title holds the words, also bills the store never had. On abortion (2026-12-27) people stood as
   "nothing found" beside such acts, among them sponsors of a state's ban without exceptions. It reads titles: read the bill before it places anybody.
+- 🔴 **Read what was voted on, not only the bill.** The tool prints the motion in brackets. On abortion (2026-12-27) some votes on a bill's page were on a motion:
+  "Challenge the Chair", "Table remaining legislation", "Withdraw from Committee", or somebody's amendment. Such a vote says nothing about the bill's text by itself.
+  The reverse happens too: Idaho prints its final passage as "Rules Suspended … read in full as required". Look at the tally and the bill's history when the words are unclear.
+- 🔴 **"Has votes, but they name no limit" is a result only after the text of each bill was read.** A label taken from a title hid two bills that change a ban itself. Look
+  the bill up in the topic's own ruling table first: one bill had an answer there, marked "no counted act", because the votes were loaded later. Run the match again for
+  every ruled bill with no counted act whenever votes are loaded.
+- **These people need reading, not searching.** Do not send them to the web search again: open the stored votes, sponsorships and saved pages, then place or explain them.
 - **An official sponsor list can stand beside the bill, not on it.** One state prints late co-sponsors in a separate PDF on the bill's page. Match its names by district.
 - **Read what the older seasons cite before you write "only No votes".** The first dry run lists it under "OLDER SEASON PLACED THEM": one candidate with 12 No votes had spoken about drilling in 2026 interviews.
 
@@ -432,6 +443,10 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   signed reason beside the vote. education-library-books, Texas, 2026-12-23: one House member was "shown voting yes. I
   intended to vote no", and three senators voted Yes on a content ban beside a signed statement that they oppose book
   bans. LegiScan and Open States carry neither. Hold the person (`one_person.py add`), do not seat on the bare vote.
+  A signed statement can also place a person whose only stored vote is a No (voting-rights, South Carolina, 2026-12-27): a
+  House member voted No on the House bill, then wrote in the journal that they back the Senate version. Look for
+  "Statement for the Journal" on every day the bill was debated, and read the version the statement names. When the row
+  needs `--hand-checked` it may cite one page only: cite the statement there, and the bill text in the explanation.
 - **A committee redraft has no signers of its own.** The "sponsors" LegiScan and Open States print on it signed the
   earlier petitions it replaces, which can say something else (Massachusetts S 2839 of 2024 replaced five; three of them
   change public library law only). File each person against the text they signed; the petition prints its own list.
@@ -459,6 +474,10 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   MN SF 4067, amendment A50: 34 senators voted to keep the assault-weapon and magazine sales ban, and 16 moved to
   that rung. For each multi-subject bill look in the journal for such amendments. Store the amendment as its own
   instrument with `against_bill: true`: a Nay on the amendment is a vote for the part.
+  **It also places people on a bill with one subject** (voting-rights, 2026-12-27). A No on a photo ID bill shows only
+  opposition, but a Yes on a failed amendment that rewrote its ID list placed 14 people. Do this
+  before searching by name. Read the amendment against the printing its page and line numbers name (the journal says
+  which, for example "house committee printing"), never the enrolled bill, whose lines differ.
 - **What counts as evidence** (Chris Andrews, 2026-12-22): the person's own words, words they signed, or an act they
   took. Never someone else's description: a reporter, a group's list, or minutes that paraphrase a speaker (the
   clerk's words). A person with only such accounts is recorded as nothing found, and the entry says so.
@@ -467,6 +486,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   does not catch this, because the reporter's words are on the page too. The passage must give the rung by itself: 16 seats
   were held because the quote was too short, vague or joined from pieces. Call a page a reprint only after reading
   it: three "reprints" were answers given to that site.
+  Open the whole page again before you place anyone on a quote saved earlier (voting-rights, 2026-12-27): of eight people
+  whose saved quotes spoke against photo ID, three accepted some photo ID elsewhere in the same speech or in a later one.
 - **Prove an act with the official record.** News only locates an act or names a person. For a council, look for its
   minutes by meeting date before searching member by member, and note for each vote: own item or consent list, own
   motion or a citizens' petition. Take the final-passage roll call, not a news tally (Seattle CB 120369 in 2022:
@@ -510,6 +531,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   that page, only when the same words stand there. No such page: a lead, not evidence.
   **A recording** (radio, podcast, video) with no transcript on its page is a lead for a person to hear, in `leads-not-coded.tsv`:
   never "nothing found". A machine transcript is never cited as it comes: first separate the voices (section 9, point 8).
+  A video is not a reason to hold a person: read its captions first (`yt-dlp --skip-download --write-auto-subs`, or the
+  caption track of the page's own player). Whole captions read and nothing on the topic: mark the row `nothing` and say so in
+  the search record. Captions that touch the topic have gaps and name no speaker: run On the Record on the sound (section 9).
   On a one-page site, store the address of the section or a link that opens at the words
   (`https://site/#:~:text=First%20words`): the save tool refuses a person whose only source is a front page.
   A stored finding that turns out not to be evidence, or cannot be proven, moves to the person's `set_aside` list in the
@@ -608,6 +632,18 @@ npm run topic:stage5-theme-prompt --prefix backend -- --topic <key> --season dra
 It fills the ladder (the question and five rungs the season serves) and exits 1, writing nothing, if any `{{…}}`
 slot stays unfilled. The Mississippi theme pass (2026-11-05) ran on a hand-filled copy with `{{LADDER_TEXT}}` left
 in, and grouped the notes without the ladder.
+
+🔴 **The theme pass reads our notes, so it cannot question our own reading.** On border-security (2026-12-27) every note
+already said "opposing one rule is direction only", so the early pass could not ask whether that was right. When
+"doesn't fit" stays over the bar after the topic is coded, run a second pass: two blind readers on the evidence itself,
+not the notes; and matched pairs, the same kind of act for and against, counted among placed people too.
+
+🔴 **Before you propose a reading that would place more people, test it against the rung's words.** Unequal results on two
+sides are not by themselves a reason. Ask: (1) does the act state what the rung says; (2) could a person on another rung
+do the same act; (3) how many of the people it would place also have evidence for another rung? If (1) is no or (2) is
+yes, it stays direction only. On border-security the head proposed "opposing Remain in Mexico is rung 2" for balance, and
+withdrew it: the act fits rungs 1, 2 and 4, and for 17 of the 38 people it would place a reader saw support for something
+stricter. Backing that policy does place, because rung 3 names waiting outside the country.
 
 **The bar (ruled 2026-10-22):** stop when "doesn't fit" is **more than 1 in 5** of the people with any on-topic
 evidence, or when **any one theme holds more than 1 in 10** of them (exit 4). Doesn't-fit cases whose only record
@@ -1456,6 +1492,14 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    run as `record-no-instrument`: set that row's `evidence_type` to `statement` in `research.csv` before step 9. Run batches that
    cite web.archive.org pages one at a time: several side by side got "too many requests" (429), and the verifier then says
    `verified=0` for a page that is fine. Look at the archive's status code before you change a link or the tool.
+   Since 2026-12-27 the verifier asks the archive once per page and, on 429, waits 30, 60 and 120 seconds before it says
+   "archived copy not read: HTTP 429". That line means unread, never "the quote is not there".
+   A 429 that stays is a refusal (its page says "suspected abusive bot traffic"): the checker then asks the archive for nothing
+   more in that run, and `ARCHIVE_CLOSED=1` starts a run that way. Do not ask with another program. A copy saved before the
+   refusal can still be read from disk: check the quote there and approve with `--hand-checked`, and say so in the TRAIL.
+   A batch rebuilt after a text changed can bring an old text back: the federal step restores `research-pre-federal.csv`.
+   Move the `research-pre-*` copies aside first, and compare the final texts with the code files before the write.
+   A bare home page is refused as a source even when the quote is on it: look for the inner page (`/issues`) that prints it.
    Have the script refuse to start a pack that would pass the token stop, and plan who is read in which run: after four runs only 3 of
    79 waiting own-words seats were new to the readers.
    Count one token per 2.5 characters of a pack in the estimate, not one per 4.
@@ -1515,7 +1559,7 @@ cannot confirm (`below-threshold`), in this order:
 - 🔴 **Read everything the page says about the person, not only the quote.** On 2026-12-26 the page of a confirmed quote also
   reported an older, stricter signed form that three searches had missed. Give both acts to the blind readers.
 - **Quote seen, and still not confirmable:** `approve-batch.ts --hand-checked "Name" --hand-quote "Name" "exact words"`. Always
-  give the words: the profile prints them. Without them it stores and prints "Quote checked". Either way
+  give the words: the profile prints them. For a roll call give "House roll call N (year), <bill>, <motion>: <Name> (<ST>) voted <X>."; for a bill, its deciding sentence. Without them it stores and prints "Quote checked". Either way
   write in the TRAIL that Claude opened the page, when, and under which yes.
 - 🔴 **Barred by robots, refused, or a sign-in or human check:** do not try another way. Put it on the list below, hold only
   what rests on that page, and go on. Never ask Chris page by page: the list goes out once, when the topic is done.
@@ -1650,7 +1694,9 @@ cannot confirm (`below-threshold`), in this order:
    - **A recording with several speakers:** separate the voices with On the Record's own step (`src/diarize.py` in the
      `on-the-record` repo, run locally from its `.venv`). Publish nothing and enroll no voice. Name each voice from places
      where the host calls a guest by name and the same voice answers, check it at a second place, and run once with the number
-     of speakers and once without: both must agree. Only that person's lines count, never a line where two voices overlap. The
+     of speakers and once without: both must agree. (`run_local.py --compute modal` ignores `--num-speakers` without a word,
+     so a second Modal run always agrees: give the number in a local run. Set `CS_DATA_DIR` to a folder of your own and pass
+     `--no-publish`, so that no voice is enrolled.) Only that person's lines count, never a line where two voices overlap. The
      words come from a machine transcript, so have a person listen before a quote is shown to voters.
    - Read what **everyone** on the page says, not only the listed person, and match names against the roster. A survey, a
      signed letter or a joint statement speaks for many people at a time: one letter had 71 signers, and 25 of them had no
