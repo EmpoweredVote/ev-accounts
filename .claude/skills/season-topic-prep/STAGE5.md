@@ -173,6 +173,13 @@ abortion, more placements than 130 searches did (18 of the 24 new placements). F
 
 🔴 **Look in the pages already saved for every topic before the first search** (`saved_pages.py find`,
 [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). It takes no model call.
+On a hit, first settle who is speaking. On fossil-fuels (2026-12-26) 43 people had a hit and 6 had words of their own; the
+rest were a rival's or a colleague's words, page menus, or a voter guide's summary of the person's site (a lead: open the site).
+
+🔴 **A bill scan reads titles, and a tax bill's title may not name the subject.** Virginia HB 1579 (2025), a gas extraction tax,
+is titled "License taxes; local gas road improvement". Put the tax's own names in the topic's `scan_bills.py` list.
+🔴 **To find who voted on one bill, use the datasets on disk.** `legislative_votes` filtered on `bill_id` walks the whole index;
+filter it on `politician_id` or `session_id`, and read the cost in EXPLAIN, not only the scan type.
 
 Order: **federal** as one batch; then **states one at a time**, the first two or three chosen to differ on the topic
 (they are the early check); then the rest; then **local**; then candidates' remaining gaps.

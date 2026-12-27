@@ -1,6 +1,47 @@
 {
   "politician_id": "1a1635aa-6e89-47c5-ba28-b7ade8404156",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e96e6d03e004590ef532ad662fdbd4d315078692ddccfeda437b3f5c1b07c21f",
+      "kind": "own-words",
+      "url": "https://www.advocate.com/politics/2022/12/12/black-gay-man-davante-lewis-first-out-state-official-louisiana",
+      "date": "2022-12",
+      "date_precision": "month",
+      "passage": "The monopoly utility companies, oil, gas and petrochemical industries and political establishment who tried to sink our movement will not disappear because of this election.",
+      "note": "Statement on winning the race for the Louisiana Public Service Commission, which regulates utilities.",
+      "subjects": [
+        "oil and gas industry in politics"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "page saved by all topics, read again (fossil-fuels step 29)",
+        "fetched_at": "2026-12-24T10:37:52Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f21b10bf3d679d87fdba969a102ba7af1a5d5ae4c73dc26a1e419d2840d8b6bb",
+      "kind": "own-words",
+      "url": "https://www.thenation.com/article/environment/davante-lewis-louisiana-energy/",
+      "date": "2023-04",
+      "date_precision": "month",
+      "passage": "for the first time there is a more aggressive majority who believes in renewables",
+      "note": "Said as a Louisiana public service commissioner, on how the state makes its electricity.",
+      "subjects": [
+        "renewable electricity"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "page saved by all topics, read again (fossil-fuels step 29)",
+        "fetched_at": "2026-12-24T10:37:53Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

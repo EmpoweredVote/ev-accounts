@@ -674,6 +674,35 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ebe08912dc21bbfe603f5c81ce0313de566c97d6a8580e70fe9ea7a2b9f2fc2a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20251/HB1579",
+      "date": "2025-02-14",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1579-2025",
+      "act": "yea",
+      "motion": "Senate: Passed Senate (36-Y 0-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "VA Senate, Senate: Passed Senate (36-Y 0-N), 2025-02-14: yea (tally 36–0); census gate: near-unanimous.",
+      "subjects": [
+        "keeps the local gas extraction tax two more years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 29)",
+        "fetched_at": "2026-12-27T02:14:05Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step29/texts/VA-HB-1579-2025.txt",
+          "sha256": "9199a3e91ab12c826a354e37fc62ac85e16512a93bd47b8a0808f2033f7c0bdb"
+        }
+      }
     }
   ],
   "searches": [
