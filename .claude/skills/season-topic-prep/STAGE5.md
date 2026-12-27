@@ -1178,6 +1178,11 @@ seat (one full name per line) while the topic's blind check (section 8) has not 
 labels it `record`. List those levels in topic-profile.json `own_words_levels` (e.g. `["federal"]`) before the first
 write, or the check does not see them.
 A row it leaves pending (skipped, sent back, refused, no verified source) is a `row-held` item.
+A row skipped for a blind check stays pending after a later batch answers the person, and somebody could approve its old value.
+After the write that ends such a hold, run `close-answered-reviews.ts --topic <key> --stage5 <abs>/stage5` (a dry run; `--apply`
+closes): it closes a row only when the draft holds a newer approved answer equal to the code file, and prints why it keeps the
+others. Each person it keeps, and each `MISSING ... seated: no answer row` of step 16, needs a result or a reason on file: one
+person had been left off the hand-made list of those who waited (fossil-fuels step 44, 35 rows closed).
 A **blank** left pending `below-threshold` because its older sources are only Wikipedia, OnTheIssues or a page that refuses us needs
 a second run without `--auto`: `--topic <key> --unverifiable-blank "<name>"`, on the runner's yes for blanks. Log it in the TRAIL and close its `row-held` items.
 

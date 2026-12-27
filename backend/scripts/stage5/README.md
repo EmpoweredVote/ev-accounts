@@ -95,6 +95,7 @@ Python as `python3 -I scripts/stage5/<tool>.py`. `<batch>` is the batch folder, 
 | 9 | `apply_overrides.py <batch> [--file <json>] [--skip-changed]` | research-text trims from `overrides.json` (`{"trims": [...]}`), never a stance or value. `--skip-changed`: a trim whose words an earlier trim already changed is skipped and listed, not fatal (several trim tools feed one file) |
 | 14 | `readback.ts --topic <key> <ids file> [--batch-id <id>]` | outcomes, passages and review rows the draft season now holds |
 | 15 | `approve-batch.ts <editor uuid> <batch,...> [--skip "Name"]… [--unverifiable-blank "Name"]…` | 🛑 approves pending review rows, on the runner's separate "approve"; `--unverifiable-blank` approves a queued blank whose old sources cannot be verified with no source, its reason on the review row (ruling 2026-10-31) — never write such a blank by hand |
+| 15 | `close-answered-reviews.ts --topic <key> --stage5 <abs dir> [--apply --editor-id <uuid> --step "<topic step N, date>"]` | closes pending review rows of the draft season that a newer approved answer (or a written explanation) has replaced; prints every row and what it fails; a dry run rolls back. Never changes an answer |
 
 ## Record pass by script (round three, 2026-11-13)
 
