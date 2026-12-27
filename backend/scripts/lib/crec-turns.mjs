@@ -25,8 +25,10 @@
  * everything else in mixed case, so "Mr. Padilla's amendment was agreed to" is
  * prose ABOUT him and "Mr. PADILLA." is him talking. Relaxing the case here
  * silently turns every mention into an attribution.
+ *
+ * ⚠ EXCEPT THE SMALL LETTERS OF A PREFIX. The Record prints "Mr. McCONNELL." and "Ms. DelBENE.".
  */
-const TURN = /(?:^|\n)\s{0,6}((?:Mr|Mrs|Ms|Miss)\.\s+([A-Z][A-Z'’\-.]+(?:\s+[A-Z][A-Z'’\-.]+){0,3})(?:\s+of\s+[A-Z][a-zA-Z ]+)?)\.\s/g;
+const TURN = /(?:^|\n)\s{0,6}((?:Mr|Mrs|Ms|Miss)\.\s+((?:Mc|Mac|De|Del|La|Le|Van|Di|Du)?[A-Z][A-Z'’\-.]+(?:\s+(?:Mc|Mac|De|Del|La|Le|Van|Di|Du)?[A-Z][A-Z'’\-.]+){0,3})(?:\s+of\s+[A-Z][a-zA-Z ]+)?)\.\s/g;
 
 /** Split a plain-text granule into { surname, body } turns, in order. */
 export function turns(text) {
@@ -34,7 +36,7 @@ export function turns(text) {
   let m;
   TURN.lastIndex = 0;
   while ((m = TURN.exec(text))) {
-    marks.push({ at: m.index + m[0].length, surname: m[2].replace(/\.$/, '').trim() });
+    marks.push({ at: m.index + m[0].length, surname: m[2].replace(/\.$/, '').trim().toUpperCase() });
   }
   return marks.map((mark, i) => ({
     surname: mark.surname,

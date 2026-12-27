@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { codeMismatch, missing, type ExplainedRow, unknownOptions, quotesSetAside } from './check-explained.js';
+import { codeMismatch, missing, unreadWords, type ExplainedRow, unknownOptions, quotesSetAside, codedNotInDraft } from './check-explained.js';
 
 const row = (o: Partial<ExplainedRow>): ExplainedRow =>
   ({ politician_id: 'p', outcome: 'seated', has_answer: true, has_explanation: true, sources: 1, passages: 0, ...o });
@@ -66,5 +66,30 @@ describe('quotesSetAside', () => {
     expect(quotesSetAside({ source_urls: [a.url], passage_findings: ['c'] }, { ...store, findings: [{ id: 'c', url: a.url }] })).toBeNull();
     expect(quotesSetAside({ source_urls: [a.url], passage_findings: ['a'] }, { findings: [a] })).toBeNull();
     expect(quotesSetAside({ source_urls: [a.url], passage_findings: [] }, null)).toBeNull();
+  });
+});
+
+describe('codedNotInDraft', () => {
+  // abortion step 15, 2026-12-26: 19 people had a code for two days and no draft row; the run printed "19" and passed.
+  it('names the people with a code file and no draft row', () => {
+    expect(codedNotInDraft(['c', 'a', 'b'], ['a'])).toEqual(['b', 'c']);
+  });
+  it('names nobody when every code is in the draft', () => {
+    expect(codedNotInDraft(['a'], ['a', 'z'])).toEqual([]);
+  });
+});
+
+describe('unreadWords', () => {
+  const f = (o = {}) => ({ id: 'a', url: 'https://guide.example/1', kind: 'own-words', topic_keys: ['border-security'], ...o });
+  const none = { outcome: 'no-stance' };
+  it('names a person with "nothing found" whose own words another topic filed under this one (8 people, 2026-12-26)', () => {
+    expect(unreadWords(none, { findings: [f()] }, 'border-security', [])).toMatch(/nothing found, but/);
+  });
+  it('passes words the coder has seen, another topic, a bill record, and a person with a result', () => {
+    expect(unreadWords(none, { findings: [f()] }, 'border-security', ['a'])).toBeNull();
+    expect(unreadWords(none, { findings: [f({ topic_keys: ['abortion'] })] }, 'border-security', [])).toBeNull();
+    expect(unreadWords(none, { findings: [f({ kind: 'record' })] }, 'border-security', [])).toBeNull();
+    expect(unreadWords({ outcome: 'doesnt-fit' }, { findings: [f()] }, 'border-security', [])).toBeNull();
+    expect(unreadWords(none, null, 'border-security', [])).toBeNull();
   });
 });

@@ -1427,6 +1427,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "513a55bd292c324a1c8ba05a162eef6a2a03a2fa3a1a400d59ea8b6bafaf6ff9",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-08/html/CREC-2023-03-08-pt1-PgH1180.htm",
+      "date": "2023-03-08",
+      "date_precision": "day",
+      "passage": "A coordinated effort between a privately owned social media giant and the Federal Government to suppress critical reporting ahead of the 2020 Presidential election.",
+      "note": "On the House floor (Congressional Record). On a bill about speech and social media companies.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:26:05.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
