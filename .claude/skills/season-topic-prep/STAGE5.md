@@ -87,6 +87,15 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   **A letter one search finds belongs to every signer.** Fossil-fuels step 23 (2026-12-27): one legislator's search found a letter
   signed by 28 members of a state legislature; four of them stood in the draft as "nothing found". Open the letter, match all its
   names to the roster (`letter_signers.py`, or by hand when it prints districts), and file it for each of them at once.
+  🔴 **Look for group letters BEFORE the searches person by person**, at most 15 web searches by the head. Fossil-fuels step 33
+  (2026-12-27) did it last: 15 letters would change 194 results, 97 of them people already written as "nothing found" after a
+  search each. Where they were: the National Caucus of Environmental Legislators (ncelenviro.org), Elected Officials to Protect
+  America (its sign-on pages list every signer), Food & Water Watch, Oceana, the Mountain Pact, committee and caucus pages.
+  Ask the same of the groups on the other side of the topic. Then, in this order: (1) two blind readers say which rung each
+  request states, with planted papers, before any name is matched to a result; (2) match the names (`--state-name`,
+  `--one-state` for lists that print no state code), read every line, and check the city; (3) file **one** finding per signer
+  and letter with the deciding request as its passage: the store keeps one finding per signed paper, so a second passage
+  replaces the first. A news story or a third party's list of signers is a lead, not the letter.
   When many pages or agents fail in the same minutes, test the internet connection first: a page that failed because the Mac was
   offline is not "would not open". Delete those failures and fetch again before you count unread pages.
 - **Searching and coding are separate passes.** The searcher saves what it finds and decides nothing; the coder
