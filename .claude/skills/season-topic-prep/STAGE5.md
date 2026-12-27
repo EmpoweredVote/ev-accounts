@@ -236,6 +236,9 @@ roll call whole with the Clerk's XML, then file the acts. Also:
 [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). It takes no model call.
 On a hit, first settle who is speaking. On fossil-fuels (2026-12-26) 43 people had a hit and 6 had words of their own; the
 rest were a rival's or a colleague's words, page menus, or a voter guide's summary of the person's site (a lead: open the site).
+🔴 **Before 2026-12-27 `find` missed every scanned page listed for more than one person** (it split the list on spaces, the file
+has commas): 107,048 of 158,957 person-and-page pairs, 11,249 people, 1,976 of them with no page at all. A look done before
+then does not count. Run it again for the people you are about to hold, and before a topic closes for everyone in "nothing found".
 Read `<out>.nobody.tsv` too: about 4,700 saved pages name nobody in the list, so the search by person cannot reach them
 (border-security step 40, 2026-12-27: a senator's own questionnaire answers were in one). Do this before the web searches:
 three of that step's 30 people were found only here, after four searches each. Then look a state's voter guide up by the
@@ -257,6 +260,11 @@ New federal people are the exception: 28 of 47 had evidence that counts (step 37
 - **Someone returning to Congress has old votes.** Read the roll calls of their first terms at clerk.house.gov; `bill-text` does not hold those old bills.
 - **Read the robots file before the first request to any host, a legislature's too.** Oklahoma's bars our tools; files were taken before
   it was read, then deleted unused.
+  It happened again in step 38: an open page linked a PDF in a folder that the robots file closes to everyone, and `curl` ran in
+  the same command as the check. For a page or file you found by hand use `fallback-fetch.ts`, which asks the robots file first and
+  stops; never put a bare `curl` after a check.
+- **One statement on a caucus site is often one of a set.** When a caucus answers one event, it issues a page per member or pair of
+  members, each with its own quote. Search the event's title once on that site and match every member. In step 38 one lead became 19 people.
 - **A reprint is not the source.** If the person's own site bars us, list the page for the runner; do not cite the copy on a voter guide.
 
 🔴 **A bill scan reads titles, and a tax bill's title may not name the subject.** Virginia HB 1579 (2025), a gas extraction tax,
@@ -1170,6 +1178,11 @@ seat (one full name per line) while the topic's blind check (section 8) has not 
 labels it `record`. List those levels in topic-profile.json `own_words_levels` (e.g. `["federal"]`) before the first
 write, or the check does not see them.
 A row it leaves pending (skipped, sent back, refused, no verified source) is a `row-held` item.
+A row skipped for a blind check stays pending after a later batch answers the person, and somebody could approve its old value.
+After the write that ends such a hold, run `close-answered-reviews.ts --topic <key> --stage5 <abs>/stage5` (a dry run; `--apply`
+closes): it closes a row only when the draft holds a newer approved answer equal to the code file, and prints why it keeps the
+others. Each person it keeps, and each `MISSING ... seated: no answer row` of step 16, needs a result or a reason on file: one
+person had been left off the hand-made list of those who waited (fossil-fuels step 44, 35 rows closed).
 A **blank** left pending `below-threshold` because its older sources are only Wikipedia, OnTheIssues or a page that refuses us needs
 a second run without `--auto`: `--topic <key> --unverifiable-blank "<name>"`, on the runner's yes for blanks. Log it in the TRAIL and close its `row-held` items.
 

@@ -208,6 +208,26 @@
         "fetched_at": "2026-12-27T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fd16cebc83ae47c15e99b79dc8669c431546dc96ced447ed778ab8ce8d665060",
+      "kind": "own-words",
+      "url": "https://www.okenergytoday.com/2026/03/david-says-congressional-campaign-wont-interfere-in-her-corporation-commission-work",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "In Congress, I will stand with President Trump to secure the border, protect American energy, defend our freedoms, and lower the cost of living for Oklahoma families.",
+      "note": "Own quoted words in the announcement of a campaign for the U.S. House, while a state corporation commissioner.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -313,6 +333,22 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages saved for other topics",
+        "press releases of the Indiana House caucus",
+        "the page of each quote"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:16:00Z",
+      "by": "border-security closing step, unread leads in saved pages (step 38)"
     }
   ]
 }

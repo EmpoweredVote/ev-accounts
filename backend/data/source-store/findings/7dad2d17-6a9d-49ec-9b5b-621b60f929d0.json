@@ -1532,6 +1532,26 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5b53672e44ee6fe486168ce7c652c8754f05329ce7fd14be8123c1ddfb1b4dd6",
+      "kind": "own-words",
+      "url": "https://www.indianahouserepublicans.com/news/press-releases/abbott-smaltz-zent-respond-to-gov.-holcomb-deploying-indiana-national-guard-for-texas-border-security-mission/",
+      "date": "2024-02-12",
+      "date_precision": "day",
+      "passage": "Sending members of the Indiana National Guard to Texas sends a strong message that we support them and their efforts to address the ongoing illegal immigration crisis. The events taking place at the border affect us all and is not just a Texas problem. I'm grateful to our servicemen and women who are willing and ready to support our friends, and fellow Americans, and serve our great nation",
+      "note": "Own quoted statement, as a member of the Indiana House, in a release of the Indiana House caucus on the governor's decision to send 50 members of the Indiana National Guard to the Texas border for ten months.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1654,6 +1674,22 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages saved for other topics",
+        "press releases of the Indiana House caucus",
+        "the page of each quote"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:16:00Z",
+      "by": "border-security closing step, unread leads in saved pages (step 38)"
     }
   ]
 }
