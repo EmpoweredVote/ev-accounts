@@ -1,10 +1,10 @@
-import { mkdtempSync, mkdirSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, readFileSync, readdirSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import {
-  DeadEndSchema, InstrumentSchema, JurisdictionSchema, PersonSourcesSchema, appendDeadEnd, storePaths, upsertInstrument, upsertPerson, validateStore,
+  DeadEndSchema, InstrumentSchema, JurisdictionSchema, PersonSourcesSchema, appendDeadEnd, barredSiteProblems, storePaths, upsertInstrument, upsertPerson, validateStore,
   mergeStore, topicListHash,
   FindingSchema, PersonFindingsSchema, findingId, upsertFindings, mergeFindings, searchedFor, LawSchema,
   type Law,
@@ -187,6 +187,11 @@ describe('validateStore', () => {
     expect(put('https://ivoterguide.com/candidate/1/race/2/election/3', '2026-11-05T00:00:00.000Z', 'webfetch')).toEqual([]);
     expect(put('https://notivoterguide.com/a', late, 'webfetch')).toEqual([]);
   });
+  it('no finding in the repo store cites a site that bars our tools without a page a person saved', () => {
+    const repo = join(__dirname, '..', '..', 'data', 'source-store');
+    expect(readdirSync(join(repo, 'findings')).length).toBeGreaterThan(1000); // the check read something
+    expect(barredSiteProblems(repo).map((p) => `${p.file}: ${p.error}`)).toEqual([]);
+  }, 60_000);
   it('reports a new finding whose address holds a space, and leaves an older one alone', () => {
     const put = (url: string, at: string) => {
       const f = { kind: 'own-words' as const, url, date: '2024-01-02', date_precision: 'day' as const, passage: 'I support background checks.', note: 'n', subjects: ['guns'], topic_keys: ['gun-policy'], provenance: prov(at) };
