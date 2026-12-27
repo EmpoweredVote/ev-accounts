@@ -989,7 +989,10 @@ extra: a topic is not finished before this exits 0. Nothing in the run order sta
 898 such people on gun-policy and 90 of 1,659 on voting-rights had been through it, though each had a reason on file.
 
 Add `--codes <stage5>/codes` after every write **and after every recode**. It compares the draft with the newest code
-files and names each person whose outcome or rung differs, or who is in the draft with no code file. 🔴 A recode that
+files and names each person whose outcome or rung differs, or who is in the draft with no code file. It also names each person with
+"nothing found" whose own words another topic's step filed under this topic and no coder has read (8 people on
+border-security, 14 on abortion, 2026-12-26): read the words and code the person again; words that say nothing on the
+topic go in the code file's `seen_finding_ids`. 🔴 A recode that
 nobody writes leaves the old rung in the draft and nothing else notices: 16 gun-policy people were out of step on
 2026-12-22, some for five days. Do not compare by hand through the answer rows: a `doesnt-fit` person can have none,
 and a hand check that day missed 7 of the 16 that way. A mismatch is not proof that the code file is right: read why

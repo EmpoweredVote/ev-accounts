@@ -1044,6 +1044,29 @@
           "sha256": "dd1c249169116d37a26902ba3b82f7c936fe6f55f086382a52bf4650bb689af6"
         }
       }
+    },
+    {
+      "id": "7d1ed43bef9cbeb6b0b02f99a309bf11b247db27ab948e74288df3dec651f4d2",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/HJM011/",
+      "date": "2024-03-11",
+      "date_precision": "day",
+      "instrument_id": "ID-HJM-11-2024",
+      "act": "yea",
+      "motion": "Read Third Time in Full",
+      "note": "Idaho House, third reading, 2024-03-11: yea. The paper failed, 34 to 34. It is a request to Congress. One finding reads: \"WHEREAS, President Joseph Biden has failed to fulfill his constitutional responsibility as it pertains to the enforcement of current immigration law and policy, has deliberately opened the border, and has failed to consistently and uniformly enforce existing immigration law, beginning with one of his first official acts, ending the Migration Protection Protocol for asylum seekers, also known as the \"Remain in Mexico\" policy, that was enacted by President Trump.\" One of its three requests reads: \"The top priority of Congress should be the passage of H.R. 2, the Secure Border Act of 2023.\"",
+      "subjects": [
+        "Remain in Mexico",
+        "H.R. 2"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 step 23",
+        "fetched_at": "2026-12-27T01:50:42Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
