@@ -128,6 +128,10 @@ Chris Andrews, 2026-12-26: "a slim session head that just keeps going until it a
 reserved for rung wording changes … it can start a new sub session for each new step."
 
 - A topic's open steps stand in `.planning/todos/<topic>-NEXT.md` in the workspace root (`N. [ ] **Short plain name.**`).
+- 🔴 Write a step's bold name as if it were public: the Season 3 tracker shows it to the whole organization. It says in
+  short, plain words what the step does, in under 110 characters, with no names of people (officials or staff, Chris
+  too), no rung wording, batch names, step numbers, file names, paths or links; those go after the bold part. If the
+  step's scope changes, update its name. The tracker's filter hides some of these, but it does not catch people's names.
 - 🔴 A head session that is handed such a file does not do the steps in the chat, and never hands the next one back to Chris.
   It checks that no runner is on the topic (`.planning/runs/<topic>/lock`) and no `STOP` file is there, then starts
   `.planning/tools/run-topic-steps.py <topic>` detached (its own process session, output to a file). The runner opens a
