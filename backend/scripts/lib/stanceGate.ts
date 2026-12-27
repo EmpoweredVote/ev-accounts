@@ -148,10 +148,12 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   /\b(?:House|Senate) Bill \d{1,4}\b/,
   // Mississippi roll-call PDFs head each vote "On S. B. No. 2548." / "H. B. No. 586 passed" (2026-11-05);
   // canonicalizeInstrumentId drops the "no" run after the chamber prefix, so both fold to "sb2548" / "hb586".
-  /\b[HS]\.\s?B\.\s?No\.\s?\d+\b/,
+  // Hawaii prints "H.B. NO. 1704" on every page (voting-rights step 27, 2026-12-27).
+  /\b[HS]\.\s?B\.\s?N[Oo]\.\s?\d+\b/,
   // South Dakota's 2018 and 2019 introduced texts head the bill "HOUSE BILL NO. 1041" / "SENATE BILL NO. 47" in
   // capitals (sd-01, 2026-11-17: a sponsorship cited on that text). Folds to "hb1041" / "sb47" as above.
-  /\b(?:HOUSE|SENATE) BILL NO\.\s?\d{1,4}\b/,
+  // Pennsylvania and Indiana print "HOUSE BILL No. 1675" (voting-rights step 27, 2026-12-27).
+  /\b(?:HOUSE|SENATE) BILL N[Oo]\.\s?\d{1,4}\b/,
   // Its enrolled acts of 2005 and 2006 close with "House Bill No. 1215" (abortion step 29, 2026-12-26).
   /\b(?:House|Senate) Bill No\.\s?\d{1,4}\b/,
   // Nevada's bill texts head the bill "ASSEMBLY BILL NO. 80" / "SENATE BILL NO. 143" (nv-01, 2026-11-21: a
