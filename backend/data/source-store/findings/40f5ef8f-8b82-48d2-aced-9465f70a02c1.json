@@ -792,6 +792,26 @@
           "sha256": "d34499369afc0b31894988bfa0a7a0439de7d26cbc89f4f500b5dff7b4740241"
         }
       }
+    },
+    {
+      "id": "857f415080782dd4475e2799bf15dc14973bd1077dee90dfcbfc63d6654f3f65",
+      "kind": "own-words",
+      "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/interim/230824_cof_04b_NICHOLS_SEN_Border%20Report%20for%20Federalism.pdf",
+      "date": "2023-08-22",
+      "date_precision": "day",
+      "passage": "It is crucial for states to assert their sovereignty, demand a safe and secure border, and protect all lives. The findings from this trip underscore the need for comprehensive and effective measures to address the ongoing border challenges.",
+      "note": "Own signed report to a committee of the state legislature.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -836,6 +856,20 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
     }
   ]
 }

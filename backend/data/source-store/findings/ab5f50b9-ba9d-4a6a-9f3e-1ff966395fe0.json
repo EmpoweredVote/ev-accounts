@@ -272,6 +272,48 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bce2b1b57d54453117cd07bf936526a7b176832b3024195f0c11e55d2682518f",
+      "kind": "record",
+      "url": "http://web.archive.org/web/20260418225616/https://www.maine.gov/ag/news/article.shtml?id=1408629",
+      "date": "2019-08-02",
+      "date_precision": "day",
+      "passage": "Attorney General Aaron M. Frey today joined a group of 21 State Attorneys General to challenge the Trump administration's proposed changes to asylum standards. If implemented, these changes would allow the Executive branch to arbitrarily deny asylum claims to immigrants seeking haven from domestic or gang violence. In a friend-of-the-court brief filed in Grace v. Barr before the United States Court of Appeals for the District of Columbia Circuit, the AGs argue that these stringent revisions-which would effectively bar asylum claims based on domestic or gang-related violence-go against longstanding federal law and judicial precedent, undermining the rule of law itself.",
+      "act": "signed",
+      "motion": "Friend-of-the-court brief of the attorneys general in Grace v. Barr (D.C. Cir. 2019), against the narrower asylum standard of Matter of A-B-",
+      "note": "ACT: joined the brief of 21 attorneys general in Grace v. Barr, against a federal rule on asylum claims from domestic or gang violence. News release of the office, web archive copy.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "e9b0178fd979346ef95937b4061ab45680d82dc04a422c20a108b21848bb37ff",
+      "kind": "own-words",
+      "url": "http://web.archive.org/web/20260418225616/https://www.maine.gov/ag/news/article.shtml?id=1408629",
+      "date": "2019-08-02",
+      "date_precision": "day",
+      "passage": "\"It is our country's longstanding policy to protect individuals seeking refuge from persecution and violence. Our state has benefitted from the presence of asylum seekers who have chosen to make live, work, and raise families in Maine,\" said Frey. \"The federal government's proposed changes to asylum standards not only run counter to our values, but also to federal law.\"",
+      "note": "Own words in the news release of the office, web archive copy.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -366,6 +408,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
     }
   ]
 }

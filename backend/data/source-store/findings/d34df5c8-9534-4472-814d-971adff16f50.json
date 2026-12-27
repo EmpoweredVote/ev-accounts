@@ -347,6 +347,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "421e920c71172c0c112dc7da28a36a3aa3ea481f6911e22d96c39396830ceac6",
+      "kind": "record",
+      "url": "https://www.oregonlegislature.gov/smithd/Documents/OR%20Republicans%202024-2-5%20Joint%20letter%20on%20Texas%20(002).pdf",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "We stand in solidarity with you, Governor Abbott, and the State of Texas in utilizing every tool and strategy to secure the border. We do it in part because the Biden Administration refuses to enforce immigration laws already on the books and is illegally allowing mass parole across America of migrants who entered our country illegally.",
+      "act": "signed",
+      "motion": "Letter of state lawmakers to Governor Abbott of Texas on the border, February 5, 2024",
+      "note": "ACT: signed this letter of state lawmakers to the governor of Texas.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -450,6 +472,20 @@
       "found": 0,
       "at": "2026-12-24T08:50:16.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "3dec90e1-1552-4dd2-bb02-a5b2d941e9a2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "eb487824398b6a8e5765aca5012215b6af9c01fd1445b6ed63f866692e60ae63",
+      "kind": "own-words",
+      "url": "https://brooksfortexasgovernor.com/#:~:text=Evelyn%20Brooks%20believes%20a%20secure%20border",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Evelyn Brooks believes a secure border is essential to protecting Texas families, safeguarding our economy, and preserving the U.S. and Texas Constitutions. She will strengthen law enforcement and provide the tools and support to stop cartels, human traffickers, criminals, and the exploitation of our precious children.",
+      "note": "Own campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "browser"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -58,6 +79,20 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
     }
   ]
 }

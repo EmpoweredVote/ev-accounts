@@ -237,6 +237,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b46366e79d59c5b6016451bfebae155c2baec38d1ccbd5abdf0679aa48373e1f",
+      "kind": "own-words",
+      "url": "https://www.vindy.com/news/local-news/2025/04/valley-rep-revives-immigration-act/",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "\"The ability for migrants to easily bypass our laws undermines the value of citizenship and weakens the integrity of the immigration process,\" Santucci said. \"Ohio can play a crucial role in supporting legal immigration by prioritizing those who follow the law and discouraging individuals whose first act upon entering the country is breaking it from settling here.\"",
+      "note": "On the own state bill about people who are in the country illegally.",
+      "subjects": [
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -320,6 +340,20 @@
       "found": 0,
       "at": "2026-12-24T08:23:31.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
     }
   ]
 }

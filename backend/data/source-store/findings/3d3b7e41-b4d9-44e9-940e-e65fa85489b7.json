@@ -1170,6 +1170,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9bc9ef6c4ad5aecdb95f92de39853c13f0fbc773d2193545e4a7e8e989d567f9",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/related/proposals/sjr117.pdf",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "passage": "Resolved, That the Wisconsin State Legislature requests Governor Tony Evers to send aid and resources to the U.S.-Mexico border to assist the U.S. Customs and Border Protection with the influx of individuals crossing the border illegally.",
+      "act": "sponsor",
+      "motion": "Senate Joint Resolution 117 (2023-2024), asking the governor to send aid and resources to the U.S.-Mexico border",
+      "note": "ACT: sponsor of Senate Joint Resolution 117 (2023-2024); text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1227,6 +1249,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
     }
   ]
 }
