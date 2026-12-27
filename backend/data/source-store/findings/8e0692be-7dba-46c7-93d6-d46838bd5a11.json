@@ -682,6 +682,27 @@
           "sha256": "d34499369afc0b31894988bfa0a7a0439de7d26cbc89f4f500b5dff7b4740241"
         }
       }
+    },
+    {
+      "id": "0c380d31aa316a097348a8e6b12d124efa51900007d2082dfae2648361b7b69e",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/SJM102/",
+      "date": "2024-02-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Idaho Senate Joint Memorial 102 (2024), which asked for federal immigration changes, with a secure border, a guest worker program and no \"amnesty\" for people without legal status",
+      "note": "ACT: voted Yes in the Senate on Idaho Senate Joint Memorial 102 (2024), 30 to 4. The text (https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2024/legislation/SJM102.pdf): \"An effective system of external and internal security at and within the borders of the United States that excludes from entry people who do not have lawful permission to enter the United States […] An effective guest worker program that meets the labor needs […] Not granting amnesty to those currently in the United States without legal status […] take action with all deliberate speed to adopt and implement targeted immigration reform\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -741,6 +762,20 @@
       "found": 0,
       "at": "2026-12-27T03:04:42Z",
       "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

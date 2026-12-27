@@ -198,6 +198,28 @@
           "sha256": "202ee4efd837773c583b17fc396c32ba6ab23222f404041e1626626cdde73866"
         }
       }
+    },
+    {
+      "id": "99aed66d61682614e372f6adf30af8b0890014f04a3b64b6a3da195214bef8d7",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/document/proposaltext/2023/REG/AJR128.pdf",
+      "date": "2024-02-16",
+      "date_precision": "day",
+      "passage": "supporting Texas Governor Greg Abbott in his effort to stand up for his state and protect the U.S. border with Mexico",
+      "act": "sponsor",
+      "motion": "Wisconsin Assembly Joint Resolution 128 (2023-2024), which supported the governor of Texas \"in his effort to stand up for his state and protect the U.S. border with Mexico\"",
+      "note": "ACT: sponsor of Wisconsin Assembly Joint Resolution 128 (2023-2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -255,6 +277,20 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

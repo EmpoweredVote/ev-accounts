@@ -1201,6 +1201,28 @@
           "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
         }
       }
+    },
+    {
+      "id": "041d0b80695b1e5384f1731b9b6087954186949b1454f5261846fc919af2d31b",
+      "kind": "record",
+      "url": "http://capitol.texas.gov/tlodocs/88R/billtext/pdf/SR00678F.PDF",
+      "date": "2023-05-29",
+      "date_precision": "day",
+      "passage": "request that the Congress of the United States fully reimburse the State of Texas for $9,927,000,000 in expended funds that were used or will be used to meet federal obligations to secure the southern border",
+      "act": "sponsor",
+      "motion": "Texas Senate Resolution 678 (2023), which asked Congress to pay Texas back for money spent \"to secure the southern border\"",
+      "note": "ACT: sponsor of Texas Senate Resolution 678 (2023), as listed on https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=SR678 Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1312,6 +1334,20 @@
       "found": 0,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

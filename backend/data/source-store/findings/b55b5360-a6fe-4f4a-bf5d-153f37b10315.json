@@ -566,6 +566,28 @@
         "fetched_at": "2026-12-24T08:06:28.425Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "763fa6b7e32f492bd2b70ae594c8b768452555cc8be31d44f1a99bce74aa1616",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/download/?apn=b2023_24/year2/ready_for_publication/sr_1737/sr1737_00_0000.pdf",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "passage": "affirming Texas Governor, Greg Abbott's right to defend the state of Texas from unrestrained illegal immigration",
+      "act": "sponsor",
+      "motion": "Kansas Senate Resolution 1737 (2024), which backed the right of the governor of Texas to defend that state \"from unrestrained illegal immigration\"",
+      "note": "ACT: sponsor of Kansas Senate Resolution 1737 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -720,6 +742,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

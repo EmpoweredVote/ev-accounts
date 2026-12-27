@@ -925,6 +925,28 @@
         "fetched_at": "2026-12-24T05:37:09.626Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "48c97244ae5be285d6affac876f90977dce9b35af7d3dc5a5608f4b557f7de3b",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hcr22/00_IN/pdf/",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "passage": "To urge the United States government to secure its southern border",
+      "act": "sponsor",
+      "motion": "Ohio House Concurrent Resolution 22 (2021), which urged the federal government \"to secure its southern border\"",
+      "note": "ACT: sponsor of Ohio House Concurrent Resolution 22 (2021), as listed on https://www.legislature.ohio.gov/legislation/134/hcr22 Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1040,6 +1062,20 @@
       "found": 1,
       "at": "2026-12-24T05:37:09.626Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

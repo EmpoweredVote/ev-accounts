@@ -689,6 +689,27 @@
           "sha256": "7114f99cce13359dd78b887d324da2035cc0aba982bbaeeff6beb7c73dd4f5d6"
         }
       }
+    },
+    {
+      "id": "7c5966e4cfee7912ad9ea8a94704a082d9db63a97a767a048633d0cbe2e42436",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/related/votes/assembly/av0197",
+      "date": "2024-02-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Wisconsin Senate Joint Resolution 117 (2023-2024), which asked the governor to send \"aid and resources\" to the border with Mexico",
+      "note": "ACT: voted Yes in the Assembly on Wisconsin Senate Joint Resolution 117 (2023-2024), 63 to 35. The text (https://docs.legis.wisconsin.gov/document/enrolledbills/2023/REG/SJR117.pdf): \"requests Governor Tony Evers to send aid and resources to the U.S.−Mexico border to assist the U.S. Customs and Border Protection with the influx of individuals crossing the border illegally\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -732,6 +753,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

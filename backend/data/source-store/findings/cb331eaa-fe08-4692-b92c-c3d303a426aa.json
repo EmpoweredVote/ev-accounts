@@ -1343,6 +1343,28 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "cc4ec129fb3fc7140a713b3e49896285d82cfac6562f60bc5857b9eb8efe1779",
+      "kind": "record",
+      "url": "http://capitol.texas.gov/tlodocs/89R/billtext/pdf/HC00051I.PDF",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "passage": "demands that the United States Congress reimburse the State of Texas for the $11 billion in costs incurred in securing the southern border",
+      "act": "sponsor",
+      "motion": "Texas House Concurrent Resolution 51 (2025), which demanded that Congress pay Texas back for costs \"incurred in securing the southern border\"",
+      "note": "ACT: sponsor of Texas House Concurrent Resolution 51 (2025), as listed on https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HCR51 Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1424,6 +1446,20 @@
       "found": 0,
       "at": "2026-12-27T03:04:42Z",
       "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

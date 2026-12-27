@@ -1806,6 +1806,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e21e53ec8922ad063b08ca8e7c7e6f4dfd66a51400f5f6b046ad9c7285b205c4",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_135/legislation/sr273/00_IN/pdf/",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "passage": "commend the state of Texas for the state's policies and actions to secure the national border",
+      "act": "sponsor",
+      "motion": "Ohio Senate Resolution 273 (2024), which praised Texas for its \"policies and actions to secure the national border\"",
+      "note": "ACT: sponsor of Ohio Senate Resolution 273 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1957,6 +1979,20 @@
       "found": 0,
       "at": "2026-12-24T08:22:35.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

@@ -427,6 +427,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "34bb4d9cd374fa43a0bab63e30df61558ef1a24a696c5324a741050a62abf37c",
+      "kind": "record",
+      "url": "http://capitol.texas.gov/tlodocs/89R/billtext/pdf/SC00039S.PDF",
+      "date": "2025-03-13",
+      "date_precision": "day",
+      "passage": "reaffirms its support for the new administration ’s efforts to enhance security along the Southern Border",
+      "act": "sponsor",
+      "motion": "Texas Senate Concurrent Resolution 39 (2025), which supported federal efforts \"to enhance security along the Southern Border\"",
+      "note": "ACT: sponsor of Texas Senate Concurrent Resolution 39 (2025), as listed on https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SCR39 Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -519,6 +541,20 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

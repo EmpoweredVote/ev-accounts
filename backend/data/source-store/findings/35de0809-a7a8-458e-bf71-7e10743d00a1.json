@@ -1635,6 +1635,27 @@
           "sha256": "2853a08bf320e6ae752daa3b4863766147cd4d3997398bc289f1c07783f9ebeb"
         }
       }
+    },
+    {
+      "id": "cd754dff0ec3086a296da2a035cf9526e6bffd60a7483b4800c7f43a0fe2d1cb",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hr57/vote_history.pdf",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Kentucky House Resolution 57 (2024), which urged the governor of Kentucky to express support for Texas in its efforts \"to secure the southern border\"",
+      "note": "ACT: voted No in the House on Kentucky House Resolution 57 (2024), 77 to 17. The text (https://apps.legislature.ky.gov/recorddocuments/bill/24RS/hr57/orig_bill.pdf): \"strongly urges Governor Andy Beshear to express support for Governor Greg Abbott and the State of Texas in their efforts to secure the southern border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1784,6 +1805,20 @@
       "found": 0,
       "at": "2026-12-27T03:04:42Z",
       "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

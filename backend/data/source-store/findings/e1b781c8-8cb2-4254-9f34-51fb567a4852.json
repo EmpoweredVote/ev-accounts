@@ -1324,6 +1324,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b857dd703689de55a61a42ea166a98c17670e5d43fed15dacbc6c41aa72fc245",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/24RS/sr123/orig_bill.pdf",
+      "date": "2024-02-01",
+      "date_precision": "day",
+      "passage": "The Senate calls upon Governor Beshear to support Texas Governor […] Abbott in his valiant efforts to secure the Texas border and to provide any necessary resources to assist Governor Abbott in his pursuit",
+      "act": "sponsor",
+      "motion": "Kentucky Senate Resolution 123 (2024), which called on the governor of Kentucky to support the governor of Texas in \"efforts to secure the Texas border\"",
+      "note": "ACT: sponsor of Kentucky Senate Resolution 123 (2024), as listed on https://apps.legislature.ky.gov/record/24rs/sr123.html Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1397,6 +1419,20 @@
       "found": 0,
       "at": "2026-12-24T09:09:24.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

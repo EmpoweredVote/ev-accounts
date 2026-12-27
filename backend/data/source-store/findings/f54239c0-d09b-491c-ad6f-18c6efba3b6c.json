@@ -381,6 +381,28 @@
           "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
         }
       }
+    },
+    {
+      "id": "95af1b42f3334b2fb671d46c0992732ec23a711dd5cd8a4d0dc553019bcc7a43",
+      "kind": "record",
+      "url": "https://documents.house.mo.gov/billtracking/bills241/hlrbillspdf/5384H.01I.pdf",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "passage": "hereby urge the Governor of the state of Missouri to order the Adjutant General of the state of Missouri, or his designee, to call upon and order into active […] the officials of Texas in the protection of the border of the United States […] service such portions of the organized militia, including the Missouri National Guard, to aid",
+      "act": "sponsor",
+      "motion": "Missouri House Concurrent Resolution 41 (2024), which urged the governor to send state forces, including the Missouri National Guard, to help Texas protect the border",
+      "note": "ACT: sponsor of Missouri House Concurrent Resolution 41 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -507,6 +529,20 @@
       "found": 0,
       "at": "2026-12-24T07:50:33.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

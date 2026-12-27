@@ -795,6 +795,28 @@
           "sha256": "307237985743b6918163f4a15e1b2d2dd626b2ce250bf061b23475b69df83fe3"
         }
       }
+    },
+    {
+      "id": "227794c8cd67a52b53c8b4ae969cabbd91d45b14667a0f1d33b501a9ba65237b",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/264175.pdf",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "passage": "the Legislature recognizes the need to protect our national border and mitigate the impact of the crisis at the United States' southern border",
+      "act": "sponsor",
+      "motion": "South Dakota House Concurrent Resolution 6010 (2024), which recognized \"the need to protect our national border\"",
+      "note": "ACT: sponsor of South Dakota House Concurrent Resolution 6010 (2024), as listed on https://sdlegislature.gov/Session/Bill/25303 Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -909,6 +931,20 @@
       "found": 0,
       "at": "2026-12-24T08:46:29.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }
