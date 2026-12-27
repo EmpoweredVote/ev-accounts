@@ -241,6 +241,10 @@ rest were a rival's or a colleague's words, page menus, or a voter guide's summa
 🔴 **When the top of a hit's page names the person, read the whole page; never drop the hit because the name is far from the words**
 (abortion step 41, 2026-12-27). `find` prints the top in the column `page_starts`. A questionnaire names the candidate once, at the top. A
 "name within 700 characters" rule of step 37 threw away the pages of 6 people, all opened with Chris present, that answer the question of the topic itself.
+🔴 **A short word filter over the hits is a filter on wording, not on evidence** (abortion step 42, 2026-12-27). A first filter hid 111 pages
+of one voter guide, because its printed question used other words ("except when it is necessary to prevent the death of the mother").
+For each saved questionnaire or guide, look up how it prints this topic's question, and search for that sentence. Do it for people with an
+explanation and for placed people too: 22 of 32 re-read people got a place from pages we already had, two of them at another place than before.
 🔴 **Before 2026-12-27 `find` missed every scanned page listed for more than one person** (it split the list on spaces, the file
 has commas): 107,048 of 158,957 person-and-page pairs, 11,249 people, 1,976 of them with no page at all. A look done before
 then does not count. Run it again for the people you are about to hold, and before a topic closes for everyone in "nothing found".
