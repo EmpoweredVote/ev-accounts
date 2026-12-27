@@ -1396,6 +1396,27 @@
         "fetched_at": "2026-12-27T02:22:41Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1f0c7c4e6662de38cb3b7f0220969cb431aa8422e3d267ad95c7904e665746f5",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1092/vote_109_2_00219.xml",
+      "date": "2006-08-01",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "S 3711, on passage",
+      "note": "S 3711 (Gulf of Mexico Energy Security Act of 2006): yea, 71-25. From our vote records, compared with the Senate's own record (vote 219, 2006). The bill text was read.",
+      "subjects": [
+        "requires two lease sales in the Gulf of Mexico and bars leasing near Florida until 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 19 (head)",
+        "fetched_at": "2026-12-27T05:32:29Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

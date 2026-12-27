@@ -169,6 +169,16 @@ members (fossil-fuels: 152 acts from the database, 112 more from our own bill fi
 abortion, more placements than 130 searches did (18 of the 24 new placements). For governors, also read the bill pages for
 "Signed by Governor". Check each match for a namesake: office, place and years.
 
+🔴 **`earlier_offices.py` compares only with bills the store holds, so it cannot see a Congress nobody read.** Our federal bill tables start in 2017;
+`essentials.legislative_votes` holds House and Senate votes from 2003. On fossil-fuels (2026-12-27) the tool said 0 missing, and 18 House roll calls of 2006 to 2016
+still moved 13 people. For the whole career: list the topic's passage votes of the older Congresses by `politician_id`, read the bill words on govinfo, compare each
+roll call whole with the Clerk's XML, then file the acts. Also:
+- A bill known only by its title places nobody; two bills with the same title idea can differ (one opened closed coasts, one only set permit deadlines).
+- Look for the newer act on the same place before you move anyone: 2019 votes took back older openings for some people, and left their easier-permit votes standing.
+- The store has no instrument for these bills, so the write refuses the seat ("no cited bill stands there"): name the ruling in `<stage5>/rung-check-ok.tsv`.
+- For a Senate vote before 2015, cite the Congressional Record page on govinfo: it lists the names with no party. senate.gov prints a party by each name.
+- **Read what the older seasons cite before you write "only No votes".** The first dry run lists it under "OLDER SEASON PLACED THEM": one candidate with 12 No votes had spoken about drilling in 2026 interviews.
+
 ### 3. Search, one unit at a time
 
 🔴 **Look in the pages already saved for every topic before the first search** (`saved_pages.py find`,
