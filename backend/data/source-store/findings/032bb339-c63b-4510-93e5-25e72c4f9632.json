@@ -683,6 +683,26 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "072b1f2715cb2036882bf9a1331b4af145249f435d0604bbc63aeace2505625f",
+      "kind": "own-words",
+      "url": "https://communityimpact.com/lake-houston-humble-kingwood/election/qa-get-to-know-the-republican-candidates-for-texas-house-district-127-ahead-of-the-march-primaries/",
+      "date": "2022-02-11",
+      "date_precision": "day",
+      "passage": "We live in a safe, friendly community, but there is a public safety threat from the outside. Illegal immigration is a source of crime, and we have a justice system that doesn’t always protect the citizens from home-grown or foreign criminals. I will continue to fight for conservative values on both fronts.",
+      "note": "Own answer in a newspaper's candidate questions, as a candidate for state representative.",
+      "subjects": [
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, trial of 150 (step 25)",
+        "fetched_at": "2026-12-27T03:04:42Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -787,6 +807,20 @@
       "found": 0,
       "at": "2026-12-24T06:36:55.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 13 pages listed, 5 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T03:04:42Z",
+      "by": "border-security more searches, trial of 150 (step 25)"
     }
   ]
 }
