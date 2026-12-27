@@ -88,7 +88,7 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   signed by 28 members of a state legislature; four of them stood in the draft as "nothing found". Open the letter, match all its
   names to the roster (`letter_signers.py`, or by hand when it prints districts), and file it for each of them at once.
   🔴 **Look for group letters BEFORE the searches person by person**, at most 15 web searches by the head. Fossil-fuels step 33
-  (2026-12-27) did it last: 15 letters would change 194 results, 97 of them people already written as "nothing found" after a
+  (2026-12-27) did it last: 13 letters would change 194 results, 97 of them people already written as "nothing found" after a
   search each. Where they were: the National Caucus of Environmental Legislators (ncelenviro.org), Elected Officials to Protect
   America (its sign-on pages list every signer), Food & Water Watch, Oceana, the Mountain Pact, committee and caucus pages.
   Ask the same of the groups on the other side of the topic. Then, in this order: (1) two blind readers say which rung each
