@@ -902,6 +902,27 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "20abbfb25a9ce79c62fee6badb430e334f6e818bf2a2b8f0c6e9a0fa45656f11",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/54722",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Georgia Senate Resolution 114 (2019), a resolution to urge Congress to fund security at the southern border",
+      "note": "ACT: voted Yes in the state Senate on Georgia Senate Resolution 114 (2019), a resolution to urge Congress to fund security at the southern border, 34 to 20. The text: \"Urging congress to pass funding legislation that will secure the southern border of the United States […] the Trump administration has requested $5.7 billion for the construction of a steel barrier along the southern border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security stored votes on border resolutions (step 39)",
+        "fetched_at": "2026-12-27T17:18:50Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -1016,6 +1037,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call: Georgia Senate Resolution 114 (2019), a resolution to urge Congress to fund security at the southern border"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:18:50Z",
+      "by": "border-security stored votes on border resolutions (step 39)"
     }
   ]
 }

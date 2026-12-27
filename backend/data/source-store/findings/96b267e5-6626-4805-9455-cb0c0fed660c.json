@@ -771,6 +771,27 @@
         "fetched_at": "2026-12-24T04:56:42.217Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b8e1fe9e9b501b6ebefdef2a54dfbe14cbe13ab360fae1f2c31a011d35a910b5",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/download/?apn=b2023_24/year2/ready_for_publication/permanent_journal_senate_2024.pdf",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Amendment to Kansas Senate Resolution 1737 (2024), to replace support for Texas with support for the border deal in the United States Senate",
+      "note": "ACT: voted Yes in the state Senate on Amendment to Kansas Senate Resolution 1737 (2024), to replace support for Texas with support for the border deal in the United States Senate, 11 to 29. The text: \"That such agreement will make our asylum process more fair and efficient while still protecting the most vulnerable […] That we support the United States Senate's efforts to compromise and work together to strengthen security along the southern border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security stored votes on border resolutions (step 39)",
+        "fetched_at": "2026-12-27T17:18:50Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -892,6 +913,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call: Amendment to Kansas Senate Resolution 1737 (2024), to replace support for Texas with support for the border deal in the United States Senate"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:18:50Z",
+      "by": "border-security stored votes on border resolutions (step 39)"
     }
   ]
 }

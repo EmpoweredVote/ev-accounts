@@ -1097,6 +1097,27 @@
         "fetched_at": "2026-12-24T15:56:57.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "45df37dacc22935443bf5454affdda1d746c324d0206262bbec8871075041acf",
+      "kind": "record",
+      "url": "https://www.azhouse.gov/HouseJournals/2024%20House%20Journal.pdf",
+      "date": "2024-03-26",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Arizona Senate Concurrent Resolution 1042 (2024), a resolution to support Texas in securing the southern border",
+      "note": "ACT: voted No in the state House on Arizona Senate Concurrent Resolution 1042 (2024), a resolution to support Texas in securing the southern border, 31 to 24. The text: \"supporting the people and government of the state of texas in its efforts to secure our nation's southern border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security stored votes on border resolutions (step 39)",
+        "fetched_at": "2026-12-27T17:18:50Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1263,6 +1284,20 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call: Arizona Senate Concurrent Resolution 1042 (2024), a resolution to support Texas in securing the southern border"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:18:50Z",
+      "by": "border-security stored votes on border resolutions (step 39)"
     }
   ]
 }

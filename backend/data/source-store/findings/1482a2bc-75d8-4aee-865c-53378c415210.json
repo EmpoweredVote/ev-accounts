@@ -955,6 +955,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "170698671c1e6c22f670f92e0a3a00e52e7e20d2eec858be9d9a6f03fde23b92",
+      "kind": "record",
+      "url": "https://www.azhouse.gov/HouseJournals/2024%20House%20Journal.pdf",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Arizona Senate Bill 1231 (2024), a bill to make it a state crime to enter Arizona outside an official port",
+      "note": "ACT: voted No in the state House on Arizona Senate Bill 1231 (2024), a bill to make it a state crime to enter Arizona outside an official port, 31 to 28. The text: \"at any location other than a lawful port of entry […] the defendant lawful presence in the united states or asylum under 8 united\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security stored votes on border resolutions (step 39)",
+        "fetched_at": "2026-12-27T17:18:50Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1176,6 +1197,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call: Arizona Senate Bill 1231 (2024), a bill to make it a state crime to enter Arizona outside an official port"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:18:50Z",
+      "by": "border-security stored votes on border resolutions (step 39)"
     }
   ]
 }
