@@ -3483,6 +3483,29 @@
           "sha256": "f31bab9e8d4a1df86cbbc27f5fc61a4cee021b96fe5bd40a200cd27e8313ccd6"
         }
       }
+    },
+    {
+      "id": "a29eb18d1ba4fe27aa39f903a07dfb85ae33707dd9bf1ca0ef96c6984ad9db1b",
+      "kind": "record",
+      "url": "https://d12t4t5x3vyizu.cloudfront.net/tlaib.house.gov/uploads/2023/09/9.14.23_Fossil-Fuel-Phase-Down-Congressional-Letter_Updated_Final2.pdf",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "we write to urge you to phase out oil and gas production on federal lands and waters by 2030.",
+      "act": "signed",
+      "motion": "Letter of House members to the President on oil and gas production on federal land and waters",
+      "note": "Signed as a U.S. Representative, one of the members named at the end of the letter. It asks the President to phase out oil and gas production on federal lands and waters by 2030, and for a five-year offshore plan with no new leases.",
+      "subjects": [
+        "phase out existing oil and gas production",
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3617,6 +3640,22 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Emanuel Cleaver\" Missouri Congress oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/39507/emanuel-cleaver-ii/104/oil-and-gas",
+        "blocked: https://missouriindependent.com/2023/01/27/gop-u-s-house-passes-bill-opening-more-public-land-to-development-if-reserve-oil-is-tapped/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     },
     {
       "topic_key": "voting-rights",

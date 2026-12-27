@@ -83,6 +83,28 @@
           "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
         }
       }
+    },
+    {
+      "id": "5b1714facd21eb5d4b083fb44e1060169fc256623d5e81cd9cf3b50a760ebf20",
+      "kind": "record",
+      "url": "https://legiscan.com/AK/bill/SB92/2025",
+      "date": "2025-02-10",
+      "date_precision": "day",
+      "passage": "the entity shall pay a tax of 9.4 percent on the",
+      "act": "sponsor",
+      "motion": "Alaska SB 92 (2025), prime sponsor",
+      "note": "Filed the bill as prime sponsor. On 2025-03-14 the Senate Resources Committee replaced this senator as prime sponsor (bill history), so this is no longer a sponsorship. The bill puts a 9.4 percent income tax on oil and gas companies that are not corporations, on income over 5 million dollars from producing or piping oil or gas in the state. Corporations already pay such a tax.",
+      "subjects": [
+        "income tax on oil and gas producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -230,6 +252,20 @@
       "found": 0,
       "at": "2026-12-24T10:35:47.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Robert Yundt\" Alaska state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -2284,6 +2284,48 @@
           "sha256": "8f69c25c49801fd3c50260d4a195626a9d989723a9759db7140b48b535a09e82"
         }
       }
+    },
+    {
+      "id": "5bbe576a83c8e0e80f444d8fb2e54114007124ad7a4aedfb3947f755a719d25b",
+      "kind": "own-words",
+      "url": "https://norcross.house.gov/2019/9/norcross-votes-keep-offshore-drilling-away-jersey-shore",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "passage": "A Deepwater Horizon-type oil spill off the Jersey Shore would devastate our coastal ecosystem and communities – not to mention our economy – for decades to come.",
+      "note": "Norcross statement on their House office site about a vote to block new Atlantic and Pacific offshore drilling, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "Jersey Shore"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d9b05a8c90d5c63d02ffa954e8bc5c8607447137c809e626da997bb1acb53213",
+      "kind": "own-words",
+      "url": "https://pallone.house.gov/press-release/pallone-pascrell-menendez-booker-sires-norcross-oppose-plan-drill-near-new-jersey",
+      "date": "2015-03-18",
+      "date_precision": "day",
+      "passage": "We strongly urge you to remove all Atlantic planning areas prior to issuing the final iteration of the Five-Year Plan.",
+      "note": "Letter to the Bureau of Ocean Energy Management opposing Atlantic offshore leasing in the 2017-2022 program, signed with other NJ lawmakers, as U.S. Representative. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "Atlantic leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2365,6 +2407,22 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Donald Norcross\" New Jersey Congress oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://norcross.house.gov/2017/4/norcross-message-admin-keep-oil-gas-rigs-away-atlantic-coast",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/116277/donald-norcross/104/oil-and-gas?s=date"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -838,6 +838,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cc0aec8ada8029c4d5e3e679fc6016ccfeefed7c2b576182d2d97f949c58bc15",
+      "kind": "own-words",
+      "url": "https://barrforsenate.com/endorsements/ky-state-senator-brandon-storm-endorses-andy-barr-for-u-s-senate/",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "passage": "Andy understands that coal is not just an industry — it’s a way of life in Eastern Kentucky. Andy has a bold, serious plan to revive coal, protect miners, and restore American energy dominance, and that’s exactly the leadership Kentucky needs right now.",
+      "note": "Quoted in a U.S. Senate campaign endorsement release on coal, as state senator.",
+      "subjects": [
+        "coal",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -948,6 +969,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brandon Storm\" Kentucky state senator oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

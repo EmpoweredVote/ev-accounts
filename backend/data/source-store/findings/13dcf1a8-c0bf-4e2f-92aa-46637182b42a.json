@@ -957,6 +957,110 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "e0757a1c4adc9c7dca5f41d0f8ed6adbfabf2081454b29f5d1d9e017754a4dd8",
+      "kind": "own-words",
+      "url": "https://dexter.house.gov/media/press-releases/dexter-my-amendments-demand-house-republicans-choose-people-or-polluters",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "House Republicans are once again putting polluters over people. But as a mother, I refuse to let my children’s future be auctioned off to Big Oil. I offered common-sense amendments that range from blocking funds to agencies that refuse to comply with the courts to stopping oil and gas drilling near schools and hospitals,”",
+      "note": "Dexter's House office site, press release on their committee markup amendments, as a representative.",
+      "subjects": [
+        "drilling near schools",
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4a848917695a732c6877e678e12f31ad14e89881d7dacac60031bef1b94ed4b4",
+      "kind": "own-words",
+      "url": "https://dexter.house.gov/media/press-releases/dexter-my-amendments-demand-house-republicans-choose-people-or-polluters",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Banning oil and gas drilling within 3,200 feet of schools and hospitals to safeguard children and vulnerable patients from toxic emissions.",
+      "note": "Dexter's House office site, listing their amendment on drilling distance from schools and hospitals, as a representative.",
+      "subjects": [
+        "drilling setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d5e2e020d1eda2940fd67947220bec1a4564478129511a040b2ce0a8947c211f",
+      "kind": "own-words",
+      "url": "https://bynum.house.gov/media/press-releases/bynum-merkley-wyden-bonamici-salinas-and-dexter-demand-trump-reverse-plan-open",
+      "date": "2025-11-03",
+      "date_precision": "day",
+      "passage": "There is no justification for opening vast swaths of our oceans to leasing when existing leases remain largely unused, while imposing mounting environmental and economic costs on coastal communities.",
+      "note": "Letter to the President and Interior Secretary signed with other Oregon lawmakers, quoted in a House press release, on new offshore oil and gas leasing, as a representative. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "350a89398a4bda899e81e0418b4fe022958ad26962dadc2063b95b8dfde7d587",
+      "kind": "own-words",
+      "url": "https://dexter.house.gov/media/press-releases/congresswoman-maxine-dexter-md-takes-big-oil-three-bill-package-protect",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We need a course correction; it’s time for oil and gas companies to play by the rules and pay their fair share.",
+      "note": "Dexter's House office site, press release on their three bills on oil and gas payments and penalties, as a representative.",
+      "subjects": [
+        "royalties",
+        "oil and gas companies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "120f1b61534977d14ec271f25837101d4591bdf1562aed8ee2a9473a02b960bc",
+      "kind": "own-words",
+      "url": "https://dexter.house.gov/media/press-releases/congresswoman-maxine-dexter-md-takes-big-oil-three-bill-package-protect",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The Taxpayer Relief from Big Oil Act would close outdated loopholes that allow oil and gas companies to reduce what they pay the American people for drilling on public lands and waters.",
+      "note": "Dexter's House office site, describing their bill on payments for drilling on federal lands and waters, as a representative.",
+      "subjects": [
+        "royalties",
+        "federal lands drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1026,6 +1130,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Maxine Dexter\" Oregon Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

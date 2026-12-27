@@ -84,6 +84,11 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   question.** The search finds one member's words; the vote belongs to all of them. Fossil-fuels step 23 (2026-12-27):
   4 pages about Los Angeles, San Diego, Arlington and Boulder County would have left about 200 colleagues "nothing found".
   Read that vote first, then code the members. Six search jobs at once at most: at eight the search service refused 1 in 60.
+  **A letter one search finds belongs to every signer.** Fossil-fuels step 23 (2026-12-27): one legislator's search found a letter
+  signed by 28 members of a state legislature; four of them stood in the draft as "nothing found". Open the letter, match all its
+  names to the roster (`letter_signers.py`, or by hand when it prints districts), and file it for each of them at once.
+  When many pages or agents fail in the same minutes, test the internet connection first: a page that failed because the Mac was
+  offline is not "would not open". Delete those failures and fetch again before you count unread pages.
 - **Searching and coding are separate passes.** The searcher saves what it finds and decides nothing; the coder
   reads only the saved findings.
 - **Subagents.** Stage 5 runs searchers and coders as subagents, unlike research-stances STEP 1, because no one can
@@ -915,6 +920,10 @@ id is a LegiScan id it takes the Senate's LegiScan lane (pair, lines, merge); ot
 on it has no line). Replayed on `federal-01` (2026-11-03): 97 of the 98 House lines again, 0 disagree; the 98th is
 held, because that person's politician record has no bioguide id (held, never matched by surname).
 
+**A former member the table does not list** (fossil fuels, 2026-12-27): the House Clerk's XML names every voter by bioguide id, so the
+tool proves the vote from the XML alone when exactly one roll number is known (table, motion or a cited Clerk page) and the XML's
+date and totals equal the filed vote. It prints `clerk only N`. Anything short of that stays in `unmapped.json`; never empty that file by hand.
+
 **8. Bill text.** When the reasoning quotes a bill's words and the cited page cannot be read, the gate cannot find
 the quote. Run the gate once (step 9) to list those quotes, then:
 
@@ -1100,6 +1109,8 @@ the first real state still stopped four times):
 - **Rehearse the approval too.** The verifier accepting a line does not mean `approve-batch.ts` will: it has its own
   test, `validStoredSpan` (`src/lib/researchEvidenceService.ts`). A new kind of evidence line is added to the verifier,
   to `validStoredSpan` and to the gates in one PR, with a test in each. This was missed for Utah in 2026-11 and again here.
+- **Read the bill's history for a change of sponsor before a seat rests on a sponsorship.** A committee can replace the prime
+  sponsor, and a member can take their name off. An Alaska senator stood as prime sponsor of a 2025 tax bill for a month.
 - **Before holding a sponsor because a page does not print the name**, save the state's own sponsor list and add it to
   `official-records.json` (`act: sponsor`, with `instrument`). It cleared 20 of 20 such people in five states. Taking a held
   person back in needs steps 0 to 12, then dry run 2 (it remakes `pids-write.txt`), then a new preview.
@@ -1230,6 +1241,10 @@ When a person's findings are exactly a colleague's, use the colleague's checked 
   because the bill excerpt it saw lacked the clause, and the clause is then added to the pack, the text does not change,
   so a tool that skips texts by their hash keeps the old fail. Move the old verdict files aside, check those texts
   again with planted errors on the same bills, and count the verdicts by script before the write (three people).
+- **Check the check before you pay for it** (fossil fuels, 2026-12-27). (1) Write the rule line behind each planted
+  answer next to it: one key broke a written exception and spoiled that kind of case for the whole run. (2) A fact you
+  say you added must be counted in the packs by script before the run. (3) The pack must print what a planted error
+  changes: an attorney general given the wrong state passed, because no line named the state.
 - **A bill named only by its subject, and a gated vote called a position, are checked by the lint**
   (`gateAndSubjectProblems` in `stage5Summary.ts`, 2026-12-01). Step 3 refuses a part that cites a vote or sponsorship
   and names the bill only as "a bill relating to firearms", "a gun bill" or the like, where nothing after it says what
@@ -1414,6 +1429,11 @@ cannot confirm (`below-threshold`), in this order:
    - 🔴 **Before you file anyone as "nothing found", run `unread_pages.py check <stage5>/unread-pages.tsv --codes <stage5>/codes`.**
      It exits 1 and names the people whom an unread page still names. On 2020-election four were filed wrongly (2026-12-26).
      For each one, search open sites again first: two of the four had said it plainly in an official record.
+   - 🔴 **A short reason in a list ("words near the subject", "a campaign money pledge") does not clear anyone.** Before "nothing found",
+     run `saved_pages.py find` with wide topic words for every person on the list and read each hit in full. On fossil fuels
+     (2026-12-27) 256 people had such reasons; 60 came off the list again. Seven had words on or close to drilling on a page already saved
+     (one: "Extend the offshore drilling ban"), two had joined a lawsuit, and the write tool refused three with a finding on file.
+     A person who once sat in a legislature stays "not searched yet" until the votes from that seat are searched.
    - 🔴 **Read the page an older season cites before you write a blank.** The write tool's dry run lists each such person under
      `OLDER SEASON PLACED THEM`. In guns step 62 three searches never brought the council release that carried a Season 2
      placement, and two blind readers said "fits no rung"; with the release both said rung 3. Look this up before the searches,
@@ -1501,6 +1521,9 @@ cannot confirm (`below-threshold`), in this order:
      `local_record`: that is a city's own ordinance, resolution or vote. The letter's demand must match the rung by itself. When
      it names no bill number, the row's `evidence_type` is `statement`, and evidence.csv needs one more snippet per person: the
      signature line as the verifier reads the PDF, so that the tool can tie the name to the page.
+     Two-column signature pages: our saved text runs across the columns and the verifier's does not, so cut the line from the
+     verifier's own fetch. A RE-RESEARCH row in the step 12 dry run is a stop: fix it or hold the person before the write.
+     (fossil-fuels step 32, 2026-12-27: five seats were written, sent back, undone and written again)
    - Copy a list on a page **one item a passage**. Text copied over two items ("...programs.• I do NOT...") passes our own page check and
      is then "not on the page when re-fetched", so the words stay off the page. In guns step 64 that hid the words of two people.
    - Read what the draft already holds for each person first. The page may already be cited, and a full statement may hold a

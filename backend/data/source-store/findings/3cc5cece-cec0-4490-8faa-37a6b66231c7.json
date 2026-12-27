@@ -2419,6 +2419,46 @@
         "fetched_at": "2026-12-22T17:00:47Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "341fa762be9844c0ba5a90c41009f58bd0824c842a181879af55141aef23e094",
+      "kind": "own-words",
+      "url": "https://omar.house.gov/media/press-releases/rep-omar-and-sen-sanders-introduce-legislation-repeal-corporate-welfare-fossil",
+      "date": "2025-07-25",
+      "date_precision": "day",
+      "passage": "No more polluter welfare for an industry that is making billions every year destroying the planet.",
+      "note": "Quoted statement in a House press release on reintroducing the End Polluter Welfare Act, on subsidies for the fossil fuel industry.",
+      "subjects": [
+        "fossil fuel subsidies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "17d057a244b3f63cec01b4fa200afc6a66635a815eeb58af90ab87327575ddc1",
+      "kind": "own-words",
+      "url": "https://omar.house.gov/media/press-releases/rep-omar-and-sen-sanders-introduce-legislation-repeal-corporate-welfare-fossil",
+      "date": "2025-07-25",
+      "date_precision": "day",
+      "passage": "The fossil fuel industry, with the support of Trump, is more concerned about their short-term profits than the wellbeing of the planet.",
+      "note": "Quoted statement in a House press release on reintroducing the End Polluter Welfare Act, as senator.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2482,6 +2522,23 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bernie Sanders\" Vermont U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 2 opened, 3 would not open",
+        "blocked: https://m.washingtontimes.com/news/2015/nov/4/sanders-activists-look-end-drilling-federal-lands/",
+        "blocked: https://znetwork.org/znetarticle/oil-spill-shows-drilling-is-not-the-answer-by-bernie-sanders/?amp=1",
+        "blocked: https://votesmart.org/candidate/public-statements/27110/bernie-sanders/104/oil-and-gas?p=3&s=date"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

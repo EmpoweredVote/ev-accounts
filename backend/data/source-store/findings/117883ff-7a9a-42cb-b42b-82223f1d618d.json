@@ -1976,6 +1976,71 @@
           "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
         }
       }
+    },
+    {
+      "id": "bbc49f59d74c328a74de92dddbcb6b0aaf28903c3b1ffce3dfd0a474e7dc7451",
+      "kind": "own-words",
+      "url": "https://summerlee.house.gov/newsroom/press-releases/congresswoman-summer-lee-announces-over-44m-in-funding-to-cut-methane-emissions-from-wells-and-support-environmental-restoration-of-well-sites",
+      "date": "2023-12-15",
+      "date_precision": "day",
+      "passage": "In regions like Western Pennsylvania, where the legacy of oil and gas extraction is deeply felt, this investment is not just about reducing emissions; it's about justice and health for our communities.",
+      "note": "Congressional press release on federal funding to cut methane from oil and gas wells, as representative.",
+      "subjects": [
+        "oil and gas wells",
+        "methane"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "85752df3178e8eab31f3df7c14215dfa3ffe9d6a33fb3cdbb1c830483f1acae4",
+      "kind": "own-words",
+      "url": "https://summerlee.house.gov/newsroom/press-releases/congresswoman-summer-lee-announces-over-44m-in-funding-to-cut-methane-emissions-from-wells-and-support-environmental-restoration-of-well-sites",
+      "date": "2023-12-15",
+      "date_precision": "day",
+      "passage": "This funding will accelerate efforts to measure, monitor, and mitigate methane from nonfederal wells, which is crucial for protecting both the environment and public health.",
+      "note": "Same press release on methane from oil and gas wells, as representative.",
+      "subjects": [
+        "oil and gas wells",
+        "methane"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a29eb18d1ba4fe27aa39f903a07dfb85ae33707dd9bf1ca0ef96c6984ad9db1b",
+      "kind": "record",
+      "url": "https://d12t4t5x3vyizu.cloudfront.net/tlaib.house.gov/uploads/2023/09/9.14.23_Fossil-Fuel-Phase-Down-Congressional-Letter_Updated_Final2.pdf",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "we write to urge you to phase out oil and gas production on federal lands and waters by 2030.",
+      "act": "signed",
+      "motion": "Letter of House members to the President on oil and gas production on federal land and waters",
+      "note": "Signed as a U.S. Representative, one of the members named at the end of the letter. It asks the President to phase out oil and gas production on federal lands and waters by 2030, and for a five-year offshore plan with no new leases.",
+      "subjects": [
+        "phase out existing oil and gas production",
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2078,6 +2143,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Summer Lee\" Pennsylvania Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/27946/embed"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

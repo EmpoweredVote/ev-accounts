@@ -3329,6 +3329,89 @@
           "sha256": "20843de8b311d233774285e1fb6f9ef96a2695d04f127d50d8adca5074922a21"
         }
       }
+    },
+    {
+      "id": "2b4df330ae399be02cd67b01a15fc4f14253a98696f9825c9aa2b5342b6f875f",
+      "kind": "own-words",
+      "url": "https://casten.house.gov/media/press-releases/casten-reintroduces-trio-of-bills-to-combat-emissions-global-warming",
+      "date": "2025-01-14",
+      "date_precision": "day",
+      "passage": "In the last decade, we have seen the fossil fuel industry teetering on the verge of irrelevance because it cannot compete with cleaner, cheaper energy sources, but it’s been kept afloat by these subsidies. I’m proud to introduce this legislation with Reps. Beyer and Levin to unrig our energy markets, lower emissions, and protect public health.",
+      "note": "Press release on Rep. Casten's site about ending federal tax breaks for oil and gas, as a U.S. Representative.",
+      "subjects": [
+        "oil and gas tax breaks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8ab194d8916d36224dfff3871926b852d6d44cfd1c1fa3b212240dcd926a93cc",
+      "kind": "own-words",
+      "url": "https://casten.house.gov/media/press-releases/casten-reintroduces-trio-of-bills-to-combat-emissions-global-warming",
+      "date": "2025-01-14",
+      "date_precision": "day",
+      "passage": "When we ship LNG exports overseas, it raises the cost of energy for American consumers. It leaks so much that it might not be any less damaging to the climate than the coal it’s replacing. It competes against clean energy investments that would otherwise be made by the receiving countries. And it causes health and environmental consequences for communities along the way,",
+      "note": "Press release on Rep. Casten's site about permits for new LNG export terminals, as a U.S. Representative.",
+      "subjects": [
+        "LNG exports",
+        "gas permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d763e8e163119aa274a4d8088b5a6595840d183a1f480be93aaba3e89576e573",
+      "kind": "own-words",
+      "url": "https://casten.house.gov/media/press-releases/casten-trump-puts-energy-producers-over-american-consumers",
+      "date": "2025-01-21",
+      "date_precision": "day",
+      "passage": "It is overwhelmingly clear that increasing LNG exports does not serve the national interest of the United States. Fossil fuel companies have realized their domestic market is collapsing, so they have turned to exports to maintain rising profits.",
+      "note": "Statement on Rep. Casten's site about the President's executive orders on LNG export terminals, as a U.S. Representative.",
+      "subjects": [
+        "LNG exports",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a4d9dc2731e457b000b89ef03307880ccbfb5bbb897d2239c2fbc02a66938af1",
+      "kind": "own-words",
+      "url": "https://casten.house.gov/media/press-releases/casten-applauds-epa-rule-to-reduce-methane-emissions",
+      "date": "2023-12",
+      "date_precision": "month",
+      "passage": "That said, this rule should not mark the end of our work on methane emissions. We must continue to develop the technologies needed to dramatically reduce methane emissions from the oil and gas industry and ensure the Department of Energy and the EPA have the resources necessary to do so.",
+      "note": "Press release on Rep. Casten's site about the EPA methane rule for oil and gas facilities, as a U.S. Representative.",
+      "subjects": [
+        "methane rule",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3472,6 +3555,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sean Casten\" Illinois Congress oil gas coal drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

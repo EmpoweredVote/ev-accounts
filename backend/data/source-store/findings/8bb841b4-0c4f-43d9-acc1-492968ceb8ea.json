@@ -1292,6 +1292,69 @@
           "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
         }
       }
+    },
+    {
+      "id": "0d50a2b17e407b9beb6fbea7428743f3656360fed4a3d5346645d9225abe3f03",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Burns/InTheNews/NewsRelease/?id=124276",
+      "date": "2022-03-31",
+      "date_precision": "day",
+      "passage": "Pennsylvania has an abundance of natural gas and it’s time that politicians in other states got out of the way and allow us to power up the U.S. energy industry.",
+      "note": "Quoted in their House news release on resolutions about Russian oil and gas imports and pipelines.",
+      "subjects": [
+        "natural gas",
+        "pipelines",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4e99025d0e37b83d0d86cee8c5c9fb5261434903296e88092bc953826cf00a3a",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Burns/InTheNews/NewsRelease/?id=124276",
+      "date": "2022-03-31",
+      "date_precision": "day",
+      "passage": "It’s time for politicians to get out of the way and flip the on switch to PA’s energy powerhouse.",
+      "note": "Quoted in their House news release on natural gas production and imports.",
+      "subjects": [
+        "natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "62104af55dfaa11069894ca16a7ae6885677b4148487ba7dc78bbca386f92c3d",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Burns/InTheNews/NewsRelease/?id=124276",
+      "date": "2022-03-31",
+      "date_precision": "day",
+      "passage": "Today I voted to not just stand up to Russia, but to take proactive steps to end our nation’s dependence on foreign natural gas",
+      "note": "Quoted in their House news release on resolutions about Russian oil and gas imports.",
+      "subjects": [
+        "natural gas",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1428,6 +1491,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Frank Burns\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://naviga.triblive.com/opinion/reps-mike-puskaric-and-frank-burns-energy-freedom-in-pa-would-help-support-our-european-allies"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     },
     {
       "topic_key": "voting-rights",

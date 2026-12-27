@@ -1789,6 +1789,48 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "5ed4bd41bb8dc9c1f2b98db3b9aa6983d275589d0c011c992f0555abd0a6b74a",
+      "kind": "own-words",
+      "url": "https://www.alreporter.com/2012/03/15/mike-rogers-says-our-energy-situation-is-grim",
+      "date": "2012-03-15",
+      "date_precision": "day",
+      "passage": "We could also do more safe drilling here at home. We could open just 3 percent of Arctic National Wildlife Refuge and also drill from the Outer Continental Shelf.",
+      "note": "Quoted in Alabama Political Reporter on drilling in the Arctic refuge and offshore, as a Representative.",
+      "subjects": [
+        "Arctic refuge drilling",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2bb943ca8349ee19a66c98d704b2e571cf217109d3e9c1d0ee88ef24ff458b7c",
+      "kind": "own-words",
+      "url": "https://alreporter.com/2013/08/09/rogers-supports-keystone-pipeline",
+      "date": "2013-08-09",
+      "date_precision": "day",
+      "passage": "Building the Keystone XL Pipeline is something we can do now to help stabilize gas prices over the long term.",
+      "note": "Quoted in Alabama Political Reporter on the Keystone XL pipeline and energy prices, as a Representative.",
+      "subjects": [
+        "Keystone XL pipeline",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1902,6 +1944,22 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.239Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Rogers\" Alabama Congress oil gas coal drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open",
+        "blocked: https://www.webharvest.gov/congress110th/20081126190836/http://www.house.gov/list/hearing/al03_rogers/usenergy.html",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/5705/mike-rogers/104/oil-and-gas?s=date"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

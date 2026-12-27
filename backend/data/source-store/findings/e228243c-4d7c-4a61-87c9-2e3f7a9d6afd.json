@@ -978,6 +978,90 @@
           "sha256": "bdfe88e6fece30bdbfbc2773654afe360c4a2b07570ff7de062adf3d56b77650"
         }
       }
+    },
+    {
+      "id": "0d0f4865402c276d0a36e717e647efa9ea366d08d55fcab8f25d3c38faa03492",
+      "kind": "own-words",
+      "url": "https://fong.house.gov/media/press-releases/congressman-fong-fox-news-newsoms-war-energy-crippling-california-and",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "To revitalize California’s energy future and deter our nation’s adversaries, our state needs to increase permitting tenfold, expand our drilling capacity and reinstate enhanced oil recovery methods.",
+      "note": "Fong op-ed on fong.house.gov (Fox News piece), on California oil drilling permits and capacity, as representative.",
+      "subjects": [
+        "drilling permits",
+        "California oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a5fbf58e6daac635c3bc4bbbf736fdc7a92cfe4c8673941aa7a5c1dfc2f944f2",
+      "kind": "own-words",
+      "url": "https://fong.house.gov/media/press-releases/congressman-fong-applauds-bureau-land-management-effort-reopen-oil-and-gas",
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "passage": "With my advocacy, this important and needed move by the Bureau of Land Management is a strong step toward restoring California’s oil production, lowering costs for families, reducing our reliance on foreign sources of energy by unleashing American energy independence, and protecting good-paying jobs.",
+      "note": "Fong press release on fong.house.gov, on reopening BLM oil and gas leasing in central California, as representative.",
+      "subjects": [
+        "federal leasing",
+        "California oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1bc0ad9d4eb3a48c0b5cf036c5b93e8648c8c6dcaffb338a610972091d1defd6",
+      "kind": "own-words",
+      "url": "https://fong.house.gov/media/press-releases/rep-vince-fong-helps-advance-domestic-energy-production",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "Energy costs impact every single American, and it is important that we combat this by continuing increasing domestic oil production in America, especially in California.",
+      "note": "Fong press release on fong.house.gov, on the fracking bill vote and domestic oil production, as representative.",
+      "subjects": [
+        "oil production",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "962bc7a3aa06c97d775c503923bf89b1e35a1572c41b5521896e4e10459fc317",
+      "kind": "own-words",
+      "url": "https://fong.house.gov/media/press-releases/rep-vince-fong-visits-sable-offshore-energy-facility-praises-trump-action",
+      "date": "2026-04-09",
+      "date_precision": "day",
+      "passage": "When we produce energy at home, we reduce reliance on foreign oil and provide our state and nation with energy security.",
+      "note": "Fong press release on fong.house.gov, on restarting Sable offshore oil production, as representative.",
+      "subjects": [
+        "offshore oil",
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1042,6 +1126,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Vince Fong\" California Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

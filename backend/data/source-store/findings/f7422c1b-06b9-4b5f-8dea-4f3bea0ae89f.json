@@ -288,6 +288,87 @@
         "fetched_at": "2026-12-26T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "85b6a6390098d18541d2ae32565d2752fd376857db6c397920d2bd8329377274",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/voter-guides/contests/alaska-house-district-19/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "-Raising oil and gas taxes: Alaska loses over a billion dollars annually to out-of-state corporations. Investing these dollars in state will help fund state services and diversify our economy.",
+      "note": "Alaska Beacon voter guide questionnaire answer, as candidate for Alaska House District 19, on oil and gas taxes.",
+      "subjects": [
+        "oil and gas taxes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a649015224bdbe073a4d5f986b59eda6c9da3204ee2fed1cdf3d022fa47943ca",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/voter-guides/contests/alaska-house-district-19/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I would like to see funding cut to AIDEA megaprojects and my top preference for new revenue is cutting oil and gas tax credits.",
+      "note": "Alaska Beacon voter guide questionnaire answer, as candidate for Alaska House District 19, on oil and gas tax credits.",
+      "subjects": [
+        "oil and gas tax credits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9ac066a8b6005d2776ff3c31561524a8c26f3f01d86640798d4d3dbe77eef123",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/race-details/alaska-state-house-district-19-candidates-election-2024/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I would like to see funding cut to AIDEA megaprojects and my top preference for new revenue is cutting oil and gas tax credits.",
+      "note": "Mina's answer in the Alaska Beacon 2024 voter guide questionnaire, as candidate, on oil and gas tax credits.",
+      "subjects": [
+        "oil and gas tax credits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2d4fb5302c747e1a1fc2fefe753994ad752745a880ff38112d8eb2b55a6f3253",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/race-details/alaska-state-house-district-19-candidates-election-2024/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Oil will be central to Alaska as long as the international market demands it and our state profits from it. To prepare for a post-oil future, our state must diversify its economy beyond the oil and gas industry by investing in other sectors (e.g., mining, construction, tourism, fishing) and reduce barriers to entrepreneurship for Alaskans of any background.",
+      "note": "Mina's answer in the Alaska Beacon 2024 voter guide questionnaire, as candidate, on oil in Alaska's economy.",
+      "subjects": [
+        "oil",
+        "post-oil economy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -406,6 +487,21 @@
       "found": 1,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Genevieve Mina\" Alaska state representative oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://alaskabeacon.com/voter-guides/contests/2026-house-district-19/"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

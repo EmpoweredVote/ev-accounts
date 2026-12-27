@@ -1074,6 +1074,67 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "dc59ee294e9de28c8f2d6458613b2e0ed1049010101b0ed576ba974aa70b9fe3",
+      "kind": "own-words",
+      "url": "https://johnmarty.org/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Because it is the biggest single threat to the future of society, John continues pushing for legislation to put a price on greenhouse gas emissions, to strengthen our use of renewable energy in every sector of the economy, and to keep fossil fuels in the ground.",
+      "note": "Their Senate campaign site, on climate and keeping fossil fuels in the ground, as senator.",
+      "subjects": [
+        "fossil fuels in the ground",
+        "carbon price"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e054e8d5c18eacec5a6db7bd36f4612ab490bdaed518d6fe6e710b32ac96d764",
+      "kind": "own-words",
+      "url": "https://www.johnmarty.org/post/climate-change",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Because it is the biggest single threat to the future of society, John continues pushing for legislation to put a price on greenhouse gas emissions, to strengthen our use of renewable energy in every sector of the economy, and to keep fossil fuels in the ground.",
+      "note": "Their campaign site climate change page, as senator.",
+      "subjects": [
+        "fossil fuels in the ground"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5636509c24c3a81dbd4a52ead0a54173bc03d67b6c1404ce333d25207a065ce3",
+      "kind": "own-words",
+      "url": "https://www.johnmarty.org/post/climate-change",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Instead of increasing fossil fuel consumption we need to be shutting down fossil fuel infrastructure before its projected end-of-life.",
+      "note": "Their campaign site climate change page, as senator.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1211,6 +1272,21 @@
       "found": 0,
       "at": "2026-12-24T07:26:25.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Marty\" Minnesota state senator oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/50498/race/12116/election/981"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

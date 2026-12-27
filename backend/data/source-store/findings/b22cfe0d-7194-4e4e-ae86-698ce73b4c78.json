@@ -960,6 +960,46 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "b6d28fcea1dcac9afea68594060a6bf13b2f8541c221a9fe0e60f90e8f36e7f4",
+      "kind": "own-words",
+      "url": "https://strong.house.gov/media/press-releases/strong-votes-restore-american-energy-dominance",
+      "date": "2025-09-04",
+      "date_precision": "day",
+      "passage": "“This bill puts America first by lowering energy costs for hardworking Americans, strengthening our national security, prioritizing energy independence, and investing in our water infrastructure — all while protecting taxpayer dollars by focusing on core priorities for the people, not fringe climate programs and wasteful Biden-era slush funds,”",
+      "note": "Press release on their House site about the FY2026 Energy and Water appropriations bill, as U.S. Representative.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e810fe54534486a8cd23ecbd89ed183890223264a94ba614f9e98831d9ba17bf",
+      "kind": "own-words",
+      "url": "https://strong.house.gov/media/press-releases/strong-votes-advance-energy-water-bill-unleash-american-energy-dominance",
+      "date": "2026-05-20",
+      "date_precision": "day",
+      "passage": "“America’s energy security is national security. At a time when adversaries like China and Russia are aggressively expanding their influence, this legislation puts America first by rebuilding and strengthening our electric grid, advancing next-generation nuclear technologies, and boosting domestic energy generation and capacity,”",
+      "note": "Press release on their House site about the FY2027 Energy and Water bill, as U.S. Representative.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1022,6 +1062,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dale Strong\" Alabama Congress oil gas coal drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

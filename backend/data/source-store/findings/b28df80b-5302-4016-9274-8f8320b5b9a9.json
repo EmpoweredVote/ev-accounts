@@ -2086,6 +2086,47 @@
           "sha256": "832116ddc13ba8cf57fac2c730d06c52ba331aecfb7fb28daa99a7d4de0c557e"
         }
       }
+    },
+    {
+      "id": "540c68924e1f3f6a2a934c1a42649ce5ea52b22bfaf81b03c917c42b09562302",
+      "kind": "own-words",
+      "url": "https://www.txoga.org/?p=8444",
+      "date": "2020-09-23",
+      "date_precision": "day",
+      "passage": "We are fortunate that we are able to obtain natural resources in an environmentally safe way so we can create jobs, generate revenue and contribute mightily to our state and nation’s economic security and energy independence.",
+      "note": "Quoted at a Texas Oil & Gas Association virtual summit on Eagle Ford and Laredo oil and gas, as U.S. Representative.",
+      "subjects": [
+        "oil and gas",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "28693902f48232f701520ea9606939e38340ab439566202451a6dee3c25d0ab8",
+      "kind": "own-words",
+      "url": "https://www.txoga.org/?p=8444",
+      "date": "2020-09-23",
+      "date_precision": "day",
+      "passage": "The oil and natural gas industry is a driving force of opportunity in Texas and the Eagle Ford region,",
+      "note": "Quoted at a Texas Oil & Gas Association virtual summit on Eagle Ford and Laredo oil and gas, as U.S. Representative.",
+      "subjects": [
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2218,6 +2259,20 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.268Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Henry Cuellar\" Texas Congress oil gas drilling energy production: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

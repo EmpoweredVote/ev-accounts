@@ -61,6 +61,30 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "067be9b2a5decc1f7a692ee958e1b3719acec45dc3897d9ab51d7ac474cb845a",
+      "kind": "record",
+      "url": "https://cityclerk.lacity.org/onlinedocs/2017/17-0447-S2_ca_12-02-22.pdf",
+      "date": "2022-12-02",
+      "date_precision": "day",
+      "passage": "No new well for the production of oil, gas or other hydrocarbon substances may be drilled in any zone.",
+      "act": "yea",
+      "motion": "Los Angeles Ordinance No. 187709: no new oil or gas wells in any zone, existing wells to close within 20 years",
+      "local_record": true,
+      "note": "Los Angeles City Council, 2022-12-02: yea (12-0, 2 absent). Its own agenda item (26), with a named roll call. The ordinance also says that the operation of existing wells \"shall cease within 20 years\". A court later struck it down and the city repealed it.",
+      "subjects": [
+        "closing existing oil wells in the city",
+        "no new oil wells in the city"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -180,6 +204,20 @@
       "found": 0,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nithya Raman\" Los Angeles California oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

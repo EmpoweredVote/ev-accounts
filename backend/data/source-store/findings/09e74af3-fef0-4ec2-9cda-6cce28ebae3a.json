@@ -1743,6 +1743,27 @@
           "sha256": "5db45e1d9bd91a9911ccaa7daa447ffdc8af111cab13a372af066ee5879eb049"
         }
       }
+    },
+    {
+      "id": "21b7d26fe9340fed0d939850f565b6fbbd8e44f4555ee17f56ed92e974820ab3",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/politics/2024/10/17/rep-paul-cutler-face-steve",
+      "date": "2024-10-17",
+      "date_precision": "day",
+      "passage": "Utah, along with the rest of the world, sees increasing demand for more energy. We will need more renewable energy and more clean fossil fuel energy.",
+      "note": "Answer to Salt Lake Tribune candidate questionnaire on moving from fossil fuels, as candidate and incumbent representative.",
+      "subjects": [
+        "fossil fuels",
+        "clean fossil energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1823,6 +1844,22 @@
       "found": 0,
       "at": "2026-12-24T08:28:06.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Paul Cutler\" Utah state representative oil gas coal drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://votesmart.org/public-statement/1308375/issue-position-energy",
+        "blocked: https://ivoterguide.com/candidate/65022/race/33750/election/1486"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

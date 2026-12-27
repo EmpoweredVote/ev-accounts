@@ -369,6 +369,29 @@
         "fetched_at": "2026-12-26T22:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "de802670abcb740200dfb99177d79df1f8a9f215b3ac729fdfc368b02faa5c07",
+      "kind": "record",
+      "url": "https://senatoreldridge.com/s/President-Biden-Letter-Climate-Action-pkcn.pdf",
+      "date": "2023-09-13",
+      "date_precision": "day",
+      "passage": "We urge you to stop approving fossil fuel projects, declare a climate emergency, and phase out fossil fuel production on all public lands and waters.",
+      "act": "signed",
+      "motion": "Letter of members of the Massachusetts Legislature to the President on climate action",
+      "note": "Signed as a member of the Massachusetts Legislature, one of 28 named at the end of the letter. It asks the President to stop approving fossil fuel projects and to phase out fossil fuel production on all public lands and waters; it also calls for an end to all new coal, oil and gas extraction.",
+      "subjects": [
+        "phase out existing fossil fuel production",
+        "no new oil, gas or coal extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -473,6 +496,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Paul Mark\" Massachusetts state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

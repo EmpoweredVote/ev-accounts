@@ -624,6 +624,414 @@
         "fetched_at": "2026-12-27T08:14:20.053Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "dff6cebb57c5dac80dca6ceb77ebea5bed1ee9f49fe5d337373bec2a806c917e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1050",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1050-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-02-13",
+      "note": "co sponsor of US-HR-1050-2019 (cosponsor 2019-02-13): HR 1050 (116th Congress): ANTIQUITIES Act.",
+      "subjects": [
+        "Withdraws new wilderness areas and certain parcels in New Mexico and Nevada from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:35:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1050-2019.introduced.txt",
+          "sha256": "3f9615c43b89881377e601b9e930c7bbd488446711eb2d67e627421de5509115"
+        }
+      }
+    },
+    {
+      "id": "433176d167451fe4f290d1a81aa4746a2367bd0f2c334d9e095e411b685f24ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-205-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 521)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 521), 2019-09-11: yea (tally 248–180); census gate: none.",
+      "subjects": [
+        "makes the leasing moratorium in certain Gulf areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:30:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
+          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
+        }
+      }
+    },
+    {
+      "id": "e854f7ac4d5f785d3734e796f5539cc0cb9a96e5dc09d0adedbefc50249d48f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/823",
+      "date": "2019-10-31",
+      "date_precision": "day",
+      "instrument_id": "US-HR-823-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 609)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 609), 2019-10-31: yea (tally 227–182); census gate: none.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing",
+        "Withdraws San Juan Mountains land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:38:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-823-2019.introduced.txt",
+          "sha256": "54a19020cd75294fb171f9e9bd19c1e6a46b1e191a9d2c06bf8ed9e23b4f75a4"
+        }
+      }
+    },
+    {
+      "id": "a71bdf5f76193b19f58b6b82c69a986a5cc86bb5b098baed3a1bd78e6bb81a4c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/815",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-815-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-09-03",
+      "note": "co sponsor of US-HR-815-2021 (cosponsor 2021-09-03): HR 815 (117th Congress): Arctic Refuge Protection Act.",
+      "subjects": [
+        "Repeals the Arctic Refuge oil and gas program",
+        "Makes the refuge's coastal plain protected wilderness"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-815-2021.introduced.txt",
+          "sha256": "cd5cdf93e06c6ee0444a4719b5c75fd86119ffe1fdb2e717885447b6f0a4ca23"
+        }
+      }
+    },
+    {
+      "id": "a44452aa644cf34284eb9f515d0ed3a08767963873d4fbeb42a3cc0308068003",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 597)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 597), 2019-10-30: yea (tally 245–174); census gate: none.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:41:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
+          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
+        }
+      }
+    },
+    {
+      "id": "96734418adca514d0da5574f92f31812778d07272954926d3a7bb9c3f3a748c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3116",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3116-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-07-21",
+      "note": "co sponsor of US-HR-3116-2021 (cosponsor 2021-07-21): HR 3116 (117th Congress): COAST Anti-Drilling Act.",
+      "subjects": [
+        "permanently bars oil and gas leasing and authorizations off the Atlantic coast and in the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3116-2021.introduced.txt",
+          "sha256": "f251b6ac1aa7aed4166d19ae87b0b254c5c7bae17b840e7145f29705a6b765db"
+        }
+      }
+    },
+    {
+      "id": "59f043f5e4a5e8c41a0c6a790515faeba714c0ba991bfde199cbfa6feaa196d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/291",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-291-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-02-25",
+      "note": "co sponsor of US-HR-291-2019 (cosponsor 2019-02-25): HR 291 (116th Congress): Coastal Economies Protection Act.",
+      "subjects": [
+        "Bars offshore oil and gas leasing in five Atlantic, Florida Straits and Eastern Gulf areas until June 30, 2029"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-291-2019.introduced.txt",
+          "sha256": "7c1c34c7b883a8dd6845e2432feb8fc572dec55f009835f2e277c40e9da161ac"
+        }
+      }
+    },
+    {
+      "id": "a17460cbe15dce2fd539a1bce89ddf50a6c061556bcd33692d5b20b95eda78c4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-02-14",
+      "note": "co sponsor of US-HR-1146-2019 (cosponsor 2019-02-14): HR 1146 (116th Congress): Arctic Cultural and Coastal Plain Protection Act.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "a05e624b3acaf8b902b3b7803e6e789dbd0539c3e7849726e7dd9e53e4d12bcd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 530)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 530), 2019-09-12: yea (tally 225–193); census gate: none.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "0c2742e112fb7a0f292adea05ad1b14e3993e7009258db19401dcfd1699488f7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/341",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-341-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-08",
+      "note": "co sponsor of US-HR-341-2019 (cosponsor 2019-01-08): HR 341 (116th Congress): COAST Anti-Drilling Act.",
+      "subjects": [
+        "Bans new leases and other drilling authorizations in the Atlantic, Straits of Florida and Eastern Gulf planning areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-341-2019.introduced.txt",
+          "sha256": "daafbeefe69c376461de483e59b761c16ab1184c12770358c47e9fc80ba81d6d"
+        }
+      }
+    },
+    {
+      "id": "f51511b69afce03c3ee1705cf5776eb9c3bc235dfeb5fda58c2f3eec31aab542",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/569",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-569-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-28",
+      "note": "co sponsor of US-HR-569-2021 (cosponsor 2021-01-28): HR 569 (117th Congress): Defend our Coast Act.",
+      "subjects": [
+        "bans oil and gas leases in the Mid-Atlantic planning area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-569-2021.introduced.txt",
+          "sha256": "ad11fbef4519c7d06beb4617549fc6e6137ce4428004fec436302a824b5583d5"
+        }
+      }
+    },
+    {
+      "id": "0931c17778b2e6421f26116c9587b22ab6b02dc0c01e95490a7a21a2eee86c8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/337",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-337-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-08",
+      "note": "co sponsor of US-HR-337-2019 (cosponsor 2019-01-08): HR 337 (116th Congress): Defend our Coast Act.",
+      "subjects": [
+        "bans oil and gas leases in the Mid-Atlantic planning area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-337-2019.introduced.txt",
+          "sha256": "a7f981f6b4418420fd6fee94330e016e81a1cf3a26c441f1b6aa89f0b0809829"
+        }
+      }
+    },
+    {
+      "id": "b732e52e062846774135f68d47cc24aef0ba3f34359f8510674038e9102e209f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/309",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-309-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-02-07",
+      "note": "co sponsor of US-HR-309-2019 (cosponsor 2019-02-07): HR 309 (116th Congress): Stop Arctic Ocean Drilling Act of 2019.",
+      "subjects": [
+        "Bans new or renewed oil and gas leases and authorizations in the Arctic Ocean"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-309-2019.introduced.txt",
+          "sha256": "170016b6238386635e3d81a3e419bea01f3a16d361a521c43d460091fe542f30"
+        }
+      }
+    },
+    {
+      "id": "581e5d34f5f15e2a92cc56fe4f9a5adcf20dbcc3ac2ecfb362d1567589a328f5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-04-03",
+      "note": "co sponsor of US-HR-1941-2019 (cosponsor 2019-04-03): HR 1941 (116th Congress): Coastal and Marine Economies Protection Act.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "a76b1a5a3a1d3110a431e2ace1a9b6ca2be4b6bb92753be1dff0c7c887f5c65a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 525)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 525), 2019-09-11: yea (tally 238–189); census gate: none.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
     }
   ],
   "searches": [

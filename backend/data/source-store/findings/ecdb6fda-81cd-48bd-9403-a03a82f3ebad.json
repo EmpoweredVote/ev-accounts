@@ -2593,6 +2593,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0faebe35cebb9e03b97a032d405428c82ec857070b32ce5d3abbf93e8a84bef9",
+      "kind": "own-words",
+      "url": "https://schneider.house.gov/media/press-releases/schneider-amendment-defending-great-lakes-oil-drilling-blocked-gop-house",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "passage": "My amendment ensures that H.R. 21 would continue the bipartisan consensus that there will be NO exploration, development, or drilling for oil and gas in the Great Lakes.",
+      "note": "Their floor remarks on their House site about an amendment on Great Lakes drilling, as U.S. Representative.",
+      "subjects": [
+        "Great Lakes drilling ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3a360451599ac880a9a0072bf2e5a58d69687f7d0e49e4a7416a6a0af5b146e0",
+      "kind": "own-words",
+      "url": "https://schneider.house.gov/media/press-releases/schneider-amendment-defending-great-lakes-oil-drilling-blocked-gop-house",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "passage": "Today, we must say with one unified, bipartisan voice that there will never be drilling in the Great Lakes.",
+      "note": "Their floor remarks on their House site about an amendment on Great Lakes drilling, as U.S. Representative.",
+      "subjects": [
+        "Great Lakes drilling ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2696,6 +2736,22 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bradley Scott Schneider\" Illinois Congress oil gas coal drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/17584/embed",
+        "blocked: https://webharvest.gov/congress113th/20141205195239/http://schneider.house.gov/issues/energy"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -909,6 +909,27 @@
           "sha256": "58611833a9e2a822232e152d1787c22aa4517caa89fbca4b8c8b0981aee0988e"
         }
       }
+    },
+    {
+      "id": "d0e4d21a890eb5a0ba90a92a4d3a30e6a64d96b97950b4d22c0cc52706596af3",
+      "kind": "own-words",
+      "url": "https://stateimpact.npr.org/pennsylvania/2022/03/29/pennsylvania-lawmakers-push-pro-fossil-fuel-bills-citing-russias-war-and-need-for-energy-security",
+      "date": "2022-03",
+      "date_precision": "month",
+      "passage": "“Vladimir Putin can’t attack Ukraine without his war machine, he can’t fund his war machine without high gas prices, he doesn’t have high gas prices without bad energy policy,”",
+      "note": "Quoted by StateImpact Pennsylvania on House gas bills and energy security, as state representative.",
+      "subjects": [
+        "energy security",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1030,6 +1051,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Joshua Kail\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

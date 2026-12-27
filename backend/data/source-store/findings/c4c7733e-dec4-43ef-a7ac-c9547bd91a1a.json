@@ -2674,6 +2674,47 @@
           "sha256": "8f69c25c49801fd3c50260d4a195626a9d989723a9759db7140b48b535a09e82"
         }
       }
+    },
+    {
+      "id": "96174ac6fb69590cfd96b757f7ff34c7b8707fbce40a6bb2dd940e166c3f010d",
+      "kind": "own-words",
+      "url": "https://larson.house.gov/media-center/press-releases/connecticut-congressional-delegation-stands-opposition-proposed",
+      "date": "2018-02-21",
+      "date_precision": "day",
+      "passage": "We write to express our strong opposition to the Department of the Interior's inclusion of the Atlantic region in the National Outer Continental Shelf Oil and Gas Leasing Program for 2019-2024.",
+      "note": "Connecticut delegation letter to Interior Secretary, signed with others, on offshore oil and gas leasing, as U.S. representative. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "Atlantic leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9d7ee72945ee676d54a12be6f3bad584e44cc101f4021f87ff809a1c3e33c118",
+      "kind": "own-words",
+      "url": "https://larson.house.gov/media-center/press-releases/connecticut-congressional-delegation-stands-opposition-proposed",
+      "date": "2018-02-21",
+      "date_precision": "day",
+      "passage": "As such, we urge you to remove the Atlantic region from the National Outer Continental Shelf Oil and Gas Leasing Program for 2019-2024.",
+      "note": "Connecticut delegation letter to Interior Secretary, signed with others, on offshore leasing, as U.S. representative. Signed paper.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2777,6 +2818,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Joe Courtney\" Connecticut Congress oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/public-statements/CT/C/104"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

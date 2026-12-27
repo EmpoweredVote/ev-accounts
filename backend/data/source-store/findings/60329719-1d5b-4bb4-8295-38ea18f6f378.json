@@ -1009,6 +1009,109 @@
         "fetched_at": "2026-12-27T02:22:31Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cc081b4a6a6c174904ce783fe92a25d573279fcb5a507e96a9a150016d464070",
+      "kind": "own-words",
+      "url": "https://oag.maryland.gov/News/pages/attorney-general-brown-leads-coalition-opposing-offshore-oil-and-gas-drilling.aspx",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "Offshore drilling threatens the Chesapeake and marine ecosystems that Marylanders rely on daily. We refuse to gamble with our environment and livelihoods",
+      "note": "Statement in Maryland Attorney General’s office release on opposing offshore drilling in the Atlantic and Pacific.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "088c8fb9e4c8201300460a3c9c6fa9cc88db458488a7bb5f08f4ae5525c2a653",
+      "kind": "own-words",
+      "url": "https://oag.maryland.gov/News/pages/attorney-general-brown-leads-coalition-opposing-offshore-oil-and-gas-drilling.aspx",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "The coalition is asking the federal government to exclude all planning areas in the Atlantic and Pacific Oceans from the upcoming 11th National Outer Continental Shelf Oil and Gas Leasing Program.",
+      "note": "Text of Maryland Attorney General’s office release on comments they led to the federal ocean energy bureau.",
+      "subjects": [
+        "offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d73ca6de9b7b63c5bea213cb8a1d52107a12e66bf73bece3b5b2a42ecc6ec9b",
+      "kind": "own-words",
+      "url": "https://oag.maryland.gov/News/Pages/Attorney-General-Brown-Joins-Brief-Opposing-Increased-Oil-and-Gas-Development-of-Alaska%E2%80%99s-Coastal-Plain-.aspx",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "Marylanders are already experiencing persistent droughts, intense storms, and extreme temperatures, consequences of climate change that will only be made worse by oil and gas drilling in the Arctic National Wildlife Refuge",
+      "note": "Statement in Maryland Attorney General’s office release on a brief about oil and gas leasing in Alaska’s Coastal Plain.",
+      "subjects": [
+        "Arctic refuge drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "696f1e78c37166faa129c39fa73b1d7a635d3c3c62668c5f8f5a238e8ecaf7d3",
+      "kind": "own-words",
+      "url": "https://oag.maryland.gov/News/Pages/Attorney-General-Brown-Urges-Congress-to-End-Baseless-National-Energy-Emergency.aspx",
+      "date": "2025-02",
+      "date_precision": "month",
+      "passage": "He did this to serve his political agenda. As a result, he committed our country to energy sources like fossil fuels. These sources jeopardize our communities' health and limit our ability to build a more sustainable future with increased solar and wind power.",
+      "note": "Statement in Maryland Attorney General’s office release on the national energy emergency order.",
+      "subjects": [
+        "fossil fuels",
+        "energy emergency"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "785fb437b62e64231670ebcc9b3904113280dfa0b40acfc4deeba1c019418c72",
+      "kind": "record",
+      "url": "https://oag.maryland.gov/News/Documents/pdfs/061625_Comments.pdf",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "we urge you to exclude all portions of the Atlantic and Pacific OCS Planning Areas from the forthcoming Draft Proposed Program.",
+      "act": "signed",
+      "motion": "Letter of ten attorneys general on the 11th National Outer Continental Shelf Oil and Gas Leasing Program (90 Fed. Reg. 17972)",
+      "note": "Signed as attorney general, one of ten named signers. It answers the federal ocean energy bureau's request for information.",
+      "subjects": [
+        "keeping the Atlantic and Pacific coasts out of offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1119,6 +1222,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Anthony Brown\" Maryland Attorney General oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/19344/anthony-brown/104/oil-and-gas"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

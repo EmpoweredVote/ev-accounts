@@ -1226,6 +1226,89 @@
           "sha256": "240be64a74f62a8c82af741939d8f64f219a8589b27a12e2d2a28c50fac7a190"
         }
       }
+    },
+    {
+      "id": "70d11cfb331de6b1359f013a8ccfe8618d48955658cc42f74450d06805aaff9b",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/32598/Struzzi-House-Committee-Examine-Pennsylvania-Energy-Policy-?SiteID=1",
+      "date": "2023-06-27",
+      "date_precision": "day",
+      "passage": "The Homer City facility is just days away from being shuttered thanks to our unfortunate de-emphasis on natural resources and the threat imposed by the Regional Greenhouse Gas Initiative (RGGI).",
+      "note": "Quoted in a PA House GOP release on a House Republican Policy Committee hearing at Homer City, about the coal plant closing, as state representative.",
+      "subjects": [
+        "coal",
+        "RGGI"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "52c40bb5e303b8f25aad37cedda54fac45e358e079fdc0e9f3f87adc80b9cf31",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/33814/Struzzi-Weighs-in-on-Shapiro-Energy-Policy-Proposal-?SiteID=1",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "passage": "I appreciate the need for better energy policy in Pennsylvania, one which supports the industry while growing jobs and our economy; however, any cap-and-trade program is still an additional tax on energy production, manufacturing and business and industry in general.",
+      "note": "Statement in a PA House GOP release reacting to the governor's energy proposal, as state representative.",
+      "subjects": [
+        "cap-and-trade",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ec1042f81a7b837a52b06940f8592950a3fad22bc696ce1b4afa2577a4f3cade",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/26335/Struzzi-Amendment-Creates-New-Energy-Opportunities-and-Sustains-Pennsylvanias-Economic-Future?SiteID=1",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "House Bill 637 as amended would still protect the jobs created by existing energy producers and require RGGI to face a vote by the General Assembly.",
+      "note": "Quoted in a PA House GOP release on their amendment to House Bill 637, about fossil-fuel based energy and RGGI, as state representative.",
+      "subjects": [
+        "RGGI",
+        "fossil-fuel energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "414cba3290cca79ddc4a5b94f0b871b6dcd76e0052c5a4de9e54b8c95dd2a7cb",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/31495/Struzzi-Legislation-Supports-PA-Workers-Addresses-Long-Standing-Environmental-Issue?SiteID=1",
+      "date": "2022-10-28",
+      "date_precision": "day",
+      "passage": "For far too long, we have basically ignored our orphaned oil and gas wells, which now number somewhere in excess of 200,000, and simply relied on the Department of Environmental Protection, which reduced the list by only 20 over the last two years,",
+      "note": "Quoted in a PA House GOP release on their House Bill 2528 about plugging orphaned oil and gas wells, as state representative.",
+      "subjects": [
+        "orphaned wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1375,6 +1458,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"James Struzzi\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

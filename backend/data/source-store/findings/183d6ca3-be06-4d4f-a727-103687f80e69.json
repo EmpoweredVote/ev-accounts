@@ -703,6 +703,86 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5ffefdc9692c98d2be202a47a7f4b08db5277dc4b8a4c582e19a3036758a8efc",
+      "kind": "own-words",
+      "url": "https://www.kevinsparksfortexas.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Kevin Sparks is president of Discovery Operating, Inc, a family owned and operated oil and gas company in Midland that has created hundreds of local jobs over almost fifty years.",
+      "note": "Campaign site, Kevin Sparks for Texas State Senate, on their oil and gas company and local jobs, as candidate.",
+      "subjects": [
+        "oil and gas jobs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4421c446b5b1dcc6a2ba3548a3d7b9df17c5c985dc8eef98288574a43fc43d79",
+      "kind": "own-words",
+      "url": "https://senate.texas.gov/member.php?d=31",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Kevin's passion for energy runs deep, rooted in his nearly 40-year career in the oil and gas industry.",
+      "note": "Texas Senate office page for Senator Sparks, on their energy background, as official.",
+      "subjects": [
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dbd6aa96ec34a865a0f4164bf37251c52b45151236371192a08afaff479107ad",
+      "kind": "own-words",
+      "url": "https://texasscorecard.com/state/incoming-texas-senator-blasts-biden-administration-for-oil-and-gas-regulations/",
+      "date": "2022-06-21",
+      "date_precision": "day",
+      "passage": "We’ve got to continue to push back against the federal government",
+      "note": "Interview quoted in Texas Scorecard about federal oil and gas regulation, as state senator-elect.",
+      "subjects": [
+        "oil and gas regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5ee3d791565060f19eb1da1f65c7002a0bac8747bedc4d9234b51a53177c399e",
+      "kind": "own-words",
+      "url": "https://texasscorecard.com/state/incoming-texas-senator-blasts-biden-administration-for-oil-and-gas-regulations/",
+      "date": "2022-06-21",
+      "date_precision": "day",
+      "passage": "We saw during the Obama administration … it’s a huge onslaught of regulation against producing hydrocarbons. And during the Trump era, they were able to peel most of that back.",
+      "note": "Interview quoted in Texas Scorecard about federal regulation of oil and gas production, as state senator-elect.",
+      "subjects": [
+        "oil and gas regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -805,6 +885,20 @@
       "found": 3,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kevin Sparks\" Texas state senator oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

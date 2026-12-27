@@ -1188,6 +1188,111 @@
         "fetched_at": "2026-12-27T05:40:39.000Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "0d259d4b8dce9f2be8b26a980bdc3f0fcc955bc8a55916e146d2040a00483acd",
+      "kind": "own-words",
+      "url": "https://www.senatorgeneyaw.com/2026/03/24/yaw-bill-targets-outdated-oil-and-gas-law-to-speed-utica-drilling/",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "The techniques used to develop Marcellus and Utica shale are the same and it makes no sense for our laws to treat them differently",
+      "note": "Senator's own site news release on a bill to speed Utica well permit reviews, as official.",
+      "subjects": [
+        "Utica drilling",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5eb61ece2aaaeb3e28adfcd021882c0f1f920115f794cc8717a7f568c92fea7c",
+      "kind": "own-words",
+      "url": "https://www.senatorgeneyaw.com/2026/03/24/yaw-bill-targets-outdated-oil-and-gas-law-to-speed-utica-drilling/",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "Modernizing this statute will reduce waste, protect resources and ensure Pennsylvania can continue to responsibly develop natural gas, a critical asset that supports jobs, generates revenue and strengthens our energy sector.",
+      "note": "Senator's own site news release on updating the Oil and Gas Conservation Law, as official.",
+      "subjects": [
+        "natural gas development",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "18be6504ddfa4a2ceaa6ab91102118748f0643780e81bfb9e903db39de3e08bb",
+      "kind": "own-words",
+      "url": "https://www.sungazette.com/news/top-news/2023/02/yaw-wants-legislature-out-of-way-of-energy-regulatory-matters/",
+      "date": "2023-02",
+      "date_precision": "month",
+      "passage": "I have told her I think there are ways to do it.",
+      "note": "Williamsport Sun-Gazette interview, on opening state conservation land to gas drilling, as official.",
+      "subjects": [
+        "drilling on state land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9c0dc8daf8a8e83e02a280ab3da4b28d5c85a729e3cf3c4478b963137210f142",
+      "kind": "own-words",
+      "url": "https://www.penncapital-star.com/blog/state-senator-wants-to-block-sale-of-pa-produced-natural-gas-to-anti-fracking-neighbors/",
+      "date": "2019-04-18",
+      "date_precision": "day",
+      "passage": "New York, New Jersey and Maryland have worked to limit the expansion of pipelines, which curtails our ability to market Pennsylvania produced natural gas. In keeping with the wishes of those states to impede marketing, I intend to introduce a measure, which would prohibit the transportation and sale of any Pennsylvania natural gas that is produced by fracking to those states.",
+      "note": "Remarks quoted in Pennsylvania Capital-Star from their UpStream PA conference keynote, as an official, about natural gas sales and pipelines.",
+      "subjects": [
+        "natural gas",
+        "fracking",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1a20dc562c017d477385031facb6eb88de2089f70107fe8e3142a87a025f260f",
+      "kind": "own-words",
+      "url": "https://www.penncapital-star.com/blog/state-senator-wants-to-block-sale-of-pa-produced-natural-gas-to-anti-fracking-neighbors/",
+      "date": "2019-04-18",
+      "date_precision": "day",
+      "passage": "I do not know of any time when this much money was sent back to our local governments without a long, involved grant process,",
+      "note": "Quoted in Pennsylvania Capital-Star on the gas drilling impact fee versus a severance tax, as an official.",
+      "subjects": [
+        "impact fee",
+        "severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1323,6 +1428,22 @@
       "found": 1,
       "at": "2026-12-27T05:40:39.000Z",
       "by": "border-security unread pages opened one by one (step 26)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Gene Yaw\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://stateimpact.npr.org/pennsylvania/2016/10/17/state-senator-criticizes-pennsylvania-for-lack-of-leadership-on-marcellus-shale",
+        "blocked: https://www.desmog.com/?p=12237"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

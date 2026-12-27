@@ -2075,6 +2075,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "56367771ded2a82d41c175a5d8ab66a3a6819eb11d5b780cf6c006ef80d8dda3",
+      "kind": "own-words",
+      "url": "https://calvert.house.gov/media/press-releases/rep-calvert-reintroduces-more-act",
+      "date": "2013-03-15",
+      "date_precision": "day",
+      "passage": "We must have ways to develop and produce our own fossil fuels while we move towards an economy that is not oil-based. My legislation allows for federally-permitted development of resources beyond 25 miles off the coastline and provides a strong incentive for states to allow federal-lease exploration within 25 miles.",
+      "note": "Calvert quoted in their House press release on the MORE Act offshore bill, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "royalties"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dc7f538b3564f764f8378f14087c50a4709e5f286be8cd1ff05edcd42f2ebf5e",
+      "kind": "own-words",
+      "url": "https://calvert.house.gov/media/press-releases/rep-calvert-biden-continues-war-american-energy-gas-prices-hit-record-high",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "As the world unifies in eliminating purchases of Russian oil and gas, America is one of a very few nations capable of scaling up production to supply the world's energy needs.",
+      "note": "Calvert House press release on lease sales and gas prices, as U.S. Representative.",
+      "subjects": [
+        "oil and gas production",
+        "lease sales"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2097,6 +2139,20 @@
       "found": 5,
       "at": "2026-12-22T23:50:45.212Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ken Calvert\" California Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

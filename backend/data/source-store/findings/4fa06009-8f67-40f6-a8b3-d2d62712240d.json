@@ -2741,6 +2741,111 @@
         "fetched_at": "2026-12-27T02:22:12Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1550e87a7a7bedb24aad4ec978a6258bce31cc5cfd68eb0c8222ffb6ac869fed",
+      "kind": "own-words",
+      "url": "https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-opening-up-arctic-ocean-to-drilling-poses-serious-risks",
+      "date": "2017-04-29",
+      "date_precision": "day",
+      "passage": "Opening up the Arctic Ocean to drilling poses serious risks to the environment, fish and wildlife, and the communities that depend on them.",
+      "note": "Senate press release on the Stop Arctic Ocean Drilling Act, as senator, about offshore drilling in the Arctic.",
+      "subjects": [
+        "offshore drilling",
+        "Arctic"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "090398b417b71afda1530d4009adc233a87f70f0a5c39ae75b304e8b87d14aa3",
+      "kind": "own-words",
+      "url": "https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-opening-up-arctic-ocean-to-drilling-poses-serious-risks",
+      "date": "2017-04-29",
+      "date_precision": "day",
+      "passage": "We must get serious about energy independence, and that includes leveraging our traditional energy sources while simultaneously capitalizing on the fast-growing industry of clean energy.",
+      "note": "Senate press release on the Stop Arctic Ocean Drilling Act, as senator, about energy independence.",
+      "subjects": [
+        "energy independence",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ba84a34a066fdfc840d24a0e08c67a8b5e249118a618e9ac0f958b20db510256",
+      "kind": "own-words",
+      "url": "https://www.energy.senate.gov/2026/6/heinrich-releases-statement-ahead-of-oil-and-gas-lease-sale-in-the-arctic-national-wildlife-refuge",
+      "date": "2026-06-04",
+      "date_precision": "day",
+      "passage": "To all the oil and gas majors, I have a message for you: I understand you have a job to do. That job never involves drilling in America’s national parks or America’s national wildlife refuges. Don’t bid.",
+      "note": "Senate Energy Committee statement ahead of the Arctic Refuge lease sale, as ranking member, about leasing and drilling.",
+      "subjects": [
+        "leasing",
+        "Arctic Refuge"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6ae516b93af6b8dde116be1c495847fe18563527d1b577172c827f4cdc49af88",
+      "kind": "own-words",
+      "url": "https://www.energy.senate.gov/2026/7/ranking-members-heinrich-and-huffman-demand-answers-on-trump-administration-s-fast-track-of-pro-oil-rule-for-alaska-s-western-arctic",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "This proposal, which would rubber-stamp future drilling operations in the Western Arctic, guts key environmental protections and opportunities for tribal consultation in a blatant giveaway of public lands to the oil and gas industry. This would open the door for hundreds of permits to not sufficiently balance wildlife and habitat, subsistence uses, or cultural resources across 23 million acres of public lands,",
+      "note": "Letter to the Interior Secretary, co-signed, on an Alaska Western Arctic oil and gas permitting rule. Signed paper.",
+      "subjects": [
+        "permits",
+        "Western Arctic"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dff815a9427162260d6d2131791d9b1816c889f1347980eafb4402c66ae8fdc2",
+      "kind": "own-words",
+      "url": "https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-denounces-weakened-blm-methane-rule",
+      "date": "2018-09-18",
+      "date_precision": "day",
+      "passage": "Minimizing the amount of methane that leaks, vents, or flares, out of oil and gas wells isn't just good for air quality: it's good for business and the bottom line.",
+      "note": "Senate press release on the BLM methane waste rule for oil and gas operations, as senator.",
+      "subjects": [
+        "methane rule",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2914,6 +3019,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Martin Heinrich\" New Mexico U.S. Senate oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

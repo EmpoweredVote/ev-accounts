@@ -754,6 +754,67 @@
         "fetched_at": "2026-12-27T04:58:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cb28487816d7e5e3bd4bac27cd5f50c748b4c7967de1678f6ca9dd1ebaa71235",
+      "kind": "own-words",
+      "url": "https://www.ricketts.senate.gov/issues/ensuring-energy-independence",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "America must be able to power itself. That’s why Pete Ricketts believes we should be able to use our nation’s natural resources responsibly.",
+      "note": "Their Senate site issue page on energy independence, third person.",
+      "subjects": [
+        "natural resources",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bf9a5e6aa9bcb60c29f5725a2527142b52283254fa896bb7e19500f081a95d61",
+      "kind": "own-words",
+      "url": "https://www.ricketts.senate.gov/issues/ensuring-energy-independence",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Doing so will not only bolster domestic energy and rural economies, but also save consumers money on their energy bill and at the pump.",
+      "note": "Their Senate site issue page on energy independence.",
+      "subjects": [
+        "domestic energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "19ded4ff680249406cff629c803f3983593ce952fc39e0a5f56bab033c9c8952",
+      "kind": "own-words",
+      "url": "https://www.huskeradio.com/?p=51095",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The most immediate answer to this problem for us is to increase our exports of LNG.",
+      "note": "Quoted at Senate Foreign Relations hearing, on Huskeradio, about natural gas exports.",
+      "subjects": [
+        "LNG exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -794,6 +855,22 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Pete Ricketts\" Nebraska U.S. Senate oil gas drilling energy production: finished",
+        "17 pages listed, 15 opened, 2 would not open",
+        "blocked: https://www-dc3.dailymotion.com/video/x8yboty",
+        "blocked: https://votesmart.org/candidate/public-statements/57777/pete-ricketts/29/energy"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

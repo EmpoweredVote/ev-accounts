@@ -1127,6 +1127,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4e0348b608098d4764b9f64b52ccc852dbd855059fead8b94bbcf944fa1ca232",
+      "kind": "own-words",
+      "url": "https://www.senatorhughes.com/tag/marcellus-shale-tax/",
+      "date": "2014-03-27",
+      "date_precision": "day",
+      "passage": "At a news conference today, Senator Hughes announced his support for new legislation that would impose a severance tax on natural gas drilling in the Marcellus Shale region of Pennsylvania at a 5 percent rate.",
+      "note": "Their Senate office site, news release on a severance tax on Marcellus Shale gas drilling, as state senator.",
+      "subjects": [
+        "severance tax",
+        "natural gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1246,6 +1267,22 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Vincent Hughes\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://app.legiplex.com/profile/vincent-hughes-13881/legislation?page=9",
+        "blocked: https://marcelluscoalition.org/?p=19278"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

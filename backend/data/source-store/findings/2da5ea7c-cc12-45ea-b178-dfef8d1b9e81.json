@@ -1273,6 +1273,47 @@
           "sha256": "1d06a7f40be3523b8cbfc0b8b719d8812f8c8c65698675e640bcd5c127c9b3a0"
         }
       }
+    },
+    {
+      "id": "e131bf133012a2cd407cd014d361efcc737b4f19e4b6cb092aef55523e50807c",
+      "kind": "own-words",
+      "url": "https://www.momscleanairforce.org/interview-mary-isaacson-pennsylvania-state-house-of-representatives-175th-district/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I am dedicated to implementing a Green New Deal for Pennsylvania. I am a co-sponsor of legislation to move us to 100 percent renewable energy and work to ending fossil fuel use and dependency. We need to create a green economy so we can replace the Commonwealth’s dependence on the gas industry.",
+      "note": "Their interview answer on the Moms Clean Air Force site about fossil fuel use and the gas industry, as state representative.",
+      "subjects": [
+        "fossil fuels",
+        "gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7fbbfd78fc664ed54787898dd8937599960749758003e025d4a0bda06dd6e5bd",
+      "kind": "own-words",
+      "url": "https://www.momscleanairforce.org/interview-mary-isaacson-pennsylvania-state-house-of-representatives-175th-district/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We must also hold companies accountable for their actions, which is why I introduced a bill to put tracers in fracking fluid to increase accountability for pollution.",
+      "note": "Their interview answer on the Moms Clean Air Force site about fracking fluid, as state representative.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1467,6 +1508,22 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"MaryLouise Isaacson\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://app.legiplex.com/profile/mary-isaacson-17852/pa/legislatures/2023/2023-r/legislation/page/4",
+        "blocked: https://app.legiplex.com/profile/mary-isaacson-17852/pa/legislatures/2023/2023-r/legislation/page/8"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

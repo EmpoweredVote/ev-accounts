@@ -366,6 +366,47 @@
         "fetched_at": "2026-12-27T03:29:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "b651b27010f2a843c388249b46ce5ed7cf8562777488f1391d11778f7e2318cc",
+      "kind": "own-words",
+      "url": "https://www.ajc.com/opinion/opinion-natural-gas-is-vital-part-of-georgias-energy-mix/UKZLXND25ZHD5ABLRAPFXGAQXE",
+      "date": "2023-02-01",
+      "date_precision": "day",
+      "passage": "Natural gas is not the enemy of the clean energy transition that is underway – just the opposite. It is an indispensable ally we must rely upon if we wish to achieve net-zero carbon emissions in our lifetime.",
+      "note": "Opinion column by this person in the Atlanta Journal-Constitution about natural gas in Georgia's energy mix, as a Public Service Commissioner.",
+      "subjects": [
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0ac161c1d0ea30da2333dc96dd3358db5f9655e739bf54c678a907b4feb6d2ac",
+      "kind": "own-words",
+      "url": "https://www.ajc.com/opinion/opinion-natural-gas-is-vital-part-of-georgias-energy-mix/UKZLXND25ZHD5ABLRAPFXGAQXE",
+      "date": "2023-02-01",
+      "date_precision": "day",
+      "passage": "Misguided efforts to ban the use of natural gas, defund the infrastructure that transports it and block permits for new interstate pipelines will have real life consequences in just a few years as supplies become constrained in many states, including Georgia.",
+      "note": "Same opinion column in the Atlanta Journal-Constitution about gas bans and pipeline permits, as a Public Service Commissioner.",
+      "subjects": [
+        "natural gas",
+        "pipeline permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -461,6 +502,20 @@
       "found": 0,
       "at": "2026-12-23T22:18:24.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jason Shaw\" Georgia Public Service Commissioner oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

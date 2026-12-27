@@ -813,6 +813,26 @@
           "sha256": "39b5be38400e63c01a75cb5cba7637b88dd7be0846babadee816d28cbeb18654"
         }
       }
+    },
+    {
+      "id": "3c4152384868e4fdf5dd793c96c957163666182b871a5e27c626b0b2a4924d12",
+      "kind": "own-words",
+      "url": "https://electjasonthompson.squarespace.com/issues-and-priorities",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I'll support small businesses by focusing on workforce deployment, energy independence, and technology for economic growth.",
+      "note": "Issues and priorities page of campaign site, economy section, as candidate for state House.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -881,6 +901,21 @@
       "found": 0,
       "at": "2026-12-24T08:27:10.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jason Thompson\" Utah state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://votesmart.org/public-statement/1308375/issue-position-energy"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

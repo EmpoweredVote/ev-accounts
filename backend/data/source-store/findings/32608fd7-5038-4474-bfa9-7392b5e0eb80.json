@@ -1822,6 +1822,27 @@
       }
     },
     {
+      "id": "13efe5fddac05a8a8d02f7cb435df314add90a1145a08595cb5a655d3135e778",
+      "kind": "own-words",
+      "url": "https://www.senate.texas.gov/members/d29/press/en/p20230626a.pdf",
+      "date": "2023-06-26",
+      "date_precision": "day",
+      "passage": "West Texas is blessed with abundant natural and energy resources. But we must be responsible stewards of our environment and natural resources so we can pass on clean air, water, and earth to future generations.",
+      "note": "Statement in their Senate press release on bills on flaring, abandoned oil and gas wells and geothermal, as state senator.",
+      "subjects": [
+        "oil and gas wells",
+        "flaring"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
       "id": "f18d09f983a6f2cc4c0f429fcb4ed6be47459f8de92755f56938cc85f19b04d4",
       "kind": "record",
       "url": "https://legiscan.com/TX/bill/SB67/2021/X2",
@@ -1957,6 +1978,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"César Blanco\" Texas state senator oil gas drilling energy production: finished",
+        "10 pages listed, 10 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

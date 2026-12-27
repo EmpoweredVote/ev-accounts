@@ -2779,6 +2779,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d593c02089d38a8059dc4234ec09cb14f5445da1ad0c728d18dc57b97194f0d8",
+      "kind": "own-words",
+      "url": "https://ruiz.house.gov/es/node/5381",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Instead of investing in oil production in 9,000 unused permits, you chose to make more profit for shareholders. During this Russian war, you are ripping the American people off and it must end.",
+      "note": "Remarks to oil company executives at a House committee hearing, on ruiz.house.gov, about unused drilling permits.",
+      "subjects": [
+        "drilling permits",
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "783971fe2a40557df3d7ec63d33f0b4a1216f8f3fb5df15186baadc3fbe4cd0d",
+      "kind": "own-words",
+      "url": "https://ruiz.house.gov/es/node/5381",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "A clean energy future will break us free from our dependence on oil, it'll ensure we won't have to worry about outrageous gas prices like we're seeing now, and if we do it right, it'll create sustainable manufacturing here at home.",
+      "note": "Remarks at a House committee hearing, on ruiz.house.gov, about moving off oil.",
+      "subjects": [
+        "moving off oil",
+        "clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2950,6 +2992,22 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Raul Ruiz\" California Congress oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/136407/raul-ruiz/104/oil-and-gas?s=date",
+        "blocked: https://votesmart.org/candidate/public-statements/136407/raul-ruiz/29/energy?p=1&s=date"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

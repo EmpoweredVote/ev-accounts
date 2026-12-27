@@ -145,6 +145,32 @@
         "fetched_at": "2026-12-27T04:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a2044219c90676bafe108bdb203dd8cea319d71ec91745055990185ac449a568",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb24-165",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-165-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of CO-SB-165-2024 (Open States sponsor list): SB165 (2024 Regular): Air Quality Improvements.",
+      "subjects": [
+        "stops drilling and fracking every June through August in the ozone nonattainment area, except with grid-powered electric equipment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:34:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-SB-165-2024.introduced.txt",
+          "sha256": "85624c3f8aaedcea6f94c289fa9ce2575f619edd0a4ca6484a801c0ab3c1aafc"
+        }
+      }
     }
   ],
   "searches": [

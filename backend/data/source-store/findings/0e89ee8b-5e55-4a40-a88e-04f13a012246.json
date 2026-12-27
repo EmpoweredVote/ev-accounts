@@ -2393,6 +2393,27 @@
         "fetched_at": "2026-12-27T02:24:27Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "39252b80444e04d1ea35b8649ae026ec09b2308041afb2cb4ff52536c74c44ef",
+      "kind": "own-words",
+      "url": "https://kustoff.house.gov/media/press-releases/kustoff-cosponsors-american-energy-independence-russia-act",
+      "date": "2022-03-09",
+      "date_precision": "day",
+      "passage": "The United States must once again become a leader in energy production, restore our energy independence, and use our already available resources to offset all Russian imports. Our country should never rely on foreign adversaries for oil and gas, especially Russia. West Tennesseans and people across the country should not be suffering from the high cost of fuel when we have the capability to produce energy at home.",
+      "note": "Press release on their House site about cosponsoring the American Energy Independence from Russia Act, as U.S. Representative.",
+      "subjects": [
+        "energy independence",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2463,6 +2484,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.239Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Kustoff\" Tennessee Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

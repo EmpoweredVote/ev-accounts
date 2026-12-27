@@ -3989,6 +3989,109 @@
           "sha256": "edd787bc2084b9a0c9fecbe0606040dbad21a69b067ec5ba899e8bd29c2505f6"
         }
       }
+    },
+    {
+      "id": "9dd2d34286f8584e06a900af3f342339df6ba9d919ff73a905574625ed24962c",
+      "kind": "own-words",
+      "url": "https://pingree.house.gov/media-center/press-releases/house-floor-pingree-issues-blistering-rebuke-trump-drilling-plan",
+      "date": "2018-01-18",
+      "date_precision": "day",
+      "passage": "Mr. Speaker, I rise today to voice my strong opposition to the Trump Administration’s proposal to lift a decades-old ban on offshore oil and gas drilling on our country’s Atlantic and Pacific Coasts.",
+      "note": "House floor speech text on their House site about offshore drilling, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "41279ed697e61d03188a1ee613e3e35b38f0a829ae6ace10d50a7a800ba39d4e",
+      "kind": "own-words",
+      "url": "https://pingree.house.gov/media-center/press-releases/house-floor-pingree-issues-blistering-rebuke-trump-drilling-plan",
+      "date": "2018-01-18",
+      "date_precision": "day",
+      "passage": "I am proud to cosponsor legislation with my colleagues in New England to prohibit drilling off our states, and another bill to keep the drilling ban in place entirely along the Atlantic and Pacific coasts.",
+      "note": "House floor speech text on their House site about offshore drilling bans, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "drilling ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "694548ea5e8aa36264dc6c8dd2a3ca4f3d6822892a762fb095092290418c95bb",
+      "kind": "own-words",
+      "url": "https://pingree.house.gov/media-center/press-releases/pingree-co-sponsors-legislation-protect-new-england-coast-oil-drilling",
+      "date": "2018-01-12",
+      "date_precision": "day",
+      "passage": "The plan to rollback a decades-old ban on drilling for gas and oil along our coasts has to be one of the most outrageous and irresponsible proposals to come out of the Trump Administration.",
+      "note": "Statement on their House site about offshore drilling off New England, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "New England coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d8bdeeffd9f2975e8d6574ed5f767b860c4e2974dbf4a651417f6de02b15dce5",
+      "kind": "own-words",
+      "url": "https://pingree.house.gov/media-center/press-releases/ahead-hearing-maine-coastal-drilling-proposal-pingree-uses",
+      "date": "2018-03-06",
+      "date_precision": "day",
+      "passage": "We strongly oppose this draft proposal which would allow for these lease sales because of the negative impacts that new fossil fuel development will have on the health of the environment and economies of our coastal states.",
+      "note": "Letter to the Interior Secretary on offshore lease sales, signed with other Appropriations subcommittee members, on their House site. Signed paper.",
+      "subjects": [
+        "offshore leasing",
+        "fossil fuel development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7a5bbdbd84b0c21ff1956448ae2d030630c340fc5c0007e33abf226ea4735d1b",
+      "kind": "own-words",
+      "url": "https://pingree.house.gov/media-center/press-releases/house-floor-pingree-issues-blistering-rebuke-trump-drilling-plan",
+      "date": "2018-01-18",
+      "date_precision": "day",
+      "passage": "Our nation is already the top producer of oil and gas in the world.",
+      "note": "House floor speech text on their House site about offshore drilling, as U.S. Representative.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4102,6 +4205,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chellie Pingree\" Maine Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/6586/chellie-pingree/104/oil-and-gas?p=1&s=date"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

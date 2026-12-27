@@ -2418,6 +2418,112 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9bb54fc1669647c57fd684c09216684cebdffb9bd0024376306fbcdf5ed1f0ba",
+      "kind": "own-words",
+      "url": "https://walberg.house.gov/media/press-releases/walberg-sponsors-plan-allow-energy-exploration-alaska",
+      "date": "2013-01-25",
+      "date_precision": "day",
+      "passage": "To lower gas prices, I believe that we must become less dependent on foreign sources of oil from volatile areas such as theMiddle East and Venezuela,and we must produce more energy here at home.",
+      "note": "Quoted in their press release on co-sponsoring H.R. 49 for energy exploration in Alaska, as a U.S. Representative.",
+      "subjects": [
+        "domestic drilling",
+        "ANWR"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "60244efc93d290e3ea4d981ce2189c7ca17e117ef1f706fd9883ed43bc688e62",
+      "kind": "own-words",
+      "url": "https://walberg.house.gov/media/press-releases/walberg-sponsors-plan-allow-energy-exploration-alaska",
+      "date": "2013-01-25",
+      "date_precision": "day",
+      "passage": "That is why I have been unwavering in my support of an “all of the above energy” proposal that allows us to develop our own oil and natural gas reserves here in America while encouraging clean fuel technology.",
+      "note": "Quoted in their press release on co-sponsoring H.R. 49 for energy exploration in Alaska, as a U.S. Representative.",
+      "subjects": [
+        "all of the above",
+        "oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "577dbfad256d502c0a9e188e005632a26a047f1b768118b3c368452dd3ee5451",
+      "kind": "own-words",
+      "url": "https://walberg.house.gov/media/press-releases/walberg-continues-efforts-expand-american-energy-production",
+      "date": "2013-01-25",
+      "date_precision": "day",
+      "passage": "I believe we need to open up more areas for exploration, not less.",
+      "note": "Quoted in their press release on passing H.R. 1230 on offshore leasing, as a U.S. Representative.",
+      "subjects": [
+        "offshore leasing",
+        "exploration"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6312189c5a98fe4ec57bffb1c56d1c6ae137efdfd55ce9898b529916f60b12a8",
+      "kind": "own-words",
+      "url": "https://walberg.house.gov/media/opinion-editorial/adrian-daily-telegram-house-republicans-flipping-americas-energy-switch",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Among its many provisions, H.R. 1 would prohibit the president from declaring a moratorium on the use of hydraulic fracturing, eliminate restrictions on the import and export of oil and natural gas, repeal royalties and fee increases imposed on energy production that raise energy prices, and require the resumption of leasing of oil and gas resources on federal lands and water.",
+      "note": "Their opinion column in the Adrian Daily Telegram on the Lower Energy Costs Act, as a U.S. Representative.",
+      "subjects": [
+        "fracking",
+        "federal leasing",
+        "royalties"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d3042b9717f694dd56916458eebc0ba960c5a423b6ff9d18e650e27c88d3fc4e",
+      "kind": "own-words",
+      "url": "https://walberg.house.gov/media/press-releases/walberg-michigan-colleagues-urge-granholm-unleash-american-energy",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "The United States is sitting on 264 billion barrels of untapped oil , yet this administration has leased fewer acres for oil-and-gas drilling offshore and on federal land than any other administration dating back to the end of World War II.",
+      "note": "Letter to the Energy Secretary from Michigan House members, posted on their office site, on domestic oil and gas production. Signed paper.",
+      "subjects": [
+        "federal leasing",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2498,6 +2604,20 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.227Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tim Walberg\" Michigan Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

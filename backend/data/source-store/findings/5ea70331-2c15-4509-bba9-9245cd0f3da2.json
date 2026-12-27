@@ -1206,6 +1206,69 @@
           "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
         }
       }
+    },
+    {
+      "id": "839cc92b638f6d1b880662d20b9dd1e81269df1a776dc12e39105e3d507629b3",
+      "kind": "own-words",
+      "url": "https://riverreporter.com/stories/fritz-wants-to-frack,53903?",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "With Russia’s unjustifiable invasion of its neighbor, it has become crystal clear that we must do everything possible to increase our oil and gas production here within Pennsylvania, so our country and our allies around the world do not have to rely on energy produced in countries whose values are different than our own",
+      "note": "The River Reporter, quoting a memo to House members on their bills about the Delaware River Basin Commission fracking ban, as state representative.",
+      "subjects": [
+        "oil and gas production",
+        "fracking ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "da9f6ffd472d57857c247c8260742ff2814ce64518b2518e9bcf9955af60e7ed",
+      "kind": "own-words",
+      "url": "https://riverreporter.com/stories/fritz-wants-to-frack,53903?",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "The DRBC should not be dictating to the Commonwealth of Pennsylvania how we should and should not be extracting our own resources. The stakes are simply too high to allow this indefensible action to stay in place any longer.",
+      "note": "The River Reporter, quoting their memo to House members on the Delaware River Basin Commission fracking ban, as state representative.",
+      "subjects": [
+        "fracking ban",
+        "drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d9f9d7932d570c2a9061edbf703e16e635e1e2bd78958dbd9f1d64de8ac8f264",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/889/Fritz-Resolution-Urging-the-DRBC-to-Suspend-Drilling-Moratorium-Advances-?SiteID=1",
+      "date": "2017-10-03",
+      "date_precision": "day",
+      "passage": "With 10,000 natural gas wells elsewhere in the state, it begs the question, how can it be done safely in other basins, but it’s gauged as too risky in the Delaware River Basin? There is a very evident double standard here. Government, without the soundest of justification, should not put permanent bans in place. Doing so can have profound precedential, programmatic and legal consequences.",
+      "note": "PA House Republican press release on their resolution about the Delaware River Basin drilling ban, as state representative.",
+      "subjects": [
+        "drilling ban",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1395,6 +1458,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jonathan Fritz\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

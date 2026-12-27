@@ -911,6 +911,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d05fd94f517821ab7f8d84cf47e5ad94556e2906d9a063f8a961a2e080f09bd3",
+      "kind": "own-words",
+      "url": "https://cartercountytimes.com/local-news/state-government/protecting-kentuckys-natural-resources-and-energy/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "With this week’s legislative update, I want to share with you all the legislation we passed earlier this year to protect our natural resources and allow Kentucky energy to thrive.",
+      "note": "Column by the representative in the Carter County Times on Kentucky natural resources and energy legislation.",
+      "subjects": [
+        "coal",
+        "energy policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1094,6 +1115,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Patrick Flannery\" Kentucky state representative oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

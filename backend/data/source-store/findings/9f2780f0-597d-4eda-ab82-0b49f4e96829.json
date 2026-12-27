@@ -660,6 +660,26 @@
         "fetched_at": "2026-12-24T04:20:28.010Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6513694470224473115d9d152e9ce901362b06e0ef2daaccaa282fa2be731b3d",
+      "kind": "own-words",
+      "url": "https://scsbc.org/?p=10289",
+      "date": "2017-08",
+      "date_precision": "month",
+      "passage": "We cannot afford to risk our natural beauty, distinctive sense of place, fragile ecology, and the multitude of outdoor recreation and tourism opportunities for the purported benefits of offshore oil and gas drilling. Doing so would be a step backward for our great state.",
+      "note": "SC Small Business Chamber site reporting a letter to the federal ocean energy bureau against offshore drilling, signed by them as state senator among 32 legislators. Signed paper.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -843,6 +863,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Darrell Jackson\" South Carolina state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

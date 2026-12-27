@@ -1166,6 +1166,69 @@
           "sha256": "2ffc3dbc368de2cbec3d9c04b5ebbc19b3a7553618a72e156f65da321d133154"
         }
       }
+    },
+    {
+      "id": "e11fab2cdf6aacea96b623f2d4ea9f530959d4c56e7b48b67f9e6f87671f6778",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Conklin/InTheNews/NewsRelease/?id=119247",
+      "date": "2021-04-13",
+      "date_precision": "day",
+      "passage": "That’s why I am reintroducing legislation that would empower the state Department of Labor and Industry to establish regulations to require the creation of certified and trained response teams to be on site during exploration drilling and any time prior to gas well completion",
+      "note": "Quoted in their House news release on safety at natural gas well sites, as state representative.",
+      "subjects": [
+        "gas drilling",
+        "well safety"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fd81eadbc846d824421fd1dc7431807623df9c6805cec98ae4772c5c825e8d3c",
+      "kind": "own-words",
+      "url": "https://www.legis.state.pa.us/WU01/LI/CSM/2011/0/5993_X.pdf",
+      "date": "2011-01-05",
+      "date_precision": "day",
+      "passage": "As we expand our natural gas drilling efforts within the Commonwealth, it is imperative that we keep the public informed.",
+      "note": "Their co-sponsorship memo on public notice for natural gas drilling permit applications, as state representative. Signed paper.",
+      "subjects": [
+        "gas permits",
+        "gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b28322275721bbd0ac7cc60630b783d333efcd8077f4a59b21f5eb1378051f53",
+      "kind": "own-words",
+      "url": "https://www.statecollege.com/articles/local-news/conklin-to-pursue-pennsylvania-hotline-for-gas-drilling-violations/",
+      "date": "2011-05-20",
+      "date_precision": "day",
+      "passage": "I think it’s time to narrow the focus, streamline the process and provide one, easily accessible telephone number",
+      "note": "Quoted in StateCollege.com on a statewide hotline for gas-drilling violations, as state representative.",
+      "subjects": [
+        "gas drilling",
+        "violations hotline"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1382,6 +1445,20 @@
       "found": 0,
       "at": "2026-12-27T03:04:42Z",
       "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Scott Conklin\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

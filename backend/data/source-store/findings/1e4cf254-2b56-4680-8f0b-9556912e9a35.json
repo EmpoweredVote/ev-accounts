@@ -1197,6 +1197,49 @@
         "fetched_at": "2026-12-24T11:04:44Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "037e5745d6d34caaf997ad1e8d2e88eeaecc32e5c826c30840e9c98b15e0737f",
+      "kind": "own-words",
+      "url": "https://www.postindependent.com/news/opinion-bottoms-my-vision-for-a-safer-stronger-colorado-with-focus-on-education-reform-public-safety-energy-economic-growth-and-more/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "All-of-the-above energy policy via a Colorado Energy Freedom Act will unleash oil, gas, coal, nuclear, geothermal and hydropower.",
+      "note": "Their opinion column in the Post Independent on their vision for Colorado, as state representative.",
+      "subjects": [
+        "all of the above",
+        "oil and gas",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "231703ac524714a096137b7af812bcec2d899863183b24986c7831727d58813e",
+      "kind": "own-words",
+      "url": "https://www.coloradohouserepublicans.com/notable-press/rep-scott-bottoms-colorados-dangerous-energy-experiment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The Trump administration’s commitment to energy independence for the country, permitting reform, and the free market has unlocked our nation’s natural resources, and consumers everywhere benefit.",
+      "note": "Their column on the Colorado House Republicans site about energy in Colorado, as state representative.",
+      "subjects": [
+        "energy independence",
+        "permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1300,6 +1343,21 @@
       "found": 1,
       "at": "2026-12-24T05:37:09.628Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Scott Bottoms\" Colorado state representative oil gas drilling energy production: finished",
+        "6 pages listed, 5 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/65933/race/8636/election/950"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

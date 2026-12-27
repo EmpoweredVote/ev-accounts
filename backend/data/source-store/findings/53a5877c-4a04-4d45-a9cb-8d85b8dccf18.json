@@ -1008,6 +1008,47 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6acef8b8a99272a460c1d9a5bdde1d4d24c0489d0c74b67c3b960656e0242a7d",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Howard/InTheNews/Opinion/?id=112545",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "As it stands, no state agency has authority to review intrastate pipeline routes, essentially allowing pipeline operators to site through densely populated high-consequence areas.",
+      "note": "pahouse.com opinion piece on pipeline safety and siting, as state representative.",
+      "subjects": [
+        "pipeline siting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2d11110d9b3a53eb782c7c210e132887b5443ba4ce05be11463e2114437eafd3",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Howard/InTheNews/Opinion/?id=112545",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Operators are not required to provide residents and municipalities with notification regarding drilling activities at least five days in advance.",
+      "note": "pahouse.com opinion piece on pipeline safety, as state representative.",
+      "subjects": [
+        "pipelines",
+        "drilling notification"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1216,6 +1257,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kristine Howard\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

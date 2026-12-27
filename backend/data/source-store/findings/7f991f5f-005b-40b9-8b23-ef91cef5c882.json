@@ -969,6 +969,26 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "e23c07470d3b76046a6eef645fd8f7af9b5c788e5ba21efaf9b23930a1f9e2bc",
+      "kind": "own-words",
+      "url": "https://sheribiggs.house.gov/media/press-releases/congresswoman-sheri-biggs-votes-pass-one-big-beautiful-bill",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "It takes a firm step toward restoring American energy independence and dominance . That means fewer taxpayer handouts to failed programs, and more affordable, dependable energy for working families.",
+      "note": "Their office's press release on their vote for the One Big Beautiful Bill, as U.S. Representative, about energy independence.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1031,6 +1051,21 @@
       "found": 0,
       "at": "2026-12-23T07:37:20.268Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sheri Biggs\" South Carolina Congress oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/29537/embed"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

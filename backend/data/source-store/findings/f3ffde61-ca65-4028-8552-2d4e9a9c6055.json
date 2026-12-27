@@ -1727,6 +1727,27 @@
       }
     },
     {
+      "id": "581ec65dab1940fedf86b1814f5dfdc3fc73069a983b3522151fb84f01505572",
+      "kind": "own-words",
+      "url": "https://politifact.com/factchecks/2015/feb/23/scott-surovell/surovell-says-decline-caol-started-under-george-w/",
+      "date": "2015-02-04",
+      "date_precision": "day",
+      "passage": "When did the decline of coal start? It started when natural gas took off",
+      "note": "Floor speech as Delegate, quoted in PolitiFact, on the decline of coal and natural gas.",
+      "subjects": [
+        "coal",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
       "id": "69db90425c2eb5bb25158e56209933b67009beb16fa93c0c7109bcb6d83a2f04",
       "kind": "record",
       "url": "https://legiscan.com/VA/rollcall/SB65/id/946122",
@@ -1884,6 +1905,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Scott Surovell\" Virginia state senator oil gas coal drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://m.washingtontimes.com/news/2020/jan/21/virginia-senate-panel-oks-offshore-drilling-fracki/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

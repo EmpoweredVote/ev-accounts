@@ -81,6 +81,46 @@
           "sha256": "dbc97a82144ef3f5baf19f31a63e7edfabafb79852789b5d96df47b530282a1c"
         }
       }
+    },
+    {
+      "id": "17b7835859ee284dc64f6c10abdafcddcaaf7e43d12bbd627047d9d19eada83d",
+      "kind": "own-words",
+      "url": "https://www.alaskansforkyholland.com/priorities",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I want Alaska to lead the energy future with a balanced path of oil and gas production, in-state renewable generation, and new energy technologies.",
+      "note": "Campaign website priorities page, as candidate for Alaska House, on oil and gas production.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0aad084d6ac7c9281faf90acdf26560fbe3aebf59ba2ccb6892f1d8d44bde963",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/voter-guides/contests/2026-house-district-09/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I do not support taxes that fall heavily on a single sector, including on oil and gas.",
+      "note": "Own answer in the Alaska Beacon 2026 voter guide, as a candidate, about taxes on oil and gas.",
+      "subjects": [
+        "oil and gas taxes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -226,6 +266,21 @@
       "found": 0,
       "at": "2026-12-24T10:34:55.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ky Holland\" Alaska state representative oil gas drilling energy production: finished",
+        "11 pages listed, 10 opened, 1 would not open",
+        "blocked: https://ktoo.org/video/capitol-views-2025-rep-ky-holland"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

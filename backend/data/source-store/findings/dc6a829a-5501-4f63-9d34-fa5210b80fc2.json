@@ -1204,6 +1204,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "98eab8247659e77f8ba97f7850824da42c272ca63aefd85aa8cdc8dcf8ce9adf",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/profile/john-e-ducharme-iii/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Maine should adopt a philosophy of encouraging using every possible viable source of energy that we can muster.",
+      "note": "Their Bangor Daily News candidate questionnaire answer on meeting electricity demand.",
+      "subjects": [
+        "all sources of energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1320,6 +1340,20 @@
       "found": 0,
       "at": "2026-12-24T07:29:54.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Ducharme\" Maine state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -3049,6 +3049,90 @@
           "sha256": "38274900933ccd7c1e31532e908779e7150885ac8b0e3f946201c18f605f08be"
         }
       }
+    },
+    {
+      "id": "e96fde470c14677202518bd580dd136e09e5faffc40c3d4d5daca4ec3b47d3b4",
+      "kind": "own-words",
+      "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-rep-huffman-lead-colleagues-in-opposing-bps-reckless-offshore-drilling-plan",
+      "date": "2025-08-26",
+      "date_precision": "day",
+      "passage": "This ultra-deepwater project represents an unacceptable threat to Gulf communities, ecosystems, and the climate, and BP’s application fails to meet basic regulatory standards required for federal approval,",
+      "note": "Letter to BOEM they led with House members, on BP's Kaskida offshore drilling project in the Gulf of Mexico, as U.S. Senator. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "Gulf of Mexico"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "12f18a45d14055b2049fc189f27742bcebb9c8feea023c92760d97cd1d752d1d",
+      "kind": "own-words",
+      "url": "https://www.markey.senate.gov/news/press-releases/markey-huffman-lead-colleagues-in-opposing-trumps-reckless-threats-to-the-western-arctic",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Repealing the 2024 rule means reopening millions of acres of undisturbed public land to oil and gas drilling.",
+      "note": "Letter they co-led on the Western Arctic (NPR-A) rule, as U.S. Senator. Signed paper.",
+      "subjects": [
+        "Western Arctic",
+        "public lands drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dbd0a68f3058d292aec3b0ede1b83f30292e4d72545aeaf0a23bb47c8831abcb",
+      "kind": "own-words",
+      "url": "https://www.markey.senate.gov/news/press-releases/markey-huffman-lead-colleagues-in-opposing-trumps-reckless-threats-to-the-western-arctic",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Without the 2024 rule, we could see massive industrial sprawl in areas such as the Teshekpuk Lake Special Area or the Colville River Special Area, which are vital to wildlife and subsistence users.",
+      "note": "Letter they co-led on the Western Arctic (NPR-A) rule, as U.S. Senator. Signed paper.",
+      "subjects": [
+        "Western Arctic",
+        "named areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d1ad62a395a32276530ab3407f746bf8f759c51feb68fe4eec614d4e258eb7c2",
+      "kind": "own-words",
+      "url": "https://www.markey.senate.gov/news/press-releases/markey-huffman-heinrich-lead-60-lawmakers-in-condemning-trumps-plans-to-sell-off-the-arctic-national-wildlife-refuge",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "Taken together, these facts underscore a fundamental reality: oil and gas leasing in the Arctic Refuge has failed to generate meaningful revenue, failed to attract industry participation, and failed to demonstrate any realistic prospect of benefiting American taxpayers",
+      "note": "Letter they co-led with 60 lawmakers on Arctic National Wildlife Refuge lease sales, as U.S. Senator. Signed paper.",
+      "subjects": [
+        "Arctic Refuge",
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3164,6 +3248,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Edward Markey\" Massachusetts U.S. Senate oil gas drilling energy production: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

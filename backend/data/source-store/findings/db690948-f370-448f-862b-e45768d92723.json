@@ -1573,6 +1573,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "37ed6ef720246f52d5117abfe1ae6ac5691f63175129c672660e9f2df0f8e26a",
+      "kind": "own-words",
+      "url": "https://www.cpr.org/news/story/colorado-oil-and-gas-regulation-overhaul-bill-draws-hundreds-to-capitol-rallies-and",
+      "date": "2019-03",
+      "date_precision": "month",
+      "passage": "We’ve developed a permitting process for oil and gas production facilities. It works in my county. We don’t want you to disrupt that.",
+      "note": "CPR News report of their testimony on SB19-181 to a Colorado Senate committee, as Weld County commissioner.",
+      "subjects": [
+        "oil gas permitting",
+        "state regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "58b3cc3fe4f2027eec36d1168e58150169b44fa0cf3411ce813a6d851c95bd3c",
+      "kind": "own-words",
+      "url": "https://www.cpr.org/news/story/colorado-oil-and-gas-regulation-overhaul-bill-draws-hundreds-to-capitol-rallies-and",
+      "date": "2019-03",
+      "date_precision": "month",
+      "passage": "We actually have had an excellent working relationship with our oil and gas industry in our county,",
+      "note": "CPR News report of their testimony on SB19-181 to a Colorado Senate committee, as Weld County commissioner.",
+      "subjects": [
+        "oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1688,6 +1729,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Barbara Kirkmeyer\" Colorado state senator oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.cpr.org/2019/03/06/colorado-oil-and-gas-overhaul-moves-ahead-after-12-hours-of-testimony/"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1365,6 +1365,46 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "da91a6fb300fe79d8663250e3a1515af80383eb3ac41eeab92d8e089d1b97be0",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15455/47567",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This coupled with Biden’s refusal to allow domestic production of fossil fuels, we are seeing prices climb to levels never seen before.",
+      "note": "Their legislative update on the Minnesota House site about gas prices, as state representative.",
+      "subjects": [
+        "domestic fossil fuel production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "873969bb887e926f9c5af609d07009e05d2d70c38435336116e929bdc3e357b0",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15455/47567",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The issue requires bold action, and even the billionaire who made his fortune on renewable energy, Musk, has called for Biden to turn on the taps.",
+      "note": "Their legislative update on the Minnesota House site about gas prices, as state representative.",
+      "subjects": [
+        "domestic oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1419,6 +1459,21 @@
       "found": 1,
       "at": "2026-12-24T04:20:28.006Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Calvin Bahr\" Minnesota state senator oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/46045/race/12109/election/981"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

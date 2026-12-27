@@ -865,6 +865,27 @@
           "sha256": "069a3653305a3101b44827afb35cb2d98f8e04b4e308a250ec4c6eea7e503d2c"
         }
       }
+    },
+    {
+      "id": "64630f9fe701138be5fb8a03f592c65247d60b9076b226c79627d0fc7bffe62d",
+      "kind": "own-words",
+      "url": "https://avilafarias.asmdc.org/2026-legislation",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "AB 2716: Oil Well Bonding Requirements Gives oil and gas well operators greater financial flexibility to cover the cost of plugging idle wells after a transfer of ownership, reducing the occurrence of orphaned wells and protecting California’s environment and public health.",
+      "note": "Assemblymember's office site, 2026 Legislation page, describing a bill on oil well bonding.",
+      "subjects": [
+        "oil well bonding",
+        "idle wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1013,6 +1034,21 @@
       "found": 0,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Anamarie Avila Farias\" California state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://www.aol.com/articles/california-lawmakers-push-back-against-201000032.html"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

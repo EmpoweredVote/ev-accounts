@@ -294,6 +294,27 @@
         "fetched_at": "2026-12-24T07:50:40Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "199f9a8211df5bfaf520b9f28f8ecbc137f84fe0533e1587ab27d4ac6f5fa0fe",
+      "kind": "own-words",
+      "url": "https://www.kbia.org/2022-11-04/candidate-conversations-john-martin",
+      "date": "2022-11-04",
+      "date_precision": "day",
+      "passage": "I disagree with lots of his decisions regarding energy, and how we are now becoming more energy dependent on like enemies and things like that. And so when they cut off our oil drilling, things like that, in our gas prices, and inflation just goes through the roof.",
+      "note": "Their answer in a KBIA candidate conversation, on federal oil drilling limits, as candidate.",
+      "subjects": [
+        "oil drilling",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -416,6 +437,20 @@
       "found": 0,
       "at": "2026-12-24T07:49:14.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Martin\" Missouri state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

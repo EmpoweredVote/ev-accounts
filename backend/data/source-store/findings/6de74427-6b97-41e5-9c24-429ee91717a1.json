@@ -427,6 +427,26 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "607bc6c665feaf0e7c4db2e815862d9ee7f57b5a869db6464d047faade795b34",
+      "kind": "own-words",
+      "url": "https://www.buehler4kansas.com/aboutme",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I believe energy independence",
+      "note": "Their campaign site 'About Me' page, as candidate for Kansas House, list of beliefs.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -596,6 +616,22 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Buehler\" Kansas state representative oil gas drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://app.legiplex.com/profile/david-buehler-20172/legislation",
+        "blocked: https://fastdemocracy.com/legislator/ks/legislators/KSL000522"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

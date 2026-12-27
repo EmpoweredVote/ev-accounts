@@ -1498,6 +1498,111 @@
           "sha256": "f7914dfe4caaa374a82227437ab751e2c4f41f3de6a09ef521ac6e13582f396f"
         }
       }
+    },
+    {
+      "id": "6e0dac31441c575aad01d93efaad91170fd5149edf29bcd4ebcb3ad3df8fdd8b",
+      "kind": "own-words",
+      "url": "https://www.moran.senate.gov/public/index.cfm/2022/9/sen-moran-time-to-unleash-american-energy",
+      "date": "2022-09",
+      "date_precision": "month",
+      "passage": "We ought to be encouraging production of oil and natural gas but it is an all-of-the-above policy.",
+      "note": "Remarks on their Senate site about Kansas energy, as U.S. Senator.",
+      "subjects": [
+        "oil and gas production",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d20bc80abf399400341e319fa0095e34b8d3178631341c0103fe891fb4b49a3d",
+      "kind": "own-words",
+      "url": "https://www.moran.senate.gov/public/index.cfm/2022/10/sen-moran-calls-on-president-biden-to-stop-depleting-strategic-petroleum-reserve-unleash-american-energy",
+      "date": "2022-10-11",
+      "date_precision": "day",
+      "passage": "The OPEC decision should result in your administration working to increase domestic oil and gas production, not continuing to tap the SPR at unsustainable levels or easing sanctions on oppressive governments in countries like Venezuela.",
+      "note": "Letter to the President on their Senate site about the Strategic Petroleum Reserve and domestic production, as U.S. Senator. Signed paper.",
+      "subjects": [
+        "domestic oil production",
+        "Strategic Petroleum Reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "737be331cc25333a4bed27cb740fab152afd9b7f475445539779adc157f00980",
+      "kind": "own-words",
+      "url": "https://www.moran.senate.gov/public/index.cfm/2022/10/sen-moran-calls-on-president-biden-to-stop-depleting-strategic-petroleum-reserve-unleash-american-energy",
+      "date": "2022-10-11",
+      "date_precision": "day",
+      "passage": "Rather than support American energy production, the Department of the Interior (DOI) announced it would raise royalty rates for onshore leases and cut acreage available for leasing by 80 percent.",
+      "note": "Letter to the President on their Senate site about royalties and federal leasing, as U.S. Senator. Signed paper.",
+      "subjects": [
+        "royalty rates",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "82a48ee27aa1d7f5fa657317766eba9464279a59cbe72cbe0c674c5b53264dac",
+      "kind": "own-words",
+      "url": "https://www.moran.senate.gov/public/index.cfm/2022/10/sen-moran-calls-on-president-biden-to-stop-depleting-strategic-petroleum-reserve-unleash-american-energy",
+      "date": "2022-10-11",
+      "date_precision": "day",
+      "passage": "Now is the time to unleash the domestic oil and gas industry to lower prices, support American jobs, and decrease our persistent reliance on adversaries for our energy.",
+      "note": "Letter to the President on their Senate site about domestic oil and gas. Signed paper.",
+      "subjects": [
+        "domestic oil and gas",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f6902c2d63eea80b93eff21a6426535df16ae22164cfab7e8fe0959a98441f85",
+      "kind": "own-words",
+      "url": "https://www.moran.senate.gov/public/index.cfm/2022/4/sen-moran-highlights-need-for-american-energy-independence",
+      "date": "2022-04-07",
+      "date_precision": "day",
+      "passage": "Common sense tells us to look for ways to lower gas prices and be self-reliant for oil and gas—then let’s produce our own energy.",
+      "note": "Remarks on their Senate site about American energy independence, as U.S. Senator.",
+      "subjects": [
+        "energy independence",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1629,6 +1734,20 @@
       "found": 1,
       "at": "2026-12-23T18:02:35.499Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jerry Moran\" Kansas U.S. Senate oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

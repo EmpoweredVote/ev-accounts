@@ -2301,6 +2301,27 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "8fe980d2e3e5a80fab37576aa36513940221d2c749681afef212302603abd387",
+      "kind": "own-words",
+      "url": "https://ramirez.house.gov/issues/environment-conservation-and-infrastructure",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Congresswoman Ramirez believes we must protect our sacred lands, oceans and wildernesses and end our reliance on fossil fuels. Ramirez is committed to protect our public and sacred land and natural resources from drilling, mining and other forms of activity that jeopardize communities and compromise the environments we depend on.",
+      "note": "Their House office site, environment issues page, on drilling, mining and fossil fuels, as U.S. Representative.",
+      "subjects": [
+        "drilling and mining",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2394,6 +2415,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Delia Ramirez\" Illinois Congress oil gas coal drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/57799/race/1344/election/959"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

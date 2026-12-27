@@ -42,6 +42,111 @@
         "fetched_at": "2026-12-24T13:18:29Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c9c6e3acec1d29b759d50db33c3c7b3e91effa250e4beec2722a62340cd27db0",
+      "kind": "own-words",
+      "url": "https://www.santacruzcountyca.gov/portals/0/county/CAO/press%20releases/2026/OffshoreDrilling01142026.pdf",
+      "date": "2026-01-14",
+      "date_precision": "day",
+      "passage": "Opening the door to new offshore drilling places our fisheries, tourism industry, and coastal communities at unnecessary risk. We are calling on the Department of the Interior to listen directly to coastal communities before advancing a plan that could have irreversible consequences.",
+      "note": "Santa Cruz County news release on comments opposing federal offshore leasing, quoted as county supervisor.",
+      "subjects": [
+        "offshore drilling",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5d3f8e820f03ba9f6adaef03862735f69efb6cebd3c9392cc64089d36bfd972a",
+      "kind": "own-words",
+      "url": "https://lookout.co/supervisors-to-weigh-on-potential-ballot-measure-related-to-offshore-oil-drilling-ordinance/story",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "We have renewed threats, not only around offshore drilling oil and gas, but also now with deep-sea mining,",
+      "note": "Lookout Santa Cruz on a ballot measure updating the offshore drilling ordinance, quoted as county supervisor.",
+      "subjects": [
+        "offshore drilling",
+        "seabed mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7c3cf717752dadc527d362297a44b86a105f30f6f482a631fcd43a07426ffe03",
+      "kind": "own-words",
+      "url": "https://lookout.co/santa-cruz-county-officials-reviving-a-statewide-coalition-to-block-trumps-offshore-oil-drilling-plans/story",
+      "date": "2025-10-29",
+      "date_precision": "day",
+      "passage": "We, the citizens of the California coast, will be singing a strong message that we will fight back,",
+      "note": "Lookout Santa Cruz on news conference at Santa Cruz Wharf against federal offshore oil leasing plans, quoted as county supervisor.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cca02cc741dc8ae71459b35ed0ec8bbc0831a787de7a3eaaacb55bfc5ce3fffb",
+      "kind": "record",
+      "url": "https://santacruzcountyca.primegov.com/Public/CompiledDocument?compileOutputType=1&meetingTemplateId=1188",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "pertaining to oil and gas and deep-sea mining onshore support facilities",
+      "act": "yea",
+      "motion": "Santa Cruz County Resolution 127-2026: puts a measure on onshore oil facilities before the voters",
+      "local_record": true,
+      "note": "Santa Cruz County Board of Supervisors, 2026-06-09: yea (5-0). The board sent the measure to the voters. It is about buildings on land that serve offshore drilling, not about drilling itself.",
+      "subjects": [
+        "letting voters decide on onshore support facilities"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7f9ee7a11e61064383f0add9351e52c26c50e8e526a53145c6dd5d6ed854405d",
+      "kind": "own-words",
+      "url": "https://santacruzcountyca.primegov.com/Public/CompiledDocument?compileOutputType=1&meetingTemplateId=830",
+      "date": "2025-06-10",
+      "date_precision": "day",
+      "passage": "opposes any new and existing offshore oil and gas drilling",
+      "note": "Words of Santa Cruz County Resolution 117-2025, which the minutes list as put forward by the Third and Second District supervisors. Signed paper.",
+      "subjects": [
+        "opposing new and existing offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -117,6 +222,20 @@
       "found": 0,
       "at": "2026-12-27T03:04:42Z",
       "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Justin Cummings\" Santa Cruz County California oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

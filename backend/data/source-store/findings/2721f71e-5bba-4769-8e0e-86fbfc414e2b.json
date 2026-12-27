@@ -919,6 +919,26 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d337d3a10ede98688a84d2416bf6300fb342efd42a1f45a59d40a0ee6d641d83",
+      "kind": "own-words",
+      "url": "https://kentuckycoal.com/?p=11105",
+      "date": "2023-03-17",
+      "date_precision": "day",
+      "passage": "When it comes to renewable energy, I have no problem. But the wind won’t always blow and the sun won’t always shine. But coal always keeps the lights on,",
+      "note": "Kentucky Lantern report on House floor debate on Senate Bill 5 about retiring coal plants, as state representative.",
+      "subjects": [
+        "coal power"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1064,6 +1084,22 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ryan Dotson\" Kentucky state representative oil gas coal drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://ivoterguide.com/candidate/52677/race/24301/election/1358",
+        "blocked: https://ivoterguide.com/candidate/52677/race/11197/election/1211"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1792,6 +1792,88 @@
         "fetched_at": "2026-12-27T01:26:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0c06a5b8572fddd9a551cd218b9b0b3ef240f3ea69bb19b46ed5c3d3d1e12666",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/2022/3/sen-johnson-joins-colleagues-in-bicameral-effort-to-promote-american-energy-dominance-and-offset-russian-imports",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "passage": "Democrats must end their war on fossil fuels. We were energy independent. Now, the Biden Administration has us importing oil from Russia, a country run by a murderous kleptocrat and war criminal, with no respect for democracy. America must reclaim its energy independence, and this bill gets us one step closer to doing just that",
+      "note": "Statement on their Senate site about the American Energy Independence from Russia Act, as senator.",
+      "subjects": [
+        "fossil fuels",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "44e2d433098cf4c98f486d355aee565a17fba46e253be0beed852a05a6841243",
+      "kind": "own-words",
+      "url": "https://ronjohnson.senate.gov/2022/3/sen-johnson-joins-sen-graham-colleagues-in-push-for-expanded-domestic-energy-production",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "passage": "Further, we encourage you to reconsider the Keystone Pipeline and work with energy producers to responsibly increase oil and gas production at home.",
+      "note": "Same letter they signed, on their Senate site, about oil and gas production. Signed paper.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c33d516b26314bf86392d32ba5b54e8c65da0587d78d941e32912808c1d0058a",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/2021/8/sen-johnson-colleagues-send-letter-urging-biden-to-reverse-call-on-opec-to-increase-oil-production",
+      "date": "2021-08-17",
+      "date_precision": "day",
+      "passage": "We urge your Administration to revise its regulatory agenda and legislative priorities as it relates to domestic oil and gas development.",
+      "note": "Letter to the President they signed with colleagues, on their Senate site, about domestic oil and gas development. Signed paper.",
+      "subjects": [
+        "oil and gas development",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7a364bdfb1dff9dabf90e7498c1233b2866fe53cc79aa18855ffb8572670ecde",
+      "kind": "own-words",
+      "url": "https://www.ronjohnson.senate.gov/2021/8/sen-johnson-colleagues-send-letter-urging-biden-to-reverse-call-on-opec-to-increase-oil-production",
+      "date": "2021-08-17",
+      "date_precision": "day",
+      "passage": "The best and most effective way to reduce the cost of gasoline at the pump is to unleash clean, affordable and reliable American energy.",
+      "note": "Same letter they signed, on their Senate site, about gasoline prices and energy. Signed paper.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1940,6 +2022,21 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.237Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ron Johnson\" Wisconsin U.S. Senate oil gas drilling energy production: finished",
+        "6 pages listed, 5 opened, 1 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/126217/ron-johnson/104/oil-and-gas?p=1&s=date"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

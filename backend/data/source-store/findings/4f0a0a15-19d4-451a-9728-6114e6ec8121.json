@@ -1,6 +1,30 @@
 {
   "politician_id": "4f0a0a15-19d4-451a-9728-6114e6ec8121",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8d9fec7f34732e665bfddb5bd1e5da5d68f91237a119fd6699e705181fa52fd4",
+      "kind": "record",
+      "url": "https://arlingtontx.granicus.com/MinutesViewer.php?view_id=9&clip_id=5494",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "authorizing the issuance of one gas well permit on property located at 4151 Dr. Martin Luther King Jr. Drive",
+      "act": "nay",
+      "motion": "Arlington gas drilling site: Resolution 26-238, a gas well permit at 4151 Dr. Martin Luther King Jr. Drive",
+      "local_record": true,
+      "note": "Arlington City Council, 2026-06-23: nay (8-1 (each of the two resolutions)). The vote was on a motion to approve one site.",
+      "subjects": [
+        "one gas drilling site"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

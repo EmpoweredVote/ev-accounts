@@ -2071,6 +2071,67 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "06cc1c617aa9a51429f21e04d184ec0972260fef0de39463dcaea3c12610e1df",
+      "kind": "own-words",
+      "url": "https://palmer.house.gov/media-center/in-the-news/palmer-supports-hydraulic-fracturing-fracking",
+      "date": "2015-04-24",
+      "date_precision": "day",
+      "passage": "Advances in fracking technology have made America an energy superpower. Accessing our energy reserves must be a major part of our economic recovery plan.",
+      "note": "Statement quoted by Alabama Political Reporter after a House Science hearing on hydraulic fracturing, as U.S. Representative.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d64ecc646ca5c03e3dd6dbfbf0c9a8a819f14597a2484bd00fdabb6226a0842c",
+      "kind": "own-words",
+      "url": "https://palmer.house.gov/media-center/in-the-news/palmer-supports-hydraulic-fracturing-fracking",
+      "date": "2015-04-24",
+      "date_precision": "day",
+      "passage": "I encourage Congress to work toward making safe utilization of our natural resources a priority by lifting artificial barriers that prevent development.",
+      "note": "Statement quoted by Alabama Political Reporter on fracking, as U.S. Representative.",
+      "subjects": [
+        "fracking",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9644064df7b7a8ea5d034b61f0541fa4f0b6e1b3afd9054586e7728412f695af",
+      "kind": "own-words",
+      "url": "https://palmer.house.gov/media-center/press-releases/palmer-introduces-resolution-condemning-biden-administration-turning",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "The United States sits on an abundance of energy resources. It makes no sense to rely on enemy regimes for our oil when we could produce it right here on our own lands.",
+      "note": "Their press release introducing H.Res. 1020 on imported oil, as U.S. Representative.",
+      "subjects": [
+        "domestic oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2136,6 +2197,20 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.227Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Gary Palmer\" Alabama Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

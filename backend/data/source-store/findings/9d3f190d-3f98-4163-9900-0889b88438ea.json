@@ -1597,6 +1597,88 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e26b7692898d22591ac7c06f7d70a097c8e762e633dd136f8e81c62fcc565a2f",
+      "kind": "own-words",
+      "url": "https://www.oxfreepress.com/oxford-resident-faces-incumbent-state-senate-race/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Lang also said he supports using natural gas to provide “cheap, clean, reliable energy” for businesses moving to Ohio but added that the state should invest in all types of energy including wind, nuclear, coal and solar.",
+      "note": "Oxford Free Press report on state senate race, on natural gas and other energy, as candidate.",
+      "subjects": [
+        "natural gas",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ce43ac89d3096a447b0803d9854f669e09e8db7050471bb0d3672ed21c4dc961",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/news/on-the-record/natural-gas-is-fueling-jobs-wage-growth-and-a-greener-ohio",
+      "date": "2023-09-18",
+      "date_precision": "day",
+      "passage": "Expanding natural gas production in Ohio is critical, now more than ever.",
+      "note": "Column co-written under their name on the Ohio Senate site about natural gas production, as state senator.",
+      "subjects": [
+        "natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "546b550202c29cb9971ab6a050428889c7b08b8f0c5e2b76bcf4651a4025f1fc",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/news/on-the-record/natural-gas-is-fueling-jobs-wage-growth-and-a-greener-ohio",
+      "date": "2023-09-18",
+      "date_precision": "day",
+      "passage": "Hydraulic fracking has already led to a cleaner and safer environment for all Americans.",
+      "note": "Column co-written under their name on the Ohio Senate site about fracking, as state senator.",
+      "subjects": [
+        "fracking",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "071f2cd3545b305104a334e95ad723d30ae7068e968b2f7ebbdfcacb8f595e66",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/news/on-the-record/natural-gas-is-fueling-jobs-wage-growth-and-a-greener-ohio",
+      "date": "2023-09-18",
+      "date_precision": "day",
+      "passage": "Natural gas should play a greater role in reducing the global carbon footprint and creating a less-polluted world.",
+      "note": "Column co-written under their name on the Ohio Senate site about natural gas, as state senator.",
+      "subjects": [
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1696,6 +1778,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"George Lang\" Ohio state senator oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

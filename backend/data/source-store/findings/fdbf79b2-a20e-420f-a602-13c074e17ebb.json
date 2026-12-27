@@ -299,6 +299,27 @@
           "sha256": "1aa3e92eb41afae8b9123049ac0e4506da0cec430d7ada052d658b1e18ec3d71"
         }
       }
+    },
+    {
+      "id": "2d75840841d8ba23ed6aaef8e43833044ced985fd04e65419df9cee40fd90dbb",
+      "kind": "own-words",
+      "url": "https://barrforsenate.com/press-release/wtas-elected-officials-and-energy-industry-leaders-voice-support-for-barrs-kentucky-coal-plan/",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "passage": "People in the mountains have always known how important coal is to powering America, and I’m so thankful that we have elected leaders like Congressman Andy Barr that are fighting for energy dominance and coal miners in Washington.",
+      "note": "Quoted in a U.S. Senate campaign press release backing a Kentucky coal plan, as state representative.",
+      "subjects": [
+        "coal",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -477,6 +498,20 @@
       "found": 0,
       "at": "2026-12-24T09:08:28.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mitch Whitaker\" Kentucky state representative oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

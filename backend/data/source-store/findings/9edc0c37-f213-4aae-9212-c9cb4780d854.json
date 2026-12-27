@@ -1046,6 +1046,27 @@
         "fetched_at": "2026-12-27T05:32:29Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0ce41430d0cd1521642fe82ddf87f1f505f448ee1755de447f1642a269899dcd",
+      "kind": "own-words",
+      "url": "https://sd35.senate.ca.gov/node/303",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "SB 767 ensures that the California Energy Commission reports on California’s domestic crude pipeline deliveries.",
+      "note": "Senator's office site legislative update, on SB 767 about crude oil pipelines.",
+      "subjects": [
+        "oil pipelines",
+        "crude oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1216,6 +1237,20 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Laura Richardson\" California state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

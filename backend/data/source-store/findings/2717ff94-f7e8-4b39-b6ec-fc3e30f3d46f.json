@@ -2412,6 +2412,109 @@
         "fetched_at": "2026-12-23T08:14:18.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "941377f03cd9e84d8754d07857bf4ff294845281cb9e63b4e9ecc9df0fc2c9f8",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=84812",
+      "date": "2025-04-22",
+      "date_precision": "day",
+      "passage": "“We must end offshore oil drilling in coastal waters once and for all,” said Senator Padilla.",
+      "note": "Padilla Senate press release on bills to bar new offshore oil and gas leases off the Pacific and Atlantic coasts, as Senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "781f9c1ff9932c4f16e1c4a63aa6df24ae59a64eb694892cc98f4f9899e5b2cc",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=87530",
+      "date": "2026-02-25",
+      "date_precision": "day",
+      "passage": "“The 2015 Refugio oil spill and the 2021 Huntington Beach oil spill further underscored the ongoing risks of offshore drilling and reinforced our strong opposition to any expansion of offshore oil and gas development.”",
+      "note": "Letter to the President and Interior Secretary, led by Padilla and others, on offshore leasing off California, posted on their Senate site. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "California coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dff657f6f01680047fd4740a51612d4479ec2ca52588bd60cb1f5b1423796d56",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=86861",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "“There is no justification for opening vast swaths of our oceans to leasing when existing leases remain largely unused, while imposing mounting environmental and economic costs on coastal communities.”",
+      "note": "Letter to the President and Interior Secretary, led by Padilla and others, on new offshore oil and gas leasing, posted on their Senate site. Signed paper.",
+      "subjects": [
+        "offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1c01c115512b96acaf6abf784f4f6dad793d4c141de47130eca131e2d3076f9a",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=64883",
+      "date": "2021-04-15",
+      "date_precision": "day",
+      "passage": "“We cannot sell out our public lands for destructive fossil fuel development that pollutes our air, water, and land.",
+      "note": "Padilla Senate press release on the Keep It in the Ground Act, which would stop new fossil fuel leases on public lands and waters, as Senator.",
+      "subjects": [
+        "federal leasing",
+        "public lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "90f29d5430b90a2d7b7526ce59b3e33b9df108d28bb3b718da9b578567c2e037",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=67928",
+      "date": "2021-10-26",
+      "date_precision": "day",
+      "passage": "Instead of proceeding with these drafts, we urge the Fish and Wildlife Service to continue to require new oil and gas proposals to be reviewed under project-specific Habitat Conservation Plans.",
+      "note": "Letter to the Interior Secretary on oil and gas drilling in Santa Barbara County, signed by Padilla and a co-senator. Signed paper.",
+      "subjects": [
+        "oil and gas permits",
+        "Santa Barbara County"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2526,6 +2629,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Alex Padilla\" California U.S. Senate oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

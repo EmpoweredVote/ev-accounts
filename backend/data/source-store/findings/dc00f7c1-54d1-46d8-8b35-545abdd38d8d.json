@@ -84,6 +84,27 @@
         "fetched_at": "2026-12-22T20:34:23Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "de4dcdae5ff7243d0e95971b2ec89e7f5f5aa298450aadced8244fcebb6c4fa1",
+      "kind": "own-words",
+      "url": "https://350pdx.org/action/2024election/350pdx-climate-justice-voter-guide-2024/sameer-kanal-candidate-for-city-council-district-2/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I will work to phase out fossil fuels, prioritize renewable energy, and address the seismic dangers posed by the CEI Hub, ensuring we build a sustainable future that doesn’t leave anyone behind.",
+      "note": "350PDX 2024 voter guide profile, as candidate for Portland City Council District 2, on fossil fuels and the CEI Hub.",
+      "subjects": [
+        "phase out fossil fuels",
+        "fuel terminal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -158,6 +179,20 @@
       "found": 0,
       "at": "2026-12-26T21:00:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sameer Kanal\" Portland Oregon oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

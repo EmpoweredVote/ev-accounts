@@ -3091,6 +3091,110 @@
         "fetched_at": "2026-12-27T05:32:29Z",
         "method": "api"
       }
+    },
+    {
+      "id": "be5ffba8e3cc44cc93233fca584ff90ee850b6a5ca049acddb1147eac28de4fe",
+      "kind": "own-words",
+      "url": "https://bobbyscott.house.gov/media-center/press-releases/virginia-democrats-ask-trump-administration-listen-local-voices-against",
+      "date": "2018-01-12",
+      "date_precision": "day",
+      "passage": "As Members of Congress from Virginia, we request you remove the Virginia offshore area from your proposed 2019-2024 Outer Continental Shelf Oil and Gas Leasing Program.",
+      "note": "Joint letter to the Interior Secretary on offshore drilling off Virginia, as U.S. Representative. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "Virginia coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fb6717b6eb5941d968cd1e2602fda7f0fcf13511ac3e31bc6981b8d9f79c29e8",
+      "kind": "own-words",
+      "url": "https://bobbyscott.house.gov/media-center/press-releases/scott-statement-trump-administrations-decision-roll-back-shore-drilling",
+      "date": "2018-01-04",
+      "date_precision": "day",
+      "passage": "It is simply not worth the risk to Virginia's fishery, tourism and recreational economy, to our region's relationship with the Department of Defense, or to the health of our coastlines and the Chesapeake Bay to drill for oil that would yield nothing more than a few days-worth of national oil and gas supply.",
+      "note": "Statement on the Trump administration's five-year offshore drilling proposal, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b1b894a2c59e178b566af7d42fa315082cdb973ee2e8c988b49f0e073b10a9fc",
+      "kind": "own-words",
+      "url": "https://bobbyscott.house.gov/media-center/press-releases/connolly-scott-beyer-cite-concerns-about-oil-gas-drilling-virginia",
+      "date": "2015-02-20",
+      "date_precision": "day",
+      "passage": "While we recognize the tremendous strides you and the Administration have made toward American energy independence and appreciate there must be a balanced approach between conservation and oil and gas development to meet our energy needs, we are deeply troubled that the Department has reversed its moratorium on offshore drilling off the Atlantic Coast, specifically in waters off of Virginia, North Carolina, South Carolina, and Georgia",
+      "note": "Joint letter to the Interior Secretary on the draft offshore oil and gas plan, as U.S. Representative. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "Atlantic coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ee100309dd784f1afd125de13c4f9eb78d9828fa9874187272c7089a4f2d06af",
+      "kind": "own-words",
+      "url": "https://bobbyscott.house.gov/media-center/press-releases/033110-scott-statement-obama-administrations-decision-allow-drilling",
+      "date": "2010-03-31",
+      "date_precision": "day",
+      "passage": "I am very concerned with the President's announcement to go forward with the previous Administration's flawed lease sale plan for Virginia.",
+      "note": "Statement on the decision to allow oil and gas drilling off Virginia's coast, as U.S. Representative.",
+      "subjects": [
+        "offshore leasing",
+        "Virginia coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ddc89defc2485f4463464028c00b983b4747378117953ee899369e5849706842",
+      "kind": "own-words",
+      "url": "https://bobbyscott.house.gov/media-center/press-releases/033110-scott-statement-obama-administrations-decision-allow-drilling",
+      "date": "2010-03-31",
+      "date_precision": "day",
+      "passage": "Furthermore, this nation should be focusing its future energy strategy on clean, renewable sources of energy, not on fossil fuels.",
+      "note": "Statement on the decision to allow oil and gas drilling off Virginia's coast, as U.S. Representative.",
+      "subjects": [
+        "fossil fuels",
+        "renewable energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3264,6 +3368,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bobby Scott\" Virginia Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

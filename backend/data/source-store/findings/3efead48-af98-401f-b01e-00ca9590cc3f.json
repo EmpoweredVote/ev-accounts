@@ -1976,6 +1976,47 @@
       }
     },
     {
+      "id": "11501fcb6f4acfaf1bef36702ec48bdd9e18e55cf4261c5657645459044f836b",
+      "kind": "own-words",
+      "url": "https://barbara-favola.squarespace.com/s/Senator-Barbara-Favola-and-Delegate-David-Reid-React-to-Governors-2022-Energy-Plan.pdf",
+      "date": "2022-10-06",
+      "date_precision": "day",
+      "passage": "These policies encourage transitions to multiple renewable energy sources, including wind and solar, as opposed to Governor Youngkin’s plan that primarily relies on natural gas and nuclear energy",
+      "note": "Joint statement with a delegate reacting to the Governor's 2022 energy plan, as state senator.",
+      "subjects": [
+        "natural gas",
+        "energy transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f2c73fe8138a1cac1eb04f6f6ce652d4186439393e5d841fb904b35a594a4b22",
+      "kind": "own-words",
+      "url": "https://barbarafavola.org/climate-change",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "She supports policies that will reduce the carbon emissions created in the state and hasten the economy’s conversion to sustainable, carbon-free energy.",
+      "note": "Their campaign site, climate change page, written in third person, as state senator.",
+      "subjects": [
+        "carbon-free energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
       "id": "69db90425c2eb5bb25158e56209933b67009beb16fa93c0c7109bcb6d83a2f04",
       "kind": "record",
       "url": "https://legiscan.com/VA/rollcall/SB65/id/946122",
@@ -2137,6 +2178,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Barbara Favola\" Virginia state senator oil gas coal drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

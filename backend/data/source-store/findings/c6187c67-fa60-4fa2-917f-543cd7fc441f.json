@@ -2299,6 +2299,88 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d19045b7dc536206f2a9b72837bc57697aa059e48d39720b071214f72dbdbf96",
+      "kind": "own-words",
+      "url": "https://oversight.house.gov/release/fallon-we-must-support-not-vilify-american-energy-producers-who-help-provide-affordable-reliable-energy",
+      "date": "2024-04-23",
+      "date_precision": "day",
+      "passage": "In reality, we will be relying on fossil fuels for many years to come.",
+      "note": "Opening remarks as prepared for a House Oversight subcommittee field hearing in Plano, Texas on U.S. energy production, as subcommittee chairman.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "701f3f6c94fa5726f910e47243c0407ff1e80baa31ce529f9ccb1904cb084d0f",
+      "kind": "own-words",
+      "url": "https://oversight.house.gov/release/fallon-we-must-support-not-vilify-american-energy-producers-who-help-provide-affordable-reliable-energy",
+      "date": "2024-04-23",
+      "date_precision": "day",
+      "passage": "From canceling pipelines to banning LNG exports, the Biden Administration believes that caving to whims of climate activists and billionaire donors will make the world a better place.",
+      "note": "Opening remarks as prepared for a House Oversight subcommittee field hearing in Plano, Texas, on pipelines and LNG exports.",
+      "subjects": [
+        "pipelines",
+        "LNG exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cf1a121ebb5749a572c3a36c7e17ec9169a5d6b9e746a04bf64d1203eaf9e30f",
+      "kind": "own-words",
+      "url": "https://oversight.house.gov/release/fallon-to-hold-field-hearing-in-plano-texas-on-challenges-facing-american-energy￼",
+      "date": "2024-04-15",
+      "date_precision": "day",
+      "passage": "The Biden Administration has implemented an unprecedented, whole-of-government attack on American energy production—most recently by shutting down liquified natural gas export permitting to non-Free Trade Agreement countries.",
+      "note": "Statement in House Oversight press release announcing the Plano field hearing, as subcommittee chairman, on energy production and LNG permitting.",
+      "subjects": [
+        "LNG exports",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "def34a03c89a55a145882fec68f961fe6b6a62ce39444471a2d275e7596b80b9",
+      "kind": "own-words",
+      "url": "https://oversight.house.gov/release/fallon-to-hold-field-hearing-in-plano-texas-on-challenges-facing-american-energy￼",
+      "date": "2024-04-15",
+      "date_precision": "day",
+      "passage": "The Administration is determined to increase costs for Americans, kill American jobs, and leave American energy in the ground.",
+      "note": "Statement in House Oversight press release announcing the Plano field hearing, as subcommittee chairman, on American energy production.",
+      "subjects": [
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2334,6 +2416,20 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.238Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Pat Fallon\" Texas Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

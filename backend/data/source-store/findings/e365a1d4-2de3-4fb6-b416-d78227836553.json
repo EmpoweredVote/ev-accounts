@@ -1823,6 +1823,68 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9217e74746ba8aa3c3c172acc9a85b50084ebee30ca359acf435617df8a8bc00",
+      "kind": "own-words",
+      "url": "https://blakemoore.house.gov/media/press-releases/congressman-blake-moore-introduces-protecting-energy-independence-and",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "passage": "As we watch the devastating global instability in Eastern Europe and experience pain at the gas pump, it is abundantly clear why we must unleash America’s energy production capabilities and hold the Biden Administration’s feet to the fire so we can become energy independent and keep more money in Americans’ pockets.",
+      "note": "Moore press release on blakemoore.house.gov, on permits to drill and energy production, as representative.",
+      "subjects": [
+        "energy independence",
+        "drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "84e7305305ed6efd1452ea5c7ecae65daa24e2c2a2969b8e82500c1c6adf2c11",
+      "kind": "own-words",
+      "url": "https://blakemoore.house.gov/media/press-releases/congressman-blake-moore-introduces-protecting-energy-independence-and",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "passage": "The Promoting Energy Independence and Transparency Act will require issuance of Applications for Permits to Drill (APDs) that have successfully completed environmental review and hold the Biden Administration accountable for the delays in permit issuances at a time when America desperately needs to lessen our dependence on foreign energy sources.",
+      "note": "Moore office press release on blakemoore.house.gov, on drilling permits, as representative.",
+      "subjects": [
+        "drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e3431ce4c530c7626e35fe226758b9c20bbb17cb086abd4591b5af7b9f252651",
+      "kind": "own-words",
+      "url": "https://blakemoore.house.gov/media/press-releases/congressman-blake-moore-introduces-protecting-american-energy-act",
+      "date": "2022-05-19",
+      "date_precision": "day",
+      "passage": "This legislation will protect American energy from political interference by requiring certification that withdrawing land from being available for mineral leasing will not have a negative impact on domestic energy independence.",
+      "note": "Moore office press release on blakemoore.house.gov, on the Protecting American Energy Act and mineral leasing withdrawals, as representative.",
+      "subjects": [
+        "mineral leasing",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1908,6 +1970,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.255Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Blake Moore\" Utah Congress oil gas coal drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

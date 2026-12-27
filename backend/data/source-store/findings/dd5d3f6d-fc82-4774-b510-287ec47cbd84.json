@@ -1217,6 +1217,89 @@
           "sha256": "21e351466085d3e28674f7eed3cbf3c9c8451ca8804b5eb203208128ba5017dc"
         }
       }
+    },
+    {
+      "id": "c657b4edd9e217025ce512a9b82d168cf5e75f81de8a7143885d18e5181ee4de",
+      "kind": "own-words",
+      "url": "https://www.grassley.senate.gov/news/news-releases/grassley-it-s-time-bring-oil-leasing-21st-century",
+      "date": "2020-03-03",
+      "date_precision": "day",
+      "passage": "This amendment would increase the royalty rate on federal lands from 12.5 percent to 18.75 percent.",
+      "note": "Grassley prepared Senate floor remarks on oil and gas royalties on federal lands, as senator.",
+      "subjects": [
+        "royalties",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "57653631bd4750ea4b49173c43037fe2bf41995619b1d989170216804667940f",
+      "kind": "own-words",
+      "url": "https://www.grassley.senate.gov/news/news-releases/grassley-statement-on-president-trumps-executive-order-to-unleash-american-energy",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "passage": "embracing an all-of-the-above energy approach is a way to do just that. Enhancing domestic energy production by expanding permits and cutting back on heavy-handed Biden-era regulations will bring relief to Americans fueling up at the gas pump and balancing their budgets at the kitchen table.",
+      "note": "Grassley statement on President Trump's energy executive order, grassley.senate.gov, as senator.",
+      "subjects": [
+        "permits",
+        "domestic energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ee915a42ec50c2309ba4a90371edba3ae810b18ad15ef7bb9257f439b23ef5da",
+      "kind": "own-words",
+      "url": "https://www.grassley.senate.gov/news/remarks/grassley-inflation-is-hitting-energy-prices-hard",
+      "date": "2022-07-13",
+      "date_precision": "day",
+      "passage": "Americans who drive every day are feeling the impacts of an administration that is making it harder to drill and refine fossil fuels.",
+      "note": "Grassley prepared Senate floor remarks on energy prices, as senator.",
+      "subjects": [
+        "drilling",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a1fecdd2f87ce25accccb5b2b402f698608d53c3d8a760ff4736821475ea1b4c",
+      "kind": "own-words",
+      "url": "https://www.grassley.senate.gov/news/news-releases/grassley-colleagues-introduce-legislation-to-restore-american-energy-independence-end-reliance-on-foreign-nations",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "passage": "Now more than ever, we need to reclaim our energy independence so Iowa families don’t continue paying the price for this administration’s failures.",
+      "note": "Grassley quoted in their news release on the American Energy Independence Act, as senator.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1249,6 +1332,21 @@
       "found": 6,
       "at": "2026-12-22T23:50:45.204Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chuck Grassley\" Iowa U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.budget.senate.gov/chairman/newsroom/statement/grassley-gives-opening-statement-at-budget-hearing-on-fossil-fuels"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

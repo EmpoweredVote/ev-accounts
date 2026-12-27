@@ -1085,6 +1085,89 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7facc3e77f2afd770cfc040c1a2501c69d485048f1e7d5f11db1fd243df112f2",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/725382-big-bend-lawmakers-back-bills-to-block-oil-drilling-and-exploration",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "passage": "I’m not willing to risk the beauty of our region, our coastal economy or the health of our environment for the exploration of oil. Too much is at stake.",
+      "note": "News release quoted by Florida Politics on their bill HB 1143 limiting oil drilling near estuarine reserves, as representative.",
+      "subjects": [
+        "oil drilling ban",
+        "estuarine reserves"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b780395ae8e348a793d1c7953d3b26a66a398f696c530fc5fd343b2e310edc2f",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/house-approves-river-drilling-ban-190203370.html",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "passage": "This would block the next permit they would have to obtain before they could commercially drill for oil.",
+      "note": "Quoted in USA TODAY Network Florida on HB 1143 and the Apalachicola drilling permit, as representative.",
+      "subjects": [
+        "drilling permits",
+        "Apalachicola"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a124fdebe9f125151264be500c7913e99b1206dfaccc4dbde90fecf4b8a990c0",
+      "kind": "own-words",
+      "url": "https://www.cfpublic.org/politics/2025-04-02/bills-to-protect-the-apalachicola-river-and-bay-from-drilling-are-on-the-move",
+      "date": "2025-04-02",
+      "date_precision": "day",
+      "passage": "And so oil and natural gas is something that is very personal to me. But I also felt that that put it on my plate and made it my responsibility to run this bill.",
+      "note": "Quoted by WFSU on their bill to ban drilling near the Apalachicola reserve, as representative.",
+      "subjects": [
+        "oil and gas",
+        "drilling ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6a7a454979e4a4e02d46953056bfe9c41db1b8e396b31166ef303cb3196368da",
+      "kind": "own-words",
+      "url": "https://www.cfpublic.org/politics/2025-04-08/two-north-florida-lawmakers-plan-to-protect-the-apalachicola-river-basin-and-bay",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "These ecosystems are also incredibly fragile. We must do everything we can to protect them,”",
+      "note": "Quoted by WFSU on HB 1143 and drilling near coastal waters, as representative.",
+      "subjects": [
+        "drilling near coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1229,6 +1312,20 @@
       "found": 1,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jason Shoaf\" Florida state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

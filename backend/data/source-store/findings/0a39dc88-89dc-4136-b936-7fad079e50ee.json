@@ -1630,6 +1630,111 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2979d907a7c8558ea737e73c0064b28dd484536c8cf531e91050ccbaa5428683",
+      "kind": "own-words",
+      "url": "https://www.pahouse.com/Frankel/NewsCenter",
+      "date": "2026-12-08",
+      "date_precision": "day",
+      "passage": "I oppose the EPA's proposed amendments to the oil and gas New Source Performance Standards and Emission Guidelines. I urge the agency to maintain the March 2024 methane standards.",
+      "note": "Pennsylvania House office news page, comments on EPA oil and natural gas methane standards, as state representative.",
+      "subjects": [
+        "methane standards",
+        "federal limits on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4e03ae0c63e8637911958cc34e1c53d16bc66ce70fdb2a545137938a819fbc02",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Frankel/InTheNews/Correspondence/?id=122617",
+      "date": "2021-03-30",
+      "date_precision": "day",
+      "passage": "Pennsylvania has the opportunity to protect the public health and show the world how to materially regulate the fossil fuel industry while we work to rapidly build up green energy sources.",
+      "note": "Their letter to the Pennsylvania DEP Secretary on the draft methane rule for oil and gas wells, as state representative. Signed paper.",
+      "subjects": [
+        "methane rule",
+        "fossil fuel regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "02c81132da34ff6927453d6dc58e9d6ee34a2c27fbe4c311db8e38373cb249b4",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Frankel/InTheNews/Correspondence/?id=122617",
+      "date": "2021-03-30",
+      "date_precision": "day",
+      "passage": "As written, the draft rule would exempt low-producing wells from performing leak detection and repair measures, and it would allow operators to reduce the frequency of their inspections based only on how many components are found to be leaking emissions on site.",
+      "note": "Their letter to the Pennsylvania DEP Secretary on the draft methane rule for oil and gas wells. Signed paper.",
+      "subjects": [
+        "methane rule",
+        "gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8eaa3a80e705703c50228480767552a41efec29f6b512043378ce8d0ebb5c1ef",
+      "kind": "own-words",
+      "url": "https://www.legis.state.pa.us/WU01/LI/CSM/2011/0/7537_X.pdf",
+      "date": "2011-04-28",
+      "date_precision": "day",
+      "passage": "The serious environmental and public safety concerns from natural gas drilling that have surfaced in the last few days point to the need for this legislation.",
+      "note": "Their House co-sponsorship memorandum on whistleblower protection for Marcellus drilling workers, as state representative. Signed paper.",
+      "subjects": [
+        "gas drilling",
+        "Marcellus"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cf19e0e78dddcfc5d928c6ee3965d3cc7aa7d2fd0a228f446cc3e63495d333ae",
+      "kind": "own-words",
+      "url": "https://www.timesobserver.com/news/local-news/2022/07/krajewski-frankel-introduced-fracking-health-bill",
+      "date": "2022-07-01",
+      "date_precision": "day",
+      "passage": "Currently the Pennsylvania fracking industry is entirely regulated by an underfunded and understaffed Department of Environmental Protection",
+      "note": "Legislative memorandum by Frankel and Krajewski quoted in Times Observer, on a fracking health bill. Signed paper.",
+      "subjects": [
+        "fracking",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1841,6 +1946,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dan Frankel\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

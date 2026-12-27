@@ -1762,6 +1762,89 @@
           "sha256": "5db45e1d9bd91a9911ccaa7daa447ffdc8af111cab13a372af066ee5879eb049"
         }
       }
+    },
+    {
+      "id": "a96a21bc07780ec370d3e8689630950bacf12dbb9d9a3c981b56f1f486b56c18",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50860156/does-being-a-good-environmental-steward-require-coal-production-new-utah-caucus-says-yes",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "In the state of Utah, we have enough coal, that we know about, to power the entire country for 100 years",
+      "note": "KSL.com/Deseret News interview, as chair of the Environmental Stewardship Caucus, on Utah coal supply.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "41be4dc7a78b5fbc95cf8e96e0af8b400f46953406cbd6ce615ef454c220d19e",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50860156/does-being-a-good-environmental-steward-require-coal-production-new-utah-caucus-says-yes",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "we're necessarily going to have coal and natural gas to meet our demands because nobody wants the lights to go off every day at 4 p.m. or 6 p.m.",
+      "note": "KSL.com/Deseret News interview, as state representative, on coal and gas for Utah's power needs.",
+      "subjects": [
+        "coal",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6b7bd8b4707f78e33a2ea8bbb3af46bcba104fdf40f8325142e28c4849d96fd9",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/2024/1/29/24051655/environmental-stewardship-caucus-energy-coal-fossil-fuels",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "nobody has yet invented the replacement for fossil fuels.",
+      "note": "Deseret News, as state representative, on fossil fuels and the power grid.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "acc6e7abc809b5a768b2e1b540f8c16199a68927d20c6c92226db8a0fd3414d1",
+      "kind": "own-words",
+      "url": "https://www.standard.net/news/government/2024/feb/20/these-bills-are-poised-to-set-the-tone-in-utahs-energy-policy",
+      "date": "2024-02",
+      "date_precision": "month",
+      "passage": "The best energy portfolio would have baseload generation, like coal and nuclear, and some nice peaking-chasing generation, like some simple cycle natural gas",
+      "note": "Standard-Examiner, quoted on Utah energy bills they sponsors, as state representative.",
+      "subjects": [
+        "coal",
+        "natural gas",
+        "energy portfolio"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1818,6 +1901,20 @@
       "found": 0,
       "at": "2026-12-24T08:27:19.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Colin Jack\" Utah state representative oil gas coal drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

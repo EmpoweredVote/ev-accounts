@@ -1164,6 +1164,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fc997ad6a323bc1055e55991172b2622a49d23f54b2f71d300f180801f54efee",
+      "kind": "own-words",
+      "url": "https://www.crashbarry.com/p/my-state-rep-is-a-dummy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Restore energy independence and lower energy costs",
+      "note": "Their campaign literature as quoted in The Crash Report column, as candidate for state representative.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1334,6 +1354,20 @@
       "found": 0,
       "at": "2026-12-24T07:47:27.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tammy Schmersal-Burgess\" Maine state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

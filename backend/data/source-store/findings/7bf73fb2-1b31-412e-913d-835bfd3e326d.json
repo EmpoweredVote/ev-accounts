@@ -2364,6 +2364,87 @@
         "fetched_at": "2026-12-23T08:08:58.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "dad611dbaa229a404e39585ebeee4c92a296bb2f3c04126edaf56d50339fa379",
+      "kind": "own-words",
+      "url": "https://katherineclark.house.gov/2023/03/30/2023-3-whip-clark-house-democrats-reject-republicans-polluters-over-people-act/",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "Triple down on allegiance to Big Oil. Giveaway more federal land. Invite more offshore drilling. Unleash more pollution into our water, in our air, in our land.",
+      "note": "House floor remarks posted on their House site about a bill on oil and gas, as representative.",
+      "subjects": [
+        "federal land",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ee64d7af5fd947b6d0ef955e3daf70de7e7383148898571943bb2808cfa906e8",
+      "kind": "own-words",
+      "url": "https://katherineclark.house.gov/2023/03/30/2023-3-whip-clark-house-democrats-reject-republicans-polluters-over-people-act/",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "They’re hoarding millions of acres of our public land.",
+      "note": "House floor remarks posted on their House site about oil companies and public land.",
+      "subjects": [
+        "federal leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "597bb5dabfbeb44e1e7a2e897cbd25829c5ce425ab83c45c6d8216b89936f59e",
+      "kind": "own-words",
+      "url": "https://katherineclark.house.gov/2023/01/27/2023-1-statement-on-republican-passage-of-the-strategic-production-response-act/",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "passage": "This legislation will raise gas prices and impede the President’s ability to continue lowering costs at the pump for working families.",
+      "note": "Statement on their House site about the Strategic Production Response Act.",
+      "subjects": [
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "60cf0df7d5b5098f9f478d679079cc4453f9546c24a5121ee85a4e2357e75c99",
+      "kind": "own-words",
+      "url": "https://katherineclark.house.gov/2023/01/27/2023-1-statement-on-republican-passage-of-the-strategic-production-response-act/",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "passage": "What’s more, it perpetuates our reliance on fossil fuels, threatening our long term economic and national security.",
+      "note": "Same statement on their House site about fossil fuels.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2453,6 +2534,22 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Katherine Clark\" Massachusetts Congress oil gas drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/35858/katherine-clark/29/energy",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/20692/embed"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

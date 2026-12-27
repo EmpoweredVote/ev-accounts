@@ -507,6 +507,90 @@
         "fetched_at": "2026-12-24T05:37:09.623Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c3013b1663a14993529dae8b62876f6cf349620144060fcf22161faeb48d245b",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/tristan-rader/news/reps-rader-cockley-testify-on-bill-to-protect-ohios-state-parks-lake-erie-from-oil-and-gas-extractions-138609",
+      "date": "2025-10-15",
+      "date_precision": "day",
+      "passage": "This bill reaffirms that responsibility and ensures that our most iconic and sensitive public spaces are permanently protected from industrial exploitation.",
+      "note": "Quoted in Ohio House release on sponsor testimony for HB 399 barring oil and gas extraction under Lake Erie and state parks, as state representative.",
+      "subjects": [
+        "state parks",
+        "Lake Erie"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7ca060b23fa6fe817502c5168b94dd637d752f545d818bca43251522eb2c8832",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/tristan-rader/news/reps-rader-cockley-oppose-leasing-fracking-of-egypt-valley-wildlife-area-142012",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "passage": "The practice of exploiting public lands and parks must stop,",
+      "note": "Quoted in Ohio House release on their letter opposing new oil and gas permits under Egypt Valley Wildlife Area, as state representative.",
+      "subjects": [
+        "public lands",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bc170690648ec9e77510374d254e4f9fc6bc392ace5eceec47a9f26256d24d55",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/news/democratic/rep-rader-puts-ohioans-first-urges-action-against-fracking-of-nearly-3000-acres-of-land-in-wayne-national-forest-147550",
+      "date": "2026-08-19",
+      "date_precision": "day",
+      "passage": "This is just continued exploitation of the people and resources of Ohio by large corporations.",
+      "note": "Quoted in Ohio House Democratic release on federal oil and gas lease sale in Wayne National Forest, as state representative.",
+      "subjects": [
+        "federal leasing",
+        "Wayne National Forest"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "83bf6606af6971b9c6e4f1b23c12c0f344b0dd9ad93c2184e8e068fa5e61cf2b",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/news/democratic/rep-rader-puts-ohioans-first-urges-action-against-fracking-of-nearly-3000-acres-of-land-in-wayne-national-forest-147550",
+      "date": "2026-08-19",
+      "date_precision": "day",
+      "passage": "We have water aquifers that are being threatened as we speak and instead of addressing the problem and ensuring that our communities have access to clean drinking water, the federal government has just introduced more risk to an already dire situation so oil and gas companies can profit.",
+      "note": "Quoted in Ohio House Democratic release on federal oil and gas leases in Wayne National Forest and brine injection wells, as state representative.",
+      "subjects": [
+        "federal leasing",
+        "injection wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -690,6 +774,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tristan Rader\" Ohio state representative oil gas drilling energy production: finished",
+        "8 pages listed, 8 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

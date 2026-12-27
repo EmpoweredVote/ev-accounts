@@ -728,6 +728,48 @@
           "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
         }
       }
+    },
+    {
+      "id": "738b64703b1cf3945a8aed6edbe8b6731923e88c1d0e465c615eaa75d730c79e",
+      "kind": "own-words",
+      "url": "https://repbonner.com/News/36394/Press-Releases/50-Local-Municipalities-Receiving-Money-from-Natural-Gas-Revenue--Says-Bonner",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "passage": "These revenues are strengthening local economies, enabling important public projects and delivering lasting benefits to Mercer and Butler counties.",
+      "note": "Quoted in their office press release on Marcellus Shale impact fee payments, as state representative.",
+      "subjects": [
+        "natural gas drilling",
+        "impact fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "504327566a63cd99dedef740ee93a46fb5315e31fe7b76dca9641b74c62d52f8",
+      "kind": "own-words",
+      "url": "https://repbonner.com/News/34330/Press-Releases/Bonner-Announces-Funding-to-Benefit-Residents-of-17th-District",
+      "date": "2024-06-21",
+      "date_precision": "day",
+      "passage": "The positive impacts from natural gas drilling will greatly impact our economy and our workers, as well as counties and municipalities reaping the rewards as well.",
+      "note": "Quoted in their office press release on Marcellus Shale impact fees, as state representative.",
+      "subjects": [
+        "natural gas drilling",
+        "impact fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -862,6 +904,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Timothy Bonner\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

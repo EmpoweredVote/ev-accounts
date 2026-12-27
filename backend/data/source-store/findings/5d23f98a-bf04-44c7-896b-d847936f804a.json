@@ -2560,6 +2560,89 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "b7e0692731ff25871871656a462a2533e0e859a1c7657b540cb6c214cc9c3b99",
+      "kind": "own-words",
+      "url": "https://www.washingtontimes.com/news/2024/apr/17/unleashing-american-energy-on-american-soil/",
+      "date": "2024-04-17",
+      "date_precision": "day",
+      "passage": "The safe and effective process of hydraulic fracturing must continue to be a part of America’s energy future.",
+      "note": "Commentary by the Representative in the Washington Times on hydraulic fracturing.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "073c1648ebd19c82fdb89d9d38960de866f7a17131fa548fe18d421946d13863",
+      "kind": "own-words",
+      "url": "https://www.washingtontimes.com/news/2024/apr/17/unleashing-american-energy-on-american-soil/",
+      "date": "2024-04-17",
+      "date_precision": "day",
+      "passage": "This legislation requires that states regulate hydraulic fracturing not the federal government and prevents the Biden administration or any others from banning hydraulic fracturing without congressional direction.",
+      "note": "Commentary by the Representative in the Washington Times on a fracking bill (H.R. 1121).",
+      "subjects": [
+        "fracking",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "13e43e2b10f982b0dfa6c7eb7213f870a57e0eb021d615dd650c021bcf74d9c6",
+      "kind": "own-words",
+      "url": "https://www.washingtontimes.com/news/2024/apr/17/unleashing-american-energy-on-american-soil/",
+      "date": "2024-04-17",
+      "date_precision": "day",
+      "passage": "H.R. 6009, the Restoring American Energy Dominance Act, rescinds new Bureau of Land Management regulations that would disadvantage small oil and gas producers and phase out the federal oil and gas program.",
+      "note": "Commentary by the Representative in the Washington Times on the federal oil and gas program.",
+      "subjects": [
+        "federal oil and gas program",
+        "BLM rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8e05a28075618cc63ed3670beb0a6059c3bcd301864c2210a606bd6f61d718bd",
+      "kind": "own-words",
+      "url": "https://westerman.house.gov/media-center/promoting-energy-independence",
+      "date": "2017-02-08",
+      "date_precision": "day",
+      "passage": "Preventing the extraction of petroleum from federal lands will drive up prices and hurt consumers, but have minimal impact on worldwide methane emissions.",
+      "note": "Column by the Representative on the House office site about a BLM methane rule and oil and gas production.",
+      "subjects": [
+        "federal oil and gas production",
+        "BLM methane rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2609,6 +2692,20 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.208Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bruce Westerman\" Arkansas Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -869,6 +869,67 @@
           "sha256": "91519e8e8c4196b0199d0dabc59f3cd3889e0cf081498234de41b782edc86389"
         }
       }
+    },
+    {
+      "id": "e1300eaf8343e40d7f353cad12cd8da8002ee5d2d033ead4ce567862e3592fab",
+      "kind": "own-words",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/662/2017_07_31_-_sc_state_rep_hewitt_to_boem.pdf",
+      "date": "2017-07-31",
+      "date_precision": "day",
+      "passage": "I’ve heard loud and clear from constituents that they do not want oil and gas drilling off the South Carolina coast because of the very real threat of a drilling disaster and the resulting severe environmental and economic harm it would bring to our area.",
+      "note": "Their letter to the Bureau of Ocean Energy Management, as state representative, on offshore oil and gas leasing. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "Atlantic leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3d8e1800fd200068a95127bea1a14e29a143991c8da11abeb5fd3c5bb19d9606",
+      "kind": "own-words",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/662/2017_07_31_-_sc_state_rep_hewitt_to_boem.pdf",
+      "date": "2017-07-31",
+      "date_precision": "day",
+      "passage": "There is no way offshore oil and gas drilling can be conducted that will guarantee no oil spills and no resulting environmental and economic disasters.",
+      "note": "Their letter to the Bureau of Ocean Energy Management on offshore drilling off South Carolina. Signed paper.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ac0373229b666d84c5fc555b7db407903af601d7f3a679e4f14217914a208e0d",
+      "kind": "own-words",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/662/2017_07_31_-_sc_state_rep_hewitt_to_boem.pdf",
+      "date": "2017-07-31",
+      "date_precision": "day",
+      "passage": "We cannot afford to risk harming such a major part of our economy by effectively playing Russian roulette with oil rigs off our coast.",
+      "note": "Their letter to the Bureau of Ocean Energy Management on offshore drilling. Signed paper.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -940,6 +1001,20 @@
       "found": 0,
       "at": "2026-12-24T07:53:20.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lee Hewitt\" South Carolina state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

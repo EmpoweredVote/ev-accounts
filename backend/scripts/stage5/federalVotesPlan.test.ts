@@ -94,10 +94,45 @@ describe('planCitations', () => {
     const twin = roll({ external_vote_id: 'house-252-twin', rc: 999, yes: 218, no: 211 });
     expect(planCitations([seatedHouse], [roll252, twin]).unmapped[0].reason).toMatch(/2 roll calls fit/);
   });
-  it('holds a person the table roll call does not list', () => {
-    const p = planCitations([seatedHouse], [roll({ positions: new Map() })]);
+  it('holds a person the table roll call does not list when nothing names the roll number', () => {
+    const p = planCitations([seatedHouse], [roll({ rc: null, question: 'On Passage', positions: new Map() })]);
     expect(p.unmapped[0].reason).toMatch(/no table position/);
     expect(p.house).toHaveLength(0);
+  });
+  describe('a former member the vote table does not list (Colin Allred, 2019 roll calls)', () => {
+    const listed = roll({ rc: 252, positions: new Map([['someone-else', 'nay']]) });
+    const named = { ...seatedHouse, motion: 'On passage (Roll 252)' };
+    it('sends the vote to the Clerk XML, marked so that the XML must prove date, totals and vote', () => {
+      const p = planCitations([seatedHouse], [listed]);
+      expect(p.unmapped).toEqual([]);
+      expect(p.house).toEqual([expect.objectContaining({ url: 'https://clerk.house.gov/evs/2023/roll252.xml', bill_number: 'HJRES 44', rc: 252, clerk_only: true })]);
+      expect(p.crosscheck.agree).toBe(0);
+    });
+    it('does so with no table roll call at all, when the motion names the roll number', () => {
+      const p = planCitations([named], []);
+      expect(p.house).toEqual([expect.objectContaining({ rc: 252, bill_number: 'HJRES 44', clerk_only: true })]);
+      expect(p.unmapped).toEqual([]);
+    });
+    it('does so when the finding cites the Clerk page of that roll call and year', () => {
+      const at = (cited_url: string) => planCitations([{ ...seatedHouse, cited_url }], []);
+      expect(at('https://clerk.house.gov/Votes/2023252').house).toHaveLength(1);
+      expect(at('https://clerk.house.gov/Votes/2022252').house).toHaveLength(0);
+    });
+    it('still holds with no roll number, two roll numbers, another tally, or a Clerk page that disagrees', () => {
+      const none = (o: Partial<SeatedVote>) => { const p = planCitations([{ ...named, ...o }], []); expect(p.house).toHaveLength(0); expect(p.unmapped).toHaveLength(1); };
+      none({ motion: 'On passage' });
+      none({ motion: 'On passage (Roll 252; see Roll 251)' });
+      none({ motion: 'On passage (Roll 252; passed 220-208)' });
+      none({ cited_url: 'https://clerk.house.gov/Votes/2023251' });
+    });
+    it('still holds with no bioguide id, on a Senate vote, and when two table roll calls fit', () => {
+      expect(planCitations([{ ...named, bioguide: null }], []).house).toHaveLength(0);
+      expect(planCitations([{ ...seatedSenate, motion: 'On passage (Roll 252)' }], []).house).toHaveLength(0);
+      expect(planCitations([named], [listed, { ...listed, external_vote_id: 'house-253', rc: 253 }]).house).toHaveLength(0);
+    });
+    it('never marks a vote the table does list', () => {
+      expect(planCitations([seatedHouse], [roll252]).house[0].clerk_only).toBeUndefined();
+    });
   });
   it('holds a person with no bioguide id, never falling back to a surname', () => {
     const p = planCitations([{ ...seatedHouse, bioguide: null }], [roll252]);

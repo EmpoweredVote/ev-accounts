@@ -1215,6 +1215,108 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "0496ee8139898336917167ffb011d87acfea541af42572389f0a3d539e2b3a83",
+      "kind": "own-words",
+      "url": "https://vasquez.house.gov/media/press-releases/rep-gabe-vasquezs-statement-voting-protect-american-energy-production",
+      "date": "2024-03-20",
+      "date_precision": "day",
+      "passage": "That’s why I voted to pass the Protecting American Energy Production Act, which would require moratoriums on the use of hydraulic fracturing to be authorized by an Act of Congress.",
+      "note": "Statement on their House site about their vote on fracking moratoriums, as U.S. Representative.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2b7cbd5f48dd136c22cd373512d17b0eb488991decf1629601158c8833bf5db8",
+      "kind": "own-words",
+      "url": "https://vasquez.house.gov/media/press-releases/rep-vasquez-leads-new-mexico-delegation-urging-interior-secretary-burgum",
+      "date": "2025-11-14",
+      "date_precision": "day",
+      "passage": "The bill would prohibit new oil, gas, and mineral leasing on non-Indian federal lands within a 10-mile buffer zone around the park — ensuring that these irreplaceable cultural treasures are preserved and that Tribal sovereignty and heritage are honored for generations to come.",
+      "note": "Press release on their House site about protecting Chaco Canyon from new leasing, as U.S. Representative.",
+      "subjects": [
+        "leasing",
+        "Chaco Canyon"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9ab47c98baf3fd995eb9ac8f4c77c75583a026db72332130856a7152afdb1f82",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/us-rep-gabe-vasquez-talks-110136421.html?fr=sycsrp_catchall",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "\"We should be able to responsibly develop oil and gas resources in this country, and I think we can.",
+      "note": "Carlsbad stop reported by Yahoo News (Current-Argus) on oil and gas and conservation, as U.S. Representative.",
+      "subjects": [
+        "oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0a6febc9f36596eb9449c3d9bccd5ea58d2a89230e78d2179d3abb63b3245749",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/us-rep-gabe-vasquez-talks-110136421.html?fr=sycsrp_catchall",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "But I think right now, fossil fuels are a necessity in this country, but we have to do a better job.",
+      "note": "Carlsbad stop reported by Yahoo News (Current-Argus) on oil and gas and conservation, as U.S. Representative.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b823200269001f43ec7ea9f2352de60e68483efaed88f0100d4435235ee3752e",
+      "kind": "own-words",
+      "url": "https://vasquez.house.gov/media/press-releases/icymi-vasquez-vows-prioritize-new-mexicos-energy-workers-over-oil-and-gas",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "In the Permian Basin, oil and gas production has increased nearly every year since 2013 and is on track to reach new, even higher records this year. We are already unleashing American Energy.",
+      "note": "Floor remarks as prepared, on their House site, ahead of the vote on H.R.1 on energy production, as U.S. Representative.",
+      "subjects": [
+        "oil and gas production",
+        "Permian Basin"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1291,6 +1393,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Gabe Vasquez\" New Mexico Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

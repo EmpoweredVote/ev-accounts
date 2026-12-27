@@ -1,6 +1,30 @@
 {
   "politician_id": "44cf791b-e701-4f45-995a-8a2cffbec31c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "43f6efa8ef8ccffe006986df3f367db0f884ef196a089b40344f57b7a3fcef74",
+      "kind": "record",
+      "url": "https://mansfieldtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1298,plainText=false)",
+      "date": "2025-05-27",
+      "date_precision": "day",
+      "passage": "Modification of a Specific Use Permit for Gas Well Drilling and Production",
+      "act": "yea",
+      "motion": "Mansfield gas drilling permits: changes to existing gas drilling permits, 2025-05-27",
+      "local_record": true,
+      "note": "Mansfield City Council, 2025-05-27: yea (7-0 on each approval shown). A vote on single permits, not on the city's drilling rules.",
+      "subjects": [
+        "single gas drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

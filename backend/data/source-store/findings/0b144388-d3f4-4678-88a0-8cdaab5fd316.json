@@ -556,6 +556,46 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "21dac498e3357fb8dbc9f4723d33d875b1e6e83bf4df23f5269d7329408d4d4d",
+      "kind": "own-words",
+      "url": "https://www.benhamforpa.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Jessica is working together with Organized Labor to hold oil and gas companies accountable for the ways they treat workers and their disregard for environmental regulations.",
+      "note": "Text of their campaign site issues page on oil and gas companies, as official.",
+      "subjects": [
+        "oil and gas companies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "08656f83cfba7e4c49fac0bc4eee28617651a415a94427ffa16b8377fa5e1f4a",
+      "kind": "own-words",
+      "url": "https://www.benhamforpa.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "In Harrisburg, Jessica has ensured the state invests in stormwater management and the reduction of fossil fuel pollution.",
+      "note": "Text of their campaign site issues page on fossil fuel pollution, as official.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -768,6 +808,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jessica Benham\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/55688/race/11730/election/948"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

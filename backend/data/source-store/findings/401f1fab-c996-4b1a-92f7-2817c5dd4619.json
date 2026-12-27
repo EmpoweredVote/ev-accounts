@@ -2451,6 +2451,88 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a9fba4a29270f8e265df5104ccc3487eb7bcf67d67123e7cbb8ba644152b0e89",
+      "kind": "own-words",
+      "url": "https://www.budd.senate.gov/priority-issues/achieving-energy-dominance",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Senator Budd supports an “all of the above” energy strategy that embraces our country’s natural resources.",
+      "note": "Their Senate office website, priority issue page on energy.",
+      "subjects": [
+        "all of the above",
+        "energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "55c43e952ee84dbfb33a31169445c8066bee902ab12d8d46df42afc7da153f90",
+      "kind": "own-words",
+      "url": "https://www.budd.senate.gov/priority-issues/achieving-energy-dominance",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The federal government should not be picking and choosing which energy sources get advantages.",
+      "note": "Their Senate office website, priority issue page on energy.",
+      "subjects": [
+        "energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4ce60d3b93ab639e365b4d2431083d2d029120c71d3722bbbf47d23f100785ff",
+      "kind": "own-words",
+      "url": "https://www.budd.senate.gov/?p=6419",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Senator Budd supports an “all of the above” energy strategy that embraces our country’s natural resources.",
+      "note": "Achieving Energy Dominance page on their Senate site, about all-of-the-above energy strategy, as senator.",
+      "subjects": [
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e662ed7b2bba99b1b01fec64009b3a5dae9926d7a3c0f2139c18237355b8aa19",
+      "kind": "own-words",
+      "url": "https://www.budd.senate.gov/?p=6419",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The federal government should not be picking and choosing which energy sources get advantages.",
+      "note": "Achieving Energy Dominance page on their Senate site, about federal treatment of energy sources, as senator.",
+      "subjects": [
+        "federal limits",
+        "energy policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2489,6 +2571,20 @@
       "found": 6,
       "at": "2026-12-23T08:23:22.214Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ted Budd\" North Carolina U.S. Senate oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

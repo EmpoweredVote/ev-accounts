@@ -2496,6 +2496,48 @@
         "fetched_at": "2026-12-27T02:23:51Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "56c99de66aec4835f3f09f1891b2d3cd41f10b3611c8ffb6d767e63b706f006c",
+      "kind": "own-words",
+      "url": "https://republicans-energycommerce.house.gov/posts/chairmen-guthrie-applauds-president-trump-s-executive-order-to-support-american-coal",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "Today’s executive order is an important step toward ensuring American energy dominance. As a baseload power source, coal provides reliable and affordable power for our communities, and it can help to power our AI future, too.",
+      "note": "Energy and Commerce Committee press release, statement as committee chairman on the president's coal executive order.",
+      "subjects": [
+        "coal",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3a9319537e815453576cc4ada4f51d038d0087ad18286740ab0fbd0399ca0d61",
+      "kind": "own-words",
+      "url": "https://republicans-energycommerce.house.gov/posts/chairmen-guthrie-applauds-president-trump-s-executive-order-to-support-american-coal",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "Our coal industry supports hundreds of thousands of jobs and generates billions of dollars for our economy annually, and it does so in cleaner, safer ways than ever. By cutting red tape and expanding access to this importance resource, President Trump is keeping his promise to lower energy prices, support the development of more baseload power, and stand with American workers.",
+      "note": "Energy and Commerce Committee press release, statement as committee chairman on coal access and red tape.",
+      "subjects": [
+        "coal",
+        "federal lands access"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2577,6 +2619,20 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.224Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brett Guthrie\" Kentucky Congress oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1548,6 +1548,46 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "be3438266c349d21c19ffc19fdcde559b0eb083e93bf7440ddcf9f72c5093e6c",
+      "kind": "own-words",
+      "url": "https://magaziner.house.gov/media/press-releases/magaziner-whitehouse-introduce-bipartisan-new-england-offshore-drilling-ban",
+      "date": "2025-04-22",
+      "date_precision": "day",
+      "passage": "Offshore drilling has no place in the Atlantic Ocean — thanks to the New England Coastal Protection Act, it won’t",
+      "note": "Quoted in a House press release on the New England offshore drilling ban bill, as U.S. representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "27de7cc9f1f30913f7f1bd41d3df4a4a0b11a1ef45cfd20bbb30651a36cd0ec6",
+      "kind": "own-words",
+      "url": "https://magaziner.house.gov/media/press-releases/magaziner-whitehouse-introduce-bipartisan-new-england-offshore-drilling-ban",
+      "date": "2025-04-22",
+      "date_precision": "day",
+      "passage": "On Earth Day, I am thankful to partner with Senator Whitehouse and Congressman Magaziner to generate bipartisan momentum to protect our ocean from the harms of offshore drilling.",
+      "note": "Quoted in a House press release on the New England offshore drilling ban bill, as U.S. representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1699,6 +1739,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Gabe Amo\" Rhode Island Congress oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/29056/embed"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

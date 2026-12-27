@@ -751,6 +751,108 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bfdbc201184a6e2fd556cb78194754bf2258f2778741266ecac28d678e6371a0",
+      "kind": "own-words",
+      "url": "https://senatortomdavis.com/offshore-drilling",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "There’s no need for offshore oil production off South Carolina’s coast, especially in light of the costs noted above – better to treat offshore reserves as “money in the bank” for later generations.",
+      "note": "Their Senate site page on offshore drilling, as state senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1ee62a8b0a2f64607b8298ffa8e0b724b803762184beb5c073315cef9943b5b9",
+      "kind": "own-words",
+      "url": "https://senatortomdavis.com/offshore-drilling",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "There's no economic case for opening new areas to offshore drilling — especially since the industry sits idle on more than 29 million acres of active leases.",
+      "note": "Their Senate site page on offshore drilling, as state senator.",
+      "subjects": [
+        "offshore drilling",
+        "leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ce9049d35e23a2c5412736213eb3641f841622d154b4874865c9c968fc1b8baf",
+      "kind": "own-words",
+      "url": "https://senatortomdavis.com/offshore-drilling",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Offshore drilling makes no economic sense.",
+      "note": "Their Senate site page on offshore drilling, as state senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5bc46c96ff1c13df4fdd52738e75bc9e3eda4af697485270ffd1a3c1d6a87c44",
+      "kind": "own-words",
+      "url": "https://www.washingtontimes.com/news/2018/jan/4/sc-republican-trump-drilling-idea-horrible-public-/",
+      "date": "2018-01",
+      "date_precision": "month",
+      "passage": "This is simply not compatible with coastal South Carolina,",
+      "note": "Quoted by the Associated Press (Washington Times) on the federal offshore drilling plan, as state senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "25dd98b5877a6d7243ba544d8eb758301b0ed9b752f9df5799ab52c96735f4ed",
+      "kind": "own-words",
+      "url": "https://www.fitsnews.com/?p=177265",
+      "date": "2017-11",
+      "date_precision": "month",
+      "passage": "Shooting loud blasts of compressed air into the ocean floor adversely affects marine species,",
+      "note": "Their Facebook post quoted by FITSNews on seismic testing for offshore oil and gas, as state senator.",
+      "subjects": [
+        "seismic testing",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -844,6 +946,20 @@
       "found": 0,
       "at": "2026-12-24T07:55:10.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tom Davis\" South Carolina state senator oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

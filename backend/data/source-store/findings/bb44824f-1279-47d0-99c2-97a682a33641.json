@@ -316,6 +316,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d29ee98141f71b9b9a3ba853f5220ee32f9d2fcf907edcd79713ce7ea046ac71",
+      "kind": "own-words",
+      "url": "https://www.votesalvo.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Jodi supports energy independence, Ohio oil and gas production, and policies that help keep costs under control for families, farmers, and small businesses.",
+      "note": "Campaign site votesalvo.com, energy section, on Ohio oil and gas production.",
+      "subjects": [
+        "oil and gas production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -422,6 +443,20 @@
       "found": 0,
       "at": "2026-12-24T08:22:36.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jodi Salvo\" Ohio state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -873,6 +873,69 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b30541e1dce2fc7a41e08065dd4975dac6d2088129999932e584e74c70713516",
+      "kind": "own-words",
+      "url": "https://buchanan.house.gov/2025/12/05/id-cfed1f06-9e8e-4039-935d-afe9ee44311e/",
+      "date": "2025-12",
+      "date_precision": "month",
+      "passage": "We write as members of Florida’s congressional delegation to express our strong opposition to any attempts to expand offshore oil and gas drilling off Florida’s coasts.",
+      "note": "Letter to the President from the whole Florida House and Senate delegation, which lists this person as a signer, posted on Rep. Buchanan's site, about offshore drilling off Florida, as an official. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "Florida coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9e96cbb93713f8629d2adf281bf6a721da05262fe744701e42be36613605a8cb",
+      "kind": "own-words",
+      "url": "https://buchanan.house.gov/2025/12/05/id-cfed1f06-9e8e-4039-935d-afe9ee44311e/",
+      "date": "2025-12",
+      "date_precision": "month",
+      "passage": "In 2020, you made the right decision to use executive action to extend the moratorium on oil and gas leasing off Florida’s gulf and east coasts through 2032, recognizing the incredible value Florida’s pristine coasts have to our state’s economy, environment, and military community.",
+      "note": "Same delegation letter, which lists this person as a signer, on keeping the offshore leasing moratorium through 2032, as an official. Signed paper.",
+      "subjects": [
+        "offshore leasing moratorium",
+        "Florida coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c6745ca5d10adc8932754a26b93db3c043b14def9b55edfbe1fa7f9368d30870",
+      "kind": "own-words",
+      "url": "https://buchanan.house.gov/2025/12/05/id-cfed1f06-9e8e-4039-935d-afe9ee44311e/",
+      "date": "2025-12",
+      "date_precision": "month",
+      "passage": "The risks posed by new offshore drilling far outweigh any short-term gains. For these reasons, we urge you to uphold your existing moratorium and keep Florida’s coasts off the table for oil and gas leasing.",
+      "note": "Same delegation letter, which lists this person as a signer, as quoted on Rep. Buchanan's site, urging the President to keep Florida's coasts closed to leasing, as an official. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -913,6 +976,21 @@
       "found": 0,
       "at": "2026-12-23T07:37:20.267Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Randy Fine\" Florida Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.aol.com/articles/florida-congressional-republicans-tell-trump-195318692.html"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

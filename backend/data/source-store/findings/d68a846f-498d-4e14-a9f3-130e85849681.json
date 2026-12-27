@@ -1165,6 +1165,110 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dc48d22096858827e4d1fe44b6d9290276d15abd03e36ab9c7420d9c324f1abd",
+      "kind": "own-words",
+      "url": "https://kysenaterepublicans.com/press-releases/2025/4/11/senate-president-stivers-applauds-president-trumps-executive-order",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "I'm encouraged by President Donald Trump's executive order to expedite and streamline the permitting and processing of coal-fired plants in Kentucky once again.",
+      "note": "Their statement on Kentucky Senate GOP site as Senate President, on federal coal order and permitting.",
+      "subjects": [
+        "coal",
+        "permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5fc18e27cf2db7b2e94dc5615fbce6d11d4b05d04b35e71d348efdc9a5566872",
+      "kind": "own-words",
+      "url": "https://kysenaterepublicans.com/press-releases/2025/4/11/senate-president-stivers-applauds-president-trumps-executive-order",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "The incentive package now in place will allow Kentucky to take full advantage of an all-of-the-above energy approach once again, and provide for Kentucky's growing energy demands right here in the commonwealth.",
+      "note": "Their statement on Kentucky Senate GOP site as Senate President, on coal and energy approach.",
+      "subjects": [
+        "all of the above",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9be28563f42c9e08d942ee7725e27814342e1772eecc0adb4890dfd521fd7842",
+      "kind": "own-words",
+      "url": "https://kysenaterepublicans.com/press-releases/2025/4/11/senate-president-stivers-applauds-president-trumps-executive-order",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "This is a ray of hope for our existing coal-fired plants, the eastern and western Kentucky minefields and the hard-working Kentuckians seeking a second chance at coal for their livelihood.",
+      "note": "Their statement on Kentucky Senate GOP site as Senate President, on coal mining.",
+      "subjects": [
+        "coal mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8a81b742e75857c9fd13ff968b66866a4aa039b1512db4ab39fe63a97ebdadba",
+      "kind": "own-words",
+      "url": "https://kysenaterepublicans.com/press-releases/2025/4/11/senate-president-stivers-applauds-president-trumps-executive-order",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "I'm excited about the potential to expand Kentucky's energy production and become a more aggressive energy exporter to states with even greater demand.",
+      "note": "Their statement on Kentucky Senate GOP site as Senate President, on energy production.",
+      "subjects": [
+        "energy production",
+        "exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6a6be46510107dbddb5266a408b6d8a2fd764584b616e6fa100dce0c4c8cea81",
+      "kind": "own-words",
+      "url": "https://lpm.org/news/2025-04-15/kentucky-senate-president-dismisses-climate-change-praises-trump-for-coal-executive-orders",
+      "date": "2025-04-15",
+      "date_precision": "day",
+      "passage": "Do you want us with some of the strongest regulatory processes doing more fossil fuels than shipping it and allowing our products to be produced in Russia, China and India that have limited or no environmental concerns?",
+      "note": "Quoted in Louisville Public Media remarks to reporters as Senate President, on producing fossil fuels in the U.S.",
+      "subjects": [
+        "fossil fuels",
+        "production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1281,6 +1385,20 @@
       "found": 0,
       "at": "2026-12-24T09:07:52.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Robert Stivers\" Kentucky state senator oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

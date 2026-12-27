@@ -2001,6 +2001,68 @@
         "fetched_at": "2026-12-27T02:05:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fb02b77e883841dc9a192059c3b7661528adc047ee2b13898246bd9c4f3ede88",
+      "kind": "own-words",
+      "url": "https://mitchell.lacounty.gov/board-of-supervisors-passes-landmark-motions-to-phase-out-oil-drilling/",
+      "date": "2021-09-15",
+      "date_precision": "day",
+      "passage": "We have an opportunity and responsibility as the home of the largest urban oil field in the nation to lead by example in creating an equitable path for phasing out oil drilling. Collectively, the motions that passed today center the needs of the communities and workers most impacted by oil drilling and build on LA County’s momentum in fighting climate change and sunsetting oil and gas operations,",
+      "note": "LA County supervisor's office press release on Board motions to phase out oil drilling, quoted as county supervisor.",
+      "subjects": [
+        "phasing out oil drilling",
+        "urban oil field"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1e2b5374a8e3a92a531e5136deeff63a52915794464b0375a60af170ccaf75a7",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/los-angeles-county-votes-phase-211651983.html",
+      "date": "2021-09-15",
+      "date_precision": "day",
+      "passage": "The goal is to provide direction to county departments to begin addressing the variety of issues, environmental and climate impacts created by these active and inactive oil and gas wells,",
+      "note": "Yahoo News (AP) on LA County vote to phase out oil and gas drilling, quoted as county supervisor.",
+      "subjects": [
+        "oil and gas wells",
+        "phaseout"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d3666b3f79ed3e5306453352415b862a01e0cb75ce66f390378a955d7e075ac6",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/los-angeles-county-votes-phase-211651983.html",
+      "date": "2021-09-15",
+      "date_precision": "day",
+      "passage": "There are tens of thousands of people who live in very close proximity to oil wells, 73% of whom are people of color,",
+      "note": "Yahoo News (AP) on LA County phase-out vote, quoted from an interview before the vote as county supervisor.",
+      "subjects": [
+        "oil wells near homes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2078,6 +2140,20 @@
       "found": 0,
       "at": "2026-12-24T13:13:22.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Holly Mitchell\" Los Angeles County California oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

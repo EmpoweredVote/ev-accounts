@@ -3519,6 +3519,111 @@
         "fetched_at": "2026-12-24T10:29:47Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6f9fbf9e2cdbfd483cc8ef1257a0f2104d846a01677440e5f27ae9010ce95cb4",
+      "kind": "own-words",
+      "url": "https://sd33.senate.ca.gov/node/25",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "She is also the author of the Abortion Accessibility Act to remove barriers to care and SB 1137 to protect communities from pollution and end neighborhood oil drilling.",
+      "note": "Senate office biography page, on their authoring SB 1137 on neighborhood oil drilling, as official.",
+      "subjects": [
+        "neighborhood drilling",
+        "setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c773dd2f635b5d80d3417b73b3b7add80a77befb71a6eefe07cc0faba121defa",
+      "kind": "own-words",
+      "url": "https://sd33.senate.ca.gov/node/25",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Her landmark environmental legislation includes: Senate Bill 1137 aimed at ending neighborhood oil and gas drilling, and Senate Bill 84/AB 126 to revitalize the Clean Transportation Program by securing over $2 billion in funds for zero-emission transportation.",
+      "note": "Senate office site, environment section, on SB 1137 and oil and gas drilling, as official.",
+      "subjects": [
+        "neighborhood drilling",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f39ee3fe5580719a3f70c4d59a0dcfcf0310c19b67744a3ac602aee7dcbcdfc6",
+      "kind": "own-words",
+      "url": "https://sd33.senate.ca.gov/node/866",
+      "date": "2024-06-26",
+      "date_precision": "day",
+      "passage": "Californians have made their voices heard loud and clear: we do not want oil drilling polluting our homes and neighborhoods. Two years ago, we achieved a significant victory with SB 1137, establishing a 3,200-foot health protection zone around oil wells, safeguarding sensitive places like schools, childcare facilities, playgrounds, and hospitals.",
+      "note": "Statement on their Senate site after the oil industry dropped its referendum on neighborhood drilling setbacks, as state senator.",
+      "subjects": [
+        "drilling setbacks",
+        "oil wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0e594a1f33428646786ec2fde1c79cd0a70051101cd05f1ec9b0394d86cdbc9b",
+      "kind": "own-words",
+      "url": "https://sd33.senate.ca.gov/node/419",
+      "date": "2022-09-16",
+      "date_precision": "day",
+      "passage": "With the combined stress of global warming and proximity to oil and gas production wells, it is our frontline communities that carry the heaviest burden with their already increased risk of asthma, heart disease and cancer.",
+      "note": "Statement on their Senate site on Governor signing SB 1137, a 3,200-foot setback for new oil and gas wells, as state senator.",
+      "subjects": [
+        "drilling setbacks",
+        "oil and gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "47b8408860c0449f433719fa6975be5c3c44dc0c61fbf8c7e5067b9fb8508a7f",
+      "kind": "own-words",
+      "url": "https://insideclimatenews.org/news/12122025/california-oil-field-spills/",
+      "date": "2025-12",
+      "date_precision": "month",
+      "passage": "We need more long-term solutions to stop dangerous oil spills from happening in our communities,",
+      "note": "Quoted in Inside Climate News on oil field spills, as state senator.",
+      "subjects": [
+        "oil spills",
+        "oil fields"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3680,6 +3785,20 @@
       "found": 0,
       "at": "2026-12-24T10:28:24.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lena Gonzalez\" California state senator oil gas drilling energy production: finished",
+        "9 pages listed, 9 opened, 0 would not open"
+      ],
+      "found": 6,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

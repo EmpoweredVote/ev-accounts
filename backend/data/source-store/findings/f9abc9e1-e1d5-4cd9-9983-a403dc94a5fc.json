@@ -2525,6 +2525,29 @@
           "sha256": "7132ac45b06fc9129aa790ed08077e7e0594e05ae8d636a804f673bd59b7b006"
         }
       }
+    },
+    {
+      "id": "b8210c16d8858e39a4dd4603d55180f3dcdcaab105720abc6bab4ad3433b5b8e",
+      "kind": "record",
+      "url": "https://tlaib.house.gov/posts/congresswomen-tlaib-jayapal-lead-27-members-in-letter-to-biden-administration-urging-climate-leadership-no-new-fossil-fuel-leases",
+      "date": "2022-07-19",
+      "date_precision": "day",
+      "passage": "urging President Biden and Interior Secretary Haaland to fulfill its visionary climate agenda by canceling the onshore fossil fuel leases offered and sold in June, issuing a final five-year offshore plan with no new leases, banning new fossil fuel leases on public lands and waters, and beginning the process of phasing out oil and gas production on federal land and waters",
+      "act": "signed",
+      "motion": "Letter of House members to the President and the Interior Secretary on fossil fuel leases",
+      "note": "Signed as a U.S. Representative: the release on the lead signer's House site names them among the co-signers. The passage is the release's account of what the letter asks; the letter itself did not open.",
+      "subjects": [
+        "no new federal leases",
+        "cancel leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2610,6 +2633,22 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lisa Blunt Rochester\" Delaware U.S. Senate oil gas drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/173249/lisa-blunt-rochester/104/oil-and-gas",
+        "blocked: https://www.isidewith.com/candidates/lisa-blunt-rochester/policies/environmental/oil-drilling"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

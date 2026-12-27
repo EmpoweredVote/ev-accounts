@@ -2423,6 +2423,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "42c5bd66304d1435e4979de61a4532750cbce181ba54460eb4d79fdfdda5752e",
+      "kind": "own-words",
+      "url": "https://ross.house.gov/2025/4/on-earth-day-congresswoman-ross-introduces-bill-to-prevent-offshore-drilling-off-coast-of-nc-mid-atlantic-states",
+      "date": "2025-04-22",
+      "date_precision": "day",
+      "passage": "I’m proud to reintroduce the Defend Our Coast Act to prevent offshore oil and gas drilling along the mid-Atlantic seaboard and I will never stop fighting to protect North Carolina’s priceless environmental heritage for future generations.",
+      "note": "Press release on ross.house.gov, as U.S. Representative, about the Defend Our Coast Act and offshore drilling.",
+      "subjects": [
+        "offshore drilling",
+        "mid-Atlantic"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b327fca99b58feefa7b7e946d28e7884633f7529101b4f2c1bef53f7c06b8f00",
+      "kind": "own-words",
+      "url": "https://ross.house.gov/2023/1/congresswoman-ross-offers-amendment-protect-north-carolina-coast-offshore",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "passage": "My amendment will take the necessary step of preventing North Carolina’s coast from being subjected to expanded offshore oil and gas drilling – a commonsense measure that my constituents and elected officials on both sides of the aisle support.",
+      "note": "Press release on ross.house.gov, as U.S. Representative, about an amendment to H.R. 21 on offshore leasing.",
+      "subjects": [
+        "offshore drilling",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2476,6 +2518,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Deborah Ross\" North Carolina Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://ross.house.gov/media/press-releases/congresswoman-ross-co-leads-bipartisan-bill-permanently-ban-offshore-drilling"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

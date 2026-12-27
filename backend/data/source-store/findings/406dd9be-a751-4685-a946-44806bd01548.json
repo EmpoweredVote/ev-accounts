@@ -343,6 +343,91 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a204a19378cbb067d2600e105bfaabd06bb65e313c79135e89a61111f00b77bd",
+      "kind": "own-words",
+      "url": "https://ag.ny.gov/press-release/2020/attorney-general-james-files-lawsuit-challenging-trump-administration-weakening",
+      "date": "2020-09-14",
+      "date_precision": "day",
+      "passage": "EPA’s legal obligation to control methane pollution from the oil and gas industry is as clear as day, and we will not allow them to neglect their responsibility to guard against the increasingly devastating impacts of climate change.",
+      "note": "Attorney General James, statement in press release on lawsuit over federal methane rules for oil and gas.",
+      "subjects": [
+        "methane limits",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "405465d74bfa1e9a46de123cd4cf443e15297ea51602583701ed19ca0686afe7",
+      "kind": "own-words",
+      "url": "https://ag.ny.gov/index%2ephp/press-release/2021/attorney-general-james-urges-congress-void-trump-era-rule-eliminating-key-limits",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "passage": "Congress must reverse this reckless action and ensure the proper regulation of these dangerous emissions for the health and safety of all Americans.",
+      "note": "Attorney General James, press release urging Congress to void the rule removing methane limits on oil and gas facilities.",
+      "subjects": [
+        "methane limits",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a8dac2029ae55013fcffc1b75bdf1fed2d444db45bc4c2cfd192f695e5875d16",
+      "kind": "own-words",
+      "url": "https://ag.ny.gov/index%2Ephp/press-release/attorney-general-james-joins-coalition-opposing-epa-proposal-gut-methane-emission",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Increasing hazardous emissions of severe pollutants like Methane will hurt Americans across this country, especially our children, and we will not stand idly by while the EPA continues to roll back its previous standards.",
+      "note": "Attorney General James, press release on comments opposing an EPA proposal on methane standards for the oil and gas industry.",
+      "subjects": [
+        "methane limits",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "785fb437b62e64231670ebcc9b3904113280dfa0b40acfc4deeba1c019418c72",
+      "kind": "record",
+      "url": "https://oag.maryland.gov/News/Documents/pdfs/061625_Comments.pdf",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "we urge you to exclude all portions of the Atlantic and Pacific OCS Planning Areas from the forthcoming Draft Proposed Program.",
+      "act": "signed",
+      "motion": "Letter of ten attorneys general on the 11th National Outer Continental Shelf Oil and Gas Leasing Program (90 Fed. Reg. 17972)",
+      "note": "Signed as attorney general, one of ten named signers. It answers the federal ocean energy bureau's request for information.",
+      "subjects": [
+        "keeping the Atlantic and Pacific coasts out of offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -427,6 +512,20 @@
       "found": 0,
       "at": "2026-12-24T18:00:00Z",
       "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Letitia James\" New York Attorney General oil gas drilling energy production: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

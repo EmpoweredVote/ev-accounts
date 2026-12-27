@@ -5052,6 +5052,109 @@
         "fetched_at": "2026-12-24T02:34:12Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "06c8caeb291dcc0ecaa59fc20a1e94611881a6f8833fc56b6776fdfdf6e30704",
+      "kind": "own-words",
+      "url": "https://sd21.senate.ca.gov/news/2025/november/california-legislature-stands-ready-protect-coast-dangerous-offshore-oil",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "New offshore drilling leases lock us into decades of pollution, a dependency on fossil fuels, and move us further away from our climate goals.",
+      "note": "Statement on sd21.senate.ca.gov as Senate President pro Tempore, about federal plan to reopen California coast to offshore drilling.",
+      "subjects": [
+        "offshore drilling",
+        "leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "321e99ee27e28e054a29dc4d2892dfec054a8977f58e0bb34b1b909653838974",
+      "kind": "own-words",
+      "url": "https://sd21.senate.ca.gov/news/2025/november/california-legislature-stands-ready-protect-coast-dangerous-offshore-oil",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "A proposal to expand drilling off our coast is misguided and irresponsible.",
+      "note": "Statement on sd21.senate.ca.gov as Senate President pro Tempore, about offshore drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1b27c1544d23027a765ce7b79fa3b4cfd94a55c6cbb37994500283729c18a0f3",
+      "kind": "own-words",
+      "url": "https://sd21.senate.ca.gov/news/april-23-2021/statement-governors-fracking",
+      "date": "2021-04-23",
+      "date_precision": "day",
+      "passage": "We’re thankful the Governor is acting to end fracking in California by 2025 and to plan for the end of all oil production by 2045.",
+      "note": "Joint statement with another senator on sd21.senate.ca.gov, as state senator, about the Governor's fracking and oil extraction announcement.",
+      "subjects": [
+        "fracking",
+        "oil production phase-out"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e564a95061f4bf0407defd5f9a6855fb1b3bde0bdf9672fc07e2eecb2cb3ec17",
+      "kind": "own-words",
+      "url": "https://sd21.senate.ca.gov/news/april-23-2021/statement-governors-fracking",
+      "date": "2021-04-23",
+      "date_precision": "day",
+      "passage": "Moreover, 2045 is 24 years away, and in the meantime, we need to protect the health of our communities by banning oil extraction close to people’s homes and our kids’ schools.",
+      "note": "Joint statement with another senator on sd21.senate.ca.gov, as state senator, about oil extraction near homes and schools.",
+      "subjects": [
+        "setbacks",
+        "oil extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "14a782d498cde05f69ae39e6a8e4a0eeb2b478ad26622cb83809619e48587db7",
+      "kind": "own-words",
+      "url": "https://sd21.senate.ca.gov/news/february-26-2021/limon-and-bennett-introduce-legislative-package-address-idle-and-deserted-oil",
+      "date": "2021-02-26",
+      "date_precision": "day",
+      "passage": "As the oil industry declines and California continues to transition to renewable energy, we must confront many former drilling sites or ones deserted by insolvent operators",
+      "note": "Quoted in their office's news release on sd21.senate.ca.gov, as state senator, about idle and deserted oil wells (SB 47).",
+      "subjects": [
+        "idle oil wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -5235,6 +5338,21 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Monique Limón\" California state senator oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.edhat.com/news/limon-introduces-state-legislation-to-ban-fracking/"
+      ],
+      "found": 6,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

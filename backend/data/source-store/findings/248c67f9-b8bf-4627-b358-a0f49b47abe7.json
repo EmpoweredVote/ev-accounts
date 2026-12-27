@@ -2048,6 +2048,27 @@
         "fetched_at": "2026-12-27T00:19:14.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cfddfecf9bf4577e540c362df47ad52ac6664a7c10ba05b9f192de767b5467fc",
+      "kind": "own-words",
+      "url": "https://foushee.house.gov/issues/energy-and-the-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I look forward to continuing to work with my House colleagues to build on these advancements that move the United States away from our dependence on fossil fuels while meeting our climate goals and achieving true energy independence.",
+      "note": "Their House office site, energy and environment issue page, on fossil fuels and energy independence, as U.S. representative.",
+      "subjects": [
+        "fossil fuels",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2115,6 +2136,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Valerie Foushee\" North Carolina Congress oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/27906/embed"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

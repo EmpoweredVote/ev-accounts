@@ -101,6 +101,69 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a4d56932842358c763b6bd1f6b200f4fa4444bec4f9a0ab73746806d286e62f3",
+      "kind": "own-words",
+      "url": "https://mooreforak.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Dedicated to developing a comprehensive energy policy that balances economic growth with environmental sustainability, Elexie Moore understands the importance of fossil fuels and transitioning towards renewable energy sources.",
+      "note": "Campaign site mooreforak.com, energy policy section, as candidate for state House.",
+      "subjects": [
+        "fossil fuels",
+        "energy policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bb7882337807c7628d219e163db7cbba1de0fae910c80e595838174a5e111bea",
+      "kind": "own-words",
+      "url": "https://online.flippingbook.com/view/833464637/33/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "As a small business owner I understand the high cost of doing business (energy, healthcare, taxation) and the effects of overbur - densome regulations and complicated permitting processes.",
+      "note": "Alaska Miner Magazine Fall 2024 candidates guide, their statement as legislative candidate, on regulation and permitting costs.",
+      "subjects": [
+        "permitting",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "34bb0861d16f069ed6940256c84937050c3aade82fc6d989c7ab24a65fe95297",
+      "kind": "own-words",
+      "url": "https://www.elections.alaska.gov/doc/oep/2024/Moore,%20Elexie_HD28_Eng_v4.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Natural resources Natural gas pipeline",
+      "note": "Their Alaska Division of Elections 2024 candidate page, listed under special interests.",
+      "subjects": [
+        "natural gas pipeline",
+        "natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -250,6 +313,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Elexie Moore\" Alaska state representative oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -3564,6 +3564,69 @@
           "sha256": "547b63fe7e833b3b3fa36b84082789850b86c7c5bc773b19d54bd946db1bdd45"
         }
       }
+    },
+    {
+      "id": "3b210523e4482d6fe03ac1f3b62f98121fd92e19658854ce97d75d38f542ee79",
+      "kind": "own-words",
+      "url": "https://neguse.house.gov/media/press-releases/neguse-bennet-hickenlooper-raise-concerns-over-forest-service-proposal-lease",
+      "date": "2026-07-27",
+      "date_precision": "day",
+      "passage": "We write to express our concern with the U.S. Forest Service (USFS)’s Routt National Forest Draft Environmental Assessment (EA), proposing to lease 10 parcels in northwest Routt and Moffat Counties in Colorado, to the Bureau of Land Management (BLM).",
+      "note": "Letter to Forest Supervisor signed with two senators, on leasing Forest Service land for possible oil and gas development, as representative. Signed paper.",
+      "subjects": [
+        "oil and gas leasing",
+        "Routt County"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5e901ec88c8322035462a33210bb8dfd7be5a2f16da1f696eafddfc139faec11",
+      "kind": "own-words",
+      "url": "https://neguse.house.gov/media/press-releases/neguse-bennet-hickenlooper-raise-concerns-over-forest-service-proposal-lease",
+      "date": "2026-07-27",
+      "date_precision": "day",
+      "passage": "The proposed lease of these areas for future oil and gas development threatens to disrupt critical wildlife habitats and wildlife migrating and living throughout the region, in addition to degrading important watersheds.",
+      "note": "Same joint letter on proposed oil and gas lease in Routt and Moffat Counties. Signed paper.",
+      "subjects": [
+        "oil and gas leasing",
+        "wildlife habitat"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "eba2067faa5445ffa76b9a86084e279cfd143919affa5172d935054176c4a65b",
+      "kind": "own-words",
+      "url": "https://neguse.house.gov/media/press-releases/congressman-neguse-senator-lujan-introduce-local-input-act",
+      "date": "2026-07-23",
+      "date_precision": "day",
+      "passage": "From farmers and ranchers to conservationists, outdoor recreation enthusiasts, and Tribal communities, the people who live, work, and recreate on these lands should have a meaningful say in how they’re managed.",
+      "note": "Quoted in their release introducing the Local Input Act on oil and gas lease sales on public lands, as representative.",
+      "subjects": [
+        "oil and gas leasing",
+        "public lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3642,6 +3705,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Joe Neguse\" Colorado Congress oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://news.bgov.com/environment-and-energy/neguse-to-target-interior-over-oil-and-gas-lease-sales-next-year"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

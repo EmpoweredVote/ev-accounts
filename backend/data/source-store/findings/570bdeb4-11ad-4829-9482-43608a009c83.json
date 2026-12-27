@@ -1210,6 +1210,48 @@
           "sha256": "41898ca3cc1423a56f5b9d5ae5a5f37b78ea6cabac520a976099c8400e8eed5a"
         }
       }
+    },
+    {
+      "id": "4a61c14a718f7d90177d9384bd72a84652b8bb5588d2beacac317ed0ed3cf511",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/27588/Benninghoff-Pennsylvania-House-Advances-Package-of-Bills-to-Invest-in-Freedom-by-Expanding-PA-Energy-Production?SiteID=1",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "“Pennsylvania has the ability and resources to invest in freedom by contributing to American-led energy independence for ourselves and our allies by increasing natural gas production and transmission capabilities to help end Russia’s energy dominance in Europe and other parts of the world,”",
+      "note": "Pennsylvania House Republican release, as House Majority Leader, on a House package expanding natural gas production.",
+      "subjects": [
+        "natural gas production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0066ef5f4a29b4743c5947ba4f4058b35fea6a7d5b6049d93705ba390f297d48",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/27588/Benninghoff-Pennsylvania-House-Advances-Package-of-Bills-to-Invest-in-Freedom-by-Expanding-PA-Energy-Production?SiteID=1",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "“Increasing Pennsylvania energy production and transmission capacity can increase supply and exports to help our allies make the decision to join us in ending their reliance on Russian petroleum products,”",
+      "note": "Pennsylvania House Republican release, as House Majority Leader, on Pennsylvania energy production and exports.",
+      "subjects": [
+        "energy production",
+        "gas exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1372,6 +1414,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kerry Benninghoff\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/1819/race/1935/election/948"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

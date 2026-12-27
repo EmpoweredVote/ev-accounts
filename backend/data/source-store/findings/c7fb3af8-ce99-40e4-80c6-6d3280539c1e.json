@@ -1431,6 +1431,48 @@
           "sha256": "57f1f50dee81a644f95e0ae86dc775097c126661bd56878eb64ec0d586b1e90b"
         }
       }
+    },
+    {
+      "id": "e531b177f6e5a53249c5ce39df39e7b72e0c80b20c28f3455bd28cc46bdded13",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/844/Pickett-Pleased-Royalty-Issue-Moves-to-House-Floor?SiteID=1",
+      "date": "2017-10-19",
+      "date_precision": "day",
+      "passage": "Historically, I have not been in favor of a natural gas severance tax, but I have seen the industry imposing unfair business practices against hard-working landowners across our area and they’ve not been held accountable",
+      "note": "Quoted in House GOP release on a bill with a gas severance tax and minimum royalty.",
+      "subjects": [
+        "severance tax",
+        "gas royalties"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "553f025aabbeb3f6c40ccf30991ef4a9c9b00c0a1c22c2b66f5cf320f81c1c68",
+      "kind": "own-words",
+      "url": "https://www.reppickett.com/News/34314/Press-Releases/Pickett%2C-Owlett%2C-Yaw-Report-Nearly-%2412-Million-in-Natural-Gas-Impact-Fees-to-Benefit-Bradford-County-Residents--",
+      "date": "2024-06-20",
+      "date_precision": "day",
+      "passage": "As long as drilling is occurring, impact fee revenue will help our local governments deal with the effects caused by the activity in their communities.",
+      "note": "Quoted in joint news release on natural gas impact fees in Bradford County.",
+      "subjects": [
+        "impact fees",
+        "drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1590,6 +1632,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tina Pickett\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://app.legiplex.com/profile/tina-pickett-12275/pa/legislatures/2025/2025-r/legislation"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

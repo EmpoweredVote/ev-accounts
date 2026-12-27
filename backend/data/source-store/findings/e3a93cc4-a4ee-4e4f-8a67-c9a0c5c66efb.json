@@ -2185,6 +2185,26 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1981b19afbe6d9ed6f7bfdcc82fcc9fb82e9db94288585af9d4bb79279763873",
+      "kind": "own-words",
+      "url": "https://housedemocrats.wa.gov/callan/?p=89",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Senate Bill 5116 requires that all electric utilities in Washington to transition to a 100-percent, carbon-neutral electricity supply by 2030 and to 100-percent carbon-free electricity by 2045.",
+      "note": "Their House Democrats site post, as state representative, on a clean electricity bill voted on.",
+      "subjects": [
+        "clean energy standard"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2293,6 +2313,21 @@
       "found": 0,
       "at": "2026-12-24T08:52:23.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lisa Callan\" Washington state representative oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/41857/race/3928/election/984"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

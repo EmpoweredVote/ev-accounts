@@ -1360,6 +1360,27 @@
       }
     },
     {
+      "id": "c8426b07eb01bada2fed404a9c93dbcbc5cc3e1ea39ab6276b4b092e9256e99d",
+      "kind": "own-words",
+      "url": "https://jeffleach.com/jeffs-track-record/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "He helped pass HB 2890 to grow our liquified natural gas industry and boost Texas energy independence.",
+      "note": "jeffleach.com track record page (their campaign/office site), about LNG industry and energy independence, as official.",
+      "subjects": [
+        "liquefied natural gas",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
       "id": "90e3a93e96f2a65b3c2967ca025da4da36b5c34d02e6edb7bce58ae2a971ba31",
       "kind": "record",
       "url": "https://legiscan.com/TX/rollcall/SB5/id/650062",
@@ -1467,6 +1488,21 @@
       "found": 6,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jeff Leach\" Texas state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/3137/race/23676/election/1343"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

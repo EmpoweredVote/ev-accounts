@@ -593,6 +593,70 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5b2331dde2b75256511930c9ec47151538f19d089aebe423a836f8251fb2559d",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/news/republican/reps-mathews-moore-urge-epa-to-revise-federal-methane-rule-to-protect-ohios-small-oil-and-gas-producers-strengthen-energy-security-146399",
+      "date": "2026-06-18",
+      "date_precision": "day",
+      "passage": "“Ohio’s small conventional operators have kept American energy flowing for generations, and it’s time D.C. regulations stopped heaping burdens on them,” Rep. Mathews said.",
+      "note": "Ohio House Republican newsroom release on a resolution urging EPA to revise the federal methane rule for small oil and gas producers, as state representative.",
+      "subjects": [
+        "methane rule",
+        "conventional oil and gas",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6b0b870c07234e91e604ef515bd5046fd96e7ddd202ee436e4812bbda00627bb",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/news/republican/reps-mathews-moore-urge-epa-to-revise-federal-methane-rule-to-protect-ohios-small-oil-and-gas-producers-strengthen-energy-security-146399",
+      "date": "2026-06-18",
+      "date_precision": "day",
+      "passage": "“This resolution simply asks the EPA to give our marginal wells a fair, workable path forward instead of regulating them out of existence.”",
+      "note": "Ohio House Republican newsroom release on the methane rule resolution, as state representative.",
+      "subjects": [
+        "methane rule",
+        "marginal wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "50db03c721e924b6f504bd5a1a6a76ded6fe969736f9e63ea587896ff4c3c8fb",
+      "kind": "own-words",
+      "url": "https://www.mariettatimes.com/news/2024/09/open-for-business-state-rep-visits-marietta-to-talk-about-effort-to-phase-out-certain-taxes/",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "\"there's state lands that have access to the natural gas and so drilling or having access, that's one access point, so using one piece of state land would do that and there's numerous (ones) throughout Ohio.\"",
+      "note": "Marietta Times report of a visit on phasing out taxes; they spoke of drilling for natural gas on state land, as candidate or official per page.",
+      "subjects": [
+        "natural gas drilling",
+        "state lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -769,6 +833,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Adam Mathews\" Ohio state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

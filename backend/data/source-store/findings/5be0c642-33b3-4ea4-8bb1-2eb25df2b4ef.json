@@ -3043,6 +3043,109 @@
           "sha256": "547b63fe7e833b3b3fa36b84082789850b86c7c5bc773b19d54bd946db1bdd45"
         }
       }
+    },
+    {
+      "id": "cff4b935cb1cdc5c2edbafe52004811b4cc6ae13bbfcd3de877f48cf9bce8fcc",
+      "kind": "own-words",
+      "url": "https://matsui.house.gov/media/press-releases/congresswoman-matsui-votes-against-series-bills-reward-big-oil",
+      "date": "2011-05-12",
+      "date_precision": "day",
+      "passage": "H.R. 1231 would reverse the moratorium on California coastal drilling imposed after the devastating spill off of Santa Barbara in 1969, said Congresswoman Matsui.",
+      "note": "Matsui statement in a House press release on offshore drilling bills.",
+      "subjects": [
+        "offshore drilling",
+        "California coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1de5154389beeafe15b885f058890d6d09642e015d4894fc2cb53ba8bd74b43c",
+      "kind": "own-words",
+      "url": "https://matsui.house.gov/media/press-releases/congresswoman-matsui-votes-against-series-bills-reward-big-oil",
+      "date": "2011-05-12",
+      "date_precision": "day",
+      "passage": "Instead of increasing our reliance on oil and removing the safety regulations that help protect American families, we should be taking up legislation to eliminate tax subsidies for Big Oil, who have seen record profits this year.",
+      "note": "Matsui statement in a House press release on drilling and oil tax breaks.",
+      "subjects": [
+        "oil tax breaks",
+        "drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "507ca0bbb7c9313dfae5544d39361851307f99d9d2d4628272ca7fb3007cbcbe",
+      "kind": "own-words",
+      "url": "https://matsui.house.gov/media/press-releases/congresswoman-matsui-votes-against-series-bills-reward-big-oil",
+      "date": "2011-05-12",
+      "date_precision": "day",
+      "passage": "While the Republican majority attempts to make the case that increased drilling leads to lower gas prices, the truth is that the price of oil is determined at an international level, and increased domestic drilling will not have an effect on the market price in the short term, said Congresswoman Matsui.",
+      "note": "Matsui statement in a House press release on domestic drilling.",
+      "subjects": [
+        "domestic drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "257256ca5a860856e3bd901710c383222c633892f58aee94d930486c527d59ce",
+      "kind": "own-words",
+      "url": "https://matsui.house.gov/media/press-releases/congresswoman-doris-matsui-points-new-direction-energy-independence",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "However, the answer is not to expand drilling.",
+      "note": "Matsui statement in a House press release on gasoline prices and drilling.",
+      "subjects": [
+        "drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1f8384220c1188fb2d6e9e807c3cb8bc1a9b1d7cf1dbb46660644a9d9a159a87",
+      "kind": "own-words",
+      "url": "https://matsui.house.gov/media/press-releases/rep-matsui-advocates-reduced-dependence-oil-house-hearing",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "To become less reliant on fossil fuels, America must embrace clean technology, clean fuels, and new ways to cut emissions.",
+      "note": "Matsui remarks at a House hearing on reducing dependence on oil.",
+      "subjects": [
+        "fossil fuels",
+        "oil dependence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3171,6 +3274,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Doris Matsui\" California Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/28593/doris-matsui/104/oil-and-gas"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

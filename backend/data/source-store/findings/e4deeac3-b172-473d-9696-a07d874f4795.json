@@ -3336,6 +3336,91 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4c80f258a7f93dc97628529b1e6fb04730b5862be0e0da89e997cf16139f52fb",
+      "kind": "own-words",
+      "url": "https://royalexaminer.com/update-from-congressman-ben-cline-energy-independence/",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "As gas prices soar above $5 dollars a gallon, it is essential that this Administration pursues an all-of-the-above energy solution, and it starts with approving new natural gas production and lifting the moratorium on federal permits for new oil and gas drilling.",
+      "note": "Column in Royal Examiner on energy independence, as congressman.",
+      "subjects": [
+        "federal drilling permits",
+        "natural gas",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ab7aa92aaf0d8f27d004b631df7c563c7077bac04c3a2b69561f469c3bb32a32",
+      "kind": "own-words",
+      "url": "https://royalexaminer.com/update-from-congressman-ben-cline-energy-independence/",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "However, the United States must expand domestic energy exploration so that we can cease the importation of up to 500,000 barrels of refined product per day from Russia.",
+      "note": "Column in Royal Examiner on energy independence, as congressman.",
+      "subjects": [
+        "domestic energy exploration",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ffa44a1ed568c421f35874ef48d6b56b4e8a011e5f88e2b7b19bc778a3b5452a",
+      "kind": "own-words",
+      "url": "https://cline.house.gov/media/press-releases/rep-ben-cline-votes-end-bidens-war-americas-energy-independence",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "Joe Biden has waged war on our energy independence. That war ended today as House Republicans passed the Lower Energy Costs Act, which will work to put America back in the driver’s seat on domestic energy production so folks can keep more of their hard-earned paychecks.",
+      "note": "Press release on cline.house.gov about House passage of H.R. 1, as congressman.",
+      "subjects": [
+        "domestic energy production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cc93cde193fc52714f4e4198577c93f6e930be4638eb576ffbfc147197342b95",
+      "kind": "own-words",
+      "url": "https://cline.house.gov/issues/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "H.R. 26 , the Protecting American Energy Production Act, which prohibits the president from implementing a federal moratorium on fracking, which protects and encourages domestic oil and natural gas production.",
+      "note": "Energy issues page on cline.house.gov listing legislation they has supported, as congressman.",
+      "subjects": [
+        "fracking",
+        "oil and natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3436,6 +3521,20 @@
       "found": 5,
       "at": "2026-12-23T08:23:22.228Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ben Cline\" Virginia Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

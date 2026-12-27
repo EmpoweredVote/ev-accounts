@@ -1673,6 +1673,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8620aa3ae481e6d47807615752f1b68b739545f6d47fe59894da4c777912e81c",
+      "kind": "own-words",
+      "url": "https://www.senate.state.oh.us/members/mark-romanchuk/news/romanchuk-praises-modern-energy-policy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Senate Bill 2 also establishes Priority Investment Areas (PIA’s) for new power generation projects. This is key to revitalizing brownfields and decommissioned coal power plant sites for new generation projects.",
+      "note": "Ohio Senate site, Romanchuk news page 'Romanchuk Praises Modern Energy Policy', on Senate Bill 2 and decommissioned coal plant sites, as senator.",
+      "subjects": [
+        "coal plant sites",
+        "energy policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1755,6 +1776,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark Romanchuk\" Ohio state senator oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -665,6 +665,48 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "daaea19956a7058ed775aa13b3dfabb064b7c1aabf7b3f4cce1712ae5befcd6e",
+      "kind": "own-words",
+      "url": "https://pasenate.com/senate-dems-discuss-shale-gas-policies-and-public-health-impacts/",
+      "date": "2022-06-03",
+      "date_precision": "day",
+      "passage": "Pennsylvania is one of the largest gas producing states and therefore one of the biggest waste and pollution-producing states in our nation. The continued development of the fracked gas industry with regulators using discretionary enforcement, allowing reckless companies to put people in harms way all across our state, writing off the harm as the cost of doing business,",
+      "note": "PA Senate Democrats release on a shale gas hearing, as state senator, on gas drilling in Pennsylvania.",
+      "subjects": [
+        "fracking",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "368420feb13765badca7d6e9e4a91f0e84df610257d582e8e7f497da7d7ffed1",
+      "kind": "own-words",
+      "url": "https://pasenate.com/senate-dems-discuss-shale-gas-policies-and-public-health-impacts/",
+      "date": "2022-06-03",
+      "date_precision": "day",
+      "passage": "The stories we heard from impacted residents and research presented on the health impacts of the drilling industry make it abundantly clear that the Majority party in the House and Senate in Harrisburg must enact stronger regulations and close loopholes in the law so that the fracked gas industry is held to the same standards as other industries operating in our Commonwealth, and take urgent action to replace contaminated water supplies and ensure healthcare to every resident suffering from the harms they’ve been forced to endure for the sake of corporate profits.",
+      "note": "PA Senate Democrats release on a shale gas hearing, as state senator, on regulating gas drilling.",
+      "subjects": [
+        "fracking",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -841,6 +883,22 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Katie Muth\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://marcellusdrilling.com/category/industrywide-issues/page/108/",
+        "blocked: https://insideclimatenews.org/?p=73582"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -2316,6 +2316,26 @@
         "fetched_at": "2026-12-27T04:30:54Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5aa5f00cd14b893dbab8e3db8c40795d4d21c75ff5e6833bcb423c6156d27fbb",
+      "kind": "own-words",
+      "url": "https://gaysonoma.com/2018/01/california-coastal-legislators-condemn-trump-offshore-oil-expansion",
+      "date": "2018-01-08",
+      "date_precision": "day",
+      "passage": "California’s precious coastline is not for sale. We will not sit idly by and let the President put our environment and residents in jeopardy",
+      "note": "We The People News report on legislators' resolution against federal offshore oil and gas expansion, as Assemblymember.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2419,6 +2439,20 @@
       "found": 3,
       "at": "2026-12-27T04:30:54Z",
       "by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Todd Gloria\" San Diego California oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

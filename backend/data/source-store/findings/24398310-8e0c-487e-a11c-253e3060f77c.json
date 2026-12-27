@@ -647,6 +647,27 @@
         "fetched_at": "2026-12-24T05:20:33.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "aa881c8359e50c0888a84e367b1b2a4254c3c6685829675faf51b38a10ae7da7",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/housedemocrats/Documents/PRESS%20RELEASE%20Fracking%20Moratorium%20Passes%20Oregon%20House.pdf",
+      "date": "2019-03-18",
+      "date_precision": "day",
+      "passage": "There have been significant correlations found between fracking and adverse impacts on water, air quality, and public health in other states with fracking operations in place. I believe that Oregon is not prepared to fully regulate fracking activities within our state.",
+      "note": "Oregon House Democrats press release on House Bill 2623, a 10-year fracking moratorium, as state representative.",
+      "subjects": [
+        "fracking",
+        "moratorium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -769,6 +790,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Julie Fahey\" Oregon state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

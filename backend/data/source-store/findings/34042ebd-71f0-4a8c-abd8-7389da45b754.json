@@ -1351,6 +1351,48 @@
           "sha256": "87bc126952d4230b3064e5cc85355a032146c403e7136cc528bfb666820ed747"
         }
       }
+    },
+    {
+      "id": "d098f95b614ee37213918b78650807376d6bde2c6362cc20e1e754059d29ebc0",
+      "kind": "own-words",
+      "url": "https://www.news4jax.com/voters-guide/2022/07/28/floridas-4th-congressional-district/",
+      "date": "2022-07-28",
+      "date_precision": "day",
+      "passage": "I will work for energy independence by prohibiting our strategic oil reserve to go to any country but the USA, expand drilling leases and open oil pipelines.",
+      "note": "News4Jax voters guide answer, as candidate for Florida's 4th Congressional District, on drilling leases and pipelines.",
+      "subjects": [
+        "drilling leases",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e5f2a901bf6dc65ca956009bae532882a17d47435fefb442509d9f01a6fc3bd4",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/florida-residents-voice-opposition-potential-024755723.html",
+      "date": "2025-06-07",
+      "date_precision": "day",
+      "passage": "While I support responsible investments in American energy, I remain opposed to opening Florida's Atlantic Coast to offshore drilling. We must continue to safeguard our beautiful beaches and coastal waters that drive our state's economy",
+      "note": "Statement to Action News Jax, via Yahoo News, on offshore drilling off Florida’s Atlantic coast, as a representative.",
+      "subjects": [
+        "offshore drilling",
+        "Florida Atlantic coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1421,6 +1463,20 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.216Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Aaron Bean\" Florida Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

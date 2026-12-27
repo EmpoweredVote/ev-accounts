@@ -1375,6 +1375,49 @@
           "sha256": "832116ddc13ba8cf57fac2c730d06c52ba331aecfb7fb28daa99a7d4de0c557e"
         }
       }
+    },
+    {
+      "id": "bca6989313f85fdfbb5bcf7a872e7ca49936692a068dfd507ca8f83b1a0cb20c",
+      "kind": "own-words",
+      "url": "https://moran.house.gov/media/press-releases/release-congressman-moran-introduces-more-energy-more-jobs-act-2023",
+      "date": "2023-03-13",
+      "date_precision": "day",
+      "passage": "The Biden Administration has dragged its feet on approving the five-year offshore leasing plan, which is required under the Outer Continental Shelf Lands Act (OCSLA). This uncertainty has threatened the security of good-paying jobs and U.S. energy production at a time when it’s needed most. America is abundant in energy resources, and we should unleash our U.S. energy production, rather than rely on foreign adversaries for oil and gas.",
+      "note": "Press release on moran.house.gov about their More Energy More Jobs Act and offshore leasing, as official.",
+      "subjects": [
+        "offshore drilling",
+        "leasing plan",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7f8550d9daa51e376d1d53dba827f5159a07f470cb91b61d097882c47066f3f2",
+      "kind": "own-words",
+      "url": "https://moran.house.gov/media/press-releases/release-congressman-moran-introduces-more-energy-more-jobs-act-2023",
+      "date": "2023-03-13",
+      "date_precision": "day",
+      "passage": "While we work towards achieving energy independence, I am proud to introduce this bipartisan energy legislation that ensures American families have access to reliable and affordable energy.",
+      "note": "Press release on moran.house.gov about their offshore leasing bill, as official.",
+      "subjects": [
+        "energy independence",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1464,6 +1507,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nathaniel Moran\" Texas Congress oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://energyworkforce.org/energy-workforce-hosts-roundtable-with-congressman-moran-in-kilgore/"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

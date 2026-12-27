@@ -815,6 +815,109 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "81c55ffc0ba18dacef6e63d889f574f182359ac1917ed9f5d6b03ef469905465",
+      "kind": "own-words",
+      "url": "https://pahouse.com/McNeill/InTheNews/NewsRelease/?id=133625",
+      "date": "2024-04-09",
+      "date_precision": "day",
+      "passage": "This bill would put the health of Pennsylvanians first by amending the Oil and Gas Act to remove the current exceptions to disclosure, which have allowed companies to hide the chemicals they use in the fracking process. It also would require disclosure of the chemicals that are being used 14 days prior to any use at any stage of the fracking process, including drilling,",
+      "note": "PA House news release on their fracking chemical-disclosure bill, as state representative.",
+      "subjects": [
+        "fracking",
+        "chemical disclosure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dc8a2ffc06174437b33d00e599c9d6bc8f280a2019686e2464c898a6245e9253",
+      "kind": "own-words",
+      "url": "https://pahouse.com/McNeill/InTheNews/NewsRelease/?id=133625",
+      "date": "2024-04-09",
+      "date_precision": "day",
+      "passage": "Pennsylvanians deserve to know what chemicals are used in the fracking process to be able to make decisions to protect their health and safety.",
+      "note": "PA House news release on their fracking chemical-disclosure bill, as state representative.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "884b5a28c3a81566e027fe69ce66faf02c25f321f89ccec4255a2eac1e45b107",
+      "kind": "own-words",
+      "url": "https://pahouse.com/McNeill/InTheNews/NewsRelease/?id=118795",
+      "date": "2021-03-09",
+      "date_precision": "day",
+      "passage": "It’s time that every Pennsylvania resident knows what chemicals are used in the fracking process so that they can make choices with regard to their health and safety.",
+      "note": "PA House news release on co-sponsoring H.B. 838, as state representative.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a0121607b43639771c25c26921f6f1040d80a1dfc04168a8e716bc4fd3b17b38",
+      "kind": "own-words",
+      "url": "https://sauconsource.com/?p=55859",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "passage": "This bill would put the health of Pennsylvanians first by amending the Oil and Gas Act to remove the current exceptions to disclosure, which have allowed companies to hide the chemicals they use in the fracking process,",
+      "note": "Statement quoted in Saucon Source on their bill requiring fracking chemical disclosure, as an official.",
+      "subjects": [
+        "fracking",
+        "chemical disclosure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c2a10009f6f0a7d0497b2e7c0f0630ea34a0d02918a76672a783273553a583a1",
+      "kind": "own-words",
+      "url": "https://sauconsource.com/?p=55859",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "passage": "Pennsylvanians deserve to know what chemicals are used in the fracking process to be able to make decisions to protect their health and safety,",
+      "note": "Quoted in Saucon Source on their fracking chemical disclosure bill, as an official.",
+      "subjects": [
+        "fracking",
+        "chemical disclosure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1028,6 +1131,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jeanne McNeill\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

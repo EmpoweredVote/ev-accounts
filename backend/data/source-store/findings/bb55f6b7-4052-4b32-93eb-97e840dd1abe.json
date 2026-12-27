@@ -658,6 +658,26 @@
           "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
         }
       }
+    },
+    {
+      "id": "a1f93e2f06b37e0f6b92e8e14e0f8df275e03991f32fcd6261ca2405e29b8d7f",
+      "kind": "own-words",
+      "url": "https://humanevents.com/opinion/tennessee-state-rep-lee-reeves-president-trump-is-our-quarterback-and-im-running-for-congress-to-advance-his-america-first-game-plan",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I’ll take that playbook to Washington—working with President Trump to slash waste, restore energy independence, revive American manufacturing, and ensure our farmers and small businesses can thrive again.",
+      "note": "Their opinion piece in Human Events announcing a run for Congress, as candidate.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -814,6 +834,20 @@
       "found": 0,
       "at": "2026-12-24T10:30:08.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lee Reeves\" Tennessee state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

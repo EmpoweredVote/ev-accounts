@@ -2872,6 +2872,86 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "73056919cf9f784d00c7eb8e2306f78182954437b52417a5edacff7e750f6dc6",
+      "kind": "own-words",
+      "url": "https://case.house.gov/UploadedFiles/Oceans_Leg_History_Dec_2025.pdf",
+      "date": "2025-12",
+      "date_precision": "month",
+      "passage": "Additionally, he has consistently supported the COAST Anti-Drilling Act and the West Coast Ocean Protection Act, demonstrating long-term opposition to new offshore oil and gas activity that puts our oceans at risk for pollution.",
+      "note": "Congressman's office oceans legislative history document on offshore drilling, as representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c4e43b6751873056c64759be885e4c3a53f48085a258330c9820237a9959caef",
+      "kind": "own-words",
+      "url": "https://case.house.gov/UploadedFiles/Leg_History_-_Energy_-_2025-12.pdf",
+      "date": "2025-12",
+      "date_precision": "month",
+      "passage": "Congressman Case has also routinely opposed measures to increase oil and gas production and measures that gut energy efficiency standard.",
+      "note": "Congressman's office energy legislative history document, as representative.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9d6237308f98c6c30658b9efc30c5ef26390aa2c8fedcd17f755fb3ba32ca271",
+      "kind": "own-words",
+      "url": "https://case.house.gov/UploadedFiles/Oceans_Leg_History_Dec_2025.pdf",
+      "date": "2025-06",
+      "date_precision": "month",
+      "passage": "Letter to the Bureau of Ocean Energy Management opposing new or expanded offshore oil and gas development in the 2025-2029 National Outer Continental Shelf Oil and Gas Leasing Program (Rep. Huffman, June 2025)",
+      "note": "Joint letter they signed, as listed in their office's oceans document, on the offshore leasing program. Signed paper.",
+      "subjects": [
+        "offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1d47b2ee6a760943ae9f02d135f82852b260c3df296d6319a52e2dcec86a0c46",
+      "kind": "own-words",
+      "url": "https://case.house.gov/UploadedFiles/Oceans_Leg_History_Dec_2025.pdf",
+      "date": "2025-10",
+      "date_precision": "month",
+      "passage": "Letter to President and Secretary of the Interior opposing its plans to expand offshore oil drilling across the Atlantic, Pacific, the Eastern Gulf and Alaska (Sen. Padilla, October 2025)",
+      "note": "Joint letter they signed, as listed in their office's oceans document, on offshore drilling expansion. Signed paper.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2961,6 +3041,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.269Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ed Case\" Hawaii Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

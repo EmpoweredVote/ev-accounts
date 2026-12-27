@@ -2165,6 +2165,90 @@
         "fetched_at": "2026-12-27T02:22:07Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8e01a47358c022f491662c77226a1b329db1334b8f0b29453a90eb5527fcc9c0",
+      "kind": "own-words",
+      "url": "https://www.king.senate.gov/newsroom/press-releases/collins-king-send-letter-to-administration-opposing-drilling-off-the-coast-of-maine",
+      "date": "2018-01-08",
+      "date_precision": "day",
+      "passage": "We oppose any effort to open waters off the coast of Maine or any proximate area to offshore drilling, which could negatively affect the health of Maine’s fisheries and other coastal resources, threatening to harm not only the environment but the state’s economy as well.",
+      "note": "Joint letter to the Interior Secretary on the offshore oil and gas leasing plan, as Senator. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "Maine coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6f366e65c39c112419c1b881a575938164b6f011364c67b835ec0f11067ef282",
+      "kind": "own-words",
+      "url": "https://www.king.senate.gov/newsroom/press-releases/in-advance-of-interior-public-meeting-in-augusta-king-reiterates-opposition-to-drilling-off-coast-of-maine",
+      "date": "2018-03-07",
+      "date_precision": "day",
+      "passage": "In my view, this is a straightforward decision: any potential benefit that offshore drilling could bring is far outweighed by the risk of a catastrophe that could permanently compromise the livelihoods of so many Maine people.",
+      "note": "Statement read at a press conference before the Interior public meeting in Augusta on offshore drilling, as Senator.",
+      "subjects": [
+        "offshore drilling",
+        "Maine coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "796d8e25e7bf3ec7d155f18ff56f3765643c8fc5eca0ded838d23c04cea20fc0",
+      "kind": "own-words",
+      "url": "https://www.king.senate.gov/newsroom/press-releases/king-speaks-out-against-drilling-in-arctic-national-wildlife-refuge",
+      "date": "2017-11-15",
+      "date_precision": "day",
+      "passage": "We’re talking about lot of coverage of this area – in multiple wells – a minimum of 400,000 acres being leased. Alaska is 375 million acres, the state owns 105 million acres, the National Petroleum Reserve is 23 million acres, and it just strikes me that the case hasn’t been made to open up this particular, relatively small area of the state for drilling. Particularly when we’re now projecting – in the news just yesterday – a record oil production in the United States next year of almost 10 million barrels a day, rivaling that of Saudi Arabia.",
+      "note": "Remarks at a Senate Energy and Natural Resources Committee business meeting on drilling in the Arctic Refuge, as Senator.",
+      "subjects": [
+        "Arctic Refuge",
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b1b4d0843b4ce8647adfd7756a7f88479588a7378d264b38c79fc085d8a5b646",
+      "kind": "own-words",
+      "url": "https://www.king.senate.gov/newsroom/press-releases/king-introduces-bipartisan-bicameral-coast-act-to-protect-maine-coastline-from-offshore-drilling",
+      "date": "2023-03-06",
+      "date_precision": "day",
+      "passage": "Maine’s fisheries and coastal communities rely on a healthy Atlantic ocean to support their livelihoods.",
+      "note": "Senate press release on the COAST Act to ban offshore oil and gas drilling in Atlantic waters, as Senator.",
+      "subjects": [
+        "offshore drilling",
+        "Atlantic"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2301,6 +2385,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Angus King\" Maine U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

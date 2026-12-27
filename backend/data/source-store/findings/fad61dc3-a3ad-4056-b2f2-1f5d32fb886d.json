@@ -2817,6 +2817,47 @@
         "fetched_at": "2026-12-24T12:54:47.809Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "09d7def864db644314f8fdaef6f389ab2fd2a3fcc0907c756998017194768bc7",
+      "kind": "own-words",
+      "url": "https://catherineblakespear.com/meet-catherine/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Catherine is endorsed by Sierra Club California and chairs the Senate Environmental Quality Committee, where she leads the fight to protect our coastline from new offshore oil drilling, expand open space, and keep California at the forefront of climate action.",
+      "note": "Their campaign site 'Meet Catherine' page, as state senator, about new offshore oil drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fca5bd92ac1844b5810f85bc0d890b5068174fd5455b15bd9a75654bd316f1ed",
+      "kind": "own-words",
+      "url": "https://sd38.senate.ca.gov/node/827",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "AB 1448, which Sen. Blakespear co-authored, would prohibit the use of existing infrastructure for new federal drilling leases and bolster state authority over leases.",
+      "note": "Text of their Senate office site (sd38.senate.ca.gov) on AB 1448 and offshore oil drilling leases.",
+      "subjects": [
+        "offshore drilling",
+        "federal leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2990,6 +3031,21 @@
       "found": 0,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Catherine Blakespear\" California state senator oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.pressreader.com/usa/san-diego-union-tribune/20220503/281797107570974"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     },
     {
       "topic_key": "voting-rights",

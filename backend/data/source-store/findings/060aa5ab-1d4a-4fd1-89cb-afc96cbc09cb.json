@@ -2160,6 +2160,26 @@
           "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
         }
       }
+    },
+    {
+      "id": "fcbfad73006519d5627872c5a7d49dd3c58e44c739bd3fc2e24ac5d37c2c6abf",
+      "kind": "own-words",
+      "url": "https://ashbyforsenate.com/setting-the-record-straight/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "When Angelique announced she was running for Senate in 2020, she signed the California Democratic Party’s No Fossil Fuel Money Pledge to not take any political contributions from oil, gas, or coal.",
+      "note": "Campaign site (ashbyforsenate.com), 'Setting the Record Straight', about contributions from oil, gas and coal, as candidate.",
+      "subjects": [
+        "fossil fuel contributions"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2310,6 +2330,20 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Angelique Ashby\" California state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

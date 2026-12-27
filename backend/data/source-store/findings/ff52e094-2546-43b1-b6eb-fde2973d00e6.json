@@ -397,6 +397,28 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ea131ceb079e7422528ab025f602bf5aa950ef0fea612b67753697a9b91dd570",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/news/republican/state-representative-lorenz-appointed-to-house-energy-committee-142018",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "passage": "Ohio’s energy future must be built on reliability, affordability, and energy independence. That means continuing to support Ohio’s natural gas, coal, and nuclear industries—resources that provide dependable baseload power, good-paying jobs, and a stable electric grid.",
+      "note": "Ohio House Republican release on their appointment to the House Energy Committee, as state representative.",
+      "subjects": [
+        "natural gas",
+        "coal",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -565,6 +587,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brian Lorenz\" Ohio state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

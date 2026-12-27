@@ -964,6 +964,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2a8cea68bed66ea3d0aee9036627f687cb7295036d7f7c6681fff981b6f2336e",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/district-2b-rep-matt-bliss-erika-bailey-johnson-rqrxdl",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "WE DO NEED PIPELINES IN THE FUTURE. WE ARE NOT READY TO GO OFF OF FOSSIL FUELS JUST YET, AND IT IS, YOU KNOW, IT IS THE SAFEST WAY TO TRANSPORT OIL.",
+      "note": "PBS Debate Night, Minnesota District 2B, on oil pipelines and fossil fuels, as candidate.",
+      "subjects": [
+        "oil pipelines",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "091fd467cfc10f76f42b95d0e91fb58976743f5482a37191aee0ff19ddd7a878",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/district-2b-rep-matt-bliss-erika-bailey-johnson-rqrxdl",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "SO I BELIEVE WE NEED TO HAVE A \"ALL OF THE ABOVE\" APPROACH TO RENEWABLES AND NONRENEW ABS, AND I THINK OUR POWER COMPANIES ARE WORKING TO PROVIDE AS CLEAN ENERGY AS POSSIBLE, AND REDUCE EVEN THE LEGACY FUELS.",
+      "note": "PBS Debate Night, Minnesota District 2B, on an all of the above energy approach, as candidate.",
+      "subjects": [
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1031,6 +1072,20 @@
       "found": 0,
       "at": "2026-12-24T07:27:05.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Matt Bliss\" Minnesota state representative oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

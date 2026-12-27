@@ -460,6 +460,27 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8c46bccf307594af86c969b9e531e97cc16d44f07112f983c1aea38519e99f36",
+      "kind": "own-words",
+      "url": "https://radewagen.house.gov/media-center/press-releases/amata-cosponsors-american-energy-independence-russia-act",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "passage": "The U.S. has abundant energy sources, but has constricted our own supply, while current world events are an important reminder that energy independence is both a national security and an economic issue.",
+      "note": "Statement on their office site about the American Energy Independence from Russia Act, as Delegate.",
+      "subjects": [
+        "energy independence",
+        "domestic energy supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -622,6 +643,20 @@
       "found": 1,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Aumua Amata Coleman Radewagen\" American Samoa Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

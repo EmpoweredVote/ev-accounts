@@ -2020,6 +2020,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "610d590193c91d2a7cdc0f6466713b6015444de547883d0cbbc3018786700e3d",
+      "kind": "own-words",
+      "url": "https://www.schatz.senate.gov/news/press-releases/schatz-trumps-fake-energy-emergency-a-distraction-from-high-costs-big-oil-giveaways",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "passage": "Let’s make one thing clear: Trump invented an energy emergency to justify giving a blank check to Big Oil companies to do whatever they want. This is nothing more than a pretext for his “drill, baby, drill” agenda.",
+      "note": "Statement on their Senate site about the national energy emergency and drilling, as senator.",
+      "subjects": [
+        "drilling",
+        "energy emergency"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1dbde3d3baa990b5f399d2e4a6d587b6d8b53ab302fb57b08bd6a936b19511ac",
+      "kind": "own-words",
+      "url": "https://www.schatz.senate.gov/news/press-releases/schatz-trumps-fake-energy-emergency-a-distraction-from-high-costs-big-oil-giveaways",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "passage": "But a reckless buildout of fossil fuel projects to the benefit of Big Oil executives and at the expense of everyday Americans – at a time when communities are increasingly being decimated and people are dying as result of extreme weather – is not that.",
+      "note": "Same statement on their Senate site about fossil fuel projects.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2095,6 +2136,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brian Schatz\" Hawaii U.S. Senate oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/17852/brian-schatz/104/oil-and-gas?s=date"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

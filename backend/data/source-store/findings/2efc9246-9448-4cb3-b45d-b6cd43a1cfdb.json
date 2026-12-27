@@ -2057,6 +2057,90 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "10c6308e974209484060d1d8904ed9145070fc25defcdcf1d6d393338909306b",
+      "kind": "own-words",
+      "url": "https://miller.house.gov/media/press-releases/miller-hageman-meuser-introduce-coal-act-streamline-coal-mining-approval",
+      "date": "2025-01-13",
+      "date_precision": "day",
+      "passage": "Coal is a powerful energy resource that keeps West Virginia and our country running, but the Biden administration has made it nearly impossible to obtain a permit to have a lease or mine. The Combating Obstruction Against Leasing Act requires the Department of Interior to take necessary steps to responsibly approve applications so companies can proceed with coal mining operations. For the United States to be energy dominant, we must increase our energy supply by allowing more permits and opportunities for extraction and mining",
+      "note": "Press release on their office site, on the COAL Act and coal lease and mining permits, as U.S. Representative.",
+      "subjects": [
+        "coal leasing",
+        "coal permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "36be51fb68fc334947a2c1ef59430e88277f8a0f1d3d4654bede31049b61b821",
+      "kind": "own-words",
+      "url": "https://miller.house.gov/media/press-releases/millers-statement-white-house-executive-order-ceremony-strengthen-americas",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "Coal has powered West Virginia and the United States for generations, and I, along with President Trump, will ensure that it remains a dominant fuel source for years to come. Through these executive orders, the coal industry will be able to increase U.S. energy supply, lower costs, stabilize the grid, create jobs, and improve our national security.",
+      "note": "Statement on their office site about the White House coal executive orders, as U.S. Representative.",
+      "subjects": [
+        "coal production",
+        "executive orders"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8413d0f03326a275388b3f605c078b6f281adfb0a1499b19c7688f807b61225d",
+      "kind": "own-words",
+      "url": "https://miller.house.gov/media/press-releases/congresswoman-miller-blasts-epa-anti-coal-decision",
+      "date": "2024-03-01",
+      "date_precision": "day",
+      "passage": "This new guidance from the EPA is nothing more than a thinly veiled attempt to destroy the coal industry. The EPA continues to create uncertainty with flawed rule making, resulting in unstable markets and higher energy costs for all Americans. That’s why I introduced the Protect our Power Plants Act with Senator Shelley Moore Capito (R-WV), which would overturn this rule in its entirety, and protect all of West Virginia’s power plants from the EPA’s endless regulations on our energy production",
+      "note": "Statement on their office site about the EPA rule on coal and gas power plants, as U.S. Representative.",
+      "subjects": [
+        "federal limits on coal",
+        "coal power plants"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b16c3fe125492cb51df7c8058f521432987b11ae25fa6f6964301d06394cb231",
+      "kind": "own-words",
+      "url": "https://miller.house.gov/media/press-releases/icymi-west-virginias-future-still-coal-mines",
+      "date": "2023-06-12",
+      "date_precision": "day",
+      "passage": "As the co-chair and founder of the Energy Export Caucus, I am laser focused on all-of-the-above energy solutions that drive up economic success and promote domestic energy production, all while protecting our environment.",
+      "note": "Op-ed in the Intelligencer, posted on their office site, on coal mine methane and energy production, as U.S. Representative.",
+      "subjects": [
+        "all of the above",
+        "domestic energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2128,6 +2212,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.214Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Carol Miller\" West Virginia Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -2175,6 +2175,27 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "23bbc00c7a49188a5ab0a6c345087a08a8561abfb98a0997399dd422eb770a29",
+      "kind": "own-words",
+      "url": "https://burchett.house.gov/media/press-releases/burchett-votes-lower-energy-costs-act-passes-house",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The U.S. went from being energy dominant to energy reliant. That's not a spot we need to be in, and this bill would deliver some much-needed relief to the hardworking families that are struggling to pay their bills",
+      "note": "House office press release on the Lower Energy Costs Act, as representative.",
+      "subjects": [
+        "energy production",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2240,6 +2261,21 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.214Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tim Burchett\" Tennessee Congress oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://flvoicenews.com/?p=130872"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

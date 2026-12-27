@@ -742,6 +742,26 @@
       }
     },
     {
+      "id": "f1f2e4cf92f6095555826e51959a41fcb97af549e0fc9aa797e9395aa705c0fb",
+      "kind": "own-words",
+      "url": "https://www.ajc.com/news/state--regional-govt--politics/georgia-senate-approves-fracking-regulations-sends-bill-governor/kMzmHW2hzDITLACbEEa6qK/",
+      "date": "2018-03-09",
+      "date_precision": "day",
+      "passage": "These are common-sense regulations for an industry that is new since the regulations went into effect",
+      "note": "Quoted in the Atlanta Journal-Constitution on House Bill 205 fracking regulations, as state senator.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
       "id": "d529568e95c5242b63ce085a6e1ab6c50be6b4e0fbb499de78c31752ee9e0ef8",
       "kind": "record",
       "url": "https://legiscan.com/GA/rollcall/SR838/id/1656826",
@@ -891,6 +911,22 @@
       "found": 0,
       "at": "2026-12-23T22:17:32.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chuck Hufstetler\" Georgia state senator oil gas drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open",
+        "blocked: https://ivoterguide.com/candidate/46697/race/11896/election/884",
+        "blocked: https://www.wabe.org/?p=46512"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

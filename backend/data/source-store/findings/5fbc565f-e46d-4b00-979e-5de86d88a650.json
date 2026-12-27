@@ -362,6 +362,69 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d46e36a71d4a2f0198d9bb272f89ce2b8b910e2027f007ee9458e1325cd1137a",
+      "kind": "own-words",
+      "url": "https://www.akleg.gov/basis/get_documents.asp?docid=9486",
+      "date": "2026-01-26",
+      "date_precision": "day",
+      "passage": "House Bill 271 puts royalty relief in statute for the Kitchen Lights Unit of the Cook Inlet basin.",
+      "note": "Sponsor statement for HB 271 on Cook Inlet oil and gas royalties, as state representative.",
+      "subjects": [
+        "royalties",
+        "Cook Inlet"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "24890229f986e8a64ee438b2146a2d70e9502e9ab78fb7fca736d941a3c75443",
+      "kind": "own-words",
+      "url": "https://www.akleg.gov/basis/get_documents.asp?docid=9486",
+      "date": "2026-01-26",
+      "date_precision": "day",
+      "passage": "HB 271 is designed to increase both production and competition in Cook Inlet.",
+      "note": "Sponsor statement for HB 271 on Cook Inlet oil and gas production, as state representative.",
+      "subjects": [
+        "oil and gas production",
+        "Cook Inlet"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f6fe0a68ef674d69b787696c8b57da1a6fabf846157e5e5d91fd19346e89ab4",
+      "kind": "own-words",
+      "url": "https://www.akleg.gov/basis/get_documents.asp?docid=9486",
+      "date": "2026-01-26",
+      "date_precision": "day",
+      "passage": "The Kitchen Lights Unit’s current total royalty percentage is twenty-five percent, nearly nine percent higher than the average royalty percentages in similar units.",
+      "note": "Sponsor statement for HB 271 on Kitchen Lights Unit royalties, as state representative.",
+      "subjects": [
+        "royalties",
+        "Cook Inlet"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -480,6 +543,20 @@
       "found": 1,
       "at": "2026-12-24T06:20:34.257Z",
       "by": "stage5-step25"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Zack Fields\" Alaska state representative oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -807,6 +807,67 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4824948421cb47f325a9a6f17199eee9cfb236a7c30a94857c7ea5473c473656",
+      "kind": "own-words",
+      "url": "https://insideclimatenews.org/news/11092026/democrat-jon-rosenthal-runs-to-regulate-texas-oil-gas-industry/",
+      "date": "2026-09",
+      "date_precision": "month",
+      "passage": "I would never shut down an energy source in this state until we had a replacement for it.",
+      "note": "Interview with Inside Climate News as candidate for Texas Railroad Commission, on energy sources.",
+      "subjects": [
+        "energy sources",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "99a25a11da3eefda256b0d8947a9c8415503cb72f7378587e6e45361298a75af",
+      "kind": "own-words",
+      "url": "https://insideclimatenews.org/news/11092026/democrat-jon-rosenthal-runs-to-regulate-texas-oil-gas-industry/",
+      "date": "2026-09",
+      "date_precision": "month",
+      "passage": "I also have been very public saying I think we should embrace an all of the above approach to energy production in Texas.",
+      "note": "Interview with Inside Climate News as candidate for Texas Railroad Commission, on energy production.",
+      "subjects": [
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ed53b2f65472b3dd380d951ca7c4507233ca1b13b93aae567374948b772f02d1",
+      "kind": "own-words",
+      "url": "https://insideclimatenews.org/news/11092026/democrat-jon-rosenthal-runs-to-regulate-texas-oil-gas-industry/",
+      "date": "2026-09",
+      "date_precision": "month",
+      "passage": "Oil and gas is not going anywhere anytime soon. It’s the backbone of the economy. It’s the backbone of our energy infrastructure.",
+      "note": "Interview with Inside Climate News as candidate for Texas Railroad Commission, on oil and gas.",
+      "subjects": [
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -947,6 +1008,21 @@
       "found": 0,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jon Rosenthal\" Texas state representative oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.aol.com/articles/read-jon-rosenthals-democratic-platforms-150417745.html"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1333,6 +1333,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "35aaf42e83592fec62257ea0d63ac60ad482354ba9f4ce112f8d54e8a9b94242",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/kentucky-bill-weakening-miner-safety-210426570.html",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "What we’re incurring is in speaking with some of these mine operators off these small mines is, with requirement of two [METs], if one has to be off sick, family emergency — the entire mine has to shut down.",
+      "note": "Quoted in Kentucky Lantern article on their coal mine emergency technician bill, as state representative.",
+      "subjects": [
+        "coal mining",
+        "mine safety rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1416,6 +1437,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Blanton\" Kentucky state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

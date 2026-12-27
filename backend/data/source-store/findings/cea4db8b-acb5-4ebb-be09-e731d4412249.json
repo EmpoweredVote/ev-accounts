@@ -1241,6 +1241,67 @@
       }
     },
     {
+      "id": "dfa095089f12f3cfffa98bb4f2676fe90e0dd3a21d9ed0e6f82e1e08ea142747",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Elizabeth_Guzman#Campaign_themes",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This needs to start with the off-fossil fuels act, which starts a moratorium on new fossil fuel projects, and with changing Virginia code to allow for new renewable resource projects and for individuals to be able to sell their renewable energy back to the corporations.",
+      "note": "Their answer to a Ballotpedia questionnaire on Virginia's challenges, as candidate.",
+      "subjects": [
+        "moratorium on new fossil fuel projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "215527e2e9f4d9bcae6e5e0f97e2fd13ff9e18adfdf4cc98c4b4d1c3f1087430",
+      "kind": "own-words",
+      "url": "https://www.virginiascope.com/?p=4695",
+      "date": "2021-10-04",
+      "date_precision": "day",
+      "passage": "I support the Green New Deal because it is the only plan that calls for a complete moratorium on the burning of fossil fuels",
+      "note": "Virginia Scope report of a virtual forum on the Green New Deal, as delegate and candidate, about a moratorium on burning fossil fuels.",
+      "subjects": [
+        "fossil fuel moratorium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f958becfc8cf8f3632028ea83948122d16889524af21c84ba2d28389e4bb63b4",
+      "kind": "own-words",
+      "url": "https://www.virginiascope.com/?p=4695",
+      "date": "2021-10-04",
+      "date_precision": "day",
+      "passage": "We need to stop burning oil and fracking for natural gas altogether.",
+      "note": "Virginia Scope report of a virtual forum on the Green New Deal, as delegate and candidate, about oil and fracking.",
+      "subjects": [
+        "fracking",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
       "id": "6a0d5360d61eee8cc14402ec86480f3788d3090e324f32545b14dfdac63df86c",
       "kind": "record",
       "url": "https://legiscan.com/VA/rollcall/SB65/id/945208",
@@ -1409,6 +1470,22 @@
       "found": 0,
       "at": "2026-12-24T06:44:31.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Elizabeth Guzman\" Virginia state representative oil gas coal drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://ballotpedia.org/Elizabeth_Guzman",
+        "blocked: https://ivoterguide.com/candidate/37125/race/18949/election/1312"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -2111,6 +2111,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "63e9366956c460efdb6a6ea1fd79c95df7476601d42c99c440a26b3e2185a9a6",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/2024/02/27/legislature-coal-mines-in-utah/",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "passage": "Utah is an all of the above (energy) state interested in innovation and applying new technical technologies where they make sense.",
+      "note": "Deseret News, speaking in a House committee on their HB224 about coal-fired power plants.",
+      "subjects": [
+        "all of the above",
+        "coal plants"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d225057ba26aa0d7ec6571f544ce302e06f607af23565adcf2c045e1123990b5",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/2024/02/27/legislature-coal-mines-in-utah/",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "passage": "I believe that in the long run, we are going to be able to sell this power that’s dispatchable into markets and states around us who make alternative decisions to ours.",
+      "note": "Deseret News, speaking in a House committee on their HB224 about Utah coal plants.",
+      "subjects": [
+        "coal power",
+        "dispatchable energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2220,6 +2262,21 @@
       "found": 0,
       "at": "2026-12-24T08:28:17.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Scott Sandall\" Utah state senator oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/57925/race/16229/election/882"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

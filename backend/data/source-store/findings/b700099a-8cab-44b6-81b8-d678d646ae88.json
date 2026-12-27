@@ -2103,6 +2103,88 @@
           "sha256": "008eab5d28d20ba5d9c6d18385c0030515996fe901db26019b4750ca2167cf1c"
         }
       }
+    },
+    {
+      "id": "6c59d19b386977055eb687c147676448a9d25c73a3beaae36c6e743950d9a5e4",
+      "kind": "own-words",
+      "url": "https://www.murphy.senate.gov/newsroom/press-releases/murphy-the-oil-industry-doesnt-drill-to-be-patriotic-they-drill-to-make-money",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "passage": "And so, it just isn't true that there's a path to American energy security simply by drilling for more oil in the United States.",
+      "note": "Senate floor remarks on their Senate site, about domestic oil drilling and energy independence, as senator.",
+      "subjects": [
+        "oil drilling",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3eda3fc81a7eb0fe78064dd88cfabecc21f3483e9cde558130cef7a5c417167f",
+      "kind": "own-words",
+      "url": "https://www.murphy.senate.gov/newsroom/press-releases/murphy-the-oil-industry-doesnt-drill-to-be-patriotic-they-drill-to-make-money",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "passage": "You know how you do make this country energy independent? Investing in renewables.",
+      "note": "Senate floor remarks on their Senate site, about energy independence, as senator.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5b410493cbaf5c26f0982090c5ad75e07244de5f913e6f87e23e95bd86e6d0f0",
+      "kind": "own-words",
+      "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-and-murphy-join-new-england-senate-delegation-to-introduce-new-england-offshore-drilling-ban",
+      "date": "2018-01-11",
+      "date_precision": "day",
+      "passage": "Trump’s priorities are completely backwards – he’s putting the interests of the oil and gas industries ahead of my constituents, and I will do everything I can to reverse this policy",
+      "note": "Joint press release with Sen. Blumenthal on the proposal to expand offshore oil and gas leasing, as senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6c45cfff0e2c8e6151bfdb90f907436bd2621507fb8eb4aa7edbf1d776c227da",
+      "kind": "own-words",
+      "url": "https://www.murphy.senate.gov/newsroom/press-releases/murphy-statement-on-passage-of-resolution-reinstating-methane-emissions-standards",
+      "date": "2021-04-28",
+      "date_precision": "day",
+      "passage": "Methane and other super pollutants have devastating effects on our climate, and reinstating regulations on methane emissions from the oil and gas industry is a quick, affordable way to make a big difference",
+      "note": "Senate press release on methane standards for oil and gas, as senator.",
+      "subjects": [
+        "methane rules",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2196,6 +2278,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Christopher Murphy\" Connecticut U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

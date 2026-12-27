@@ -3543,6 +3543,47 @@
           "sha256": "38274900933ccd7c1e31532e908779e7150885ac8b0e3f946201c18f605f08be"
         }
       }
+    },
+    {
+      "id": "5d7c192d8372241d2855de22768a1165c12eb5d2338b59c461571bceca95578f",
+      "kind": "own-words",
+      "url": "https://www.merkley.senate.gov/merkley-wyden-bonamici-salinas-dexter-bynum-demand-trump-reverse-plan-to-open-new-offshore-oil-and-gas-leases",
+      "date": "2025-10-31",
+      "date_precision": "day",
+      "passage": "Expanded oil and gas leasing poses risks to the health and livelihoods of our constituents, jeopardizes our tourism, fishing, and recreation economies, and threatens the marine life that inhabits our coastlines.”",
+      "note": "Joint letter to the President and Interior Secretary on new offshore oil and gas leases, posted on the senator's site. Signed paper.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6191ded587573e2b1a2bc6acfb15e03d84d093d9082f4b3e82c54e36e5dfc5bf",
+      "kind": "own-words",
+      "url": "https://www.merkley.senate.gov/merkley-wyden-bonamici-salinas-dexter-bynum-demand-trump-reverse-plan-to-open-new-offshore-oil-and-gas-leases",
+      "date": "2025-10-31",
+      "date_precision": "day",
+      "passage": "There is no justification for opening vast swaths of our oceans to leasing when existing leases remain largely unused, while imposing mounting environmental and economic costs on coastal communities.”",
+      "note": "Joint letter to the President and Interior Secretary on new offshore oil and gas leases, posted on the senator's site. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3669,6 +3710,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jeff Merkley\" Oregon U.S. Senate oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

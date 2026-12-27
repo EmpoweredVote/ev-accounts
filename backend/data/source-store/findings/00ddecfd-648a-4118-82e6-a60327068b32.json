@@ -694,6 +694,26 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5c7a7dc23a19e8411fc462e683701d273d9817ac68a038e3a0cd1c85cc55f113",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/housedemocrats/Documents/PRESS%20RELEASE%20Offshore%20Drilling%20Ban%20Passes%20Oregon%20House.pdf",
+      "date": "2019-03-19",
+      "date_precision": "day",
+      "passage": "The potential and irreversible effects of oil pollution on marine ecosystems and maritime economies do not warrant the questionable, short-term benefits that might be gained from offshore oil and gas exploration.",
+      "note": "Quoted in House press release on Senate Bill 256, the offshore drilling ban, as chief sponsor.",
+      "subjects": [
+        "offshore drilling ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -822,6 +842,20 @@
       "found": 0,
       "at": "2026-12-24T08:49:22.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Gomberg\" Oregon state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

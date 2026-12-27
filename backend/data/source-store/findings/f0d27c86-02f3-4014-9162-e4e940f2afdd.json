@@ -2134,6 +2134,26 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cd9cabed3d52ca6a3e9e447f5edeec820fc1bf8dd8a9e5c81d3435ceabf94219",
+      "kind": "own-words",
+      "url": "https://lahood.house.gov/2025/5/lahood-s-community-reclamation-partnerships-act-passes-the-house",
+      "date": "2025-05-13",
+      "date_precision": "day",
+      "passage": "The Community Reclamation Partnerships Act amends the Surface Mining Control and Reclamation Act of 1977 to enable states to partner with non-governmental entities to reclaim abandoned mine sites and facilitate acid mine drainage cleanup across the country.",
+      "note": "LaHood statement in a House press release on cleanup of abandoned coal mines.",
+      "subjects": [
+        "abandoned coal mines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2213,6 +2233,21 @@
       "found": 5,
       "at": "2026-12-23T03:26:29.053Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Darin LaHood\" Illinois Congress oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/128760/darin-lahood/29/energy?s=date"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

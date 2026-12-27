@@ -769,6 +769,69 @@
           "sha256": "173a70a2ed79a5c6a44b92147b524b5bf0b6d9b01387be9f6ff3842dfcb22d10"
         }
       }
+    },
+    {
+      "id": "0115d2b474e4fb795039b9e88f505fcb6c4e11f01c944bd443d0d501c4f41670",
+      "kind": "own-words",
+      "url": "https://mikekennedy.house.gov/issues/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I support an all-of-the-above energy approach that embraces American oil, natural gas, nuclear, geothermal, and all other energy production. I also recognize that energy independence is critical to keeping costs low for families and businesses.",
+      "note": "Energy issue page of the congressman's office site, as representative.",
+      "subjects": [
+        "all of the above",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2841ad11a1fe2d7e921da5df39e10f9baec4338b194655a5d622c6c2f4d76532",
+      "kind": "own-words",
+      "url": "https://mikekennedy.house.gov/issues/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I strongly support Utah’s efforts to expand energy development and believe states, not Washington bureaucrats, are best positioned to manage their resources safely and effectively. I am committed to cutting unnecessary regulations, streamlining permitting, and advancing policies that strengthen domestic production, protect jobs, and ensure America remains energy secure.",
+      "note": "Energy issue page of the congressman's office site, as representative.",
+      "subjects": [
+        "energy development",
+        "permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "745d816a3253f12ba1d27103647e5f8039cf5eb924bf324e727a069fb2e78fc6",
+      "kind": "own-words",
+      "url": "https://mikekennedy.house.gov/media/press-releases/rep-kennedy-leads-bill-keep-american-energy-permitting-track",
+      "date": "2026-03-20",
+      "date_precision": "day",
+      "passage": "America needs an all-of-the-above energy strategy, and that starts with a government that can keep up with demand. The License to Drill Act will streamline permitting so our critical energy projects stop waiting on Washington and start delivering the domestic production this country needs to remain independent and secure.",
+      "note": "Statement in congressman's office press release introducing the License to Drill Act on drilling permits, as representative.",
+      "subjects": [
+        "drilling permits",
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -824,6 +887,20 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.264Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Kennedy\" Utah Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

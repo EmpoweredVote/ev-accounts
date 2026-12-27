@@ -1124,6 +1124,46 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ffa03f63ec2a08c695d982d39865d50fe3eae015f689d734ad67e9d6e959f4e8",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/eastern-ky-deserves-pro-coal-100203248.html",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "passage": "For decades afterward, affordable Kentucky coal gave this state a competitive edge.",
+      "note": "Courier Journal opinion column under their name on Eastern Kentucky coal policy, as state senator.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0dba7dfc72c29170e3cf699679d62b2fa2b86aef0f21119c3e006eef5eeee696",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/eastern-ky-deserves-pro-coal-100203248.html",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "passage": "Eastern Kentucky did not just power this commonwealth. It powered a nation.",
+      "note": "Courier Journal opinion column under their name on coal policy for Eastern Kentucky, as state senator.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1239,6 +1279,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brandon Smith\" Kentucky state senator oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

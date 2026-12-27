@@ -1479,6 +1479,47 @@
           "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
         }
       }
+    },
+    {
+      "id": "85e099f1dcdecf649b33952ea7da60f6634605ad68a0194db9e450ec122f8d07",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/5300/Irvin-Releases-Statement-on-Governors-2019-20-Budget-Address-?SiteID=1",
+      "date": "2019-02-05",
+      "date_precision": "day",
+      "passage": "Considering the industry already pays a substantial impact fee on top of the standard taxes and fees all businesses in the state pay, his request to tax drillers even more would be counterproductive.",
+      "note": "Statement on the governor's 2019-20 budget address, on taxing natural gas drillers, as representative.",
+      "subjects": [
+        "drilling tax",
+        "impact fee"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "efea67969a51db594a5b8669888b78a914dfb4f895ac31988fe36c2f9a4ee197",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/5300/Irvin-Releases-Statement-on-Governors-2019-20-Budget-Address-?SiteID=1",
+      "date": "2019-02-05",
+      "date_precision": "day",
+      "passage": "The drilling industry has brought many high-paying, direct-industry jobs to the state, not to mention the many jobs derived from ancillary businesses that support the industry.",
+      "note": "Statement on the governor's 2019-20 budget address, on the drilling industry, as representative.",
+      "subjects": [
+        "natural gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1627,6 +1668,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rich Irvin\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

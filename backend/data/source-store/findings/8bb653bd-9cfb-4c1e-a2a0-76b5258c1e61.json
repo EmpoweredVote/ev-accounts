@@ -1700,6 +1700,48 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "9b5afa1cec148d22e08530d2646751617a48547f1ff47cebbec01ffbf02ccbb6",
+      "kind": "own-words",
+      "url": "https://crane.house.gov/issues/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Rep. Crane understands American energy dominance improves national security and lowers costs for families. Throughout his tenure, he has supported policies that expand domestic production, prioritize reliable energy sources, and reduce government interference.",
+      "note": "Energy issues page on Rep. Crane's office site, about domestic energy production, as a U.S. Representative.",
+      "subjects": [
+        "energy dominance",
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1143a0b1b461f702dd68d2862c41518a815c9338f2ff865adc431878656e38e9",
+      "kind": "own-words",
+      "url": "https://crane.house.gov/issues/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "He has also worked to block federal EV mandates, stop unpopular wind and solar subsidies, and expand oil and gas leasing at home. Rep. Crane remains focused on restoring American energy independence and protecting consumers from costly federal overreach.",
+      "note": "Same energy page on Rep. Crane's office site, about oil and gas leasing, as a U.S. Representative.",
+      "subjects": [
+        "oil and gas leasing",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1784,6 +1826,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.272Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Elijah Crane\" Arizona Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

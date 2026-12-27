@@ -835,6 +835,27 @@
           "sha256": "57f1f50dee81a644f95e0ae86dc775097c126661bd56878eb64ec0d586b1e90b"
         }
       }
+    },
+    {
+      "id": "d0706594bdacd4c78826ba736d416ca30f11256a6da417a266208576f35b842d",
+      "kind": "own-words",
+      "url": "https://www.repmikearmanini.com/News/36400/Latest-News/Armanini-Announces-More-Than-$1-Million-in-Natural-Gas-Impact-Fees-for-Legislative-District",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "passage": "“Impact fees provide an economic stimulus to communities affected by natural gas drilling,” said Armanini.",
+      "note": "Statement in their office news release on natural gas impact fees for the 75th District, as state representative.",
+      "subjects": [
+        "natural gas drilling",
+        "impact fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -968,6 +989,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Armanini\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/52856/race/1839/election/948"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1623,6 +1623,88 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0042336aa20913e77aaffe39a7fa09fb1f8af5ffede26c9318615fdef87f462c",
+      "kind": "own-words",
+      "url": "https://letlow.house.gov/issues/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I've repeatedly voted to remove Biden-era regulations on oil and gas, and have supported efforts to boost domestic production and lower gas prices for Louisianans.",
+      "note": "Representative's office site, Energy issues page.",
+      "subjects": [
+        "oil and gas regulation",
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fc1d4fb3f87fb7a9c515d9aef8ba20223a637238f98b014d908949d4138bd18a",
+      "kind": "own-words",
+      "url": "https://letlow.house.gov/issues/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I also opposed President Biden's excessive focus on unproven Green New Deal energy projects, and support President Trump's work to expand drilling and boost our Louisiana energy.",
+      "note": "Representative's office site, Energy issues page.",
+      "subjects": [
+        "drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c1b4e0e328041172255a3ba46262a0ff0faaf7ceba88bb8da91b5246800d6dc5",
+      "kind": "own-words",
+      "url": "https://www.julialetlow.com/post/oil-gas-workers-association-endorses-julia-letlow-for-u-s-senate",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "passage": "In the U.S. Senate, I will always fight to protect their jobs, expand American energy production, and stand with President Trump to unleash our full energy potential.",
+      "note": "Campaign site release on an oil and gas workers endorsement, as Senate candidate.",
+      "subjects": [
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2d903e338050bc5d0d6574c287c5121f3a4ac44428a3e31845e5fca9cb9dcbdd",
+      "kind": "own-words",
+      "url": "https://www.julialetlow.com/post/oil-gas-workers-association-endorses-julia-letlow-for-u-s-senate",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "passage": "Rep. Letlow has made energy policy a central part of her campaign, consistently advocating for an all-of-the-above strategy that prioritizes oil, gas, and LNG production while cutting federal red tape and opposing policies that threaten Louisiana jobs.",
+      "note": "Their campaign site, on their energy policy as Senate candidate.",
+      "subjects": [
+        "all of the above",
+        "oil gas LNG"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1743,6 +1825,21 @@
       "found": 1,
       "at": "2026-12-23T07:37:20.266Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Julia Letlow\" Louisiana Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.localcandidates.org/politicians/julia-letlow"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

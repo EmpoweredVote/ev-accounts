@@ -1504,6 +1504,48 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "887a614f5a8f29fd9969f1ac51208ae57aa1240fe718675639bde83fb25344a6",
+      "kind": "own-words",
+      "url": "https://hoyle.house.gov/media/press-releases/congresswoman-val-hoyle-opposes-hr-1-polluters-over-people-act",
+      "date": "2023-03",
+      "date_precision": "month",
+      "passage": "As we transition to a clean energy future, I refuse to sacrifice the integrity of our environmental standards for the benefit of big oil and gas companies who are already making record-shattering profits.",
+      "note": "Their press release on their House site opposing H.R. 1, as a representative.",
+      "subjects": [
+        "oil and gas",
+        "H.R. 1"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "60ed2011dcab89d5f7553f39f2789d72b3996c18227fb3feffff039082bb3dd4",
+      "kind": "own-words",
+      "url": "https://hoyle.house.gov/media/press-releases/congresswoman-val-hoyle-opposes-hr-1-polluters-over-people-act",
+      "date": "2023-03",
+      "date_precision": "month",
+      "passage": "Instead, it would give away rights to our public lands and waters to big oil and gas corporations at cut-rate prices.",
+      "note": "Text of their House office press release on H.R. 1, about leasing public lands and waters.",
+      "subjects": [
+        "public lands leasing",
+        "H.R. 1"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1575,6 +1617,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Val Hoyle\" Oregon Congress oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://sierraclub.org/oregon/val-hoyle-cd-04-2022"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -2684,6 +2684,90 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "333c45ef0ee7cf394c7f7250a2ac272ccfd0dd00ed20b8b1319f3be66e3443f0",
+      "kind": "own-words",
+      "url": "https://dallasnews.com/opinion/commentary/2022/03/17/bidens-war-on-us-energy",
+      "date": "2022-03-17",
+      "date_precision": "day",
+      "passage": "The U.S. has the potential to be a lead exporter of oil and natural gas, but in order to do so, Biden must end his war on American energy.",
+      "note": "Column in The Dallas Morning News on domestic oil and gas production, as U.S. Representative.",
+      "subjects": [
+        "oil and gas production",
+        "exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "26e97e1e989547baf7a94b791226252133062745f02df9d5008523cac52ccc64",
+      "kind": "own-words",
+      "url": "https://dallasnews.com/opinion/commentary/2022/03/17/bidens-war-on-us-energy",
+      "date": "2022-03-17",
+      "date_precision": "day",
+      "passage": "Biden could have prevented this energy crisis by easing burdensome environmental regulations on private companies and streamlining the permitting process for oil and natural gas pipelines domestically.",
+      "note": "Column in The Dallas Morning News on energy production and pipeline permitting, as U.S. Representative.",
+      "subjects": [
+        "permitting",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "636e80a3a075e7f0823a81ac78cfb5b9024eebcf5658038c4ac5d102b7f50561",
+      "kind": "own-words",
+      "url": "https://dallasnews.com/opinion/commentary/2022/03/17/bidens-war-on-us-energy",
+      "date": "2022-03-17",
+      "date_precision": "day",
+      "passage": "Instead of proactively encouraging American oil production, congressional Democrats and the Biden administration are pushing to advance their Green New Deal agenda and weaken our energy dominance.",
+      "note": "Column in The Dallas Morning News on American oil production, as U.S. Representative.",
+      "subjects": [
+        "oil production",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6532fd53b05a0ff189f4c199f3cd4401635bc35637064337e2d9ddd20cdc4ba9",
+      "kind": "own-words",
+      "url": "https://williams.house.gov/media-center/press-releases/rep-williams-on-biden-administration-s-latest-attack-on-american-energy",
+      "date": "2021-12-03",
+      "date_precision": "day",
+      "passage": "From canceling the Keystone XL pipeline to halting new oil and gas leases on federal lands, no Administration has ever gone to such drastic lengths to destroy good paying jobs and make the United States more reliant on foreign energy.",
+      "note": "Congressman's press release on a letter about crude oil export limits and federal oil and gas leases, as U.S. Representative.",
+      "subjects": [
+        "federal leases",
+        "oil exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2751,6 +2835,22 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.237Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Roger Williams\" Texas Congress oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/50112/roger-williams/29/energy",
+        "blocked: https://projects.propublica.org/represent/members/W000816/bills-for-category/energy/116"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

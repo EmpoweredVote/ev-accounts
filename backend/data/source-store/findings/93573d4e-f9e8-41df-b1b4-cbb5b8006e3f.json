@@ -820,6 +820,90 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "e40d3cd1853b63ff5bd3f72f40a2b7db93ec8a54a28514a32098f4710f30ef4e",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-votes-pass-protecting-american-energy-production-act",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "Radical environmentalists want to gut domestic energy production and hand control to China and OPEC. This bill ensures we keep the lights on, costs low, and jobs here at home.",
+      "note": "House office press release on a bill barring a presidential ban on fracking, as representative.",
+      "subjects": [
+        "fracking",
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8a21f74e2008f533d41022c8d5c9146cc6da46ad073a0ce00868c94f4ce9ec82",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-votes-pass-protecting-american-energy-production-act",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "Energy security is national security. Shutting down American energy doesn’t just kill jobs—it makes us dependent on foreign adversaries who want to see us fail",
+      "note": "House office press release on a bill barring a presidential ban on fracking, as representative.",
+      "subjects": [
+        "fracking",
+        "energy security"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "381524bd8d33c56d443f1216add39573714260ff08ccdba07d2a3ad58a46f0c1",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-votes-block-burdensome-bureau-ocean-energy-management",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "passage": "Instead of creating unnecessary roadblocks, we should be empowering American companies to provide affordable energy and create jobs. I’m standing up for hard-working Americans who would bear the cost of this needless regulation.",
+      "note": "House office press release on blocking an offshore oil and gas reporting rule, as representative.",
+      "subjects": [
+        "offshore oil and gas",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "53c61776ea2338b9a850c4d8156d376cc9c288b05ff704c85eaf58998d5965dc",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/issues/energy-independence-and-security",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Pat supports an all-of-the-above energy strategy that leverages America’s natural resources and drives innovation in renewables and nuclear power. By prioritizing domestic energy production, we can lower costs, create jobs, and reduce reliance on foreign adversaries.",
+      "note": "House office issues page on energy independence and security.",
+      "subjects": [
+        "all of the above",
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -872,6 +956,21 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.232Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Pat Harrigan\" North Carolina Congress oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/29635/embed"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }
