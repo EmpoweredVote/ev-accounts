@@ -1,6 +1,29 @@
 {
   "politician_id": "10d72f20-7b94-41b7-befa-aeb8fecfb357",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c4732d5601ed9e0626e675f898ffb0c5087f50a15940c15e840114c78c8f201e",
+      "kind": "record",
+      "url": "https://www.bendsource.com/news/localnews/city-of-bend-to-prohibit-concealed-carry-in-some-city-buildings/",
+      "date": "2026-01-07",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "proposed, at a Bend City Council meeting, a city ordinance to end the license holders' exception for guns in three city buildings (first reading passed without a No vote on 2026-02-18).",
+      "local_record": true,
+      "note": "proposed, at a Bend City Council meeting, a city ordinance to end the license holders' exception for guns in three city buildings (first reading passed without a No vote on 2026-02-18). The page says: the idea for the ordinance came from Councilor Mike Riley, with Councilor Megan Perkins signing on with an “enthusiastic yes,” she said.",
+      "subjects": [
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +95,21 @@
       "found": 0,
       "at": "2026-12-24T11:54:41.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 9 pages listed, 3 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T03:43:34Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)"
     }
   ]
 }
