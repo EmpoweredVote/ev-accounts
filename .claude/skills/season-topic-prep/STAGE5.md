@@ -454,6 +454,10 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   MN SF 4067, amendment A50: 34 senators voted to keep the assault-weapon and magazine sales ban, and 16 moved to
   that rung. For each multi-subject bill look in the journal for such amendments. Store the amendment as its own
   instrument with `against_bill: true`: a Nay on the amendment is a vote for the part.
+  **It also places people on a bill with one subject** (voting-rights, 2026-12-27). A No on a photo ID bill shows only
+  opposition, but a Yes on a failed amendment that rewrote its ID list placed 14 people. Do this
+  before searching by name. Read the amendment against the printing its page and line numbers name (the journal says
+  which, for example "house committee printing"), never the enrolled bill, whose lines differ.
 - **What counts as evidence** (Chris Andrews, 2026-12-22): the person's own words, words they signed, or an act they
   took. Never someone else's description: a reporter, a group's list, or minutes that paraphrase a speaker (the
   clerk's words). A person with only such accounts is recorded as nothing found, and the entry says so.
@@ -462,6 +466,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   does not catch this, because the reporter's words are on the page too. The passage must give the rung by itself: 16 seats
   were held because the quote was too short, vague or joined from pieces. Call a page a reprint only after reading
   it: three "reprints" were answers given to that site.
+  Open the whole page again before you place anyone on a quote saved earlier (voting-rights, 2026-12-27): of eight people
+  whose saved quotes spoke against photo ID, three accepted some photo ID elsewhere in the same speech or in a later one.
 - **Prove an act with the official record.** News only locates an act or names a person. For a council, look for its
   minutes by meeting date before searching member by member, and note for each vote: own item or consent list, own
   motion or a citizens' petition. Take the final-passage roll call, not a news tally (Seattle CB 120369 in 2022:
