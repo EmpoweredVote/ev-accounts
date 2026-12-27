@@ -202,6 +202,26 @@
           "sha256": "5caf42c134a5858ba12beadc500a21c4511ac5524efaadbc2277112736a74759"
         }
       }
+    },
+    {
+      "id": "d4dee5b28e6e9015b5ce21c0b515aca775c797a4ed0f019105fbebff0f64969c",
+      "kind": "own-words",
+      "url": "https://nevadasagebrush.com/2026/11/03/students-voice-affordability-and-employment-concerns-in-town-hall/",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "People, especially my opponent, want to make you believe that you can’t have secure borders and humane immigration enforcement at the same time,",
+      "note": "Said at a campus town hall before the November 2026 election, as quoted in a student newspaper. The date is the day of the story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -303,6 +323,20 @@
       "found": 1,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

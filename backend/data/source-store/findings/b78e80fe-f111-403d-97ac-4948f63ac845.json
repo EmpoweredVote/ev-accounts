@@ -106,6 +106,26 @@
         "fetched_at": "2026-12-22T23:50:45.205Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4520164edc9362c316316bbeabe9bb8d094131fca743bce3184c17651b63c66b",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/amp/politics/senate-confirms-brooke-rollins-as-trumps-agriculture-secretary-as-tariffs-and-deportations-loom",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "passage": "The president's vision of a secure border and a mass deportation at a scale that matters is something I support",
+      "note": "Said at the Senate hearing on the nomination as Secretary of Agriculture, as quoted in a news story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -256,6 +276,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

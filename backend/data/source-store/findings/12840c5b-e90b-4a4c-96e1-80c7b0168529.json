@@ -69,6 +69,26 @@
         "fetched_at": "2026-12-27T16:57:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "e0e6679dc19073f8d5d15de26e944abfaf406e9aa76286d78b53394f284b7c28",
+      "kind": "own-words",
+      "url": "https://www.leticiaforcongress.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Safe neighborhoods. Secure borders. Equal justice.",
+      "note": "Priorities page of the campaign site, under \"Public Safety & Immigration\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -163,6 +183,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

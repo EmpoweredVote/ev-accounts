@@ -333,8 +333,9 @@ describe('planRefresh — what a refresh would change', () => {
     expect(p.remove.map((e) => e.id)).toEqual(['https://b#2']);
     expect(p.sources).toEqual(['https://a', 'https://c']);
   });
-  it('🔴 a person\'s human-verified citation is kept, and its URL stays in sources', () => {
-    const human = ev('https://h', 0, '[Human verified during review]', 'human-review-1234');
+  // Both prefixes: 'human-review-' is the one used until 2026-12-27.
+  it.each(['quote-checked-1234', 'human-review-1234'])('🔴 a citation added by hand (%s) is kept, and its URL stays in sources', (batch) => {
+    const human = ev('https://h', 0, 'the exact words', batch);
     const p = planRefresh({ ...stored, sources: [...stored.sources, 'https://h'], evidence: [...stored.evidence, human] }, proposed);
     expect(p.remove).toEqual([]);
     expect(p.keptHuman.map((e) => e.id)).toEqual(['https://h#0']);

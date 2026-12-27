@@ -142,6 +142,26 @@
         "fetched_at": "2026-12-26T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a8c83a320ac83369b6164fc1fde2bc73265dc2e63f7706b116c14fc2a5ef0221",
+      "kind": "own-words",
+      "url": "https://www.hometownsource.com/psa/second-congressional-district-candidate-questionnaire/article_bf3d9de4-5040-4b1d-87f4-ab8fdfe3ebd2.html",
+      "date": "2026-10-02",
+      "date_precision": "day",
+      "passage": "In order to make a more effective immigration system, we need to secure our southern border and fully fund our legal immigration system so immigration lawyers and judges can process asylum and immigration cases faster, and create new pathways to citizenship.",
+      "note": "Own written answer to a newspaper's questionnaire for the U.S. House race.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -263,6 +283,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

@@ -104,6 +104,48 @@
         "fetched_at": "2026-12-27T10:32:08Z",
         "method": "api"
       }
+    },
+    {
+      "id": "38bed8daaa6d1030fcbfe2131ec105e14af4a32ce6068c36862f6a389e426358",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2005/roll031.xml",
+      "date": "2005-02-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "REAL ID Act of 2005 (H.R. 418), a bill on driver's licenses, asylum and a border fence",
+      "note": "ACT: voted Yes in the House on final passage of H.R. 418, passed 261 to 161. The bill (H.R. 418, \"REAL ID Act of 2005\", 109th Congress), as its title says: \"to establish and rapidly implement regulations for State driver's license and identification document security standards, to prevent terrorists from abusing the asylum laws of the United States, to unify terrorism-related grounds for inadmissibility and removal, and to ensure expeditious construction of the San Diego border fence\". On asylum: \"The burden of proof is on the applicant to establish that the applicant is a refugee\"; the applicant must show that a protected ground \"was or will be a central reason for persecuting the applicant\"; a judge may ask for evidence which \"corroborates otherwise credible testimony\", and it \"must be provided unless the applicant does not have the evidence and cannot reasonably obtain the evidence\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "21811cba54c760743bccb120bc3f3ae37116a4ee07b7c873799647fcb47e79d6",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2005/roll661.xml",
+      "date": "2005-12-16",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "H.R. 4437 (2005), a bill on border security, immigration crimes and removal",
+      "note": "ACT: voted Yes in the House on final passage of H.R. 4437, passed 239 to 182. The bill (H.R. 4437, \"Border Protection, Antiterrorism, and Illegal Immigration Control Act of 2005\", 109th Congress) is a long bill on border security, crimes, detention, removal, employers and a border fence. Section 407 widens fast-track removal: it \"shall apply\" to a person not from a neighbouring country who was not admitted and \"is apprehended within 100 miles of an international land border of the United States and within 14 days of entry\". Section 407 does not change the screening of people who say they fear persecution.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -206,6 +248,20 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 2,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

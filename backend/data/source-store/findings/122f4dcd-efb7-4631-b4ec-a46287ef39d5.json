@@ -591,6 +591,27 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "d87cfd8b1329013c0f191f7f3cea55e43841eefeea8dd814661f482a36616d64",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/1996/roll089.xml",
+      "date": "1996-03-21",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "H.R. 2202 (1996), a bill on border control, removal, legal immigration and asylum",
+      "note": "ACT: voted No in the House on final passage of H.R. 2202, passed 333 to 87. The bill (H.R. 2202, \"Immigration in the National Interest Act of 1995\", 104th Congress) is a long bill on border control, crimes, removal, employers, legal immigration and benefits. Its asylum part lets a person apply \"whether or not at a designated port of arrival\", but not when the application was not \"filed within 180 days after the alien's arrival in the United States\", and not when the person may be sent to a third country with a full and fair asylum procedure.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -710,6 +731,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

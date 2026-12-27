@@ -358,6 +358,26 @@
           "sha256": "1b28d72b2753920685fb39b2bd2b9ac692fccaef9cd200444a309274514dc425"
         }
       }
+    },
+    {
+      "id": "5f7be527b0f702a8baa4ddd9b235b8360af61ee60114eb60de96a7613537e2b5",
+      "kind": "own-words",
+      "url": "https://stylemagazine.com/news/2026/mar/17/congressman-christian-menefee-visits-houston-immigration-detention-facility-calls-for-reform/",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "passage": "Americans agree that violent criminals should be deported and that border communities deserve protection. But what the Trump administration is doing goes far beyond that,",
+      "note": "Quoted in a news story on a visit to an immigration detention center in Houston.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -499,6 +519,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ],
   "set_aside": [

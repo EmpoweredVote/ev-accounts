@@ -235,6 +235,13 @@ searcher only runs them. A script takes every result from the saved session, cra
 for every person of the run on every page. Run 3 searchers at a time: more gave "too_many_requests", which looks like "nothing found".
 Finding words is not placing people: of 7 found people who already had a rung, 3 got words that give it again. And it finds little
 where nothing was found before: 3 of 40 border-state officials, 0 of 40 in other states, 1 of 40 local. Test 40 before you search a whole group.
+New federal people are the exception: 28 of 47 had evidence that counts (step 37, 2026-12-27; mostly winners of the November election, on their own sites). Four more lessons of step 37:
+- **A questionnaire paper prints many candidates.** Check whose section the words stand in before you copy them. One line of a
+  District 7 paper stood under another candidate, not the one searched for.
+- **Someone returning to Congress has old votes.** Read the roll calls of their first terms at clerk.house.gov; `bill-text` does not hold those old bills.
+- **Read the robots file before the first request to any host, a legislature's too.** Oklahoma's bars our tools; files were taken before
+  it was read, then deleted unused.
+- **A reprint is not the source.** If the person's own site bars us, list the page for the runner; do not cite the copy on a voter guide.
 
 🔴 **A bill scan reads titles, and a tax bill's title may not name the subject.** Virginia HB 1579 (2025), a gas extraction tax,
 is titled "License taxes; local gas road improvement". Put the tax's own names in the topic's `scan_bills.py` list.
@@ -1331,6 +1338,8 @@ When a person's findings are exactly a colleague's, use the colleague's checked 
   two that passed both checks in round 5 (7377cc55, e6ed11d7). Not covered: a bill described in a sentence that cites
   only the person's own words, from the finding's note (Otterstrom, Cox's SAVE Act line); a word test for that refused
   context the checkers rightly passed and still missed two of three known cases, so the checker keeps it.
+- **End a quotation without its own full stop** (`lintSummary`, 2026-12-27): write `"secure the border".` The page adds the marker and a full
+  stop, so `border."` prints as `border." [1].` Step 3 now refuses it; 13 texts of border-security had it, 4 found before they were final.
 - **Disagreements are one-person cases** (2026-12-11; from 2026-12-01 they went to the runner as `review`). When one
   Claude check passes a summary and the other fails it, and no other check failed, the verdict is `withheld`: not
   shown, nothing written, and the run does not stop. `summary-write.ts` adds the person to `one-person-cases.tsv`
@@ -1498,7 +1507,7 @@ cannot confirm (`below-threshold`), in this order:
 - 🔴 **Read everything the page says about the person, not only the quote.** On 2026-12-26 the page of a confirmed quote also
   reported an older, stricter signed form that three searches had missed. Give both acts to the blind readers.
 - **Quote seen, and still not confirmable:** `approve-batch.ts --hand-checked "Name" --hand-quote "Name" "exact words"`. Always
-  give the words: the profile prints them. Without them it stores and prints "Human verified during review". Either way
+  give the words: the profile prints them. Without them it stores and prints "Quote checked". Either way
   write in the TRAIL that Claude opened the page, when, and under which yes.
 - 🔴 **Barred by robots, refused, or a sign-in or human check:** do not try another way. Put it on the list below, hold only
   what rests on that page, and go on. Never ask Chris page by page: the list goes out once, when the topic is done.

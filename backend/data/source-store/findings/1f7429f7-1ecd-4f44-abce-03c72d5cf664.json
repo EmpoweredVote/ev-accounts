@@ -468,6 +468,26 @@
         "fetched_at": "2026-12-27T08:14:20.053Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a45aa11d4359ec5c638214912f20e04b6a6b8aba619ff3e2fade9419be1c9b0c",
+      "kind": "own-words",
+      "url": "https://945wpti.iheart.com/content/2018-06-20-gov-roy-cooper-recalls-nc-national-guard-members-from-border/",
+      "date": "2018-06-19",
+      "date_precision": "day",
+      "passage": "The cruel policy of tearing children away from their parents requires a strong response, and I am recalling the three members of the North Carolina National Guard from the border.",
+      "note": "Statement of the governor of North Carolina on calling back National Guard members from the border, as quoted in a news story of 2018-06-20.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -607,6 +627,20 @@
       "found": 3,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

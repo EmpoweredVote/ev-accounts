@@ -1,6 +1,27 @@
 {
   "politician_id": "851d83ef-ae51-47cd-84c7-cffbdac87cd3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0518d2caf8c1088a76b44b2478462b33b2dd9f9df1eed9db15e2769ae7d4bd6b",
+      "kind": "own-words",
+      "url": "https://www.thedigitalfreepress.com/post/ohio-10th-district-voter-guide-turner-knickerbocker-mcmasters-costs-immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I believe in balancing border security with humanitarian policies",
+      "note": "Own written answer in the 2026 voter guide of the League of Women Voters of the Greater Dayton Area, as quoted in a news site's voter guide.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -114,6 +135,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

@@ -164,6 +164,26 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0b949c847f64d8d60470836ca58bb80f3c4e8b4559479709e1546b8f33cc2120",
+      "kind": "own-words",
+      "url": "https://indivisiblelnh.com/wp-content/uploads/sites/58/2026/02/Rebecca-Bennett-ILNH-Questionnaire-NJ-CD7.docx.pdf",
+      "date": "2026-02",
+      "date_precision": "month",
+      "passage": "We can have a secure border without terrorizing communities and arresting American citizens.",
+      "note": "Own written answer to the candidate questionnaire of a local group in New Jersey, on immigration and border policy, for the 2026 race for the U.S. House.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -264,6 +284,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }
