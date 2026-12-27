@@ -453,6 +453,31 @@
           "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
         }
       }
+    },
+    {
+      "id": "f4323646eb95b1c4fbe83908b32054baec84d3735505849f229a47b234017b96",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-07",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "yea",
+      "motion": "passage (House Vote #217)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, passage (House Vote #217), 2019-03-07: yea (tally 93–73); census gate: none. What the bill does: It bans abortion once a heartbeat can be detected, with exceptions for a medical emergency, a pregnancy that cannot survive, and rape or incest reported to the police up to 20 weeks. The clause is from the text that became law; the House took its final vote on 2019-03-29, when this member was absent.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 37 (the \"nothing found\" group checked again)",
+        "fetched_at": "2026-12-27T16:57:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

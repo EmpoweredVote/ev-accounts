@@ -87,6 +87,28 @@
           "sha256": "77623d7f71123082e967ddf4d0858c8a3089dc13e9c8d752abb84e152ffcb953"
         }
       }
+    },
+    {
+      "id": "74a204c4e58e7d76304f073f83bbfc830fae9341de2f83d3f836aaea0fd3f7e3",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2013-2014/billintroduced/House/pdf/2014-HIB-5644.pdf",
+      "date": "2014-06-10",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-5644-2013",
+      "act": "sponsor",
+      "motion": "co-sponsor",
+      "note": "Printed on the bill: \"June 10, 2014, Introduced by Reps. Hooker, Kurtz, [...] Muxlow, McMillin and Callton\". What the bill does: It bans abortion once a heartbeat is detected, except to save the life of the mother. It has no exception for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 37 (the \"nothing found\" group checked again)",
+        "fetched_at": "2026-12-27T16:57:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

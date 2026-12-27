@@ -1,6 +1,32 @@
 {
   "politician_id": "f022e15b-25dc-44fd-873d-a0027e898110",
-  "findings": [],
+  "findings": [
+    {
+      "id": "acfafbf77934e9e48ed478b976f18919e80eae41b5839aa9de9a64126220559e",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/SJNL/20230711_SJNL.pdf",
+      "date": "2023-07-11",
+      "date_precision": "day",
+      "instrument_id": "IA-HF-732-2023",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IA Senate, final passage, 2023-07-11: yea (tally 32–17); census gate: none. What the bill does: It bans abortion once a fetal heartbeat can be detected, at around six weeks, with exceptions for a medical emergency, rape reported within 45 days, incest reported within 140 days, and a fetal abnormality incompatible with life. It became law.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 37 (the \"nothing found\" group checked again)",
+        "fetched_at": "2026-12-27T16:57:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",

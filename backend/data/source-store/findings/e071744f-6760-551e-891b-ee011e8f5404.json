@@ -1,6 +1,27 @@
 {
   "politician_id": "e071744f-6760-551e-891b-ee011e8f5404",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e259a3cd722e99fd703a7884ce51bdcf8ec3b9f028249a79cffa19996fed6b17",
+      "kind": "own-words",
+      "url": "https://dailyjournal.net/2022/03/17/where-they-stand-indiana-house-district-57-candidate-melinda-griesemer/",
+      "date": "2022-03-17",
+      "date_precision": "day",
+      "passage": "I’ll gladly submit or cosponsor a bill to abolish abortion in Indiana. As a woman who was once in those shoes as a young person, and who chose life, I will fight against abortion in our state.",
+      "note": "Own answer in a newspaper interview as a candidate for the Indiana House, about bills to submit. Read on the page with Chris Andrews present, 2026-12-27.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 37 (the \"nothing found\" group checked again)",
+        "fetched_at": "2026-12-27T16:57:00Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

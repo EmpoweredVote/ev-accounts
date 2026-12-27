@@ -4,7 +4,8 @@
   next <tsv> [--n 1] [--all]                                           the next open rows, in full (--all: priority 2 as well)
   done <tsv> --n <row> --result words|nothing|not-them|closed|gone|skip|later [--note <text>] [--sisters <text>]
        a voter guide or questionnaire that held an answer needs --sisters: what you did with its pages for the other races
-  check <tsv> --codes <dir>                                            people coded "nothing found" whom an unread page still names (exit 1)
+  check <tsv> --codes <dir> [--words <wide regex>]                     people coded "nothing found" whom an unread page still names (exit 1);
+       --words: also the rows of priority 2 and 3 whose title or address holds these words (use the topic's plain name)
 Sources: `blocked: <url>` notes in the store's searches, pages a script listed but could not read, and leads that need a page.
 It opens nothing and uses no model. `list` can run again at any time: rows already done keep their result. People already on a rung are left out.
 Priority 0 = a lead somebody wrote down; 1 = the title, note or address holds the topic's words; 2 = a questionnaire, debate or voter guide;
@@ -128,10 +129,14 @@ def cmd_check(a):
     # the list short. Two of them had said it plainly elsewhere. `closed` counts as unread too: nobody has read it.
     out = {os.path.basename(f)[:-5]: json.load(open(f)).get('outcome') for f in glob.glob(os.path.join(a.codes, '*.json'))}
     rows = list(csv.DictReader(open(a.tsv), delimiter='\t')); seen = 0; bad = []
+    if a.words is not None and (not a.words.strip() or re.search(r'[\x00-\x1f]', a.words)): print('--words is empty or holds a control character', file=sys.stderr); return 2
+    wide = re.compile(a.words, re.I) if a.words else None
     for r in rows:
         unread = r['result'] in ('', 'later', 'closed') or (r['result'] == 'skip' and 'not a plain miss' in r['note'].lower())
         ids = [i for i in r['ids'].split() if i in out]; seen += len(ids)
-        if unread and r['priority'] in ('0', '1'): bad += [(i, r) for i in ids if out[i] == 'no-stance']
+        # 2026-12-27: `list` ran with narrow words (weeks, heartbeat, viability), so 433 pages with "abortion" in the title stood at priority 2 or 3, where nothing looked.
+        named = wide and wide.search(r['title'] + ' ' + re.sub(r'[-_/+]', ' ', up.unquote(r['url']))) and not JUNK.search(up.urlparse(r['url']).netloc)
+        if unread and (r['priority'] in ('0', '1') or named): bad += [(i, r) for i in ids if out[i] == 'no-stance']
     print(f'{len(rows)} rows, {seen} people on them with a code: {len({i for i, _ in bad})} "nothing found" with an unread page')
     for i, r in bad: print(f"  row {r['n']}  {i[:8]}  {r['who'][:60]}  {r['result'] or 'open'}  {r['url'] or r['title'][:120]}")
     if not rows or not seen: print('NOTHING EXAMINED: check the list and --codes', file=sys.stderr); return 2
@@ -146,7 +151,7 @@ def main():
     for k in ('codes', 'roster', 'pages', 'saved', 'closed', 'leads'): l.add_argument('--' + k)
     n = s.add_parser('next'); n.set_defaults(go=cmd_next); n.add_argument('tsv'); n.add_argument('--n', type=int, default=1); n.add_argument('--all', action='store_true')
     d = s.add_parser('done'); d.set_defaults(go=cmd_done); d.add_argument('tsv'); d.add_argument('--n', type=int, required=True); d.add_argument('--result', choices=RESULTS, required=True); d.add_argument('--note', default=''); d.add_argument('--sisters', default='')
-    c = s.add_parser('check'); c.set_defaults(go=cmd_check); c.add_argument('tsv'); c.add_argument('--codes', required=True)
+    c = s.add_parser('check'); c.set_defaults(go=cmd_check); c.add_argument('tsv'); c.add_argument('--codes', required=True); c.add_argument('--words')
     a = p.parse_args(); return a.go(a)
 
 
