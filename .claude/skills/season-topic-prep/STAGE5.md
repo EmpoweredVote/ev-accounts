@@ -220,6 +220,8 @@ roll call whole with the Clerk's XML, then file the acts. Also:
 - 🔴 **Before "nothing found" stands, run `database-acts.ts --codes <stage5>/codes --words "<wide regex>" --out <tsv>`** (tools README). It lists the votes and
   sponsorships of those people on every bill in our database whose title holds the words, also bills the store never had. On abortion (2026-12-27) people stood as
   "nothing found" beside such acts, among them sponsors of a state's ban without exceptions. It reads titles: read the bill before it places anybody.
+  Then run it again with `--outcome seated,doesnt-fit`: a missed act can move somebody who already has a result. Read the `session` column
+  (a sponsorship has no date, and bill numbers come back every year) and the bill text before an act counts.
 - 🔴 **Read what was voted on, not only the bill.** The tool prints the motion in brackets. On abortion (2026-12-27) some votes on a bill's page were on a motion:
   "Challenge the Chair", "Table remaining legislation", "Withdraw from Committee", or somebody's amendment. Such a vote says nothing about the bill's text by itself.
   The reverse happens too: Idaho prints its final passage as "Rules Suspended … read in full as required". Look at the tally and the bill's history when the words are unclear.
