@@ -103,6 +103,34 @@ describe('loadRoster', () => {
     expect(roster).toEqual([expect.objectContaining({ politician_id: 'p2', scope: 'candidate', level: 'federal', leaving: 'no', race_ids: ['r2'] })]);
   });
 
+  it('adds a winner who has not taken office yet, once, and as a candidate row (border-security, 2026-12-27)', async () => {
+    const won = { candidate_id: 'rc3', politician_id: 'p3', full_name: 'G Three', active: true, race_id: 'r3', ...federal('o-fed') };
+    const { roster, seen } = await run({ winners: [won, { ...won, race_id: 'r4' }] });
+    expect(roster).toEqual([expect.objectContaining({ politician_id: 'p3', scope: 'candidate', level: 'federal', leaving: 'no', race_ids: ['r3', 'r4'] })]);
+    // The election is past, so the window looks back from --as-of; a December run still sees November.
+    expect(seen.find((s) => s.tag === 'winners')?.params).toEqual(['2026-10-22']);
+  });
+
+  it('leaves the row of a sitting official who won again as it was', async () => {
+    const { roster } = await run({
+      sitting: [{ politician_id: 'p1', full_name: 'A One', ...state('o1') }],
+      winners: [{ candidate_id: 'rc1', politician_id: 'p1', full_name: 'A One', active: true, race_id: 'r1', ...federal('o-fed') }],
+    });
+    expect(roster).toEqual([expect.objectContaining({ politician_id: 'p1', scope: 'sitting', level: 'state', leaving: 'unknown', race_ids: [] })]);
+  });
+
+  it('reports a winner with no record, or with an inactive one, as a gap', async () => {
+    const { roster, gaps } = await run({ winners: [
+      { candidate_id: 'rc8', politician_id: null, full_name: 'H Eight', active: null, race_id: 'r8', ...state('o8') },
+      { candidate_id: 'rc9', politician_id: 'p9', full_name: 'I Nine', active: false, race_id: 'r9', ...state('o9') },
+    ] });
+    expect(roster).toHaveLength(0);
+    expect(gaps).toEqual([
+      expect.objectContaining({ kind: 'winner-no-politician', id: 'rc8' }),
+      expect.objectContaining({ kind: 'winner-inactive', id: 'p9' }),
+    ]);
+  });
+
   it('treats an empty district state as no state', async () => {
     const { roster } = await run({ sitting: [{ politician_id: 'p7', full_name: 'F Seven', ...federal('o7'), state: '' }] });
     expect(roster[0].state).toBeNull();
