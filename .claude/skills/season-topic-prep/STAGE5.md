@@ -236,6 +236,9 @@ roll call whole with the Clerk's XML, then file the acts. Also:
 [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). It takes no model call.
 On a hit, first settle who is speaking. On fossil-fuels (2026-12-26) 43 people had a hit and 6 had words of their own; the
 rest were a rival's or a colleague's words, page menus, or a voter guide's summary of the person's site (a lead: open the site).
+🔴 **Before 2026-12-27 `find` missed every scanned page listed for more than one person** (it split the list on spaces, the file
+has commas): 107,048 of 158,957 person-and-page pairs, 11,249 people, 1,976 of them with no page at all. A look done before
+then does not count. Run it again for the people you are about to hold, and before a topic closes for everyone in "nothing found".
 Read `<out>.nobody.tsv` too: about 4,700 saved pages name nobody in the list, so the search by person cannot reach them
 (border-security step 40, 2026-12-27: a senator's own questionnaire answers were in one). Do this before the web searches:
 three of that step's 30 people were found only here, after four searches each. Then look a state's voter guide up by the

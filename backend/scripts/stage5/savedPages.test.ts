@@ -39,6 +39,14 @@ describe('saved_pages.py', () => {
     expect(out).not.toContain('https://shut.org');
   });
 
+  it('finds a scanned page for everybody it was listed for: pages.tsv parts people with commas', () => {
+    page('e.txt', 'guns');
+    const head = ['address', 'file', 'topic', 'people', 'robots', 'state', 'best'];
+    writeFileSync(join(dir, 'person-pages/pages.tsv'), [head.join('\t'), ['https://two.org', 'e.txt', 'abortion', 'p1,p2', 'allowed', 'text', 'yes'].join('\t')].join('\n') + '\n');
+    for (const p of ['p1', 'p2']) expect(run('find', '--words', 'guns', '--person', p).stdout, p).toContain('https://two.org');
+    expect(run('find', '--words', 'guns', '--person', 'p').stdout).not.toContain('https://two.org');
+  });
+
   it('lists apart the scanned pages that have the words and name nobody, unless robots.txt bars them', () => {
     page('d.txt', 'Doe, Jane\nSecuring the border');
     const head = ['address', 'file', 'topic', 'people', 'robots', 'state', 'best'];
