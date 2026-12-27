@@ -528,6 +528,32 @@
           "sha256": "d136920614ba6e08552e02a0dff949472590fd8bf0036d7c9c9863889c4d3b93"
         }
       }
+    },
+    {
+      "id": "c3ef386b7c90fb12f12418cfec0f5d6f9d9d65e06316b656a112f9cefb8b7f91",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/30?Root=HB288#tab5_4",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-288-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HB-288-2017 (Open States sponsor list): a higher minimum production tax on North Slope oil and gas, 7 percent of gross value in place of 4 when oil sells for more than $25 a barrel.",
+      "subjects": [
+        "raises the minimum production tax on North Slope oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 42)",
+        "fetched_at": "2026-12-27T16:13:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step42/texts/AK-HB-288-2017.introduced.txt",
+          "sha256": "8ef5108030806455f791365a762472552be619a5588618d308e8e266997a0aa2"
+        }
+      }
     }
   ],
   "searches": [
