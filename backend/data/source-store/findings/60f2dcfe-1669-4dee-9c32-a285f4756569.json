@@ -1,6 +1,47 @@
 {
   "politician_id": "60f2dcfe-1669-4dee-9c32-a285f4756569",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0f2465c941eb68bda44117dd905de76babac0f0ccc10beaf293f4ca82507e8ce",
+      "kind": "own-words",
+      "url": "https://www.melissabeanforcongress.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Codifying the rights and protection afforded under Roe v. Wade once and for all",
+      "note": "Issues page of the candidate's own site for the 2026 campaign for Congress, under \"Reproductive Rights\", in the list \"Melissa Bean remains committed to\". Read 2026-12-26.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 15 (closing check)",
+        "fetched_at": "2026-12-27T02:39:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "58fda9a22c99e3c0f2f8b8e93a0a8f9750f420a440a05fac5646e82c7121adc8",
+      "kind": "own-words",
+      "url": "https://www.melissabeanforcongress.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Opposing any federal abortion ban or efforts to criminalize patients or providers",
+      "note": "Issues page of the candidate's own site for the 2026 campaign for Congress, under \"Reproductive Rights\", in the list \"Melissa Bean remains committed to\". Read 2026-12-26.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 15 (closing check)",
+        "fetched_at": "2026-12-27T02:39:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
