@@ -155,7 +155,29 @@ def from_production_archive(st, sid, h):
             continue
         if data[:len(magic)] == magic:  # a 200 can still be an error page
             return data
-    return None
+    return from_mac_copy(st, sid, h, base, key)
+
+
+def from_mac_copy(st, sid, h, base, key):
+    """The last place to look: a session folder of one Mac, packed again (mac_copies.py, 2026-12-27). Same version, by
+    LegiScan's own hash.md5 inside it; not LegiScan's ZIP. Checked against the sha256 in mac-copies.tsv, or None."""
+    import csv, hashlib
+    try:
+        with open(HERE / 'mac-copies.tsv', encoding='utf-8', newline='') as f:
+            row = next((r for r in csv.DictReader(f, delimiter='\t')
+                        if (r['state'], r['session_id'], r['version']) == (st, str(sid), h)), None)
+    except OSError:
+        return None
+    if not row:
+        return None
+    req = urllib.request.Request(f"{base.rstrip('/')}/storage/v1/object/legiscan-datasets/{row['path']}",
+                                 headers={'apikey': key, 'Authorization': f'Bearer {key}'})
+    try:
+        with urllib.request.urlopen(req, timeout=600) as r:
+            data = r.read()
+    except Exception:
+        return None
+    return data if hashlib.sha256(data).hexdigest() == row['packed_sha256'] else None
 
 
 ZSTD_MAGIC = b'\x28\xb5\x2f\xfd'
