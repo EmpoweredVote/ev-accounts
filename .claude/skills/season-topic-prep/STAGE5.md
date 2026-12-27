@@ -200,6 +200,11 @@ rest were a rival's or a colleague's words, page menus, or a voter guide's summa
 
 🔴 **A bill scan reads titles, and a tax bill's title may not name the subject.** Virginia HB 1579 (2025), a gas extraction tax,
 is titled "License taxes; local gas road improvement". Put the tax's own names in the topic's `scan_bills.py` list.
+🔴 **When a ruling widens what places people, go back to the titles the first triage cut.** Fossil-fuels cut tax bills on
+2026-12-22 and counted production taxes from 2026-12-24. The bills already in the tables were read again; the cut ones were
+not. In Pennsylvania 40 stayed unread, and four sponsors of one were written as "nothing found" (2026-12-27). A bill's id in
+an old list is no proof that somebody read it: compare with the bill table. To choose what to read, join the sponsors and
+voters to the codes first: 8 of the 40 could change a result.
 🔴 **To find who voted on one bill, use the datasets on disk.** `legislative_votes` filtered on `bill_id` walks the whole index;
 filter it on `politician_id` or `session_id`, and read the cost in EXPLAIN, not only the scan type.
 

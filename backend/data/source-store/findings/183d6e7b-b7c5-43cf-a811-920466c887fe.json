@@ -1061,6 +1061,58 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0b7a7f7f2be10de2793675f112c6b71e60e752db3e36d38b54fc7c0df9fdefd4",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb910",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-910-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-SB-910-2025 (LegiScan sponsor list): Providing for natural gas severance tax; and repealing expiration provision relating to unconventional gas well fees..",
+      "subjects": [
+        "adds a severance tax on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-SB-910-2025.introduced.txt",
+          "sha256": "34d34f6c7f65bdbad836d068fa5cc1258afdcbb919f001eafd19cf07acb314cf"
+        }
+      }
+    },
+    {
+      "id": "3ed3617c5690f2a59817b4cd2e824ee2e48f5a742ea981fb1e47bfc58e5d2d29",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/sb566",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-566-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-566-2017 (LegiScan sponsor list): Providing for a natural gas severance tax; and repealing expiration provision relating to unconventional gas well fees..",
+      "subjects": [
+        "adds a severance tax on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-SB-566-2017.introduced.txt",
+          "sha256": "43299f99aade35d3572f4190bb6d450e544be21de1d5448939ba74b661b1a648"
+        }
+      }
     }
   ],
   "searches": [

@@ -3282,6 +3282,113 @@
         "fetched_at": "2026-12-27T13:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f402c80608c91f7c27924e8f3aa630b2e6a5ba1539d829735c4ad01ca977f4bd",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/hb1624",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1624-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-HB-1624-2017 (LegiScan sponsor list): Providing for education reinvestment severance tax, for minimum royalty for unconventional oil or gas well products and for remedy for failure to pay the minimum royalty on unconventional oil or gas wells; and making a related repeal..",
+      "subjects": [
+        "adds a severance tax on natural gas",
+        "sets a minimum royalty for oil and gas leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-HB-1624-2017.introduced.txt",
+          "sha256": "f07009e822df27247da2a1d13959e1017f3293ba5b17563e8d12a5df1214aa10"
+        }
+      }
+    },
+    {
+      "id": "b04a99057f8d7f33efb377dea8d0b9ecda138431cce10355a60fc0acbacf9a3e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/hb1662",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1662-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1662-2017 (LegiScan sponsor list): Providing for an unconventional natural gas severance tax and for the Unconventional Natural Gas Severance Tax Fund; establishing the Unconventional Gas Well Employment Tax Credit Program; and making a related repeal..",
+      "subjects": [
+        "adds a severance tax on natural gas",
+        "ends the unconventional gas well fee",
+        "tax credit for gas well jobs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-HB-1662-2017.introduced.txt",
+          "sha256": "dd6491c3a181b4b78429a58b668ee0806a56e83574c1ab1692cf6cb2b1c7c61f"
+        }
+      }
+    },
+    {
+      "id": "75b2bd5f1f86d09f941a64fdeee78e0ae5136015c28ff95c8fc25ca5afb630e1",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/hb1723",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1723-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1723-2017 (LegiScan sponsor list): Providing for a natural gas severance fee; establishing the Natural Gas Severance Fee Account; and providing for distribution from account..",
+      "subjects": [
+        "adds a severance fee on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-HB-1723-2017.introduced.txt",
+          "sha256": "d2bbdcb6fa6392c0337ba6fc5baeb5b5abeadf3a49eb37d780058fe980b15133"
+        }
+      }
+    },
+    {
+      "id": "477dea5a635cac6ef52a70c095bffa0cc9ba9ba7c5cd77e6fc1167108c10b49b",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/hb2673",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2673-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-2673-2017 (LegiScan sponsor list): In unconventional gas well fee, repealing provisions related to expiration; providing for a natural gas severance tax; establishing the Natural Gas Severance Tax Account; providing for allocation of proceeds; and imposing penalties..",
+      "subjects": [
+        "adds a severance tax on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-HB-2673-2017.introduced.txt",
+          "sha256": "fa58a2fe5dbbab526d730a2eb4657c97e5a6fcf9f778c46308d9d42edf2cecbc"
+        }
+      }
     }
   ],
   "searches": [

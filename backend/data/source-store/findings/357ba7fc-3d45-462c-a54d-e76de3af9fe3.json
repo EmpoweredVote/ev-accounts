@@ -1229,6 +1229,32 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3c0a04f31e93d9d361a07d7b6d37f284c63cf9e55c5a237ef5c8c50cc7895455",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/hb1723",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1723-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-HB-1723-2017 (LegiScan sponsor list): Providing for a natural gas severance fee; establishing the Natural Gas Severance Fee Account; and providing for distribution from account..",
+      "subjects": [
+        "adds a severance fee on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-HB-1723-2017.introduced.txt",
+          "sha256": "d2bbdcb6fa6392c0337ba6fc5baeb5b5abeadf3a49eb37d780058fe980b15133"
+        }
+      }
     }
   ],
   "searches": [
