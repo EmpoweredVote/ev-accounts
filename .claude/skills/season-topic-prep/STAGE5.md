@@ -1413,6 +1413,10 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    looked up on the official site. Fossil-fuels step 40: of 21 doubtful seats, an interview led to a sponsored tax bill and an editorial to
    two signed orders, so two seats now rest on acts. The bill had been missed because the title word list lacked "surcharge": when a bill
    turns up outside the scans, find the word that hid it and scan every state's titles for that word.
+   (h) An act found late for a person who already has a rung can leave the rung as it is and still make the text wrong. Look up every
+   sponsor and voter of the bill, not only those without a rung. Write the new text from the draft's live row, not from the older code
+   file: the row may have been reworded since. Fossil-fuels step 42: eight people kept their rung, but their texts did not name the new
+   tax bill, and one said that no limit appears in the record.
    Have the script refuse to start a pack that would pass the token stop, and plan who is read in which run: after four runs only 3 of
    79 waiting own-words seats were new to the readers.
    Count one token per 2.5 characters of a pack in the estimate, not one per 4.

@@ -62,7 +62,8 @@ TOPICS["2020-election"] = (re.compile(r"\b(2020 (general |presidential )?electio
     re.compile(r"national popular vote|school board election|municipal election|highway|(trump|biden).{0,30}(road|bridge|day)", re.I),
     r"2020|elector|biden|trump|stolen|certif")
 # fossil-fuels (2026-12-22): drilling and mining for oil, gas and coal. Wide on purpose: the ladder's act often sits in a bill titled
-# only "oil and gas" or "minerals". Pipelines, taxes and clean-up are cut by the title triage, not here.
+# only "oil and gas" or "minerals". Pipelines, fuel taxes and clean-up are cut by the title triage, not here.
+# The triage must keep taxes, surcharges and fees that producers pay (they place people since revision 5; five were cut by mistake).
 # Extraction taxes (2026-12-26): their titles often name no fuel ("severance tax", "severing gases"), so those words are in the list.
 TOPICS["fossil-fuels"] = (re.compile(r"\b(fossil fuels?|oil (and|or|&) (natural )?gas|oil,? (natural )?gas,? (and|or) (coal|other)|petroleum|"
                  r"natural gas|gas wells?|oil wells?|oil|coal|frack?ing|hydraulic(ally)? fractur\w*|drilling|well stimulation|"

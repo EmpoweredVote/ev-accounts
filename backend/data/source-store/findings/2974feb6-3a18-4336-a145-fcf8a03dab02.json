@@ -390,6 +390,32 @@
           "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
         }
       }
+    },
+    {
+      "id": "dc7a873663991cfd51e2925c7887cea0d169e8d2fa67a57b06a111b970edcbe1",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HB361",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-361-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HB-361-2021 (Open States sponsor list): a new surcharge of $15.75 on each barrel of oil produced in the state and delivered to a state that taxes fuel sent to Alaska.",
+      "subjects": [
+        "adds a surcharge on oil delivered to a state that taxes fuel sent to Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 42)",
+        "fetched_at": "2026-12-27T16:13:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step42/texts/AK-HB-361-2021.introduced.txt",
+          "sha256": "0c45179bab8057d62c0e3d41c663e95260908e04f417d616bbc0d2463f7c6d47"
+        }
+      }
     }
   ],
   "searches": [

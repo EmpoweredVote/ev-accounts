@@ -487,6 +487,32 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "e2432e409e08ecc446d5b15963bf2528edf605f0015788009babfbdd152d64b2",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB5029",
+      "date": "2023-03-10",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-5029-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-5029-2023 (LegiScan sponsor list): a new surcharge on gas producers equal to their profit from gas sold at the well at very high prices.",
+      "subjects": [
+        "adds a surcharge on gas producers for sales at very high prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 42)",
+        "fetched_at": "2026-12-27T16:13:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step42/texts/TX-HB-5029-2023.introduced.txt",
+          "sha256": "f7f1e56861fe371ceb5c60cf4311ed2f423c6ff3c981d82989f1aaff0a19f7fd"
+        }
+      }
     }
   ],
   "searches": [
