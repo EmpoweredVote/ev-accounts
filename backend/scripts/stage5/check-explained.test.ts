@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { codeMismatch, missing, unreadWords, type ExplainedRow, unknownOptions, quotesSetAside } from './check-explained.js';
+import { codeMismatch, missing, unreadWords, type ExplainedRow, unknownOptions, quotesSetAside, codedNotInDraft } from './check-explained.js';
 
 const row = (o: Partial<ExplainedRow>): ExplainedRow =>
   ({ politician_id: 'p', outcome: 'seated', has_answer: true, has_explanation: true, sources: 1, passages: 0, ...o });
@@ -66,6 +66,16 @@ describe('quotesSetAside', () => {
     expect(quotesSetAside({ source_urls: [a.url], passage_findings: ['c'] }, { ...store, findings: [{ id: 'c', url: a.url }] })).toBeNull();
     expect(quotesSetAside({ source_urls: [a.url], passage_findings: ['a'] }, { findings: [a] })).toBeNull();
     expect(quotesSetAside({ source_urls: [a.url], passage_findings: [] }, null)).toBeNull();
+  });
+});
+
+describe('codedNotInDraft', () => {
+  // abortion step 15, 2026-12-26: 19 people had a code for two days and no draft row; the run printed "19" and passed.
+  it('names the people with a code file and no draft row', () => {
+    expect(codedNotInDraft(['c', 'a', 'b'], ['a'])).toEqual(['b', 'c']);
+  });
+  it('names nobody when every code is in the draft', () => {
+    expect(codedNotInDraft(['a'], ['a', 'z'])).toEqual([]);
   });
 });
 
