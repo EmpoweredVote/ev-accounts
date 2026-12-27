@@ -2,7 +2,8 @@
   list --topic <key> --words <regex> --out <tsv> [--store <findings dir>] [--codes <dir>] [--roster <tsv>]
        [--pages <glob of searcher files> --saved <dir of page texts> --closed <json list>] [--leads <glob of tsv: state, who, lead>]
   next <tsv> [--n 1] [--all]                                           the next open rows, in full (--all: priority 2 as well)
-  done <tsv> --n <row> --result words|nothing|not-them|closed|gone|skip|later [--note <text>]
+  done <tsv> --n <row> --result words|nothing|not-them|closed|gone|skip|later [--note <text>] [--sisters <text>]
+       a voter guide or questionnaire that held an answer needs --sisters: what you did with its pages for the other races
   check <tsv> --codes <dir>                                            people coded "nothing found" whom an unread page still names (exit 1)
 Sources: `blocked: <url>` notes in the store's searches, pages a script listed but could not read, and leads that need a page.
 It opens nothing and uses no model. `list` can run again at any time: rows already done keep their result. People already on a rung are left out.
@@ -18,6 +19,9 @@ JUNK = re.compile(r'ontheissues|wikipedia|wikiwand|ballotpedia|billtrack50|plura
                   r'opensecrets|followthemoney|quiverquant|govtrack|votesmart|bluevoterguide|goodparty|powervoter|ballotready', re.I)
 TABLE = re.compile(r'(?:election|race|primary|runoff|general) results|results? (?:for|of|:)|unofficial results|certified results|sample ballot|campaign finance', re.I)
 ASKED = re.compile(r"questionnaire|\bq ?(?:&|and) ?a\b|where .{0,40} stand|candidate (?:survey|forum|debate|profile|answers)|\bdebate\b|on the issues|in their own words|voters?.? guide", re.I)
+
+# A page of a set that asked the candidates of many races the same questions (not a story on where one person stands).
+GUIDE = re.compile(r"questionnaire|\bq ?(?:&|and) ?a\b|candidates? (?:survey|answers|profile)|in their own words|voters?.? guide", re.I)
 
 
 def plain(url):   # a space ends an address for curl: "PR Docs/Letter.pdf" was never opened (2026-12-27)
@@ -111,7 +115,12 @@ def cmd_next(a):
 def cmd_done(a):
     rows = list(csv.DictReader(open(a.tsv), delimiter='\t')); hit = [r for r in rows if r['n'] == str(a.n)]
     if len(hit) != 1: print(f'no row {a.n}', file=sys.stderr); return 2
-    hit[0].update(result=a.result, note=re.sub(r'\s+', ' ', a.note)); write(a.tsv, rows); print(f"row {a.n}: {a.result}"); return 0
+    # A guide prints one page for each race. On 2026-12-26 the sister pages of three guides held the answers of 8 more people, 6 of them filed as "nothing found".
+    if a.result == 'words' and not a.sisters.strip() and GUIDE.search(re.sub(r'[-_/]+', ' ', hit[0]['url']) + ' ' + hit[0]['title']):
+        print(f'row {a.n} is a voter guide or questionnaire with an answer: it asked the candidates in other races too. Open its other pages now, match the names '
+              'to the roster, and say what you found: --sisters "<n opened, who>" or --sisters "none: <why>"', file=sys.stderr); return 2
+    note = '; '.join(x for x in (a.note, a.sisters.strip() and 'sister pages: ' + a.sisters.strip()) if x)
+    hit[0].update(result=a.result, note=re.sub(r'\s+', ' ', note)); write(a.tsv, rows); print(f"row {a.n}: {a.result}"); return 0
 
 
 def cmd_check(a):
@@ -136,7 +145,7 @@ def main():
     l.add_argument('--store', default=STORE)
     for k in ('codes', 'roster', 'pages', 'saved', 'closed', 'leads'): l.add_argument('--' + k)
     n = s.add_parser('next'); n.set_defaults(go=cmd_next); n.add_argument('tsv'); n.add_argument('--n', type=int, default=1); n.add_argument('--all', action='store_true')
-    d = s.add_parser('done'); d.set_defaults(go=cmd_done); d.add_argument('tsv'); d.add_argument('--n', type=int, required=True); d.add_argument('--result', choices=RESULTS, required=True); d.add_argument('--note', default='')
+    d = s.add_parser('done'); d.set_defaults(go=cmd_done); d.add_argument('tsv'); d.add_argument('--n', type=int, required=True); d.add_argument('--result', choices=RESULTS, required=True); d.add_argument('--note', default=''); d.add_argument('--sisters', default='')
     c = s.add_parser('check'); c.set_defaults(go=cmd_check); c.add_argument('tsv'); c.add_argument('--codes', required=True)
     a = p.parse_args(); return a.go(a)
 

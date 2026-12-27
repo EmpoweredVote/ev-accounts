@@ -1537,6 +1537,9 @@ cannot confirm (`below-threshold`), in this order:
    - **Look in the Congressional Record** for members of Congress: `govinfo.gov` lets our tools read it, `congress.gov` does not.
      One hour of speeches on 2026-01-06 gave words of four members.
      Use `record_speeches.py` (see "Federal own words" above).
+   - 🔴 **Run `check-explained.ts --codes` again after the last page is filed, not only after the write.** Another topic's session can file
+     a person's words under this topic in between. On 2020-election (2026-12-27) a questionnaire saved by the guns session an hour after
+     the "nothing found" results were written claimed fraud in 2020; only the check after the next merge of origin/master showed it.
    - **A page that is gone (404)** needs no runner: try its archive.org copy by script first (item 8, "Page gone").
 4. **Open them together.** This part needs the runner present. An unattended run finishes everything else first, then ends
    with the list and one `NEEDS CHRIS` line for it; no other step waits for it.
@@ -1551,6 +1554,11 @@ cannot confirm (`below-threshold`), in this order:
      one race only. Before you write "did not answer", open the page of every other race the person ran in
      (`/race/<n>/election/<n>`), primaries too. On abortion (2026-12-27) one member of Congress had left three questionnaires
      empty and had answered the fourth, and that answer gave the placement.
+   - 🔴 **A guide page with an answer has sister pages for the other races. Look them up at once, against the roster.** The guide asked
+     every candidate the same question. On 2020-election (2026-12-26) three guides had 12 sister pages with the answers of 8 more people:
+     6 of them stood as "nothing found" and 2 as explained. Start from the guide's own index page or its address pattern, open the pages
+     of every race with someone on our roster, and read all the answers. `unread_pages.py done --result words` on such a page
+     refuses to close the row until `--sisters "<n opened, who>"` (or `"none: <why>"`) says what you did.
    - **Browser in use by another session:** never stop it. Open a second visible window with its own profile folder.
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
    speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
