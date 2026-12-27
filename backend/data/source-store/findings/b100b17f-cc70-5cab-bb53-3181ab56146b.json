@@ -1,6 +1,33 @@
 {
   "politician_id": "b100b17f-cc70-5cab-bb53-3181ab56146b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "372db709ab69e67ce768be1e66c94105e1db21333edab3e36102cf206e63cf5c",
+      "kind": "record",
+      "url": "https://www.palegis.us/house/co-sponsorship/memo?memoId=51098",
+      "date": "2026-12-17",
+      "date_precision": "day",
+      "passage": "We are proposing an amendment to the Pennsylvania Constitution that will reaffirm and protect every Pennsylvanian’s right to privacy and ensure that the state shall not deny or interfere with an individual’s reproductive freedom in their most intimate personal decisions. This amendment would ensure that every individual has a right of privacy with respect to personal, sexual, and reproductive healthcare decisions, including the right to choose or refuse an abortion",
+      "act": "sponsor",
+      "motion": "Co-sponsored the House memo \"Reproductive Rights Amendment\" of December 2026",
+      "note": "Named on the official page as one of the House members behind a memo of 2026-12-17 that asks colleagues to support an amendment to the state constitution. The amendment has not been introduced yet. The memo names no point in pregnancy.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ddf30d159f09d3619be961bd8ce1921ec5e72a58ebd533007a5940faed0e3b28",
+          "sha256": "ddf30d159f09d3619be961bd8ce1921ec5e72a58ebd533007a5940faed0e3b28"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -160,6 +187,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Ce-Ce Gerlach Pennsylvania state representative campaign website issues abortion; Ce-Ce Gerlach Pennsylvania candidate questionnaire forum abortion Roe v. Wade; What has state representative Ce-Ce Gerlach of Pennsylvania said about abortion?); 22 pages listed or crawled, 12 opened, 7 barred by the site's robots file, 3 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

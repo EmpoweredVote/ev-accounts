@@ -1,6 +1,31 @@
 {
   "politician_id": "5e7a7084-f1dc-5331-a99c-5c8fa84957c7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a64622e5ab3a6462af07e2c28c6e393e8f2f255d65ab33ad8651400a85506171",
+      "kind": "own-words",
+      "url": "https://www.mcclayforpa.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protect a woman's right to choose — and write that right into Pennsylvania's Constitution. Support a woman's right to choose and protect that right from attacks. Pass a State Constitutional Amendment to protect reproductive rights and access to abortion.",
+      "note": "Own campaign website, undated (read in December 2026), as a candidate for the Pennsylvania House.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e7a6786f14c60d34884b830cd0234eee7c24de9a55714290a1dc3a642ae5e7a2",
+          "sha256": "e7a6786f14c60d34884b830cd0234eee7c24de9a55714290a1dc3a642ae5e7a2"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -159,6 +184,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Jessica McClay Pennsylvania state representative campaign website issues abortion; Jessica McClay Pennsylvania candidate questionnaire forum abortion Roe v. Wade; What has state representative Jessica McClay of Pennsylvania said about abortion?); 20 pages listed or crawled, 12 opened, 5 barred by the site's robots file, 3 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

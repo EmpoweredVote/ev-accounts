@@ -1,6 +1,55 @@
 {
   "politician_id": "53d513a4-0725-433f-bc7c-9c1929b6d4d7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5abca8307e0685010b920a05009959b44c3c68f6a8f659e52a6c8f14e6aabc40",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/nancy-theriault/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protecting the right to life of an unborn baby with a beating heart.",
+      "note": "Own answer as a candidate for the state house to the questionnaire of a voter guide; the page is undated (read in December 2026). S = support, O = oppose, NR = no response. Marked: support. The printed statement names no exception and asks about none.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/29635c2388985a9127cd0dfb46e8c858f0cfe2985b1b8c257c7b85678950cdfa",
+          "sha256": "29635c2388985a9127cd0dfb46e8c858f0cfe2985b1b8c257c7b85678950cdfa"
+        }
+      }
+    },
+    {
+      "id": "f18f89ee542407daa42852f50ece88d8122eb991d2354800043b85b5e3cc65cb",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/nancy-theriault/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Allowing taxpayer dollars to fund organizations that provide abortion.",
+      "note": "Own answer as a candidate for the state house to the questionnaire of a voter guide; the page is undated (read in December 2026). S = support, O = oppose, NR = no response. Marked: oppose. ",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/29635c2388985a9127cd0dfb46e8c858f0cfe2985b1b8c257c7b85678950cdfa",
+          "sha256": "29635c2388985a9127cd0dfb46e8c858f0cfe2985b1b8c257c7b85678950cdfa"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -168,6 +217,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Nancy Theriault Maine state representative campaign website issues abortion; Nancy Theriault Maine candidate questionnaire forum abortion Roe v. Wade; What has state representative Nancy Theriault of Maine said about abortion?); 18 pages listed or crawled, 8 opened, 7 barred by the site's robots file, 3 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 2,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

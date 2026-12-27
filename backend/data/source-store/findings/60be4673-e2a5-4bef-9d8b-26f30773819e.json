@@ -301,6 +301,30 @@
           "sha256": "c9095fb38abcf5d94235ad887cd0659dee5efe36bd6b414e4a4c32a13981d57d"
         }
       }
+    },
+    {
+      "id": "1f9ce279c25b53f6c925e091b6289b8d1b4da24b9954c45e4baf77ebb7400b21",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/drew-howells/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I oppose using early fetal cardiac activity as a government-imposed cutoff that removes a patient’s ability to make decisions about a pregnancy. I support public funding for healthcare organizations that provide comprehensive reproductive healthcare, including abortion services where lawful; an organization should not lose funding for the full range of healthcare it provides simply because some object to one legal service.",
+      "note": "Own comment as a candidate for the Utah House, printed in the questionnaire of a voter guide under \"Candidate's Comments\"; undated (read in December 2026). On the same page the candidate marked \"oppose\" next to the statement \"Protecting the right to life of an unborn baby with a beating heart.\"",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/39699363adf3c910424e2b0a0e88aba65b6e94fb530a972955874d77fce5329f",
+          "sha256": "39699363adf3c910424e2b0a0e88aba65b6e94fb530a972955874d77fce5329f"
+        }
+      }
     }
   ],
   "searches": [
@@ -464,6 +488,19 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Drew Howells Utah state representative campaign website issues abortion; Drew Howells Utah candidate questionnaire forum abortion Roe v. Wade; What has state representative Drew Howells of Utah said about abortion?); 15 pages listed or crawled, 7 opened, 5 barred by the site's robots file, 3 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

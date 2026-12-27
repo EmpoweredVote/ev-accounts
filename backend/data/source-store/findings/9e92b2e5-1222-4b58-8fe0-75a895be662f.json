@@ -24,6 +24,30 @@
           "sha256": "e3aadad68b9bc10d7b0eae73947c8d9190a1aa7aa6aa5efebdc8d354f7ed070a"
         }
       }
+    },
+    {
+      "id": "7d6a2a7937e792cd9813bc538620da68646acbc217c159e2dcc2cab39f96592a",
+      "kind": "own-words",
+      "url": "https://www.wosu.org/politics-government/2026-10-05/do-something-democrat-don-leonard-hopes-to-flip-the-script-in-ohios-15th-congressional-district",
+      "date": "2026-10-05",
+      "date_precision": "day",
+      "passage": "So I am a proud endorsee of the Planned Parenthood Action Fund, which is their political arm and their PAC. I stand for women's reproductive rights and I am happy to take money from an organization that collects donations from individuals to help them provide a future for people like my daughter that will give them the bodily autonomy that they so deserve under this nation of freedom.",
+      "note": "Said in a radio interview as a candidate for the U.S. House in 2026.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f817757fdff3dde37a2e9238657fbbfef73238279525b4671d6ccece1e502be3",
+          "sha256": "f817757fdff3dde37a2e9238657fbbfef73238279525b4671d6ccece1e502be3"
+        }
+      }
     }
   ],
   "searches": [
@@ -125,6 +149,19 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Don Leonard Ohio U.S. representative campaign website issues abortion; Don Leonard Ohio candidate questionnaire forum abortion Roe v. Wade; What has U.S. representative Don Leonard of Ohio said about abortion?); 10 pages listed or crawled, 4 opened, 4 barred by the site's robots file, 2 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

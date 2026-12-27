@@ -1,6 +1,31 @@
 {
   "politician_id": "24cf941d-964e-54d7-8cbf-a928faf2071f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c160eb5605981a764015473bf49a69a569c97918413732c10ff52d933bf2f1ff",
+      "kind": "own-words",
+      "url": "https://oviedocommunitynews.org/profile/jane-aman/",
+      "date": "2026-09-30",
+      "date_precision": "day",
+      "passage": "We need to relax abortion restrictions.",
+      "note": "Own answer as a candidate for the Florida House in 2026 to a local news site. The question: \"Do you believe abortion restrictions in Florida should be more strict, less strict or stay the same?\" State law then banned most abortions after six weeks.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0c60dd334fff3a282cb0fd42cfbf836e9505fe5d39105ee88d4bef1fd7139523",
+          "sha256": "0c60dd334fff3a282cb0fd42cfbf836e9505fe5d39105ee88d4bef1fd7139523"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -188,6 +213,19 @@
       "found": 0,
       "at": "2026-12-27T17:51:07.000Z",
       "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Jane Aman Florida state representative campaign website issues abortion; Jane Aman Florida candidate questionnaire forum abortion Roe v. Wade; What has state representative Jane Aman of Florida said about abortion?); 13 pages listed or crawled, 8 opened, 3 barred by the site's robots file, 2 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

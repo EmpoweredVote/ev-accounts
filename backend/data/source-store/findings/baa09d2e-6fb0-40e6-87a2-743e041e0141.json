@@ -1,6 +1,55 @@
 {
   "politician_id": "baa09d2e-6fb0-40e6-87a2-743e041e0141",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ed731a3110f78995d4607fdc5340f6b63e3b48714a7cfe76a36508b4caee0301",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/jantzen-stephen-craine/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protecting the right to life of an unborn baby with a beating heart.",
+      "note": "Own answer as a candidate for the state house to the questionnaire of a voter guide; the page is undated (read in December 2026). S = support, O = oppose, NR = no response. Marked: support. The printed statement names no exception and asks about none.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4aff897eed50e6a90153a95d563af616e3740c5159cca34c27b20be87761dc17",
+          "sha256": "4aff897eed50e6a90153a95d563af616e3740c5159cca34c27b20be87761dc17"
+        }
+      }
+    },
+    {
+      "id": "1f35956e239aeb3847952466d9a7d94f481c5a38ffabb9624b95e320b24e9aaa",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/jantzen-stephen-craine/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Allowing taxpayer dollars to fund organizations that provide abortion.",
+      "note": "Own answer as a candidate for the state house to the questionnaire of a voter guide; the page is undated (read in December 2026). S = support, O = oppose, NR = no response. Marked: oppose. ",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4aff897eed50e6a90153a95d563af616e3740c5159cca34c27b20be87761dc17",
+          "sha256": "4aff897eed50e6a90153a95d563af616e3740c5159cca34c27b20be87761dc17"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -186,6 +235,19 @@
       "found": 0,
       "at": "2026-12-27T06:55:00Z",
       "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Jantzen Stephen Craine Maine state representative campaign website issues abortion; Jantzen Stephen Craine Maine candidate questionnaire forum abortion Roe v. Wade; What has state representative Jantzen Stephen Craine of Maine said about abortion?); 21 pages listed or crawled, 11 opened, 6 barred by the site's robots file, 4 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 2,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

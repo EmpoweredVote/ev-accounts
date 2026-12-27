@@ -133,6 +133,30 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "abd03b8abc7c6c08b546acea0b0fae0f2526a4cb280ee99506a51a8bfad4a7e6",
+      "kind": "own-words",
+      "url": "https://www.tampafp.com/georgia-abortion-battle-heats-up-as-bottoms-takes-aim-at-gop-senate-wall/",
+      "date": "2026-11-06",
+      "date_precision": "day",
+      "passage": "“This is a non-starter for a divided government,” Echols wrote in a social media post. “Repealing the Heartbeat Bill will not get through our chamber.”",
+      "note": "Own social media post as a state senator, quoted by a news site. The Heartbeat Bill is Georgia's law that bans most abortions after about six weeks, with exceptions.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c36ad994ab1b717d53efa9e291a1c9125d20769c322954327eca362d3d18fe66",
+          "sha256": "c36ad994ab1b717d53efa9e291a1c9125d20769c322954327eca362d3d18fe66"
+        }
+      }
     }
   ],
   "searches": [
@@ -242,6 +266,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Drew Echols Georgia state senator campaign website issues abortion; Drew Echols Georgia candidate questionnaire forum abortion Roe v. Wade; What has state senator Drew Echols of Georgia said about abortion?); 17 pages listed or crawled, 8 opened, 8 barred by the site's robots file, 1 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

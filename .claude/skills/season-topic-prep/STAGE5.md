@@ -357,7 +357,7 @@ not asked: Stage 4 yes #1 approved the triage sentences that sort it. Fill the p
 
 #### 3b. Bill table
 
-Many bills to read? Follow [reference/bill-reading-wave.md](reference/bill-reading-wave.md): title sort, marked texts, hidden checks, two readers, a judge.
+Many bills to read? Follow [reference/bill-reading-wave.md](reference/bill-reading-wave.md): title sort, marked texts, hidden checks, two readers, a judge. New question or new rungs? Sort the saved bills again (its step 1).
 
 After the last bill round and the bill-text fill, one Opus agent reads each core bill once and writes the rung a Yes
 supports, with the deciding words copied from the bill
@@ -1667,6 +1667,9 @@ cannot confirm (`below-threshold`), in this order:
    - **A page that is gone (404)** needs no runner: try its archive.org copy by script first (item 8, "Page gone").
 4. **Open them together.** This part needs the runner present. An unattended run finishes everything else first, then ends
    with the list and one `NEEDS CHRIS` line for it; no other step waits for it.
+   🔴 First ask whether another topic already opened it with the runner: `npm run page -- save --url "<address>" --topic <key> --people <ids>`.
+   `ON FILE` = read that copy and do not ask the runner. (2026-12-27: Chris was asked for two iVoterGuide pages that voting-rights
+   had opened with him that morning.) A finding read on such a copy has the method `hand-saved`, never `curl`.
    `unread_pages.py next` gives the page; open it in the visible Playwright browser, one page, then wait. The runner
    says go on, skip or stop. A sign-in, a payment or a "prove you are human" page is the runner's to do or to leave;
    never get round one, and never loop over the list by script.
