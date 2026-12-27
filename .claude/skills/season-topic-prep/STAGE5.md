@@ -1684,6 +1684,11 @@ cannot confirm (`below-threshold`), in this order:
      "Does Utah need a new 'independent' state agency to oversee elections?" (`skip`) and "Officials say county elections are safe"
      (priority 3). Also use the site's own search when a guide address is dead: that found the newer guide page of one person.
    - **Browser in use by another session:** never stop it. Open a second visible window with its own profile folder.
+     `scripts/stage5/page_window.cjs` does this: `window --profile <name>` in the background, then `open` for one page at a time.
+   - 🔴 **A page that looks empty may still be loading.** Some sites answer 202 at first and show their text seconds later. Wait and
+     read the page again before you write `closed` or `nothing` (`page_window.cjs open` waits up to 20 seconds more).
+   - **Try an address you guessed last.** Open the listed address and the links on that page first. On fossil-fuels (2026-12-27) a
+     guessed vote sheet address gave "access denied", and the bill's own page linked the right one.
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
    speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
    was read with the runner on that date, then `done --result words`. Other results: `nothing`, `not-them`, `closed`, `gone`.
