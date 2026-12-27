@@ -88,7 +88,7 @@ close   after leg B ended `DONE B`: runs close_state.py with every leg's transcr
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
-import auto_yes, waiting
+import auto_yes, stale_text, waiting
 import glob, json, re, shlex, subprocess
 
 USAGE = ('desk.py start --profile <json> [--queue <md>] [--state xx] | write --profile <json> --state xx (--yes "<words>" [--approve-yes "<words>"] | --approve-yes "<words>" | --auto) '
@@ -432,6 +432,9 @@ def write():
     if ayes is not None and not ayes.strip(): stop(2, '--approve-yes is empty: pass the runner\'s words')
     if not os.path.exists(f'{B}/PREVIEW.md') or not os.path.exists(f'{B}/recipe.json'): stop(2, f'{B} has no PREVIEW.md or recipe.json: leg B has not reached the write stop.')
     if written and not later and not dry: stop(2, f'{B}/PREVIEW.md already has a WRITTEN part: this batch was written. To approve it, pass only --approve-yes "<the runner\'s words>", or --auto.')
+    old, _ = ([], 0) if later or dry else stale_text.of_batch(B)   # the batch copies the codes: a code corrected since would be written with its old text
+    if old: stop(2, f'{len(old)} row(s) of {batch} hold a text or rung from before the code file was corrected: {", ".join(old)}. Nothing was written. '
+                    'Build the batch again from its first step (run_recipe.py --from 0), then write.')
     editor = opt('--editor-id') or (prof.get('auto_editor_id') if auto else prof.get('editor_id'))
     if not editor or not re.fullmatch(r'[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}', editor):
         stop(2, 'no editor id for --auto: set "auto_editor_id" in the topic profile (the automatic writer\'s own editor row), or pass --editor-id <uuid>. '
