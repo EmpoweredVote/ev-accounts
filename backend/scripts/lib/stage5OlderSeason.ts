@@ -25,7 +25,7 @@ export function olderSeasonUnread(
   older: OlderAnswer[],
   read: Map<string, string[]>,
 ): OlderUnread[] {
-  const blank = new Set(outcomes.filter((o) => o.outcome !== 'seated').map((o) => o.politician_id));
+  const blank = new Set(outcomes.filter((x) => x.outcome !== 'seated').map((x) => x.politician_id));
   return older.flatMap((a) => {
     if (!blank.has(a.politician_id) || !(a.value > 0)) return [];
     const have = new Set((read.get(a.politician_id) ?? []).map(sameUrl));
