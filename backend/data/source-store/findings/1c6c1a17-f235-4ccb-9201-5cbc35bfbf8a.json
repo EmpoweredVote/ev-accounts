@@ -165,6 +165,69 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "355bdab83ff17b3ac9d8a650582aea5170364b932f101c681ee995f237745e4b",
+      "kind": "record",
+      "url": "https://kentreporter.com/news/secure-gun-storage-ordinance-approved-by-king-county-council",
+      "date": "2018-10",
+      "date_precision": "month",
+      "act": "yea",
+      "motion": "King County Council vote for secure gun storage ordinance, as councilmember, with own remark on state preemption",
+      "local_record": true,
+      "note": "King County Council vote for secure gun storage ordinance, as councilmember, with own remark on state preemption The page says: Councilmember Rod Dembowski, who voted for the ordinance, argued at the meeting that it isn’t settled whether their secure storage ordinance will violate state law: “I don’t think it’s clear cut. It is debatable.”",
+      "subjects": [
+        "secure storage",
+        "state preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "53255a9e9dbb26b544ecaeba7be95f4a224a57c7ec2b3d2fcb7edee9d01a41c8",
+      "kind": "own-words",
+      "url": "https://kentreporter.com/news/secure-gun-storage-ordinance-approved-by-king-county-council",
+      "date": "2018-10",
+      "date_precision": "month",
+      "passage": "“It’s an appropriate public health response that comports with the law that will do some good and save some lives and prevent some injuries,” he added.",
+      "note": "King County Council meeting remark on the secure gun storage ordinance, as councilmember",
+      "subjects": [
+        "secure storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f17a69359bb1e35f162d87667444d71543a8a6b93ff8b3f3cf11514e19beabf2",
+      "kind": "own-words",
+      "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts/rod-dembowski/news/2018",
+      "date": "2018-03",
+      "date_precision": "month",
+      "passage": "“March for Our Lives shows the power of youth voices. Adults and elected leaders have the responsibility to listen and address gun violence. It's time to respond to our nation's youth and send a message that their lives are valued.”",
+      "note": "Statement on own council news page as councilmember, on March for Our Lives and gun violence",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -268,6 +331,21 @@
       "found": 0,
       "at": "2026-12-24T11:58:56.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 18 pages listed, 16 opened and read, 2 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T03:43:34Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)"
     }
   ]
 }

@@ -80,6 +80,26 @@
         "fetched_at": "2026-12-24T07:29:16Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "56ce516718ea228297760dc9f294a628ad4f8c9415db8c94d49ed7b8ed7983bb",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20240519051821/https://votehong.net/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will actively promote policies aimed at implementing responsible gun control laws.",
+      "note": "Own campaign site, issues page, archived copy of 2024-05-19 (the page is about a run for the state House for Lynn and Nahant).",
+      "subjects": [
+        "gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -139,6 +159,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 12 pages listed, 9 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T03:43:34Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)"
     }
   ]
 }

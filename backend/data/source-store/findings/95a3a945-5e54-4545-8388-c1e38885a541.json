@@ -1,6 +1,30 @@
 {
   "politician_id": "95a3a945-5e54-4545-8388-c1e38885a541",
-  "findings": [],
+  "findings": [
+    {
+      "id": "17b096685a60813d8837e42c4a4563d0dd396617619f2af77e0385bd9272f054",
+      "kind": "record",
+      "url": "https://boulderbeat.news/2023/10/02/nicole-speer-mayor/",
+      "date": "2022-06-07",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted for, in the Boulder City Council, a set of gun ordinances that raise the purchase age from 18 to 21 and ban assault weapons, among other rules.",
+      "local_record": true,
+      "note": "voted for, in the Boulder City Council, a set of gun ordinances that raise the purchase age from 18 to 21 and ban assault weapons, among other rules. The page says: June 7, 2022 — Speer voted to approve a suite of gun control legislation, including raising the age of purchase from 18 to 21 and banning assault weapons.",
+      "subjects": [
+        "minimum age",
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +96,21 @@
       "found": 0,
       "at": "2026-12-24T11:52:44.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 12 pages listed, 9 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T03:43:34Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)"
     }
   ]
 }

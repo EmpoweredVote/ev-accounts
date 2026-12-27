@@ -1430,6 +1430,8 @@ cannot confirm (`below-threshold`), in this order:
      `local_record`: that is a city's own ordinance, resolution or vote. The letter's demand must match the rung by itself. When
      it names no bill number, the row's `evidence_type` is `statement`, and evidence.csv needs one more snippet per person: the
      signature line as the verifier reads the PDF, so that the tool can tie the name to the page.
+   - Copy a list on a page **one item a passage**. Text copied over two items ("...programs.• I do NOT...") passes our own page check and
+     is then "not on the page when re-fetched", so the words stay off the page. In guns step 64 that hid the words of two people.
    - Read what the draft already holds for each person first. The page may already be cited, and a full statement may hold a
      sentence the cited article left out.
    - Page gone or site expired: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that
