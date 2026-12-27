@@ -3721,6 +3721,26 @@
           "sha256": "6ff81909e11dccd5efdd1cf7a8262aa94b218e4754ccbe7a5c18cf028f356676"
         }
       }
+    },
+    {
+      "id": "cefeab0e9654b639ef9bdfbd3c1a3b526735aa531a3c0249a8dc56449b4af461",
+      "kind": "own-words",
+      "url": "https://www.tn.gov/governor/news/2025/1/22/gov--lee--legislative-leadership-present-agenda-on-illegal-immigration-ahead-of-special-session.html",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "passage": "For four years, states carried the financial burden of Biden’s open borders and dealt with the fallout of criminals coming to our country and victimizing our communities,” said House Majority Leader William Lamberth (R-Portland), the House sponsor. “Our top priority remains the safety and interests of Tennesseans. We are grateful to partner with an administration that takes border security and the public safety of Americans seriously. We expect federal laws to be enforced",
+      "note": "Quoted in a release of the Governor of Tennessee on a special session on immigration.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3901,6 +3921,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "web pages found by the search test of step 36"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
     }
   ]
 }

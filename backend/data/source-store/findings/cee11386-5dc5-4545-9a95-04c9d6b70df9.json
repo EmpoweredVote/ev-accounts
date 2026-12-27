@@ -3863,6 +3863,26 @@
           "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
         }
       }
+    },
+    {
+      "id": "f3fc7ca92e4543829add01720dbc8b10d91f96f169ec1fd78eb01ca6362c5345",
+      "kind": "own-words",
+      "url": "https://www.law.georgetown.edu/icap/wp-content/uploads/sites/32/2025/06/TN-Motion-for-Preliminary-Injunction.pdf",
+      "date": "2025-03-21",
+      "date_precision": "day",
+      "passage": "President Joe Biden failed the American people for four years when he opened our border and allowed millions of illegal immigrants to move throughout our nation,",
+      "note": "From the press release of the Representative of 2025-03-21 on a Tennessee bill on harboring, as quoted in a court filing (footnote 5).",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3976,6 +3996,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "web pages found by the search test of step 36"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
     }
   ]
 }

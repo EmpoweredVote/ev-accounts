@@ -508,6 +508,26 @@
           "sha256": "cac131796287f931760124f600c985c1276fe689cfe361e8c6c8833f9f1394dc"
         }
       }
+    },
+    {
+      "id": "9f84194c58d0f1d5a017b77340f52fa686a80e55f85d7fdc5aeb4cde8013b94b",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/Media/newsDetails?id=1587",
+      "date": "2024-10-25",
+      "date_precision": "day",
+      "passage": "Border security is critical to our national security, the safety of our communities and the protection of the many people crossing the border. Let me be clear, I support immigration when it is done legally.",
+      "note": "Own legislative column, \"Illegal Immigration and Protecting the Border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -648,6 +668,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "web pages found by the search test of step 36"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
     }
   ]
 }

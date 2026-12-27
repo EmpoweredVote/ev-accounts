@@ -925,6 +925,27 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7ac604d82508a99bf360952f474dac86f24d02ef2b90b05c1d1d3114f8c6f45c",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/hjrnl/884/pdf/88C4DAY05FINAL.PDF",
+      "date": "2023-11-14",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Texas Senate Bill 4 (fourth special session, 2023), a bill to make it a state crime to enter Texas from a foreign nation \"at any location other than a lawful port of entry\"",
+      "note": "ACT: voted No in the House on Texas Senate Bill 4 (fourth special session, 2023), passed 83 to 61 (Record 48). The text (http://capitol.texas.gov/tlodocs/884/billtext/pdf/SB00004F.PDF): \"attempts to enter this state directly from a foreign nation at any location other than a lawful port of entry […] It is an affirmative defense to prosecution under this section that […] the federal government has granted the defendant […] asylum under 8 U.S.C. Section 1158\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1113,6 +1134,20 @@
       "found": 3,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call of Texas Senate Bill 4 (fourth special session, 2023)"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
     }
   ]
 }

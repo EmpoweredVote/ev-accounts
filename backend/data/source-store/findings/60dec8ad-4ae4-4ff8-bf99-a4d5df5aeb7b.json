@@ -832,6 +832,26 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0edb6b2ea10eed7c4b3a2860d862b19c3b3f89875b8d2ee9d78a01871f7b574b",
+      "kind": "own-words",
+      "url": "https://www.indianahouserepublicans.com/news/press-releases/rep.-baird-joins-leaders-to-advocate-stronger-state-action-on-immigration/",
+      "date": "2025-10-16",
+      "date_precision": "day",
+      "passage": "Every state is a border state and Indiana is no exception. Supporting policies that enforce the law and help secure the border is commonsense",
+      "note": "Quoted in the member's own news release on a Statehouse briefing on immigration.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -950,6 +970,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "web pages found by the search test of step 36"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
     }
   ]
 }

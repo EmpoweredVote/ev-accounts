@@ -457,6 +457,26 @@
           "sha256": "c4f388de21801232f9254d14aa93f7a4ae1946a29ac2ab2a67e817f24e247f84"
         }
       }
+    },
+    {
+      "id": "db557598746a90c4386cd24a31cc72cebc1d4a169492f4865ae134e6160e3d4a",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/gannuscio-mike/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "3. Expanding state-level enforcement efforts to deter illegal border crossings. S",
+      "note": "Own answer to a question of a voter guide for a state House race; the guide's legend says \"S\" means \"Supports\". The page has no date.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -579,6 +599,20 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "web pages found by the search test of step 36"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
     }
   ],
   "set_aside": [
