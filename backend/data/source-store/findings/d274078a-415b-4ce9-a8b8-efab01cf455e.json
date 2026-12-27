@@ -21,6 +21,67 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "94bc9c7248d2c2c6b32543ef4cc229121c5fb31207370e83394fdbe4ac7fc9e9",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/nwpb-and-lwv-presents-vote-congressional-district-4-gsfewx/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Well, I would say that I agree with them actually enforcing the law. We have had lawlessness and a lack of enforcement on immigration, and no one knew that better than people who were living not only on our southern border during the Biden's porous border on our southern border, but our communities have suffered with the trafficking of drugs, fentanyl that is killing our children, criminal gangs that had cartel systems.",
+      "note": "Spoken in a candidate forum on immigration enforcement and the southern border.",
+      "subjects": [
+        "southern border",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a482ca419932fa85d078214bdaab1bae01a93e5c2a8faf8f9ae40c8e1963e037",
+      "kind": "own-words",
+      "url": "https://www.mckinneyforwashington.com/#:~:text=Amanda%20McKinney%20believes%20a%20nation%20without",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Amanda McKinney believes a nation without borders is not a nation. She supports President Trump’s commitment to border security and enforcing immigration law.",
+      "note": "Campaign site text on secure borders.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ab3d1342db721e95207c199d839d33f9afd79ade2e24bf5e1da1972d8c9c3696",
+      "kind": "own-words",
+      "url": "https://www.mckinneyforwashington.com/#:~:text=Amanda%20will%20fight%20for%20strong%20border",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Amanda will fight for strong border enforcement, accountability, and an immigration system that puts American safety and sovereignty first.",
+      "note": "Campaign site text on secure borders.",
+      "subjects": [
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -66,6 +127,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 6 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

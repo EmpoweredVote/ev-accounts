@@ -266,6 +266,46 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "40765915df0416b1dd9c8118a088f0a72b231d202380249d6859a491c85e8bfd",
+      "kind": "own-words",
+      "url": "https://www.danielbiss.com/issues/a-welcoming-immigration-policy",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Respect for Asylum Rights: Asylum is a right, both ethically and under international and U.S. law. We must build an asylum system that ensures speedy processing, access to representation, and a fair hearing for every asylum seeker.",
+      "note": "Campaign site immigration page, on asylum rights and the asylum system.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3510194217cd7f11310eb466b06fab5c67c9a2b8666eeee5afd3b092ec116da9",
+      "kind": "own-words",
+      "url": "https://www.juf.org/wp-content/uploads/2026/02/US_House_9.pdf",
+      "date": "2026-02",
+      "date_precision": "month",
+      "passage": "We must build an asylum system that ensures a reasonable and speedy system, and create a path that provides immigrants a full path to citizenship.",
+      "note": "His answer to a community group's candidate questionnaire, on refugee and immigration policy.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -307,6 +347,20 @@
       "found": 4,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 10 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

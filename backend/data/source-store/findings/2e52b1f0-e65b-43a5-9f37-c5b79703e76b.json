@@ -20,6 +20,27 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "63314b39cac4a37e6464098260ad94b618edc5987321a8579930722d45ef4e73",
+      "kind": "own-words",
+      "url": "https://stigallforcongress.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A nation without secure borders is not a nation at all. I support President Trump's efforts to secure the border, finish the wall, end catch-and-release policies, and deport dangerous criminal illegal immigrants.",
+      "note": "Campaign website issues page on immigration and the border. Catch and release means letting people into the country while they wait for a court date.",
+      "subjects": [
+        "border security",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -65,6 +86,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 8 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

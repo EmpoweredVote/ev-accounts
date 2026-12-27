@@ -41,6 +41,26 @@
         "fetched_at": "2026-10-30T14:59:49.367Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8d7cd7439ffad92b0137ca0935e3e1e21e4dc06d086f1a9ff37145c2809eac73",
+      "kind": "own-words",
+      "url": "https://rogersforflorida.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In Congress, Austin will work alongside President Trump and Republican leaders to codify strong border security policies into law so that our border remains secure — and that no future administration can undo these protections that keep our nation safe.",
+      "note": "Issues page of the own campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -130,6 +150,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 7 opened and read, 12 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ],
   "set_aside": [

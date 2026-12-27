@@ -20,6 +20,27 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fdf8913dfd51c5c238c783b844c3a7f8f2b97fe6db4163fd1f85377a13eda01e",
+      "kind": "own-words",
+      "url": "https://elijahforcongress.com/issues.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "America is a nation built by immigrants, however we must enforce the rule of law. We must continue to secure our borders and oppose any measures that weaken enforcement or prioritize non-citizens over American safety.",
+      "note": "Illegal Immigration section of his campaign site, on securing the borders.",
+      "subjects": [
+        "secure borders",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -65,6 +86,20 @@
       "found": 1,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 21 pages listed, 6 opened and read, 15 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

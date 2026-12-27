@@ -20,6 +20,67 @@
         "fetched_at": "2026-12-27T04:58:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "079c40035765066e0da92380edeb8b191f28d4df47ac3344c5f2911d2441d848",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2026/07/14/u-s-senate-candidates-on-the-issues-immigration-291067/",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "We need safe and secure borders. We should not be in a situation where people are paying smugglers to risk their lives to enter America in the shadows. We are a country that welcomes immigrants, but our broken immigration system has often made it more appealing for people to enter this country illegally than to work through legal mechanisms.",
+      "note": "Written answer to a newspaper questionnaire on immigration enforcement and a working system.",
+      "subjects": [
+        "secure borders",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6b31c299f569068fa7d73d9cb005dcdea3f91d1d859ad38bc2a36fc9081b3399",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2026/07/14/u-s-senate-candidates-on-the-issues-immigration-291067/",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "I know we can make sure we have secure borders for our country, while treating people who are here looking for a better life fairly and with decency.",
+      "note": "Same questionnaire answer, on border security.",
+      "subjects": [
+        "secure borders"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "32d96ad92570ed3a1a37d84993c81d7106d96bdad79232552a78763e6b841450",
+      "kind": "own-words",
+      "url": "https://www.christianpost.com/news/adam-hamilton-releases-ad-opposing-socialism-and-open-borders.html",
+      "date": "2026-09",
+      "date_precision": "month",
+      "passage": "On one side, the far-left pushes socialism and open borders",
+      "note": "Line spoken in his 30-second Senate campaign ad.",
+      "subjects": [
+        "open borders"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -123,6 +184,20 @@
       "found": 1,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 28 pages listed, 18 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ],
   "set_aside": [

@@ -21,6 +21,47 @@
         "fetched_at": "2026-12-24T12:56:53Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e8236b241e70005b39406b0a87cf7b85da3915a16637d6cb496b181629c4c55f",
+      "kind": "own-words",
+      "url": "https://www.michiganpublic.org/section/stateside/2026-11-17/christina-hines-discusses-her-priorities-for-michigans-10th-district",
+      "date": "2026-11-17",
+      "date_precision": "day",
+      "passage": "There is a difference, I think, in where I'm coming from, of making sure that the people that come into this country come in legally. That we know who they are, and that we know that our communities are safe, right? That is so fair and common sense.",
+      "note": "Radio interview answer on who should enter the country and border security.",
+      "subjects": [
+        "border security",
+        "legal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "71781ae0f4e9f60e75bdfab8f519eebb4b47a45fe9e146c7e1a35470d4e92f7e",
+      "kind": "own-words",
+      "url": "https://www.michiganpublic.org/section/stateside/2026-11-17/christina-hines-discusses-her-priorities-for-michigans-10th-district",
+      "date": "2026-11-17",
+      "date_precision": "day",
+      "passage": "And what happened, I think, was we had a serious issue a couple years ago at the southern border. And then this administration went completely, I mean, overboard, to the point of killing Americans in the street, right?",
+      "note": "Radio interview answer on the southern border and current enforcement.",
+      "subjects": [
+        "southern border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -66,6 +107,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 20 pages listed, 10 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

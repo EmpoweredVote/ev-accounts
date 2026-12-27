@@ -1,6 +1,89 @@
 {
   "politician_id": "54bbf257-ea07-4809-b093-89b181e19fb4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9f3b22a76ad5607ab7d0b08bfbea6c06f1e6371e00f2e399aca94ddae58fdd0f",
+      "kind": "own-words",
+      "url": "https://www.vitalcitynyc.org/darializa-avila-chevalier-on-housing/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Yeah, yeah. And it’s a philosophy again that where it’s like this is the ideal vision of what you, where we’re… Because right now what we currently have is a system where capital can move freely across the world, but people are trapped.",
+      "note": "Interview answer when asked if open borders are part of how the country got a fascist in the White House.",
+      "subjects": [
+        "open borders"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9dcf3e265d3811ef64972cc6f8fcb22c1afc3b6ad94241a4673ec912a0b76e65",
+      "kind": "own-words",
+      "url": "https://www.vitalcitynyc.org/darializa-avila-chevalier-on-housing/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Yeah, no, and I think about the fact that we’re not going to change — we’re not going to do the work that’s been done over a couple of centuries, overnight. And also, I think we need to start doing the work of actually creating immigration policy that allows people to have their dignity, that allows immigrant communities to feel like they are full members of our community. So when we think about people coming in and out, we can be using that to actually support people to access the resources that they need to be integrated into our community.",
+      "note": "Interview answer when asked if she would remove checkpoints at the northern and southern borders.",
+      "subjects": [
+        "border checkpoints",
+        "immigration policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "df0d689a6ea52b45d1ffbf6dcea23abc7200ec4eb35a0f691e3a37ce4951e214",
+      "kind": "own-words",
+      "url": "https://www.vitalcitynyc.org/darializa-avila-chevalier-on-housing/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I think what we forgot here is the question of why so many people are coming into our country to begin with. And a lot of that has to do with U.S. foreign",
+      "note": "Interview answer on migrants arriving in New York and why people come to the US.",
+      "subjects": [
+        "migrant arrivals"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "486c96b48c85d01b806c3f84cde6a332609f74768cc951d6d05271e75fbf0878",
+      "kind": "own-words",
+      "url": "https://www.thenation.com/article/politics/darializa-avila-chevalier-interview-election/",
+      "date": "2026-06",
+      "date_precision": "month",
+      "passage": "The tweet itself was really related to just feeling deeply frustrated and powerless, as someone who had no political power, with establishment politics that has gotten us to the moment that we’re in—where, for some reason, it’s OK for the language that my opponent is using against me to exist.",
+      "note": "Interview answer about her tweet reacting to Kamala Harris's \"Do not come\" warning to migrants.",
+      "subjects": [
+        "Do not come warning",
+        "border policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -44,6 +127,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 21 pages listed, 15 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); 4 passages kept"
+      ],
+      "found": 4,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

@@ -343,10 +343,12 @@
       "passage": "Who should be allowed to immigrate to the U.S. and under what circumstances?\nI believe our legal immigration and asylum laws should be revamped with a focus on security and national interest. Only those going through the system should be allowed to immigrate.",
       "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary election, U.S. House, Texas District 19, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
       "subjects": [
-        "who may immigrate"
+        "who may immigrate",
+        "asylum"
       ],
       "topic_keys": [
-        "immigration"
+        "immigration",
+        "border-security"
       ],
       "provenance": {
         "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
@@ -982,6 +984,27 @@
           "sha256": "790e4888c639ad5a9ffbe5be8eb865ab883b1bdac6ece72518a897de7c7dbb7a"
         }
       }
+    },
+    {
+      "id": "1bd299ea1366a50731c56ab7dbbd2abb2a641aae8ac7d4c0a6b4690834382be5",
+      "kind": "own-words",
+      "url": "https://radio.kttz.org/west-texas-dispatch-district-19-gop-primary-candidates/2026-02-26/kttz-tom-sell-republican-candidate-for-congressional-district-19",
+      "date": "2026-02",
+      "date_precision": "month",
+      "passage": "Absolutely support. I think controlling our borders, securing the borders, was a key priority that the voters wanted in the last election. And President Trump – what has been done to eliminate, essentially, illegal immigration across the border has been absolutely remarkable. I think everyone supports that.",
+      "note": "Radio interview answer on the current border and immigration approach",
+      "subjects": [
+        "border security",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1103,6 +1126,20 @@
       "found": 1,
       "at": "2026-12-27T00:00:13Z",
       "by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 8 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ],
   "set_aside": [

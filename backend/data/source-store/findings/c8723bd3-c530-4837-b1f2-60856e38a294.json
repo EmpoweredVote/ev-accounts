@@ -1,6 +1,47 @@
 {
   "politician_id": "c8723bd3-c530-4837-b1f2-60856e38a294",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0ac59e0f6a2b54ebff9b09517e352b211a03edd395c1159ed0ba7e21f012763d",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2026/10/02/jeff-crank-jessica-killin-congressional-district-5/",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "I agree that we must have a secure border and get violent criminals out of our country.",
+      "note": "Questionnaire answer in a district race Q&A, on immigration enforcement and securing the border. Colorado Politics is a newspaper.",
+      "subjects": [
+        "secure border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c006196d0f14baf2b943989cd70d2f7bd3d9ee55394e8aef394eadf979534d23",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2026/10/02/jeff-crank-jessica-killin-congressional-district-5/",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "We need long-term, rational solutions that focus on safety and security. That starts with securing the border.",
+      "note": "Same questionnaire answer, on immigration law and the border. Colorado Politics is a newspaper.",
+      "subjects": [
+        "secure border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -44,6 +85,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 25 pages listed, 13 opened and read, 12 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

@@ -61,6 +61,67 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cd7fe350d03e28b105f24e2f2b35f3ce2ef2a0ebffddae6d1240e1ad161e0030",
+      "kind": "own-words",
+      "url": "https://deniseforcongress.org/priorities/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Like most Americans, I believe in the need to protect and secure our borders to keep America safe.",
+      "note": "Priorities page on her campaign site, on immigration and border security",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "02440a1bd82a63d107c40aa49f162066a9156da3c4afa02450545d24298901dd",
+      "kind": "own-words",
+      "url": "https://deniseforcongress.org/priorities/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Support efforts to provide the personnel, training and technology needed to secure America’s borders.",
+      "note": "Priorities page on her campaign site, what she will do in Congress on the border",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1ffe4f308f36e3d92698b757cc3697423220086a492204f5b61dd49c541f7227",
+      "kind": "own-words",
+      "url": "https://deniseforcongress.org/priorities/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Invest in the people and technology needed to keep our borders safe, while also advocating for common sense, bipartisan immigration reform that provides legal pathways to citizenship for hardworking people,",
+      "note": "Priorities page on her campaign site, what she will do in Congress on borders and immigration reform",
+      "subjects": [
+        "border security",
+        "immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -91,6 +152,20 @@
       "found": 2,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 29 pages listed, 16 opened and read, 13 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

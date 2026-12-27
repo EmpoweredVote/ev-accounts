@@ -167,6 +167,27 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1fe20f8281030d36fdc72b86f146055d2c17962d75888196950c8df88909f53f",
+      "kind": "own-words",
+      "url": "https://www.atlantaga.gov/Home/Components/News/News/11617/672?arch=1",
+      "date": "2018-06-20",
+      "date_precision": "day",
+      "passage": "As we work as a nation to end this despicable immigration policy, the City of Atlanta will not take the risk of being complicit in the separation of families at the border.",
+      "note": "City press release as mayor on the zero tolerance policy and family separation at the border. Bottoms was mayor of Atlanta.",
+      "subjects": [
+        "family separation",
+        "border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -224,6 +245,20 @@
       "found": 4,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 10 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

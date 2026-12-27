@@ -80,6 +80,66 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "79a9e50d43f7297b053daacc9551c2701055ab2f46e9deb1ea2f182a62b2fd84",
+      "kind": "own-words",
+      "url": "https://clairevaldezforcongress.com/issues/memo/immigration",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She will also fight to make sure asylum seekers are able to live and work in the U.S. while their cases are pending decisions.",
+      "note": "Campaign immigration platform, on asylum seekers living and working while cases are pending",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7b64d4ad1b2de8df278a3fc484a60fed24c559020c6a34ec086873434f2d6f4b",
+      "kind": "own-words",
+      "url": "https://jimowles.org/news/candidate-answers-to-joldc-claire-valdez-for-us-congress-ny-07-2026",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I am going to bring this same fight to Congress, where I will work to abolish ICE, establish pathways to citizenship for all undocumented immigrants, dismantle the for-profit immigration detention industry, stop the use of the military for immigration enforcement, prevent information sharing or cooperation between ICE and local law enforcement, and demilitarize the southern border.",
+      "note": "Club questionnaire answer on immigrant protections, includes demilitarizing the southern border",
+      "subjects": [
+        "southern border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a812788c79628938f9a235d98dfcbb5e6565f7daeecffc45ff326a78b5afdf04",
+      "kind": "own-words",
+      "url": "https://clairevaldezforcongress.com/issues/memo/immigration",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Demilitarize the border.",
+      "note": "Campaign immigration platform, one of the listed aims",
+      "subjects": [
+        "border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -125,6 +185,20 @@
       "found": 4,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 31 pages listed, 19 opened and read, 12 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

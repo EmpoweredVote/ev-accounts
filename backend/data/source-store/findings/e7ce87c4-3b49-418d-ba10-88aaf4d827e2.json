@@ -507,6 +507,46 @@
         "fetched_at": "2026-12-27T02:39:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "04fb638b2b539b99f6fb317c0f13f463f4cbc092382a36c5d270aedd6ff16e40",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-05-22/content-1880716-arizona-senate-republicans-advance-controversial-border-ballot-measure",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "passage": "This bill will not solve the fight against this crisis,",
+      "note": "Senate floor remarks on the border ballot measure that includes state arrest and self-deport provisions. The measure would let the state arrest people who cross the border illegally.",
+      "subjects": [
+        "state border measure"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bdb226f2e642ee2be0404c7e6dce7867ff7a63563b18dfcc58289e883ea58108",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-05-22/content-1880716-arizona-senate-republicans-advance-controversial-border-ballot-measure",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "passage": "It makes it appear falsely that there’s already a solution to the crisis.",
+      "note": "Senate floor remarks on the border ballot measure, on fentanyl. The measure would let the state arrest people who cross the border illegally.",
+      "subjects": [
+        "state border measure"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -561,6 +601,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 24 pages listed, 16 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

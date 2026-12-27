@@ -40,6 +40,27 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c6e7f4460a26bf902857c3851593120fabce223fdb738e4979b44848c5e45deb",
+      "kind": "own-words",
+      "url": "https://www.cyrilforcongress.com/issues/issue-1",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Secure the border the smart way. Cyril supports bipartisan solutions like the Border Act of 2024 to add border agents, judges, and cutting-edge fentanyl detection technology at legal ports of entry—where over 90% of fentanyl is caught.",
+      "note": "Campaign site issues page on national security and immigration; supports the Border Act of 2024 and securing the border.",
+      "subjects": [
+        "2024 Senate border bill",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -85,6 +106,20 @@
       "found": 2,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 31 pages listed, 25 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

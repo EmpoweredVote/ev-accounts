@@ -123,6 +123,88 @@
         "fetched_at": "2026-12-26T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d3203926d948eab98090e85c44cd2c0979d2512efc5fd35e30b997654a27c8e8",
+      "kind": "own-words",
+      "url": "https://www.tpr.org/government-politics/2026-10-14/herrera-and-padilla-stout-clash-over-guns-border-security-and-character-in-heated-texas-23rd-cd-debate",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "We need a functioning border. We do not need a closed border and we certainly don't need an open border,",
+      "note": "Quoted in debate coverage, answering a rival who said the border should remain closed.",
+      "subjects": [
+        "closing or opening the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a24316cf633fdd02f207e74ea6e4b68241fe022f91d3760f811fdb0b9490e7c8",
+      "kind": "own-words",
+      "url": "https://sanantonioreport.org/profile/katy-padilla-stout-2026-candidate-for-texas-23rd-congressional-district/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We can have reasonable and humane immigration laws and secure our border.",
+      "note": "Her answer to a newspaper candidate questionnaire on immigration law reform. The San Antonio Report is a news site.",
+      "subjects": [
+        "border security",
+        "immigration law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "01d0ed2f91ea43079f643c5fd0ec395b95a5e0ef667d108699af9b7bdcdd4861",
+      "kind": "own-words",
+      "url": "https://www.tpr.org/government-politics/2026-03-17/the-23rd-congressional-district-race-is-shaping-up-as-a-referendum-on-gun-access",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "“We need drones. We need something with eyes,” she said. “Walls do not have eyes.”",
+      "note": "Quoted in campaign coverage on border security and a wall through Big Bend.",
+      "subjects": [
+        "border security",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7fe9e68c9760a7d0d042b400f279f3f6a87029448b2206c2c46fa2adf7d29a1d",
+      "kind": "own-words",
+      "url": "https://katyforcongress.com/#:~:text=Washington%20cannot%20trample%20on%20Texans%E2%80%99%20property",
+      "date": "2026-12-16",
+      "date_precision": "day",
+      "passage": "Washington cannot trample on Texans’ property rights and destroy our livelihoods while TX-23 is without representation in Congress. Our land. Our communities. No wall. We will Defend the Bend.",
+      "note": "Her Bluesky post on the proposed border wall access agreements at Presidio.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -153,6 +235,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 27 pages listed, 22 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); 4 passages kept"
+      ],
+      "found": 4,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

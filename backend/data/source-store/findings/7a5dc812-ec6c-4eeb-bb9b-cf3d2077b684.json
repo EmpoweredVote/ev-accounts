@@ -125,6 +125,108 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "432ba9fcf5f5fb09f6f24d231328e70229044c6a93aa670977a928002e992c2c",
+      "kind": "own-words",
+      "url": "https://turek4iowa.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We deserve a functional immigration system that keeps our borders secure and enforces our laws and simplifies the path to citizenship – two goals that are not mutually exclusive.",
+      "note": "Platform page on his Senate campaign site, on immigration and border security",
+      "subjects": [
+        "border security",
+        "immigration system"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7c6fdf83a0ae2a364a73bbe7b0015f1226a9d865b23e95fd79fbc4cfd6deea8d",
+      "kind": "own-words",
+      "url": "https://turek4iowa.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Pass bipartisan immigration legislation that strengthens our borders and simplifies an earned pathway to citizenship. Secure our border and deport those who come here illegally and commit crimes. Stop fentanyl from coming across the border.",
+      "note": "Platform page on his Senate campaign site, what he will fight for in the Senate",
+      "subjects": [
+        "border security",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "335061b90e21639e52577daf0fb129908eea592b5167f7387b28f4d961c3588e",
+      "kind": "own-words",
+      "url": "https://turek4iowa.com/news/new-josh-turek-for-iowa-releases-new-ad-border",
+      "date": "2026-10-05",
+      "date_precision": "day",
+      "passage": "I came to the border to meet firsthand with the people who work to keep it secure. What happens down here affects us up in Iowa, so we’ve got to address it,",
+      "note": "Quoted in his campaign's press release on its ad 'Border', speaking at the US-Mexico border",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f24f5b32f5434d55bcf54555ca6d395f1eaee08cdabc3745328a7eee58490bc3",
+      "kind": "own-words",
+      "url": "https://turek4iowa.com/news/new-josh-turek-for-iowa-releases-new-ad-border",
+      "date": "2026-10-05",
+      "date_precision": "day",
+      "passage": "In the Senate, I’ll work with anyone to make sure these folks have the tools they need to keep the border secure, stop human trafficking and the flow of illegal drugs into Iowa.",
+      "note": "Quoted in his campaign's press release on its ad 'Border'",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "353bcf016e09b961f033d887e19b5b545e685490bb3ca5c77b1627ce92399fa2",
+      "kind": "own-words",
+      "url": "https://turek4iowa.com/news/new-josh-turek-for-iowa-releases-new-ad-border",
+      "date": "2026-10-05",
+      "date_precision": "day",
+      "passage": "When the Biden administration and Congress failed to address immigration, Josh broke with his party and worked with Iowa Republicans to pass legislation that allowed Iowa law enforcement to deport individuals who came here illegally.",
+      "note": "ACT: campaign press release (third person) on his support for an Iowa bill letting state law enforcement act on illegal entry",
+      "subjects": [
+        "state immigration law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -169,6 +271,20 @@
       "found": 5,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 34 pages listed, 23 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 5 passages kept"
+      ],
+      "found": 5,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

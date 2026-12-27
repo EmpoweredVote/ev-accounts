@@ -84,6 +84,47 @@
         "fetched_at": "2026-10-29T19:31:09Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a26baff3c6c7c92d4edcc5d3df45d86322accaa9871673bef196b4ec1aac7db5",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/georgia-congressional-district-11-republicans-atlanta-press-club-debate-inucbl/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Look, President Trump is the first president in all of our lifetimes to take a serious approach to the immigration problem. He closed our southern border under Joe Biden. We had a porous border. I've done mission trips on the Tex-Mex border with my church, and I've seen firsthand what happens when we have an open border. We have people arriving there thinking that they can experience the American dream by short circuiting the system. The people in Mexico on the border were begging Donald Trump to build a wall back then, and it is the humane thing to do to close our border. We are a nation of laws. And if you're here illegally, you need to get back in line or go back home.",
+      "note": "Spoken in a candidate debate, about closing the southern border",
+      "subjects": [
+        "closing the border",
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "68f4c7238c9cd570b4812af5b1875298e7a4e3d1d607f8b19d90c110b8adaa48",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/georgia-congressional-district-eleven-republicans-i-atlanta-press-club-debates-mouwxt/",
+      "date": "2026-05",
+      "date_precision": "month",
+      "passage": "They've opened our borders to illegals, and they are they are what is going to rob us of our future.",
+      "note": "Spoken in a candidate debate, about the opposing party and the border",
+      "subjects": [
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -137,6 +178,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 6 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

@@ -20,6 +20,87 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ab4c4a8734463ecfb571c35dc8b95f5acbe94151ee4b33c2ccd3e8152cd5e106",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/iowa-press-debates-4th-congressional-district-oghkbq/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Well, the federal government has a responsibility to secure our border, and I want to give credit where credit is due. The Trump administration, in one of their first acts, reversed the Biden administration open southern border. I believe that Secretary Mayorkas at the Department of Homeland Security did a woefully inadequate job in enforcing border security. The Trump administration, under the leadership of Tom Homan, has done a remarkable job.",
+      "note": "Spoken in a televised debate, on federal border security.",
+      "subjects": [
+        "border security",
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1831f68c84b452d6b44cb957bf4bce362fa15e2cf1efcb92799a5ff3caaf0aaa",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/iowa-press-debates-4th-congressional-district-oghkbq/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "But that conversation can only begin now because the Trump administration has secured the border and prevented millions of undocumented people from pouring across our border with Mexico.",
+      "note": "Spoken in a televised debate, on the border and streamlining legal immigration.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "be74066152e2da32c3c357c379320f7960965ea3c48de478c8edf996ecea3314",
+      "kind": "own-words",
+      "url": "https://mcgowanforiowa.com/vision",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The first obligation of the federal government is the protection of our citizens — and that begins with a secure border. President Trump has consistently demonstrated what real border enforcement looks like and I’ll work with his administration to complete the job…because a nation without borders is no nation at all.",
+      "note": "Campaign site vision page, on securing the border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "35cabced57e0158c4fa81bf819e5aa0503a51344a45501418c1864e15b80e23f",
+      "kind": "own-words",
+      "url": "https://www.iowapublicradio.org/ipr-news/2025-06-25/chris-mcgowan-campaigns-for-iowa-4th-congressional-district",
+      "date": "2025-06",
+      "date_precision": "month",
+      "passage": "I will work with our border enforcement organizations to make sure that our border remains strong, solid and impenetrable. Because we have to stop the flow of fentanyl,",
+      "note": "Quoted at his campaign launch, on border security.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -123,6 +204,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 9 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 4 passages kept"
+      ],
+      "found": 4,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

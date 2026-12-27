@@ -80,6 +80,47 @@
         "fetched_at": "2026-10-27T17:11:02.409Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8c37011f6d593f943df0ccf1c4f8c22d90c38f8dee61a856fe8280430a8a56fb",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Chris_Gober",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Our nation’s border crisis fuels crime, drug trafficking, and violence. I will work with President Trump to secure our border and crush the cartels on Day One by fully enforcing immigration laws, empowering Texas law enforcement, and supporting President Trump’s strategy to stop the flow of illegal drugs and criminal activity. A secure border is essential to the safety of our families and the sovereignty of our nation.",
+      "note": "Answer to candidate survey on campaign messages, about securing the border",
+      "subjects": [
+        "border security",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c521d726db2608ceeffd8cff95db07ee7c6fed4f05f5661e7ee48fbbf2d4a59b",
+      "kind": "own-words",
+      "url": "https://chrisgober.com/#:~:text=Crush%20the%20cartels%20by%20helping%20President",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Crush the cartels by helping President Trump secure our border and empowering Texas law enforcement to halt the invasion of drugs, violence, and gangs into our community.",
+      "note": "Campaign website text on securing the border",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -177,6 +218,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 6 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

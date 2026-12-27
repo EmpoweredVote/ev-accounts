@@ -21,6 +21,27 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b293880b7c8de984ecf8fb0019a09e79e5bb05f9e8ddcfe3707fc995e4b85546",
+      "kind": "own-words",
+      "url": "https://jimkingston.org/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A nation without borders is not a sovereign nation. President Trump is restoring order and I’m running for Congress to back him up. When it comes to protecting our border, the good fight is far from over. I support deploying more resources for border enforcement to crack down on cartels and traffickers, and a legal immigration policy that is merit-based and focused on safety and our nation’s interest.",
+      "note": "Campaign site issues page, section on securing the border and enforcing the law.",
+      "subjects": [
+        "border security",
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -66,6 +87,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 24 pages listed, 15 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "d0133d06-2072-4f1f-964f-63656794a475",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0366be1f856ef6e471508c10cf6fabbfd753ec26ace877e8797f6c033f2ff73f",
+      "kind": "own-words",
+      "url": "https://wusf.org/text/politics-issues/2026-09-24/candidates-to-replace-vern-buchanan-in-congress-spar-in-an-online-forum",
+      "date": "2026-09-24",
+      "date_precision": "day",
+      "passage": "When you're letting people who come in here who are violent criminals, murderers, it affects all of us. And so I think we need to be more outrage on the victims of illegal immigration and those that are coming in here unlawfully",
+      "note": "Online candidate forum remarks on illegal immigration",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -44,6 +65,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 20 pages listed, 7 opened and read, 13 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

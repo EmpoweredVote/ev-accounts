@@ -99,6 +99,27 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "043de3270ba98af43249916081d2b3f322b77d3774bb9b574804fa6beb5258d3",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2026/10/02/gabe-evans-manny-rutinel-congressional-district-8/",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "Enforcement should focus on catching violent criminals, gang members, and traffickers, and on stopping fentanyl and weapons at the border.",
+      "note": "Candidate questionnaire answer on immigration enforcement and the border. Colorado Politics is a newspaper.",
+      "subjects": [
+        "border security",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -129,6 +150,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 8 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

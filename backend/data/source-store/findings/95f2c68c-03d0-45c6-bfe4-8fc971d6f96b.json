@@ -123,6 +123,47 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a69caaca3b22062c931e74974a008a319ffec82beb448f8992cb4cefc47aed19",
+      "kind": "own-words",
+      "url": "https://www.timesfreepress.com/news/2026/nov/08/meet-victoria-broderick-nashville-and-tennessees-unexpected-new-democratic-representative-in-congress/",
+      "date": "2026-11",
+      "date_precision": "month",
+      "passage": "We need to make it so that there’s adequate funding to protect our borders, as well as there needs to be adequate funding for judges so that we can process people faster.",
+      "note": "Her answer on immigration in a candidate forum write-up, on border funding and immigration judges",
+      "subjects": [
+        "border security",
+        "immigration courts"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7cadab04cb678bbe0b5af60eb49f77ff404febaaaf6c747e529faaadccd65894",
+      "kind": "own-words",
+      "url": "https://www.victoria4tennessee.org/more-about-my-platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "secure the border and ensure a fair immigration process",
+      "note": "Issue heading on her campaign site's platform page",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -168,6 +209,20 @@
       "found": 2,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 23 pages listed, 13 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

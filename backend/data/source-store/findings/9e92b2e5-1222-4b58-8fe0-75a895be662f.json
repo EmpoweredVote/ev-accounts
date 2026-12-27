@@ -1,6 +1,27 @@
 {
   "politician_id": "9e92b2e5-1222-4b58-8fe0-75a895be662f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "356ad51b88ae84e49967311b8806ff659cd01b6efc8dfbde05a088736215afd9",
+      "kind": "own-words",
+      "url": "https://donforohio.com/values",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Reject the culture wars. Secure the border. Respect immigrants. Lower costs, raise wages, and build a better future together.",
+      "note": "Campaign site values page, one line on the border and immigrants.",
+      "subjects": [
+        "secure border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -44,6 +65,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 22 pages listed, 13 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }
