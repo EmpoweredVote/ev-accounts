@@ -901,6 +901,51 @@
           "sha256": "259be84fdfd72bb95e3ca09f03f194f7543b8cc5c04c68feda3f7ed27895bf72"
         }
       }
+    },
+    {
+      "id": "16b65835f1c6b9e41449801b2568929f104afe82ddbe9c92ef77e4e658fcdaad",
+      "kind": "own-words",
+      "url": "https://www.wfyi.org/news/articles/meet-the-candidates-running-for-indiana-senate-district-29",
+      "date": "2022-11-03",
+      "date_precision": "day",
+      "passage": "The only abortion policy I would support is repealing SB1 and returning to Indiana’s pre-Dobbs standard, protecting a woman’s right to choose up until the point of fetal viability and always putting the health and safety of the mother at the forefront.",
+      "note": "Own answer as a candidate for the Indiana Senate, District 29, to WFYI: \"Would you support the legislature revisiting Indiana’s abortion law? What would you change?\" The article prints the answers of J.D. Ford only; the other candidate did not respond.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 15 (closing check)",
+        "fetched_at": "2026-12-27T02:47:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7a7cae7fa35a2cbc96aa87aa61e45f159c013cebbe788f9e7b5de5459fa70de4",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022ss1/bills/senate/1/",
+      "date": "2022-08-05",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-1-2022",
+      "act": "nay",
+      "motion": "Senate concurred in House amendments (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate concurred in House amendments (final), 2022-08-05: nay (tally 28–19); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "votes in our database (abortion Stage 5 step 15)",
+        "fetched_at": "2026-12-27T02:47:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { codeMismatch, missing, unreadWords, type ExplainedRow, unknownOptions, quotesSetAside, codedNotInDraft } from './check-explained.js';
+import { codeMismatch, missing, unreadWords, laterWords, type ExplainedRow, unknownOptions, quotesSetAside, codedNotInDraft } from './check-explained.js';
 
 const row = (o: Partial<ExplainedRow>): ExplainedRow =>
   ({ politician_id: 'p', outcome: 'seated', has_answer: true, has_explanation: true, sources: 1, passages: 0, ...o });
@@ -91,5 +91,23 @@ describe('unreadWords', () => {
     expect(unreadWords(none, { findings: [f({ kind: 'record' })] }, 'border-security', [])).toBeNull();
     expect(unreadWords({ outcome: 'doesnt-fit' }, { findings: [f()] }, 'border-security', [])).toBeNull();
     expect(unreadWords(none, null, 'border-security', [])).toBeNull();
+  });
+});
+
+describe('laterWords', () => {
+  const f = (o = {}) => ({ id: 'a', kind: 'own-words', topic_keys: ['abortion'], provenance: { fetched_at: '2026-12-26T22:59:00Z' }, ...o });
+  const code = { outcome: 'seated', value: 3, coded_at: '2026-12-24T10:00:00Z', seen_finding_ids: ['b'] };
+  it('names a person with a result whose own words were filed after the code was made (6 people, 4 of them moved, 2026-12-26)', () => {
+    expect(laterWords({ findings: [f()] }, 'abortion', code)).toBe(true);
+    expect(laterWords({ findings: [f()] }, 'abortion', { ...code, outcome: 'doesnt-fit' })).toBe(true);
+  });
+  it('passes words the coder saw or cited, words filed before the code, another topic, a bill record, and "nothing found"', () => {
+    expect(laterWords({ findings: [f({ id: 'b' })] }, 'abortion', code)).toBe(false);
+    expect(laterWords({ findings: [f()] }, 'abortion', { ...code, finding_ids: ['a'] })).toBe(false);
+    expect(laterWords({ findings: [f({ provenance: { fetched_at: '2026-12-24T09:59:00Z' } })] }, 'abortion', code)).toBe(false);
+    expect(laterWords({ findings: [f({ topic_keys: ['gun-policy'] })] }, 'abortion', code)).toBe(false);
+    expect(laterWords({ findings: [f({ kind: 'record' })] }, 'abortion', code)).toBe(false);
+    expect(laterWords({ findings: [f()] }, 'abortion', { ...code, outcome: 'no-stance' })).toBe(false);
+    expect(laterWords(null, 'abortion', code)).toBe(false);
   });
 });

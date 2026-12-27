@@ -435,6 +435,78 @@
           "sha256": "3dee7915e8d984d2ce465c47861c0085f84df388e9dc129157c062e6d4bb762e"
         }
       }
+    },
+    {
+      "id": "34f85726dc0db1d1bd9d66e928ab22e5e0a7977cd8710683004334185326421b",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/56leg/1R/bills/SB1567P.htm",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1567-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, printed on the bill",
+      "note": "co sponsor of AZ-SB-1567-2023, printed as \"Marsh\" among the senators on the bill. The only senator of that name in 2023.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 15 (closing check)",
+        "fetched_at": "2026-12-27T02:39:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c8b37bbbd6194bd12200e06a95539e5cf9d31d96451a54b2537cadb74c6a03cd",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final), 2024-05-01: yea (tally 16–14); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (votes) (abortion Stage 5 step 15)",
+        "fetched_at": "2026-12-27T02:39:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5f3fb9e0fb037e7d0d4f4feb14357e1f67695e6f0ee9abe68cac0b1a48a4c9e",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-02-15",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "nay",
+      "motion": "Third reading: passed (final Senate vote; no House change)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final Senate vote; no House change), 2022-02-15: nay (tally 16–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (votes) (abortion Stage 5 step 15)",
+        "fetched_at": "2026-12-27T02:39:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -20,6 +20,8 @@
  * It also names a person with "nothing found" whose own words are on file under this topic and are not in the code file's
  * `seen_finding_ids`: a step of another topic filed them, and the row stayed as it was (8 border-security people, 2026-12-26).
  * Read the words and code the person again; words that say nothing on the topic go in `seen_finding_ids`.
+ * A person with a result whose own words were filed after the code was made is printed as READ AGAIN, not as a fault: the
+ * words may have been read since, or may move the person (6 people on abortion, 4 moved, 2026-12-26).
  * Exit 0: all fine. Exit 1: someone lacks it (--list prints the ids). Exit 2: bad arguments, or nobody to check.
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
@@ -73,7 +75,17 @@ export function unreadWords(r: { outcome: string }, store: { findings: FiledFind
     ? 'nothing found, but own words filed under this topic were never read by its coder' : null;
 }
 
-export interface SavedCode { outcome: string; value?: number | null; seen_finding_ids?: string[] }
+type DatedFinding = FiledFinding & { provenance?: { fetched_at?: string } };
+/** True for a person with a result whose own words on this topic were filed after the code was made, and are neither seen nor cited by it. */
+export function laterWords(store: { findings: DatedFinding[] } | null, topic: string, code: SavedCode): boolean {
+  if (code.outcome === 'no-stance' || !code.coded_at) return false;
+  const known = new Set([...(code.seen_finding_ids ?? []), ...(code.finding_ids ?? [])]);
+  const coded = Date.parse(code.coded_at);
+  return (store?.findings ?? []).some((f) => f.kind === 'own-words' && f.topic_keys.includes(topic) && !known.has(f.id)
+    && Date.parse(f.provenance?.fetched_at ?? '') > coded);
+}
+
+export interface SavedCode { outcome: string; value?: number | null; seen_finding_ids?: string[]; finding_ids?: string[]; coded_at?: string }
 /** How the draft differs from the person's newest code file, or null. `saved` is null when there is no code file. */
 export function codeMismatch(r: { outcome: string; value: number | null }, saved: SavedCode | null): string | null {
   if (!saved) return 'in the draft with no code file';
@@ -128,6 +140,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     if (m) bad.set(m, [...(bad.get(m) ?? []), r.politician_id]);
   }
   let unsaved = 0;
+  const later: string[] = [];
   if (codesDir) {
     const files = readdirSync(codesDir).filter((f) => f.endsWith('.json'));
     if (!files.length) { console.error(`${codesDir}: no code files, so nothing was compared`); process.exit(2); }
@@ -136,9 +149,15 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       const m = codeMismatch(r, codes.get(r.politician_id) ?? null);
       if (m) { unsaved++; bad.set(m, [...(bad.get(m) ?? []), r.politician_id]); }
       const file = store.findings(r.politician_id);
-      const text = r.outcome === 'no-stance' && existsSync(file) ? readFileSync(file, 'utf8') : '';
+      const text = existsSync(file) ? readFileSync(file, 'utf8') : '';
       const u = text.includes(`"${topic}"`) ? unreadWords(r, JSON.parse(text), topic, codes.get(r.politician_id)?.seen_finding_ids ?? []) : null;
       if (u) bad.set(u, [...(bad.get(u) ?? []), r.politician_id]);
+      const code = codes.get(r.politician_id);
+      if (code && text.includes(`"${topic}"`) && laterWords(JSON.parse(text), topic, code)) later.push(r.politician_id);
+    }
+    if (later.length) {
+      console.log(`READ AGAIN ${later.length}  a result, and own words filed after the code was made (read them, or add them to seen_finding_ids)`);
+      if (later.length <= 40 || process.argv.includes('--list')) for (const i of later) console.log(`  ${i}`);
     }
     const waiting = codedNotInDraft([...codes.keys()], rows.map((r) => r.politician_id));
     console.log(`compared with ${files.length} code files: ${unsaved} differ; ${waiting.length} coded but not in the draft`);
