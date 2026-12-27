@@ -84,6 +84,10 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   question.** The search finds one member's words; the vote belongs to all of them. Fossil-fuels step 23 (2026-12-27):
   4 pages about Los Angeles, San Diego, Arlington and Boulder County would have left about 200 colleagues "nothing found".
   Read that vote first, then code the members. Six search jobs at once at most: at eight the search service refused 1 in 60.
+  **After several rounds, measure before you search again.** Abortion step 38 (2026-12-27): people with "nothing found" were drawn
+  at random, with 20 known people hidden among them (17 came back). Three new searches each found words or an act for 16 of 100 state
+  and federal people, and for 0 of 100 local people. So search the state and federal group again, and stop for the local group.
+  A printed questionnaire answers for every candidate in it: match the whole table to the roster, and read its columns by position.
   **A letter one search finds belongs to every signer.** Fossil-fuels step 23 (2026-12-27): one legislator's search found a letter
   signed by 28 members of a state legislature; four of them stood in the draft as "nothing found". Open the letter, match all its
   names to the roster (`letter_signers.py`, or by hand when it prints districts), and file it for each of them at once.
