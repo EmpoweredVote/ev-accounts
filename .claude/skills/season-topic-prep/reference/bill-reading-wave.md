@@ -5,6 +5,15 @@ A **clean session** is the `claude -p` command in [ladder-wording-test.md](ladde
 
 1. **Sort titles with clean readers, not keywords.** If a keyword filter shortens the list, run it on the topic's known laws first. If it
    drops one, do not use it. (A hand-written filter dropped six known laws.)
+   🔴 **Titles alone miss bills too, for keywords and for readers.** Every bill with a counting vote (a contested floor vote) goes to
+   the text pass, whatever the title sort said; the title sort only decides which sponsor-only bills join it. (homelessness-response,
+   2026-12-27: Arizona HB 2782, "homeless shelter fund; performance audit", makes shelters drug-free, and HCM 2011, "Homelessness;
+   urging congress; HUD", asks to end Housing First. A clean reader of titles passed over both, and a keyword list missed California
+   AB 20.) Print how many contested bills have no stored text: they are unread, not "about something else".
+   🔴 **When the question or the rungs change, sort the whole saved bill list again, from the text.** "No rung" was an answer to
+   the old rungs. Record what each bill DOES in plain codes, not only which rung it fits, so a new draft can be counted by script
+   without new readers. (Same topic: its bills on sobriety, drug-free sites and Housing First had been found, then read as "no rung" or
+   as plain shelter support, so the votes about conditions looked almost absent. The new sort found several hundred people.)
    **Congress: list every bill first, never the most-signed ones.** Gun-policy read only the voted bills and the 40 with
    the most signers, and missed 154 bills with a rung (DE-135). Take the BILLSTATUS and BILLS bulk files from govinfo.gov, fresh on the day. Scan titles, summaries
    and subjects, then scan the full texts as a second check: that check found 154 bills the title scan had missed, before any sorting. Include
