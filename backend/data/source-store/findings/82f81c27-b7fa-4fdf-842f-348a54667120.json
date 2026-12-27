@@ -445,6 +445,53 @@
         "fetched_at": "2026-12-27T01:50:42Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f8c5a29dc7c9948e521e9958b821dda4709ff10bee263388a972f11676428bad",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/legislation/S1059LegCo.pdf",
+      "date": "2025-02-05",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1059-2025",
+      "act": "sponsor",
+      "motion": "co-sponsor",
+      "note": "Printed as \"Representative Alfieri\" on the official list \"Legislative Co-sponsors, RS31837, S 1059\". What the bill does: It treats a person before birth, from fertilization, as a victim of homicide and assault, and takes the existing exemptions for abortion out of those laws. It leaves only life-saving procedures for the mother and miscarriage. It has no exception for rape or incest. The bill got no hearing after it was introduced.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 37 (the \"nothing found\" group checked again)",
+        "fetched_at": "2026-12-27T16:57:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "916e98723fdb9ed306b0e5b7293cf4c07765d6ff4104e2688af9d55e702c541a",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0374/",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "ID-H-374-2023",
+      "act": "yea",
+      "motion": "passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID House, passage, 2023-03-29: yea (tally 59–1); census gate: none. What the bill does: It changes definitions and defenses in the state's existing abortion ban, and keeps that ban's exception for rape or incest reported to the police. It became law.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 37 (the \"nothing found\" group checked again)",
+        "fetched_at": "2026-12-27T16:57:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

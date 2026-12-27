@@ -213,6 +213,10 @@ roll call whole with the Clerk's XML, then file the acts. Also:
 - Look for the newer act on the same place before you move anyone: 2019 votes took back older openings for some people, and left their easier-permit votes standing.
 - The store has no instrument for these bills, so the write refuses the seat ("no cited bill stands there"): name the ruling in `<stage5>/rung-check-ok.tsv`.
 - For a Senate vote before 2015, cite the Congressional Record page on govinfo: it lists the names with no party. senate.gov prints a party by each name.
+- 🔴 **Before "nothing found" stands, run `database-acts.ts --codes <stage5>/codes --words "<wide regex>" --out <tsv>`** (tools README). It lists the votes and
+  sponsorships of those people on every bill in our database whose title holds the words, also bills the store never had. On abortion (2026-12-27) people stood as
+  "nothing found" beside such acts, among them sponsors of a state's ban without exceptions. It reads titles: read the bill before it places anybody.
+- **An official sponsor list can stand beside the bill, not on it.** One state prints late co-sponsors in a separate PDF on the bill's page. Match its names by district.
 - **Read what the older seasons cite before you write "only No votes".** The first dry run lists it under "OLDER SEASON PLACED THEM": one candidate with 12 No votes had spoken about drilling in 2026 interviews.
 
 ### 3. Search, one unit at a time
@@ -1531,6 +1535,8 @@ cannot confirm (`below-threshold`), in this order:
    - 🔴 **Before you file anyone as "nothing found", run `unread_pages.py check <stage5>/unread-pages.tsv --codes <stage5>/codes`.**
      It exits 1 and names the people whom an unread page still names. On 2020-election four were filed wrongly (2026-12-26).
      For each one, search open sites again first: two of the four had said it plainly in an official record.
+     🔴 Run it a second time with `--words "<the topic's plain name and its near words>"`. The list for abortion was made with narrow words (weeks,
+     viability, heartbeat), so 433 pages with "abortion" or "pro-life" in the title stood at priority 2 or 3, where `next` and `check` never look (2026-12-27).
    - 🔴 **A short reason in a list ("words near the subject", "a campaign money pledge") does not clear anyone.** Before "nothing found",
      run `saved_pages.py find` with wide topic words for every person on the list and read each hit in full. On fossil fuels
      (2026-12-27) 256 people had such reasons; 60 came off the list again. Seven had words on or close to drilling on a page already saved

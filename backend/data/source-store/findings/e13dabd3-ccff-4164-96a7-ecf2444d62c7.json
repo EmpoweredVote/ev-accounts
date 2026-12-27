@@ -46,6 +46,31 @@
         "fetched_at": "2026-12-27T07:10:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8f8d3e3f4aea24d394af9fdcdfd562ddb28996db008ff97d37c731cf4f4e0f85",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/SJNL/20180501_SJNL.pdf",
+      "date": "2018-05-01",
+      "date_precision": "day",
+      "instrument_id": "IA-SF-359-2018",
+      "act": "yea",
+      "motion": "final passage, as amended by the House",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IA Senate, final passage, as amended by the House, 2018-05-01: yea (tally 29–17); census gate: none. What the bill does: It bans abortion once a fetal heartbeat can be detected, at around six weeks, with exceptions for a medical emergency, rape reported within 45 days, incest reported within 140 days, and a fetal abnormality incompatible with life. It became law.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 37 (the \"nothing found\" group checked again)",
+        "fetched_at": "2026-12-27T16:57:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
