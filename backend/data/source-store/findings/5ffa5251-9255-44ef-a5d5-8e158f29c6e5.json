@@ -75,6 +75,27 @@
         "fetched_at": "2026-12-24T08:33:54.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9a1ef1f03bb69788bb62b83fd9c6f1dc396f58a32613b5c78d7e14ecfcb17427",
+      "kind": "own-words",
+      "url": "https://biologicaldiversity.org/news/press_releases/2018/nevada-fracking-05-08-2018.php",
+      "date": "2018-05-08",
+      "date_precision": "day",
+      "passage": "Nevada is the driest state in the country and water is our most precious resource. We’ll do everything possible to stop this reckless, destructive fracking plan.",
+      "note": "Center for Biological Diversity release on protest of BLM Nevada lease sale for fracking, quoted as state senator.",
+      "subjects": [
+        "fracking",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -148,6 +169,20 @@
       "found": 0,
       "at": "2026-12-23T21:51:02.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tick Segerblom\" Clark County Nevada oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

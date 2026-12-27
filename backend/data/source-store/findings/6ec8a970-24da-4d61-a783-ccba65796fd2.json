@@ -40,6 +40,46 @@
         "fetched_at": "2026-12-23T17:33:35.917Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "80ee326dfd68354f5a636b8bcc86ce83ff8d94dc7e5abc26470190a4d72f3529",
+      "kind": "own-words",
+      "url": "https://daveroetman.substack.com/p/interview-don-haggar",
+      "date": "2025-08-19",
+      "date_precision": "day",
+      "passage": "Coal plants are amazingly, amazingly efficient these days. That’s a good source of power, and we know how to do it.",
+      "note": "Interview on Making Waves with Dave Roetman podcast; as candidate for Public Utilities Commission, about coal plants.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "161b2966fcb60bbc0676a69177797dcd3ce5ab829f59ed088bea8868435a0146",
+      "kind": "own-words",
+      "url": "https://daveroetman.substack.com/p/interview-don-haggar",
+      "date": "2025-08-19",
+      "date_precision": "day",
+      "passage": "There are significant increasing demands in the use of power because of AI and because of internet usage. And it’s very important that we have abundant power, that we have reliable power, and that that power is relatively inexpensive in our state for our citizens.",
+      "note": "Same interview; as candidate, about power supply and demand.",
+      "subjects": [
+        "power supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -95,6 +135,21 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Don Haggar\" South Dakota Public Utilities Commissioner oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://goodparty.org/people/don-haggar-0811c3f4"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

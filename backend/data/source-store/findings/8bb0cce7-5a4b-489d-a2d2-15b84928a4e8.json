@@ -249,6 +249,88 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cf6391552f53628a7656b3346363df3e99c408b171299ee797a3351afa061ea7",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2018_CD03_Dan-Koh.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "Would you support legislation to prohibit new leases for coal, oil, and gas on all federal lands and waters? a. Yes.",
+      "note": "ProgressiveMass 2018 congressional questionnaire, own answer as candidate, on new federal leases.",
+      "subjects": [
+        "federal leasing",
+        "coal, oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "abb9bfb3dfb906257bc07bdfd33d5ea09b4cad5272bf15cfe810ec432f83aa77",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2018_CD03_Dan-Koh.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "a. Instead of promoting fossil fuels that are damaging to our environment, we should redirect those funds towards the clean energy industries of the future.",
+      "note": "ProgressiveMass 2018 questionnaire, own answer as candidate, on new fossil fuel pipelines.",
+      "subjects": [
+        "pipelines",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "745de37928ef6624cb26470e4f530f3a3fd395e3459ff9aca426a71e8fee94e3",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2018_CD03_Dan-Koh.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "Would you support legislation the to require natural gas drillers to disclose the chemicals that go into the ground during the hydraulic fracturing (“fracking”) process and to close the so-called “Halliburton loophole,” which prevents the EPA from conducting rigorous oversight? a. Yes.",
+      "note": "ProgressiveMass 2018 questionnaire, own answer as candidate, on fracking disclosure.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6f90b9495b4bc0ac01ce5bc87751a22c46dbd1f2de67cfb16c57418ab1ee65f6",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2018_CD03_Dan-Koh.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "Yes, I support looking into proposals for a carbon tax at a price that allows for full investment in clean energy and green infrastructure, allowing us to reach 100% clean energy generation by 2035.",
+      "note": "ProgressiveMass 2018 questionnaire, own answer as candidate, on carbon pricing.",
+      "subjects": [
+        "carbon tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -356,6 +438,20 @@
       "found": 3,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dan Koh\" Massachusetts Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

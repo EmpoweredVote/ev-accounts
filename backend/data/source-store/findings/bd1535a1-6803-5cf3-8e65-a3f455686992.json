@@ -1,6 +1,28 @@
 {
   "politician_id": "bd1535a1-6803-5cf3-8e65-a3f455686992",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a59a3d093d53a42249d1ac957c80f1b67d48b7894e44b9a4097472afad1d2956",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/keyrock-energy-withdraws-vigo-rezoning-231900649.html",
+      "date": "2023-06-20",
+      "date_precision": "day",
+      "passage": "\"They withdrew it because we all three were opposed to it,\"",
+      "note": "Tribune-Star (via Yahoo) on Keyrock Energy withdrawing a rezoning request for two methane drilling wells in West Terre Haute, as county commissioner.",
+      "subjects": [
+        "drilling permits",
+        "methane wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +94,20 @@
       "found": 0,
       "at": "2026-12-24T15:25:51.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark Clinkenbeard\" Vigo County Indiana oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

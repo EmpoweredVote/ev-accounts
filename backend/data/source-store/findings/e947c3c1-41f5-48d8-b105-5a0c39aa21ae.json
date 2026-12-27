@@ -521,6 +521,69 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f2622fd25066d2dce344f133c79393a88e6969bd9a5c266abf57da77c9bc462b",
+      "kind": "own-words",
+      "url": "https://www.azag.gov/press-release/attorney-general-mayes-challenges-trumps-fake-energy-emergency-threatens-arizonas",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This so-called emergency is nothing more than a political stunt designed to benefit fossil fuel companies at the expense of Arizonans’ health and safety,",
+      "note": "Arizona Attorney General's office press release on lawsuit over the federal energy emergency order, as Attorney General.",
+      "subjects": [
+        "energy emergency",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d37863d847b2477adacd549d08e08d9261b3be2f082fbf15a9992a9278841c89",
+      "kind": "own-words",
+      "url": "https://www.azag.gov/press-release/attorney-general-mayes-challenges-trumps-fake-energy-emergency-threatens-arizonas",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Arizona will not stand by while the federal government trashes environmental safeguards, endangers Tribal lands, and undermines clean energy in favor of outdated, polluting fuels.",
+      "note": "Arizona Attorney General's office press release on lawsuit over the federal energy emergency order, as Attorney General.",
+      "subjects": [
+        "energy emergency",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c288afdcf91d1f93d6f606c776f135e19f68d2e378edf5acb317bd9e7d7174ae",
+      "kind": "own-words",
+      "url": "https://www.azag.gov/press-release/attorney-general-mayes-urges-congress-end-baseless-national-energy-emergency",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Burning fossil fuels only increases the instances of severe extreme weather that damages our Nation’s infrastructure and threatens human life,",
+      "note": "Arizona Attorney General's site, multistate attorneys general letter to Congress on the national energy emergency, as Attorney General. Signed paper.",
+      "subjects": [
+        "energy emergency",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -645,6 +708,22 @@
       "found": 4,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kris Mayes\" Arizona Attorney General oil gas drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open",
+        "blocked: https://ktar.com/arizona-news/arizona-fake-energy-emergency",
+        "blocked: https://insideclimatenews.org/?p=104139"
+      ],
+      "found": 3,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-24T07:32:57Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "36eb8a9bf4db1847d73a179b4d277ef07993d4d384e6cd823bb3b3f543465569",
+      "kind": "own-words",
+      "url": "https://emilyhardtforsomerville.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This includes everything from upgrading our stormwater infrastructure, to planting more trees, planning for more shade and cooling features throughout the city and transitioning our energy from fossil fuels to healthier, safer and cleaner alternatives.",
+      "note": "Campaign site priorities page, on climate action in Somerville.",
+      "subjects": [
+        "fossil fuel transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -79,6 +99,20 @@
       "found": 0,
       "at": "2026-12-26T21:00:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Emily Hardt\" Somerville Massachusetts oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

@@ -42,6 +42,28 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cc881f136fa861896e4e1ae17f73a5ecf2e81eb2b3c3b746234176f06f5b81b6",
+      "kind": "own-words",
+      "url": "https://jimkingston.org/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We need to end the left’s war on American energy and restore U.S. energy independence. I support more domestic drilling (responsibly), streamlined permitting and an all-of-the-above strategy to keep gas and electricity affordable while cutting off our reliance on foreign adversaries.",
+      "note": "Campaign site issues page (jimkingston.org), on drilling and permitting, as candidate.",
+      "subjects": [
+        "domestic drilling",
+        "permitting",
+        "all-of-the-above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -101,6 +123,20 @@
       "found": 1,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jim Kingston\" Georgia Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

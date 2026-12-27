@@ -271,6 +271,28 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "64d5b329b822ca83d302d88ddb883ee07978c1d33eccf17893dc0b3bbdf8567e",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15630/40740",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The Minnesota Chamber of Commerce, industry, and House Republicans attempted to expedite sulfide-ore mining permits, roll back water sulfate regulations, and even open up gas drilling directly under the Boundary Waters itself. Together, my DFL colleagues and I blocked this reckless environmental damage and we will continue to stay vigilant to protect clean air and water across the state for all Minnesotans.",
+      "note": "His legislative update on the Minnesota House site; as representative, about mining permits and gas drilling near the Boundary Waters.",
+      "subjects": [
+        "gas drilling",
+        "Boundary Waters",
+        "mining permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -403,6 +425,20 @@
       "found": 1,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Alex Falconer\" Minnesota state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

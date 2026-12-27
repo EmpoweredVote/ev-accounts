@@ -496,6 +496,67 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a61af3bf50349ace417fc4f1261ee30e33de69622ba5306a5439b144bc462575",
+      "kind": "own-words",
+      "url": "https://rockymountainvoice.com/?p=119260",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We must advocate for an all-of-the-above approach to energy, ranging from renewable to fossil fuels.",
+      "note": "His column in Rocky Mountain Voice on the legislative session and affordability, as state representative.",
+      "subjects": [
+        "all of the above energy",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c79891246ad1160c2079a8a25d90eecc7072982030da1d4d0d0afa3ff4cfb2f9",
+      "kind": "own-words",
+      "url": "https://rockymountainvoice.com/?p=119260",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Unleashing oil and gas will help lower energy costs and provide for a strong energy sector in Colorado.",
+      "note": "His column in Rocky Mountain Voice about oil and gas in Colorado, as state representative.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ddc82124ab41f51bc57aeeacb0545d780fc065921986f12d5a1adf4b68e4b64e",
+      "kind": "own-words",
+      "url": "https://rockymountainvoice.com/?p=119260",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The assault on oil and gas has to stop.",
+      "note": "His column in Rocky Mountain Voice about oil and gas regulation in Colorado, as state representative.",
+      "subjects": [
+        "oil and gas regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -605,6 +666,21 @@
       "found": 0,
       "at": "2026-12-24T08:48:17.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ryan Gonzalez\" Colorado state representative oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://votesmart.org/public-statement/1109323/issue-position-colorado-environment-and-energy"
+      ],
+      "found": 3,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

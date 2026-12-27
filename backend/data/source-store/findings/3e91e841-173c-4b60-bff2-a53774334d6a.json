@@ -269,6 +269,27 @@
           "sha256": "6933ecc1981c83b3d7313eea18239a5ee7b0e3d3bd08cbb353141deb4dac3127"
         }
       }
+    },
+    {
+      "id": "dfbf1eeb03d86df5677cec64ec854ac0980e32bf51db22932fd13c6cbbc86f2d",
+      "kind": "own-words",
+      "url": "https://indianahousedemocrats.org/news/category/Rep.+Alex+Burton",
+      "date": "2026-04-16",
+      "date_precision": "day",
+      "passage": "An $18 million price tag to operate an insufficient coal plant is completely irresponsible",
+      "note": "Indiana House Democratic Caucus news headline quoting him on the Culley Unit 2 coal plant federal emergency order, as state representative.",
+      "subjects": [
+        "coal plant",
+        "federal order"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -453,6 +474,20 @@
       "found": 0,
       "at": "2026-12-24T09:34:25.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Alex Burton\" Indiana state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

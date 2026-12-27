@@ -1,6 +1,28 @@
 {
   "politician_id": "84224f86-0dcc-4f38-b5ba-fe88b0f3d4f2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4a9a995583b5a20f0acfa88d6e7bcda9f5e3ac36452633d64ba1eaa7cbd28ade",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Dennis_Milligan#Campaign_themes",
+      "date": "2021-05",
+      "date_precision": "month",
+      "passage": "privately pressuring U.S. banks and financial institutions to refuse to lend to or invest in coal, oil, and natural gas companies, as part of a misguided strategy to eliminate the fossil fuel industry in our country.",
+      "note": "May 2021 letter to John Kerry signed by state financial officials, as Arkansas auditor, on bank financing of coal, oil and gas. Signed paper.",
+      "subjects": [
+        "coal oil gas financing",
+        "fossil fuel industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -91,6 +113,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dennis Milligan\" Arkansas Auditor of State oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

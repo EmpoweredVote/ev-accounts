@@ -40,6 +40,47 @@
         "fetched_at": "2026-12-26T19:05:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fcf7e5306101780f6aeb5f28083c0d39ba67f3680a95a44e15959b7637768a3c",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Erick_Russell#Campaign_themes",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Developing a comprehensive plan for moving away from fossil fuels",
+      "note": "Campaign site policy focus item quoted on Ballotpedia, as candidate for Connecticut treasurer.",
+      "subjects": [
+        "moving away from fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d2b63c067448f4a2cf1fa302ee787d1a4e61d6d93ba9146c526ba70463d49c80",
+      "kind": "own-words",
+      "url": "https://ctmirror.org/2026/06/30/erick-russell-fred-wilms-treasurer-ct-investing/",
+      "date": "2026-06-30",
+      "date_precision": "day",
+      "passage": "If we had divested, we wouldn’t have had the seat at the table to actually drive that change",
+      "note": "CT Mirror, as treasurer, on state engagement with a company that closed 12 coal plants rather than divesting.",
+      "subjects": [
+        "coal plants",
+        "divestment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -134,6 +175,20 @@
       "found": 2,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Erick Russell\" Connecticut Treasurer oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ],
   "set_aside": [

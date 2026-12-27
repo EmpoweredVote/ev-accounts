@@ -104,6 +104,27 @@
         "fetched_at": "2026-12-27T04:30:54Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c4efd811d3fb8f2d3d6b967831cfeb102e6eb0f1c49b24c84445e514806acb14",
+      "kind": "own-words",
+      "url": "https://www.mass.gov/news/healey-driscoll-administration-establishes-nations-first-office-of-the-energy-transformation",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Our new Office of Energy Transformation and the Energy Transformation Task Force will be able to execute on the important granular work of readying our electrical grid and supporting our fossil fuel workers over the next few years.",
+      "note": "Mass.gov news release on the new Office of the Energy Transformation, quoted as Lieutenant Governor.",
+      "subjects": [
+        "fossil fuel workers",
+        "energy transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -252,6 +273,20 @@
       "found": 1,
       "at": "2026-12-27T04:30:54Z",
       "by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kim Driscoll\" Massachusetts Lieutenant Governor oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

@@ -20,6 +20,90 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8d0cd16c8672256974ca12d97e1ece8a1daaecce3a8b4e4d8084e06275643a44",
+      "kind": "own-words",
+      "url": "https://voterenelopez.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "All forms of energy production should be on the table for use. Some specifics are: hydro, nuclear, coal, and natural gas, and in that order of priority for baseload.",
+      "note": "His campaign site issues page, on energy reliability, as candidate for commissioner.",
+      "subjects": [
+        "coal",
+        "natural gas",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f9042b3ab4eb587af9c1fb8630a00582f18eb6ed32bb2153be4155b3a2852aee",
+      "kind": "own-words",
+      "url": "https://voterenelopez.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "For variable energy production, which is used to meet peaking and supplemental energy demands, I see natural gas and solar as the two main viable options in the immediate term.",
+      "note": "His campaign site issues page, on securing Arizona's energy future, as candidate for commissioner.",
+      "subjects": [
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5971763d9345dc5aaeb9d1b3a83aef0cc4808694b83a6266e5c176b871bfd8b2",
+      "kind": "own-words",
+      "url": "https://voterenelopez.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I believe that a diverse energy portfolio is in the best interests of stability and cost effectiveness for Arizona’s long-term future. All forms of energy production should be on the table for use. Some specifics are: hydro, nuclear, coal, and natural gas, and in that order of priority for baseload.",
+      "note": "Campaign site issues page, as candidate, on energy reliability.",
+      "subjects": [
+        "coal",
+        "natural gas",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3a93e25047fcee40603f5f94c1df16f39910cbe780d3a8baf885cacd540e6af5",
+      "kind": "own-words",
+      "url": "https://voterenelopez.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "For variable energy production, which is used to meet peaking and supplemental energy demands, I see natural gas and solar as the two main viable options in the immediate term.",
+      "note": "Campaign site issues page, as candidate, on natural gas.",
+      "subjects": [
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -163,6 +247,24 @@
       "found": 0,
       "at": "2026-12-27T03:04:42Z",
       "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"René Lopez\" Arizona Commissioner oil gas drilling energy production: finished",
+        "12 pages listed, 8 opened, 4 would not open",
+        "blocked: https://voterenelopez.com/priorities",
+        "blocked: https://voterenelopez.com/platform",
+        "blocked: https://voterenelopez.com/on-the-issues",
+        "blocked: https://voterenelopez.com/policies"
+      ],
+      "found": 4,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

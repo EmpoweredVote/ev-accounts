@@ -1,6 +1,27 @@
 {
   "politician_id": "9b2e0e78-91b0-4e8a-882c-7660da792004",
-  "findings": [],
+  "findings": [
+    {
+      "id": "10e840d9ea9e9208644b004eb0939bec95d48cb12400bf69670be8f609728b6d",
+      "kind": "own-words",
+      "url": "https://ardykassakhian.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "As we have seen with the many catastrophic wildfires around us and in our own city, tackling climate change in our own backyard, increasing and protecting open space, and moving away from outdated fossil fuel-based resources must be top priorities.",
+      "note": "Priorities page on his campaign site, as candidate for Glendale city council, about fossil fuel-based resources.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -87,6 +108,20 @@
       "found": 0,
       "at": "2026-12-27T02:55:51Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ardy Kassakhian\" Glendale California oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

@@ -846,6 +846,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "18275adcc5ce17b2133dfb160c3ceea347aa784c80737988bfbfb5085812852d",
+      "kind": "own-words",
+      "url": "https://housedems.com/joey-andrews/news/",
+      "date": "2026-05-20",
+      "date_precision": "day",
+      "passage": "The Department of Energy is costing Michiganders millions of dollars.",
+      "note": "Michigan House Democrats news page, statement as state representative on the federal order keeping the J.H. Campbell coal plant open.",
+      "subjects": [
+        "coal plant",
+        "federal order"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1011,6 +1032,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Joey Andrews\" Michigan state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/74219/race/8540/election/976"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

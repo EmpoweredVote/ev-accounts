@@ -60,6 +60,27 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3d29e79cbe96feb0768a7f68006c9b50001a380fb911dd7ccf06d18e8a65f0d6",
+      "kind": "own-words",
+      "url": "https://www.commondreams.org/views/2014/03/01/should-sierra-club-endorse-coal-rushfracking-gov-quinn-or-call-out-environmental",
+      "date": "2014-03",
+      "date_precision": "month",
+      "passage": "so that we can start the process of bringing the hydraulic fracturing jobs to Illinois.",
+      "note": "Words attributed to him in a Common Dreams opinion column, about the fracking regulatory bill he helped shape, as state treasurer candidate.",
+      "subjects": [
+        "fracking",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -149,6 +170,20 @@
       "found": 3,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Frerichs\" Illinois Treasurer oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

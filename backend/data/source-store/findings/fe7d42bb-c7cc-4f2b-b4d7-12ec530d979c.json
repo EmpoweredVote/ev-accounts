@@ -1,6 +1,47 @@
 {
   "politician_id": "fe7d42bb-c7cc-4f2b-b4d7-12ec530d979c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1419fcc57cc1e4b2b85918ab7904cc7c4cca03569be955709dbc3b521c90d32f",
+      "kind": "own-words",
+      "url": "https://cleanenergy.org/?p=30615",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I do not believe we should approve any new fossil fuel generation. It will raise power bills, it will harm public health, it will exacerbate climate change, and because there are better alternatives.",
+      "note": "Southern Alliance for Clean Energy page quoting a press conference before being sworn in as Public Service Commissioner, on new fossil fuel generation.",
+      "subjects": [
+        "new fossil fuel generation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "57934450af825cb4899d0eef9e661e9b6e6bfeae53193255e62dc9d78d5ec956",
+      "kind": "own-words",
+      "url": "https://thecurrentga.org/2025/10/28/democrat-peter-hubbard-brings-energy-expertise-to-georgia-psc-race/",
+      "date": "2025-10",
+      "date_precision": "month",
+      "passage": "With the technology as it exists today, there is still a small sliver of the grid that that where there is some benefit to having dispatchable fossil fuel infrastructure. So I’m not simply anti fossil, in the sense that I recognize that there is some benefit to it, but I’m deeply concerned that we’re not truly accounting for all of the costs of public health and to the climate of fossil fuel infrastructure.",
+      "note": "The Current (Georgia) interview as Public Service Commission candidate, on fossil fuel infrastructure.",
+      "subjects": [
+        "fossil fuel infrastructure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -97,6 +138,20 @@
       "found": 0,
       "at": "2026-12-27T03:04:42Z",
       "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Peter Hubbard\" Georgia Public Service Commissioner oil gas drilling energy production: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

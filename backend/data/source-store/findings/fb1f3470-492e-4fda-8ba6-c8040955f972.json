@@ -66,6 +66,48 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "734503a2b7669ebfd26083e70b4d10c41e5ce63a1702add4f0715c456fc9330c",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/iowa-press-debates-2nd-congressional-district-st6rnw/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "What you see here is someone who is talking out of both sides of his mouth when it comes to lowering the costs for Iowans, we do need to take seriously our dependance on fossil fuels and oil. We do need to make sure that we're investing in renewable energies.",
+      "note": "Iowa Press debate on PBS, as congressional candidate, on fuel prices and fossil fuels.",
+      "subjects": [
+        "fossil fuels",
+        "renewable energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4f52cd64fd72dce817ef004e25d15ce8e45cdf89d32111b8b368c200df7c2b5f",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/iowa-press-debates-2nd-congressional-district-st6rnw/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Yeah, all of those kinds of approaches, I think, will reduce our dependance on oil and fossil fuels, wind, solar, hydro, biofuels.",
+      "note": "Iowa Press debate on PBS, as congressional candidate, on fast-tracking new energy sources.",
+      "subjects": [
+        "oil",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -110,6 +152,20 @@
       "found": 1,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lindsay James\" Iowa Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

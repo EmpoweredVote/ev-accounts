@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-24T05:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bbe69fd2a6f71842fecca47d2c7f8e7f36b922b97cc9f814b7f39442c0fe6aa5",
+      "kind": "own-words",
+      "url": "https://350pdx.org/action/2024election/350pdx-climate-justice-voter-guide-2024/keith-wilson-candidate-for-mayor/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Additionally, I have taken the No Fossil Fuel Money Pledge, and my business, TITAN Freight Systems, is the first transportation carrier in Portland to remove all fossil fuels from our operation.",
+      "note": "Candidate statement in 350PDX Climate Justice voter guide, as candidate for mayor, about fossil fuel money and his business.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -138,6 +158,20 @@
       "found": 0,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Keith Wilson\" Portland Oregon oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

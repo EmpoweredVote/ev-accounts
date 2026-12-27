@@ -205,6 +205,27 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d9f5eb23c2e2134bf7b000f4588b5f7aa3a68b851e60eadba71d1946b6446264",
+      "kind": "own-words",
+      "url": "https://bangordailynews.com/2015/02/20/news/lepage-joins-governors-group-pushing-for-offshore-drilling/",
+      "date": "2015-02",
+      "date_precision": "month",
+      "passage": "Safe, responsible development of our offshore energy resources will create jobs, boost our economy and enhance our national energy security.",
+      "note": "Bangor Daily News, statement on joining the OCS Governors Coalition for offshore energy, as governor.",
+      "subjects": [
+        "offshore drilling",
+        "energy security"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -249,6 +270,21 @@
       "found": 4,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Paul LePage\" Maine Congress oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://m.washingtontimes.com/news/2018/jan/30/maine-governor-says-offshore-drilling-would-lower-/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

@@ -177,6 +177,107 @@
         "fetched_at": "2026-12-27T04:10:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "387a7e15c803da942468a9a5c2b6a90b4881858a794e898dfab40853f8ac0c58",
+      "kind": "own-words",
+      "url": "https://projects.wyofile.com/election-guide-2026/candidates/barlow-eric/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "On our ranch, we raise livestock and work with oil and gas producers.",
+      "note": "His answer in WyoFile 2026 Election Guide; as candidate, about his background.",
+      "subjects": [
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5072e2e5a1c4081d89f83ceadd63cf69ea5fe5b1267f2be5cab8db9786360413",
+      "kind": "own-words",
+      "url": "https://www.barlowforwyo.com/in-the-media/eric-barlows-statement-on-responsible-energy-development",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The point was never to stop mining development. The point was to make sure Wyoming developed coal responsibly.",
+      "note": "Statement on responsible energy development on the Barlow for Wyoming campaign site, about coal mining, as candidate.",
+      "subjects": [
+        "coal mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "991b857f3f0fbe4f1a2986afd2181fbc3e60dadd4c87f8226a2d9b093602fb67",
+      "kind": "own-words",
+      "url": "https://www.barlowforwyo.com/in-the-media/eric-barlows-statement-on-responsible-energy-development",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Because, again, I don’t want to stop responsible development. I want the jobs and the dollars it brings for Wyoming’s communities.",
+      "note": "Statement on responsible energy development on the Barlow for Wyoming campaign site, as candidate.",
+      "subjects": [
+        "energy development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3efd5083307b6498498ecd9e34485b2370195d8e3d99b87c7c4be7d09f5e261a",
+      "kind": "own-words",
+      "url": "https://www.barlowforwyo.com/in-the-media/eric-barlows-statement-on-responsible-energy-development",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Alongside oil and gas interests, I served on a state coalbed methane working group focused on improving outcomes and communication between landowners and operators which allowed coalbed methane to continue to be produced.",
+      "note": "Statement on responsible energy development on the Barlow for Wyoming campaign site, about coalbed methane, as candidate.",
+      "subjects": [
+        "coalbed methane",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3ec8aa09c7ea27250705e7a66891118286e0a10adfbf9de84fa45f373cef9274",
+      "kind": "own-words",
+      "url": "https://www.barlowforwyo.com/in-the-media/eric-barlows-statement-on-responsible-energy-development",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Wyoming can develop resources and still respect land, water, and the people who live on it.",
+      "note": "Opening line of statement on responsible energy development on the Barlow for Wyoming campaign site, as candidate.",
+      "subjects": [
+        "resource development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -221,6 +322,20 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Eric Barlow\" Wyoming Governor oil gas coal drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

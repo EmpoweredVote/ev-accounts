@@ -1,6 +1,49 @@
 {
   "politician_id": "8a295e2d-2fb6-456b-b745-defec52e8a49",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3e12fca5496192c0a5d9e62116f1791b0c1957c8199564a956b93f75405e5473",
+      "kind": "own-words",
+      "url": "https://www.marincounty.gov/news-releases/marin-poised-strengthen-opposition-offshore-drilling",
+      "date": "2026-05-14",
+      "date_precision": "day",
+      "passage": "Marin County strongly opposes any new oil and gas lease sales in the Pacific Region",
+      "note": "County of Marin news release, as County Supervisor, on new offshore oil and gas lease sales.",
+      "subjects": [
+        "offshore drilling",
+        "lease sales"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "406d5a24ea6e3df738b99dbbb1908410fdf95b19b2c0047ce4fc436dbb0a9d22",
+      "kind": "own-words",
+      "url": "https://www.marincounty.gov/news-releases/marin-poised-strengthen-opposition-offshore-drilling",
+      "date": "2026-05-14",
+      "date_precision": "day",
+      "passage": "It is deeply concerning that the federal administration is even considering drilling in our National Marine Sanctuaries. Our coast supports rich and vulnerable marine ecosystems, and offshore drilling brings unacceptable risks of spills, pollution, and increased greenhouse gas emissions.",
+      "note": "County of Marin news release, as County Supervisor, on offshore drilling in marine sanctuaries.",
+      "subjects": [
+        "offshore drilling",
+        "marine sanctuaries"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -73,6 +116,21 @@
       "found": 0,
       "at": "2026-12-24T13:14:52.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dennis Rodoni\" Marin County California oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.marincounty.gov/news-releases/county-takes-action-protect-its-coast"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

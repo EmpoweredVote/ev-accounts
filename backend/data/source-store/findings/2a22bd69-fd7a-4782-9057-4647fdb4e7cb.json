@@ -521,6 +521,109 @@
           "sha256": "3fb0a4c90c362fd8fc65a0944d3ee457585a597cdf9c294a2f4d01be26bf7a43"
         }
       }
+    },
+    {
+      "id": "dec848fd4d6be13b7c9042f2f0a982e1926b1b54f6210f9be41d905883456d15",
+      "kind": "own-words",
+      "url": "https://www.13newsnow.com/article/news/politics/virginia-nc-congress-members-introduce-offshore-drilling-bill/291-50843dd2-b229-4554-9cf0-b32fcac8cdf7",
+      "date": "2019-01-08",
+      "date_precision": "day",
+      "passage": "Offshore drilling is a direct threat to my district. It has the potential to hurt our environment, our military, and our economy,",
+      "note": "13NewsNow, press release statement as U.S. Representative on the Defend Our Coast Act and offshore drilling.",
+      "subjects": [
+        "offshore drilling",
+        "mid-Atlantic"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "853581c4fe28f58519b4beee3762e4b3e095c6e8853d4ae9100e88cb4081e49c",
+      "kind": "own-words",
+      "url": "https://www.13newsnow.com/article/news/politics/virginia-nc-congress-members-introduce-offshore-drilling-bill/291-50843dd2-b229-4554-9cf0-b32fcac8cdf7",
+      "date": "2019-01-08",
+      "date_precision": "day",
+      "passage": "I’m proud to work across state lines and party lines to ensure that we can ban offshore drilling in the Hampton Roads region and beyond.",
+      "note": "13NewsNow, press release statement as U.S. Representative on banning offshore drilling.",
+      "subjects": [
+        "offshore drilling ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b13c1434056a6d21f40cbe739a9c1133ca9fb5de4e4b915471f8c39ad29ee608",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/news/elaine-luria-votes-to-protect-coasts-from-offshore-drilling/",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "passage": "As a 20-year Navy veteran, I know offshore drilling presents a clear threat to our national security, local economy, and coastal environment,",
+      "note": "Augusta Free Press, statement as U.S. Representative on the Coastal and Marine Economies Protection Act.",
+      "subjects": [
+        "offshore drilling",
+        "Atlantic and Pacific coasts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a5b3c73a4de0f3be3aab9c52f7e324f7a8653f7ab8bd6688d0f5bc437abc1d4e",
+      "kind": "own-words",
+      "url": "https://virginiamercury.com/2019/04/14/rookie-va-lawmaker-will-be-loud-in-fight-against-trumps-drilling-plans/",
+      "date": "2019-04-14",
+      "date_precision": "day",
+      "passage": "I have yet to meet anyone throughout my campaign or since I’ve been in office, really, who thinks we should have drilling off the Virginia coast,",
+      "note": "Virginia Mercury interview as U.S. Representative on offshore drilling off Virginia.",
+      "subjects": [
+        "offshore drilling",
+        "Virginia coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "667838e91431cad6a9482ad2f1f55e1e40487b4f74c70ee3332ae9df4bba2a07",
+      "kind": "own-words",
+      "url": "https://elaineforcongress.com/priorities/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I will continue to lead efforts to combat climate change’s impact on our local community, fight against offshore drilling, restore the Chesapeake Bay, and ensure Hampton Roads has clean air and water.",
+      "note": "Campaign website priorities page, as candidate, on offshore drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -602,6 +705,21 @@
       "found": 4,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Elaine Luria\" Virginia Congress oil gas coal drilling energy production: finished",
+        "7 pages listed, 6 opened, 1 would not open",
+        "blocked: https://votesmart.org/public-statement/1371547/congresswoman-elaine-luria-votes-to-protect-our-coasts-from-offshore-drilling"
+      ],
+      "found": 5,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

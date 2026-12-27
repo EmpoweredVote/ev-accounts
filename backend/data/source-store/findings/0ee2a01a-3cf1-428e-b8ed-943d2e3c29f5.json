@@ -103,6 +103,27 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3803dd7135105391fa5acaafdfbec455d1829a33ce4b128330a165f4a1c5360d",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Cole_Jester#Campaign_themes",
+      "date": "2026-01-16",
+      "date_precision": "day",
+      "passage": "Expand our energy dominance through state leases",
+      "note": "Campaign website text quoted on Ballotpedia, as candidate for state lands office; state leases.",
+      "subjects": [
+        "state leases",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -196,6 +217,20 @@
       "found": 1,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Cole Jester\" Arkansas Secretary of State oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

@@ -501,6 +501,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bf15402f0b6be401138a56f79294758216d7fd1888ec01a3b9007fe6d30a1b80",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/carrie-buck-is-the-gops-dream-congressional-candidate-can-she-make-democrats-like-her",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Our fuel prices are going up, and some of this may be because of the [Iran] war, but it's been going up anyway, because California has, basically, an attack on fossil fuels.",
+      "note": "The Nevada Independent profile, as congressional candidate, on fuel prices.",
+      "subjects": [
+        "fossil fuels",
+        "fuel prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -570,6 +591,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Carrie Ann Buck\" Nevada state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

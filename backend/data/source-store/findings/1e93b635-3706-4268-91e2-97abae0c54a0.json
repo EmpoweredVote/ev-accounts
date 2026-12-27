@@ -40,6 +40,46 @@
         "fetched_at": "2026-12-27T02:02:44Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c1ec2cae21f18ff0e6d438fdbdcace652eacddd245f77462db9147fd6663ea33",
+      "kind": "own-words",
+      "url": "https://www.sandiego.gov/sites/default/files/2026-01/2025.01.13-press-release-city-council-unanimously-opposes-the-federal-administration-s-offshore-drilling-proposal.pdf",
+      "date": "2026-01-13",
+      "date_precision": "day",
+      "passage": "Today the City Council unanimously passed my resolution rejecting the Administration's proposal to initiate oil and gas exploration off the coast of the United States and especially off the coast of San Diego,",
+      "note": "City of San Diego press release, on opposing federal offshore drilling proposal, as council president.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9963ba07c7dcfbf9a6f63d32c9a601798ceec1b05b16cd3bfd0e07ea6ea40900",
+      "kind": "own-words",
+      "url": "https://www.sandiego.gov/sites/default/files/2026-01/2025.01.13-press-release-city-council-unanimously-opposes-the-federal-administration-s-offshore-drilling-proposal.pdf",
+      "date": "2026-01-13",
+      "date_precision": "day",
+      "passage": "To meet our city’s climate action goals, to protect the resources San Diegans value, and to leave a better world for generations to come, we must say no to offshore drilling.",
+      "note": "City of San Diego press release, on offshore drilling, as council president.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -158,6 +198,20 @@
       "found": 1,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Joe LaCava\" San Diego California oil gas drilling energy production: finished",
+        "9 pages listed, 9 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

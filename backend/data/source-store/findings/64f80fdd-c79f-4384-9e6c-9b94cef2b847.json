@@ -1,6 +1,89 @@
 {
   "politician_id": "64f80fdd-c79f-4384-9e6c-9b94cef2b847",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9c74e0ce6c52d93f78a38379c900d864fbd2ca40597d07a894568b8da50037e8",
+      "kind": "own-words",
+      "url": "https://blogforarizona.net/as-a-member-of-the-corporation-commission-clara-pratte-will-work-to-protect-consumers",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "So one of the commissioners has stated that, you know, he’s really interested in making sure that prices stay low by only focusing on things like oil and natural gas. But you don’t have to be an economist to know that taking out choices and options actually doesn’t lower prices.",
+      "note": "Blog for Arizona, quoted remarks on Corporation Commission and oil and gas, as candidate.",
+      "subjects": [
+        "oil and natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5c1b4e489e0a565ab14b85e2ed890f1d02c6971f5e44c8a0cd058e80f165a7da",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/politics/2026-07-17/how-clara-prattes-childhood-on-the-navajo-nation-inspired-her-run-for-az-corporation-commission",
+      "date": "2026-07-17",
+      "date_precision": "day",
+      "passage": "What I'm saying is, we should be using cleanest and cheapest first, and then we can backfill as needed.",
+      "note": "KJZZ interview, on energy sources and older technologies, as candidate.",
+      "subjects": [
+        "energy mix",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "43d3bae4a9751610351ffed61d928869c89a3863ab1c9fdb4876427dff667f9f",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/the-show/2026-11-09/clara-pratte-is-the-1st-native-american-elected-to-arizona-statewide-office",
+      "date": "2026-11-09",
+      "date_precision": "day",
+      "passage": "And what it really taught me, because I worked both on the tribal side early in my career advocating for these coal assets to continue operation, and then seeing how it shifted so much economically as well as in many other ways, and wanting to make sure that we, as Navajo people, as tribal people, were able to participate in a new economy that could be both beneficial from an economic perspective, but also be better environmentally.",
+      "note": "KJZZ The Show interview, on coal and Navajo Power, as Corporation Commission winner.",
+      "subjects": [
+        "coal",
+        "Navajo Nation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "931c01bab2a394e09f66fe01ac2421f8c5558c8e014ccfaaef23a279d430aa3a",
+      "kind": "own-words",
+      "url": "https://claraforaz.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "For decades she has advocated for investment in small businesses, affordable energy and infrastructure projects in tribal and rural communities and led efforts to save northern Arizona jobs threatened by coal plant closures.",
+      "note": "Campaign site (claraforaz.com), about coal plant closures, as candidate.",
+      "subjects": [
+        "coal plant closures"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -68,6 +151,20 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Clara Pratte\" Arizona Commissioner oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

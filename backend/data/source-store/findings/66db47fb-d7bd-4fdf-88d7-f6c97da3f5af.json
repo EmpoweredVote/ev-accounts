@@ -375,6 +375,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8fc180bbec087d05659c037205b6a547425ae0bf6bf53b7021a90f633e7708f2",
+      "kind": "own-words",
+      "url": "https://whosonthemove.com/?p=338261",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "passage": "Biden and the left have created a terrible situation by deterring production of American oil and natural gas.",
+      "note": "Quoted on Who's On The Move site about bills to suspend the state gas tax, as state representative.",
+      "subjects": [
+        "oil and gas production",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -592,6 +613,20 @@
       "found": 0,
       "at": "2026-12-24T07:55:18.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Wendell Jones\" South Carolina state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

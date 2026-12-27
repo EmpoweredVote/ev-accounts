@@ -1,6 +1,28 @@
 {
   "politician_id": "6a27284b-2d35-4f57-a0f0-8278c85bb146",
-  "findings": [],
+  "findings": [
+    {
+      "id": "86f75abd44bee226f5059427c874a1f9ce66af63f0dbe493e0f23fed13b0a7da",
+      "kind": "own-words",
+      "url": "https://legislature.maine.gov/testimony/resources/ENR20240318Carson133552479808515272.pdf",
+      "date": "2024-03",
+      "date_precision": "month",
+      "passage": "The best opportunity is in front of us, in developing the infrastructure to support offshore wind right here in Maine, and lessen our dependence on fossil fuels while fostering energy independence for Mainers.",
+      "note": "Written testimony to Maine legislature committee on LD 2266 (offshore wind terminals), as Bangor council member.",
+      "subjects": [
+        "fossil fuels",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +94,20 @@
       "found": 0,
       "at": "2026-12-24T11:20:54.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Daniel Carson\" Bangor Maine oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

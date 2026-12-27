@@ -244,6 +244,46 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c15b885f3720969290e65400a7b318de22b3b041e47f2978b2b27117d63aaad5",
+      "kind": "own-words",
+      "url": "https://www.voteericaroth.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Nevada must take a stand in combating climate change by investing in ethical alternatives to fossil fuels and protecting communities from the impact of rising temperatures and pollution.",
+      "note": "Candidate site voteericaroth.com, Issues page, climate.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6a6317f53d1991f70653884ed40bb099d38f45145409fa8d63458b7448725eb5",
+      "kind": "own-words",
+      "url": "https://www.voteericaroth.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Center impacted voices while working to divest from fossil fuels.",
+      "note": "Candidate site voteericaroth.com, Issues page, climate pledges.",
+      "subjects": [
+        "fossil fuel divestment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -386,6 +426,20 @@
       "found": 0,
       "at": "2026-12-23T21:48:36.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Erica Roth\" Nevada state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

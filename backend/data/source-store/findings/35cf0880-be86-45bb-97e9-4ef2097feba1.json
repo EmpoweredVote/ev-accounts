@@ -136,6 +136,27 @@
         "fetched_at": "2026-12-26T22:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "73ef331d49feb2e38ec9c74401312d87d30bf835076e96c0f5a170787ab95293",
+      "kind": "own-words",
+      "url": "https://nantucketcurrent.com/news/moakley-sworn-in-as-nantuckets-new-state-representative",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "On a large scale, I support alternative energy. I support wind energy, solar energy and the proliferation of renewable resources so we can mitigate the impacts contributing toward climate change.",
+      "note": "N Magazine interview in Nantucket Current, as new state representative, on offshore wind and renewable energy.",
+      "subjects": [
+        "renewable energy",
+        "offshore wind"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -338,6 +359,20 @@
       "found": 0,
       "at": "2026-12-24T09:31:29.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Thomas Moakley\" Massachusetts state representative oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

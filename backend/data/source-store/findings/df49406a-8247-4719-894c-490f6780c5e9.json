@@ -282,6 +282,69 @@
           "sha256": "777285581e8b7207bd801725fa7aa83ddfd1259ae65439374297df0c86a4de17"
         }
       }
+    },
+    {
+      "id": "4f4a98a1bb42199419b8cfbc03f9a0c7a9d0cd3143ed5c029726c41807990833",
+      "kind": "own-words",
+      "url": "https://www.repmarlabrown.com/News/34317/Press-Releases/Brown-Announces-Lawrence-Country-Receives-Funding-From-Natural-Gas-Drilling-Impact-Fees-",
+      "date": "2024-06-20",
+      "date_precision": "day",
+      "passage": "The natural gas industry has created new jobs and opportunities in our communities, and this funding is another reminder of the importance of this industry in Pennsylvania.",
+      "note": "Press release on her office site about Marcellus Shale drilling impact fees, as state representative.",
+      "subjects": [
+        "natural gas",
+        "drilling impact fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5aa5e4236c1b39026d180b29f5721813a25b7c8d4e1a043cc014997218ead5a0",
+      "kind": "own-words",
+      "url": "https://www.repmarlabrown.com/News/36390/Latest-News/Brown-Highlights-Natural-Gas-Impact-Fee-Revenue-Coming-to-Lawrence-County",
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "passage": "The natural gas industry continues to play a valuable role in strengthening our local economy.",
+      "note": "Press release on her office site about natural gas impact fee revenue, as state representative.",
+      "subjects": [
+        "natural gas",
+        "impact fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f8fd252f099442b177c969a871193651fb498870b590635c13448b8b2e61dc98",
+      "kind": "own-words",
+      "url": "https://repmarlabrown.com/News/36390/Press-Releases/Brown-Highlights-Natural-Gas-Impact-Fee-Revenue-Coming-to-Lawrence-County",
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "passage": "The natural gas industry continues to play a valuable role in strengthening our local economy.",
+      "note": "Her office press release, as state representative, on Marcellus Shale impact fees.",
+      "subjects": [
+        "natural gas",
+        "impact fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -376,6 +439,21 @@
       "found": 0,
       "at": "2026-12-23T22:54:39.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Marla Brown\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/66459/race/1773/election/948"
+      ],
+      "found": 3,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

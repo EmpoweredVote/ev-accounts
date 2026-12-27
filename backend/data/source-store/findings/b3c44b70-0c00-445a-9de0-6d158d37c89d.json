@@ -122,6 +122,26 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cb90881bdd711edeb54716c855ba3feef7ec7ed5eb58936f5fe0cae01eb3c4e3",
+      "kind": "own-words",
+      "url": "https://nancylacore.com/priorities",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Support a permanent ban on east coast offshore drilling.",
+      "note": "Her campaign website priorities page, as congressional candidate, on protecting the South Carolina coast.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -166,6 +186,20 @@
       "found": 3,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nancy Lacore\" South Carolina Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

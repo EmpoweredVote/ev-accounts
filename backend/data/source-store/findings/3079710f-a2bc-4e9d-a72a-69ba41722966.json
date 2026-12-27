@@ -1244,6 +1244,47 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "109a30bc725c56a500bca23ca7c9019aa1f377f15d14e232e92ba56cdbc8e893",
+      "kind": "own-words",
+      "url": "https://www.keldaroys.com/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Encourage and prioritize the development of renewable energy production, by making it easier and faster to build solar, wind, and geothermal energy – enabling us to bring coal fired power plants offline more quickly",
+      "note": "Campaign site energy page, as candidate, on coal plants.",
+      "subjects": [
+        "coal",
+        "moving off coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ee6fc301b8bd8a1cc6adb564f3f577d08049d17a541e4ee759f75661777deb76",
+      "kind": "own-words",
+      "url": "https://www.keldaroys.com/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Wisconsin has no fossil fuels, so every dollar we spend on hydrocarbons leaves our state.",
+      "note": "Campaign site energy page, as candidate, on fossil fuels.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1461,6 +1502,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kelda Roys\" Wisconsin state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

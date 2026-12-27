@@ -23,6 +23,47 @@
         "fetched_at": "2026-12-24T13:39:55Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "969e4f57abbc3880ce71cfde10874fe96b5aba55b35ca7fe97ce17f5429f6d3c",
+      "kind": "own-words",
+      "url": "https://www.portland.gov/council/districts/3/angelita-morillo/delivering-our-community",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "She co-authored and was chief sponsor of a Council resolution demanding transparency and possible enforcement against Zenith's operations.",
+      "note": "Her office page on Portland.gov, on the Zenith Energy oil terminal.",
+      "subjects": [
+        "oil terminal",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a2b800368b5e9a5cb681a0e08affd0e354573f8a6b9f2f74e6f65c6da795a56f",
+      "kind": "own-words",
+      "url": "https://www.portland.gov/council/districts/3/angelita-morillo/delivering-our-community",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "As Co-Chair of the Climate Committee, Councilor Morillo has directed discussions on strategies to transition Portland's buildings, vehicles, and energy grid away from fossil fuels.",
+      "note": "Her office page on Portland.gov, on moving off fossil fuels.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -111,6 +152,20 @@
       "found": 0,
       "at": "2026-12-24T11:55:38.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Angelita Morillo\" Portland Oregon oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

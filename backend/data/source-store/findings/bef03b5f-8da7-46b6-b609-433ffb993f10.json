@@ -685,6 +685,47 @@
         "fetched_at": "2026-12-24T07:03:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5f6d1db9be3d35b8a707618567892b39200e1d9f01943e5687376e17fc0aa047",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15499/36290",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Climate change driven by fossil fuels is impacting our environment, infrastructure, and our health.",
+      "note": "Rep. Wolgamott's Report from the Capitol, Minnesota House site, on the 100% carbon-free electricity bill, as official.",
+      "subjects": [
+        "fossil fuels",
+        "clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4b9645b460ece12b0713999fde28d07a9b46603e16dc685f972b8bb138263c63",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15499/36290",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We just passed HF 7 , to set a new standard to produce 100% carbon-free electricity by 2040.",
+      "note": "Rep. Wolgamott's Report from the Capitol, Minnesota House site, as official.",
+      "subjects": [
+        "carbon-free electricity"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -827,6 +868,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dan Wolgamott\" Minnesota state representative oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }
