@@ -1,6 +1,27 @@
 {
   "politician_id": "434cd9b0-ce80-42fd-b71d-f221349e33f5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ca7ae256f1de626ddaa99a7f31d0eee2e5978fbabe59c43c5ae1ab7c7d83d191",
+      "kind": "own-words",
+      "url": "https://www.jasongibbsforcongress.com/#Issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The border is broken, and it’s putting families, law enforcement, and legal immigrants at risk. Jason supports securing the border, cracking down on fentanyl trafficking, and ending policies that reward illegal entry. He believes in legal immigration and upholding the law—not chaos and loopholes. We need a system that works for America again, and Jason will work hard to make that happen.",
+      "note": "Own campaign site for Congress.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 step 23",
+        "fetched_at": "2026-12-26T19:31:33Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
