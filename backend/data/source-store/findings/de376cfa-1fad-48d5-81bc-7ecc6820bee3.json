@@ -104,6 +104,50 @@
         "fetched_at": "2026-12-27T04:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "79ea22329c0f47fe50b908f632ffb4ebcea88672330ac2e1aa0dcd0efab062a0",
+      "kind": "record",
+      "url": "https://www.ilga.gov/documents/legislation/votehistory/98/house/09800SB1715_05302013_030000T.pdf",
+      "date": "2013-05-30",
+      "date_precision": "day",
+      "passage": "a person may not drill, deepen, or convert a horizontal well where high volume horizontal hydraulic fracturing operations are planned",
+      "act": "nay",
+      "motion": "Illinois SB 1715 (2013), third reading, House",
+      "note": "Illinois House, 2013-05-30: nay (108-9). The act set up permits and rules for high-volume fracking.",
+      "subjects": [
+        "permits and rules for fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "92df2f219479a1245be76e0850d0c52e7b2847eae018ae159d49206175d50f9c",
+      "kind": "record",
+      "url": "https://www.ilga.gov/ftp/legislation/98/BillStatus/XML/09800HB3086.xml",
+      "date": "2013-05-15",
+      "date_precision": "day",
+      "passage": "Provides that no person shall conduct high volume horizontal hydraulic fracturing operations without express legislative authorization, which shall not be granted until after receipt of the findings and recommendations of the Hydraulic Fracturing Task Force.",
+      "act": "sponsor",
+      "motion": "Illinois HB 3086 (2013), co-sponsor",
+      "note": "Co-sponsor; the bill had no floor vote. It would have paused high-volume fracking until a task force reported and the legislature then allowed it.",
+      "subjects": [
+        "pause on fracking until a study is done"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -62,6 +62,48 @@
         "fetched_at": "2026-12-27T06:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "57d3c657f4ec7b5bac297c13d7c5c7674fc884b43ecfc6fc58f15cfd1f4078fe",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/5429",
+      "date": "2006-05-25",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HR 5429, on passage",
+      "note": "HR 5429 (American-Made Energy and Good Jobs Act): nay, 225-201. From our vote records, compared with the House Clerk (roll call 209, 2006). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "opens the Arctic refuge coastal plain to oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32 (head)",
+        "fetched_at": "2026-12-27T10:32:08Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1942cb24f7e0aaa78e61a8f7cd6ad974eb472534b0237fa7dbd53de02d0b928f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/4761",
+      "date": "2006-06-29",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HR 4761, on passage",
+      "note": "HR 4761 (Deep Ocean Energy Resources Act): nay, 232-187. From our vote records, compared with the House Clerk (roll call 356, 2006). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "ends offshore leasing bans unless a state asks to keep them"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32 (head)",
+        "fetched_at": "2026-12-27T10:32:08Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
