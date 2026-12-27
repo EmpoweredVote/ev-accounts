@@ -566,6 +566,12 @@ describe('instrument-not-cited: South Dakota 2018-2019 text headings (2026-11-17
     expect(ids({ ...good, reasoning: 'Sponsored HB 1041 (2019).' }, { evidence: snip('HOUSE BILL NO. 1041') })).not.toContain('instrument-not-cited');
     expect(ids({ ...good, reasoning: 'Sponsored SB 47 (2019).' }, { evidence: snip('SENATE BILL NO. 47') })).not.toContain('instrument-not-cited');
   });
+  it('reads "HOUSE BILL No. 1675" (Pennsylvania, Indiana) and "H.B. NO. 1704" (Hawaii), and tells other numbers apart', () => {
+    expect(ids({ ...good, reasoning: 'Sponsored HB 1675 (2013).' }, { evidence: snip('HOUSE BILL No. 1675') })).not.toContain('instrument-not-cited');
+    expect(ids({ ...good, reasoning: 'Sponsored House Bill 1704 (2024).' }, { evidence: snip('H.B. NO. 1704') })).not.toContain('instrument-not-cited');
+    expect(ids({ ...good, reasoning: 'Sponsored HB 167 (2013).' }, { evidence: snip('HOUSE BILL No. 1675') })).toContain('instrument-not-cited');
+    expect(ids({ ...good, reasoning: 'Sponsored HB 170 (2024).' }, { evidence: snip('H.B. NO. 1704') })).toContain('instrument-not-cited');
+  });
   it('still tells HB 104 from "HOUSE BILL NO. 1041"', () =>
     expect(ids({ ...good, reasoning: 'Sponsored HB 104 (2019).' }, { evidence: snip('HOUSE BILL NO. 1041') })).toContain('instrument-not-cited'));
 });
