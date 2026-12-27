@@ -1129,6 +1129,28 @@
           "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
         }
       }
+    },
+    {
+      "id": "08099e91c103b01eafb464606458ff586d8dbee42ed1bedc6f871dc13e1a5df8",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/reports/report.aspx?ID=coauthor&LegSess=89R&Code=A3525",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "HCR 40 Author : Gerdes | DeAyala | Metcalf | Guillen | Bumgarner Coauthor : Alders | Bell, Cecil | Bell, Keith | Buckley | Cain | et al. Sponsor : Creighton Last Action: 05/27/2025 S Co-sponsor authorized Caption : Urging Congress to reimburse the State of Texas for border security costs incurred under Operation Lone Star.",
+      "act": "author",
+      "motion": "HCR 40 (2025): Urging Congress to reimburse the State of Texas for border security costs incurred under Operation Lone Star.",
+      "note": "ACT: author, on the legislature's own bill report.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1199,6 +1221,20 @@
       "found": 0,
       "at": "2026-12-24T06:43:30.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 3 opened and read, 12 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

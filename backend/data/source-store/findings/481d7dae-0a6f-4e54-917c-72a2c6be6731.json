@@ -519,6 +519,26 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "5d40df743f26889e19fb0148e53a5a3eb87a4668e43443514bcbe8cf7be4c452",
+      "kind": "own-words",
+      "url": "https://donfortexas.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a South Texan, Don has seen firsthand the damage caused by illegal immigration, including higher rates of crime, drug smuggling, and human trafficking. That’s why he’s working closely with local, state, and federal law enforcement to keep our border secure, improve coordination, and ensure our communities stay safe.",
+      "note": "Issues page of the own campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -624,6 +644,20 @@
       "found": 0,
       "at": "2026-12-24T06:41:56.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 13 pages listed, 7 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

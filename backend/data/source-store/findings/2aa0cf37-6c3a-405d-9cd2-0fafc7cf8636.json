@@ -1210,6 +1210,27 @@
           "sha256": "d41401c54dc867e434faac2ee71505e54cb87952e5174b50b97413c38e67ae2c"
         }
       }
+    },
+    {
+      "id": "de1ded2f6301aa9f75bd787fb9fbf23ca396b00f134b1542dce8696266b3690c",
+      "kind": "own-words",
+      "url": "https://www.azhousedemocrats.com/post/dem-leaders-republicans-playing-politics-by-refusing-to-hear-governor-s-emergency-border-request",
+      "date": "2023-12-14",
+      "date_precision": "day",
+      "passage": "It is irresponsible and negligent to continue blocking these security efforts. Republicans know that the failure to redirect these monies will result in unmitigated street releases that our cities are not able to handle. Border communities deserve our investment, they are economic drivers in the state, and it is critical that their safety is taken seriously.",
+      "note": "Quoted in a caucus press release on the Governor's request to fund border security and reduce street releases amid migrant crossings",
+      "subjects": [
+        "border security",
+        "migrant crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1404,6 +1425,20 @@
       "found": 0,
       "at": "2026-12-23T21:47:44.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 9 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

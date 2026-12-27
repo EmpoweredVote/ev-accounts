@@ -1134,6 +1134,26 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "f50fe8563616e1a765becad175336e8710ca824fd0bd938b50488519871df73c",
+      "kind": "own-words",
+      "url": "https://buckleyfortexas.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will increase our border security resources, including adding more law enforcement, to protect our community from human traffickers and drug carters.",
+      "note": "Campaign site issues page; on border security resources",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1284,6 +1304,20 @@
       "found": 0,
       "at": "2026-12-24T06:36:51.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 7 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

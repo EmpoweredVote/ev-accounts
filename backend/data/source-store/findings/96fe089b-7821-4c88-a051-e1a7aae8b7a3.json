@@ -1064,6 +1064,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ec87cf3f4fbcc78b20b2bdad7987fe7f2a13118e98c1bf90771839bf4a70c8e1",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Jason_Shoaf",
+      "date": "2019",
+      "date_precision": "year",
+      "passage": "1. Advance President Trump’s agenda to secure our borders and stop illegal immigration.",
+      "note": "Ballotpedia 2019 candidate survey answer on top priorities",
+      "subjects": [
+        "border security",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1194,6 +1215,20 @@
       "found": 0,
       "at": "2026-12-24T07:22:36.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 7 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }
