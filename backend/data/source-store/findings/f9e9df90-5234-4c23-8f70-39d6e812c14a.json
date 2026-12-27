@@ -50,6 +50,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "705aabc197949b6ae24c2a594554475d52362d291bab00349d5aa95713445cdd",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2009/status/hbillsta/hb0090s1.003h.txt",
+      "date": "2009-02-20",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-90-2009",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, final passage, 2009-02-20: yea (tally 51–15); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

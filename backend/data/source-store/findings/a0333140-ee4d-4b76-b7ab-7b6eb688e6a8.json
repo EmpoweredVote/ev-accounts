@@ -1,6 +1,32 @@
 {
   "politician_id": "a0333140-ee4d-4b76-b7ab-7b6eb688e6a8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9e34df28331b9418db11656f351234840544f351bb2145be5008173feec64eac",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2009/status/hbillsta/hb0090s1.004s.txt",
+      "date": "2009-02-19",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-90-2009",
+      "act": "nay",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT Senate, final passage, 2009-02-19: nay (tally 21–4); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

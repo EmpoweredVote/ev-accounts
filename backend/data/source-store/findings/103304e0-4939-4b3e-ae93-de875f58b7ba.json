@@ -84,6 +84,52 @@
         "fetched_at": "2026-12-24T05:13:20.455Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5f0b1f045a38f49604bdf1ee394d71a83a97ac1fd52decd7ba03a3ce3c26c1c3",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/60-2007/regular/journals/SR76.pdf",
+      "date": "2007-04-23",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1466-2007",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ND Senate, final passage, 2007-04-23: yea (tally 29–16); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0007de584cef30a672243399aec7eab225ec68c801eedf7cd75c9584332b4423",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/60-2007/regular/bill-text/HBEU0600.pdf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "ND-HB-1466-2007",
+      "act": "sponsor",
+      "note": "Named among the sponsors on the enrolled bill, ND-HB-1466-2007. What the bill does: It makes performing an abortion a crime at any stage once state officials judge the law likely to be upheld. A person charged has a defense if the abortion was to prevent the woman's death or the pregnancy came from rape (named as sexual imposition) or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

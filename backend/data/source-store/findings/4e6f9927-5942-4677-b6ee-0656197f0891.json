@@ -1183,6 +1183,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c1eeb66914eed3b2aca8ac62417f3f2f65c511eec4903ce0e1dd774f6170e0d1",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/2007/pdf/votes/house/0520004.pdf",
+      "date": "2007-02-22",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2391-2007",
+      "act": "yea",
+      "motion": "passage as amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, passage as amended, 2007-02-22: yea (tally 97–16); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -1116,6 +1116,27 @@
           "sha256": "6621766a1d8a9194e0a84faa1aa109d9dfe353de5d726a87c437b4dd1b7e709e"
         }
       }
+    },
+    {
+      "id": "0a5b2d197c576fa8c7979a275395122828ec5cce00033828ded26a04d4b63e4e",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2019-2020/billintroduced/Senate/htm/2019-SIB-0165.htm",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-165-2019",
+      "act": "sponsor",
+      "note": "co sponsor of MI-SB-165-2019 (printed on the bill page). What the bill does: It bans abortion from 20 weeks after fertilization, except to avert the pregnant person's death.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
