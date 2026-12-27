@@ -28,6 +28,15 @@ describe('saved_pages.py', () => {
     expect(run('find', '--words', 'script|abortion', '--person', 'p1').stdout.trim().split('\n')).toHaveLength(1);
   });
 
+  it('prints how the page starts: a questionnaire names the person at the top only, far from the answers', () => {
+    const f = page('q.txt', 'Address: https://guide.org/candidate/93206\nTitle: Voter Guide Profile - Alan Doe\n' + 'Other question\n'.repeat(300) + 'Should teachers carry guns?\nYes');
+    run('add', '--manifest', manifest([f, 'https://guide.org/candidate/93206', 'p1', 'abortion', 'opened with Chris present', '2026-12-27']));
+    const [head, hit] = run('find', '--words', 'guns', '--person', 'p1').stdout.trim().split('\n').map((x) => x.split('\t'));
+    expect(head[5]).toBe('page_starts');
+    expect(hit[4]).not.toContain('Alan Doe');
+    expect(hit[5]).toContain('Alan Doe');
+  });
+
   it('reads a scanned page only when robots.txt let us, and a hand-added page always', () => {
     const f = page('b.txt', 'guns');
     const head = ['address', 'file', 'topic', 'people', 'robots', 'state', 'best'];
