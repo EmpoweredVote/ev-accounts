@@ -434,6 +434,10 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   signed reason beside the vote. education-library-books, Texas, 2026-12-23: one House member was "shown voting yes. I
   intended to vote no", and three senators voted Yes on a content ban beside a signed statement that they oppose book
   bans. LegiScan and Open States carry neither. Hold the person (`one_person.py add`), do not seat on the bare vote.
+  A signed statement can also place a person whose only stored vote is a No (voting-rights, South Carolina, 2026-12-27): a
+  House member voted No on the House bill, then wrote in the journal that they back the Senate version. Look for
+  "Statement for the Journal" on every day the bill was debated, and read the version the statement names. When the row
+  needs `--hand-checked` it may cite one page only: cite the statement there, and the bill text in the explanation.
 - **A committee redraft has no signers of its own.** The "sponsors" LegiScan and Open States print on it signed the
   earlier petitions it replaces, which can say something else (Massachusetts S 2839 of 2024 replaced five; three of them
   change public library law only). File each person against the text they signed; the petition prints its own list.
