@@ -4,6 +4,8 @@
 sha256}: the file in the private store (CA_0799) that proves the words when the site changes. It is written only when the
 finding's own passage stands on that copy, letter for letter apart from punctuation, case and spacing; an ellipsis parts it into pieces
 that must all be there, in order. A finding without a passage gets none: nothing would show that the copy holds what it says.
+A new finding on a site that bars our tools may stand only on a page a person opened. Two sessions read such a copy and wrote
+`curl` as the method (2026-12-27, 8 findings), so when the words stand on a hand-saved copy the method is set right here too.
 Runs again at any time: a finding that has a pointer is left alone. It opens no web page."""
 import collections, json, os, re, sys, unicodedata
 import multiprocessing
@@ -44,26 +46,35 @@ def look(job):
     return sha, [k for k, w in wants if stands(w, t)]
 
 
+BARRED_FROM = '2026-12-24T21:00:00.000Z'   # as in scripts/lib/sourceStore.ts
+
+
+def mislabelled(x):
+    v = x['provenance']; return ps.is_barred(x['url']) and v.get('method') != 'hand-saved' and v.get('fetched_at', '') >= BARRED_FROM
+
+
 def dump(d): return json.dumps(d, ensure_ascii=False, indent=2) + '\n'
 
 
 def link(research, folder, store, people=None, write=False, report=None):
     copies = collections.defaultdict(list)
-    for h in store.held(): copies[h[0]].append((h[6], h[2], h[4]))   # a page marked not usable too: it is proof of what is already cited, never a new source
-    n, todo, where, lost = collections.Counter(), collections.defaultdict(list), {}, []
+    for h in store.held(): copies[h[0]].append((h[6], h[2], h[4], h[9]))   # a page marked not usable too: it is proof of what is already cited, never a new source
+    n, todo, where, lost = collections.Counter(), collections.defaultdict(list), {}, []; relabel = set()
     for name in sorted(os.listdir(folder)):
         if not name.endswith('.json') or people and name[:-5] not in people: continue
         with open(os.path.join(folder, name), encoding='utf-8') as f: d = json.load(f)
         for x in d['findings']:
             k = (name, x['id']); n['findings'] += 1
-            if x['provenance'].get('saved_copy'): n['had a copy'] += 1; continue
-            c = copies.get(ps.address_key(x['url'])); own = x['kind'] == 'own-words'
+            c = copies.get(ps.address_key(x['url'])); hand = [y for y in c or [] if y[3] == 'hand'] if mislabelled(x) else []
+            if hand: c = hand; relabel.add(k)
+            elif x['provenance'].get('saved_copy'): n['had a copy'] += 1; continue
+            own = x['kind'] == 'own-words'
             if not c: n['own words, page not in the store' if own else 'other, page not in the store'] += 1; lost.append((name[:-5], x['kind'], ','.join(x['topic_keys']), x['url'], 'page not in the store')); continue
             if not x.get('passage'): n['no passage to compare'] += 1; continue
             n['to compare'] += 1; w = pieces(x['passage'])
-            for day, sha, local in c: todo[sha].append((k, w)); where[sha] = local
+            for day, sha, local, _ in c: todo[sha].append((k, w)); where[sha] = local
             lost.append((name[:-5], x['kind'], ','.join(x['topic_keys']), x['url'], k))
-    day = {sha: d for c in copies.values() for d, sha, _ in c}; found = {}
+    day = {sha: d for c in copies.values() for d, sha, *_ in c}; found = {}
     def take(got):
         for sha, ks in got:
             for k in ks or []:
@@ -73,7 +84,7 @@ def link(research, folder, store, people=None, write=False, report=None):
         away = take(list(pool.imap_unordered(look, [(s, os.path.join(research, where[s] or '-'), None, w) for s, w in todo.items()], 20)))
         for i in range(0, len(away), 200):   # not on this computer, or changed here since: read from the store
             t = store.texts(away[i:i + 200]); take(pool.map(look, [(s, None, t.get(s) or '', todo[s]) for s in away[i:i + 200]]))
-    n['pointer'] = len(found); n['words not on our copy'] = n['to compare'] - len(found)
+    n['method set to hand-saved'] = len(relabel & found.keys()); n['pointer'] = len(found); n['words not on our copy'] = n['to compare'] - len(found)
     odd = []
     for name in sorted({k[0] for k in found}) if write else []:
         p = os.path.join(folder, name)
@@ -82,7 +93,10 @@ def link(research, folder, store, people=None, write=False, report=None):
         if dump(d) != raw: odd.append(name); continue   # never reformat a file: only the pointers may change
         for x in d['findings']:
             s = found.get((name, x['id']))
-            if s and not x['provenance'].get('saved_copy'): x['provenance']['saved_copy'] = {'path': f'saved-pages/{s}', 'sha256': s}
+            if s and (name, x['id']) in relabel:
+                x['provenance'].update(method='hand-saved', saved_copy={'path': f'saved-pages/{s}', 'sha256': s})
+                x['note'] += f' Read on the copy of the page that a person opened and saved, {day[s]}.'
+            elif s and not x['provenance'].get('saved_copy'): x['provenance']['saved_copy'] = {'path': f'saved-pages/{s}', 'sha256': s}
         with open(p + '.tmp', 'w', encoding='utf-8') as f: f.write(dump(d))
         os.replace(p + '.tmp', p)
     if report:
