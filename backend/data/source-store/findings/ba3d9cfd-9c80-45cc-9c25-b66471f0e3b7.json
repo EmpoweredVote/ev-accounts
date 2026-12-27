@@ -363,6 +363,31 @@
           "sha256": "d78bc025728796f14f00cad116ffa29a3ca38d28ac722be83903a41c8a04459a"
         }
       }
+    },
+    {
+      "id": "90cd1909335a53394d1304d9927c3ed38724f49230815d8240d5c22621fa0636",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/69",
+      "date": "2020-01-28",
+      "date_precision": "day",
+      "instrument_id": "US-S-69-2019",
+      "act": "sponsor",
+      "note": "Co-sponsor of S. 69 (116th Congress), Constitutional Concealed Carry Reciprocity Act of 2019, joined 2020-01-28 as a U.S. senator (official bill status file, govinfo BILLSTATUS-116s69).",
+      "subjects": [
+        "honor other states' carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 61",
+        "fetched_at": "2026-12-27T00:54:56Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s119/bills/BILLSTATUS-116s69.xml",
+          "sha256": "5e014a02d643ece3db088bd084da2a177e12b854f595502449e5c121193c7a48"
+        }
+      }
     }
   ],
   "searches": [

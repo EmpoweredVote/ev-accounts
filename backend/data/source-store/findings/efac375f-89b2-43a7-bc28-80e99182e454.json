@@ -597,6 +597,54 @@
         "fetched_at": "2026-12-24T05:07:42Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cf973962e49535759bccf4b91a3343a693fea92db74472a837db89c528b18ca6",
+      "kind": "own-words",
+      "url": "https://www.ltgov.texas.gov/2021/05/05/lt-gov-dan-patrick-statement-on-the-passage-of-house-bill-1927/",
+      "date": "2021-05-05",
+      "date_precision": "day",
+      "passage": "I am proud that the Texas Senate passed House Bill 1927 today, the Constitutional Carry bill, which affirms every Texan's right to self-defense and our state's strong support for our Second Amendment right to bear arms. In the Lone Star State, the Constitution is our permit to carry.",
+      "note": "Statement issued by the Office of the Lieutenant Governor of Texas on House Bill 1927 (2021), which ended the license needed to carry a handgun for most adults.",
+      "subjects": [
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 61",
+        "fetched_at": "2026-12-27T01:06:45Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s119/web/cdb18b5c40.html",
+          "sha256": "0f3a17b22fcd11b1fe412c50d863c854b0fa962e19db8bc7a0efcadff66d6776"
+        }
+      }
+    },
+    {
+      "id": "9c583cbe07cd7093ae9c27bfb4b0fcba4e20134e9c15f12bea88da1766f22d0f",
+      "kind": "own-words",
+      "url": "https://www.ltgov.texas.gov/2021/05/21/lt-gov-dan-patrick-announcement-of-hb-1927-agreement/",
+      "date": "2021-05-21",
+      "date_precision": "day",
+      "passage": "This legislation restores our Second Amendment rights and upholds every Texan's right to self-defense. HB 1927 is a historic bill and a national model.",
+      "note": "Statement issued by the Office of the Lieutenant Governor of Texas on House Bill 1927 (2021), which ended the license needed to carry a handgun for most adults.",
+      "subjects": [
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 61",
+        "fetched_at": "2026-12-27T01:06:45Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s119/web/202237d138.html",
+          "sha256": "21a8fde70f2fcfd0aa0fd6db9df08bbbd77d748ca6c4cab01e493003529cbfc3"
+        }
+      }
     }
   ],
   "searches": [
