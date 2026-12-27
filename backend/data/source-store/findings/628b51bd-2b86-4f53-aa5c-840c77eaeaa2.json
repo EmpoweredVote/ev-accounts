@@ -911,6 +911,32 @@
           "sha256": "10f1245e0f39fcfae00bb4f6af4e80954b8179cb25b7a7a6df4c9623ee629b1d"
         }
       }
+    },
+    {
+      "id": "9ce691603248e808215487d768372a3c7d0e1283cdd774119463f6311651c2df",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/hb1142",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1142-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1142-2015 (LegiScan sponsor list): Providing for education reinvestment by the imposition of a severance tax and for distribution of an impact fee..",
+      "subjects": [
+        "adds a severance tax on natural gas from unconventional wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 16)",
+        "fetched_at": "2026-12-27T02:32:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/recode-16/pa-tax/texts/PA-HB-1142-2015.introduced.txt",
+          "sha256": "70c1e863678a359fe244cd3916c85a45e9fb1e9accd97345f24498394258fb97"
+        }
+      }
     }
   ],
   "searches": [

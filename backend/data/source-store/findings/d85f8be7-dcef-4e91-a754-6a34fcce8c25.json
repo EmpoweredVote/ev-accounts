@@ -935,6 +935,33 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "447e0552cf2de3154d67810f59b366a01620215cc69fdd94ab90167330af286c",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/hb2253",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2253-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-2253-2017 (LegiScan sponsor list): Providing for volumetric severance tax and for multi-well permitting; and making a related repeal..",
+      "subjects": [
+        "adds a severance tax on natural gas from unconventional wells",
+        "one permit for several wells on a site"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 16)",
+        "fetched_at": "2026-12-27T02:32:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/recode-16/pa-tax/texts/PA-HB-2253-2017.introduced.txt",
+          "sha256": "2ffc3dbc368de2cbec3d9c04b5ebbc19b3a7553618a72e156f65da321d133154"
+        }
+      }
     }
   ],
   "searches": [

@@ -689,6 +689,8 @@ It also writes `research.csv` for the seats and blanks. Fix every refused code b
 
 `build_evidence.py` (step 4) rebuilds from the `research-pre-evidence.csv` it saved on its first run. A later dry run
 copied over `research.csv` makes it stop and ask: `--from-research` (rebuild from the new file) or `--from-pre`.
+Pass the choice through the recipe (`run_recipe.py <batch> --from 4 --evidence-from pre|research`): a step run by hand
+is not in `recipe-log.json`, and the write check refuses the batch (Texas, 2026-12-26).
 
 **1. Quote check.** Run [templates/stage5-quote-check-prompt.md](templates/stage5-quote-check-prompt.md) as a
 **separate** agent: never the searcher or the coder. Use one subagent per batch of about 20 findings. Check every
@@ -1191,6 +1193,10 @@ When a person's findings are exactly a colleague's, use the colleague's checked 
 - **He, she, his and her are refused at step 3** (`pronounProblems` in `stage5Summary.ts`, 2026-12-23), outside a
   quotation. Nobody's pronouns are on file, so a summary uses the surname or "they". The writer template's own examples
   said "he" and "she", and 360 saved gun-policy summaries repeated it. A changed text needs its two checks again.
+- **A failed text whose words were right is checked again too** (fossil fuels, 2026-12-26). When a check failed only
+  because the bill excerpt it saw lacked the clause, and the clause is then added to the pack, the text does not change,
+  so a tool that skips texts by their hash keeps the old fail. Move the old verdict files aside, check those texts
+  again with planted errors on the same bills, and count the verdicts by script before the write (three people).
 - **A bill named only by its subject, and a gated vote called a position, are checked by the lint**
   (`gateAndSubjectProblems` in `stage5Summary.ts`, 2026-12-01). Step 3 refuses a part that cites a vote or sponsorship
   and names the bill only as "a bill relating to firearms", "a gun bill" or the like, where nothing after it says what

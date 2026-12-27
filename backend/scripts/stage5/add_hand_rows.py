@@ -12,7 +12,7 @@ ROWS = json.load(open(f'{B}/hand-rows.json'))
 bad = {p: v for p, v in ROWS.items() if v not in ('no-evidence', 'direction-only')}
 if bad: raise SystemExit(f'hand-rows.json: reason must be no-evidence or direction-only: {bad}')
 names = {r['politician_id']: r['full_name'] for r in csv.DictReader(open(f'{S}/roster.tsv'), delimiter='\t')}
-path = f'{B}/research.csv'; rows = list(csv.DictReader(open(path))); cols = list(rows[0].keys())
+path = f'{B}/research.csv'; rd = csv.DictReader(open(path)); rows = list(rd); cols = list(rd.fieldnames)  # a batch of blanks only has a header and no row (Texas, 2026-12-26)
 have = {r['full_name'] for r in rows}; added = 0
 for pid, reason in ROWS.items():
     if names[pid] in have: continue
