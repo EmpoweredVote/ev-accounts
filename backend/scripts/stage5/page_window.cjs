@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* global document, location -- used only inside page.evaluate, which runs in the browser */
 /**
  * page_window.cjs — open research pages in a VISIBLE Chrome window with its own profile, one page at a time
  * (STAGE5.md section 9, "Open them together"). Use it when the shared Playwright browser belongs to another session.
