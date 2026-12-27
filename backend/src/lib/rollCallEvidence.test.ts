@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatRollCallLine, houseRollCallIsFor, houseRollCallLineFor, isRollCallXmlUrl, parseRollCallLine, verifyRollCallLine } from './rollCallEvidence.js';
+import { formatRollCallLine, houseRollCallIsFor, houseRollCallTotals, houseRollCallLineFor, isRollCallXmlUrl, parseRollCallLine, verifyRollCallLine } from './rollCallEvidence.js';
 import { lastNameOf } from './researchVerifier.js';
 import { verifyEvidence, type EvidenceRow, type StanceRow } from './researchVerifier.js';
 
@@ -130,5 +130,19 @@ describe('houseRollCallIsFor', () => {
   it('refuses an XML with no bill or no roll number', () => {
     expect(houseRollCallIsFor(XML.replace('<legis-num>H R 8281</legis-num>', ''), 'HR 8281', 345)).toBe(false);
     expect(houseRollCallIsFor(XML.replace('<rollcall-num>345</rollcall-num>', ''), 'HR 8281', 345)).toBe(false);
+  });
+});
+
+describe('houseRollCallTotals', () => {
+  const xml = `<rollcall-vote><vote-metadata><rollcall-num>525</rollcall-num><action-date>11-Sep-2019</action-date><vote-totals>
+    <totals-by-party><party>X</party><yea-total>12</yea-total><nay-total>183</nay-total></totals-by-party>
+    <totals-by-vote><total-stub>Totals</total-stub><yea-total>238</yea-total><nay-total>189</nay-total><present-total>0</present-total></totals-by-vote>
+    </vote-totals></vote-metadata></rollcall-vote>`;
+  it('reads the date and the whole House totals, never one group\'s', () => {
+    expect(houseRollCallTotals(xml)).toEqual({ date: '2019-09-11', yes: 238, no: 189 });
+  });
+  it('is null when the date or the totals are missing', () => {
+    expect(houseRollCallTotals(xml.replace('11-Sep-2019', ''))).toBeNull();
+    expect(houseRollCallTotals(xml.replace(/<totals-by-vote>[\s\S]*<\/totals-by-vote>/, ''))).toBeNull();
   });
 });

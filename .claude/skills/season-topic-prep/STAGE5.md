@@ -920,6 +920,10 @@ id is a LegiScan id it takes the Senate's LegiScan lane (pair, lines, merge); ot
 on it has no line). Replayed on `federal-01` (2026-11-03): 97 of the 98 House lines again, 0 disagree; the 98th is
 held, because that person's politician record has no bioguide id (held, never matched by surname).
 
+**A former member the table does not list** (fossil fuels, 2026-12-27): the House Clerk's XML names every voter by bioguide id, so the
+tool proves the vote from the XML alone when exactly one roll number is known (table, motion or a cited Clerk page) and the XML's
+date and totals equal the filed vote. It prints `clerk only N`. Anything short of that stays in `unmapped.json`; never empty that file by hand.
+
 **8. Bill text.** When the reasoning quotes a bill's words and the cited page cannot be read, the gate cannot find
 the quote. Run the gate once (step 9) to list those quotes, then:
 
@@ -1425,6 +1429,11 @@ cannot confirm (`below-threshold`), in this order:
    - 🔴 **Before you file anyone as "nothing found", run `unread_pages.py check <stage5>/unread-pages.tsv --codes <stage5>/codes`.**
      It exits 1 and names the people whom an unread page still names. On 2020-election four were filed wrongly (2026-12-26).
      For each one, search open sites again first: two of the four had said it plainly in an official record.
+   - 🔴 **A short reason in a list ("words near the subject", "a campaign money pledge") does not clear anyone.** Before "nothing found",
+     run `saved_pages.py find` with wide topic words for every person on the list and read each hit in full. On fossil fuels
+     (2026-12-27) 256 people had such reasons; 60 came off the list again. Seven had words on or close to drilling on a page already saved
+     (one: "Extend the offshore drilling ban"), two had joined a lawsuit, and the write tool refused three with a finding on file.
+     A person who once sat in a legislature stays "not searched yet" until the votes from that seat are searched.
    - 🔴 **Read the page an older season cites before you write a blank.** The write tool's dry run lists each such person under
      `OLDER SEASON PLACED THEM`. In guns step 62 three searches never brought the council release that carried a Season 2
      placement, and two blind readers said "fits no rung"; with the release both said rung 3. Look this up before the searches,

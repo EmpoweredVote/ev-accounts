@@ -33,8 +33,11 @@
  *   House roll call the table gives no roll number: no Clerk XML can be named, so when its table id is
  *           `legiscan-<id>` it takes the Senate's LegiScan lane above (pair, needs, merge); otherwise it is held.
  *
+ *   House vote of a person the table does not list (a former member): the Clerk XML alone, when it shows the store
+ *           vote's bill, roll number, date and totals; the line's vote must equal the finding's (count: clerk only).
+ *
  * Held, never guessed (federal/unmapped.json): no single store vote or table roll call, no bioguide id, no table
- * position, a Senate roll call before the 115th Congress, an XML that could not be read or whose bill or roll
+ * position (Senate, or no roll number), a Senate roll call before the 115th Congress, an XML that could not be read or whose bill or roll
  * number is not the matched roll call's, or a member the XML does not list or whose line the format refuses.
  * Hold that person.
  *
@@ -46,7 +49,7 @@
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { createVerificationFetchSession } from '../../src/lib/verificationFetch.js';
-import { houseRollCallIsFor, houseRollCallLineFor, parseRollCallLine } from '../../src/lib/rollCallEvidence.js';
+import { houseRollCallIsFor, houseRollCallLineFor, houseRollCallTotals, parseRollCallLine } from '../../src/lib/rollCallEvidence.js';
 import { InstrumentSchema, type Instrument, type Vote } from '../lib/sourceStore.js';
 import { instrumentBill } from '../lib/federalTableVotes.js';
 import { readTableRollCalls } from '../lib/federalTableRead.js';
@@ -174,6 +177,14 @@ for (const h of plan.house) {
   const held = { politician_id: h.politician_id, full_name: h.full_name, instrument_id: h.instrument_id, date: h.date, motion: h.motion, act: h.act, cited_url: h.cited_url };
   if (!xml) { hold({ ...held, reason: `house xml: could not read ${h.url}` }); continue; }
   if (!houseRollCallIsFor(xml, h.bill_number, h.rc)) { hold({ ...held, reason: 'house xml: bill or roll number differs from the matched roll call' }); continue; }
+  if (h.clerk_only) {
+    // No table position to cross-check: the XML must be the store vote itself, by date and totals too.
+    const t = houseRollCallTotals(xml);
+    if (!t || t.date !== h.date || t.yes !== h.yes || t.no !== h.no) {
+      hold({ ...held, reason: `house xml: date or totals differ from the store vote (xml ${t ? `${t.date} ${t.yes}-${t.no}` : 'unreadable'}, store ${h.date} ${h.yes}-${h.no})` });
+      continue;
+    }
+  }
   const line = houseRollCallLineFor(xml, h.url, h.bioguide!);
   if (!line) { hold({ ...held, reason: 'house line: member not on the roll call or line format refused' }); continue; }
   const got = parseRollCallLine(line)!.vote;
@@ -251,7 +262,7 @@ writeCsv(join(B, 'research.csv'), cols, rows);
 writeCsv(join(B, 'evidence.csv'), ['full_name', 'topic_key', 'source_url', 'snippet', 'snippet_index'], ev);
 
 const dis = plan.crosscheck.disagree.length + crosscheck.house_xml.disagree.length;
-console.info(`people ${people.size} · seated votes ${votesFound} · table roll calls ${rolls.length} · house lines ${lines.length} · legiscan pairs ${pairs.length} · unmapped ${unmapped.length} · table agree ${plan.crosscheck.agree} · disagree ${dis} · official uncited ${log.filter((l) => l[1].startsWith('uncite')).length}`);
+console.info(`people ${people.size} · seated votes ${votesFound} · table roll calls ${rolls.length} · house lines ${lines.length} · legiscan pairs ${pairs.length} · clerk only ${plan.house.filter((h) => h.clerk_only && lined.has(voteKey(h))).length} · unmapped ${unmapped.length} · table agree ${plan.crosscheck.agree} · disagree ${dis} · official uncited ${log.filter((l) => l[1].startsWith('uncite')).length}`);
 for (const d of plan.crosscheck.disagree) console.info('DISAGREE', JSON.stringify(d));
 for (const d of crosscheck.house_xml.disagree) console.info('DISAGREE', JSON.stringify(d));
 for (const w of decided.warn) console.info(`WARN ${w.full_name}: ${w.why}, so needs.json blocks legiscan_merge.py from uncite: ${w.page}`);

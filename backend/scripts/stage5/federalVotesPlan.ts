@@ -16,6 +16,11 @@
  *          the finding's motion names does the same (H.R. 21, roll 93 of 2023: 172 members). Otherwise, when its
  *          table id is `legiscan-<id>`: the same LegiScan pair as the Senate. Any other unnumbered House roll call is held.
  *
+ *   House vote of a person the table does not list (a former member: Colin Allred, 2019): the Clerk XML too, marked
+ *          `clerk_only`. The roll number is the table roll call's, or, when the table holds no roll call that fits,
+ *          the one that the motion and the cited Clerk page name (one number, no conflict). The caller then requires
+ *          the XML to show the bill, roll number, date and totals, and the line, cut by trusted bioguide id, the act.
+ *
  * A vote with no single roll call, a motion that names another roll number or tally, a person with no bioguide id
  * or no table position, a Senate roll call before the 115th Congress: held in `unmapped` with the reason. A table act that differs from the seated act (a
  * `not_voting` against a seated yea included) is a disagreement and is not cited. Pure: no database, no network.
@@ -39,7 +44,11 @@ export type SeatedVote = {
   cited_url: string;
 };
 /** `bill_number` and `rc` are the matched table roll call's: the Clerk XML must show both (houseRollCallIsFor). */
-export type HouseCite = SeatedVote & { url: string; bill_number: string; rc: number };
+export type HouseCite = SeatedVote & {
+  url: string; bill_number: string; rc: number;
+  /** The table does not list this person on the roll call, so only the XML can prove the vote: it must also show the store vote's date and totals. */
+  clerk_only?: true;
+};
 /**
  * The `pairs.csv` columns of legiscan-evidence-lines.ts, plus what `legiscan/needs.json` records of the vote. The LegiScan
  * lane: every Senate pair, and a House roll call the table gives no roll number (`senate` and `senateVotes` carry both).
@@ -105,6 +114,19 @@ const HOUSE_MIN_TOTAL = 150;
 /** The first Congress whose Senate roll calls LegiScan holds. */
 const FIRST_SENATE_CONGRESS = 115;
 
+const clerkXml = (date: string, rc: number): string => `https://clerk.house.gov/evs/${date.slice(0, 4)}/roll${String(rc).padStart(3, '0')}.xml`;
+
+/** With no table roll call: the one House roll number the motion and the cited Clerk page name between them, else null. */
+function clerkOnlyRoll(s: SeatedVote): number | null {
+  if (s.yes + s.no <= HOUSE_MIN_TOTAL) return null;
+  const page = clerkPageRoll(s.cited_url);
+  if (page && page.year !== Number(s.date.slice(0, 4))) return null;
+  const named = new Set([...motionRolls(s.motion), ...(page ? [page.rc] : [])]);
+  if (named.size !== 1) return null;
+  const [rc] = named;
+  return motionClaimMismatch(s.motion, { rc, yes: s.yes, no: s.no }) ? null : rc;
+}
+
 export function planCitations(
   seated: SeatedVote[],
   rolls: TableRollCall[],
@@ -128,7 +150,12 @@ export function planCitations(
     const bill = instrumentBill(s.instrument_id);
     if (!bill) { hold('table: not a bill id'); continue; }
     const match = matchRollCall(s, bill, rolls);
-    if (match.kind === 'none') { hold('table: no roll call'); continue; }
+    if (match.kind === 'none') {
+      const clerk = clerkOnlyRoll(s);
+      if (clerk === null) { hold('table: no roll call'); continue; }
+      house.push({ ...s, url: clerkXml(s.date, clerk), bill_number: bill.bill_number, rc: clerk, clerk_only: true });
+      continue;
+    }
     if (match.kind === 'many') { hold(`table: ${match.candidates.length} roll calls fit (${match.candidates.join(', ')})`); continue; }
     const roll = match.roll;
     const isHouse = roll.yes + roll.no > HOUSE_MIN_TOTAL;
@@ -141,7 +168,12 @@ export function planCitations(
     const claim = motionClaimMismatch(s.motion, { ...roll, rc: roll.rc ?? foundRc });
     if (claim) { hold(claim); continue; }
     const position = roll.positions.get(s.politician_id);
-    if (position === undefined) { hold(`table: no table position on ${roll.external_vote_id}`); continue; }
+    if (position === undefined) {
+      const rc = roll.rc ?? foundRc;
+      if (!isHouse || rc === null) { hold(`table: no table position on ${roll.external_vote_id}`); continue; }
+      house.push({ ...s, url: clerkXml(roll.date, rc), bill_number: roll.bill_number, rc, clerk_only: true });
+      continue;
+    }
     const act = tableAct(position);
     if (act !== s.act) {
       crosscheck.disagree.push(held(s, `table ${roll.external_vote_id}: ${position}, seated: ${s.act}`));
@@ -159,8 +191,7 @@ export function planCitations(
         if (!id) { hold(`house roll call with no roll number in the table (${roll.external_vote_id})`); continue; }
         if (!lsBill) { hold(`house roll call with no roll number, on a bill with no LegiScan bill number (${roll.bill_number})`); continue; }
       } else {
-        const url = `https://clerk.house.gov/evs/${roll.date.slice(0, 4)}/roll${String(rc).padStart(3, '0')}.xml`;
-        house.push({ ...s, url, bill_number: roll.bill_number, rc });
+        house.push({ ...s, url: clerkXml(roll.date, rc), bill_number: roll.bill_number, rc });
         continue;
       }
     } else {

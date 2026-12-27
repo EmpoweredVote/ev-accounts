@@ -259,6 +259,9 @@ export const COMMON_LAST_NAMES: ReadonlySet<string> = new Set([
 // `rescom` is congress.gov's title for Puerto Rico's Resident Commissioner: "Rescom. Hernández, Pablo Jose [PR-At Large]".
 const TITLE_PATTERN = /\b(rescom|sen|sen\.|senator|rep|rep\.|representative|gov|gov\.|governor|pres|pres\.|president|mayor|councilor|councilman|councilwoman|councilmember|council member|city council member|commissioner|county commissioner|alderman|alderwoman|alderperson|supervisor|trustee|selectman|delegate|asm|asm\.|assemblymember|judge|justice|chief|sheriff|hon|hon\.|honorable)\b/;
 
+/** An email or web address ("jane@atg.wa.gov", "www.oag.example.org/gov/"): its parts are never a title. "Lt.Gov." is not one. */
+const ADDRESS = /\S*@\S*|https?:\/\/\S+|\b(?!lt\.gov\b)(?:[\w-]+\.)+(?:gov|com|org|net|edu|us|info|mil)\b(?:\/\S*)?/g;
+
 /** How many alternate names one politician may contribute. A bound, not a judgement: the list is
  * scanned once per snippet, so a row carrying a hundred names must not slow every check. */
 export const MAX_ALIASES = 8;
@@ -376,9 +379,11 @@ export function checkNameProximity(args: {
     }
     // Common last name — require title qualifier within 30 chars before each
     // occurrence of the last name in the window.
+    // Addresses are blanked at their own length first: ".gov" of an email is not "Gov." before a name.
+    const titles = window.replace(ADDRESS, (m) => ' '.repeat(m.length));
     let idx = window.indexOf(lastNameLower);
     while (idx !== -1) {
-      const lookbehind = window.slice(Math.max(0, idx - 30), idx);
+      const lookbehind = titles.slice(Math.max(0, idx - 30), idx);
       if (TITLE_PATTERN.test(lookbehind)) {
         return { verdict: 'verified', matchOffset: matchOffsetInNormalized };
       }
