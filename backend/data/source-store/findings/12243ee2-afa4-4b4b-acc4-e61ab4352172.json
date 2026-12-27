@@ -159,6 +159,27 @@
           "sha256": "02cd898b51e0ded74f685f5c34f8064269f5a91c69fcf5dabf2c391146d0ff2e"
         }
       }
+    },
+    {
+      "id": "dd7524f5ca7af068ece67a1543118c9cb783a969c55cfa73e83c7bad2d374140",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/31?Root=SJR13",
+      "date": "2020",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "As a state senator, sponsored SJR 13, a proposed change to the Alaska constitution.",
+      "note": "As a state senator, sponsored SJR 13, a proposed change to the Alaska constitution. The page says: nothing in this constitution may be construed to secure or protect a right to an abortion or require the State to fund an abortion",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -1,6 +1,27 @@
 {
   "politician_id": "62348c16-6656-5d52-8af1-4dedabba475a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "81df67f3ad2d2d0600c6924c0741aa0a587b518880556a99dd31cd0087e169bb",
+      "kind": "own-words",
+      "url": "https://isb.idaho.gov/blog/idahos-abortion-bans-explained/",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "Idaho can support policies that promote women and families and that encourage responsible reproductive and informed choices without causing so much tragedy and collateral harm",
+      "note": "Own signed article for the Idaho State Bar. It describes a ballot petition that \"would restore the standards of Roe v. Wade\" and does not say whether the author supports it.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
