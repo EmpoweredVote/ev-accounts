@@ -1,0 +1,358 @@
+"""page_store.py: the private store of saved research pages (CA_0799 to CA_0801), and the polite fetch. Used by saved_pages.py only.
+
+Tables essentials.saved_pages (one row per saved copy of an address) and essentials.saved_page_files (one row per file, by
+sha256, with its readable text); bytes in the private bucket `saved-pages`. Voters never see any of it: a citation links the
+original address. LiveStore is production; FolderStore keeps the same calls over a folder (SAVED_PAGES_STORE=<dir>, tests);
+SAVED_PAGES_STORE=down behaves like a store that does not answer. No method reads body_text of rows it was not asked for.
+"""
+import hashlib, html, http.client, json, os, re, subprocess, sys, threading, time, urllib.parse
+from concurrent.futures import ThreadPoolExecutor
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, '..', 'lib'))
+import legiscan_counted as lc  # noqa: E402  (_env and _pg_env: the password never appears in argv)
+from _barred import is_barred  # noqa: E402
+
+BUCKET = 'saved-pages'
+UA = 'EmpoweredVoteBot/1.0'
+CLAUDE = ('claudebot', 'anthropic-ai', 'claude-web', 'claude-user', 'claude-searchbot')
+EXT = {'html': 'html', 'text': 'txt', 'json': 'json', 'pdf': 'pdf', 'xml': 'xml', 'other': 'bin'}
+MIME = {'html': 'text/html', 'text': 'text/plain', 'json': 'application/json', 'pdf': 'application/pdf', 'xml': 'application/xml', 'other': 'application/octet-stream'}
+MAX_FILE = 50 * 2**20
+PAGE = ('address', 'address_key', 'final_address', 'saved_on', 'file_sha256', 'original_sha256', 'text_key', 'state', 'robots', 'usable',
+        'list', 'how', 'topics', 'people', 'local_file')
+
+
+class StoreDown(Exception):
+    """The store did not answer. The page is kept on this computer and sent later."""
+
+
+class Refused(Exception):
+    """The store answered and said no (a rule of the table). Sending again will not help."""
+
+
+# ---------------------------------------------------------------- what a page is
+
+def sha(b): return hashlib.sha256(b).hexdigest()
+
+
+def clean_address(u):
+    """An address is only an address: a space ends it for curl, so it is written %20."""
+    return re.sub(r'\s', '%20', u.strip())
+
+
+def address_key(u):
+    """The same page under http or https, with or without www, a last slash or a #part. As canon() of page_scan/common.py."""
+    p = urllib.parse.urlparse(clean_address(u).split('#')[0])
+    return p.netloc.lower().removeprefix('www.').removesuffix(':80').removesuffix(':443') + p.path.rstrip('/') + ('?' + p.query if p.query else '')
+
+
+def closed_site(u): return is_barred(u) or 'vote411' in u.lower()
+
+
+def file_type(b):
+    if b[:5].lstrip().startswith(b'%PDF'): return 'pdf'
+    head = b[:20000].decode('utf-8', 'replace').lstrip('\ufeff \r\n\t')
+    if head[:1] in '{[' and head:
+        try: json.loads(b); return 'json'
+        except ValueError: pass
+    if re.search(r'<(html|head|body|div|p|!doctype html)\b', head, re.I): return 'html'
+    if head.startswith('<?xml'): return 'xml'
+    return 'other' if b'\0' in b[:4000] else 'text'
+
+
+def page_text(b):
+    """The readable text, one piece of the page a line. A page kept as JSON ({"lines": [...]} or {"text": ...}) gives its lines."""
+    k = file_type(b)
+    if k == 'pdf':
+        try: return subprocess.run(['pdftotext', '-layout', '-', '-'], input=b, capture_output=True).stdout.decode('utf-8', 'replace')
+        except FileNotFoundError: return ''
+    t = b.decode('utf-8', 'replace')
+    if k == 'json':
+        j = json.loads(b)
+        if isinstance(j, dict) and isinstance(j.get('lines'), list): return '\n'.join(str(x) for x in j['lines'])
+        if isinstance(j, dict) and isinstance(j.get('text'), str): return j['text']
+        return t
+    if k == 'html':
+        t = re.sub(r'(?is)<(script|style|noscript)\b.*?</\1>', ' ', t)
+        t = html.unescape(re.sub(r'<[^>]+>', '\n', t))
+    return t
+
+
+def text_key(t): return sha(re.sub(r'\W+', '', t.lower()).encode('utf-8', 'replace'))[:16]
+
+
+WALL = re.compile(r'just a moment|are you a robot|captcha|access denied|enable javascript and cookies|verify you are human|request unsuccessful|attention required', re.I)
+
+
+def state_of(code, t):
+    """text, thin, empty, refused or gone: the same marks as page_scan/build.py."""
+    n = len(t.strip())
+    if len(re.sub(r'\W+', '', t)) < 40: return 'refused' if code in ('401', '403', '429', '451', '202', '503') else 'gone' if code in ('404', '410') else 'empty'
+    if (code in ('401', '403', '429', '451', '202', '503') and n < 3000) or (n < 3000 and WALL.search(t)): return 'refused'
+    if (code and code != '200' and n < 3000) or (n < 6000 and re.search(r'page not found|404 not found|error 404', t[:1500], re.I)): return 'gone'
+    return 'thin' if n < 400 else 'text'
+
+
+# ---------------------------------------------------------------- robots.txt (the strict reading of page_scan/robots.py)
+
+def rule(v):
+    r = re.escape(v).replace(r'\*', '.*')
+    return re.compile(r[:-2] + '$' if r.endswith(r'\$') else r)
+
+
+def robots_groups(code, body):
+    """[(who, rules)] for Claude's names and for everybody; None when the file did not answer."""
+    if code != '200': return [] if code[:1] == '4' and code not in ('401', '403', '429') else None
+    if '<html' in body[:600].lower(): return []
+    g, cur = [], None
+    for line in body.lstrip('\ufeff').splitlines():
+        m = re.match(r'\s*(user-agent|disallow|allow)\s*:\s*([^#]*)', line, re.I)
+        if not m: continue
+        k, v = m[1].lower(), m[2].strip()
+        if k == 'user-agent':
+            if cur is None or cur[1]: cur = [[], []]; g.append(cur)
+            cur[0].append(v.lower())
+        elif cur: cur[1].append((k, v))
+    return [('named' if any(x in CLAUDE for x in a) else 'all', [(k, len(v), rule(v)) for k, v in z if v]) for a, z in g if '*' in a or any(x in CLAUDE for x in a)]
+
+
+def robots_answer(groups, url):
+    """'allowed...' or why not. A group that names Claude AND the group for everybody must both let us in; the longest rule wins."""
+    if closed_site(url): return 'bars Claude by name' if is_barred(url) else 'not asked: VOTE411, by its terms of use'
+    if groups is None: return 'not readable'
+    p = urllib.parse.urlparse(url); s = (p.path or '/') + ('?' + p.query if p.query else ''); shut = set()
+    for who, rules in groups:
+        best = (-1, True)
+        for k, n, r in rules:
+            if (n, k == 'allow') > best and r.match(s): best = (n, k == 'allow')
+        if not best[1]: shut.add(who)
+    return 'bars Claude by name' if 'named' in shut else 'bars every robot' if shut else 'allowed' if groups else 'allowed (no robots.txt)'
+
+
+def original_site(u):
+    """A copy at the Internet Archive answers to the rules of the site it was taken from."""
+    m = re.match(r'https?://web\.archive\.org/web/[^/]+/(.+)$', u)
+    if not m: return None
+    return m[1] if '://' in m[1] else re.sub(r'^(https?):/*', r'\1://', m[1]) if m[1].startswith('http') else 'http://' + m[1]
+
+
+class Fetcher:
+    """One page at a time per site, one honest name, robots.txt first, also for the place a redirect ends."""
+    PACE = 2.0
+
+    def __init__(self): self.robots, self.last, self.lock, self.hosts = {}, {}, threading.Lock(), {}
+
+    def get(self, url):
+        r = subprocess.run(['curl', '-sS', '-L', '--compressed', '--max-time', '60', '--max-redirs', '5', '--max-filesize', str(MAX_FILE), '-A', UA,
+                            '-w', '\n%{http_code} %{url_effective}', '--', url], capture_output=True)
+        body, _, tail = r.stdout.rpartition(b'\n')
+        code, _, eff = tail.decode('utf-8', 'replace').partition(' ')
+        return code or '000', body, eff or url
+
+    def _polite(self, url):
+        host = urllib.parse.urlsplit(url).netloc
+        with self.lock: hl = self.hosts.setdefault(host, threading.Lock())
+        with hl:
+            wait = self.last.get(host, 0) + self.PACE - time.time()
+            if wait > 0: time.sleep(wait)
+            try: return self.get(url)
+            finally: self.last[host] = time.time()
+
+    def allowed(self, url):
+        out = []
+        for u in filter(None, (url, original_site(url))):
+            p = urllib.parse.urlsplit(u); root = f'{p.scheme}://{p.netloc}'
+            if not closed_site(u) and root not in self.robots:
+                code, body, _ = self._polite(root + '/robots.txt')
+                self.robots[root] = robots_groups(code, body.decode('utf-8', 'replace'))
+            out.append(robots_answer(self.robots.get(root), u))
+        return next((a for a in out if not a.startswith('allowed')), out[0])
+
+    def page(self, url):
+        """(robots answer, code, bytes or None, final address)"""
+        a = self.allowed(url)
+        if not a.startswith('allowed'): return a, '', None, None
+        code, body, eff = self._polite(url)
+        if urllib.parse.urlsplit(eff).netloc != urllib.parse.urlsplit(url).netloc:
+            b = self.allowed(eff)
+            if not b.startswith('allowed'): return b + ' (where the address leads)', '', None, None
+        return a, code, body, eff
+
+
+# ---------------------------------------------------------------- stores
+
+def safe(s): return s.replace('\0', '').encode('utf-8', 'replace').decode('utf-8')
+
+
+class LiveStore:
+    """Production. Tables through psql, files through the storage REST API with one open connection per thread."""
+    def __init__(self, jobs=16): self.jobs, self.local = jobs, threading.local()
+
+    def sql(self, statement, rows=None, timeout=120):
+        """One transaction. `rows` (dicts) arrive as temp table j(d jsonb), through stdin: no value is pasted into the SQL."""
+        a = ['psql', '-X', '-A', '-t', '-q', '-1', '-v', 'ON_ERROR_STOP=1']
+        if rows is not None:
+            a += ['-c', 'create temp table j (d jsonb) on commit drop', '-c', r"\copy j from pstdin with (format csv, delimiter E'\x02', quote E'\x01')", '-c', 'analyze j']
+        try: r = subprocess.run(a + ['-c', statement], input='\n'.join(json.dumps(x) for x in rows or []) + '\n', env=dict(lc._pg_env(), PGCONNECT_TIMEOUT='15'), capture_output=True, text=True, timeout=timeout)
+        except subprocess.TimeoutExpired: raise StoreDown('the database did not answer in time')
+        except RuntimeError as e: raise StoreDown(str(e))   # no DATABASE_URL on this computer
+        except FileNotFoundError: raise StoreDown('psql is not installed')
+        if r.returncode:
+            said = r.stderr.strip()[:400]
+            raise (Refused if re.search(r'violates|invalid input|syntax error|does not exist|permission denied', said) else StoreDown)(said)
+        return [json.loads(x) for x in r.stdout.splitlines() if x.strip()]
+
+    def http(self, method, path, body=None, ctype=None):
+        """(status, bytes). Three tries for a lost connection, 429 or 5xx."""
+        try: host, key = urllib.parse.urlsplit(lc._env('SUPABASE_URL')).netloc, lc._env('SUPABASE_SERVICE_ROLE_KEY')
+        except RuntimeError as e: raise StoreDown(str(e))
+        h = {'apikey': key, 'Authorization': 'Bearer ' + key}
+        if body is not None: h |= {'Content-Type': ctype, 'x-upsert': 'false'}
+        said = ''
+        for wait in (0, 1, 4):
+            time.sleep(wait)
+            try:
+                c = getattr(self.local, 'c', None)
+                if c is None: c = self.local.c = http.client.HTTPSConnection(host, timeout=90)
+                c.request(method, f'/storage/v1/object/{BUCKET}/{path}', body, h)
+                r = c.getresponse(); b = r.read()
+                if r.status < 500 and r.status != 429: return r.status, b
+                said = f'HTTP {r.status} {b[:120]!r}'
+            except (OSError, http.client.HTTPException) as e:
+                self.local.c = None; said = str(e)[:200]
+        raise StoreDown(f'storage {method}: {said}')
+
+    def known_files(self, shas):
+        return set(self.sql("select to_jsonb(f.sha256) from essentials.saved_page_files f join j on f.sha256 = j.d #>> '{}'", list(shas))) if shas else set()
+
+    def put(self, files):
+        """files: {sha256: (type, bytes)}. Bytes first, so a row in the table always has its file."""
+        def one(x):
+            s, (k, b) = x
+            if not b: return
+            status, said = self.http('POST', path_of(s, k), b, MIME[k])
+            if status != 200 and not (status in (400, 409) and re.search(rb'exists|Duplicate', said)): raise Refused(f'storage refused {s[:12]}: {status} {said[:160]!r}')
+        with ThreadPoolExecutor(self.jobs) as ex: list(ex.map(one, files.items()))
+
+    def add(self, pages, files):
+        """files: rows of saved_page_files. A copy already there gains the new people and topics."""
+        return self.sql("""
+          insert into essentials.saved_page_files (sha256, byte_size, file_type, storage_path, body_text)
+            select d->>'sha256', (d->>'byte_size')::int, d->>'file_type', d->>'storage_path', d->>'body_text' from j where d ? 'byte_size'
+            on conflict (sha256) do nothing;
+          with p as (
+            insert into essentials.saved_pages as t (address, address_key, final_address, saved_on, file_sha256, original_sha256, text_key, state, robots, usable, list, how, topics, people, local_file)
+            select r.address, r.address_key, r.final_address, r.saved_on, r.file_sha256, r.original_sha256, r.text_key, r.state, r.robots, r.usable, r.list, r.how, r.topics, r.people, r.local_file
+              from j, jsonb_populate_record(null::essentials.saved_pages, j.d) r where not j.d ? 'byte_size'
+            on conflict (address, file_sha256, saved_on) do update set
+              people = (select coalesce(array_agg(distinct x), '{}') from unnest(t.people || excluded.people) x),
+              topics = (select coalesce(array_agg(distinct x), '{}') from unnest(t.topics || excluded.topics) x),
+              final_address = coalesce(t.final_address, excluded.final_address), original_sha256 = coalesce(t.original_sha256, excluded.original_sha256),
+              list = case when excluded.list = 'hand' then 'hand' else t.list end, how = case when excluded.list = 'hand' then excluded.how else t.how end,
+              usable = t.usable or excluded.usable
+            returning (xmax = 0) as fresh)
+          select to_jsonb(count(*) filter (where fresh)) from p""", files + pages, timeout=300)[0]
+
+    COLS = "id, address, final_address, saved_on, file_sha256, original_sha256, state, usable, list, how, topics, people, local_file"
+
+    def pages_for(self, people):
+        return self.sql(f"""select to_jsonb(x) from (select {self.COLS} from essentials.saved_pages
+          where usable and state = 'text' and people && (select array_agg((d #>> '{{}}')::uuid) from j)) x""", sorted(people), timeout=300)
+
+    def nobody(self):
+        return self.sql(f"select to_jsonb(x) from (select {self.COLS} from essentials.saved_pages where usable and state = 'text' and people = '{{}}'::uuid[]) x")
+
+    def texts(self, shas):
+        return {x['s']: x['t'] for x in self.sql("select jsonb_build_object('s', f.sha256, 't', f.body_text) from essentials.saved_page_files f join j on f.sha256 = j.d #>> '{}'", list(shas), timeout=300)}
+
+    def held(self):
+        """What the store has, without texts or people: for comparing with this computer's lists."""
+        return self.sql("select jsonb_build_array(address_key, text_key, file_sha256, original_sha256, local_file, address, saved_on) from essentials.saved_pages", timeout=300)
+
+    def unverified(self): return self.sql("select jsonb_build_array(sha256, file_type) from essentials.saved_page_files where verified_at is null and byte_size > 0")
+    def verified(self, shas): self.sql("update essentials.saved_page_files f set verified_at = now() from j where f.sha256 = j.d #>> '{}'", list(shas))
+    def read(self, s, k):
+        status, b = self.http('GET', path_of(s, k))
+        if status != 200: raise Refused(f'read {s[:12]}: {status}')
+        return b
+
+
+def path_of(s, k): return f'{s[:2]}/{s}.{EXT[k]}'
+
+
+class FolderStore:
+    """The same calls over a folder, with the table's own refusals, for tests."""
+    def __init__(self, root): self.root = root; os.makedirs(os.path.join(root, 'files'), exist_ok=True)
+    def _t(self, name, save=None):
+        p = os.path.join(self.root, name + '.json')
+        if save is not None:
+            with open(p, 'w') as f: json.dump(save, f)
+            return save
+        return json.load(open(p)) if os.path.exists(p) else {}
+    def known_files(self, shas): return set(shas) & set(self._t('files'))
+    def put(self, files):
+        for s, (k, b) in files.items():
+            if b:
+                with open(os.path.join(self.root, 'files', f'{s}.{EXT[k]}'), 'wb') as f: f.write(b)
+    def add(self, pages, files):
+        F, P, fresh = self._t('files'), self._t('pages'), 0
+        for f in files: F.setdefault(f['sha256'], f)
+        for r in pages:
+            if not re.match(r'https?://\S+$', r['address'] or ''): raise Refused('violates check constraint: address')
+            if not r['saved_on']: raise Refused('violates not-null constraint: saved_on')
+            if r['usable'] and r['list'] != 'hand' and (r['robots'].startswith('bars') or 'vote411' in r['address']): raise Refused('violates saved_pages_closed_not_usable')
+            assert r['file_sha256'] in F
+            k = '|'.join((r['address'], r['file_sha256'], r['saved_on'])); old = P.get(k)
+            if old: old.update(people=sorted({*old['people'], *r['people']}), topics=sorted({*old['topics'], *r['topics']}), usable=old['usable'] or r['usable'])
+            else: P[k] = dict(r, id=k); fresh += 1
+        self._t('files', F); self._t('pages', P); return fresh
+    def pages_for(self, people): return [r for r in self._t('pages').values() if r['usable'] and r['state'] == 'text' and set(r['people']) & set(people)]
+    def nobody(self): return [r for r in self._t('pages').values() if r['usable'] and r['state'] == 'text' and not r['people']]
+    def texts(self, shas): F = self._t('files'); return {s: F[s]['body_text'] for s in shas if s in F}
+    def held(self): return [[r['address_key'], r['text_key'], r['file_sha256'], r['original_sha256'], r['local_file'], r['address'], r['saved_on']] for r in self._t('pages').values()]
+    def unverified(self): return [[s, f['file_type']] for s, f in self._t('files').items() if not f.get('verified_at') and f['byte_size']]
+    def verified(self, shas): F = self._t('files'); [F[s].update(verified_at='x') for s in shas]; self._t('files', F)
+    def read(self, s, k): return open(os.path.join(self.root, 'files', f'{s}.{EXT[k]}'), 'rb').read()
+
+
+class DownStore:
+    def __getattr__(self, name):
+        def down(*a, **k): raise StoreDown('SAVED_PAGES_STORE=down')
+        return down
+
+
+def open_store():
+    w = os.environ.get('SAVED_PAGES_STORE')
+    return DownStore() if w == 'down' else FolderStore(w) if w else LiveStore()
+
+
+# ---------------------------------------------------------------- sending
+
+def load(path, original=None):
+    """(rows of saved_page_files, {sha256: (type, bytes)}) for a page's file and, when kept, the page as it came."""
+    rows, blobs = [], {}
+    for p in filter(None, (path, original)):
+        with open(p, 'rb') as f: b = f.read()
+        if len(b) > MAX_FILE: raise Refused(f'over 50 MB: {p}')
+        s, k = sha(b), file_type(b)
+        if s in blobs: continue
+        blobs[s] = (k, b)
+        rows.append({'sha256': s, 'byte_size': len(b), 'file_type': k, 'storage_path': path_of(s, k) if b else None, 'body_text': safe(page_text(b))})
+    return rows, blobs
+
+
+def send(store, items):
+    """items: [(page row, file rows, blobs)]. Files first, then the rows, in one transaction. Returns the number of new rows."""
+    files, blobs, pages = {}, {}, {}
+    for r, f, b in items:
+        for x in f: files.setdefault(x['sha256'], x)
+        blobs |= b
+        k = (r['address'], r['file_sha256'], r['saved_on']); old = pages.get(k)
+        if old is None: pages[k] = dict(r)
+        else:
+            hand = r if r['list'] == 'hand' else old
+            pages[k] = dict(old, list=hand['list'], how=hand['how'], usable=old['usable'] or r['usable'], people=sorted({*old['people'], *r['people']}), topics=sorted({*old['topics'], *r['topics']}))
+    have = store.known_files(list(files))
+    store.put({s: b for s, b in blobs.items() if s not in have})
+    return store.add(list(pages.values()), [f for s, f in files.items() if s not in have])

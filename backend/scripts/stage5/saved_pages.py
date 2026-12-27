@@ -1,30 +1,50 @@
-"""One list of the web pages saved for any topic, so that the next topic reads them before it searches.
+"""One store of the web pages saved for any topic. Look here before a web search; save every page here.   npm run page -- <command>
 
-  saved_pages.py add  --manifest <tsv>            columns: file, url, people (ids, spaces), topic, how, date
-  saved_pages.py find --words "<regex>" (--people <file of ids> | --person <id>) [--out <tsv>] [--context 1]
+  find   --words "<regex>" (--people <file of ids> | --person <id>) [--out <tsv>] [--context 1]
+  save   --url <address> [--url ...] | --urls <file: address[TAB]people a line>
+         --topic <key> (--people "<id> <id>" | --nobody) [--dir <folder>]      fetches politely, keeps, sends
+  save   --manifest <tsv>      pages you saved from a browser; columns: file, url, people (ids, spaces), topic, how, date
+  sync   [--lists]             send what is waiting; --lists also compares both lists with the store
+  check  --topic <key>         exit 1 while a saved page of this topic is not in the store (part of closing a topic)
+  verify                       read every file back from the store that was not read back yet, and compare its sha256
+  copy-of --url <address> [--quote "<words>"]     the sha256 of our copy, for a finding's provenance.saved_copy
 
-`add` writes to <root>/hand-pages.tsv: pages a person saved, or a session opened with the runner present. `find` reads that
-file and <root>/pages.tsv (the scan of every topic's folder; its README says how to make it again). A scanned page is read
-only when its robots answer starts with "allowed"; a hand-added page always. A hit shows that a page saved for this person
+`save` keeps the page on this computer first (.html as it came, .txt to read), then sends it to the private store. If the store
+does not answer, the page waits in person-pages/waiting.jsonl and goes with the next `save` or `sync`; a search never stops for it.
+It reads robots.txt first and opens no site that bars us, no VOTE411 page, and nothing behind a sign-in.
+`add --manifest` is the old name of `save --manifest`.
+
+`find` asks the store who has pages, reads a page from this computer when it is here and from the store when it is not, and
+falls back to the two local lists (person-pages/hand-pages.tsv and pages.tsv) when the store does not answer. A scanned page is
+read only when its robots answer starts with "allowed"; a hand-added page always. A hit shows that a page saved for this person
 has the words. It never shows who said them: read the page, and check the name, the office and the place.
-The scan names nobody on thousands of pages (a guide prints "Doe, Jane"). With --out, those that have the words go to
-<out>.nobody.tsv: match them by the name in the address or on the page.
-Pages stay where they are and out of the repo; both files hold addresses, hashes and paths under the research folder.
+Thousands of pages name nobody (a guide prints "Doe, Jane"). With --out, those that have the words go to <out>.nobody.tsv:
+match them by the name in the address or on the page.
+A citation always links the original address. Our copy is private: never cite it, never show it to voters.
 """
-import argparse, csv, hashlib, html, multiprocessing, os, re, sys
+import argparse, csv, datetime, fcntl, hashlib, json, multiprocessing, os, re, sys
+from concurrent.futures import ThreadPoolExecutor
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import page_store as ps  # noqa: E402
 
 csv.field_size_limit(sys.maxsize)
 COLS = ['address', 'file', 'hash', 'topic', 'people', 'how', 'date_saved']
+UUID = re.compile(r'[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}')
+ORIGINAL = ('.html', '.htm', '.raw', '.pdf')
+STORE_SINCE = '2026-12-28'   # a page file saved from this day on without a known address fails `check`; older ones are listed
+CACHE = os.path.expanduser(os.environ.get('SAVED_PAGES_CACHE') or '~/.cache/ev-saved-pages')
+
+
+def ids_of(cell):
+    """pages.tsv parts people with commas, a manifest with spaces. Splitting on spaces alone hid every page listed for more
+    than one person: 107,048 of 158,957 person-and-page pairs, until 2026-12-27."""
+    return re.findall(r'[^\s,]+', cell)
 
 
 def text_of(path):
-    raw = open(path, encoding='utf-8', errors='replace').read()
-    if raw.startswith('%PDF'):
-        return ''
-    if re.search(r'<(html|body|div|p)\b', raw[:20000], re.I):
-        raw = re.sub(r'(?is)<(script|style|noscript)\b.*?</\1>', ' ', raw)
-        raw = html.unescape(re.sub(r'<[^>]+>', '\n', raw))
-    return raw
+    with open(path, 'rb') as f: return ps.page_text(f.read())
 
 
 def rows(path):
@@ -34,31 +54,205 @@ def rows(path):
         return list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
 
 
-def add(root, research, manifest):
+class Lock:
+    """One writer at a time for the lists in person-pages: several sessions save at once."""
+    def __init__(self, root): self.path = os.path.join(root, '.lock')
+    def __enter__(self): self.f = open(self.path, 'w'); fcntl.flock(self.f, fcntl.LOCK_EX)
+    def __exit__(self, *a): self.f.close()
+
+
+# ---------------------------------------------------------------- saving
+
+def original_of(path):
+    """The page as it came, kept beside its text under the same name."""
+    s, e = os.path.splitext(path)
+    return None if e.lower() in ORIGINAL else next((s + x for x in ORIGINAL if os.path.isfile(s + x)), None)
+
+
+def page_row(root, research, path, url, people, topics, how, date, lst, robots, usable, state=None, final=None, key=None):
+    """(row, file rows, blobs) for page_store.send."""
+    files, blobs = ps.load(path, original_of(path))
+    t = files[0]['body_text']
+    return ({'address': ps.clean_address(url), 'address_key': ps.address_key(url), 'final_address': ps.clean_address(final) if final else None, 'saved_on': date,
+             'file_sha256': files[0]['sha256'], 'original_sha256': files[1]['sha256'] if len(files) > 1 else None, 'text_key': key or ps.text_key(t),
+             'state': state or ps.state_of('', t), 'robots': robots, 'usable': usable, 'list': lst, 'how': how, 'topics': sorted(set(topics)),
+             'people': sorted({p for p in people if UUID.fullmatch(p)}), 'local_file': os.path.relpath(os.path.realpath(path), os.path.realpath(research))}, files, blobs)
+
+
+def waiting(root):
+    p = os.path.join(root, 'waiting.jsonl')
+    if not os.path.exists(p): return []
+    with open(p, encoding='utf-8') as f: return [json.loads(x) for x in f if x.strip()]
+
+
+def set_waiting(root, L):
+    p = os.path.join(root, 'waiting.jsonl')
+    with open(p + '.tmp', 'w', encoding='utf-8') as f: f.writelines(json.dumps(x) + '\n' for x in L)
+    os.replace(p + '.tmp', p)
+
+
+def deliver(root, research, new):
+    """Send `new` (rows) and whatever waits. A store that does not answer: all of it waits. Returns 1 only for a refusal."""
+    with Lock(root):
+        old = waiting(root); todo = old + new; seen, keep, sent, refused = set(), [], 0, 0
+        todo = [r for r in todo if not ((k := (r['address'], r['file_sha256'], r['saved_on'])) in seen or seen.add(k))]
+        try:
+            store = ps.open_store()
+            for i in range(0, len(todo), 100):
+                part = todo[i:i + 100]
+                keep = todo[i:]
+                items = []
+                for r in part:
+                    p = os.path.join(research, r['local_file'])
+                    f, b = ps.load(p, original_of(p))
+                    if f[0]['sha256'] != r['file_sha256']: raise ps.Refused(f"{r['local_file']} changed since it was saved")
+                    items.append((r, f, b))
+                sent += ps.send(store, items); keep = todo[i + 100:]
+        except ps.StoreDown as e:
+            print(f'the store did not answer ({str(e)[:160]}): {len(keep)} page(s) wait on this computer and go with the next save or sync', file=sys.stderr)
+        except (ps.Refused, OSError) as e:
+            refused = 1; print(f'REFUSED, not sent: {str(e)[:300]}. {len(keep)} page(s) still wait', file=sys.stderr)
+        if keep or old: set_waiting(root, keep)
+    print(f'store: {len(todo) - len(keep)} sent ({sent} new there), {len(keep)} waiting', file=sys.stderr)
+    return refused
+
+
+def to_hand_list(root, new):
     out = os.path.join(root, 'hand-pages.tsv')
-    have = rows(out)
-    seen = {(r['address'], r['hash']) for r in have}
-    new = []
+    with Lock(root):
+        have = rows(out)
+        seen = {(r['address'], r['hash']) for r in have}
+        add_ = [r for r in new if not ((k := (r['address'], r['hash'])) in seen or seen.add(k))]
+        with open(out + '.tmp', 'w', encoding='utf-8', newline='') as f:
+            w = csv.DictWriter(f, COLS, delimiter='\t', quoting=csv.QUOTE_NONE, escapechar='\\', lineterminator='\n')
+            w.writeheader()
+            w.writerows(have + add_)
+        os.replace(out + '.tmp', out)
+    print(f'{len(add_)} added, {len(have) + len(add_)} in {out}')
+
+
+def hand_row(root, research, r):
+    return page_row(root, research, os.path.join(research, r['file']), r['address'], ids_of(r['people']), ids_of(r['topic']), r['how'], r['date_saved'], 'hand', 'not recorded: saved by hand', True)
+
+
+def add(root, research, manifest):
+    new, sent = [], []
     for r in rows(manifest):
         p = os.path.realpath(r['file'])
         if not p.startswith(os.path.realpath(research) + os.sep):
             sys.exit(f'outside the research folder: {p}')
-        if not r['people'].split() or not r['url'].startswith('http') or not r['how'].strip():
+        if not ids_of(r['people']) or not re.match(r'https?://\S', r['url']) or not r['how'].strip():
             sys.exit(f'people, url and how are needed: {r["file"]}')
-        body = open(p, 'rb').read()
-        if not text_of(p).strip():
+        try: datetime.date.fromisoformat(r['date'])
+        except ValueError: sys.exit(f'date must be the day it was saved, YYYY-MM-DD: {r["file"]}')
+        with open(p, 'rb') as f: body = f.read()
+        if not ps.page_text(body).strip():
             sys.exit(f'no text in {p}: save the text beside a PDF or picture and add that file')
-        k = (r['url'], hashlib.sha256(body).hexdigest())
-        if k in seen:
-            continue
-        seen.add(k)
-        new.append(dict(zip(COLS, [k[0], os.path.relpath(p, os.path.realpath(research)), k[1], r['topic'], r['people'], r['how'], r['date']])))
-    with open(out, 'w', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, COLS, delimiter='\t', quoting=csv.QUOTE_NONE, escapechar='\\', lineterminator='\n')
-        w.writeheader()
-        w.writerows(have + new)
-    print(f'{len(new)} added, {len(have) + len(new)} in {out}')
+        new.append(dict(zip(COLS, [r['url'].strip(), os.path.relpath(p, os.path.realpath(research)), ps.sha(body), r['topic'], ' '.join(ids_of(r['people'])), r['how'], r['date']])))
+    to_hand_list(root, new)
+    return deliver(root, research, [hand_row(root, research, r)[0] for r in new])
 
+
+def save(root, research, a):
+    """Fetch, keep, send. One line a page: SAVED, or why not."""
+    want = [(u, a.people or '') for u in a.url or []]
+    if a.urls:
+        with open(a.urls, encoding='utf-8') as f: want += [((x := l.rstrip('\n').split('\t'))[0].strip(), x[1] if len(x) > 1 else a.people or '') for l in f if l.strip()]
+    if not a.topic: sys.exit('--topic is needed')
+    for u, p in want:
+        if not re.match(r'https?://\S', u): sys.exit(f'not an address: {u!r}')
+        if not a.nobody and not [x for x in ids_of(p) if UUID.fullmatch(x)]: sys.exit(f'name the people the page is saved for (--people), or --nobody: {u}')
+    today = datetime.date.today().isoformat()
+    d = os.path.realpath(a.dir or os.path.join(research, 'saved-pages', a.topic))
+    if not d.startswith(os.path.realpath(research) + os.sep): sys.exit(f'--dir must be inside the research folder: {d}')
+    os.makedirs(d, exist_ok=True); F = ps.Fetcher(); out, hand = [], []
+
+    def one(x):
+        u, p = x; robots, code, body, final = F.page(ps.clean_address(u))
+        if body is None: return f'NOT OPENED\t{u}\t{robots}', None, None
+        if code == '000': return f'NO ANSWER\t{u}', None, None
+        k = ps.file_type(body); name = os.path.join(d, hashlib.sha256(u.encode()).hexdigest()[:16] + '.' + today)
+        t = ps.page_text(body); state = ps.state_of(code, t); ext = {'pdf': '.pdf', 'text': '.raw', 'json': '.raw', 'xml': '.raw', 'other': '.raw'}.get(k, '.html')
+        with open(name + ext, 'wb') as f: f.write(body)
+        with open(name + '.txt', 'w', encoding='utf-8') as f: f.write(f'Address: {u}\nOpened: {today} by saved_pages.py; ended on {final}; HTTP {code}\n\n' + re.sub(r'\n\s*\n+', '\n', ps.safe(t)))
+        how = f'fetched by saved_pages.py, robots file {robots}'; ids = ids_of(p)
+        row = page_row(root, research, name + '.txt', u, ids, [a.topic], how, today, 'command', robots, state in ('text', 'thin'), state, final if final != u else None, ps.text_key(t))[0]
+        h = dict(zip(COLS, [u, row['local_file'], row['file_sha256'], a.topic, ' '.join(ids), how, today])) if state in ('text', 'thin') and ids else None
+        return f'{"SAVED" if state in ("text", "thin") else state.upper()}\t{u}\t{len(t.strip())} characters\t{name}.txt', row, h
+    with ThreadPoolExecutor(8) as ex:
+        for said, row, h in ex.map(one, want):
+            print(said, flush=True); out += [row] if row else []; hand += [h] if h else []
+    if hand: to_hand_list(root, hand)
+    return deliver(root, research, out) if out or waiting(root) else 0
+
+
+def scan_ok(r):
+    """May a page of the scanned list be read as a source? VOTE411 never, by its terms of use."""
+    return r['robots'].startswith('allowed') and 'vote411' not in r['address'].lower()
+
+
+def scan_row(root, research, r):
+    return page_row(root, research, os.path.join(research, r['file']), r['address'], ids_of(r['people']), ids_of(r['topic']), 'saved by a script of ' + (r.get('run') or r['topic'])[:300],
+                    r['date_saved'], 'scan', r['robots'], scan_ok(r), r['state'], None, r['hash'])
+
+
+def list_job(j):
+    kind, root, research, r = j
+    try: return (hand_row if kind == 'hand' else scan_row)(root, research, r)
+    except OSError as e: return f"file gone: {r['file']} ({e.__class__.__name__})"
+    except ps.Refused as e: return str(e)
+
+
+def missing_lines(root, held):
+    """Lines of the two lists that the store does not have: [('hand' or 'scan', line)]."""
+    keys, files = {(h[0], h[1]) for h in held}, {(h[5], h[2]) for h in held}
+    return ([('hand', r) for r in rows(os.path.join(root, 'hand-pages.tsv')) if (ps.clean_address(r['address']), r['hash']) not in files]
+            + [('scan', r) for r in rows(os.path.join(root, 'pages.tsv')) if (ps.address_key(r['address']), r['hash']) not in keys])
+
+
+def sync(root, research, a):
+    if waiting(root) and deliver(root, research, []): return 1
+    if waiting(root): return 1
+    if not a.lists: print('nothing waits'); return 0
+    store = ps.open_store(); todo = missing_lines(root, store.held())
+    todo = todo[:a.limit] if a.limit else todo
+    print(f'{len(todo)} list lines are not in the store', flush=True); new, bad = 0, []
+    with multiprocessing.get_context('spawn').Pool(6) as pool:
+        for i in range(0, len(todo), 400):
+            items = []
+            for x in pool.imap(list_job, [(k, root, research, r) for k, r in todo[i:i + 400]], 10): bad.append(x) if isinstance(x, str) else items.append(x)
+            new += ps.send(store, items) if items else 0
+            print(f'{min(i + 400, len(todo))}/{len(todo)} read, {new} new in the store, {len(bad)} could not go', flush=True)
+    for x in bad[:20]: print('NOT SENT', x)
+    return 1 if bad else 0
+
+
+def verify(a):
+    store = ps.open_store(); todo = store.unverified(); wrong = []; n = 0
+
+    def one(x):
+        try: return x[0], ps.sha(store.read(x[0], x[1])) == x[0]
+        except ps.Refused: return x[0], False
+    with ThreadPoolExecutor(24) as ex:
+        for i in range(0, len(todo), 2000):
+            got = list(ex.map(one, todo[i:i + 2000])); good = [s for s, ok in got if ok]; wrong += [s for s, ok in got if not ok]; n += len(good)
+            if good: store.verified(good)
+            print(f'{i + len(got)}/{len(todo)} read back, {n} match, {len(wrong)} do not', flush=True)
+    for s in wrong[:20]: print('DOES NOT MATCH', s)
+    if not todo: print('every file was read back before')
+    return 1 if wrong else 0
+
+
+def copy_of(a):
+    """The newest usable copy of an address, on which --quote stands. Prints path and sha256, or exits 1."""
+    store = ps.open_store(); key = ps.address_key(a.url[0]); flat = lambda t: re.sub(r'\W+', ' ', t.lower()).strip()
+    hits = sorted((h for h in store.held() if h[0] == key), key=lambda h: h[6], reverse=True)
+    for h in hits:
+        if not a.quote or flat(a.quote) in flat(store.texts([h[2]])[h[2]] or ''): print(json.dumps({'path': f'saved-pages/{h[2]}', 'sha256': h[2]})); return 0
+    print('no copy' if not hits else 'the words are on none of our copies', file=sys.stderr); return 1
+
+
+# ---------------------------------------------------------------- finding
 
 def scan(job):
     path, words, ctx = job
@@ -70,20 +264,42 @@ def scan(job):
     return [' / '.join(lines[max(0, i - ctx):i + ctx + 1])[:600] for i in hits[:5]]
 
 
+def from_store(shas):
+    """Texts that are not on this computer: read once from the store, then kept in a cache."""
+    os.makedirs(CACHE, exist_ok=True); need = [s for s in shas if not os.path.exists(os.path.join(CACHE, s))]
+    for i in range(0, len(need), 300):
+        for s, t in ps.open_store().texts(need[i:i + 300]).items():
+            with open(os.path.join(CACHE, s + '.tmp'), 'w', encoding='utf-8') as f: f.write(t or '')
+            os.replace(os.path.join(CACHE, s + '.tmp'), os.path.join(CACHE, s))
+
+
 def find(root, research, words, people, ctx, out):
-    todo, nobody = [], []
+    todo, nobody, where = [], [], {}
     for r in rows(os.path.join(root, 'hand-pages.tsv')):
-        todo += [(p, r['address'], r['file'], r['how']) for p in r['people'].split() if p in people]
+        todo += [(p, r['address'], r['file'], r['how']) for p in ids_of(r['people']) if p in people]
     for r in rows(os.path.join(root, 'pages.tsv')):
-        if r['best'] == 'yes' and r['state'] == 'text' and r['robots'].startswith('allowed'):
-            todo += [(p, r['address'], r['file'], r['topic']) for p in r['people'].split() if p in people]
-            if not r['people'].split():
+        if r['best'] == 'yes' and r['state'] == 'text' and scan_ok(r):
+            todo += [(p, r['address'], r['file'], r['topic']) for p in ids_of(r['people']) if p in people]
+            if not ids_of(r['people']):
                 nobody.append(('', r['address'], r['file'], r['topic']))
+    try:
+        store = ps.open_store(); got_ = store.pages_for({p for p in people if UUID.fullmatch(p) or not isinstance(store, ps.LiveStore)}); none = store.nobody()
+        seen = {(t[0], ps.address_key(t[1])) for t in todo}; seen0 = {ps.address_key(t[1]) for t in nobody}; missing = []
+        for r in got_ + none:
+            f = r['local_file'] if r['local_file'] and os.path.exists(os.path.join(research, r['local_file'])) else 'store:' + r['file_sha256']
+            new = [(p, r['address'], f, r['how'] if r['list'] == 'hand' else ','.join(r['topics'])) for p in r['people'] if p in people and (p, ps.address_key(r['address'])) not in seen]
+            todo += new
+            if not r['people'] and ps.address_key(r['address']) not in seen0: new = [('', r['address'], f, ','.join(r['topics']))]; nobody += new
+            if new and f.startswith('store:'): missing.append(r['file_sha256'])
+        from_store(sorted(set(missing)))
+    except ps.StoreDown as e:
+        print(f'🔴 the store did not answer ({str(e)[:120]}): only the pages listed on this computer were searched', file=sys.stderr)
+    place = lambda f: os.path.join(CACHE, f[6:]) if f.startswith('store:') else os.path.join(research, f)
     files = sorted({t[2] for t in todo + nobody})
     with multiprocessing.Pool() as pool:
-        got = dict(zip(files, pool.map(scan, [(os.path.join(research, f), words, ctx) for f in files], 50)))
+        got = dict(zip(files, pool.map(scan, [(place(f), words, ctx) for f in files], 50)))
     gone = [f for f in files if got[f] is None]
-    lines, apart = ([(p, a, f, s, h) for p, a, f, s in t for h in (got[f] or [])] for t in (todo, nobody))
+    lines, apart = ([(p, a, f, s, h) for p, a, f, s in dict.fromkeys(t) for h in (got[f] or [])] for t in (todo, nobody))
     for name, found in ((out, lines), (out and out + '.nobody.tsv', apart)):
         if found is apart and not out:
             continue
@@ -96,20 +312,44 @@ def find(root, research, words, people, ctx, out):
           f'{len({x[1] for x in apart})} pages with the words name nobody' + (f', see {out}.nobody.tsv' if out else ''), file=sys.stderr)
 
 
+def check(root, research, a):
+    import page_scan
+    return page_scan.check(root, research, a.topic, waiting(root), missing_lines, ps.open_store(), STORE_SINCE)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=['add', 'find'])
-    ap.add_argument('--research', default=os.path.expanduser('~/Documents/GitHub/.planning/research'))
+    ap.add_argument('cmd', choices=['add', 'find', 'save', 'sync', 'check', 'verify', 'copy-of'])
+    ap.add_argument('--research', default=os.environ.get('EV_RESEARCH') or os.path.expanduser('~/Documents/GitHub/.planning/research'))
     ap.add_argument('--root', help='default: <research>/person-pages')
-    for o in ('--manifest', '--words', '--people', '--person', '--out'):
+    for o in ('--manifest', '--words', '--people', '--person', '--out', '--urls', '--topic', '--dir', '--quote'):
         ap.add_argument(o)
+    ap.add_argument('--url', action='append')
+    ap.add_argument('--nobody', action='store_true')
+    ap.add_argument('--lists', action='store_true')
+    ap.add_argument('--limit', type=int)
     ap.add_argument('--context', type=int, default=1)
     a = ap.parse_args()
     root = a.root or os.path.join(a.research, 'person-pages')
-    if a.cmd == 'add':
-        if not a.manifest:
-            ap.error('add needs --manifest')
-        return add(root, a.research, a.manifest)
+    os.makedirs(root, exist_ok=True)
+    try:
+        if a.cmd == 'add' or a.cmd == 'save' and a.manifest:
+            if not a.manifest:
+                ap.error('add needs --manifest')
+            return add(root, a.research, a.manifest)
+        if a.cmd == 'save':
+            if not a.url and not a.urls: ap.error('save needs --url, --urls or --manifest')
+            return save(root, a.research, a)
+        if a.cmd == 'sync': return sync(root, a.research, a)
+        if a.cmd == 'verify': return verify(a)
+        if a.cmd == 'check':
+            if not a.topic: ap.error('check needs --topic')
+            return check(root, a.research, a)
+        if a.cmd == 'copy-of':
+            if not a.url: ap.error('copy-of needs --url')
+            return copy_of(a)
+    except ps.StoreDown as e:
+        print(f'the store did not answer: {e}', file=sys.stderr); return 1
     if not a.words or not (a.people or a.person):
         ap.error('find needs --words and --people or --person')
     ids = {a.person} if a.person else {x.split('\t')[0].strip() for x in open(a.people, encoding='utf-8') if x.strip()}
@@ -117,4 +357,4 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())
