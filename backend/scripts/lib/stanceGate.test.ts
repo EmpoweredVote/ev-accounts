@@ -465,6 +465,15 @@ describe('federal bills written without dots (2026-12-02)', () => {
     expect(ids('HOUSE RESOLUTION NO.283')).toEqual(ids('HR 283 (2024)'));
     expect(ids('House Resolution 5')).not.toContain('hr5');
   });
+  it('reads a federal order, docket and rule the same in the reasoning and on the page (fossil-fuels step 30)', () => {
+    const ids = (t: string) => extractInstrumentIdentifiers(t).map(canonicalizeInstrumentId);
+    expect(ids('withdraw Executive Order 14008')).toEqual(ids('EXECUTIVE ORDER NO. 14008'));
+    expect(ids('withdraw Executive Order 14008')).toEqual(['14008']);
+    expect(ids('withdraw Executive Order 14008')).not.toEqual(ids('Executive Order 14153'));
+    expect(ids('(Docket no. BOEM-2025-0015)')).toEqual(ids('docket BOEM-2025-0015'));
+    expect(ids('docket BOEM-2025-0015')).not.toEqual(ids('docket BOEM-2025-0483'));
+    expect(ids('89 Fed. Reg. 38712')).toEqual(ids('89 Fed. Reg. 38,712'));
+  });
   it('reads South Dakota\'s enrolled heading "House Bill No. 1215" (abortion step 29)', () => {
     const ids = (s: string) => extractInstrumentIdentifiers(s).map(canonicalizeInstrumentId);
     expect(ids('Secretary of the Senate House Bill No. 1215 File No. ____')).toEqual(ids('House Bill 1215'));
