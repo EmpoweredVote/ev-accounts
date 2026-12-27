@@ -70,6 +70,108 @@
         "fetched_at": "2026-12-27T02:02:44Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "12475f9b092fde69e0c09e6712aa4fc75e07822c08fa1bfdbc2e39da24128018",
+      "kind": "own-words",
+      "url": "https://www.phila.gov/2024-04-12-city-of-philadelphia-announces-settlement-agreement-in-lawsuit-against-primary-distributors-of-ghost-guns-polymer80-inc-and-jsd-supply/",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "This settlement agreement reached by our city Law Department under Solicitor Renee Garcia, her team, and our external legal partners means that the two largest manufacturers and distributors of ghost gun parts can no longer distribute or market them in Philadelphia. That’s a huge win for our public safety efforts.",
+      "note": "As Philadelphia mayor, in the city's news release on the settlement with Polymer80 and JSD Supply",
+      "subjects": [
+        "ghost guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d914fc8deb50540ea2597b47a5fe58154ec67ff677be10547a3b5632e87434ed",
+      "kind": "own-words",
+      "url": "https://www.phila.gov/2024-04-12-city-of-philadelphia-announces-settlement-agreement-in-lawsuit-against-primary-distributors-of-ghost-guns-polymer80-inc-and-jsd-supply/",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "Ghost guns fuel and cause harm to Philadelphians,",
+      "note": "Same news release",
+      "subjects": [
+        "ghost guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "03e7e817d32aee1c42b9ae2bdb2662f56f4d01a668bcd20498bf8b0b8991f4f7",
+      "kind": "own-words",
+      "url": "https://www.phila.gov/2024-06-18-mayor-cherelle-l-parker-signs-three-additional-public-safety-bills-into-law/",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "We will not accept gun violence, hazardous roads, or irresponsible eviction practices in our city. Today, I proudly signed three pieces of legislation reaffirming my administration’s dedication to enhancing public safety in our communities,",
+      "note": "As Philadelphia mayor, on signing three bills; one is Bill No. 240472, which bans making, buying, selling or having rate-of-fire acceleration devices, including switches",
+      "subjects": [
+        "rate-of-fire devices"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c5fa9624885fc232091741d8e8d40fc8bc42f254b1701c9f29c62f2491a5c3fa",
+      "kind": "record",
+      "url": "https://www.phila.gov/2024-06-18-mayor-cherelle-l-parker-signs-three-additional-public-safety-bills-into-law/",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "as Philadelphia mayor, signed Bill No. 240472, which bans making, buying, selling or having rate-of-fire acceleration devices, including switches, in the city.",
+      "local_record": true,
+      "note": "as Philadelphia mayor, signed Bill No. 240472, which bans making, buying, selling or having rate-of-fire acceleration devices, including switches, in the city. The official record says: signed by Mayor Parker today, (Bill No. 240472), bans the production, purchase, sale, transfer, or possession of rate-of-fire acceleration devices, including switches, in the City of Philadelphia.",
+      "subjects": [
+        "rate-of-fire devices"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "15dbc3097ba2758bd0ce5c083064b261b067af3466101020605033a072cdf1cd",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/news/philadelphia/philly-bump-stock-ban-lawsuit-dismissed-20250731.html",
+      "date": "2025-07-31",
+      "date_precision": "day",
+      "passage": "Switch devices have caused mass destruction in our communities and we will continue the fight to get them off of our streets,",
+      "note": "As Philadelphia mayor, in a statement on a court ruling that kept the city ban on rate-of-fire devices",
+      "subjects": [
+        "rate-of-fire devices"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -205,6 +307,19 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 5,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }

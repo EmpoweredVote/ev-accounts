@@ -1,6 +1,27 @@
 {
   "politician_id": "6188851b-7cb7-4718-942d-49b40594386a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "10f60e837aeff49cde154039593362c74c2f1ef0438ad67d408b9449392b1c49",
+      "kind": "own-words",
+      "url": "https://plannedparenthoodaction.org/planned-parenthood-advocates-dc-maryland-nova/dc-pre-primary-questionnaire",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "Zachary Parker YES YES YES YES YES",
+      "note": "Own answer as a candidate in the 2022 primary to a printed questionnaire of an advocacy group; each candidate could answer yes or no. The first question, answered here with the first word: \"Access to abortion: Do you support protecting and expanding access to reproductive healthcare services, including abortion?\" The question names no point in pregnancy.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 36 (officials missing from the list)",
+        "fetched_at": "2026-12-27T15:04:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "border-security",
@@ -15,6 +36,19 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Zachary Parker\" Washington DC Council campaign website issues abortion life reproductive rights; \"Zachary Parker\" Washington DC Council candidate questionnaire voter guide answers abortion exceptions weeks; \"Zachary Parker\" Washington DC Council abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 6 opened, 5 would not open or are barred by the site's robots file; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:04:00Z",
+      "by": "abortion Stage 5 step 36 (officials missing from the list)"
     }
   ]
 }

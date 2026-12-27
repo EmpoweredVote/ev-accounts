@@ -46,6 +46,28 @@
         "fetched_at": "2026-12-24T13:39:55Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4d2704dfe487237e87d2a5dbf2bea3b562ae696f1b1e44643c969e3d0f3fcb8f",
+      "kind": "record",
+      "url": "https://www.utah.gov/pmn/files/746417.pdf",
+      "date": "2021-06-01",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as Davis County Attorney, presented to the county commission, which approved it, a Sheriff's Office policy defending the Second Amendment that bars county officers from enforcing federal laws or presidential orders that are unconstitutional (Motion of Support and Ratification 2021-254).",
+      "local_record": true,
+      "note": "as Davis County Attorney, presented to the county commission, which approved it, a Sheriff's Office policy defending the Second Amendment that bars county officers from enforcing federal laws or presidential orders that are unconstitutional (Motion of Support and Ratification 2021-254). The official record says: It prohibits County law enforcement officers from enforcing unconstitutional federal laws or presidential executive orders. … of the Sheriff’s Office Policy defending the Second … Presented by Sheriff Kelly Sparks and Davis County Attorney Troy Rawlings",
+      "subjects": [
+        "sheriff policy on gun orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T15:05:43Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -148,6 +170,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:05:43Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }
