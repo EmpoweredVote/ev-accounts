@@ -454,6 +454,10 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   MN SF 4067, amendment A50: 34 senators voted to keep the assault-weapon and magazine sales ban, and 16 moved to
   that rung. For each multi-subject bill look in the journal for such amendments. Store the amendment as its own
   instrument with `against_bill: true`: a Nay on the amendment is a vote for the part.
+  **It also places people on a bill with one subject** (voting-rights, 2026-12-27). A No on a photo ID bill shows only
+  opposition, but a Yes on a failed amendment that rewrote its ID list placed 14 people. Do this
+  before searching by name. Read the amendment against the printing its page and line numbers name (the journal says
+  which, for example "house committee printing"), never the enrolled bill, whose lines differ.
 - **What counts as evidence** (Chris Andrews, 2026-12-22): the person's own words, words they signed, or an act they
   took. Never someone else's description: a reporter, a group's list, or minutes that paraphrase a speaker (the
   clerk's words). A person with only such accounts is recorded as nothing found, and the entry says so.
@@ -462,6 +466,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   does not catch this, because the reporter's words are on the page too. The passage must give the rung by itself: 16 seats
   were held because the quote was too short, vague or joined from pieces. Call a page a reprint only after reading
   it: three "reprints" were answers given to that site.
+  Open the whole page again before you place anyone on a quote saved earlier (voting-rights, 2026-12-27): of eight people
+  whose saved quotes spoke against photo ID, three accepted some photo ID elsewhere in the same speech or in a later one.
 - **Prove an act with the official record.** News only locates an act or names a person. For a council, look for its
   minutes by meeting date before searching member by member, and note for each vote: own item or consent list, own
   motion or a citizens' petition. Take the final-passage roll call, not a news tally (Seattle CB 120369 in 2022:
@@ -893,7 +899,10 @@ prints no party by the names. Otherwise cite a LegiScan line instead. The legisl
 |---|---|---|
 | WI | Assembly roll calls print a party letter by each name | LegiScan lines |
 | NC | roll calls print party headings and surnames only | LegiScan lines, matched by bill, date and motion |
-| AZ | the vote API prints `"Party":"R"` by each name (the sweep misses it) | LegiScan lines. To compare a House vote with an official record: the House Journal of each year, a PDF at `azhouse.gov/HouseJournals/<year> House Journal.pdf`, open to bots (2026-12-24); `apps.azleg.gov` bars them |
+| AZ | the vote API prints `"Party":"R"` by each name (the sweep misses it) | LegiScan lines. To compare a House vote with an official record: the House Journal of each year, a PDF at `azhouse.gov/HouseJournals/<year> House Journal.pdf`, open to bots (2026-12-24); the Senate Journal likewise at `azsenate.gov/SenateJournals/<year> Senate Journal.pdf` (2026-12-27); `apps.azleg.gov` bars them |
+| KS | the bill page gives tallies without names | the permanent journal of the year, one PDF a chamber, linked from `kslegislature.gov/b2023_24/house/journals-calendars/`: surnames, explanations of vote with their signers, and the full text of floor amendments (2026-12-27) |
+| GA | a plain fetch gets an empty page | open the bill page in a browser and click "Senate Vote #…": surname, district and vote, no party. Find the page with the search form's document number (2026-12-27) |
+| TN | robots.txt bars our tools on `capitol.tn.gov` and `wapp.capitol.tn.gov` | none found: leave the vote out |
 | MI | journal snippets mis-decoded, or cut from the attendance list | LegiScan lines |
 | IN | iga.in.gov is a JavaScript app to a plain fetch; the official MyIGA API reads it (2026-11-02) | official roll-call lines (`iga-votes.ts`, below); LegiScan as before when `IGA_API_KEY` is unset |
 | MA | House roll-call PDFs print a vote mark and a surname only (an initial where two share it); LegiScan has no record of some House roll calls | official roll-call lines (`ma-rollcall-votes.ts`, below). With `votes: ma`, sponsor lines are not looked up: when the gate says a co-sponsored bill page has no snippet, cite the same bill's official PDF (`/Bills/<court>/<bill>.pdf`), whose sponsor table names the person (2026-12-23) |
@@ -1451,6 +1460,14 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    run as `record-no-instrument`: set that row's `evidence_type` to `statement` in `research.csv` before step 9. Run batches that
    cite web.archive.org pages one at a time: several side by side got "too many requests" (429), and the verifier then says
    `verified=0` for a page that is fine. Look at the archive's status code before you change a link or the tool.
+   Since 2026-12-27 the verifier asks the archive once per page and, on 429, waits 30, 60 and 120 seconds before it says
+   "archived copy not read: HTTP 429". That line means unread, never "the quote is not there".
+   A 429 that stays is a refusal (its page says "suspected abusive bot traffic"): the checker then asks the archive for nothing
+   more in that run, and `ARCHIVE_CLOSED=1` starts a run that way. Do not ask with another program. A copy saved before the
+   refusal can still be read from disk: check the quote there and approve with `--hand-checked`, and say so in the TRAIL.
+   A batch rebuilt after a text changed can bring an old text back: the federal step restores `research-pre-federal.csv`.
+   Move the `research-pre-*` copies aside first, and compare the final texts with the code files before the write.
+   A bare home page is refused as a source even when the quote is on it: look for the inner page (`/issues`) that prints it.
    Have the script refuse to start a pack that would pass the token stop, and plan who is read in which run: after four runs only 3 of
    79 waiting own-words seats were new to the readers.
    Count one token per 2.5 characters of a pack in the estimate, not one per 4.

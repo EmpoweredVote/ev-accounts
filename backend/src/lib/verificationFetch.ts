@@ -769,6 +769,20 @@ export interface VerificationFetchDeps {
   maRollCallAdapter?: (url: string) => Promise<string | null>;
   /** A legislature's own roll-call page, read into its party-free render (stateRollCallEvidence.ts). */
   stateRollCallAdapter?: (url: string) => Promise<string | null>;
+  /**
+   * Waits, in ms, before asking web.archive.org again after "429 too many requests", for a URL that is itself an
+   * archived copy. Default none, so a request handler never waits; the verifier script passes some.
+   */
+  archiveRetryWaitsMs?: number[];
+  /** Start with web.archive.org closed: ask it for nothing in this session (it has refused us already today). */
+  archiveClosed?: boolean;
+  /** Test seam for the waits above. */
+  sleep?: (ms: number) => Promise<void>;
+}
+
+/** Is this URL itself an archived copy (`web.archive.org/web/<timestamp>/<original>`)? */
+export function isArchivedCopyUrl(url: string): boolean {
+  return /^https?:\/\/web\.archive\.org\/web\/\d{4,14}(?:[a-z]{2}_)?\//i.test(url);
 }
 
 /**
@@ -783,7 +797,11 @@ export function createVerificationFetchSession(
 ): VerificationFetchSession {
   const allowed = deps.robotsAllows ?? robotsAllows;
   const httpFetch = deps.httpFetch ?? fetchViaHttp;
-  const wayback = deps.wayback ?? fetchViaWayback;
+  // Once the archive still answers 429 after every wait, it is refusing us ("suspected abusive bot traffic"): the rest
+  // of this session asks it for nothing more, neither cited copies nor the tier 3 look-up.
+  let archiveClosed = deps.archiveClosed ?? false;
+  const askWayback = deps.wayback ?? fetchViaWayback;
+  const wayback = async (u: string) => (archiveClosed ? null : askWayback(u));
   const congressAdapter = deps.congressAdapter ?? fetchCongressPageText;
   const igaAdapter = deps.igaAdapter ?? fetchIgaPageText;
   const maRollCallAdapter = deps.maRollCallAdapter ?? ((url: string) => fetchMaRollCallText(url, { userAgent: EMPOWERED_VOTE_UA }));
@@ -860,6 +878,24 @@ export function createVerificationFetchSession(
       }
 
       const candidates: string[] = [];
+
+      // An archived copy: the archive holds no copy of its own copies, so tier 3 could only send it three more
+      // requests. When it answers 429, those extra requests also keep the limit in force: 25 of 42 rows of one
+      // batch read as broken links (fossil-fuels, 2026-12-27). Wait and ask again instead, then name the 429.
+      if (isArchivedCopyUrl(url)) {
+        if (archiveClosed) throw new Error('archived copy not read: web.archive.org refuses us (HTTP 429), not asked again for ' + url);
+        const waits = [...(deps.archiveRetryWaitsMs ?? [])];
+        for (;;) {
+          try {
+            return await httpFetch(url);
+          } catch (e) {
+            const wait = (e as Error).message === 'HTTP 429' ? waits.shift() : undefined;
+            if (wait === undefined && (e as Error).message === 'HTTP 429') archiveClosed = true;
+            if (wait === undefined) throw new Error('archived copy not read: ' + (e as Error).message + ' for ' + url, { cause: e });
+            await (deps.sleep ?? ((ms: number) => new Promise<void>((r) => setTimeout(r, ms))))(wait);
+          }
+        }
+      }
 
       // Tier 1 — plain HTTP
       try {

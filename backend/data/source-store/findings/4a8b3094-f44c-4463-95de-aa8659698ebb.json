@@ -713,6 +713,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6faabe28fc82e8c0cdf1e58d0b3878c07acb14422b24ff2f9d8c678033152d7e",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/download/?apn=b2023_24/year2/ready_for_publication/permanent_journal_house_2024.pdf",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Kansas House Resolution 6035 (2024), a resolution to support Texas against illegal immigration",
+      "note": "ACT: voted No in the state House on Kansas House Resolution 6035 (2024), a resolution to support Texas against illegal immigration, 80 to 40. The text: \"That we offer the support of the state of Kansas to the state of Texas in defending its southern border from the invasion of illegal immigrants and from the refusal of the federal government to secure such border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security stored votes on border resolutions (step 39)",
+        "fetched_at": "2026-12-27T17:18:50Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -884,6 +905,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call: Kansas House Resolution 6035 (2024), a resolution to support Texas against illegal immigration"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:18:50Z",
+      "by": "border-security stored votes on border resolutions (step 39)"
     }
   ]
 }

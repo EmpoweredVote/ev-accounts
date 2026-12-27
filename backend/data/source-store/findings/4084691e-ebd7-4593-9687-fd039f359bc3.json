@@ -87,6 +87,27 @@
           "sha256": "dd1c249169116d37a26902ba3b82f7c936fe6f55f086382a52bf4650bb689af6"
         }
       }
+    },
+    {
+      "id": "91ba54b63dcd0ca8b6d34109be85e9a93a0580b327b1615570860d3212278690",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1260/",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Idaho Senate Bill 1260 (2026), a bill to change the state crime of illegal entry",
+      "note": "ACT: voted Yes in the state House on Idaho Senate Bill 1260 (2026), a bill to change the state crime of illegal entry, 59 to 9. The text: \"A person who is an alien and is eighteen (18) years of age or older commits an offense if the person knowingly enters or attempts to enter this state […] The federal government has affirmatively granted the defendant\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security stored votes on border resolutions (step 39)",
+        "fetched_at": "2026-12-27T17:18:50Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -227,6 +248,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call: Idaho Senate Bill 1260 (2026), a bill to change the state crime of illegal entry"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:18:50Z",
+      "by": "border-security stored votes on border resolutions (step 39)"
     }
   ]
 }
