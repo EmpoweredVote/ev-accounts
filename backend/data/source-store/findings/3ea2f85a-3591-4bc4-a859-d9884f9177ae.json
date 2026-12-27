@@ -164,6 +164,32 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8536e99e6081d6e9ba4811b0516ed38a1d1440c7ea8892fc9154be83d0e4d3ca",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=SB%20%2064&Page=01931#1931",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-64-AMDT-11-2026",
+      "act": "yea",
+      "motion": "House amendment 11, roll call",
+      "note": "Voted Yes (18-21, not adopted).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/21-ak-journal-h2.txt",
+          "sha256": "d00567f3aeb1d32def039730abb61d120a558867b5e640155c61b04b31236ed1"
+        }
+      }
     }
   ],
   "searches": [

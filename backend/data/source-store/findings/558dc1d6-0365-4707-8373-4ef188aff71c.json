@@ -771,6 +771,30 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "20354fa701aa021dda424c71b800d3988f2b30749d1038a464df31567f97d556",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80196/race/9822/election/1113",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for AZ State Rep., Dist. 27 candidate - Lisa Fink. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/49-fink.txt",
+          "sha256": "89c7da2a456e0bdc4d0f4eac097ab2de014e0fc988f5f54b0d8e16b3ab4e7103"
+        }
+      }
     }
   ],
   "searches": [

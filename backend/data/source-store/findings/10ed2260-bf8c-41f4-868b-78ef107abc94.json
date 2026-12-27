@@ -315,6 +315,30 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f958c53aec321c22d91493627b047130eac8b5351579560fe7f2aec47bf83ce7",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/53040/race/19993/election/1226",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for GA State Rep., Dist. 22 candidate - Jordan Ridley. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/46-ridley.txt",
+          "sha256": "4d860593a20f24c12af3b11f58d13bb4d7e7648401c2e1a3f4f7f53394b3371f"
+        }
+      }
     }
   ],
   "searches": [

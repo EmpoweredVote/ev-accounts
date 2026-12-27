@@ -1018,6 +1018,8 @@ Read the counts (review, unchanged, re-research, refresh) and `publish-report.js
 source, and the page its rung rests on must be verified: another page passing is not enough (`rung-page-unverified`; the
 write leaves `rung-carriers.json` in the batch folder for this). After you read that page yourself, pass
 `--rung-page-checked "<Full Name>"`; the row then says so.
+The script asks for every cited page itself, in this rehearsal too. When the pages were opened by hand and may not be
+opened again, add `--no-page-requests` here and to the same command in the write (`desk.py write` does not pass it); the output says how many it left alone.
 
 **Refresh (2026-12-01).** A person whose value the draft season already holds (after a re-code that kept the seat or
 the blank) is `refresh`, not `unchanged`, when the stored reasoning, sources or evidence differ from this batch's. The

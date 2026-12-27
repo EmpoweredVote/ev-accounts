@@ -346,6 +346,31 @@ function unionBy<T>(a: T[], b: T[], key: (x: T) => string, pick?: (old: T, next:
   return [...out.values()];
 }
 
+/**
+ * The key of a vote when two lists are merged: date, body and motion. Some records print one motion for several votes
+ * of one day (three "previous question" votes on TN HB 270, 2010); those are told apart by their tally, and equal
+ * tallies by their place in the list. Without this a merge kept the last of them and dropped the rest (2026-12-27).
+ */
+function voteKeys(...lists: Vote[][]): (v: Vote) => string {
+  const base = (v: Vote): string => `${v.date}|${v.body}|${v.motion}`;
+  const repeated = new Set<string>();
+  for (const list of lists) {
+    const seen = new Set<string>();
+    for (const v of list) (seen.has(base(v)) ? repeated : seen).add(base(v));
+  }
+  const keys = new Map<Vote, string>();
+  for (const list of lists) {
+    const nth = new Map<string, number>();
+    for (const v of list) {
+      if (!repeated.has(base(v))) { keys.set(v, base(v)); continue; }
+      const k = `${base(v)}|${v.yes}-${v.no}`;
+      nth.set(k, (nth.get(k) ?? 0) + 1);
+      keys.set(v, `${k}|${nth.get(k)}`);
+    }
+  }
+  return (v) => keys.get(v)!;
+}
+
 const time = (iso: string): number => {
   const t = Date.parse(iso);
   return Number.isNaN(t) ? 0 : t;
@@ -359,7 +384,7 @@ export function mergeInstrument(old: Instrument, next: Instrument): Instrument {
   return InstrumentSchema.parse({
     ...base,
     urls: unionBy(older.urls, newer.urls, (u) => u, (o) => o),
-    votes: unionBy(old.votes, next.votes, (v) => `${v.date}|${v.body}|${v.motion}`, (o, n) => (newer === next ? n : o)),
+    votes: unionBy(old.votes, next.votes, voteKeys(old.votes, next.votes), (o, n) => (newer === next ? n : o)),
     sponsors: old.sponsors || next.sponsors
       ? unionBy(old.sponsors ?? [], next.sponsors ?? [], (x) => `${x.name}|${x.role}|${x.version ?? ''}`, (o, n) => (newer === next ? n : o))
       : undefined,

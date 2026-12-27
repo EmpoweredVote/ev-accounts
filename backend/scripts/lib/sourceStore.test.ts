@@ -91,6 +91,18 @@ describe('upsertInstrument', () => {
     expect(saved.title).toBe('Police training (revised)');
     expect(saved.provenance.fetched_at).toBe('2026-10-10T00:00:00Z');
   });
+  it('keeps every vote when a record prints one motion for several votes of a day', () => {
+    const three = [vote('previous question', 19), { ...vote('previous question', 19), no: 11 }, { ...vote('previous question', 19), no: 9 }, { ...vote('previous question', 19), no: 9 }];
+    upsertInstrument(root, inst({ votes: three }));
+    const read = (): Vote[] => JSON.parse(readFileSync(storePaths(root).instrument('state:wa', 'WA-ESSB-5044-2021'), 'utf8')).votes;
+    // the same list again, then one of them alone: nothing is lost and nothing is added
+    upsertInstrument(root, inst({ votes: three, provenance: prov('2026-10-10T00:00:00Z') }));
+    expect(read().map((v) => v.no)).toEqual([1, 11, 9, 9]);
+    upsertInstrument(root, inst({ votes: [{ ...three[1], note: 'checked' }], provenance: prov('2026-10-11T00:00:00Z') }));
+    expect(read().map((v) => v.no)).toEqual([1, 11, 9, 9]);
+    expect(read()[1].note).toBe('checked');
+    expect(read()[0].note).toBeUndefined();
+  });
   it('keeps the existing value when the incoming object is older', () => {
     upsertInstrument(root, inst({ title: 'New' }));
     upsertInstrument(root, inst({ title: 'Stale', provenance: prov('2026-01-01T00:00:00Z') }));
