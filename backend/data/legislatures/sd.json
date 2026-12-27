@@ -55,6 +55,8 @@
     "The record prints a member as a surname, with a given name added only where two members share it (\"Greenfield (Lana)\", \"Otten (Ernie)\"); the line uses the record's first and last name instead (\"Lana Greenfield\"). The dump's labels follow the same rule but not always for the same vote (\"Otten (Ernie)\" in the dump where the record prints \"Otten\").",
     "Link dump people to roster people through the legislature's member lists: each vote names a SessionMemberId, and /api/SessionMembers/Session/<SessionId> gives its PersonId, the same for a person in every session. Do not link by surname alone: the converter tied the 2019 to 2020 labels \"Perry\" and \"Hansen\" to former members of 2011 (Tad Perry, Tom Hansen); the member lists show only Carl Perry and Jon Hansen sat then.",
     "A senator suspended by the Senate (2023) is listed \"Suspended\" on its votes, with no count field of its own; the reader checks that group by the total.",
-    "The two 2021 special sessions are told apart by their days: 2021r (the First Special Session, SessionId 65) voted on 2021-11-08, 2021i (the Second, 66) on 2021-11-09."
+    "The two 2021 special sessions are told apart by their days: 2021r (the First Special Session, SessionId 65) voted on 2021-11-08, 2021i (the Second, 66) on 2021-11-09.",
+    "Sponsors, 2026-12-25: the 2023 introduced texts print only the lead sponsor. The full list, co-sponsors included, is in sdlegislature.gov/api/Bills/<id>. Saved without its party field, it is an official sponsor list for official-records.json.",
+    "Votes, 2026-12-25: some stored votes lack a few former members, so a stored tally (52-8) can miss the official one (53-8) and the vote stays unmapped. Look it up by the official tally, note it in legiscan/hand-mapped.md, and compare each member's vote with sdlegislature.gov/api/Votes."
   ]
 }

@@ -467,7 +467,9 @@ python3 -I scripts/stage5/one_person.py add --stage5 <stage5> --person <politici
 npm run topic:stage5-report --prefix backend -- --topic <key> --research <abs topic folder> --units federal,state:xx,state:yy --notes-out <abs>/stage5/notes.jsonl --out <abs>/stage5/early-check.md --early
 ```
 
-Exit 3 means some codes failed their check: fix those first. Then run the theme pass,
+Exit 3 means some codes failed their check: fix those first. Exit 5 means nothing was measured: over a third of the
+people left to the readers have evidence and no code, so a share would mix a sample with a full count. Code the rest, or
+say how the sample was drawn from everyone (`--random-sample "<how>"`). Then run the theme pass,
 [templates/stage5-theme-prompt.md](templates/stage5-theme-prompt.md), as a fresh subagent on `notes.jsonl`,
 writing `stage5/themes.json`, and run the report again with `--themes <abs>/stage5/themes.json`. Do not fill the
 template by hand: write it with
@@ -908,7 +910,9 @@ ADMIN_INGEST_TOKEN=placeholder npx tsx --env-file=.env scripts/verify-stance-res
 ```
 
 Read the counts (review, unchanged, re-research, refresh) and `publish-report.json`. Every seat needs at least one verified
-source.
+source, and the page its rung rests on must be verified: another page passing is not enough (`rung-page-unverified`; the
+write leaves `rung-carriers.json` in the batch folder for this). After you read that page yourself, pass
+`--rung-page-checked "<Full Name>"`; the row then says so.
 
 **Refresh (2026-12-01).** A person whose value the draft season already holds (after a re-code that kept the seat or
 the blank) is `refresh`, not `unchanged`, when the stored reasoning, sources or evidence differ from this batch's. The
@@ -934,7 +938,9 @@ holds (each condition is in its docstring; exit 4 = a `batch-held` item, nothing
 1. Run `topic:stage5-write` with `--apply` and without `--csv-out`, with held and moved people left out
    (`write-batch.sh <abs>/stage5 <abs batch> <key> state:xx apply`). It writes the outcomes and passages in one transaction. Exit 3 with "WROTE" is fine. It
    refuses to run while any code is refused: fix those codes and dry-run again first, or an earlier write for
-   those people would stay live. Running it again for the same people replaces their outcome and their passages.
+   those people would stay live. It also refuses a code whose rung differs from the bill table, or from a later reading
+   of the bill that all readers agreed on: settle the bill, then re-code. A difference a ruling explains goes in
+   `<stage5>/rung-check-ok.tsv` (`<bill or person id><TAB><reason>`). Running it again for the same people replaces their outcome and their passages.
    It refuses any season but the draft one.
 2. `verify-stance-research.ts` with the step 12 flags plus `--apply --editor-id <the automatic writer's id>
    --auto <log>` (`desk.py write` passes them; `--yes "<words>"` only on a write Chris makes himself). It queues every row for review (review-all), and rewrites each `refresh` row in
@@ -952,8 +958,8 @@ write, or the check does not see them.
 A row it leaves pending (skipped, sent back, refused, no verified source) is a `row-held` item.
 
 **16. Check that everyone is explained.** `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`.
-Exit 1 lists who lacks an answer, an explanation or a source, or whose placement text still uses our working words (a rung number, "counted act"). (`auto_yes.py` refuses such a text before the write, condition `plain-words`; for one already in the draft, copy its batch to a new batch folder holding only the reworded people, reword `research.csv` and the code file, and write that: a `refresh`.) A `doesnt-fit` person with neither a summary nor a quoted
-passage shows **nothing** on the profile. 🔴 **So section 7b is a required step for every `doesnt-fit` person**, not an
+Exit 1 lists who lacks an answer, an explanation or a source, or whose placement text still uses our working words (a rung number, "counted act"). (`auto_yes.py` refuses such a text before the write, condition `plain-words`; for one already in the draft, copy its batch to a new batch folder holding only the reworded people, reword `research.csv` and the code file, and write that: a `refresh`.) A `doesnt-fit` person with a quoted passage and no reason
+fails too: the page would not say why it fits no rung. One with neither shows **nothing** on the profile. 🔴 **So section 7b is a required step for every `doesnt-fit` person**, not an
 extra: a topic is not finished before this exits 0. Nothing in the run order started 7b, so by 2026-12-22 only 144 of
 898 such people on gun-policy and 90 of 1,659 on voting-rights had been through it, though each had a reason on file.
 

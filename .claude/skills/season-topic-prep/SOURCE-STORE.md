@@ -17,7 +17,8 @@ each stage's PR. A later project (the database source-and-bill library) will imp
 - **A run that cannot commit** (dry mode, or a test run of the skill) writes a staging copy with `--root
   <research folder>/<stage>/store-staging` (the helpers take any root, and `validate --root <dir>` checks it). Merge
   it into the repo store later, in a PR: `npm run source-store --prefix backend -- merge --from <abs staging dir>`.
-  It uses the same merge rules and skips dead ends already present.
+  It uses the same merge rules and skips dead ends already present. An entry this store once held and removed stays
+  out, and is printed. `--people <abs file of ids>` limits it to those people. 🔴 Never copy a store folder over the repo's.
 
 ## When to write each file
 

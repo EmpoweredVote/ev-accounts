@@ -30,7 +30,7 @@ import { CliFlagError, flag as readFlag, loadBackendEnv } from './lib/cliEnv.js'
 import { resolveSeasonTarget, seasonSpecFromArgv, SeasonTargetError } from './lib/seasonTarget.js';
 import { upsertFindings } from './lib/sourceStore.js';
 import { formatRosterTsv, parseRosterTsv } from './lib/stage5Roster.js';
-import { importFindFile, nextBatch, noteOnlyQuotes, parseUnit } from './lib/stage5Find.js';
+import { importFindFile, nextBatch, noteOnlyQuotes, parseUnit, reporterWords } from './lib/stage5Find.js';
 
 const backendDir = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 loadBackendEnv(backendDir);
@@ -39,6 +39,9 @@ const flag = (name: string) => readFlag(argv, name);
 const lookAt = (who: string, findings: Parameters<typeof noteOnlyQuotes>[0]) => {
   for (const q of noteOnlyQuotes(findings)) {
     console.log(`LOOK ${who}: a note quotes words that no passage holds: "${q}". If they are this person's own, save the whole sentence from the page as a passage; if not, say in the note whose they are`);
+  }
+  for (const p of reporterWords(findings)) {
+    console.log(`LOOK ${who}: a passage holds a reporter's sentence: "${p}". Keep only this person's own words, and put what the reporter wrote in the note`);
   }
 };
 const abs = (name: string, p: string | undefined) => {

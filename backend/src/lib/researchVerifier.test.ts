@@ -208,6 +208,18 @@ describe('checkNameProximity when the record holds a middle initial', () => {
     expect(check('Anthony G. Brown', 'Brown', `Anthony Brown responded with this statement. ${snippet}`)).toBe('verified');
     expect(check('Khrystian E. King', 'King', `Answers from Khrystian King ${snippet}`)).toBe('verified');
   });
+  it('verified when the page prints a middle initial or name the record shortens or leaves out', () => {
+    expect(check('Anthony Brown', 'Brown', `Anthony G. Brown responded with this statement. ${snippet}`)).toBe('verified');
+    expect(check('Anthony G. Brown', 'Brown', `Petition of Anthony Gerald Brown relative to books. ${snippet}`)).toBe('verified');
+    expect(check('Anthony Gerald Brown', 'Brown', `Anthony G Brown responded with this statement. ${snippet}`)).toBe('verified');
+  });
+  it('still refuses another middle name, or a full middle name the record says nothing about', () => {
+    expect(check('Anthony G. Brown', 'Brown', `Petition of Anthony Robert Brown relative to books. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony Gerald Brown', 'Brown', `Anthony R. Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony Brown', 'Brown', `Anthony Gerald Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony Brown', 'Brown', `Anthony and Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony A. Brown', 'Brown', `Anthony and Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+  });
   it('still refuses a bare common surname, another first name, or a longer name that only starts the same', () => {
     expect(check('Anthony G. Brown', 'Brown', `Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
     expect(check('Anthony G. Brown', 'Brown', `Michael Brown responded with this statement. ${snippet}`)).toBe('name_not_present');

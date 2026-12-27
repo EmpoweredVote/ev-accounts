@@ -10,6 +10,10 @@
  * batch (lib/stage5Write.planBatch). In a dry run `--csv-out` receives the seats and blanks as research.csv for the
  * existing pipeline (stance-gate.ts → verify-stance-research.ts --season draft); this script never writes answers.
  *
+ * A seat whose rung differs from the bill tables, or whose bill two readers have since read otherwise, is refused
+ * (lib/stage5RungCheck.ts; exceptions in `<research>/stage5/rung-check-ok.tsv`, each with its reason). The dry run also
+ * writes `rung-carriers.json` beside `--csv-out`: what carries each seat's rung, read by verify-stance-research.ts.
+ *
  * DRY RUN BY DEFAULT: it reads the database only to resolve the season and prints what it would write.
  * `--apply` writes inform.topic_research_outcomes and inform.own_words_passages in one transaction, and only
  * after Chris Andrews' yes for this batch (Global Constraints). `--season` must name the draft season
@@ -37,6 +41,7 @@ import { Stage5CodeSchema, type Stage5Code } from './lib/stage5Code.js';
 import { parseUnit } from './lib/stage5Find.js';
 import { readQuoteChecks } from './lib/stage5QuoteCheck.js';
 import { parseRosterTsv } from './lib/stage5Roster.js';
+import { loadRungContext } from './lib/stage5RungCheck.js';
 import { applyBatch, applyBlocker, assertDraftSeason, planBatch, refusePassagesNotOnPage } from './lib/stage5Write.js';
 import { refuseWriteInSlimSession } from './lib/noWriteGuard.js';
 import { refusingBarred } from './lib/barredSites.js';
@@ -121,10 +126,13 @@ async function main(): Promise<number> {
     const suffixes = topicRows.map((r) => `:${r.id}:${season.id}`);
     const bareAllowed = new Set((baseline.rows.PRIMARY_SITE_NO_PATH ?? [])
       .filter((k) => suffixes.some((s) => k.endsWith(s))).map((k) => `${k.split(':')[0]} ${topic}`));
-    const planned = planBatch(codes, findings, checks, { seasonId: season.id, names, bareAllowed });
+    const rungs = loadRungContext(join(research, 'stage5'));
+    console.log(`rung check: ${rungs.table.size} bill(s) in the tables, ${rungs.readings.size} later reading(s), ${rungs.ok.size} exception(s)${rungs.sides ? '' : '; the profile names no sides, so "a cited bill goes further" is not checked'}`);
+    const planned = planBatch(codes, findings, checks, { seasonId: season.id, names, bareAllowed, rungs });
     const verify = !hasFlag(process.argv, '--no-verify-pages');
     const plan = verify ? await refusePassagesNotOnPage(planned, refusingBarred(fetchPage)) : { ...planned, unchecked: [] };
     if (csvOut) writeFileSync(csvOut, plan.researchCsv, { flag: 'wx' });
+    if (csvOut) writeFileSync(join(dirname(csvOut), 'rung-carriers.json'), `${JSON.stringify(plan.rungCarriers, null, 1)}\n`);
 
     const by = (o: string) => plan.outcomes.filter((x) => x.outcome === o).length;
     console.log(`topic ${topic} — season ${season.number} (${season.name}) [draft]; ${codes.length} codes read`);

@@ -7,9 +7,9 @@
  *
  * Reads the draft season only, and writes nothing.
  *   seated      an answer, an explanation in plain words (no rung number or other working word of ours) and a source
- *   doesnt-fit  an explanation with at least one source (section 7b writes it; the profile shows only text that
- *               passed its checks), or a passage of their own words, which
- *               carries its source. With neither, the profile shows nothing at all
+ *   doesnt-fit  an explanation with at least one source, or beside a passage of their own words, which carries its
+ *               source (section 7b writes it; the profile shows only text that passed its checks). A passage alone
+ *               is not enough: it does not say why the words fit no rung. The two gaps are counted apart
  *   no-stance   nothing more: the profile prints "We researched <name> and found no public stance" from the outcome
  * Every outcome is also refused while it cites a page, or shows a passage, whose finding was taken out of use in the source
  * store (`set_aside`) and no finding in use has that page: 38 draft rows quoted removed voter-guide answers (2026-12-24).
@@ -37,9 +37,9 @@ export function missing(r: ExplainedRow): string | null {
     return officeWords(r.reasoning ?? '') ? 'seated: the explanation uses our working words (a rung, the ladder, "counted act")' : null;
   }
   if (r.outcome === 'doesnt-fit') {
-    if (r.passages > 0) return null;
-    if (!r.has_explanation) return 'doesnt-fit: no explanation of the evidence (section 7b)';
-    return r.sources > 0 ? null : 'doesnt-fit: an explanation with no source';
+    // A quotation alone does not say why it fits no rung (Chris Andrews, 2026-12-22): 193 people passed on one, 2026-12-23.
+    if (!r.has_explanation) return r.passages > 0 ? 'doesnt-fit: a quotation but no reason why it fits no rung (section 7b)' : 'doesnt-fit: no explanation of the evidence (section 7b)';
+    return r.sources > 0 || r.passages > 0 ? null : 'doesnt-fit: an explanation with no source';
   }
   return r.outcome === 'no-stance' ? null : `unknown outcome ${r.outcome}`;
 }

@@ -9775,6 +9775,19 @@ def wave_starts_agents_slim_and_only_with_named_tools(t):
     assert '--safe-mode' not in run('wave.py', f'{t}/jobs.tsv', '--out', f'{t}/o', '--print', '--full').stdout
 
 
+@check
+def wave_refuses_an_empty_list_and_more_agents_than_its_maximum(t):
+    """2026-12-23: an empty list was read as everyone, and 2.2 million tokens were spent before the run was stopped."""
+    os.makedirs(f'{t}/o'); open(f'{t}/p.md', 'w').write('x'); head = 'name\tprompt_file\tmodel\ttools\n'
+    jobs = lambda n: open(f'{t}/jobs.tsv', 'w').write(head + ''.join(f'a{i}\t{t}/p.md\topus\tRead,Write\n' for i in range(n)))
+    go = lambda *a: run('wave.py', f'{t}/jobs.tsv', '--out', f'{t}/o', '--print', *a, ok=False)
+    jobs(0); p = go(); assert p.returncode and 'no agent to start' in p.stderr, p.stdout + p.stderr
+    jobs(301); p = go(); assert p.returncode and '301 agent(s) to start, over the maximum of 300' in p.stderr and not p.stdout, p.stderr
+    assert go('--max-prompts', '301').returncode == 0
+    json.dump({'is_error': False}, open(f'{t}/o/a0.result.json', 'w')); assert go().returncode == 0, 'an answered row starts no agent'
+    jobs(3); p = go('--max-prompts', '1'); assert p.returncode and 'over the maximum of 1' in p.stderr, p.stderr
+
+
 def _ds(t, persons, year=2026):
     """One XX dataset folder; persons: (people_id, dict of person fields)."""
     d = f'{t}/ds/XX-1/2025/s'; os.makedirs(f'{d}/bill', exist_ok=True); os.makedirs(f'{d}/people', exist_ok=True)
@@ -12692,6 +12705,39 @@ def rule_impact_uncoded_backers_leave_control(t):
 
 
 @check
+def rule_impact_lets_the_further_act_decide_where_the_topic_says_so(t):
+    """2026-12-24: 63 of 86 missed predictions were rung 3 beside 4 or 5, which that topic does not read as two sides.
+    Rung 1 or 2 beside 4 or 5 stays two-sided, and a topic without the setting is read as before."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-2-2025', 'yea', 'none')],
+                           'b': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-3-2025', 'yea', 'none')]},
+                       {'XX-HB-1-2025': None, 'XX-HB-2-2025': 3, 'XX-HB-3-2025': 2}, {'a': 3, 'b': 2})
+    p = impact(t, S, {'XX-HB-1-2025': 5})
+    assert '2 record(s) turn two-sided' in p.stdout, p.stdout
+    prof = lambda v: json.dump({'topic_key': 'tp', 'middle_beside_upper': v}, open(f'{t}/s5/topic-profile.json', 'w'))
+    prof('further-act'); q = impact(t, S, {'XX-HB-1-2025': 5})
+    assert '1 record(s) turn two-sided' in q.stdout and 'a code 3 plain 3 -> 5' in q.stdout and 'b code 2 plain 2 -> two-sided' in q.stdout, q.stdout
+    prof('further'); r = impact(t, S, {'XX-HB-1-2025': 5})
+    assert r.returncode == 2 and 'middle_beside_upper' in r.stderr, r.stdout + r.stderr
+
+
+@check
+def rule_impact_reads_a_vote_the_row_names_at_that_votes_own_rung(t):
+    """2026-12-24: floor votes a ruling says place nobody (per_vote.votes, rung null) were predicted as seats."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none')], 'b': [('XX-HB-1-2025', 'sponsor', 'none')]},
+                       {'XX-HB-1-2025': 4}, {'a': 'doesnt-fit', 'b': 4})
+    f = f'{S}/findings/a.json'; d = json.load(open(f)); x = d['findings'][0]
+    x['date'] = '2025-02-18'; x['note'] = 'XX Senate, passed, 2025-02-18: yea (tally 22\u20133).'; json.dump(d, open(f, 'w'))
+    tb = json.load(open(f'{t}/s5/bill-table-xx.json'))
+    tb['bills']['XX-HB-1-2025']['per_vote'] = {'rungs': [4, None], 'votes': [{'date': '2025-02-18', 'chamber': 'Senate', 'tally': '22-3', 'rung': None}]}
+    json.dump(tb, open(f'{t}/s5/bill-table-xx.json', 'w'))
+    p = impact(t, S, {'XX-HB-1-2025': 5}, '--out', f'{t}/r.json')
+    assert [x['pid'] for x in json.load(open(f'{t}/r.json'))['people']] == ['b'], p.stdout   # a's only act is settled apart
+    x['note'] = x['note'].replace('Senate', 'House'); json.dump(d, open(f, 'w'))   # another chamber's vote is not that entry
+    impact(t, S, {'XX-HB-1-2025': 5}, '--out', f'{t}/r.json')
+    assert [x['pid'] for x in json.load(open(f'{t}/r.json'))['people']] == ['a', 'b']
+
+
+@check
 def rule_impact_function_matches_cli(t):
     """impact() returns the signs the CLI prints."""
     people = {f'p{i}': [('XX-HB-5-2025', 'yea', 'none')] for i in range(12)}
@@ -13996,6 +14042,16 @@ def check_tracker_originals_gives_the_address_behind_each_statement(t):
     assert '1 page not saved' in p.stdout and '1 statement without a link' in p.stdout, p.stdout
     open(f'{t}/pages.tsv', 'w').write('politician_id\tname\turl\nb1\tBob\thttps://tracker.org/ga/people/bob/2\n')
     p = run('tracker_originals.py', '--pages', f'{t}/pages.tsv', '--html', f'{t}/html', '--out', f'{t}/n.tsv', ok=False); assert p.returncode == 2 and 'NOTHING READ' in p.stderr, p
+
+
+@check
+def an_option_a_tool_does_not_have_stops_it(t):
+    """2026-12-22: a check run from an older copy ignored an option that copy lacked, and the run read as "no differences"."""
+    p = run('service_dates.py', '--not-an-option', 'x', ok=False)
+    assert p.returncode == 2 and 'no such option --not-an-option' in p.stderr and not p.stdout, p.stdout + p.stderr
+    for tool in ('rule_impact.py', 'desk.py', 'run_recipe.py', 'bill_table.py'):   # some read sys.argv themselves
+        p = run(tool, '--no-repairs', ok=False); assert p.returncode == 2 and 'no such option --no-repairs' in p.stderr, (tool, p.stderr[-300:])
+    p = run('rule_impact.py', 'check', '--stage5', t, ok=False); assert p.returncode and 'no such option' not in p.stderr and 'missing --changes' in p.stderr, p.stderr
 
 
 @check

@@ -30,8 +30,8 @@ import type { GateFinding } from './stanceGate.js';
 
 export type ReviewReason =
   | 'unresolved-politician' | 'statement-evidence' | 'gate-medium' | 'value-change' | 'review-all-mode'
-  | 'replaces-published-chair' | 'blank-replaces-published-chair' | 'human-saved-source';
-export type ReReason = 'gate-high' | 'below-threshold';
+  | 'replaces-published-chair' | 'blank-replaces-published-chair' | 'human-saved-source' | 'rung-page-checked-by-hand';
+export type ReReason = 'gate-high' | 'below-threshold' | 'rung-page-unverified';
 /** What a refresh rewrites: the context row's reasoning, its sources, or its evidence snippets. */
 export type RefreshField = 'reasoning' | 'sources' | 'evidence';
 /** Why a row whose content differs is still left unchanged. */
@@ -76,6 +76,12 @@ export interface PolicyInput {
    * snippet (ruling 2026-10-07). They never count in verifiedSourceCount. Default 0.
    */
   humanSavedSourceCount?: number;
+  /**
+   * Did a source that carries the RUNG verify (stage5RungCheck.rungProven)? `unproven`: other pages of the row verified,
+   * but nothing that places the person did, so the row is held (border-security, 2026-12-23: such a row was reported
+   * ready for review). `by-hand`: the same, and a person opened the page (--rung-page-checked). Absent: it cannot be told.
+   */
+  rungPage?: 'proven' | 'unproven' | 'by-hand';
   /**
    * The target season's stored context row for this pair, compared with what this batch would write
    * (stanceRefresh.planRefresh). Read only when the stored value equals the proposed one. null/absent = no context
@@ -153,6 +159,8 @@ function decideWrite(i: PolicyInput): Decision {
   if (i.proposedValue === 0) return decideBlank(i);
   if (supportedOnlyByHumanSaved(i)) return { action: 'review', reasons: ['human-saved-source'] };
   if (i.verifiedSourceCount < i.threshold) return { action: 're-research', reasons: ['below-threshold'] };
+  // Before the refresh, which would drop the unproven page and its passage from the stored row.
+  if (i.rungPage === 'unproven') return { action: 're-research', reasons: ['rung-page-unverified'] };
   if (i.existingOpenSeasonValue !== null && i.existingOpenSeasonValue === i.proposedValue) return unchangedOrRefresh(i, mediumReasons(i));
   // Ruling 2026-09-24: a row that would change what voters see now is never written without a
   // person, even with --auto-push. With no open-season value, a displayed value can only be an
@@ -168,6 +176,7 @@ function decideWrite(i: PolicyInput): Decision {
   // 🔴 A value already in the open season is never changed without a human — including a 0 (blank).
   if (i.existingOpenSeasonValue !== null) reasons.push('value-change');
   if (replacesFallback) reasons.push('replaces-published-chair');
+  if (i.rungPage === 'by-hand') reasons.push('rung-page-checked-by-hand');
   if (reasons.length) return { action: 'review', reasons };
   // Every check passed. Review-all (the default) still sends it to a person — see the header.
   return i.autoPushEnabled ? { action: 'auto-push' } : { action: 'review', reasons: ['review-all-mode'] };
