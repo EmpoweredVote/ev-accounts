@@ -1565,6 +1565,10 @@ cannot confirm (`below-threshold`), in this order:
      6 of them stood as "nothing found" and 2 as explained. Start from the guide's own index page or its address pattern, open the pages
      of every race with someone on our roster, and read all the answers. `unread_pages.py done --result words` on such a page
      refuses to close the row until `--sisters "<n opened, who>"` (or `"none: <why>"`) says what you did.
+   - 🔴 **For a person who is held, go through ALL their unread rows, also those of priority 2, 3 and `skip`.** The priority comes from
+     the title, and a title often hides the words. On 2020-election (2026-12-27) two of 112 held people had words on such rows, under
+     "Does Utah need a new 'independent' state agency to oversee elections?" (`skip`) and "Officials say county elections are safe"
+     (priority 3). Also use the site's own search when a guide address is dead: that found the newer guide page of one person.
    - **Browser in use by another session:** never stop it. Open a second visible window with its own profile folder.
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
    speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
