@@ -1550,6 +1550,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6c17d399828216fbaa53ab73f06013ea2ca3686db54b420e87ed32893653744f",
+      "kind": "own-words",
+      "url": "https://votefmwf.org/candidate/kyle-davison/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Yes, in eastern ND we currently buy much of our natural gas from Minnesota. Utilizing excess natural gas from oil production in western ND and sending it to eastern ND through a new gas pipeline is important for business expansion and keeping natural gas prices competitive.",
+      "note": "Their answer on VoteFMWF candidate questionnaire about a natural gas pipeline to eastern North Dakota.",
+      "subjects": [
+        "natural gas pipeline",
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "68c998e517e2f12f00e143703602fdc61f5c1ad9dd1ddc93b2184c17ce81d19d",
+      "kind": "own-words",
+      "url": "https://votefmwf.org/candidate/kyle-davison/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Through potential state incentive funds we can help make this natural gas pipeline happen by bridging the financing gap for private developers.",
+      "note": "Their answer on VoteFMWF candidate questionnaire about a natural gas pipeline.",
+      "subjects": [
+        "natural gas pipeline",
+        "state incentives"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1580,6 +1622,21 @@
       "found": 0,
       "at": "2026-12-24T09:11:06.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kyle Davison\" North Dakota state senator oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/61426/race/33461/election/1483"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

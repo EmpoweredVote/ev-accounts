@@ -1378,6 +1378,47 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "803bc32d02000c2d54808b971c3f63f37b044b69fb456f55983984a801c05c69",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/bride-rose-sweeney/news/rep-sweeney-announces-112m-for-remediation-of-abandoned-oil-and-gas-wells-123686",
+      "date": "2024-10-21",
+      "date_precision": "day",
+      "passage": "Properly plugging orphan wells is vital to protecting public health and safety and better conserve Ohio’s natural resources.",
+      "note": "Ohio House news release on their office page about funding to plug abandoned oil and gas wells, as state representative.",
+      "subjects": [
+        "orphan wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "78c4516bc6f9d2076c417dd8d964b201afdbcaff5168446ac1556dfaa7d717b2",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/bride-rose-sweeney/news/rep-sweeney-announces-112m-for-remediation-of-abandoned-oil-and-gas-wells-123686",
+      "date": "2024-10-21",
+      "date_precision": "day",
+      "passage": "The program is funded through the state tax on oil and gas production and is expected to have more than $500M to plug wells over the next half decade.",
+      "note": "Ohio House news release on their office page about the orphan well program funded by the oil and gas production tax.",
+      "subjects": [
+        "oil and gas tax",
+        "orphan wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1492,6 +1533,21 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bride Rose Sweeney\" Ohio state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/42747/race/17960/election/978"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

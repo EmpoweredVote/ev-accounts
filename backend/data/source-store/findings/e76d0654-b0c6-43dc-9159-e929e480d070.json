@@ -2676,6 +2676,26 @@
         "fetched_at": "2026-12-24T04:20:27.997Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "fc5f9f8833af9f46dc3205f2360b838e21cef2eb91eee7a8e72110a49a5ef659",
+      "kind": "own-words",
+      "url": "https://www.marckorman.com/issues.html",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The question becomes, where does Maryland want its energy to come from: dirty fossil fuels or new, clean sources?",
+      "note": "Campaign site (marckorman.com) issues page, on energy.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2785,6 +2805,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Marc Korman\" Maryland state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

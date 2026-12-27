@@ -3057,6 +3057,67 @@
           "sha256": "e003cb95e033b0e3f8450ed465351bfbda7fe66bb7d55cee84a8b38d9611b585"
         }
       }
+    },
+    {
+      "id": "f5a9e0fd5f70fe536053005a445b688292f7d297999f5c6ff68dc2884a995599",
+      "kind": "own-words",
+      "url": "https://mikemckaymd.com/?p=3072",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "passage": "I have always been consistent concerning my support of safe fracking as Allegany County Commissioner, Delegate and now as a Senator",
+      "note": "Quoted in Garrett County Republican article posted on their site, as state senator, about a bill to allow fracking in Maryland.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "82db591901ed9c3a2812cf249c896100a1ae9b80ef70c6615bb741da81378a37",
+      "kind": "own-words",
+      "url": "https://mikemckaymd.com/?p=3072",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "passage": "No company will come to Maryland to drill because of the return on investment",
+      "note": "Quoted in Garrett County Republican article posted on their site, as state senator, about drilling in Maryland.",
+      "subjects": [
+        "drilling",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b6533c2845dc3059ac3bbaa540c2314827947a28ff05ea948c1944f4bc4797e8",
+      "kind": "own-words",
+      "url": "https://mikemckaymd.com/?p=3072",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "passage": "They have acknowledged that all forms of energy can be used to solve the problem",
+      "note": "Quoted in Garrett County Republican article posted on their site, as state senator, about energy policy.",
+      "subjects": [
+        "all forms of energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3087,6 +3148,20 @@
       "found": 0,
       "at": "2026-12-24T09:15:31.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike McKay\" Maryland state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

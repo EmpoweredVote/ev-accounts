@@ -2245,6 +2245,27 @@
       }
     },
     {
+      "id": "a328d4bf9ad090a5e7c4320022bc573310143e27e2996de7104ddde7f3ad4bfe",
+      "kind": "own-words",
+      "url": "https://keating.house.gov/policy-work/issues/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Bill strongly supports energy policies that increase the use of clean, renewable sources, such as solar and wind; decrease our reliance on fossil fuels; create hundreds of clean energy jobs throughout Massachusetts; and lead to important cost-savings for our local municipalities.",
+      "note": "Their office website, energy issue page, as U.S. Representative.",
+      "subjects": [
+        "fossil fuels",
+        "renewable energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
       "id": "0d73576b41d1b75ad6d2ec1d0fa8dceb055e2043cdc60fdafcc69fb4ff83954e",
       "kind": "record",
       "url": "https://legiscan.com/US/bill/HB2854/2017",
@@ -2383,6 +2404,22 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bill Keating\" Massachusetts Congress oil gas drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/4743/bill-keating/104/oil-and-gas",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/16092/embed"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

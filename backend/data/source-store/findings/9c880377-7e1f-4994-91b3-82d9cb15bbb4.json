@@ -2176,6 +2176,27 @@
           "sha256": "f9138583af8f703438cac9b6e374b8a1dd22dc53eb31c2b6820e8399c0da147f"
         }
       }
+    },
+    {
+      "id": "ad63550962bf025c010907f6036b3af028676483e84f1b4d65221dc238613208",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=87012",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "passage": "Any expansion of offshore drilling in the waters off the coast of California and the spills that would inevitably accompany it would be devastating to the communities we represent.",
+      "note": "Letter from California House members to the President and Interior Secretary, signed among others, on the offshore leasing program. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "California coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2262,6 +2283,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kevin Mullin\" California Congress oil gas drilling energy production: finished",
+        "6 pages listed, 5 opened, 1 would not open",
+        "blocked: https://www.aol.com/articles/california-lawmakers-push-back-against-201000032.html"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

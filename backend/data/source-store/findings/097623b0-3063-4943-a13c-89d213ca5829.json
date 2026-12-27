@@ -3672,6 +3672,47 @@
           "sha256": "edd787bc2084b9a0c9fecbe0606040dbad21a69b067ec5ba899e8bd29c2505f6"
         }
       }
+    },
+    {
+      "id": "87616b94dac27ffb9fd98ddabf9640cc9af728ba0ddfb1d5a7d14a9ed8313075",
+      "kind": "own-words",
+      "url": "https://www.ogj.com/general-interest/article/17279088/wasserman-schultz-bill-would-ban-oil-and-gas-leasing-off-florida",
+      "date": "2019-04-23",
+      "date_precision": "day",
+      "passage": "Protecting Florida’s shores from another Deepwater Horizon is vital for our state’s ecosystems and economy,",
+      "note": "Wasserman Schultz quoted in Oil & Gas Journal on their bill to close the Outer Continental Shelf off Florida to leasing.",
+      "subjects": [
+        "offshore drilling",
+        "leasing ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "330673da8c564b7bc2c233e16c838c329fd0793bc1f80599b3917b6ed803da07",
+      "kind": "own-words",
+      "url": "https://www.ogj.com/general-interest/article/17279088/wasserman-schultz-bill-would-ban-oil-and-gas-leasing-off-florida",
+      "date": "2019-04-23",
+      "date_precision": "day",
+      "passage": "The Sunshine State’s coasts provide abundant marine life habitat and a destination for beach-lovers worldwide. They are an irreplaceable treasure and ecological necessity – risking our coasts for dangerous oil and gas drilling is unacceptable.",
+      "note": "Wasserman Schultz quoted in Oil & Gas Journal on their bill to ban oil and gas leasing off Florida.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3774,6 +3815,23 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Debbie Wasserman Schultz\" Florida Congress oil gas drilling energy production: finished",
+        "5 pages listed, 2 opened, 3 would not open",
+        "blocked: https://debbiewassermanschultz.com/?p=6120",
+        "blocked: https://webarchive.library.unt.edu/web/20130214001709/http://wassermanschultz.house.gov/2010/04/statement-on-oil-spill-and-drilling-in-the-gulf---expanded-drilling-is-a-high-risk-bet-that-florida.shtml",
+        "blocked: https://debbiewassermanschultz.com/?p=183"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1655,6 +1655,69 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f38740f9d833e6bbd4e0209b1bc7d6da90121d2b4e6bc69fe38dc876bbf3da51",
+      "kind": "own-words",
+      "url": "https://www.crapo.senate.gov/media/newsreleases/crapo-now-is-the-time-to-tap-energy-resources-at-home-not-diminish-them",
+      "date": "2022-03-09",
+      "date_precision": "day",
+      "passage": "“We must restore the construction of the Keystone XL pipeline and develop our own resources on our own federal lands and waters.",
+      "note": "Video statement posted on their Senate site on oil and gas production on federal lands and waters, as official.",
+      "subjects": [
+        "federal lands drilling",
+        "Keystone XL"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "83d02a607fc78d315ee99cde10de715e36d8a031ec7b072d2f1de3f4c0f22a72",
+      "kind": "own-words",
+      "url": "https://www.crapo.senate.gov/media/newsreleases/senate-republicans-demand-administration-end-its-war-on-us-oil-and-gas",
+      "date": "2022-10-05",
+      "date_precision": "day",
+      "passage": "That is why we are encouraging 10 lease sales in the Gulf of Mexico and one lease sale in the Cook Inlet in the next five-year offshore leasing program.",
+      "note": "Letter to the Interior Secretary signed with other senators, posted on their Senate site, on offshore lease sales. Signed paper.",
+      "subjects": [
+        "offshore leasing",
+        "lease sales"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "eb1c4b7626db9bcea84e0618b05e3f2bae767aac779bb18a23869c3fee1b4d94",
+      "kind": "own-words",
+      "url": "https://www.crapo.senate.gov/media/newsreleases/senate-republicans-demand-administration-end-its-war-on-us-oil-and-gas",
+      "date": "2022-10-05",
+      "date_precision": "day",
+      "passage": "One of the most effective ways we can do this is to increase future domestic oil and natural gas production through long-term leasing certainty.",
+      "note": "Letter to the Interior Secretary signed with other senators, posted on their Senate site, on oil and gas leasing. Signed paper.",
+      "subjects": [
+        "oil and gas production",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1702,6 +1765,20 @@
       "found": 4,
       "at": "2026-12-22T23:50:45.221Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Crapo\" Idaho U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

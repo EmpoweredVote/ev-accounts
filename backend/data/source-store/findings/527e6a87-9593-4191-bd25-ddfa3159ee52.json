@@ -1164,6 +1164,27 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e338a7bba0d6f661d9688142036d14be354ba8e4c8b0fa44a0b298cc577f2ceb",
+      "kind": "own-words",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-bidens-energy-policy-empowers-foreign-dictators",
+      "date": "2022-10-05",
+      "date_precision": "day",
+      "passage": "Since Joe Biden took office, he has restricted domestic oil development, canceled the Keystone XL pipeline, and driven up gas prices – all in relentless pursuit of Green New Deal policies that are making life more and more expensive for working Nebraskans",
+      "note": "Congressman Flood's press release on OPEC oil production cuts and domestic oil development.",
+      "subjects": [
+        "domestic oil development",
+        "Keystone XL"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1231,6 +1252,20 @@
       "found": 3,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Flood\" Nebraska Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

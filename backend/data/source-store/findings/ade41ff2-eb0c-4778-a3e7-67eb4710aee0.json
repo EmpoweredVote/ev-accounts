@@ -763,6 +763,69 @@
           "sha256": "1ba4926504f8e325f64b36e07311dbc5232a8bb332e3e3c3e0f67e68cb64ef1d"
         }
       }
+    },
+    {
+      "id": "c8ea0c29b54943fe9e708449a285d0500e77ca64f02047951b21c3c320be0503",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/members/william-p-demora/news/demora-blasts-republican-administrations-decision-to-allow-fracking-on-state-lands",
+      "date": "2023-11-16",
+      "date_precision": "day",
+      "passage": "There is still time for the OGLMC to do what is right and stop this nonsense,",
+      "note": "Senator's news release on state commission's decision to allow fracking under state parks and wildlife areas, as official.",
+      "subjects": [
+        "fracking",
+        "state lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d0bc38b9bc63e658640f032888cc530557c83d89fa75cafbf84dd53da6650532",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/members/william-p-demora/news/demora-blasts-republican-administrations-decision-to-allow-fracking-on-state-lands",
+      "date": "2023-11-16",
+      "date_precision": "day",
+      "passage": "The OGLMC had a duty to wait for the Attorney General’s investigation to finish before allowing any potential nomination hearings.",
+      "note": "Senator's news release on state commission's fracking nominations on state parks, as official.",
+      "subjects": [
+        "fracking",
+        "state lands leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bc426b87520996e38fc2f4f0c3d9977101db46e57c10c5cd90f613fdf317a3b7",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/members/william-p-demora/news/demora-blasts-republican-administrations-decision-to-allow-fracking-on-state-lands",
+      "date": "2023-11-16",
+      "date_precision": "day",
+      "passage": "When will the Republican party grow a spine and stand up to the oil and gas lobby that seeks to pollute our air and poison our children?",
+      "note": "Senator's news release on fracking on state lands, as official.",
+      "subjects": [
+        "fracking",
+        "oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -977,6 +1040,20 @@
       "found": 0,
       "at": "2026-12-24T08:24:36.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"William DeMora\" Ohio state senator oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

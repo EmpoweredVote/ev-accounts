@@ -709,6 +709,48 @@
           "sha256": "a9593fdebaeb44f2eb17bc70be4e1f48df5072c57d067d1d253dd47d4b8ac18a"
         }
       }
+    },
+    {
+      "id": "7ca1fd1ebdf0b13d222409164a966910c469d0841606766b574e1a37d0772828",
+      "kind": "own-words",
+      "url": "https://www.timesobserver.com/news/local-news/2022/07/krajewski-frankel-introduced-fracking-health-bill",
+      "date": "2022-07-01",
+      "date_precision": "day",
+      "passage": "Currently the Pennsylvania fracking industry is entirely regulated by an underfunded and understaffed Department of Environmental Protection,",
+      "note": "Legislative memorandum by Krajewski and Frankel, quoted in Times Observer, on a fracking health bill, as a state representative. Signed paper.",
+      "subjects": [
+        "fracking",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ebf3b7067e5a2ff2631ffbe7796548a9ef5cc11d17716a6c5f02f13564b746a8",
+      "kind": "own-words",
+      "url": "https://www.timesobserver.com/news/local-news/2022/07/krajewski-frankel-introduced-fracking-health-bill",
+      "date": "2022-07-01",
+      "date_precision": "day",
+      "passage": "But the impacts of fracking extend beyond our precious air, land and water surrounding wells.",
+      "note": "Legislative memorandum by Krajewski and Frankel, quoted in Times Observer, on a fracking health bill, as a state representative. Signed paper.",
+      "subjects": [
+        "fracking",
+        "health"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -895,6 +937,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rick Krajewski\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://app.legiplex.com/profile/rick-krajewski-18333/pa/legislatures/2023/2023-r/legislation/page/4"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

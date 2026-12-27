@@ -1468,6 +1468,66 @@
         "fetched_at": "2026-12-24T05:37:09.628Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "20e233f002765c42bd33b442faa2552adeda8a54063aee611c773f85984a2dcf",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2020/03/candidate-qa-cleave-simpson-runs-for-senate-district-35-seat-in-southern-colorado/21847",
+      "date": "2020-03",
+      "date_precision": "month",
+      "passage": "After graduating from the Colorado School of Mines with a bachelor of science degree in mine engineering I spent half of my adult life working for surface coal mine operations in Texas and Australia, working my way up from a front line supervisor to senior management positions responsible for the safety and well being of hundreds of employees, working with multiple stakeholders, collective bargaining units, federal mine safety agencies, and state permit authorities all under strict budgetary constraints, with up to $200 million annual budgets.",
+      "note": "Their answer in Colorado Times Recorder candidate Q&A, as Senate District 35 candidate, describing their past work in coal mining.",
+      "subjects": [
+        "coal mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f5ea857eccdc6755e3461e0eeba843327348632cb0568c5e39b38498fa2bdf87",
+      "kind": "own-words",
+      "url": "https://californiainsider.com/national/colorado-bill-to-ban-oil-and-gas-development-could-drive-up-us-energy-prices-5597378",
+      "date": "2024-03-01",
+      "date_precision": "day",
+      "passage": "The impacts to the people of Colorado are significant, and the outcomes are unconscionable; schools, fire districts, ambulance districts, water districts, the State Water Plan, and local government services all negatively impacted by the proposed legislation.",
+      "note": "Quoted in The Epoch Times (California Insider) on Senate Bill 24-159 on oil and gas development, as state senator.",
+      "subjects": [
+        "oil and gas ban bill"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ae8a7a963fa075e319b69e4faca79d2537e30749890800cd3a929ec0392eda1d",
+      "kind": "own-words",
+      "url": "https://californiainsider.com/national/colorado-bill-to-ban-oil-and-gas-development-could-drive-up-us-energy-prices-5597378",
+      "date": "2024-03-01",
+      "date_precision": "day",
+      "passage": "I see NO benefits to Coloradans if the bill passes.",
+      "note": "Quoted in The Epoch Times (California Insider) on Senate Bill 24-159 on oil and gas development, as state senator.",
+      "subjects": [
+        "oil and gas ban bill"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1578,6 +1638,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Cleave Simpson\" Colorado state senator oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

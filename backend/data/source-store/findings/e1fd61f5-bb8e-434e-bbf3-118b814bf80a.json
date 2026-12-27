@@ -124,6 +124,47 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "dc01227d5d3cf2f02c606d974f89bded7e98c8fe6be30ca7a721c90448128d5a",
+      "kind": "own-words",
+      "url": "https://yellowscene.com/2018/05/27/the-district-attorney-race-interviews/",
+      "date": "2018-05-27",
+      "date_precision": "day",
+      "passage": "I’ve been really honest and upfront with people about the fact that personally, I’m against fracking; I’d like to see our community be able to ban it.",
+      "note": "Yellow Scene Magazine interview of Boulder District Attorney candidates, on fracking.",
+      "subjects": [
+        "fracking",
+        "ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f2b71df43ae886a1cfb999c8dbc62d73e17915641803956a03f0b504fc3f1265",
+      "kind": "own-words",
+      "url": "https://yellowscene.com/2018/05/27/the-district-attorney-race-interviews/",
+      "date": "2018-05-27",
+      "date_precision": "day",
+      "passage": "So I think fracking is terrible, but I really am committed, as I am with every issue, quite frankly, I’m really committed to being honest about my authority here.",
+      "note": "Yellow Scene Magazine interview of Boulder District Attorney candidates, on fracking and a DA's authority.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -213,6 +254,20 @@
       "found": 0,
       "at": "2026-12-24T11:52:44.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michael Dougherty\" Boulder County Colorado oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

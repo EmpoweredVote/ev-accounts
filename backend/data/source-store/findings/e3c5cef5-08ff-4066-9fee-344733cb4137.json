@@ -2300,6 +2300,68 @@
           "sha256": "832116ddc13ba8cf57fac2c730d06c52ba331aecfb7fb28daa99a7d4de0c557e"
         }
       }
+    },
+    {
+      "id": "f524b290f7c6c9fb96a440ae2f8b1045846c12adc4781d451e9ce179f6d378f0",
+      "kind": "own-words",
+      "url": "https://sent-trib.com/?p=660053",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Since day one, President Biden has made every effort to undermine, avoid, and restrict oil and gas production in North America",
+      "note": "Floor remarks quoted in Sentinel-Tribune on H.R. 7688 and oil and gas production.",
+      "subjects": [
+        "oil and gas production",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c8ce57aeae4d9a33f1b92dcb112f753ef4e4fa7d518c049229386e077cd16798",
+      "kind": "own-words",
+      "url": "https://sent-trib.com/?p=660053",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "He canceled the Keystone XL pipeline, which would have transported 830,000 barrels of oil every day from Canada into the United States. He put a moratorium on leases for oil and gas exploration on federal lands, as he said he would do during the 2020 campaign.",
+      "note": "House floor remarks quoted in Sentinel-Tribune, about federal oil and gas leases.",
+      "subjects": [
+        "federal leasing",
+        "Keystone XL"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c4acafc0bf82e1e23468bc3a506caf90e6064264ab11c01ee060ba9a4e745e22",
+      "kind": "own-words",
+      "url": "https://sent-trib.com/?p=660053",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I urge my colleagues to support legislation like the American Energy Independence from Russia Act, introduced by Republican Leaders Rodgers and Westerman, which will unlock North American energy and provide relief to Americans",
+      "note": "House floor remarks quoted in Sentinel-Tribune, about North American energy production.",
+      "subjects": [
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2352,6 +2414,22 @@
       "found": 5,
       "at": "2026-12-22T23:50:45.254Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Robert Latta\" Ohio Congress oil gas drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/public-statement/1500263/latta-statement-opposing-biden-administrations-moratorium-on-oil-gas-leasing",
+        "blocked: https://m.washingtontimes.com/news/2023/apr/18/us-writes-its-own-destiny-with-energy-independence/"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

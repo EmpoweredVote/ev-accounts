@@ -846,6 +846,69 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c85b3b35c1a8a73d0602914a6fad7613580791a10fed570c471dd47994fc3478",
+      "kind": "own-words",
+      "url": "https://schmidt.house.gov/issues/congress?page=4",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "Following four years of disastrous energy policy – primarily driven by Executive Orders – this legislation would prohibit the president from declaring a moratorium on the use of hydraulic fracturing (fracking) unless previously authorized by Congress.",
+      "note": "Their office press release on voting for H.R. 26, on fracking moratoriums, as U.S. representative.",
+      "subjects": [
+        "fracking",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "99fd0dac148ed947fc6b172909a92fd30d5c1306056c09256687ea79a9e0d2a5",
+      "kind": "own-words",
+      "url": "https://schmidt.house.gov/media/press-releases/schmidt-votes-protect-americas-energy-independence",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "For four years, Kansas families suffered from high energy costs resulting from the previous administration’s severely misguided energy policy. Thankfully, with President Trump back in office, our great nation will once again be a world leader in energy production. I proudly supported the Protecting American Energy Production Act to ensure commonsense, America first energy policy remains in place regardless of who’s in the White House.",
+      "note": "Congressman Schmidt's House office press release on their vote on a bill barring a presidential fracking moratorium.",
+      "subjects": [
+        "fracking",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3e17a6adffd01311f881c4edb2ea743ce24b35e1f76aa259f5d8e9be3ced0abc",
+      "kind": "own-words",
+      "url": "https://schmidt.house.gov/media/press-releases/schmidt-house-begin-undo-bidens-war-energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "And the Biden methane fee would cripple the small producer oil and gas production we have in eastern Kansas, hurting thousands of small businesses, workers, and landowners. This week’s votes are a step toward rolling back the intrusion of big government into our lives and making energy more affordable for Kansans.",
+      "note": "Congressman Schmidt's House office press release on House votes including one on a methane fee on oil and gas producers.",
+      "subjects": [
+        "methane fee",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -934,6 +997,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Derek Schmidt\" Kansas Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

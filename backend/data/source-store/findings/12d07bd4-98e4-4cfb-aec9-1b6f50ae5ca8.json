@@ -1139,6 +1139,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "32c65e5fc5ac6e1e3c0032cc0a78badb3d9ba9ac8ebb8cf18b9cd516e837aa63",
+      "kind": "own-words",
+      "url": "https://kysenaterepublicans.com/press-releases/2025/7/3/senator-jimmy-higdons-legislative-update",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "passage": "These rules have imposed billions of dollars in compliance costs and raised concerns about grid reliability, particularly in coal-producing states like Kentucky.",
+      "note": "Their legislative update on the federal proposal to repeal power plant rules, as state senator.",
+      "subjects": [
+        "coal",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fe8ed7deab8beaac0c84470835351b5adc516a23165a070d796180ffc769540e",
+      "kind": "own-words",
+      "url": "https://kysenaterepublicans.com/press-releases/2025/7/3/senator-jimmy-higdons-legislative-update",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "passage": "The proposed repeal is projected to save over $1.2 billion annually, restore state-level authority over energy decisions, and maintain essential baseload power for manufacturing and agriculture industries.",
+      "note": "Their legislative update on the federal proposal to repeal power plant rules, as state senator.",
+      "subjects": [
+        "coal",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1210,6 +1252,20 @@
       "found": 0,
       "at": "2026-12-24T08:54:56.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jimmy Higdon\" Kentucky state senator oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

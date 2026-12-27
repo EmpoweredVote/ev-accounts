@@ -3912,6 +3912,71 @@
           "sha256": "b5cbfb49cb86ee9262259c6b5e8d504dfd56dce350971c2db55f174c8dee9bf6"
         }
       }
+    },
+    {
+      "id": "644880f3b143831d8b0a851adeabc48aec7ba816b7437b0f6bbc107dc3618989",
+      "kind": "own-words",
+      "url": "https://tlaib.house.gov/posts/congresswomen-tlaib-jayapal-lead-27-members-in-letter-to-biden-administration-urging-climate-leadership-no-new-fossil-fuel-leases",
+      "date": "2022-07-19",
+      "date_precision": "day",
+      "passage": "President Biden and Secretary Haaland still have the tools to uphold their commitments to monumental climate action, and that can start right now with banning new fossil fuel leasing, invalidating recent sales, canceling upcoming sales, and issuing a five-year plan with no new offshore leases.",
+      "note": "Statement in a House office press release on a letter to the Administration, about federal fossil fuel leasing.",
+      "subjects": [
+        "federal leasing ban",
+        "offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0f4b3d418c943f64bfa3b91e7efd9695ff318fe6ff0016d74779c4516af021f9",
+      "kind": "own-words",
+      "url": "https://tlaib.house.gov/posts/congresswomen-tlaib-jayapal-lead-27-members-in-letter-to-biden-administration-urging-climate-leadership-no-new-fossil-fuel-leases",
+      "date": "2022-07-19",
+      "date_precision": "day",
+      "passage": "New fossil fuel leasing on public lands and waters is incompatible with meeting international commitments to limit global warming to 1.5 degrees Celsius",
+      "note": "Letter co-led and signed by the Representative, quoted in a House office press release, on new federal fossil fuel leasing. Signed paper.",
+      "subjects": [
+        "new fossil fuel leasing",
+        "public lands and waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a29eb18d1ba4fe27aa39f903a07dfb85ae33707dd9bf1ca0ef96c6984ad9db1b",
+      "kind": "record",
+      "url": "https://d12t4t5x3vyizu.cloudfront.net/tlaib.house.gov/uploads/2023/09/9.14.23_Fossil-Fuel-Phase-Down-Congressional-Letter_Updated_Final2.pdf",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "we write to urge you to phase out oil and gas production on federal lands and waters by 2030.",
+      "act": "signed",
+      "motion": "Letter of House members to the President on oil and gas production on federal land and waters",
+      "note": "Signed as a U.S. Representative, one of the members named at the end of the letter. It asks the President to phase out oil and gas production on federal lands and waters by 2030, and for a five-year offshore plan with no new leases.",
+      "subjects": [
+        "phase out existing oil and gas production",
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3968,6 +4033,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rashida Tlaib\" Michigan Congress oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/105368/rashida-tlaib/104/oil-and-gas"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

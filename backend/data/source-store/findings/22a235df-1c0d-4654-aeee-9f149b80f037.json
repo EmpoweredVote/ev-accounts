@@ -190,6 +190,68 @@
         "fetched_at": "2026-12-27T05:40:39.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "99d5028093f72cd10aa796fc4c6259a331854eb800dae199eb229e0adeb33f6c",
+      "kind": "own-words",
+      "url": "https://www.longmontleader.com/local-news/commissioner-candidates-talk-transportation-homelessness-more-5443009",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The climate emergency is upon us. I am terrified. When I think about oil and gas development, I think about us.",
+      "note": "Their candidate remarks in Longmont Leader commissioner candidate Q&A, about oil and gas development.",
+      "subjects": [
+        "oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "129eba9c0ef359e8f613f2920dddcf7f1cf93401f7279493b76775b0b3d73134",
+      "kind": "own-words",
+      "url": "https://bouldercounty.gov/news/extraction-oil-gas-inc-suspends-blue-paintbrush-drilling-plans/",
+      "date": "2023-05-04",
+      "date_precision": "day",
+      "passage": "These oil and gas rights were purchased with taxpayer funds that require us to protect them from development. We are very pleased that we have succeeded in doing that.",
+      "note": "Boulder County news release on Blue Paintbrush drilling plans being suspended, as county commissioner.",
+      "subjects": [
+        "county-owned minerals",
+        "drilling plans"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6f80d0a8997ae74d06cd69d5751392b6cf3b6647b16ac9567b96fdef99df420d",
+      "kind": "own-words",
+      "url": "https://bouldercounty.gov/news/new-legislation-protects-county-owned-minerals/",
+      "date": "2024-05-24",
+      "date_precision": "day",
+      "passage": "Now we don’t have to worry about that and can make our decisions based on the needs and expectations of our residents.",
+      "note": "Boulder County news release on SB24-185 and forced pooling of county-owned oil and gas, as county commissioner.",
+      "subjects": [
+        "forced pooling",
+        "county-owned minerals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -278,6 +340,20 @@
       "found": 2,
       "at": "2026-12-27T05:40:39.000Z",
       "by": "border-security unread pages opened one by one (step 26)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ashley Stolzmann\" Boulder County Colorado oil gas drilling energy production: finished",
+        "11 pages listed, 11 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

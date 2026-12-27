@@ -2722,6 +2722,90 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "7d518e959dbe0e8eb85e7cfe8ebde5143776b154a8ac80a03ddbe2457472fa98",
+      "kind": "own-words",
+      "url": "https://kelly.house.gov/media/press-releases/representative-mikekelly-votes-increased-domestic-oil-production",
+      "date": "2011-05-06",
+      "date_precision": "day",
+      "passage": "We can’t become energy independent by promoting oil production overseas while blocking production here at home.",
+      "note": "Congressional press release on a House vote for offshore oil and gas lease sales, as representative.",
+      "subjects": [
+        "offshore leasing",
+        "domestic oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b05fcb92ca9d9d40474b209bfda71b9b35f0f3dd97d52a6f1bf9242a6bcf1c18",
+      "kind": "own-words",
+      "url": "https://kelly.house.gov/media/press-releases/representative-mikekelly-votes-increased-domestic-oil-production",
+      "date": "2011-05-06",
+      "date_precision": "day",
+      "passage": "The Restarting American Offshore Leasing Now Act works to reverse this downward trend, moving forward with domestic energy projects that will help address rising gas prices while creating new jobs.",
+      "note": "Same press release on offshore lease sales bill, as representative.",
+      "subjects": [
+        "offshore leasing",
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d6be9b7523934cf202935de5cedf8a7b0ebf80643b8a5ba00598b3c92a037d58",
+      "kind": "own-words",
+      "url": "https://kelly.house.gov/media/press-releases/kelly-votes-expand-american-energy-production-lower-costs-families",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "I believe that while we must take an all-of-the-above approach to energy in this country, we also cannot forget what's below.",
+      "note": "Congressional press release on the Lower Energy Costs Act, as representative.",
+      "subjects": [
+        "all of the above",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "962eac91ade6953d29441098f8a88ae1bb5473ff9593dc50849349a7171c5545",
+      "kind": "own-words",
+      "url": "https://kelly.house.gov/media/press-releases/during-energy-week-kelly-backs-protecting-american-energy-production-act",
+      "date": "2024-03-22",
+      "date_precision": "day",
+      "passage": "The President should not have unilateral authority to shut down an entire sector of the energy industry, especially one on which millions of Americans rely every day.",
+      "note": "Congressional press release on a bill barring a presidential fracking moratorium, as representative.",
+      "subjects": [
+        "fracking",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2781,6 +2865,20 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.237Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Kelly\" Pennsylvania Congress oil gas coal drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

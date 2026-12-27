@@ -3212,6 +3212,47 @@
       }
     },
     {
+      "id": "08f2a4859e5afb868ce009e143ebb4b6e1abf4a2a23bd80ef682e6ae9fe9da62",
+      "kind": "own-words",
+      "url": "https://lynch.house.gov/environment?page=1",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Congressman Lynch believes America needs to have a long-term plan for reducing dependence on foreign oil, pursuing alternatives to fossil fuels, and improving efficiency across the entire energy spectrum.",
+      "note": "Congressman's own office site, Energy and Environment page, about energy policy.",
+      "subjects": [
+        "foreign oil",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "24887ded257ad81fbb3ebff36d85f6bca253b7e9221e08048eee05061dba7521",
+      "kind": "own-words",
+      "url": "https://lynch.house.gov/environment?page=1",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "During his tenure in the House, Congressman Lynch has supported this “all of the above” energy policy.",
+      "note": "Congressman's own office site, Energy and Environment page.",
+      "subjects": [
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
       "id": "1da6fda2d3b537474ed3942d1f1bbbcf3284bd426fd41c71c788d3556b522c5c",
       "kind": "record",
       "url": "https://legiscan.com/US/bill/HB1748/2013",
@@ -3388,6 +3429,23 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Stephen Lynch\" Massachusetts Congress oil gas drilling energy production: finished",
+        "4 pages listed, 1 opened, 3 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/4844/stephen-lynch/104/oil-and-gas",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/15830/embed",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/4844/stephen-lynch/29/energy?p=1&s=date"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

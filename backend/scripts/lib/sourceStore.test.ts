@@ -6,7 +6,7 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import {
   DeadEndSchema, InstrumentSchema, JurisdictionSchema, PersonSourcesSchema, appendDeadEnd, storePaths, upsertInstrument, upsertPerson, validateStore,
   mergeStore, topicListHash,
-  FindingSchema, PersonFindingsSchema, findingId, upsertFindings, searchedFor, LawSchema,
+  FindingSchema, PersonFindingsSchema, findingId, upsertFindings, mergeFindings, searchedFor, LawSchema,
   type Law,
   type Instrument, type Vote, type Finding, type PersonFindings,
 } from './sourceStore.js';
@@ -304,6 +304,14 @@ describe('findings', () => {
     expect(saved.findings[0].topic_keys.sort()).toEqual(['elections-admin', 'voting-rights']);
     expect(saved.findings[0].subjects.sort()).toEqual(['election administration', 'voter ID at the polls']);
     expect(saved.findings[0].gate_by_topic).toEqual({ 'voting-rights': 'none', 'elections-admin': 'multi-subject' });
+  });
+  it('keeps a known date when a newer copy of the same words has none', () => {
+    const f = withId(ownWords({ date: '2024-05', date_precision: 'month' }));
+    const g = { ...f, date: '', date_precision: 'unknown', provenance: { ...f.provenance, fetched_at: '2030-01-01T00:00:00.000Z' } };
+    for (const pair of [[f, g], [g, f]]) {
+      const merged = mergeFindings(findings({ findings: [pair[0]] }) as PersonFindings, findings({ findings: [pair[1]] }) as PersonFindings);
+      expect(merged.findings[0]).toMatchObject({ date: '2024-05', date_precision: 'month' });
+    }
   });
   it('needs a motion (the act named) for a record with no instrument id', () => {
     const rec = ownWords({ kind: 'record', passage: undefined, act: 'yea', local_record: true });

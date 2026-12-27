@@ -1234,6 +1234,26 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2e2b74650c941a706615eb502556ecf81bb965c89011ac5b042e9c448b0376ef",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/assets/press-releases/104871/files/7000.pdf",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The underlining goal of this bill is to aid fossil fuel and energy companies in suppressing concerns and protest against air, land, and water pollution, and the potential health issues caused by these companies.",
+      "note": "Their Ohio House press release on SB 33, a protest bill, as state representative.",
+      "subjects": [
+        "fossil fuel companies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1365,6 +1385,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Phillip Robinson\" Ohio state representative oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

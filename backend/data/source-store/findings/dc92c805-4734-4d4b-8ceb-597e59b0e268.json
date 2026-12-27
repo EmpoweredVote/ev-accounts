@@ -2355,6 +2355,68 @@
         "fetched_at": "2026-12-27T01:25:55.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9f13d0273d538195d72077a3f5897cd6c7d41e2c2b838bd9cfebd9bcb0a31f07",
+      "kind": "own-words",
+      "url": "https://www.hirono.senate.gov/news/press-releases/hirono-opposes-mandate-to-energy-committee-to-pay-for-gop-tax-proposal-with-arctic-drilling",
+      "date": "2017-11-02",
+      "date_precision": "day",
+      "passage": "We should not be considering whether to exploit national treasures like the Arctic Refuge to pay for tax cuts for the rich.”",
+      "note": "Remarks at Senate Energy and Natural Resources hearing, posted on the senator's site, about opening the Arctic Refuge to oil and gas.",
+      "subjects": [
+        "Arctic Refuge",
+        "drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "42ed231d4c2374f94ed44fa11a3b1d6ef20d2978e28afd8fb1e67b89254e225c",
+      "kind": "own-words",
+      "url": "https://www.hirono.senate.gov/news/press-releases/video-hirono-presses-burgumtrump-nominee-for-secretary-of-interioron-expanding-oil-and-gas-drilling-implementing-new-cofas",
+      "date": "2025-01-17",
+      "date_precision": "day",
+      "passage": "President Trump has directed you to expand oil and gas drilling on a massive scale, which will lead to increased burning of fossil fuels.",
+      "note": "Questioning of Interior Secretary nominee at confirmation hearing, transcript on the senator's site, about expanding oil and gas drilling.",
+      "subjects": [
+        "oil and gas drilling",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "decee91ca12ad340e92138f2317be4c5adf61ed5fc2fe88eee8acc5ee4098a22",
+      "kind": "own-words",
+      "url": "https://www.hirono.senate.gov/news/press-releases/video-hirono-presses-burgumtrump-nominee-for-secretary-of-interioron-expanding-oil-and-gas-drilling-implementing-new-cofas",
+      "date": "2025-01-17",
+      "date_precision": "day",
+      "passage": "Well, the fact of the matter is that you have military leaders who acknowledge that climate change is a major issue.",
+      "note": "Questioning of Interior Secretary nominee at confirmation hearing, transcript on the senator's site, about burning more fossil fuel.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2401,6 +2463,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mazie Hirono\" Hawaii U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/1677/mazie-hirono/104/oil-and-gas"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

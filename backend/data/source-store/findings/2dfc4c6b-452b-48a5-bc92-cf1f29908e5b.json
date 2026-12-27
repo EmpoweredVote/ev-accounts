@@ -1231,6 +1231,27 @@
         "fetched_at": "2026-12-24T08:57:12.568Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d999d9a9f13a97cf13d72abcb5ecd90dbb89d3a277566bd5dadcdaaa91748959",
+      "kind": "own-words",
+      "url": "https://www.timrgoodwin.com/buffalo-round-up-2020",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Two short years ago we had energy independence. We were exporting oil and gas and gas prices were around $2 per gallon.",
+      "note": "Column on Tim Goodwin's site, on energy independence and oil and gas exports, as official.",
+      "subjects": [
+        "energy independence",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1366,6 +1387,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tim Goodwin\" South Dakota state representative oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

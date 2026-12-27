@@ -1266,6 +1266,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "10623ac6209de1f022dc812cf7d2f5e6c299de0e5e5663d0aa703bc439f8b5ce",
+      "kind": "own-words",
+      "url": "https://indianahousedemocrats.org/news-media/pierce-republicans-refuse-to-embrace-a-clean-energy-future-for-our-state",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "The House Republicans have manufactured a crisis to justify protecting the coal industry from less expensive and cleaner forms of energy, and they are doing it at the expense of every Hoosier who pays an electric bill,",
+      "note": "Indiana House Democratic Caucus statement on House Bill 1414 and coal, as state representative.",
+      "subjects": [
+        "coal",
+        "clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "147fcc335e8e0837661a3221dd5d876b592e720a1a6894b1fb484a95a218c31a",
+      "kind": "own-words",
+      "url": "https://indianahousedemocrats.org/news-media/pierce-republicans-refuse-to-embrace-a-clean-energy-future-for-our-state",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "Rather than embracing a clean energy future, they have chosen to reward a special interest by clinging to the past.",
+      "note": "Indiana House Democratic Caucus statement on House Bill 1414 and coal, as state representative.",
+      "subjects": [
+        "coal",
+        "clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1505,6 +1547,20 @@
       "found": 0,
       "at": "2026-12-24T09:36:13.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Matt Pierce\" Indiana state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

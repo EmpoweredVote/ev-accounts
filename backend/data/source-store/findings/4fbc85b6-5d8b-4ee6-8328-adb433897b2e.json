@@ -1950,6 +1950,66 @@
         "fetched_at": "2026-12-24T16:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3c5b85f5903241e7eabde345db6fbb1cb601093f0a31eae78dd0e873de2f2f71",
+      "kind": "own-words",
+      "url": "https://oversight.house.gov/release/comer-blasts-bidens-move-to-restrict-u-s-energy-production-demands-briefing-from-department-of-the-interior/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We request a briefing to understand how the Department of the Interior (DOI) plans to implement the ban of offshore oil and natural gas leasing in light of the incoming administration’s intention to immediately end it",
+      "note": "Letter to the Interior Secretary from the Oversight Committee chairman, quoted in a committee release, on the offshore oil and gas leasing ban. Signed paper.",
+      "subjects": [
+        "offshore leasing ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "435d12e233ac03f8336c4d84614510afaf600d42b8725fee8445d5e142d2c56d",
+      "kind": "own-words",
+      "url": "https://oversight.house.gov/release/comer-blasts-bidens-move-to-restrict-u-s-energy-production-demands-briefing-from-department-of-the-interior/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The closure of over 90 percent of the acres just 14 days before President-elect Trump’s inauguration is a blatantly political and erratic last-gasp attempt to salvage misguided aims of the Green New Deal by raising long-term energy costs on American consumers.",
+      "note": "Letter to the Interior Secretary from the Oversight Committee chairman, quoted in a committee release, on offshore drilling closures. Signed paper.",
+      "subjects": [
+        "offshore drilling closures"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ce2ee42a7986d051fb1f62edaf18a376f77b6aa113e917c3dd19d07e0c7d1119",
+      "kind": "own-words",
+      "url": "https://oversight.house.gov/release/comer-releases-report-on-democrats-war-on-american-energy-production",
+      "date": "2022-11-07",
+      "date_precision": "day",
+      "passage": "Instead of demonizing an industry that provides good-paying jobs and affordable energy for all Americans, Republicans are committed to promoting policy solutions that unleash domestic energy production and put the interests of the American people first.",
+      "note": "Statement in an Oversight Committee release on a report about domestic oil and gas production, as ranking member.",
+      "subjects": [
+        "domestic oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2056,6 +2116,20 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.240Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"James Comer\" Kentucky Congress oil gas coal drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

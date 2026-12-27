@@ -1980,6 +1980,90 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1525dd8bb6d064457bdf00893f93ea1c5b291256352153c246cb051e3443ddcc",
+      "kind": "own-words",
+      "url": "https://joyce.house.gov/posts/joyce-presses-biden-administration-on-failed-energy-policies",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Specifically, we ask you to take immediate action by issuing a five- year offshore leasing plan that includes regular annual lease sales in America’s offshore areas.",
+      "note": "Letter to the president signed by Congressman Joyce and other House members, on offshore oil and gas leasing. Signed paper.",
+      "subjects": [
+        "offshore leasing",
+        "lease sales"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "69aba81add7b74e58eebf89919eb962d123d77210c1fc65b248506fd851f257f",
+      "kind": "own-words",
+      "url": "https://joyce.house.gov/posts/joyce-presses-biden-administration-on-failed-energy-policies",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "To be clear, already sky-high energy prices will likely worsen unless you immediately reverse course and drastically increase leasing, exploration, and production of oil and natural gas here at home.",
+      "note": "Letter to the president signed by Congressman Joyce and other House members, on oil and gas leasing and production. Signed paper.",
+      "subjects": [
+        "leasing",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "487c7b9a43a91217448930849c79f73f00569a03037279081ed250c73208ce61",
+      "kind": "own-words",
+      "url": "https://joyce.house.gov/resources/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "That’s why I am proud to support an all-of-the-above energy strategy that will secure America’s energy independence and increase access to affordable energy for Ohioans.",
+      "note": "Energy priorities page on Congressman Joyce's House office site.",
+      "subjects": [
+        "all of the above",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "abcf84ff395f3bdf6e782fb8a91581c6bd48a7047e7d10799e94ebe2ddd6d60c",
+      "kind": "own-words",
+      "url": "https://joyce.house.gov/posts/joyce-leads-effort-to-ban-russian-oil-and-gas-imports",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I’m proud to help introduce this bill to immediately prohibit the importation of Russian oil and gas and increase American energy production.",
+      "note": "Congressman Joyce's press release on the Ending Dependence on Russian Energy Act.",
+      "subjects": [
+        "oil and gas imports",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2031,6 +2115,20 @@
       "found": 6,
       "at": "2026-12-22T23:50:45.253Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Joyce\" Ohio Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -288,6 +288,26 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ebb38f041c8de3ae22f8dadbd577fa6ccbc13950d6e6e0ddb7f07ccf149cb2cd",
+      "kind": "own-words",
+      "url": "https://www.juneauindependent.com/post/andi-story-says-talk-about-alaska-s-resource-development-needs-to-include-workers-students",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "\"I think the oil companies aren't going to leave and they can afford it,\"",
+      "note": "Juneau Independent, on raising Alaska oil production taxes, as incumbent.",
+      "subjects": [
+        "oil production tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -419,6 +439,22 @@
       "found": 0,
       "at": "2026-12-24T10:34:55.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Andi Story\" Alaska state representative oil gas drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/VR18m75XWU-JQNk31hTi8A/24436",
+        "blocked: https://alaskabeacon.com/voter-guides/contests/alaska-house-district-3/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

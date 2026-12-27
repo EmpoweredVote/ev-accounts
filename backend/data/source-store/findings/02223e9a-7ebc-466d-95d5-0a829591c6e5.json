@@ -559,6 +559,28 @@
           "sha256": "f75f381480a4231c8ec01cccd7ad25ad0f7fcdfb15d1515d07c076c52ed6c0e3"
         }
       }
+    },
+    {
+      "id": "814006a22b255858c4e4e80062b13a2242395ee6b358fb5ce7cc1353c8c9fb06",
+      "kind": "own-words",
+      "url": "https://mikebergfornd.com/faq/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The oil and gas industry employs over 50,000 people in our state and the coal industry accounts for another 13,000, many of them live in District 8. As a legislator, I will help continue responsible growth in the face of increasing federal regulation.",
+      "note": "Campaign site (mikebergfornd.com) FAQ, legislative candidate, on oil, gas and coal industry.",
+      "subjects": [
+        "oil and gas",
+        "coal",
+        "federal regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -694,6 +716,20 @@
       "found": 0,
       "at": "2026-12-24T09:10:51.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Berg\" North Dakota state representative oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

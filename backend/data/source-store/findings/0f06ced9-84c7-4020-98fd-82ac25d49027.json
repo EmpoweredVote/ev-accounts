@@ -1781,6 +1781,108 @@
         "fetched_at": "2026-12-24T14:00:51.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bcc1fada1d1b0a7f366c949178e0866ab433902e76f3eee4c05fb43df51ad33d",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/murray-votes-to-prevent-oil-and-gas-exploration-off-washingtons-coast",
+      "date": "2003-06-11",
+      "date_precision": "day",
+      "passage": "Mr. President, I rise to support this amendment. It will prevent exploration in off-shore areas that are currently protected under law.",
+      "note": "Senate floor remarks, posted on their Senate site, on offshore oil and gas exploration, as U.S. Senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b57f82d6d2bcc421b4a0d6f9f9498e2eeba0b2b232d4b02cbf1d92d6160f847e",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/murray-votes-to-prevent-oil-and-gas-exploration-off-washingtons-coast",
+      "date": "2003-06-11",
+      "date_precision": "day",
+      "passage": "If we don’t want oil companies drilling off our shores, then we can’t let them get started with these so-called inventory projects.",
+      "note": "Senate floor remarks, posted on their Senate site, on offshore oil and gas exploration, as U.S. Senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7c64768ec66759c41efa7b3c9cda58b7a0a65e2a47fd0688a2bbe1253c1e0c37",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/murray-speaks-out-against-bush-drilling-expansion-plan",
+      "date": "2008-07-15",
+      "date_precision": "day",
+      "passage": "Americans are hurting today, but additional drilling offshore won’t lower gas prices now.",
+      "note": "Senate floor statement, posted on their Senate site, on the offshore drilling expansion plan, as U.S. Senator.",
+      "subjects": [
+        "offshore drilling",
+        "leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c83f8a447bfd0a7457384714553613a2c0d4cb070c89d4842805c790b9dd8744",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/murray-speaks-out-against-bush-drilling-expansion-plan",
+      "date": "2008-07-15",
+      "date_precision": "day",
+      "passage": "Have the oil companies find more oil in the 68 million acres they could begin drilling today, and let’s invest in using less by passing the energy tax credits that Republicans have filibustered time and again.",
+      "note": "Senate floor statement, posted on their Senate site, on existing oil leases, as U.S. Senator.",
+      "subjects": [
+        "oil leases",
+        "drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "40c4acf8a5970eef868b8b374f288aeed28fef2bfbbc9b2f38b97ce7b4bac103",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/statement-by-senator-patty-murray-on-the-energy-bill/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Lastly, this bill contains huge subsidies for the oil and coal industries. Nearly half of this bill’s incentives are given to the oil and coal industries, two of the most environmentally-destructive fossil fuels that have contributed to global warming.",
+      "note": "Statement on their Senate site about the energy bill and oil and coal incentives, as U.S. Senator.",
+      "subjects": [
+        "oil and coal subsidies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1858,6 +1960,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Patty Murray\" Washington U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/53358/patty-murray/104/oil-and-gas"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

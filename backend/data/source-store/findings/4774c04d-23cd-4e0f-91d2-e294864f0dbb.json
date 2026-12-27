@@ -2112,6 +2112,48 @@
         "fetched_at": "2026-12-27T02:25:33Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fb4283632564b12b82cdf2f2155aa7ed7e1d9e4599687c681b234eacc520736b",
+      "kind": "own-words",
+      "url": "https://underwood.house.gov/media/press-releases/underwood-blunt-rochester-warren-highlight-dangerous-new-epa-methane-rule",
+      "date": "2020-08-27",
+      "date_precision": "day",
+      "passage": "We are writing to express our deep concern over the Environmental Protection Agency (EPA) finalizing new rules that would rescind limits on methane pollution from the oil and gas industry.",
+      "note": "Letter to the EPA Administrator that they led with others, posted on their House site, about methane limits on oil and gas. Signed paper.",
+      "subjects": [
+        "oil and gas methane",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9f4d0c875d031926b1f77451c0d001d132ef85c9ff7e5cd6f0aaea84a31cadc9",
+      "kind": "own-words",
+      "url": "https://underwood.house.gov/media/press-releases/underwood-blunt-rochester-warren-highlight-dangerous-new-epa-methane-rule",
+      "date": "2020-08-27",
+      "date_precision": "day",
+      "passage": "If these rules take effect, oil and gas companies will no longer be required to detect and repair methane leaks.",
+      "note": "Same letter to the EPA Administrator on their House site, about the methane rule. Signed paper.",
+      "subjects": [
+        "oil and gas methane",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2227,6 +2269,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lauren Underwood\" Illinois Congress oil gas coal drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/23932/embed"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1795,6 +1795,67 @@
         "fetched_at": "2026-12-22T17:06:42Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "26b493aff5ab531791839badd328d783e219b077ef7a34cc72dc18032871c090",
+      "kind": "own-words",
+      "url": "https://www.eenews.net/articles/gillibrands-shifting-views-on-fracking/",
+      "date": "2009",
+      "date_precision": "year",
+      "passage": "The Marcellus Shale represents a tremendous economic opportunity for New York",
+      "note": "E&E News, their letter to New York's environmental agency on gas drilling in the Marcellus Shale, as U.S. Senator.",
+      "subjects": [
+        "Marcellus Shale",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0af7aba66389b89d87cca9ed8c9d492bcd2449f557758cb0664f93c1c9d98cb6",
+      "kind": "own-words",
+      "url": "https://www.eenews.net/articles/gillibrands-shifting-views-on-fracking/",
+      "date": "2012",
+      "date_precision": "year",
+      "passage": "With regard to hydrofracking, it’s a significant economic opportunity, and a potentially clean source of energy,",
+      "note": "E&E News, quoting their 2012 campaign debate remarks on fracking, as U.S. Senator.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4bdd801279b831e410982daed7d316d64db2dc4c9f886562d15936c83c404196",
+      "kind": "own-words",
+      "url": "https://www.eenews.net/articles/gillibrands-shifting-views-on-fracking/",
+      "date": "2012",
+      "date_precision": "year",
+      "passage": "All I’m saying is, yes, it’s economic opportunity, but before we destroy our clean drinking water that powers two major industries, we should make sure we have all the facts,",
+      "note": "E&E News, quoting their 2012 campaign debate remarks on fracking, as U.S. Senator.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1842,6 +1903,22 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kirsten Gillibrand\" New York U.S. Senate oil gas drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/65147/kirsten-gillibrand/104/oil-and-gas?s=date",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/65147/kirsten-gillibrand/104/oil-and-gas?p=2&s=date"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

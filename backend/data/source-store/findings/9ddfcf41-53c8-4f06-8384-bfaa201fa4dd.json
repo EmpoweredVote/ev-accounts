@@ -551,6 +551,47 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "94f80c254fc1dd52b67c8d8afd21705541635cbbd4bfd9ebc3aada55601b716c",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/members/brian-m-chavez/news/chavez-supports-historic-oil-and-gas-modernization",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "This will not only protect health, human safety, and the environment but will also enable job creation and investment in our state, all while ensuring that Ohio can be energy dominant for decades to come",
+      "note": "Ohio Senate news release on passage of SB 219 oil and gas law update, as state senator.",
+      "subjects": [
+        "oil and gas",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6ce63f4b459c84a05c48e16178c325e717750d38d7b2e072b3e2c689607a80ac",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/members/brian-m-chavez/news/chavez-supports-historic-oil-and-gas-modernization",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "As technology modernizes, so should our laws. This legislation will help support one of Ohio's most important industries while ensuring our water and air are clean.",
+      "note": "Ohio Senate news release on passage of SB 219 oil and gas law update, as state senator.",
+      "subjects": [
+        "oil and gas laws"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -675,6 +716,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brian Chavez\" Ohio state senator oil gas drilling energy production: finished",
+        "9 pages listed, 9 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

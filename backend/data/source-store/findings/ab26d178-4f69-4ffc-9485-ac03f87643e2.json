@@ -2303,6 +2303,26 @@
           "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
         }
       }
+    },
+    {
+      "id": "3d89fa028c3e60c29f5dbabef069508e8ebaa98baf6268df12562fc7777b3626",
+      "kind": "own-words",
+      "url": "https://damonconnolly.nationbuilder.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "In 2020, Damon co-authored a policy to oppose and deter offshore oil drilling by requiring direct voter approval for any facility that assists with it.",
+      "note": "Their campaign site (issues page), about offshore oil drilling, as candidate for state Senate.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2427,6 +2447,20 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Damon Connolly\" California state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

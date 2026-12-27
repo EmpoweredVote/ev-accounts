@@ -4545,6 +4545,49 @@
           "sha256": "20843de8b311d233774285e1fb6f9ef96a2695d04f127d50d8adca5074922a21"
         }
       }
+    },
+    {
+      "id": "01030303611661e35343fbe91113192d860f7627b034dabfbda7569d085dad7b",
+      "kind": "own-words",
+      "url": "https://desaulnier.house.gov/issues/energy-and-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Congressman DeSaulnier authored two efforts – the Protecting Workers for Clean Future Act and the Justice for Local Communities and Workers Act – to bring community leaders, industry, environmental groups, and the workforce together to provide fossil fuel workers with meaningful support to ensure they are not left behind when the economy transitions away from fossil fuels.",
+      "note": "Text of their House office issues page on energy and the environment, as U.S. Representative.",
+      "subjects": [
+        "transition from fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a29eb18d1ba4fe27aa39f903a07dfb85ae33707dd9bf1ca0ef96c6984ad9db1b",
+      "kind": "record",
+      "url": "https://d12t4t5x3vyizu.cloudfront.net/tlaib.house.gov/uploads/2023/09/9.14.23_Fossil-Fuel-Phase-Down-Congressional-Letter_Updated_Final2.pdf",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "we write to urge you to phase out oil and gas production on federal lands and waters by 2030.",
+      "act": "signed",
+      "motion": "Letter of House members to the President on oil and gas production on federal land and waters",
+      "note": "Signed as a U.S. Representative, one of the members named at the end of the letter. It asks the President to phase out oil and gas production on federal lands and waters by 2030, and for a five-year offshore plan with no new leases.",
+      "subjects": [
+        "phase out existing oil and gas production",
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4598,6 +4641,23 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark DeSaulnier\" California Congress oil gas drilling energy production: finished",
+        "4 pages listed, 1 opened, 3 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/69477/mark-desaulnier/104/oil-and-gas",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/69477/mark-desaulnier/29/energy",
+        "blocked: https://webharvest.gov/congress114th/20161108201215/https://desaulnier.house.gov/issues/energy-and-environment"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

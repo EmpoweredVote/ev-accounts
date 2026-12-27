@@ -1375,6 +1375,49 @@
           "sha256": "469836ae81486d86284ee35953b33da894e7d960ae8e919061adac25491d2e17"
         }
       }
+    },
+    {
+      "id": "561d3128ac88c19b31082da5664bfc23db9f34cfcebf275e903bad17bd18bb23",
+      "kind": "own-words",
+      "url": "https://la.streetsblog.org/2021/02/17/ca-bill-would-ban-new-fracking-permits-and-phase-out-the-practice",
+      "date": "2021-02-17",
+      "date_precision": "day",
+      "passage": "We need to deal with it now. We must reduce and eventually end our dependence on oil",
+      "note": "Streetsblog Los Angeles, quoted at the announcement of a fracking ban bill, as state senator.",
+      "subjects": [
+        "oil dependence",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "03f304abaea374855856194d73402622903757e0de5f38f959b1cec35acb4aa4",
+      "kind": "own-words",
+      "url": "https://sierraclub.org/press-releases/2021/02/sens-wiener-and-lim-n-introduce-leg-ban-fracking-and-other-destructive",
+      "date": "2021-02",
+      "date_precision": "month",
+      "passage": "Extracting massive amounts of oil — particularly with destructive techniques such as fracking — is totally inconsistent with California’s commitment to a sustainable climate future. And drilling for oil near where people live or go to school is deeply harmful to community health, particularly for the communities of color near which oil extraction is most likely to be located. It’s time to transition away from these oil extraction methods, protect our community’s health and water supply, and create a brighter future for our state and our planet.",
+      "note": "Quoted in a Sierra Club release on SB 467, as an official, about banning fracking and drilling near homes.",
+      "subjects": [
+        "fracking",
+        "drilling near homes",
+        "oil extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1524,6 +1567,22 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Scott Wiener\" California state senator oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://preview-prod.w.sfchronicle.com/politics/article/Wiener-says-he-ll-move-to-ban-California-15594928.php",
+        "blocked: https://preview-prod.w.sfchronicle.com/local/climate/article/Anti-fracking-bill-could-severely-curtail-oil-and-16085240.php"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

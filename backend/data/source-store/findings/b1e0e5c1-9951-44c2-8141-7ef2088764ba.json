@@ -82,6 +82,47 @@
         "fetched_at": "2026-12-26T21:22:13Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1a5b5a48cf1260d7d643b8ee073771fc9bdbf956bae338612bbd80c2a8d194dc",
+      "kind": "own-words",
+      "url": "https://350action.org/wp-content/uploads/2020/01/350-Action-2019-Mike-Siegel-1_7_20.pdf",
+      "date": "2020-01-07",
+      "date_precision": "day",
+      "passage": "The Green New Deal requires a similar grand scope: to stop fossil fuel pollution and remedy the legacy of environmental injustice while creating millions of new jobs and establishing the framework for a sustainable future.",
+      "note": "350 Action 2019 candidate questionnaire answer, as candidate for U.S. House TX-10, on a Green New Deal and fossil fuels.",
+      "subjects": [
+        "fossil fuels",
+        "Green New Deal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2950db3d10b24bdf051fbe8e355bfc805a661fd86200cb607a820d238b34eaa8",
+      "kind": "own-words",
+      "url": "https://www.austinchronicle.com/news/2020-10-09/austins-blue-surge-pushes-wendy-davis-and-mike-siegel-toward-d-c/",
+      "date": "2020-10-09",
+      "date_precision": "day",
+      "passage": "how we can have this conversation in Texas about transitioning to a renewable economy, repurposing the Fayette coal plant",
+      "note": "Quoted in Austin Chronicle, as candidate for U.S. House, on moving off coal.",
+      "subjects": [
+        "coal plant"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -201,6 +242,20 @@
       "found": 1,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Siegel\" Austin Texas oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

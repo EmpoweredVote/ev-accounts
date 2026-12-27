@@ -856,6 +856,48 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "07409164de6805f55f7392a42699546a31eea51fd6de4828f5762f80ac910c08",
+      "kind": "own-words",
+      "url": "https://www.senatoranthonyhwilliams.com/?p=272",
+      "date": "2010-09-10",
+      "date_precision": "day",
+      "passage": "My legislation would require gas extraction companies to divulge the complete list of chemicals, chemical compounds and total volumes of fluids they are using at drilling sites.",
+      "note": "Quoted in their Senate office press release on a fracking chemical disclosure bill.",
+      "subjects": [
+        "fracking",
+        "drilling disclosure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "64a15ae4f51bcb79e479d38dac29c5662cbbb72f96a6d1fa2d8752aae89b89eb",
+      "kind": "own-words",
+      "url": "https://www.senatoranthonyhwilliams.com/?p=272",
+      "date": "2010-09-10",
+      "date_precision": "day",
+      "passage": "The public deserves to know what is happening in their own backyards, especially those who live and work in areas where natural gas is being extracted",
+      "note": "Quoted in their Senate office press release on fracking disclosure.",
+      "subjects": [
+        "fracking",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -950,6 +992,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Anthony Williams\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

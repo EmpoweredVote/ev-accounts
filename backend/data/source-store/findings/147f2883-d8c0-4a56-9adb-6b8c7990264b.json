@@ -1023,6 +1023,27 @@
         "fetched_at": "2026-12-27T01:26:18.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f16ec86abc688ede9b1eb073d0b388b4e9be8273b54e89e7a0807177caad0a16",
+      "kind": "own-words",
+      "url": "http://latimerforny.com/priorities/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "These efforts underscore George’s commitment to sustainability and how in Congress he will be an advocate for combating climate change, investing in renewable energy sources to transition away from fossil fuels, and creating sustainable green jobs.",
+      "note": "Latimer for Congress campaign site, priorities page, on moving away from fossil fuels, as candidate.",
+      "subjects": [
+        "fossil fuels",
+        "renewable energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1105,6 +1126,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"George Latimer\" New York Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

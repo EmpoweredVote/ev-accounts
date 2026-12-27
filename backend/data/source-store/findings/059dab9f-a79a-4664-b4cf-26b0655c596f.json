@@ -2116,6 +2116,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9f99797b0c88a9e5e8f5cb1fa61183db19c500cd2584460937f64d7cdbf1654e",
+      "kind": "own-words",
+      "url": "https://www.duckworth.senate.gov/news/press-releases/in-light-of-white-house-meeting-with-big-oil-ceos-duckworth-joins-colleagues-in-urging-biden-to-help-lower-gas-prices",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "If the industry decides it is willing to engage in a serious dialogue about measures to increase production and reduce prices, we believe the focus should extend beyond refining capacity and include all petroleum production measures that could quickly boost output and bring down prices without compromising longstanding environmental protections.",
+      "note": "Letter to the President from Senators including Duckworth, posted on their Senate site, on oil production and gas prices. Signed paper.",
+      "subjects": [
+        "oil production",
+        "gas prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "044198d8dbc874a13f15f16d70078a3f6bf49d5efeb91c9f054ce6215a55c0b1",
+      "kind": "own-words",
+      "url": "https://www.duckworth.senate.gov/news/press-releases/in-light-of-white-house-meeting-with-big-oil-ceos-duckworth-joins-colleagues-in-urging-biden-to-help-lower-gas-prices",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "This includes pushing companies to swiftly utilize their thousands of drilled-but-uncompleted wells, or DUCs, which offer the quickest path to bringing more oil out of the ground and into the market this year.",
+      "note": "Letter to the President from Senators including Duckworth, posted on their Senate site, on drilled-but-uncompleted wells. Signed paper.",
+      "subjects": [
+        "oil production",
+        "drilled wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2270,6 +2312,23 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tammy Duckworth\" Illinois U.S. Senate oil gas coal drilling energy production: finished",
+        "9 pages listed, 6 opened, 3 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/57442/tammy-duckworth/104/oil-and-gas?s=date",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/57442/tammy-duckworth/29/energy",
+        "blocked: https://www.duckworth.senate.gov/about-tammy/issues/environment-energy-and-great-lakes?latest=92"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

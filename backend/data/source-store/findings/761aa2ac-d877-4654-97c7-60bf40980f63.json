@@ -2136,6 +2136,27 @@
         "fetched_at": "2026-12-27T02:11:53.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "600a0a09e14b0d93116955482152d856570ddd14e3a7f802917dd1e72a84f717",
+      "kind": "own-words",
+      "url": "https://tokuda.house.gov/media/press-releases/rep-tokuda-speaks-against-and-votes-no-republican-giveaway-oil-gas-and-mining",
+      "date": "2023-03",
+      "date_precision": "month",
+      "passage": "Today, I voted no on H.R. 1, which puts corporations over people and is a shameful giveaway to big fossil fuel interests and polluters by creating loopholes and providing industry handouts.",
+      "note": "Press release on tokuda.house.gov about their vote on H.R. 1, the Lower Energy Costs Act, as U.S. Representative.",
+      "subjects": [
+        "fossil fuel production",
+        "H.R. 1 vote"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2280,6 +2301,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jill Tokuda\" Hawaii Congress oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/27902/embed"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

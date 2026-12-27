@@ -454,6 +454,26 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c1e88e1c4c1217e682874521078839f2be93ad95d3bd9374add7ad2aa4440ace",
+      "kind": "own-words",
+      "url": "https://www.electconerly.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Blocked oil drilling off of Florida’s coasts",
+      "note": "Campaign site for state representative, in its environment record list, on offshore oil drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -611,6 +631,23 @@
       "found": 1,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"William Conerly\" Florida state representative oil gas drilling energy production: finished",
+        "5 pages listed, 2 opened, 3 would not open",
+        "blocked: https://ballotpedia.org/Bill_Conerly",
+        "blocked: https://ivoterguide.com/candidate/82820/race/5156/election/1254",
+        "blocked: https://ivoterguide.com/candidate/82820/race/5156/election/1170"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

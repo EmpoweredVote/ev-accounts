@@ -713,6 +713,88 @@
           "sha256": "3ea600554455aa1721fb796cfc0185e7f724d4da1b02c258f27195136ab0e43c"
         }
       }
+    },
+    {
+      "id": "7e30c969adecb86784e5fb682d71a30e9d905e7b8d0eb74d9999974c21274a64",
+      "kind": "own-words",
+      "url": "https://pahouse.com/files/Documents/Newsletter/2016-08-15_16-53-01__016%20Summer%20NL%206page%200816.pdf",
+      "date": "2016-08",
+      "date_precision": "month",
+      "passage": "I am working on a proposal that would prohibit the drilling of unconventional gas wells within 4,000 feet of any existing dam or reservoir, like the Ambridge reservoir.",
+      "note": "Newsletter from their House office on drilling setbacks near dams, as official.",
+      "subjects": [
+        "setbacks",
+        "unconventional gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "552aff89fe5454aed9c1138afbd7332c02efe73524d4718fd195d7f7883c5732",
+      "kind": "own-words",
+      "url": "https://pahouse.com/files/Documents/Newsletter/2016-08-15_16-53-01__016%20Summer%20NL%206page%200816.pdf",
+      "date": "2016-08",
+      "date_precision": "month",
+      "passage": "Additionally, the proposal would prohibit the drilling of unconventional gas wells within 2,000 horizontal feet of any existing water well, surface water intake or water supply extraction point used by a water purveyor without the written consent of the water purveyor.",
+      "note": "Newsletter from their House office on drilling distances from water sources, as official.",
+      "subjects": [
+        "setbacks",
+        "unconventional gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cb04e9b1f2e00b78d2066d27aaeba08f8ec4f496b6c5fc5ff0a9406e7f3dd161",
+      "kind": "own-words",
+      "url": "https://pahouse.com/files/Documents/Newsletter/2016-08-15_16-53-01__016%20Summer%20NL%206page%200816.pdf",
+      "date": "2016-08",
+      "date_precision": "month",
+      "passage": "I want the natural gas industry to be successful in Pennsylvania, because that means Pennsylvania will be successful.",
+      "note": "Newsletter from their House office on the natural gas industry, as official.",
+      "subjects": [
+        "natural gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bb094b0a019c8c1c25f7ed2127e6610c1ad6ed02954400e98ea895ecee3eadf4",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Matzie/InTheNews/NewsRelease/?id=133198",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "“The governor’s announcement highlights policies we have been promoting for some time, the key being an ‘all of the above’ approach when it comes to our energy mix.",
+      "note": "Statement on their House site about the governor's energy plan, as official.",
+      "subjects": [
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -823,6 +905,21 @@
       "found": 0,
       "at": "2026-12-23T22:55:46.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Robert Matzie\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "7 pages listed, 6 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/1507/race/11593/election/948"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

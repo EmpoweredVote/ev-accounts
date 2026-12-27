@@ -3438,6 +3438,47 @@
           "sha256": "20843de8b311d233774285e1fb6f9ef96a2695d04f127d50d8adca5074922a21"
         }
       }
+    },
+    {
+      "id": "e70ff742ec26fe0b67e6df5422c61c1f0694d23ead11b7855083895c1eef3a29",
+      "kind": "own-words",
+      "url": "https://democrats-naturalresources.house.gov/media/press-releases/huffman-padilla-lead-california-lawmakers-in-condemning-trumps-plan-to-allow-oil-drilling-along-californias-pristine-coastline",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "passage": "We stand united with the overwhelming majority of Californians who fundamentally oppose any proposal that would expand offshore drilling and risk our state’s invaluable, ecologically unique coast,",
+      "note": "Letter to the President and Interior Secretary signed by 28 California members including them, on the offshore leasing program. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "California coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dd8411be7bf6ad87a6afb0d05139676f3bcaf96ff87e9ecce59f503b81210c9e",
+      "kind": "own-words",
+      "url": "https://democrats-naturalresources.house.gov/media/press-releases/huffman-padilla-lead-california-lawmakers-in-condemning-trumps-plan-to-allow-oil-drilling-along-californias-pristine-coastline",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "passage": "As we have repeatedly seen in California and other parts of the country, offshore drilling is a ticking time bomb,",
+      "note": "Letter to the President and Interior Secretary signed by 28 California members including them, on the offshore leasing program. Signed paper.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3522,6 +3563,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Juan Vargas\" California Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

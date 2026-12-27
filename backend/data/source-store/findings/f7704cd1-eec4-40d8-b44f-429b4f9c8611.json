@@ -2646,6 +2646,86 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0a5b6c3247bfee9d6ffe8d3136d69bff57761288109b28a5efccd25add85b0e5",
+      "kind": "own-words",
+      "url": "https://mcclintock.house.gov/newsroom/speeches/california-energy",
+      "date": "2014-04-04",
+      "date_precision": "day",
+      "passage": "That is the market screaming at us that we need more, much more oil production, not less.",
+      "note": "McClintock, House Energy and Mineral Resources Subcommittee hearing transcript on California energy and foreign oil.",
+      "subjects": [
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7522687c0e1030f47b57b8f0584c58e8a92c225df25a82269396cfe1095344d5",
+      "kind": "own-words",
+      "url": "https://mcclintock.house.gov/newsroom/speeches/california-energy",
+      "date": "2014-04-04",
+      "date_precision": "day",
+      "passage": "But since that resource was developed, since we began drilling off the Santa Barbara Channel, that seepage has declined dramatically.",
+      "note": "McClintock, House Energy and Mineral Resources Subcommittee hearing transcript, on drilling off the Santa Barbara Channel.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5b62a2febe148229e1c179ef75bcae21a6dbebfd701f81f2f103d1ca402e2900",
+      "kind": "own-words",
+      "url": "https://www.eenews.net/articles/california-republicans-arent-fighting-trumps-offshore-drilling-plan",
+      "date": "2026-01-07",
+      "date_precision": "day",
+      "passage": "I strongly support it,",
+      "note": "McClintock quoted by E&E News on the Trump administration's offshore drilling plan for California.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "da63e0ee19cb86854da53b60592f353bf6cc15a3a6fc22406929bf8cee2bc6e5",
+      "kind": "own-words",
+      "url": "https://www.eenews.net/articles/california-republicans-arent-fighting-trumps-offshore-drilling-plan",
+      "date": "2026-01-07",
+      "date_precision": "day",
+      "passage": "Oil production is a very important part of the economy,",
+      "note": "McClintock quoted by E&E News on the offshore drilling plan.",
+      "subjects": [
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2700,6 +2780,21 @@
       "found": 7,
       "at": "2026-12-23T03:26:29.057Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tom McClintock\" California Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://webarchive.library.unt.edu/web/20120927221621/http://mcclintock.house.gov/2011/05/hr-1231-floor-remarks---offshore-oil-and-gas-drilling.shtml"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1689,6 +1689,47 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1a5d080775ac476c8dcdd5036b9ffc10e6f89f93a60316412454c3d83d89e463",
+      "kind": "own-words",
+      "url": "https://lucas.house.gov/posts/lucas-cosponsors-american-energy-independence-from-russia-act%ef%bf%bc",
+      "date": "2022-03-02",
+      "date_precision": "day",
+      "passage": "It’s time for the Biden Administration to embrace America’s energy abundance and unleash our oil and natural gas production to offset Russian imports",
+      "note": "Their office statement on the American Energy Independence from Russia Act, as U.S. Representative.",
+      "subjects": [
+        "oil and gas production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4c0d2afc6268e8225cd2a47c06d875dab5f0f1e0fa14821e0434df8c97fba7bb",
+      "kind": "own-words",
+      "url": "https://lucas.house.gov/posts/lucas-cosponsors-american-energy-independence-from-russia-act%ef%bf%bc",
+      "date": "2022-03-02",
+      "date_precision": "day",
+      "passage": "Energy-producing states like Oklahoma are ready to step up domestic production in an environmentally responsible way.",
+      "note": "Their office statement on the American Energy Independence from Russia Act, as U.S. Representative.",
+      "subjects": [
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1794,6 +1835,23 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.255Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Frank Lucas\" Oklahoma Congress oil gas drilling energy production: finished",
+        "4 pages listed, 1 opened, 3 would not open",
+        "blocked: https://lucas.house.gov/posts/enid-news-offshore-drilling-will-boost-economy",
+        "blocked: https://lucas.house.gov/posts/lucas-opposes-biden-administration-tapping-strategic-petroleum-reserve-calls-on-biden-to-increase-american-energy-production",
+        "blocked: https://lucas.house.gov/posts/congressman-lucas-joins-congresswoman-miller-house-republican-leadership-calling-on-biden-to-put-american-energy-first"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

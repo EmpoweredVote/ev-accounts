@@ -1446,6 +1446,48 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "07456b76fc8d2380d6746e7eac975fb1137aea44b38e8b83810ec23938f55e88",
+      "kind": "own-words",
+      "url": "https://www.energy.senate.gov/2015/6/sen-capito-west-virginia-s-vast-energy-resources-are-the-lifeblood-of-our-economy",
+      "date": "2015-06",
+      "date_precision": "month",
+      "passage": "In West Virginia, our vast energy resources are the lifeblood of our economy. The production of coal and natural gas accounts for tens of thousands of West Virginia jobs, and keeps the lights turned on in our homes and businesses,",
+      "note": "Video statement quoted on the Senate Energy Committee site about West Virginia coal and gas, as U.S. Senator.",
+      "subjects": [
+        "coal",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "faca18ad73035c209edfa284867f921d3fb6f1bcf4022f6ad59d1382cdacc724",
+      "kind": "own-words",
+      "url": "https://www.energy.senate.gov/2015/6/sen-capito-west-virginia-s-vast-energy-resources-are-the-lifeblood-of-our-economy",
+      "date": "2015-06",
+      "date_precision": "month",
+      "passage": "I am committed to harnessing the economic potential of these energy resources and protecting the availability of affordable and reliable energy in the Mountain State and throughout the country.",
+      "note": "Video statement quoted on the Senate Energy Committee site about energy resources, as U.S. Senator.",
+      "subjects": [
+        "coal",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1496,6 +1538,20 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.268Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Shelley Moore Capito\" West Virginia U.S. Senate oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

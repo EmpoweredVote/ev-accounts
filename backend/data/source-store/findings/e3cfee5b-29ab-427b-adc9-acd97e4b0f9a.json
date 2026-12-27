@@ -2747,6 +2747,70 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ef3b07d48725bbded775ce773ba638fb6f5aea579ffe92de7a3cdf1050976661",
+      "kind": "own-words",
+      "url": "https://rules.house.gov/media/press-releases/sessions-house-bills-increase-domestic-energy-production-spur-job-growth-lower",
+      "date": "2013-11-21",
+      "date_precision": "day",
+      "passage": "I’m committed to advancing an all-of-the-above energy strategy to spur job growth, lower energy costs for American families, and to move our nation closer to energy independence.",
+      "note": "Statement in a House Rules Committee press release on House passage of three energy bills, as chairman.",
+      "subjects": [
+        "all of the above",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "12db2849a5aad585a9db930031c8e1f678b9e92e09ea7b6ec8a5f65f3091c0ec",
+      "kind": "own-words",
+      "url": "https://rules.house.gov/media/press-releases/sessions-house-bills-increase-domestic-energy-production-spur-job-growth-lower",
+      "date": "2013-11-21",
+      "date_precision": "day",
+      "passage": "That is why I supported legislation this week to streamline our nation’s pipeline permitting process, expand onshore oil and natural gas production by removing inefficient government roadblocks, and prohibit duplicative hydraulic fracturing regulations.",
+      "note": "Statement in a House Rules Committee press release on House energy bills, as chairman, on federal lands, permitting and fracking.",
+      "subjects": [
+        "onshore drilling",
+        "fracking",
+        "permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "43418df547f1ee41d6cf2be90b452081da7d045454dda10862280efa50002e5a",
+      "kind": "own-words",
+      "url": "https://rules.house.gov/media/press-releases/sessions-backs-americas-energy-industry",
+      "date": "2018-09-07",
+      "date_precision": "day",
+      "passage": "With the U.S. now the world’s leading producer of oil and natural gas, and projected to become a net energy exporter in a few short years, we must take advantage of each potential marketplace and foster strong relationships before competing producers, like Venezuela, beat us to the punch.",
+      "note": "Statement in a House Rules Committee press release on the small-scale LNG export bill, as chairman.",
+      "subjects": [
+        "LNG exports",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2769,6 +2833,21 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.263Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Pete Sessions\" Texas Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://easttexasnews.com/opinion/6411-opportunities-challenges-facing-u-s-energy-production"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

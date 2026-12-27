@@ -3925,6 +3925,91 @@
           "sha256": "20843de8b311d233774285e1fb6f9ef96a2695d04f127d50d8adca5074922a21"
         }
       }
+    },
+    {
+      "id": "1bbe6dc4deff36071ca46a036ac6dd09b4d507651bdad8266ba74405895e6208",
+      "kind": "own-words",
+      "url": "https://tlaib.house.gov/posts/congresswomen-tlaib-jayapal-lead-27-members-in-letter-to-biden-administration-urging-climate-leadership-no-new-fossil-fuel-leases",
+      "date": "2022-07-19",
+      "date_precision": "day",
+      "passage": "Today, we urge President Biden and Secretary Haaland to uphold their commitment to bold, transformative action and ban new fossil fuel leases on public lands and waters, cancel any upcoming onshore lease sales, and finally begin the process of phasing out these polluting sources of energy for clean energy.",
+      "note": "Jayapal statement in a Tlaib House site release on a letter urging no new federal fossil fuel leases, as U.S. Representative.",
+      "subjects": [
+        "fossil fuel leases",
+        "federal lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "737c638821e10f92a8fc4fa16a6885dc31a52b7c6dc4e8aec9fa79fe2b7cfe12",
+      "kind": "own-words",
+      "url": "https://jayapal.house.gov/2018/01/04/jayapal-condemns-plan-open-offshore-drilling/",
+      "date": "2018-01-04",
+      "date_precision": "day",
+      "passage": "The Trump administration’s move to open up protected waters to offshore drilling puts millions at risk.",
+      "note": "Jayapal House site statement on the plan to open U.S. coastal waters to offshore drilling, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7ee96ae3e35a2dec96994599951d35c2aacbbc3ae1421b7d8846d5cf1e316395",
+      "kind": "own-words",
+      "url": "https://jayapal.house.gov/2018/01/04/jayapal-condemns-plan-open-offshore-drilling/",
+      "date": "2018-01-04",
+      "date_precision": "day",
+      "passage": "We can meet our energy needs, take on climate change, and safeguard our Earth by rapidly and justly transitioning to 100 percent renewable energy.",
+      "note": "Jayapal House site statement on offshore drilling and energy needs, as U.S. Representative.",
+      "subjects": [
+        "renewable transition",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a29eb18d1ba4fe27aa39f903a07dfb85ae33707dd9bf1ca0ef96c6984ad9db1b",
+      "kind": "record",
+      "url": "https://d12t4t5x3vyizu.cloudfront.net/tlaib.house.gov/uploads/2023/09/9.14.23_Fossil-Fuel-Phase-Down-Congressional-Letter_Updated_Final2.pdf",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "we write to urge you to phase out oil and gas production on federal lands and waters by 2030.",
+      "act": "signed",
+      "motion": "Letter of House members to the President on oil and gas production on federal land and waters",
+      "note": "Signed as a U.S. Representative, one of the members named at the end of the letter. It asks the President to phase out oil and gas production on federal lands and waters by 2030, and for a five-year offshore plan with no new leases.",
+      "subjects": [
+        "phase out existing oil and gas production",
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4014,6 +4099,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Pramila Jayapal\" Washington Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

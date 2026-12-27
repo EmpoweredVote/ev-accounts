@@ -1817,6 +1817,26 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6ca8abc849c392e53c9ed232804fcb2358debde7502ac7d7772ffcbe90e8a073",
+      "kind": "own-words",
+      "url": "https://www.kunc.org/politics/2019-03-20/heres-whats-at-stake-as-colorado-debates-oil-and-gas-regulations",
+      "date": "2019-03-20",
+      "date_precision": "day",
+      "passage": "At some point in time, if the heavy hand of government comes down so hard or makes it hard enough for the industry to do their business, they have other options",
+      "note": "Quoted in KUNC on Colorado oil and gas regulation bill SB 181, as state representative.",
+      "subjects": [
+        "oil and gas regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1957,6 +1977,20 @@
       "found": 0,
       "at": "2026-12-24T08:47:31.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Larry Liston\" Colorado state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

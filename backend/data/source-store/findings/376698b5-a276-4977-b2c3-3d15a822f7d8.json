@@ -1513,6 +1513,26 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a4d98b8cda414b28c5f0bfabac232d30c445daf725ae557141cbb2cc0d1783ef",
+      "kind": "own-words",
+      "url": "https://www.azsenaterepublicans.gov/press-releases/arizona-legislature-takes-step-to-meet-surging-energy-demand-with-approval-of-majority-whip-carroll-measure",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Small modular reactors represent one of the most promising technologies available to meet that demand while strengthening our energy independence and creating high-paying jobs.",
+      "note": "Arizona Senate Republicans press release, as state senator, about nuclear power and energy independence; nothing on oil, gas or coal.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1653,6 +1673,21 @@
       "found": 1,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Frank Carroll\" Arizona state senator oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/49278/race/9855/election/980"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

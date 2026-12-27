@@ -1832,6 +1832,109 @@
           "sha256": "f7914dfe4caaa374a82227437ab751e2c4f41f3de6a09ef521ac6e13582f396f"
         }
       }
+    },
+    {
+      "id": "d5b1cb9a19390b95c031dc56e19d0d0b679b44e154ce1ac659f80d80c5fd2ee5",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/sen-cruz-rep-arrington-introduce-legislation-to-repeal-bidens-offshore-drilling-ban",
+      "date": "2025-01-17",
+      "date_precision": "day",
+      "passage": "President Biden’s ban on new offshore oil and gas drilling is an attack on American energy independence, jobs, and national security.",
+      "note": "Quote in their Senate press release about a bill to repeal the offshore drilling ban, as senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "52736ea1fc85e47b32a6f0c1452a0270e0e3543b059465adbbf757d5a5b771a7",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/sen-cruz-reintroduces-energy-freedom-act-to-make-america-energy-secure-again",
+      "date": "2023-01-30",
+      "date_precision": "day",
+      "passage": "I’m reintroducing the Energy Freedom Act to reverse Biden’s actions so we don’t have to resort to tapping the Strategic Petroleum Reserve.",
+      "note": "Quote in their Senate press release about permitting and oil and gas lease sales, as senator.",
+      "subjects": [
+        "leasing",
+        "permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2a4e0aa60f956def074bf165ec38947beeb90838e95012cebb99ce48770b0104",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/cruz-colleagues-introduce-bills-to-increase-us-energy-production",
+      "date": "2022-05-19",
+      "date_precision": "day",
+      "passage": "The Lease Now Act and the ONSHORE Act would immediately restart federal oil and gas leasing, while empowering states to manage their own energy development and production.",
+      "note": "Quote in their Senate press release about federal oil and gas leasing, as senator.",
+      "subjects": [
+        "federal leasing",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "20ac7840d4ca99933c536d892a5eeede5dd98a359be95af547d76989a6864a02",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/sen-cruz-introduces-bill-countering-new-biden-administration-rule-blocking-oil-and-gas-production",
+      "date": "2024-07-12",
+      "date_precision": "day",
+      "passage": "This disastrous rule threatens American jobs and undermines the production of energy in the Permian Basin.",
+      "note": "Quote in their Senate press release about a species listing rule and Permian Basin oil and gas.",
+      "subjects": [
+        "Permian Basin",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "abf196da083adbe975364cbf80624bad8d09646306d307dc44f3c00d9e949436",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/ted-cruz-the-biden-administrations-antagonism-toward-oil-and-gas-is-hurting-texans",
+      "date": "2022-05-10",
+      "date_precision": "day",
+      "passage": "But Republicans are fighting back against the Biden administration’s antagonism toward the oil and gas industry and keeping up the pressure to undo the damage it’s causing to Texas and the country.",
+      "note": "Their column posted on their Senate site about oil and gas policy.",
+      "subjects": [
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1930,6 +2033,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.238Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ted Cruz\" Texas U.S. Senate oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1761,6 +1761,47 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8dcb16ce62f0c5c5134aaaeb844a12ba0f14b05f096a2ace867faa2f0ffd955c",
+      "kind": "own-words",
+      "url": "https://ktvz.com/news/oregon-northwest/2021/04/18/bentz-says-biden-policies-executive-orders-halting-new-oil-gas-leases-killing-energy-industry/",
+      "date": "2021-04-18",
+      "date_precision": "day",
+      "passage": "You mentioned that one of the impacts of the Biden Administration’s executive order to take oil and gas leasing off the table has been to raise the cost of certain necessary energy and lubrication sources - can you comment?",
+      "note": "Question they put to a witness at a House Natural Resources Republican forum, reported by KTVZ, about the federal oil and gas leasing order, as U.S. Representative.",
+      "subjects": [
+        "federal oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0a7add7bbda66221e970e1d6810a8d20362555e685e4795fe62f012c6cb0be92",
+      "kind": "own-words",
+      "url": "https://ktvz.com/?p=542698",
+      "date": "2021-04-18",
+      "date_precision": "day",
+      "passage": "You mentioned that one of the impacts of the Biden Administration’s executive order to take oil and gas leasing off the table has been to raise the cost of certain necessary energy and lubrication sources - can you comment?",
+      "note": "Question to a witness at a House Natural Resources Committee Republican virtual forum, reported by KTVZ, about oil and gas leasing, as representative.",
+      "subjects": [
+        "oil and gas leasing",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1826,6 +1867,20 @@
       "found": 3,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Cliff Bentz\" Oregon Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

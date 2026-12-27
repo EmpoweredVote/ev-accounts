@@ -1158,6 +1158,70 @@
         "fetched_at": "2026-12-24T15:42:56Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3fbc1435ce4cccca1ae5cc3ce6b081d7b57dac200b0c6d578f5886ea9ecd8feb",
+      "kind": "own-words",
+      "url": "https://www.lockhaven.com/news/local-news/2022/11/76th-district-state-house-race-qa-stephanie-borowicz/",
+      "date": "2022-11",
+      "date_precision": "month",
+      "passage": "Then we must begin to drill again, open up the pipelines and become energy independent.",
+      "note": "The Express (Lock Haven) candidate Q&A, answering on heating costs and fossil fuel policy.",
+      "subjects": [
+        "drilling",
+        "pipelines",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c6a83f69bc7f2aca5a28d91f75641eb67e80e234d99f9eee4a299452a0e1bed5",
+      "kind": "own-words",
+      "url": "https://www.lockhaven.com/news/local-news/2022/11/76th-district-state-house-race-qa-stephanie-borowicz/",
+      "date": "2022-11",
+      "date_precision": "month",
+      "passage": "Again, unleash Pennsylvania's natural resources that we have been given here!",
+      "note": "The Express (Lock Haven) candidate Q&A, on heating prices and natural resources.",
+      "subjects": [
+        "drilling",
+        "natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7bd027555c1d49bc98aca890cdba567831fb0a0ed1964ef7180937580a363c0a",
+      "kind": "own-words",
+      "url": "https://www.lockhaven.com/news/local-news/2022/11/76th-district-state-house-race-qa-stephanie-borowicz/",
+      "date": "2022-11",
+      "date_precision": "month",
+      "passage": "We are sitting on a wealth of energy in PA. We must utilize it and unleash the natural resources God has given us here in the 76th District and Pennsylvania.",
+      "note": "The Express (Lock Haven) candidate Q&A, on energy independence.",
+      "subjects": [
+        "energy independence",
+        "natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1307,6 +1371,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Stephanie Borowicz\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

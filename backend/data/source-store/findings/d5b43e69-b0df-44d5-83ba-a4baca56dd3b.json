@@ -4117,6 +4117,47 @@
           "sha256": "832116ddc13ba8cf57fac2c730d06c52ba331aecfb7fb28daa99a7d4de0c557e"
         }
       }
+    },
+    {
+      "id": "41760955f27a3248af07dc6a330ae005244c7f9c69d512885e4179cd6a9e3058",
+      "kind": "own-words",
+      "url": "https://science.house.gov/sites/republicans.science.house.gov/files/documents/HHRG-115-SY20-WState-W000814-20170503.pdf",
+      "date": "2017-05-03",
+      "date_precision": "day",
+      "passage": "Fossil fuels continue to be America’s dominant energy source, and provide over 80% of energy around the world.",
+      "note": "Their statement as Energy Subcommittee Chairman at a hearing on oil and gas technology innovation.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "139a06c6a4e8598dd954f8652f56f522201ae911a0c803e10867e66fe0d59794",
+      "kind": "own-words",
+      "url": "https://science.house.gov/sites/republicans.science.house.gov/files/documents/HHRG-115-SY20-WState-W000814-20170503.pdf",
+      "date": "2017-05-03",
+      "date_precision": "day",
+      "passage": "So it’s no surprise that we have a robust industry here at home investing in developing the next generation of technologies to produce American fossil fuels more efficiently, more safely, and at a lower cost for American consumers.",
+      "note": "Their statement as Energy Subcommittee Chairman at a hearing on oil and gas technology innovation.",
+      "subjects": [
+        "fossil fuels",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4174,6 +4215,23 @@
       "found": 10,
       "at": "2026-12-23T08:23:22.215Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Randy Weber\" Texas Congress oil gas drilling energy production: finished",
+        "4 pages listed, 1 opened, 3 would not open",
+        "blocked: https://www.webharvest.gov/congress114th/20170111232842/http://weber.house.gov/issues/energy",
+        "blocked: https://webharvest.gov/congress113th/20141205195258/http://weber.house.gov/issues/energy",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/102026/randy-weber-sr/29/energy"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

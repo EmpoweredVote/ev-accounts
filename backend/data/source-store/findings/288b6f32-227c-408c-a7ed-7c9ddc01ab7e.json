@@ -1439,6 +1439,48 @@
           "sha256": "a34d165484d0ff36265983b3bf06b5d522ecec8add5b6312e2dc072b3faf5fd4"
         }
       }
+    },
+    {
+      "id": "1f2937430b2cdde9ae9dc21ab56423fa928ff4e305ed7f50f5f09b66fccebe08",
+      "kind": "own-words",
+      "url": "https://www.mikegabbard.com/media-advisories/senator-mike-gabbard-joins-legislators-from-seven-other-states-to-announce-coordinated-effort-to-block-offshore-drilling",
+      "date": "2019-01-08",
+      "date_precision": "day",
+      "passage": "I'm partnering with the National Caucus of Environmental Legislators and will introduce a bill later this month to ban offshore drilling for oil or natural gas in state marine waters.",
+      "note": "Their news release on joining legislators from seven other states against offshore drilling, as Hawaii senator.",
+      "subjects": [
+        "offshore drilling",
+        "drilling ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "58f72bc334ad94d3f134ff0cacda94c0bf2e7c12c68a2784ed8525dea2b69d95",
+      "kind": "own-words",
+      "url": "https://www.mikegabbard.com/media-advisories/senator-mike-gabbard-joins-legislators-from-seven-other-states-to-announce-coordinated-effort-to-block-offshore-drilling",
+      "date": "2019-01-08",
+      "date_precision": "day",
+      "passage": "I'm hopeful that our combined legislation efforts will send a message to our current President that it's time to transition away from dirty fossil fuels to renewable energy!",
+      "note": "Their news release on the multistate offshore drilling effort.",
+      "subjects": [
+        "fossil fuels",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1564,6 +1606,20 @@
       "found": 0,
       "at": "2026-12-24T10:32:05.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Gabbard\" Hawaii state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

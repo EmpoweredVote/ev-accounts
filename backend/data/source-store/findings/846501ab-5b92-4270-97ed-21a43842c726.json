@@ -1000,6 +1000,67 @@
           "sha256": "8a1f714da39116473a35407c5baaa2046f0ddb0b242e826e782d3ffc3bdd3809"
         }
       }
+    },
+    {
+      "id": "9242bae0a22021e20c9fe5316e10f95ebba1b2dc42033ef294ffaf3034823b76",
+      "kind": "own-words",
+      "url": "https://craiggoldman.house.gov/issues/unleashing-us-energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Rep. Goldman voted for the Working Families Tax Cut, which restored onshore oil and gas lease sales to boost domestic energy production, eliminate billions in subsidies for green energy initiatives, refill America's strategic energy reserves, and rescind the Biden Administration's electric vehicle mandates.",
+      "note": "Their House office site, Unleashing U.S. Energy page, on onshore oil and gas lease sales.",
+      "subjects": [
+        "oil and gas leases",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e5c65602c56011e2993bcd766840b4b51d326dbd8c7f0df629a0e1267be313d1",
+      "kind": "own-words",
+      "url": "https://craiggoldman.house.gov/issues/unleashing-us-energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Rep. Goldman is co-sponsoring the Protecting American Energy Production Act to prevent presidents from unilaterally banning hydraulic fracturing without congressional approval.",
+      "note": "Their House office site, Unleashing U.S. Energy page, on fracking bans.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "de4ee3ef9847fbf235f9522e0d78350d08b74d4d1a05806137bc68ab415e5ec0",
+      "kind": "own-words",
+      "url": "https://craiggoldman.house.gov/issues/unleashing-us-energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Rep. Goldman co-sponsored H.J. Res. 75, which repealed the natural gas tax imposed by the Biden Administration. The harmful gas tax policy increased energy costs for energy companies, thereby discouraging domestic energy production.",
+      "note": "Their House office site, Unleashing U.S. Energy page, on tax on natural gas.",
+      "subjects": [
+        "natural gas tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1052,6 +1113,20 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.261Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Craig Goldman\" Texas Congress oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

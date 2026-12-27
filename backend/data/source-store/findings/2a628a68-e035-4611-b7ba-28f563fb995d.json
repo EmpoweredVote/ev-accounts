@@ -22,6 +22,48 @@
         "fetched_at": "2026-12-24T12:18:03Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "21721b4a407da5acd512f59e77609e8fd8cd2c71f13381f47a09e353ea988f05",
+      "kind": "own-words",
+      "url": "https://signalakron.org/emily-durway-fran-wilson-sam-deshazior-run-for-ward-1-akron-city-council-seat/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "As councilor, Fran will keep tabs on mineral rights leasing and be vocal against all oil and gas fracking.",
+      "note": "Signal Akron candidate page for the Ward 1 council race, on fracking and mineral leases, as candidate; appears candidate-supplied.",
+      "subjects": [
+        "fracking",
+        "mineral leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "09949100be0b06b8690586dd6b1220eead134141e45415b5b0e9c24ee43f745d",
+      "kind": "own-words",
+      "url": "https://signalakron.org/emily-durway-fran-wilson-sam-deshazior-run-for-ward-1-akron-city-council-seat/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "In 2021, Fran organized with residents to shut down a bill authored by then-Mayor Horrigan and Councilor At-Large Fusco for a mineral rights lease near LaDue Reservoir.",
+      "note": "Signal Akron candidate page for the Ward 1 council race, on a mineral rights lease, as candidate; appears candidate-supplied.",
+      "subjects": [
+        "mineral leases",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -110,6 +152,20 @@
       "found": 0,
       "at": "2026-12-24T11:26:50.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Fran Wilson\" Akron Ohio oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

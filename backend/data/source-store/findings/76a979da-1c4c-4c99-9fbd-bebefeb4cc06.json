@@ -1878,6 +1878,48 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b80db0c5521a1def704cc0f203bd05bf95f143d507bf77faab60496229f17b40",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/members/nickie-j-antonio/news/antonio-opposes-decision-to-frack-under-states-preserved-wildlife",
+      "date": "2024-08-13",
+      "date_precision": "day",
+      "passage": "In a process so wrought with controversy, ranging from environmental concerns to fraudulent letters being investigated by the attorney general’s office, it is clear that these efforts to frack under public lands are misguided at best and reckless at worst.",
+      "note": "Their statement on the state commission's sale of drilling rights under wildlife areas, as Senate Democratic Leader.",
+      "subjects": [
+        "fracking",
+        "state lands drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7272a654312474dc25e3623f9676a11800fc8bc23fff6b2649e9b7bb4f5aed1b",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/members/nickie-j-antonio/news/antonio-opposes-decision-to-frack-under-states-preserved-wildlife",
+      "date": "2024-08-13",
+      "date_precision": "day",
+      "passage": "I’m deeply disappointed in the Oil and Gas Land Management Commission’s decision to move forward with these applications after receiving hundreds of public comments urging otherwise",
+      "note": "Their statement on the state commission's sale of drilling rights under wildlife areas, as Senate Democratic Leader.",
+      "subjects": [
+        "state lands drilling",
+        "leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2031,6 +2073,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nickie Antonio\" Ohio state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

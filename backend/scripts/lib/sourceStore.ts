@@ -400,8 +400,12 @@ export function mergeFindings(prev: PersonFindings, next: PersonFindings): Perso
       // topic, subject and per-topic gate either copy carries.
       const win = time(n.provenance.fetched_at) >= time(o.provenance.fetched_at) ? n : o;
       const gates = { ...o.gate_by_topic, ...n.gate_by_topic };
+      // A newer copy that found no date does not erase one we know (2026-12-27: a search copy blanked a year).
+      const dated = win.date ? win : win === n ? o : n;
       return {
         ...win,
+        date: dated.date,
+        date_precision: dated.date_precision,
         topic_keys: [...new Set([...o.topic_keys, ...n.topic_keys])],
         subjects: [...new Set([...o.subjects, ...n.subjects])],
         ...(Object.keys(gates).length ? { gate_by_topic: gates } : {}),

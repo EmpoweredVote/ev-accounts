@@ -360,6 +360,69 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "73952247f4faf85db4b6e278aefb159aba1305509a28473541fddd07d7a675d9",
+      "kind": "own-words",
+      "url": "https://www.illinoisattorneygeneral.gov/news/story/attorney-general-raoul-opposes-increased-oil-and-gas-development-in-alaskas-coastal-plain",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "The Coastal Plain of the Arctic National Wildlife Refuge in Alaska is a national treasure, requiring protection of its delicate ecosystem, natural resources and wildlife habitat",
+      "note": "Attorney General press release on an amicus brief about oil and gas leasing in the Arctic Refuge Coastal Plain.",
+      "subjects": [
+        "Arctic Refuge",
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b93be05310fd6e4fcde7868a01b72b03f225e30c2a3658f43b6768daee40f6fb",
+      "kind": "own-words",
+      "url": "https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-files-amended-complaint-in-challenge-to-trump-administrations-national-energy-emergency-2-2-26",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "passage": "This executive order would allow important environmental protections to be bypassed while doing nothing to lower energy prices.",
+      "note": "Attorney General press release on the lawsuit over the national energy emergency order and fossil fuel permitting.",
+      "subjects": [
+        "fossil fuel permitting",
+        "energy emergency"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "302610add6ea828b46a4cc79b68484744bd1eb01204a8312c227d80905686603",
+      "kind": "own-words",
+      "url": "https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-defends-biden-administrations-oil-and-gas-methane-rule",
+      "date": "2024-03-18",
+      "date_precision": "day",
+      "passage": "That’s why I am joining my fellow attorneys general in defense of the EPA’s rule to strengthen regulation of methane emissions in the oil and natural gas sector.",
+      "note": "Attorney General press release on defending the federal oil and gas methane rule.",
+      "subjects": [
+        "methane rule",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -446,6 +509,20 @@
       "found": 0,
       "at": "2026-12-24T18:00:00Z",
       "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kwame Raoul\" Illinois Attorney General oil gas coal drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

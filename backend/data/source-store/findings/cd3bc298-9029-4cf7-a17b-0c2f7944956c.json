@@ -706,6 +706,27 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cd2cf14d06a9cb3de76c7d74aac4be90865475cdd28501eb8dc825ea09cc25c5",
+      "kind": "own-words",
+      "url": "https://aroundfortwayne.com/news/?p=32796",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "By passing this package of common sense solutions, we’ve put forward a bill that unleashes the untapped potential for cost-saving solutions and job growth. This nation desperately needs an all-of-the-above energy policy to get Americans back to work.",
+      "note": "Quote in AroundFortWayne item on their vote for the Domestic Energy and Jobs Act, as a U.S. Representative; speaker name not shown in the passage.",
+      "subjects": [
+        "all of the above",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -813,6 +834,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Marlin Stutzman\" Indiana Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/34230/marlin-stutzman/30/environment"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

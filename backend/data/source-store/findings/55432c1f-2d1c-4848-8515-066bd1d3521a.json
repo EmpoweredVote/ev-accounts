@@ -2739,6 +2739,68 @@
           "sha256": "1062edf50670243741d63cfa3f140bf921aefb697dfe6a14b8f32965a0b1c3ef"
         }
       }
+    },
+    {
+      "id": "0f58ba518bc25dc37923e72ad685431805e10a3427d7b71061fa4836be49d8b6",
+      "kind": "own-words",
+      "url": "https://moolenaar.house.gov/media-center/press-releases/moolenaar-again-calls-more-american-energy-development",
+      "date": "2022-03-09",
+      "date_precision": "day",
+      "passage": "I support banning Russian oil sales, but Biden must also end the federal freeze on new American oil and gas projects, and expedite all the approvals needed for pipeline and energy development here in the United States. Taking those steps will increase the supply of American oil, create jobs and support our national security.",
+      "note": "Statement in House press release on Russian oil and American energy development, as U.S. Representative.",
+      "subjects": [
+        "oil and gas projects",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ae89fd3546b1dc52fb9f2cedc24396bced77ee2295d28cad53225c94531ba311",
+      "kind": "own-words",
+      "url": "https://moolenaar.house.gov/issues/energy?page=3",
+      "date": "2022-10-31",
+      "date_precision": "day",
+      "passage": "Instead of raising taxes on energy producers, we must encourage American energy development, including more oil and gas, that will create jobs and bolster our national security.",
+      "note": "Statement in House press release on taxes on energy producers, as U.S. Representative.",
+      "subjects": [
+        "taxes on energy",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "891fc3a2b07575c537eff738f8ade85efeecc058c25c1f42cf2255ec65808d25",
+      "kind": "own-words",
+      "url": "https://moolenaar.house.gov/issues/energy?page=3",
+      "date": "2022-10-18",
+      "date_precision": "day",
+      "passage": "He should be supporting policies that make it easier to produce oil and gas here in America",
+      "note": "Statement in House press release on the Strategic Petroleum Reserve, as U.S. Representative.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2811,6 +2873,20 @@
       "found": 5,
       "at": "2026-12-22T23:50:45.228Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Moolenaar\" Michigan Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

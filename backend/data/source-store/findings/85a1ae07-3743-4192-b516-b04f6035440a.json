@@ -1296,6 +1296,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ed3e5fe1a647f00ca1febc9c659999588b33df2f793fda7eb61bcf6ea6279d15",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/profile/randall-adam-greenwood/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Maine needs to stop picking winners and losers and focus on affordable and reliable electricity.",
+      "note": "Their Bangor Daily News candidate questionnaire answer on meeting electricity demand.",
+      "subjects": [
+        "energy mix"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1411,6 +1431,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Randall Greenwood\" Maine state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

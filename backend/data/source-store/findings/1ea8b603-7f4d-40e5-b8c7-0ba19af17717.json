@@ -948,6 +948,26 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "77f8c3d60d41954468be7cd6d6562051ba55d508f34395e401a48e9d8f4b6432",
+      "kind": "own-words",
+      "url": "https://www.senate.texas.gov/members/d03/press/en/p20180509a.pdf",
+      "date": "2018-05-09",
+      "date_precision": "day",
+      "passage": "I understand how important the oil and gas industry is to our state in not only providing jobs for Texans, but also in ensuring Texas maintains its strong and growing economy.",
+      "note": "Senator's press release on an award from Texas oil and gas industry groups, as official.",
+      "subjects": [
+        "oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1029,6 +1049,21 @@
       "found": 2,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Robert Nichols\" Texas state senator oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/2968/race/15115/election/943"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

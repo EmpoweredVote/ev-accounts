@@ -2333,6 +2333,26 @@
           "sha256": "d3cc3fe04570e97a4fb37a956ad8085f7bf8fb52cadaa73aa193495a2256eff3"
         }
       }
+    },
+    {
+      "id": "5a89b8411cb7ac752dfa248abae9d4a8b770441b6a2af0a5243af95a9d0dce83",
+      "kind": "own-words",
+      "url": "https://insidernj.com/press-release/congressman-kim-votes-protect-new-jersey-coast-offshore-drilling-expansion",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "passage": "I’m proud to have been a vocal advocate in this effort to protect our communities from the dangers posed by expanding offshore drilling. I’ll always stand up for our communities and work to put them first.",
+      "note": "Quoted in a press release posted on Insider NJ about a vote on offshore drilling, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2451,6 +2471,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Andy Kim\" New Jersey U.S. Senate oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/23949/embed"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

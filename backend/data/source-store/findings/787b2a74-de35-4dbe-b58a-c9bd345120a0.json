@@ -1857,6 +1857,69 @@
           "sha256": "87bc126952d4230b3064e5cc85355a032146c403e7136cc528bfb666820ed747"
         }
       }
+    },
+    {
+      "id": "5cf0e067d28a849659a15d46fb9ec8e2b644b9766c5c2b58ce506e0f0037baa4",
+      "kind": "own-words",
+      "url": "https://mikejohnson.house.gov/media/press-releases/johnson-legislation-spurs-economic-investment-growth-gulf-region",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Included in this legislation was Rep. Mike Johnson’s (LA-04) SEA Act , H.R. 3133 , which reduces excessive government regulations developed under the federal Marine Mammal Protection Act (MMPA) and streamlines the lengthy permit approval processes that have caused setbacks and delays for those working to preserve America's rapidly deteriorating coastline, interrupted U.S. Naval operations and deterred offshore oil and gas exploration in the Gulf.",
+      "note": "Johnson's House office press release on their bill and offshore permitting in the Gulf, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b0b3c816548c29abf7194aabe7d02c549f60a81412fd55e215af1ca1682652a3",
+      "kind": "own-words",
+      "url": "https://mikejohnson.house.gov/media/press-releases/rep-johnson-discusses-energy-policy-president-trump-white-house",
+      "date": "2017-04-28",
+      "date_precision": "day",
+      "passage": "I am proud to support President Trump's efforts to make America's energy independence one of our top priorities.",
+      "note": "Johnson's statement on their House office site after a White House order on offshore energy development, as U.S. Representative.",
+      "subjects": [
+        "energy independence",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b4b2881b27c281d94ead0239f6ab80f9d7896206d48e1a5f5e37a13120e74adf",
+      "kind": "own-words",
+      "url": "https://www.eenews.net/articles/johnson-tours-natural-gas-rig-slams-biden-export-pause/",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "passage": "Incredibly, instead of embracing domestic oil and gas production, the Biden Administration has ATTACKED it.",
+      "note": "Johnson's social media post quoted by E&E News after visiting a natural gas rig, as House Speaker.",
+      "subjects": [
+        "oil and gas production",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1925,6 +1988,20 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.227Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Johnson\" Louisiana Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

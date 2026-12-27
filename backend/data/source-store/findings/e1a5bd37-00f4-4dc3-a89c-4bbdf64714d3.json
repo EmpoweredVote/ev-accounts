@@ -3170,6 +3170,48 @@
         "fetched_at": "2026-12-24T05:37:09.611Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c616806959f29edcc134e09d5fb4b4e4086fcf457bf5c0aaae5ebe53b8b675dd",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2020/09/candidate-qa-state-senate-district-9-stanley-chang/",
+      "date": "2020-09",
+      "date_precision": "month",
+      "passage": "I also have consistently supported taxes on carbon emissions, real estate disclosures of inundation risk due to sea level rise, and other bills designed to address climate change’s impacts on our communities.",
+      "note": "Their answer in Honolulu Civil Beat candidate Q&A, as candidate for state Senate, on climate and carbon taxes.",
+      "subjects": [
+        "carbon tax",
+        "climate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cdc48632032d176fb921ff586ad807173025dcb947bc549004c9550089789bb8",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2020/09/candidate-qa-state-senate-district-9-stanley-chang/",
+      "date": "2020-09",
+      "date_precision": "month",
+      "passage": "Hawaii’s first in the nation 100 percent renewable energy goal has a target date of 2045, and I support accelerating that timeline to reduce carbon emissions even more quickly.",
+      "note": "Their answer in Honolulu Civil Beat candidate Q&A, as candidate for state Senate, on the renewable energy timeline.",
+      "subjects": [
+        "renewable energy",
+        "carbon emissions"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3266,6 +3308,20 @@
       "found": 1,
       "at": "2026-12-24T05:37:09.611Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Stanley Chang\" Hawaii state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

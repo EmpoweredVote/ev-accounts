@@ -1225,6 +1225,89 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4133f8b7808ec566488d02f58b82696c69e4744cfbfee2a9e8b6a56fcd6e024e",
+      "kind": "own-words",
+      "url": "https://www.hawley.senate.gov/hawley-introduce-bill-restoring-american-energy-production-ending-dependence-foreign-adversaries/",
+      "date": "2022-02-25",
+      "date_precision": "day",
+      "passage": "We must reopen domestic energy production full throttle, restore our energy independence, and reverse this policy of American energy surrender.",
+      "note": "Their Senate press release announcing the American Energy Independence Act of 2022, as a Senator.",
+      "subjects": [
+        "energy production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2507adc0deb7a46e53a0d6c18f208cb8190c94a354216d9e00489c0f148178e6",
+      "kind": "own-words",
+      "url": "https://www.hawley.senate.gov/hawley-leads-bill-restoring-american-energy-independence-ending-reliance-foreign-nations",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "To be strong and free as a nation, we must be energy independent. My bill will reverse Joe Biden’s disastrous energy surrender that has allowed Russian energy dominance and instead open up American production full-throttle,”",
+      "note": "Their Senate press release on the American Energy Independence Act of 2022.",
+      "subjects": [
+        "energy independence",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "834adc43dcc92172ec7dd19df9d8456747daf240de1ea2556ad04e78c478ceb4",
+      "kind": "own-words",
+      "url": "https://www.missourinet.com/2022/03/07/hawley-bill-intended-to-ramp-up-u-s-fuel-production-drive-down-russian-share-of-market/",
+      "date": "2022-03-07",
+      "date_precision": "day",
+      "passage": "We will produce more and more and more over the years but we could turn back on production right now and you would see an effect in price, you would see an effect on Russia and their market share.",
+      "note": "Missourinet interview about their bill to raise U.S. fuel production.",
+      "subjects": [
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a3a7bacaae7dbaeee4b464a0b063aac5269c83fd40585f87c6679b3576ca76a6",
+      "kind": "own-words",
+      "url": "https://www.hawley.senate.gov/hawley-introduce-bill-restoring-american-energy-production-ending-dependence-foreign-adversaries/",
+      "date": "2022-02-25",
+      "date_precision": "day",
+      "passage": "Rescind the Biden Administration’s moratorium on oil and natural gas leases on public lands.",
+      "note": "Listed among aims of their bill on their Senate office website.",
+      "subjects": [
+        "federal leases",
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1351,6 +1434,22 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.239Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Josh Hawley\" Missouri U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/169716/joshua-hawley/104/oil-and-gas",
+        "blocked: https://www.dailysignal.com/?p=51017"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

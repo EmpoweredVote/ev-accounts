@@ -2730,6 +2730,68 @@
         "fetched_at": "2026-12-22T21:34:57.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d0eb3578d6637fc92694657c3d21945c7dd3da27935b8741688d316cb5a30a11",
+      "kind": "own-words",
+      "url": "https://thompson.house.gov/media-center/press-releases/thompson-supports-protecting-american-energy-production",
+      "date": "2024-03-22",
+      "date_precision": "day",
+      "passage": "While President Biden and Governor Shapiro continue to stifle our energy independence, I will continue to support legislation that recognizes America’s true energy potential and protects domestic production, especially in Pennsylvania.",
+      "note": "Statement in a press release on their House office site about energy production bills, as U.S. Representative.",
+      "subjects": [
+        "domestic production",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f59a1b00bda4aa49c155eb340d2f08b1fa52cbe476f354a8221f262691da4659",
+      "kind": "own-words",
+      "url": "https://thompson.house.gov/media-center/press-releases/thompson-supports-protecting-american-energy-production",
+      "date": "2024-03-22",
+      "date_precision": "day",
+      "passage": "Without the energy production of my district and others in rural America, our cities would wake up cold, dark, and hungry.",
+      "note": "Statement in a press release on their House office site about domestic energy production, as U.S. Representative.",
+      "subjects": [
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "040d2bf029e70cf544472fa7358619c376fa5eecfccdf68b5cf29b22194b0b6d",
+      "kind": "own-words",
+      "url": "https://thompson.house.gov/issue/marcellus-shale?page=0",
+      "date": "2015-03-23",
+      "date_precision": "day",
+      "passage": "As one of the top producers of natural gas, Pennsylvania’s success has been made possible due to technological advancements and safety regulations administered at the state level, rather than adding an additional layer of bureaucracy from the federal government.",
+      "note": "Statement on their House office site on President Obama's proposed hydraulic fracturing regulations, as U.S. Representative.",
+      "subjects": [
+        "fracking",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2802,6 +2864,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.239Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Glenn Thompson\" Pennsylvania Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1958,6 +1958,70 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ddfa25531cac20f5b447879081a54607f2e9d94c5078d49cea1608cc793e3caf",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-biden-ramp-energy-production-ease-pain-pump",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "passage": "President Biden must lift his executive orders, restart construction of the Keystone XL Pipeline, end the federal freeze on new oil and gas projects, fast track pending LNG permits to assist our allies, and stop the regulatory assault on domestic energy production.",
+      "note": "Press conference quoted in their office's press release on energy production and gas prices, as a U.S. Representative.",
+      "subjects": [
+        "oil and gas leasing",
+        "energy independence",
+        "LNG permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bbe56e459942390c4112182a66c30d04f0bee6ad3839af847a71d2a9848d7858",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-biden-ramp-energy-production-ease-pain-pump",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "passage": "We have the capability to become energy independent, and it would provide immediate relief for families all across America.",
+      "note": "Press conference quoted in their office's press release on domestic energy production, as a U.S. Representative.",
+      "subjects": [
+        "energy independence",
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97a24cb078af2c644173473821362ab44415e0e26d531641dab873f25f467c7f",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-biden-must-reverse-anti-energy-policies",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "On day one of his presidency, President Biden canceled the Keystone XL Pipeline while approving Putin's Nord Stream 2 Pipeline and placed a ban on new oil and gas leases.",
+      "note": "Their statement in a press release on the ban on Russian oil imports, as a U.S. Representative.",
+      "subjects": [
+        "oil and gas leasing",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2085,6 +2149,20 @@
       "found": 2,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nicole Malliotakis\" New York Congress oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

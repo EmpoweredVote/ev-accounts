@@ -1367,6 +1367,90 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d1aa4243dd96759f11837fc2c0e39a80db3bd6df315799368b40f35fc34b13b3",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/HNATRES-3016-20250213-37582-F-NOVAK_ANNA.pdf",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "passage": "North Dakota's Bakken Formation is a world-class energy resource, currently producing approximately 1.2 million barrels of oil per day.",
+      "note": "their written testimony to House Energy and Natural Resources Committee on HCR 3016, enhanced oil recovery, as state representative.",
+      "subjects": [
+        "Bakken oil",
+        "enhanced oil recovery"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3ed01c783d0b7183388cefdc00022e9221dcae74437a1d7fc09fde5602aad18c",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/HNATRES-3016-20250213-37582-F-NOVAK_ANNA.pdf",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "passage": "Implementing EOR techniques, particularly those utilizing CO₂, has the potential to unlock several billion additional barrels of oil, thereby extending the productive life of the Bakken by several decades.",
+      "note": "their written testimony to House Energy and Natural Resources Committee on HCR 3016, enhanced oil recovery, as state representative.",
+      "subjects": [
+        "enhanced oil recovery",
+        "Bakken oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bf1fb206e7d15e163533a564df1051d5fbec035040bfdbb1c2984107ed1d944e",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/HNATRES-3016-20250213-37582-F-NOVAK_ANNA.pdf",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "passage": "By fostering the development of carbon capture, utilization, and storage technologies, we can simultaneously advance our oil and coal industries, ensuring a prosperous and energy-secure future for North Dakota.",
+      "note": "their written testimony to House Energy and Natural Resources Committee on HCR 3016, on oil and coal industries, as state representative.",
+      "subjects": [
+        "oil and coal",
+        "carbon capture"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8d129dd7f0c851d03f009191b4e14920ec4b4b027a9f66f94c99022ae88c31ea",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/HNATRES-3016-20250213-37582-F-NOVAK_ANNA.pdf",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "passage": "I urge the committee to support this resolution, encouraging both state and federal governments to maintain and implement policies that incentivize the utilization of CO₂ for EOR.",
+      "note": "their written testimony to House Energy and Natural Resources Committee on HCR 3016, as state representative.",
+      "subjects": [
+        "enhanced oil recovery",
+        "federal policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1461,6 +1545,21 @@
       "found": 0,
       "at": "2026-12-24T09:09:10.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Anna Novak\" North Dakota state representative oil gas coal drilling energy production: finished",
+        "6 pages listed, 5 opened, 1 would not open",
+        "blocked: https://chartable.com/podcasts/lignite-energy-council-podcast/episodes/174109292-north-dakota-state-representative-anna-novak-july-11-2024"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

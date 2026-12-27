@@ -3202,6 +3202,69 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "ab4927ab4af0a7b1be818d9645ed554790990b1d31303351af4eed9e0720a6ea",
+      "kind": "own-words",
+      "url": "https://harris.house.gov/media/press-releases/increased-energy-production-will-lower-gasoline-prices-and-create-jobs",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I support an ‘all-of-the-above’ energy approach that emphasizes American-produced oil, natural gas, clean coal, and nuclear, and renewable sources such as solar, wind, hydropower and geothermal.",
+      "note": "Press release on their House site about energy production and gasoline prices, as U.S. Representative.",
+      "subjects": [
+        "all of the above",
+        "oil and gas",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "75727dae41ae6e8c732fee7423f6ff9ed27b1fb6c8e0cff3e791092cb53c4a98",
+      "kind": "own-words",
+      "url": "https://harris.house.gov/media/press-releases/increased-energy-production-will-lower-gasoline-prices-and-create-jobs",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "These numbers indicate that we have the resources to produce our own energy and the latest technology to do it safely.",
+      "note": "Press release on their House site about energy production and gasoline prices, as U.S. Representative.",
+      "subjects": [
+        "domestic production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8829d3ceba36a2b841a0156ae243f844b8a0cd95e72c4e2cb52547d227048bd2",
+      "kind": "own-words",
+      "url": "https://harris.house.gov/media/in-the-news/offshore-drilling-harris-thanked-reader-helping-keep-ocean-city-coast-oil-free",
+      "date": "2019-07-10",
+      "date_precision": "day",
+      "passage": "I am proud to stand with my constituents and against oil and gas drilling off the coast of Maryland.",
+      "note": "Line posted on their House site's In the News page about offshore drilling off Maryland, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3268,6 +3331,20 @@
       "found": 4,
       "at": "2026-12-23T08:23:22.239Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Andy Harris\" Maryland Congress oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1820,6 +1820,69 @@
           "sha256": "8fa3c9880e7e6147ad756c689bb10d55ae1e65cf651dbf1072b25fdddf2dad11"
         }
       }
+    },
+    {
+      "id": "8d3fb92b2ee7c10fda5611a2fdb453c0c94ba606c36536880f3b983a3e40ca63",
+      "kind": "own-words",
+      "url": "https://www.murkowski.senate.gov/press/release/murkowski-fights-back-on-administrations-efforts-to-pause-oil-and-gas-leasing-on-public-lands-public-land-orders",
+      "date": "2021-04-28",
+      "date_precision": "day",
+      "passage": "National Petroleum Reserve. What is it in that title that was created back in 1923 under the Harding administration that would suggest that this would not be an area that we look to as a nation for petroleum resources?",
+      "note": "Senate Energy committee hearing, quoted on their Senate site, asking an Interior official about oil and gas leasing in the National Petroleum Reserve-Alaska, as senator.",
+      "subjects": [
+        "federal leasing",
+        "NPR-A"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7be807da8b48c10c9570552c6dfa0a14d8954922d1ed6d82a8d85eb997a4078a",
+      "kind": "own-words",
+      "url": "https://www.murkowski.senate.gov/press/article/anchorage-daily-news-murkowski-presses-interior-secretary-to-advance-drilling-in-cook-inlet-and-accelerate-wildfire-mitigation",
+      "date": "2022-07-13",
+      "date_precision": "day",
+      "passage": "I think that that’s unacceptable for the department to even consider a five-year plan that would include no lease sales, I just don’t think it makes sense,",
+      "note": "Senate hearing with Interior Secretary, quoted in Anchorage Daily News on their Senate site, about the offshore leasing plan, as senator.",
+      "subjects": [
+        "offshore leasing",
+        "Cook Inlet"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5b666e13238e800a14199c84525d45b9e17204a9b232aa938780f4257bf372ee",
+      "kind": "own-words",
+      "url": "https://www.murkowski.senate.gov/press/release/11/16/2023/alaska-senate-delegation-leads-effort-to-restore-energy-production-on-alaskas-north-slope",
+      "date": "2023-11",
+      "date_precision": "month",
+      "passage": "Alaskans must be able to produce our vast resources for the good of the nation and our allies, and I’m pleased to be able to join Senator Sullivan and Congresswoman Peltola in this effort.",
+      "note": "Senate press release on the Alaska's Right to Produce Act, about oil and gas development on the North Slope, as senator.",
+      "subjects": [
+        "North Slope",
+        "oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2010,6 +2073,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lisa Murkowski\" Alaska U.S. Senate oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

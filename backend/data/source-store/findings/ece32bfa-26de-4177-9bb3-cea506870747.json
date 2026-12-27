@@ -44,6 +44,27 @@
         "fetched_at": "2026-12-27T03:29:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "036d34104b5ca15a399b6f9fdcf7b663d4284126f23ec80b6522a5867c65cdea",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/losangeles/news/city-of-los-angeles-urban-oil-drilling-phase-out/",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "We now are on the path to ending neighborhood drilling, and ending as acceptable the notion that people have to wear masks on a day-to-day basis just to be in their own backyards in communities that there is drilling",
+      "note": "CBS Los Angeles news report on a news conference about phasing out urban oil drilling in the city, as Council President.",
+      "subjects": [
+        "urban oil drilling",
+        "phase-out"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -162,6 +183,20 @@
       "found": 0,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Marqueece Harris-Dawson\" Los Angeles California oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1876,6 +1876,26 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f2668f9295c3b4427c50836ccb8c625588d8a4e5aec7d3b7200fd35b9b86b2d9",
+      "kind": "own-words",
+      "url": "https://www.catlinforcolorado.com/",
+      "date": "2026-03-12",
+      "date_precision": "day",
+      "passage": "Governor Polis Signs Catlin’s Bipartisan Coal Transition Community Investment Bill (SB26-052)",
+      "note": "Headline on Catlin's campaign site (catlinforcolorado.com) about a coal transition communities bill, as state senator.",
+      "subjects": [
+        "coal transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2010,6 +2030,20 @@
       "found": 1,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Marc Catlin\" Colorado state senator oil gas drilling energy production: finished",
+        "8 pages listed, 8 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

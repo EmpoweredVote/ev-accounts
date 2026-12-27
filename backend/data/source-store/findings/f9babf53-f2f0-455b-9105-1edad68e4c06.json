@@ -945,6 +945,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "de54b9c4a3e3b2cf90f2e93f5b8c30ef8b1ad4340a99a3bddf56c82f222ce32e",
+      "kind": "own-words",
+      "url": "https://www.pahouse.com/files\\Documents\\Newsletter\\2018-02-28_111240__031%20Winter%20NL%200218.pdf",
+      "date": "2018-02",
+      "date_precision": "month",
+      "passage": "Parts of our plan include raising the minimum wage and adopting a reasonable severance tax on natural gas drilling.",
+      "note": "District newsletter to constituents on the Plan for PA and a severance tax on natural gas drilling, as state representative.",
+      "subjects": [
+        "severance tax",
+        "natural gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1139,6 +1160,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Perry Warren\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

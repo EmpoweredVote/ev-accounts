@@ -2293,6 +2293,69 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3c42076f97639440fc343bb2fd8fe5fe79b2b243735763b01eacf9eb171a38f1",
+      "kind": "own-words",
+      "url": "https://vanduyne.house.gov/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "She is working to expand our ability to produce energy at home through a strong all-of-the-above approach.",
+      "note": "Text of their House office energy page, as U.S. Representative.",
+      "subjects": [
+        "all of the above",
+        "domestic energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "87dfaae496294cb6be3952d6b1f4a20c12b24c81556febecf3f6e79f8a4a493c",
+      "kind": "own-words",
+      "url": "https://vanduyne.house.gov/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Rep. Van Duyne helped pass the Protecting American Energy Production Act , to prevent any president from unilaterally banning fracking, as well as the Restoring American Energy Dominance Act to repeal President Biden’s onshore oil and gas leasing rule that increases and creates new fees for oil and gas production on federal lands, shutting down small businesses and driving up energy costs for American consumers.",
+      "note": "Text of their House office energy page, on fracking and federal leasing rule.",
+      "subjects": [
+        "fracking",
+        "federal leasing fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fae7607812db67303131e003c6b2cac1078bac0ed1f5ce8e9331258a2530710d",
+      "kind": "own-words",
+      "url": "https://vanduyne.house.gov/2022/4/van-duyne-introduces-strategy-secure-offshore-energy-act",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "passage": "This legislation is critical for ensuring steady offshore oil and gas production. Without a renewed plan, there is potential for unnecessary delays, creating significant uncertainty for the offshore oil and gas industries.",
+      "note": "Their statement on their House site on introducing the Strategy to Secure Offshore Energy Act, as U.S. Representative.",
+      "subjects": [
+        "offshore oil and gas",
+        "lease sales"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2327,6 +2390,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Beth Van Duyne\" Texas Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/79150/beth-van-duyne/103/natural-resources-and-energy"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

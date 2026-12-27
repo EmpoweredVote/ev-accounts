@@ -1157,6 +1157,26 @@
         "fetched_at": "2026-12-24T04:56:42.205Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7ddec13919d56dc56e1497afe0c109150d8a5a06948f76061efe580d169cdcd9",
+      "kind": "own-words",
+      "url": "https://nclcv.org/cib12092019-offshore-drilling/",
+      "date": "2019-12-09",
+      "date_precision": "day",
+      "passage": "Offshore drilling projects could threaten 57,000 jobs and over $2.5 billion dollars in GDP",
+      "note": "NCLCV blog quoting their at an event on a report on offshore drilling, as state representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1356,6 +1376,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Deb Butler\" North Carolina state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://votesmart.org/public-statement/750116/issue-position-fracking-energy-and-the-environment"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

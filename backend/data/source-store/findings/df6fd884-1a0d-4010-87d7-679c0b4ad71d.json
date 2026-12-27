@@ -407,6 +407,89 @@
           "sha256": "b06c4b4745b10f821809d01dcba5b91ed5b2f882407a03f1cec97d0d8ebb45c4"
         }
       }
+    },
+    {
+      "id": "7f50d3769d8b0ac46907fa1171d3dffebf17b9e11ea8bbeaf374dc2142b9584b",
+      "kind": "own-words",
+      "url": "https://pahouse.com/InTheNews/NewsRelease/?id=134194",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "passage": "Legislation like this is key to helping these workers keep earning a paycheck as our economy shifts away from fossil fuels.",
+      "note": "Pennsylvania House Democrats news release on HB 2315 tax credit, as state representative, about workers in a shift from fossil fuels.",
+      "subjects": [
+        "shift from fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7d643fc4f67b37547869542cde061b805d7d7294e9bb8383366d72cbdd8b97e5",
+      "kind": "own-words",
+      "url": "https://pasenate.com/pisciottano-bill-taps-pennsylvanias-energy-expertise-to-build-the-next-generation-of-power/",
+      "date": "2026-01",
+      "date_precision": "month",
+      "passage": "Geothermal energy can lower costs for consumers, strengthen energy independence, and create good-paying jobs, especially for workers transitioning from the oil and gas industry.",
+      "note": "Pennsylvania Senate Democrats release on their geothermal bill SB 1131, as senator, mentioning energy independence and oil and gas workers.",
+      "subjects": [
+        "energy independence",
+        "oil and gas workers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f3c4de32987e052392916ceaf3b2acd6d7f5995334261e758b45f2888e1c63fe",
+      "kind": "own-words",
+      "url": "https://pahouse.com/InTheNews/NewsRelease/?id=134547",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The PROSPER Act is centered around supporting workers whose livelihood has depended on the fossil fuel industry,",
+      "note": "Quoted in a PA House news release on the PROSPER Act, as an official, about workers in the fossil fuel industry.",
+      "subjects": [
+        "fossil fuel workers",
+        "energy transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1c50d364e431348b8f32ec80d977b61ef9f16d9663bd98d47d4202207a907be1",
+      "kind": "own-words",
+      "url": "https://pahouse.com/InTheNews/NewsRelease/?id=134547",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We refuse to leave those workers behind as technology changes and new sources of energy are developed. Legislation like this is necessary to prepare southwestern PA’s workforce for the shift toward renewable energy.",
+      "note": "Quoted in a PA House news release on the PROSPER Act, as an official, about the shift toward renewable energy.",
+      "subjects": [
+        "energy transition",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -589,6 +672,20 @@
       "found": 0,
       "at": "2026-12-23T22:54:25.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nick Pisciottano\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

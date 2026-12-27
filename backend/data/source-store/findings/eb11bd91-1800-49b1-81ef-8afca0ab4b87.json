@@ -1140,6 +1140,48 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "77583e11197f530fde0ad44771d86dd32e76161020e04ea19113ca7a21b083db",
+      "kind": "own-words",
+      "url": "https://kysenaterepublicans.com/press-releases/2026/2/17/ky-senate-approves-wheeler-bill-to-stabilize-electric-rates-and-improve-fuel-cost-reviews",
+      "date": "2026-02-17",
+      "date_precision": "day",
+      "passage": "The only way to return to cheap energy prices is for Congress to work with the President to adopt an ‘all of the above’ energy strategy that includes fossil fuels, nuclear and renewables to provide maximum flexibility for power generation.",
+      "note": "Kentucky Senate GOP release on Senate passage of their electric rates bill (SB 172), on energy strategy.",
+      "subjects": [
+        "all of the above",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "246c13d6f39977161bf901be991d93672037339b97086420cf65fcd784453a7a",
+      "kind": "own-words",
+      "url": "https://kysenaterepublicans.com/press-releases/2026/2/17/ky-senate-approves-wheeler-bill-to-stabilize-electric-rates-and-improve-fuel-cost-reviews",
+      "date": "2026-02-17",
+      "date_precision": "day",
+      "passage": "By taking coal off the table as a source of reliable baseload energy, they have left Kentucky ratepayers at the mercy of more volatile natural gas markets.",
+      "note": "Kentucky Senate GOP release on their SB 172, speaking about coal and natural gas.",
+      "subjects": [
+        "coal",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1252,6 +1294,21 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Phillip Wheeler\" Kentucky state senator oil gas coal drilling energy production: finished",
+        "6 pages listed, 5 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/biography/167660/"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

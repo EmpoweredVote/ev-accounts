@@ -2492,6 +2492,111 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "5c4efe4e40080b6d7066aea4a1e1281a5bec3030c5e7fa85ce3978348b75d580",
+      "kind": "own-words",
+      "url": "https://mageenews.com/in-address-to-the-house-guest-calls-for-action-on-high-gas-prices/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "With President Biden’s announcement to ban Russian oil imports, it’s time to look in our own backyard for America’s oil needs. It’s time to make America energy independent again. We can also increase production and remain a net exporter of oil. But that means that the Biden Administration must commit to an America-first strategy in oil production. We must drill American, refine American, and buy American oil.",
+      "note": "House floor speech as prepared, posted on MageeNews.com, on increasing domestic oil production, as representative.",
+      "subjects": [
+        "oil production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6ff412830c1564a842a5dae2a604426036933f8fbd47906b99356859f7236d54",
+      "kind": "own-words",
+      "url": "https://guest.house.gov/media/press-releases/guest-republicans-oppose-biden-plan-release-domestic-oil-reserves",
+      "date": "2021-11-22",
+      "date_precision": "day",
+      "passage": "President Biden’s decision to restrict domestic drilling has made us more reliant on OPEC, Russia, and other foreign countries for oil, which has driven up domestic prices. Instead of using our reserves, President Biden could lift these unnecessary restrictions, increasing our ability to supply our own oil by up to 20 percent.",
+      "note": "Statement in congressman's press release on domestic drilling restrictions and the Strategic Petroleum Reserve, as representative.",
+      "subjects": [
+        "domestic drilling",
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "25bffe08d1dff92286026d0acb8b660df26b15b11d9525e7156e5afab4e0dcab",
+      "kind": "own-words",
+      "url": "https://guest.house.gov/media/press-releases/guest-republicans-oppose-biden-plan-release-domestic-oil-reserves",
+      "date": "2021-11-22",
+      "date_precision": "day",
+      "passage": "Rather, it would be in our best interest to reopen oil and gas production on federal lands, which would equate to a 20% increase in our domestic oil production,",
+      "note": "Letter to the administration signed with other Republican members, quoted in congressman's press release, on oil and gas production on federal lands. Signed paper.",
+      "subjects": [
+        "federal lands",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "41024ddd82b479c7950b6a525887d438af8d1fadd00e5f38ef3de8462e891541",
+      "kind": "own-words",
+      "url": "https://dailyleader.com/?p=206150",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "As you implore oil and gas producers around the world to increase production, it is imperative that you publicly and unambiguously show support for U.S. oil and natural gas production and exportation,",
+      "note": "Letter to the President signed with 20 other members, quoted in the Daily Leader, on increasing domestic oil production. Signed paper.",
+      "subjects": [
+        "oil and gas production",
+        "exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e5f1fae085f453d535f70fbdd73e9c572c8e82b1467bd460c7eba1c49eb2ef1d",
+      "kind": "own-words",
+      "url": "https://mageenews.com/in-address-to-the-house-guest-calls-for-action-on-high-gas-prices/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "America must increase production so that we are not only energy independent, but so that we can once again become a net exporter of oil and natural gas,",
+      "note": "Quoted in MageeNews.com report on their House floor speech about oil and natural gas production, as representative.",
+      "subjects": [
+        "oil and gas production",
+        "exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2588,6 +2693,21 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.262Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michael Guest\" Mississippi Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/179667/michael-guest/29/energy?s=date"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

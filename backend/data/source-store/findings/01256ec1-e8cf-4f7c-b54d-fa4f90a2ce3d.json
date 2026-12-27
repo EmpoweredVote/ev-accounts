@@ -869,6 +869,48 @@
         "fetched_at": "2026-12-26T22:52:32.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1cafa5b248cfeb4807ace3c91cc75bb6a6769f825b56aa064b3cda2db2a1c5a2",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/plan-drill-oil-apalachicola-river-174307752.html",
+      "date": "2024-05-10",
+      "date_precision": "day",
+      "passage": "You know that drilling impacts the ecosystem, it impacts how the beaches look. It impacts how the water even looks. You limit yourself when you make a decision to drill",
+      "note": "Tallahassee Democrat via Yahoo News, on a proposed oil drilling project near the Apalachicola River, as state representative.",
+      "subjects": [
+        "oil drilling",
+        "Apalachicola"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "171786e1d701e00411ae067aa9e51495479fb6928b414881c9cfd5f211cde8fa",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/plan-drill-oil-apalachicola-river-174307752.html",
+      "date": "2024-05-10",
+      "date_precision": "day",
+      "passage": "I do believe that decision might not be as well vetted as I would prefer",
+      "note": "Tallahassee Democrat via Yahoo News, on the state permit decision for the north Florida oil drilling plan, as state representative.",
+      "subjects": [
+        "drilling permits",
+        "Apalachicola"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1027,6 +1069,20 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Gallop Franklin\" Florida state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

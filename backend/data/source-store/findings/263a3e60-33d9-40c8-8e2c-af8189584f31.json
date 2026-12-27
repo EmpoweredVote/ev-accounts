@@ -1254,6 +1254,67 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b1ed801a7a50b91be9795236603eee613bfba690569fffe146e02510030a5e04",
+      "kind": "own-words",
+      "url": "https://www.sbam.org/senate-unleashes-carbon-capture-storage-industry-with-yes-votes/",
+      "date": "2025-09",
+      "date_precision": "month",
+      "passage": "Injection wells have been utilized in Michigan for many decades and have been done safely.",
+      "note": "Quoted in SBAM/MIRS report on Senate vote on carbon capture well permitting, as state senator.",
+      "subjects": [
+        "carbon capture",
+        "injection wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "07f9cc07f8fdc7129a3874f4b67d76df186f0896a51b55f7229fe2f077e10732",
+      "kind": "own-words",
+      "url": "https://www.sbam.org/senate-unleashes-carbon-capture-storage-industry-with-yes-votes/",
+      "date": "2025-09",
+      "date_precision": "month",
+      "passage": "I support this bill based on its own merits.",
+      "note": "Quoted in SBAM/MIRS report on Senate vote on carbon capture bills, as state senator.",
+      "subjects": [
+        "carbon capture"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5d9ca2d79885a3a7a07d0018d4742e95f216af821f9fcb6854ff10f4083f7851",
+      "kind": "own-words",
+      "url": "https://www.sbam.org/senate-unleashes-carbon-capture-storage-industry-with-yes-votes/",
+      "date": "2025-09",
+      "date_precision": "month",
+      "passage": "That being said, I look forward to seeing our unsustainable energy policies repealed next term.",
+      "note": "Quoted in SBAM/MIRS report on Senate vote on carbon capture bills, as state senator.",
+      "subjects": [
+        "energy policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1362,6 +1423,21 @@
       "found": 2,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Thomas Albert\" Michigan state senator oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/48959/race/17670/election/898"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

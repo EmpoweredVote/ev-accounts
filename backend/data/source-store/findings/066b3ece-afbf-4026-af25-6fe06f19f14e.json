@@ -1170,6 +1170,47 @@
           "sha256": "14cf9593c62a3dd5d1c60f48b46810cbbf4a5d5e0fba6f28b8c0c54156ba2242"
         }
       }
+    },
+    {
+      "id": "dbc7a1b23420e658ddeb1f9c7580b091efc519a57193db482270e44a3934f529",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/27510/Unleash-the-Power-of-Pennsylvania?SiteID=1",
+      "date": "2022-03-25",
+      "date_precision": "day",
+      "passage": "We want to empower our Pennsylvania energy producers to meet new oil and gas demands at home and abroad.",
+      "note": "Their column 'Unleash the Power of Pennsylvania' on House pro-energy proposals, as official.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c0a0b902eb95f0702b4d1bead993746bd54648fd9bab2298cb7b2fdbe9e3457a",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/27510/Unleash-the-Power-of-Pennsylvania?SiteID=1",
+      "date": "2022-03-25",
+      "date_precision": "day",
+      "passage": "Since government is often the main hindrance to harvesting Pennsylvania’s abundant natural resources, my fellow lawmakers and I outlined proposals to boost energy production through opening the Delaware River Basin for natural gas development.",
+      "note": "Their column 'Unleash the Power of Pennsylvania' on natural gas development in the Delaware River Basin, as official.",
+      "subjects": [
+        "Delaware River Basin",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1329,6 +1370,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kate Klunk\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ],
   "set_aside": [

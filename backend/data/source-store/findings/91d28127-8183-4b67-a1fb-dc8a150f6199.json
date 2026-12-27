@@ -3067,6 +3067,27 @@
           "sha256": "dace13ca8c77696febc891a1b48ffa5a4c69fce21b58ffb3124a3c0940fe5617"
         }
       }
+    },
+    {
+      "id": "41de78be41863acaf2886415f6d4a1bee62b43ade4f26f1dd3c6b4c860eddd2b",
+      "kind": "own-words",
+      "url": "https://docs.house.gov/meetings/II/II06/20230928/116323/HHRG-118-II06-Transcript-20230928.pdf",
+      "date": "2023-09-28",
+      "date_precision": "day",
+      "passage": "Unfortunately, I don’t see balance in this bill.",
+      "note": "Hearing transcript line spoken by their at House Natural Resources subcommittee hearing on a fracking and offshore lease sale bills.",
+      "subjects": [
+        "offshore lease sales",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3260,6 +3281,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Debbie Dingell\" Michigan Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

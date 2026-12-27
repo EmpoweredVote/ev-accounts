@@ -2912,6 +2912,47 @@
           "sha256": "edd787bc2084b9a0c9fecbe0606040dbad21a69b067ec5ba899e8bd29c2505f6"
         }
       }
+    },
+    {
+      "id": "feb1c5dbef085d52c5565d47c11973f7dcd2839b3afa29f36e11a67968dd65ff",
+      "kind": "own-words",
+      "url": "https://waters.house.gov/media-center/press-releases/rep-waters-trump-s-offshore-oil-drilling-plan-heartless-and-cruel",
+      "date": "2018-01-12",
+      "date_precision": "day",
+      "passage": "Trump's decision to open up the entire Atlantic and Pacific coasts to offshore oil drilling is an appalling giveaway to Trump's wealthy friends in the oil and gas industry.",
+      "note": "Statement on their House site about the offshore drilling plan, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "75941503d0f0ce95e510c3d8e9bd6f9ca40b1eae8b5efcff6a889d476c4a659d",
+      "kind": "own-words",
+      "url": "https://waters.house.gov/media-center/press-releases/rep-waters-trump-s-offshore-oil-drilling-plan-heartless-and-cruel",
+      "date": "2018-01-12",
+      "date_precision": "day",
+      "passage": "Offshore oil drilling is opposed by overwhelming bipartisan majorities throughout California, where families and small businesses depend upon the health of our oceans for food, commerce, and a thriving tourism industry.",
+      "note": "Statement on their House site about the offshore drilling plan, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "California coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3019,6 +3060,22 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Maxine Waters\" California Congress oil gas drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/26759/maxine-waters/104/oil-and-gas",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/15601/embed"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

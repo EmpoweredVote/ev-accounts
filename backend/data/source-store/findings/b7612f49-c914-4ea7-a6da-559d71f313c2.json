@@ -774,6 +774,27 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "eb2cfbdcc7e6c6d7b3bacb1d5062d0998d1970e16bc244562bdb01ceb1effdb6",
+      "kind": "own-words",
+      "url": "https://www.independent.com/2026/03/27/california-congressmembers-say-offshore-drilling-threatens-military-readiness-coastal-economies/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "passage": "Oil spills are not a matter of if, but rather when",
+      "note": "Quoted in Santa Barbara Independent at a press conference on offshore drilling off California, as representative.",
+      "subjects": [
+        "offshore drilling",
+        "oil spills"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -869,6 +890,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Derek Tran\" California Congress oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

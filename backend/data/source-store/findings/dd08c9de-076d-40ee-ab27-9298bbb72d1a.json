@@ -2467,6 +2467,110 @@
         "fetched_at": "2026-12-22T17:00:47Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fe12b3ad7eb492330239ed12f39b2761ed0bc0dae730d4ce8664688f2f02f70f",
+      "kind": "own-words",
+      "url": "https://thedailybeast.com/elizabeth-warren-id-end-offshore-drilling-on-day-one-of-my-presidency",
+      "date": "2019-04-15",
+      "date_precision": "day",
+      "passage": "total moratorium on all new fossil fuel leases including for drilling offshore and on public lands.",
+      "note": "The Daily Beast quoting their public-lands plan as a presidential candidate, on new fossil fuel leases.",
+      "subjects": [
+        "fossil fuel leasing",
+        "offshore drilling",
+        "public lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a5adb56ebd8909579e4be0765633548d76818b449bf0269250520315d4d03dc4",
+      "kind": "own-words",
+      "url": "https://thedailybeast.com/elizabeth-warren-id-end-offshore-drilling-on-day-one-of-my-presidency",
+      "date": "2019-04-15",
+      "date_precision": "day",
+      "passage": "There’s no better illustration of how backwards our public lands strategy is than the fact that today, we hand over drilling rights to fossil fuel companies for practically no money at all—and then turn around and charge families who make the minimum wage more than a day’s pay to access our parks",
+      "note": "The Daily Beast quoting their Medium post as a candidate, on drilling rights on public lands.",
+      "subjects": [
+        "drilling rights",
+        "public lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e5a7237dc52029a588c230f4cfa3ee9064ad577105781203dbce5056eaaf941a",
+      "kind": "own-words",
+      "url": "https://www.warren.senate.gov/newsroom/press-releases/senator-warren-delivers-floor-speech-on-trump-expansion-of-offshore-drilling",
+      "date": "2018-01-11",
+      "date_precision": "day",
+      "passage": "I rise today to discuss the Trump Administration’s recent proposal to expand offshore drilling to more than 90% of U.S. waters.",
+      "note": "Senate floor speech, posted on their Senate site, about expanding offshore drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "02853d7d42a7eae21d2966bd3a5194ce8acc4dd50458e8b009f1d7774b3f3827",
+      "kind": "own-words",
+      "url": "https://www.warren.senate.gov/newsroom/press-releases/senator-warren-delivers-floor-speech-on-trump-expansion-of-offshore-drilling",
+      "date": "2018-01-11",
+      "date_precision": "day",
+      "passage": "This handout to Big Oil executives puts short-term corporate profits ahead of the long-term health and livelihood of America’s coastal families and ignores the growing threat posed by climate change.",
+      "note": "Senate floor speech, posted on their Senate site, about the offshore drilling proposal.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c9b1b236576a98bd42322e82141f825d620aaad9174fa083b9a90f79588bdaa8",
+      "kind": "own-words",
+      "url": "https://www.warren.senate.gov/newsroom/press-releases/icymi-in-floor-speech-warren-joins-democrats-in-fighting-trumps-attack-on-clean-energy-giveaway-to-big-oil-billionaires",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "passage": "It lets “Big Oil and Gas” companies off the hook on following our environmental laws and regulations, and those are the rules that make sure that you have clean air to breathe and clean water to drink.",
+      "note": "Senate floor speech on ending the national energy emergency order, on oil and gas companies.",
+      "subjects": [
+        "energy emergency",
+        "oil and gas rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2532,6 +2636,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Elizabeth Warren\" Massachusetts U.S. Senate oil gas drilling energy production: finished",
+        "6 pages listed, 5 opened, 1 would not open",
+        "blocked: https://hartenergy.com/news/elizabeth-warren-wants-drilling-mining-banned-federal-lands-179187"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -3280,6 +3280,111 @@
           "sha256": "edd787bc2084b9a0c9fecbe0606040dbad21a69b067ec5ba899e8bd29c2505f6"
         }
       }
+    },
+    {
+      "id": "59609583dcf845fe217cfb867e2cdfd20052f6f87477faa9f25bf49f4bfc7cca",
+      "kind": "own-words",
+      "url": "https://omar.house.gov/media/press-releases/rep-omar-and-sen-sanders-introduce-legislation-repeal-corporate-welfare-fossil",
+      "date": "2025-07-25",
+      "date_precision": "day",
+      "passage": "For decades, Big Oil has raked in billions in taxpayer handouts while destabilizing our climate. The End Polluter Welfare Act will finally hold polluters accountable and eliminate these harmful subsidies once and for all.",
+      "note": "Press release on omar.house.gov quoting their on the End Polluter Welfare Act, as U.S. Representative.",
+      "subjects": [
+        "fossil fuel subsidies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5525579ff3dd81a6ab356a6341534511e78df704f72d71712466e288ade92f05",
+      "kind": "own-words",
+      "url": "https://omar.house.gov/media/press-releases/rep-omar-and-sen-sanders-introduce-legislation-end-corporate-welfare-fossil-0",
+      "date": "2024-05-24",
+      "date_precision": "day",
+      "passage": "With the End Polluter Welfare Act, we're putting a stop to these subsidies that accelerate environmental devastation.",
+      "note": "Press release on omar.house.gov quoting their on the End Polluter Welfare Act, as U.S. Representative.",
+      "subjects": [
+        "fossil fuel subsidies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3e6c6686635ed38bd03903aabadd7f1ee157b42c8ddd6625e9e7e8f645d6b1f9",
+      "kind": "own-words",
+      "url": "https://www.commondreams.org/news/2022/03/10/omar-explains-why-she-voted-against-congressional-ban-russian-oil-imports",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "passage": "I am also gravely concerned that this ban will mean ramping up domestic oil production,",
+      "note": "Statement reported by Common Dreams on their vote on a ban on Russian energy imports, as U.S. Representative.",
+      "subjects": [
+        "domestic oil production",
+        "Russian oil imports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e210435708e90fce4871db8dd2348983ff926bd869be159e0f8a6f3a88238c2a",
+      "kind": "own-words",
+      "url": "https://www.commondreams.org/news/2022/03/10/omar-explains-why-she-voted-against-congressional-ban-russian-oil-imports",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "passage": "One thing that is very clear is that our dependence on oil means a dependence on tyrants, and this has always been true.",
+      "note": "Statement reported by Common Dreams on their vote on a ban on Russian energy imports, as U.S. Representative.",
+      "subjects": [
+        "oil dependence",
+        "Russian oil imports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a29eb18d1ba4fe27aa39f903a07dfb85ae33707dd9bf1ca0ef96c6984ad9db1b",
+      "kind": "record",
+      "url": "https://d12t4t5x3vyizu.cloudfront.net/tlaib.house.gov/uploads/2023/09/9.14.23_Fossil-Fuel-Phase-Down-Congressional-Letter_Updated_Final2.pdf",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "we write to urge you to phase out oil and gas production on federal lands and waters by 2030.",
+      "act": "signed",
+      "motion": "Letter of House members to the President on oil and gas production on federal land and waters",
+      "note": "Signed as a U.S. Representative, one of the members named at the end of the letter. It asks the President to phase out oil and gas production on federal lands and waters by 2030, and for a five-year offshore plan with no new leases.",
+      "subjects": [
+        "phase out existing oil and gas production",
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3395,6 +3500,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ilhan Omar\" Minnesota Congress oil gas drilling energy production: finished",
+        "6 pages listed, 5 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/171628/ilhan-omar/29/energy?s=date"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

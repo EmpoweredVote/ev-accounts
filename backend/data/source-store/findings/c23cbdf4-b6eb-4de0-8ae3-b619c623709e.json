@@ -635,6 +635,89 @@
           "sha256": "82fef35c6d7be96f67fc27a75c72bac626fbd7d8717b4fbfeceb180226868003"
         }
       }
+    },
+    {
+      "id": "5f50dbef12b931dcf67050e3c7c2fe19e9f601023d8902ffec6782e4975194ad",
+      "kind": "own-words",
+      "url": "https://pahouse.com/InTheNews/Opinion/?id=141342",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "passage": "Pennsylvania, meanwhile, is the only major gas-producing state without a severance tax on natural gas.",
+      "note": "Their op-ed in Roxborough Review and others on a natural gas severance tax, as state representative.",
+      "subjects": [
+        "severance tax",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "88e2759961a9cc77b25323d19dedf8e753cad0bc9ddcd00af56d1bf15f51204d",
+      "kind": "own-words",
+      "url": "https://pahouse.com/InTheNews/Opinion/?id=141342",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "passage": "That is why I am introducing legislation, alongside Representative Chris Pielli of Chester County, to finally establish a fair severance tax on natural gas in Pennsylvania.",
+      "note": "Their op-ed in Roxborough Review and others on a natural gas severance tax, as state representative.",
+      "subjects": [
+        "severance tax",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "961349416dada42a5e1f8ad2d893fc49943848896691b33d0349418c111b982e",
+      "kind": "own-words",
+      "url": "https://www.pahouse.com/InTheNews/NewsRelease/?id=141354",
+      "date": "2025-12-09",
+      "date_precision": "day",
+      "passage": "Pennsylvania has been getting ripped off while gas is pulled from our ground and profits flow out of state. A severance tax is common sense and ensures that money is invested back into our schools, infrastructure and communities.",
+      "note": "Quoted in House Democrats news release on the natural gas severance tax bill, as state representative.",
+      "subjects": [
+        "severance tax",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "625a2b8e096d75d67caa5abff6a528c17f5b793aea7eade0155b93322637f3e3",
+      "kind": "own-words",
+      "url": "https://pahouse.com/InTheNews/Opinion/?id=141610",
+      "date": "2025-12-22",
+      "date_precision": "day",
+      "passage": "After I called for a common-sense severance tax on natural gas, Big Oil and Gas did what they always do.",
+      "note": "Their op-ed on pahouse.com responding to critics of the natural gas severance tax, as state representative.",
+      "subjects": [
+        "severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -802,6 +885,21 @@
       "found": 0,
       "at": "2026-12-23T22:55:40.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tarik Khan\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/71563/race/1958/election/948"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

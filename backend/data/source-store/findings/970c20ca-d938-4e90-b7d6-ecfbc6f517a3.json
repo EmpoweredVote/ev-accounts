@@ -2250,6 +2250,110 @@
         "fetched_at": "2026-12-27T00:20:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e56026c24267e2934652b81f8a3ccb40f4a78c79d334a292e4a3c52f0114b6c8",
+      "kind": "own-words",
+      "url": "https://scalise.house.gov/press-releases/Scalise-Applauds-Trumps-Strong-5-Year-Offshore-Leasing-Plan",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "“I applaud President Trump and Secretary Burgum for this strong 5-year offshore leasing plan that will create more high-paying American jobs, lower energy costs for hardworking families and small businesses, and bolster our national security while helping our allies reduce their dependence on hostile nations for their energy.",
+      "note": "Statement on their House site about the Interior Department's five-year offshore leasing plan, as Majority Leader.",
+      "subjects": [
+        "offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c41cd7307a26ba063189652d55a8286b9ac87b0c190b2702832cba8f8d6833b6",
+      "kind": "own-words",
+      "url": "https://scalise.house.gov/press-releases/Scalise-Makes-American-Energy-a-Priority,-Introduces-the-Lower-Energy-Costs-Act",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Importantly for Louisiana, this package includes my bill – the BREEZE Act – to increase the revenue our state receives from oil and gas exploration and production in the Gulf and create the framework to receive revenue from future offshore wind development.",
+      "note": "Statement on their House site on introducing the Lower Energy Costs Act, as Majority Leader, about Gulf oil and gas revenue.",
+      "subjects": [
+        "offshore drilling",
+        "revenue sharing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "96d8818bc9f5c32ed2c1e821d3a3b181214928558a4fa62de861d0df53cc86e7",
+      "kind": "own-words",
+      "url": "https://scalise.house.gov/media/press-releases/steve-scalise-louisiana-joe-bidens-war-oil-very-bad-news",
+      "date": "2021-02-02",
+      "date_precision": "day",
+      "passage": "Nearly 20% of our nation's domestically produced oil and natural gas comes from the Gulf of Mexico, and the majority of that energy is produced off the coast of Louisiana.",
+      "note": "Op-ed in The Advocate, as House Republican Whip, on the executive order banning new oil and gas leasing on federal lands and waters.",
+      "subjects": [
+        "leasing ban",
+        "Gulf of Mexico"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f084a13bc3b6d3a8c59d1abbb8890620b4503f79adaf239d9d9c43c765770737",
+      "kind": "own-words",
+      "url": "https://scalise.house.gov/media/press-releases/steve-scalise-louisiana-joe-bidens-war-oil-very-bad-news",
+      "date": "2021-02-02",
+      "date_precision": "day",
+      "passage": "By heavily restricting American energy exploration and production, Biden will ship millions of jobs from energy-producing states like Louisiana to Middle Eastern countries and adversaries like Russia, who emit carbon at dramatically higher rates than us.",
+      "note": "Op-ed in The Advocate, as House Republican Whip, on limits on federal oil and gas exploration.",
+      "subjects": [
+        "oil and gas production",
+        "leasing ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c8b259f4f97a127e6300ddcd58a5ad3494a2d82a3ba9d22335ae63883f49eea5",
+      "kind": "own-words",
+      "url": "https://scalise.house.gov/press-releases/Scalise%3A-House-GOP-Standing-Up-To-Biden%E2%80%99s-Anti-American-Energy-Agenda",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "And so when you look at, you know, if he's worried about carbon footprints, there is no lower carbon footprint to produce oil in the world than in the Gulf of Mexico. We should be doing more projects like that, not fewer.",
+      "note": "Quoted remarks on their House site about oil production in the Gulf of Mexico.",
+      "subjects": [
+        "Gulf of Mexico",
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2304,6 +2408,20 @@
       "found": 5,
       "at": "2026-12-22T23:50:45.225Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Steve Scalise\" Louisiana Congress oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

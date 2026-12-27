@@ -1295,6 +1295,48 @@
         "fetched_at": "2026-12-24T23:15:52.099Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "87add2e4884cf1354650cbe3886bb26419adcf24b59f499e1b232644e14d99b1",
+      "kind": "own-words",
+      "url": "https://rivas.house.gov/media/press-releases/congresswoman-luz-rivas-introduces-bill-protect-public-health-and-our",
+      "date": "2026-08-06",
+      "date_precision": "day",
+      "passage": "My Methane Pollution Accountability Act holds oil and gas companies accountable for their harmful practices to minimize the pollutants being leaked into environmental justice communities like ours.",
+      "note": "Their office press release on introducing a bill on methane from oil and gas operations, as a Representative.",
+      "subjects": [
+        "oil and gas methane",
+        "royalties"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0d4f656a1c4f858996a6e563456d752f93b1bc9f9aaf529372ed453032a682c3",
+      "kind": "own-words",
+      "url": "https://rivas.house.gov/media/press-releases/congresswoman-luz-rivas-introduces-bill-protect-public-health-and-our",
+      "date": "2026-08-06",
+      "date_precision": "day",
+      "passage": "The Methane Pollution Accountability Act requires oil and gas operators with leases on federal land or the Outer Continental Shelf to pay royalties on all methane gas that is consumed or lost by venting, flaring, or other negligent methods.",
+      "note": "Background text on their office website, describing their bill on royalties for gas from federal leases.",
+      "subjects": [
+        "royalties",
+        "federal leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1430,6 +1472,20 @@
       "found": 2,
       "at": "2026-12-24T23:15:52.099Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Luz Maria Rivas\" California Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1459,6 +1459,47 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "4d0009425ed6be06b59bf211e8cd1f2f87f5131e30b2a883886ca70479c6eec7",
+      "kind": "own-words",
+      "url": "https://picayuneitem.com/?p=153263",
+      "date": "2025-03",
+      "date_precision": "month",
+      "passage": "By overturning this rule, we are unleashing American energy and ensuring a stronger, more secure future.",
+      "note": "Quoted in the Picayune Item on S.J. Res. 11 overturning a BOEM rule on Outer Continental Shelf energy production, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e76461b22fa712b11cc3e4ca582ff8af61066db9aeea684d2d9da9256ed748ee",
+      "kind": "own-words",
+      "url": "https://picayuneitem.com/?p=153263",
+      "date": "2025-03",
+      "date_precision": "month",
+      "passage": "The Biden administration’s misguided rule was a disaster for our energy producers, driving up family costs and making us more reliant on foreign adversaries.",
+      "note": "Quoted in the Picayune Item on the BOEM rule on Outer Continental Shelf energy production, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1509,6 +1550,20 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.230Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Ezell\" Mississippi Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

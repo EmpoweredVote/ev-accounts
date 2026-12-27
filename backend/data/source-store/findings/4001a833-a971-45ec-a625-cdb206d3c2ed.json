@@ -825,6 +825,27 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c4dd8aff5c7d883b28e4ce5a280edf43b495a6b79ab23f3cafd0f27a6e271dee",
+      "kind": "own-words",
+      "url": "https://www.votelujan.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "John supports Texas’ vital oil and gas industry, knowing it’s the backbone of our economy and key to lowering energy costs. He will work to help them increase supply, create good Texas jobs, and bring down gas prices.",
+      "note": "Text of their campaign site issues page on the oil and gas industry, as candidate.",
+      "subjects": [
+        "oil and gas industry",
+        "increase supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -919,6 +940,21 @@
       "found": 7,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Lujan\" Texas state representative oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/29201/race/6693/election/871"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1252,6 +1252,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6a2566039e5cc5c1b8ccfd54656e847dfa0ecdbb488cc1cac8bedd134ab997e1",
+      "kind": "own-words",
+      "url": "https://www.billreineke.com/on-this-issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Bill is for an all-of-the-above approach to energy to ensure that Ohio is an energy producer.",
+      "note": "Their campaign site (billreineke.com), energy independence section, as state senator.",
+      "subjects": [
+        "all of the above",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1359,6 +1380,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bill Reineke\" Ohio state senator oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

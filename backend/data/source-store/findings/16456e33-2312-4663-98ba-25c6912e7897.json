@@ -170,6 +170,47 @@
           "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
         }
       }
+    },
+    {
+      "id": "7795a3bb4308d60334a650dc6c293c5405b9de4838eabca419a420b44e83c786",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/race-details/alaska-state-house-district-31-candidates-election-2024/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "My main focus on the committee has been to promote ongoing development for our Alaskan oil & gas fields as well as our mineral assets. Fossil fuels will continue to play a major role in our energy needs, supporting economic stability while we gradually shift towards more sustainable energy programs over time.",
+      "note": "Their answer in Alaska Beacon 2024 voter guide, as state House member and candidate, about oil and gas development and fossil fuels.",
+      "subjects": [
+        "oil and gas development",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "090a451637cf6ca251aab4c6cb943d59991f1789cf3e28dafeee3fac8e464ad4",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/race-details/alaska-state-house-district-31-candidates-election-2024/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I worked hard to get on this committee so that I could promote responsible resource development.",
+      "note": "Their answer in Alaska Beacon 2024 voter guide, as state House member and candidate, about House Resources Committee.",
+      "subjects": [
+        "resource development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -303,6 +344,21 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Maxine Dibert\" Alaska state representative oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/VR18m75XWU-JQNk31hTi8A/28589"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

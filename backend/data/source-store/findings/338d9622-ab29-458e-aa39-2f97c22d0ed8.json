@@ -849,6 +849,87 @@
           "sha256": "6a6af84bcbfd3ec8b6c5a29f34c3441d857fa484b68c8b6e9dacfff5bd8271bd"
         }
       }
+    },
+    {
+      "id": "a5958b4329c91f400182928a2cc9bc2a54282c0e7c30c0ae26f6f9df7b519431",
+      "kind": "own-words",
+      "url": "https://markenget.com/mark-enget-seeks-district-2-state-senate-seat/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Some of my priorities will be energy independence, respecting our federal and state constitutions, reining in wasteful spending, and protecting our children from dangerous ideologies.",
+      "note": "Campaign announcement on markenget.com, State Senate District 2 candidate, on energy independence.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "31cc161edddefd8c48bca1f32df96248f54dc9dbac1c9ee139b6f31bf71c8e45",
+      "kind": "own-words",
+      "url": "https://markenget.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I’ve dedicated 35 years of my life working in the oil industry in a variety of capacities, both internationally and in the United States.",
+      "note": "Campaign site (markenget.com) Energy Independence issue summary.",
+      "subjects": [
+        "oil industry",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a2a7baf6232b9c9f1d34f6a216faf922f13d656b258a397cc5049980e6fcb758",
+      "kind": "own-words",
+      "url": "https://markenget.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Additionally, achieving energy independence is not only a matter of security but also environmental sustainability.",
+      "note": "Campaign site (markenget.com) home page, on energy independence.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2e16026c70cc737cab28a09b94117f206e00d83fd539554616f4568fa36dcf1d",
+      "kind": "own-words",
+      "url": "https://www.minotdailynews.com/news/local-news/2024/01/powers-lake-native-seeks-district-2-senate-seat/",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "Some of my priorities will be energy independence, respecting our federal and state constitutions, reining in wasteful spending, and protecting our children from dangerous ideologies.",
+      "note": "Minot Daily News story on their run for state senate, as candidate.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1034,6 +1115,20 @@
       "found": 2,
       "at": "2026-12-26T23:43:43Z",
       "by": "gun-policy Stage 5 step 58, from a page opened and saved in a visible browser with Chris Andrews present"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark Enget\" North Dakota state senator oil gas coal drilling energy production: finished",
+        "16 pages listed, 16 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ],
   "set_aside": [

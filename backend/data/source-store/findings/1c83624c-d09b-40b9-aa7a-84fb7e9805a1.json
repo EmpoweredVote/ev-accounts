@@ -2193,6 +2193,90 @@
         "fetched_at": "2026-12-27T02:24:54Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0a09f5a5843e3d7f26a778618953299b085e92f7882fb2c100842c2d60766f20",
+      "kind": "own-words",
+      "url": "https://fernandez.house.gov/media/press-releases/leger-fernandez-convenes-new-mexico-leaders-and-experts-discuss-energy",
+      "date": "2021-05-28",
+      "date_precision": "day",
+      "passage": "As we move away from fossil fuel production and to clean energy, we must ensure that the communities that have fueled our economy for decades are not left behind,",
+      "note": "Press release on their office site about energy transition and state oil and gas revenue, as U.S. Representative.",
+      "subjects": [
+        "fossil fuel transition",
+        "oil and gas revenue"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d004b41e124ab92274259b81d6d4992874ecdd33a3ce10d6a2dbc8395a03657f",
+      "kind": "own-words",
+      "url": "https://fernandez.house.gov/media/press-releases/rep-leger-fernandez-votes-restore-obama-era-protections-against-methane",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We recently enacted some of our own rules to curb methane emission from oil and gas activity.",
+      "note": "House floor remarks in office press release on methane rules for oil and gas, as U.S. Representative.",
+      "subjects": [
+        "methane rules",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "43f63ddf7f7805d0e6f03190bffeac77d5028778965626a444bf7a73fdeb9f9c",
+      "kind": "own-words",
+      "url": "https://fernandez.house.gov/media/press-releases/rep-leger-fernandez-votes-restore-obama-era-protections-against-methane",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Because taking action at the federal level is reasonable, it’s common-sense.",
+      "note": "House floor remarks in office press release on federal methane limits for oil and gas, as U.S. Representative.",
+      "subjects": [
+        "federal limits",
+        "methane"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e22da49256393b282d18e5b85dc6058f14ef8da1c6cf41116df33597f2be22e6",
+      "kind": "own-words",
+      "url": "https://fernandez.house.gov/media/press-releases/icymi-rep-leger-fernandez-gets-orphaned-wells-cleanup-and-jobs-act-passed",
+      "date": "2021-06-02",
+      "date_precision": "day",
+      "passage": "Because these bonds are too low, it’s too easy for them to walk away,",
+      "note": "Quoted in Santa Fe New Mexican coverage on office site about bonding for oil and gas wells, as U.S. Representative.",
+      "subjects": [
+        "well bonding",
+        "orphaned wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2348,6 +2432,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Teresa Leger Fernandez\" New Mexico Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

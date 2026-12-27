@@ -2783,6 +2783,109 @@
           "sha256": "fe9b72c1fc1b3c0e2392af0280c54bba630247004403147239652587523d3300"
         }
       }
+    },
+    {
+      "id": "e1680d0045d588e30ef61ad742d2c0d43334516a9086b39c4eb75a8ac4254033",
+      "kind": "own-words",
+      "url": "https://reschenthaler.house.gov/issues/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "As a member of the House Energy Action Team, I am on the front lines fighting against radical proposals that would kill our coal, oil, and natural gas industries and the family-sustaining jobs in southwestern Pennsylvania that go with them.",
+      "note": "Energy issues page of their House site.",
+      "subjects": [
+        "coal",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ca541c2229cfc26509b12ec02e89cce81428995cdf0d941d5058bb1fc55ad575",
+      "kind": "own-words",
+      "url": "https://reschenthaler.house.gov/media/press-releases/reschenthaler-manages-rule-debate-on-hr-1-the-lower-energy-costs-act",
+      "date": "2023-03",
+      "date_precision": "month",
+      "passage": "H.R. 1 unleashes American energy and immediately lower costs for families by resuming lease sales on federal lands and waters, repealing fee increases on energy production, and ending the moratorium on coal leasing.",
+      "note": "House floor remarks on the rule for H.R. 1, the Lower Energy Costs Act.",
+      "subjects": [
+        "lease sales",
+        "coal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1bb357e065e21c82fa28c34ad9fad7b6152b026e41b858813d9537f8a4723c90",
+      "kind": "own-words",
+      "url": "https://reschenthaler.house.gov/media/press-releases/reschenthaler-manages-rule-debate-on-hr-1-the-lower-energy-costs-act",
+      "date": "2023-03",
+      "date_precision": "month",
+      "passage": "Additionally, H.R. 1 strengthens America’s critical mineral supply, prohibits a moratorium on hydraulic fracking, and streamlines the permitting process.",
+      "note": "House floor remarks on the rule for H.R. 1, the Lower Energy Costs Act.",
+      "subjects": [
+        "fracking",
+        "permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3820bb0845c8cc30961234485d46465abd958c7edc3df73097baf6b64b5bd835",
+      "kind": "own-words",
+      "url": "https://reschenthaler.house.gov/media/press-releases/reschenthaler-manages-rule-debate-on-energy-week-measures",
+      "date": "2024-03-20",
+      "date_precision": "day",
+      "passage": "In addition, H.R. 1121 will block the president from declaring a moratorium on hydraulic fracturing.",
+      "note": "House floor remarks on the rule for energy week measures.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97bef4491908b392609aad9bbc57e00d7a4a80a06c863aec8e1ba3cb659c95d3",
+      "kind": "own-words",
+      "url": "https://reschenthaler.house.gov/media/press-releases/reschenthaler-manages-rule-debate-on-energy-week-measures",
+      "date": "2024-03-20",
+      "date_precision": "day",
+      "passage": "That’s why, this week, House Republicans will block his ability to ban fracking and do irreparable harm to American workers.",
+      "note": "House floor remarks on the rule for energy week measures.",
+      "subjects": [
+        "fracking ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2877,6 +2980,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.214Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Guy Reschenthaler\" Pennsylvania Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

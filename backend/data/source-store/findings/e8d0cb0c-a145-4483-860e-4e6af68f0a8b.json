@@ -417,6 +417,69 @@
         "fetched_at": "2026-12-27T04:54:50Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "79ddb56de145e35b9f64f224c2e1775a96298067483903c1c7b3bf5112616099",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/arkansas-ag-biden-green-energy-plan-nothing-more-than-hope-and-a-prayer",
+      "date": "2021-03-25",
+      "date_precision": "day",
+      "passage": "Essentially, President Biden, with the stroke of a pen, canceled new oil and gas leases in the Gulf of Mexico and Alaska and Western states -- new oil and gas leases on federal lands and water.",
+      "note": "Fox Business interview on the federal oil and gas leasing ban, as Arkansas attorney general.",
+      "subjects": [
+        "federal leasing",
+        "oil and gas leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "190ae6d6a9c145ad0fee9c6950e95c3f5a4fca13dd7c46b19dc6bc50f5c0ed3a",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/arkansas-ag-biden-green-energy-plan-nothing-more-than-hope-and-a-prayer",
+      "date": "2021-03-25",
+      "date_precision": "day",
+      "passage": "This Biden ban on new oil and gas leases on federal lands and water hurts Arkansas jobs.",
+      "note": "Fox Business interview on the federal oil and gas leasing ban, as Arkansas attorney general.",
+      "subjects": [
+        "federal leasing",
+        "oil and gas leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "803f5a15d81b06b8db9786bcfc499f21aff484185650a0e65b113ed65231b95e",
+      "kind": "own-words",
+      "url": "https://ed88radio.com/news-2/tag/Oil+and+Gas+Ban",
+      "date": "2021-06-30",
+      "date_precision": "day",
+      "passage": "“Today the courts confirmed that President Biden overreached and that his authority has limits,” said Attorney General Rutledge.",
+      "note": "Statement on Ed 88 Radio after court blocked the oil and gas leasing moratorium, as Arkansas attorney general.",
+      "subjects": [
+        "federal leasing",
+        "drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -515,6 +578,21 @@
       "found": 5,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Leslie Rutledge\" Arkansas Lieutenant Governor oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://oversightdemocrats.house.gov/sites/evo-subsites/democrats-oversight.house.gov/files/documents/Arkansas%20AG%20Rutledge%20Written%20Testimony%2026%20February%202015.pdf"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

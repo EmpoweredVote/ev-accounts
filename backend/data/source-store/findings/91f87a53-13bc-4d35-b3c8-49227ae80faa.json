@@ -2421,6 +2421,69 @@
         "fetched_at": "2026-12-24T14:01:27Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5d552fb47b8e0b5cc3ea783a728b9e881c89d21f0c1a6034e5ff083feb534958",
+      "kind": "own-words",
+      "url": "https://www.rosen.senate.gov/es/?p=15342",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "Unproductive oil and gas drilling would only harm Northern Nevada’s tourism economy and keep this natural treasure from generations of future Nevadans.",
+      "note": "Quoted in a release on the Ruby Mountains Protection Act, as U.S. Senator.",
+      "subjects": [
+        "Ruby Mountains",
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4dba81f6c6dae510cd599dcf72afb1a9b9a7990cfe8eb8d6cc68560b20e9c16e",
+      "kind": "own-words",
+      "url": "https://www.rosen.senate.gov/?p=10026",
+      "date": "2023-08-23",
+      "date_precision": "day",
+      "passage": "It is imperative that the Ruby Mountains and the Ruby Marshes receive a higher level of protection to further safeguard these remarkable public spaces from development, and we strongly urge you to expedite the withdrawal of these areas from oil and gas leasing",
+      "note": "Letter to the Interior Secretary signed with another senator, on withdrawing Ruby Mountains from leasing. Signed paper.",
+      "subjects": [
+        "Ruby Mountains",
+        "leasing withdrawal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ed6bc2190e23eb31fd4cf437348116941fcbfd585fe74b1790349c04d1e563de",
+      "kind": "own-words",
+      "url": "https://www.cortezmasto.senate.gov/news/press-releases/at-senate-energy-and-natural-resources-hearing-cortez-masto-calls-out-oil-and-gas-companies-for-putting-profits-over-consumers",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "passage": "Let me just say this. It is false to lay blame on the Biden administration’s energy policies as the cost and the cause for the high gas prices that currently facing Americans right now.",
+      "note": "Their remarks at a Senate Energy and Natural Resources hearing on oil and gas production and permits, as U.S. Senator.",
+      "subjects": [
+        "drilling permits",
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2554,6 +2617,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Catherine Cortez Masto\" Nevada U.S. Senate oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/69579/catherine-cortez-masto/104/oil-and-gas?p=1&s=date"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

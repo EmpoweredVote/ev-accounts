@@ -4488,6 +4488,70 @@
           "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
         }
       }
+    },
+    {
+      "id": "5ac96a2a0f7d2a7a7546d63507580ce7b477a48466c03e687495dde39dcc0414",
+      "kind": "own-words",
+      "url": "https://sd27.senate.ca.gov/node/25",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Following the catastrophic Aliso Canyon methane leak, Stern became a leading advocate for the facility’s closure, stronger oversight of oil and gas operations and accountability for communities exposed to pollution. He has pursued legislation to reduce methane emissions throughout the oil and gas supply chain, including emissions associated with fuels imported into California.",
+      "note": "Biography page on Senator Stern's office site, about oil and gas oversight and methane, as state senator.",
+      "subjects": [
+        "oil and gas oversight",
+        "methane",
+        "Aliso Canyon"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "398ad4e191b4a4baa3236768563d74385db9b0d1bcb388e38aa500e3cf2ae629",
+      "kind": "own-words",
+      "url": "https://democrats.senate.ca.gov/senator/stern",
+      "date": "2026-11-23",
+      "date_precision": "day",
+      "passage": "Amid global fuel supply disruptions, the impasse underscores the urgency of practical action to reduce dependence on volatile oil and gas markets, rather than waiting for international consensus.",
+      "note": "Post on Senate Democratic Caucus page for Senator Stern, on COP31 and reducing dependence on oil and gas, as state senator.",
+      "subjects": [
+        "oil and gas dependence",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "eb6681d73e829193e307c6aaa9deec730cceb50389ad58231c800fd221950980",
+      "kind": "own-words",
+      "url": "https://sd27.senate.ca.gov/node/327",
+      "date": "2019-11-21",
+      "date_precision": "day",
+      "passage": "This week’s actions by the Governor and his newly overhauled CalGEM at the Resources Agency will help rebuild trust with communities living on the front lines of oil and gas extraction, while demonstrating to the thousands of Californians employed in petroleum that we are not playing politics with energy policy— this work is too serious. We are a global leader in clean energy but we are also the third largest consumer of petroleum in the world. If we are going to rationalize these two realities, it is precisely this kind of cautious, evidence-based decision-making we need.",
+      "note": "Statement on their Senate office site about the governor's moratorium on fracking and steam-injected oil well permits, as senator.",
+      "subjects": [
+        "fracking moratorium",
+        "oil well permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4636,6 +4700,20 @@
       "found": 0,
       "at": "2026-12-27T03:04:42Z",
       "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Henry Stern\" California state senator oil gas drilling energy production: finished",
+        "9 pages listed, 9 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

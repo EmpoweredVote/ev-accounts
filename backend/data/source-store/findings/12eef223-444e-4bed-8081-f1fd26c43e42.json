@@ -1694,6 +1694,110 @@
           "sha256": "f8ddb838f704eed1e8bbbd645341d140fe8151e19a4d3183aa6a52d14b978dad"
         }
       }
+    },
+    {
+      "id": "fc694428e20d4545aa4a12f9fcba078e13edcbf22c65caef019767a1f95862a0",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/news/morgan-griffith-energy-production-means-energy-security",
+      "date": "2019-09-23",
+      "date_precision": "day",
+      "passage": "“All of the above” energy policies supporting production mean the Federal Government does not smother coal under blankets of regulation.",
+      "note": "Griffith column in Augusta Free Press on energy production, as representative.",
+      "subjects": [
+        "coal",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ebf15ced3795926f57ce39e9522419355ff4714394b902c78a5090de94f8181a",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/news/morgan-griffith-energy-production-means-energy-security",
+      "date": "2019-09-23",
+      "date_precision": "day",
+      "passage": "In contrast, I have championed, and the Trump Administration has implemented, the lifting of burdensome regulations from coal production.",
+      "note": "Same column, on coal production rules.",
+      "subjects": [
+        "coal production",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f8190ad90c2dbf70070d188e339cd9fcb5a4b6c57599b875c2a53884e9798a41",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/news/morgan-griffith-democrats-target-natural-gas",
+      "date": "2021-10-03",
+      "date_precision": "day",
+      "passage": "Since taking office in January, the Biden Administration has made it harder for the American energy sector by actions such as suspending new oil and gas leasing on federal lands, ending the Keystone XL pipeline, and rejoining the Paris climate agreement.",
+      "note": "Griffith column in Augusta Free Press on natural gas, as representative.",
+      "subjects": [
+        "oil and gas leasing",
+        "federal lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f102636d4f954bdf4e66b62bd1de686c99dcb2eb19ff9d8e0d6189dad38d2982",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/news/morgan-griffith-americas-energy-future-depends-on-research/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "When it comes to the types of energy a national energy policy should encourage, “all of the above” is the right answer.",
+      "note": "Griffith column in Augusta Free Press on energy research, as representative.",
+      "subjects": [
+        "all of the above",
+        "energy policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f3619a9c50990ada2794ccd41cdbb516640b935c778a7ffbe70d061030619cd9",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/news/morgan-griffith-americas-energy-future-depends-on-research/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "It’s also why I testified before the House Appropriations Committee Subcommittee on Energy and Water, urging increased funding for research on fossil fuels.",
+      "note": "Same column, on fossil fuel research funding.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1760,6 +1864,20 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.226Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Morgan Griffith\" Virginia Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

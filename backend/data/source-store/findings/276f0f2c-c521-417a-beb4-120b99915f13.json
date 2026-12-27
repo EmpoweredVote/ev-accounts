@@ -2627,6 +2627,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ebb02fa8b3ec0a9ecc5d80700c7eb9e91c785a4dd10327450439ebdb865045e4",
+      "kind": "own-words",
+      "url": "https://escobar.house.gov/uploadedfiles/2.2021_climate_crisis_advisory_committee_intro_and_bios.pdf",
+      "date": "2021-02",
+      "date_precision": "month",
+      "passage": "Repealing unnecessary tax breaks for the oil and gas industry.",
+      "note": "Their office climate advisory committee document, listing their climate priorities for the 117th Congress, as U.S. Representative.",
+      "subjects": [
+        "oil and gas tax breaks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a22353e2cc117448d5c7c134abdfb87f7fbba046a509553e50a101d1f4bf7d8d",
+      "kind": "own-words",
+      "url": "https://escobar.house.gov/uploadedfiles/2.2021_climate_crisis_advisory_committee_intro_and_bios.pdf",
+      "date": "2021-02",
+      "date_precision": "month",
+      "passage": "Investing in communities and workers historically dependent on oil and gas.",
+      "note": "Their office climate advisory committee document, listing their climate priorities for the 117th Congress, as U.S. Representative.",
+      "subjects": [
+        "oil and gas communities"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2683,6 +2723,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Veronica Escobar\" Texas Congress oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/99345/veronica-escobar/29/energy"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

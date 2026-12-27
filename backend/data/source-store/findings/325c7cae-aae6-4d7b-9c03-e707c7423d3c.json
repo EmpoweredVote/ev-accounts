@@ -2000,6 +2000,67 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6c9a77f59bec06270dd85c05c1e64f078472e6ca40e4b9d75a21a846876a6b6c",
+      "kind": "own-words",
+      "url": "https://susielee.house.gov/media/press-releases/congresswoman-lee-stands-big-oil-gas-slams-speculative-leasing-practices",
+      "date": "2024-04-17",
+      "date_precision": "day",
+      "passage": "Another way to describe [it] is more simply just waste, or a boondoggle, or a drill to nowhere. Ultimately, no matter what you call it, it's an unacceptable economic and environmental burden on the people in the places we represent, and one borne by Nevadans most of all.",
+      "note": "Quoted in their House press release on remarks at a Natural Resources Committee markup, on speculative oil and gas leasing.",
+      "subjects": [
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9bf679f3128f4bb9b5c50430f0acd7d63c4e4e33fc5b228b3e438ba1884fa161",
+      "kind": "own-words",
+      "url": "https://susielee.house.gov/media/press-releases/lee-cortez-masto-introduce-bicameral-bill-limit-speculative-oil-and-gas-leasing",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "passage": "Over eighty percent of Nevada lands are public lands, with very limited oil and gas resources. Companies are leasing our public lands for pennies on the dollar, ten years at a time.",
+      "note": "Quoted in their House press release introducing the End Speculative Oil and Gas Leasing Act, on federal leasing in Nevada.",
+      "subjects": [
+        "oil and gas leasing",
+        "public lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "36543b1a6518a08322074dae29229cb509f1384ca9782fe26d9d060952cd7f97",
+      "kind": "own-words",
+      "url": "https://susielee.house.gov/media/press-releases/rep-susie-lee-introduces-bicameral-bill-promote-appropriate-land-use-management",
+      "date": "2021-05-04",
+      "date_precision": "day",
+      "passage": "While over sixty percent of Nevada consists of public lands managed by BLM, there are actually very few productive oil and gas formations.",
+      "note": "Quoted in their House press release introducing the End Speculative Oil and Gas Leasing Act, on leasing of Nevada public lands.",
+      "subjects": [
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2090,6 +2151,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Susie Lee\" Nevada Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

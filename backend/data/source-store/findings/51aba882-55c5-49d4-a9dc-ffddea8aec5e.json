@@ -217,6 +217,27 @@
         "fetched_at": "2026-12-24T04:43:46Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "54f913f481a0d65703ff9ead77000cce753ca8b201d4929d42061bc0dcdea718",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/voter-guides/contests/alaska-house-district-35-2/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I believe in an “All In” energy policy that includes investment in base power sources like natural gas. At the same time, we should be expanding our use of renewable energy including wind and solar.",
+      "note": "Their answer in the Alaska Beacon 2026 voter guide, House District 35, about energy costs (first answer listed, before the next candidate's; their name label is cut off in the passage).",
+      "subjects": [
+        "natural gas",
+        "all-in energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -351,6 +372,23 @@
       "found": 0,
       "at": "2026-12-24T10:34:43.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ashley Carrick\" Alaska state representative oil gas drilling energy production: finished",
+        "5 pages listed, 2 opened, 3 would not open",
+        "blocked: https://alaskabeacon.com/voter-guides/contests/2026-house-district-35/",
+        "blocked: https://www.billtrack50.com/public/scorecard/bill-score/VR18m75XWU-JQNk31hTi8A",
+        "blocked: https://ballotpedia.org/Ashley_Carrick"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

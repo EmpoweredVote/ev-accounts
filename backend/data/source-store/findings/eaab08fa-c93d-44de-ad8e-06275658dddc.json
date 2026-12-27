@@ -1692,6 +1692,68 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a4f57270992f4246b5ce7f641072ffcd8b9a2c563d6e0975d305b7244f885eb8",
+      "kind": "own-words",
+      "url": "https://www.coons.senate.gov/?p=13351",
+      "date": "2018-01-18",
+      "date_precision": "day",
+      "passage": "The Trump Administration’s proposal, released earlier this month, to revisit the offshore drilling program three years ahead of schedule and potentially expand oil and gas drilling in the Atlantic is shortsighted. This decision ignores the input of both scientists and coastal residents and unnecessarily jeopardizes the environmental and economic well-being of the entire East Coast, including the First State.",
+      "note": "Joint statement with another senator in a Senate press release on offshore oil and gas leasing off Delaware, as senator.",
+      "subjects": [
+        "offshore drilling",
+        "Atlantic leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b9b0bbebdc8528413ce6f4e845466f78f3ea1b32f90a460c12562ce17f1c431a",
+      "kind": "own-words",
+      "url": "https://www.coons.senate.gov/?p=13351",
+      "date": "2018-01-18",
+      "date_precision": "day",
+      "passage": "An oil spill off our coast would be devastating, resulting in severe environmental and financial costs that would last for generations.",
+      "note": "Joint statement with another senator in a Senate press release on offshore drilling off Delaware, as senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e3aa2fe6f2c337e5a168602ba054a9fa7973dff0d80a35f0823f4ccea667a330",
+      "kind": "own-words",
+      "url": "https://www.coons.senate.gov/about/priorities/energy?all=true",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Senator Coons believes we must invest in an all-of-the-above energy strategy that includes wind, solar, and energy storage. He understands that oil and gas continue to play an important role in our energy production, but has concerns about expanding into new areas of oil and gas development, particularly off of the coast of Delaware.",
+      "note": "Energy priorities page of the senator's office site (third person), as senator.",
+      "subjects": [
+        "offshore drilling",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1788,6 +1850,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chris Coons\" Delaware U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

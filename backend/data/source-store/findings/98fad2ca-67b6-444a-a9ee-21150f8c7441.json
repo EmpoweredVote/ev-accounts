@@ -1673,6 +1673,111 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "af8be705859f02813dbf9eec21095c93e9de80beaaa134be3b52e08312df8ba8",
+      "kind": "own-words",
+      "url": "https://www.wemu.org/wemu-news/2025-10-30/state-senator-jeff-irwin-of-ann-arbor-pushes-gas-and-oil-bills-in-michigan-senate",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "My bill increases those fees to the level that such that the oil and gas industry will once again pay for the cost of the programs that facilitate and manage their work here in Michigan.",
+      "note": "Quoted by WEMU-FM on their bill raising oil and gas permit and inspection fees.",
+      "subjects": [
+        "oil and gas fees",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "eebafc247db71dc323048d2e7349c96cad2d6e8941f441d8a4749badfa32fc03",
+      "kind": "own-words",
+      "url": "https://www.michiganpublic.org/politics-government/2013-07-12/state-house-democrats-want-to-tighten-regulations-on-fracking",
+      "date": "2013-07-12",
+      "date_precision": "day",
+      "passage": "We've seen people's wells be poisoned because of the drilling involved in this fracking operation. Because of that, we felt we needed to protect the Great Lakes state, protect Great Lakes water and get the state of the art regulations for fracking here in Michigan.",
+      "note": "Quoted by Michigan Public as a state representative on fracking regulation bills.",
+      "subjects": [
+        "fracking",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d2c0467b241b169b3740037039cc218fa62578adb491ac0bc6b23c2557ae33e5",
+      "kind": "own-words",
+      "url": "https://www.michiganpublic.org/politics-government/2011-11-07/michigan-state-democrats-call-for-fracking-moratorium",
+      "date": "2011-11-07",
+      "date_precision": "day",
+      "passage": "We have a tremendous amount to protect here in Michigan with our surface waters and our Great Lakes",
+      "note": "Quoted by Michigan Public as a state representative on fracking and a proposed moratorium.",
+      "subjects": [
+        "fracking",
+        "moratorium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f9dbd1c883a38004c29e27960318df2babc7b07b66e16c77ea7845aaeb301219",
+      "kind": "own-words",
+      "url": "https://www.michiganpublic.org/post/state-house-democrats-want-regulate-fracking",
+      "date": "2013-07-12",
+      "date_precision": "day",
+      "passage": "We've seen people's wells be poisoned because of the drilling involved in this fracking operation. Because of that, we felt we needed to protect the Great Lakes state, protect Great Lakes water and get the state of the art regulations for fracking here in Michigan.",
+      "note": "Quoted by Michigan Radio on fracking regulation bills, as a state representative.",
+      "subjects": [
+        "fracking",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8ce21421ce1913e9e178e8ac25f86e3044d8fbba13c2541c8ae2aeb49e57de12",
+      "kind": "own-words",
+      "url": "https://www.michiganpublic.org/post/state-house-democrats-want-regulate-fracking",
+      "date": "2013-07-12",
+      "date_precision": "day",
+      "passage": "The business of these companies is to make money, but the business of the state Legislature should be to make sure that when these companies are here in the state operating, that they do so in a way that's safe and that protects our water quality and that protects Great Lakes water from being taken out of the cycle forever.",
+      "note": "Quoted by Michigan Radio on fracking regulation bills, as a state representative.",
+      "subjects": [
+        "fracking",
+        "water use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1816,6 +1921,20 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jeff Irwin\" Michigan state senator oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

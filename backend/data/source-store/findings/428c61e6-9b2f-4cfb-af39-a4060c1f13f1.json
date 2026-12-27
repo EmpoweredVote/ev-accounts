@@ -1848,6 +1848,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d4d83c3db88207f97a537588f3e7f43d2cdac2865712ebaac0700f3bb85aa52f",
+      "kind": "own-words",
+      "url": "https://www.minotdailynews.com/news/local-news/2024/05/energy-committee-focuses-on-natural-gas-pipeline-issues",
+      "date": "2024-05",
+      "date_precision": "month",
+      "passage": "You just do the math on how our oil production and oil revenue is going to be curtailed in the coming biennium if we don’t have a home for this gas.",
+      "note": "Quoted in Minot Daily News on natural gas pipelines and oil production, as state senator.",
+      "subjects": [
+        "oil production",
+        "natural gas pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "924fb606d6a5fd54e63f57ad51a9ca1c0e64b203c5e90c652cc47aac66c0804f",
+      "kind": "own-words",
+      "url": "https://www.minotdailynews.com/news/local-news/2024/05/energy-committee-focuses-on-natural-gas-pipeline-issues",
+      "date": "2024-05",
+      "date_precision": "month",
+      "passage": "We're all about trying to encourage that research and to encourage those companies,",
+      "note": "Quoted in Minot Daily News on research into enhanced oil recovery, as state senator.",
+      "subjects": [
+        "enhanced oil recovery"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1904,6 +1945,20 @@
       "found": 0,
       "at": "2026-12-24T09:10:15.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Hogue\" North Dakota state senator oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

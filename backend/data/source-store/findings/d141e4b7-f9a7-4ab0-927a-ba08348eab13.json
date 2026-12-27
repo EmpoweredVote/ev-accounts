@@ -2793,6 +2793,27 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "eade0046943a64bade89e651d1bb48fe5e6cb6bc2dbb4f3eef82e0d5c35dda50",
+      "kind": "own-words",
+      "url": "https://gooden.house.gov/energy-natural-resources",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Texas resources are essential to achieving American energy dominance and having an all-the-above approach to powering our country creates jobs, lowers costs to consumers, strengthens our national security, and ensures our energy needs are met for generations to come.",
+      "note": "Energy and Natural Resources page of their House site.",
+      "subjects": [
+        "energy dominance",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2836,6 +2857,20 @@
       "found": 5,
       "at": "2026-12-23T08:23:22.215Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lance Gooden\" Texas Congress oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

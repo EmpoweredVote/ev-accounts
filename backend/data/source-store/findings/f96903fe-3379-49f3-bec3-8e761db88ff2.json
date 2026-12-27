@@ -2935,6 +2935,110 @@
           "sha256": "87bc126952d4230b3064e5cc85355a032146c403e7136cc528bfb666820ed747"
         }
       }
+    },
+    {
+      "id": "cd4025b4dd6c63e18dbe1bdd484db222a30e0904cf5907741e610657b898ff38",
+      "kind": "own-words",
+      "url": "https://stauber.house.gov/media/press-releases/stauber-helps-advance-historic-natural-resources-reconciliation-bill",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This portion of the reconciliation bill generates over $18.5 billion in savings for the American taxpayer while also unleashing American energy and mineral dominance.",
+      "note": "Their statement on their House site about the natural resources reconciliation bill, as a representative.",
+      "subjects": [
+        "energy dominance",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b6afe5dfb433e214d5950491d9d23103f73e2f4e2f3378567169fecd29c77b62",
+      "kind": "own-words",
+      "url": "https://stauber.house.gov/media/press-releases/stauber-helps-advance-historic-natural-resources-reconciliation-bill",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Reinstating quarterly onshore oil and gas lease sales, generating $12 billion in revenue.",
+      "note": "Text of their House office press release on the reconciliation bill provisions.",
+      "subjects": [
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2e043e8b3018910cef9f0f9834d6d51124a3adcc50aaaf414535054cab489b82",
+      "kind": "own-words",
+      "url": "https://stauber.house.gov/media/press-releases/stauber-legislation-restore-energy-production-alaskas-north-slope-passes-house",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "passage": "The Alaska’s Right to Produce Act will reverse the Biden Department of the Interior (DOI)’s decision to prohibit oil and gas development on 13 million acres within the National Petroleum Reserve-Alaska (NPR-A).",
+      "note": "Text of their House office press release on their bill for Alaska’s North Slope.",
+      "subjects": [
+        "Alaska oil and gas",
+        "NPR-A"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7b9edcb8f1763e6fd4461cb6e2e2576843c66321aae5546115081b1928c7dd73",
+      "kind": "own-words",
+      "url": "https://stauber.house.gov/media/press-releases/stauber-sends-letter-president-biden-regarding-administration-s-request-opec",
+      "date": "2021-08-16",
+      "date_precision": "day",
+      "passage": "By cancelling the Keystone Pipeline and banning leasing on federal lands, President Biden has managed to eliminate American energy independence within the span of just seven months.",
+      "note": "Their statement on their House site about their letter to the President on oil and gas production.",
+      "subjects": [
+        "federal leasing",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a7983c3543e03a377b39d077db6d8b3b3c5dae769c8e2191f6c150847241f46a",
+      "kind": "own-words",
+      "url": "https://stauber.house.gov/media/press-releases/stauber-statement-president-biden-s-flawed-domestic-energy-and-mining",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "It's time to offer real solutions like reinstating canceled mineral leases and accessing oil and gas on our federal lands and waters.",
+      "note": "Their statement on their House site about the President’s energy and mining announcement.",
+      "subjects": [
+        "oil and gas access",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2984,6 +3088,20 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.229Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Pete Stauber\" Minnesota Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

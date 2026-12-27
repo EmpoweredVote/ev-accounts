@@ -2199,6 +2199,89 @@
           "sha256": "f7914dfe4caaa374a82227437ab751e2c4f41f3de6a09ef521ac6e13582f396f"
         }
       }
+    },
+    {
+      "id": "ce3bf46a4378771ddd40523c4fd81f1ceb02427d03ca2a5fd9f81b77e2bfd7bf",
+      "kind": "own-words",
+      "url": "https://www.cramer.senate.gov/news/press-releases/senate-passes-nd-delegation-resolution-to-overturn-biden-era-north-dakota-rmp",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Despite vocal objection from the state – the people who actually use the land – the final plan prohibits coal leasing on over four million acres by inexcusably prohibiting all future development outside of a 4-mile radius from current development",
+      "note": "Senate floor remarks on the Bureau of Land Management North Dakota resource plan and coal leasing, as senator.",
+      "subjects": [
+        "coal leasing",
+        "federal land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ec209c3f8325da74a63fbecfcaef0b8f409ac5176d8c8b15b521795b990c7a6e",
+      "kind": "own-words",
+      "url": "https://www.cramer.senate.gov/news/press-releases/senate-passes-nd-delegation-resolution-to-overturn-biden-era-north-dakota-rmp",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Whether it’s coal, oil, or gas, federally-owned subsurface minerals are intermingled with state and private mineral owners. In plain speak, the Biden Resource Management Plan is a de facto taking from the state and private mineral owners.",
+      "note": "Senate floor remarks on the North Dakota federal land plan and mineral rights, as senator.",
+      "subjects": [
+        "oil and gas",
+        "coal",
+        "federal land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c517a04057af8cfe7c83511ee43e0172dc5e27e376f4daf856e3679e7568ebd1",
+      "kind": "own-words",
+      "url": "https://www.cramer.senate.gov/issues/energy-and-the-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Senator Cramer believes in an all-of-the-above energy approach that responsibly develops the natural resources North Dakota and the nation possess.",
+      "note": "Senator's office issues page on energy and the environment.",
+      "subjects": [
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "32698a25f64b88dc529ec3b69dc2b093de3904ed37a117d94fb11041e502af58",
+      "kind": "own-words",
+      "url": "https://www.cramer.senate.gov/news/press-releases/sen-cramer-talks-energy-jobs-production-in-north-dakota-on-fox-business",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "These new clean energy jobs that the Biden Administration is promising don't today pay as much, frankly, as the oil and gas jobs do.",
+      "note": "Remarks on Fox Business about North Dakota oil and gas jobs and rig counts, as senator.",
+      "subjects": [
+        "oil and gas jobs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2239,6 +2322,20 @@
       "found": 6,
       "at": "2026-12-23T03:26:29.091Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kevin Cramer\" North Dakota U.S. Senate oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1690,6 +1690,90 @@
           "sha256": "f7914dfe4caaa374a82227437ab751e2c4f41f3de6a09ef521ac6e13582f396f"
         }
       }
+    },
+    {
+      "id": "c37d5f269b4f1164e7e2ba0b1fb6c6d8604d17c085570329850360796d8b766f",
+      "kind": "own-words",
+      "url": "https://www.lankford.senate.gov/news/press-releases/lankford-stands-up-for-oklahoma-energy-companies-against-tax-hike-on-drilling-costs",
+      "date": "2023-12-01",
+      "date_precision": "day",
+      "passage": "This bill will restore basic tax fairness to energy businesses, encourage stable energy production and lower energy prices for everyone.",
+      "note": "Statement in Senate press release on the Promoting Domestic Energy Production Act on intangible drilling costs, as U.S. Senator.",
+      "subjects": [
+        "taxes on drilling",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7133634bee28fc2a0754551cbad63e3a1ea3647a55f6753f715d9a0932801cc8",
+      "kind": "own-words",
+      "url": "https://www.lankford.senate.gov/?p=1403",
+      "date": "2022-10-05",
+      "date_precision": "day",
+      "passage": "One of the most effective ways we can do this is to increase future domestic oil and natural gas production through long-term leasing certainty",
+      "note": "Letter to the Interior Secretary signed with other senators on the offshore oil and gas leasing program, as U.S. Senator. Signed paper.",
+      "subjects": [
+        "offshore leasing",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "63a4fd81cafc00271cfdaa1f46f9ef2d555c6bd4de1307387d8a7cd0171f7300",
+      "kind": "own-words",
+      "url": "https://www.lankford.senate.gov/?p=1467",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This rule makes a mockery of the process by pushing an extremist political agenda instead of functional environmental protections. It needs to be stopped.",
+      "note": "Statement in Senate press release on the federal NEPA permitting rule for energy and mineral projects, as U.S. Senator.",
+      "subjects": [
+        "permitting",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ee83fc66a3042315eb4c42df1e73e29dbd281ce7fdc6c69519a6900a4a06e852",
+      "kind": "own-words",
+      "url": "https://www.lankford.senate.gov/?p=1248",
+      "date": "2023-04-28",
+      "date_precision": "day",
+      "passage": "As drafted, this would negatively impact all headright owners’ ability to utilize their own resources on their own land. We ask for a delay in the implementation of the rules, as well as increased consultation with the Osage Minerals Council, the Osage Nation, and producers within the estate.",
+      "note": "Letter to the Assistant Secretary for Indian Affairs on the proposed rule for oil and gas leasing on Osage lands, as U.S. Senator. Signed paper.",
+      "subjects": [
+        "oil and gas leasing",
+        "Osage Mineral Estate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1771,6 +1855,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.237Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"James Lankford\" Oklahoma U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

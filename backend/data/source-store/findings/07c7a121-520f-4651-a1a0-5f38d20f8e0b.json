@@ -1055,6 +1055,90 @@
         "fetched_at": "2026-12-27T04:10:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "872594ec8a5726f31f1aec8d2706923a4d5c5bebdd0389cc99d22a1a9d283b59",
+      "kind": "own-words",
+      "url": "https://alaskapublic.org/news/economy/energy/2025-08-27/the-time-is-now-rep-begich-tells-alaskas-oil-and-gas-industry",
+      "date": "2025-08-27",
+      "date_precision": "day",
+      "passage": "So let's keep drilling. Let's keep building. Let's keep investing.",
+      "note": "Spoken at the Alaska Oil and Gas Association conference, reported by Alaska Public Media, as Representative.",
+      "subjects": [
+        "drilling",
+        "Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "831c11a2c85fbcb16f71d4e4279a93c0641a5cb35746b051256c23506118da49",
+      "kind": "own-words",
+      "url": "https://alaskapublic.org/news/economy/energy/2025-08-27/the-time-is-now-rep-begich-tells-alaskas-oil-and-gas-industry",
+      "date": "2025-08-27",
+      "date_precision": "day",
+      "passage": "Bid high. Bid often. We want that developed.",
+      "note": "Spoken to oil and gas industry leaders at the Alaska Oil and Gas Association conference about ANWR, Cook Inlet and NPR-A lease sales.",
+      "subjects": [
+        "lease sales",
+        "Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ce8d6e7e21c283507e2829b578e94e03045c5b90d88e38b1efb7ad627af7640d",
+      "kind": "own-words",
+      "url": "https://begich.house.gov/media/press-releases/congressman-nick-begich-applauds-house-passage-alaska-resource-measures",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "H.J. Res. 131 and S.J. Res. 80 are crucial steps toward restoring America’s energy security and unlock Alaska’s resources for the benefit of the American people.",
+      "note": "Begich House press release on resolutions reversing limits on the 1002 Area and NPR-A, as Representative.",
+      "subjects": [
+        "ANWR",
+        "NPR-A"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "537779ec61f6419d3518914f48d1728a62f05d4a890275d07fd1db424a5e014b",
+      "kind": "own-words",
+      "url": "https://begich.house.gov/media/press-releases/congressman-nick-begich-applauds-house-passage-alaska-resource-measures",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "By reversing these harmful Biden-era restrictions, we are unleashing American energy dominance and ensuring that our nation has the reliable, affordable energy it needs to power homes, our communities, and a growing economy.",
+      "note": "Begich House press release on resolutions reversing limits on North Slope oil and gas development, as Representative.",
+      "subjects": [
+        "North Slope",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1149,6 +1233,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nicholas Begich\" Alaska Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

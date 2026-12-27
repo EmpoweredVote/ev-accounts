@@ -1596,6 +1596,87 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "67138e8b7e31ec1a1d52b6f9538c9a427494f0631997fdd0ab840dc1079b18db",
+      "kind": "own-words",
+      "url": "https://www.dailysignal.com/2025/03/15/americas-energy-renaissance-trumps-all-gas-no-brakes-approach/",
+      "date": "2025-03-15",
+      "date_precision": "day",
+      "passage": "And how are we going to replace that if we enforce the sanctions on Russia and Iran? With American energy. We can do it. We need to be dominant. This is a national security issue.",
+      "note": "Op-ed under their name in The Daily Signal on replacing Russian and Iranian oil with American energy, as official.",
+      "subjects": [
+        "energy independence",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "398bc23c981cd439c69a22f4e98722cc69e65cb2aad7ebb6a243faecf819fdbc",
+      "kind": "own-words",
+      "url": "https://www.dailysignal.com/2025/03/15/americas-energy-renaissance-trumps-all-gas-no-brakes-approach/",
+      "date": "2025-03-15",
+      "date_precision": "day",
+      "passage": "I cannot leave the stage today without, of course, saying, “Drill, baby, drill.”",
+      "note": "Op-ed under their name in The Daily Signal on drilling, as official.",
+      "subjects": [
+        "drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f3c3d2fc19ccde1206dc9bfdd99a317885ba11b7db5209f87e682a6ff10929b3",
+      "kind": "own-words",
+      "url": "https://tx3dnews.com/fact-check-who-really-fueled-the-energy-surge",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "passage": "U.S. natural gas production is at an ALL-TIME HIGH. President Trump is unleashing American energy again!",
+      "note": "Post on X quoted by TX3DNews on natural gas production, as official.",
+      "subjects": [
+        "natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a21c9ab12b3fb2dbaf854c609a316f7d650be9d81ccc02ff23d522bf123b7906",
+      "kind": "own-words",
+      "url": "https://oversight.house.gov/release/hearing-wrap-up-biden-admins-whole-of-government-attack-on-energy-sacrifices-american-jobs-prices-energy-security￼",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We are trying to wean Europe off of Russian energy, and yet we have this LNG pause. What is going to be the impact of this LNG pause on energy usage in Europe?",
+      "note": "Question at a House Oversight hearing, per committee wrap-up, on the LNG export pause.",
+      "subjects": [
+        "LNG exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1665,6 +1746,20 @@
       "found": 0,
       "at": "2026-12-23T07:37:20.267Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Keith Self\" Texas Congress oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

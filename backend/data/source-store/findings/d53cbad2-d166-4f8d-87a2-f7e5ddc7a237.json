@@ -1532,6 +1532,111 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "99de5123f5935a1d1c3faf5297ede1e3d9f5ef03a69c50cda7924d3781667656",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/?p=6484",
+      "date": "2022-10-03",
+      "date_precision": "day",
+      "passage": "That is why we are encouraging 10 lease sales in the Gulf of Mexico and one lease sale in the Cook Inlet in the next five-year offshore leasing program.",
+      "note": "Letter to the Interior Secretary signed by Wicker and other senators, on offshore oil and gas lease sales; posted on their Senate site. Signed paper.",
+      "subjects": [
+        "offshore leasing",
+        "Gulf of Mexico"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b5db3057defb7d835ca46f34274574ff9e8a698447b9f325bb4e75b0d6e5547f",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/?p=6484",
+      "date": "2022-10-03",
+      "date_precision": "day",
+      "passage": "One of the most effective ways we can do this is to increase future domestic oil and natural gas production through long-term leasing certainty.",
+      "note": "Same signed Senate letter, on oil and gas production and leasing. Signed paper.",
+      "subjects": [
+        "oil and gas production",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a5178b7d78c3b737a1353389847284359d499743e85fd1f8d09feb10b33d8965",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/?p=3789",
+      "date": "2011-05-19",
+      "date_precision": "day",
+      "passage": "The Offshore Production and Safety Act is a balanced measure that offers a timely way forward by presenting a path toward lower fuel prices, job creation, and energy independence.",
+      "note": "Wicker statement in a Senate press release on a vote for an offshore drilling bill.",
+      "subjects": [
+        "offshore drilling",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5b7fa18ff0414b3084300ae889cce34c6cfc6004e2379e3a5b6396199d9a7f2c",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/?p=3787",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Energy independence — a goal we all share — can only be achieved through conservation, innovation, and domestic exploration, but domestic exploration must be a part of this in order for us to obtain independence.",
+      "note": "Wicker remarks on the Senate floor, as posted on their Senate site, on domestic energy exploration.",
+      "subjects": [
+        "domestic exploration",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e5bf0fd649058b29986c1338a8fd201961960b8c88823f7740d501616295e6e4",
+      "kind": "own-words",
+      "url": "https://www.hydesmith.senate.gov/node/2587",
+      "date": "2020-12-02",
+      "date_precision": "day",
+      "passage": "The Gulf of Mexico’s bountiful natural resources have been a cornerstone in the resurgence of American energy independence.",
+      "note": "Wicker statement in a joint Senate press release on offshore leasing legislation.",
+      "subjects": [
+        "Gulf of Mexico",
+        "offshore energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1607,6 +1712,20 @@
       "found": 5,
       "at": "2026-12-23T03:26:29.053Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Roger Wicker\" Mississippi U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -4212,6 +4212,67 @@
           "sha256": "edd787bc2084b9a0c9fecbe0606040dbad21a69b067ec5ba899e8bd29c2505f6"
         }
       }
+    },
+    {
+      "id": "ee6e9dc8aece6049822c89889ceacfc2cd76b9905051713fc854cb6cf6ddfca5",
+      "kind": "own-words",
+      "url": "https://lieu.house.gov/sites/evo-subsites/lieu-evo.house.gov/files/Enviro%20and%20Climate%20One%20Page%20Upd.%2001.2022.pdf",
+      "date": "2022-01",
+      "date_precision": "month",
+      "passage": "As the representative of coastal Los Angeles County, Congressman Lieu recognizes the immense value of protecting our coast and the need to prohibit offshore drilling.",
+      "note": "Their office one-page issue paper on environment and climate, about offshore drilling, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b26dbe3ab11696ac2db9186e55ef1a1327e170ce1f63d38b8e3fb8b16ccf61e7",
+      "kind": "own-words",
+      "url": "https://lieu.house.gov/sites/evo-subsites/lieu-evo.house.gov/files/Enviro%20and%20Climate%20One%20Page%20Upd.%2001.2022.pdf",
+      "date": "2022-01",
+      "date_precision": "month",
+      "passage": "To this end, Congressman Lieu is pleased to support the West Coast Ocean Protection Act, which would prohibit offshore drilling along the West Coast.",
+      "note": "Their office one-page issue paper on environment and climate, about a West Coast offshore drilling bill, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "West Coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2313f7efd82328e6c494e0d011d4aee462e688564aa9b8c8cbd4893fe4d9f200",
+      "kind": "own-words",
+      "url": "https://lieu.house.gov/sites/evo-subsites/lieu-evo.house.gov/files/Enviro%20and%20Climate%20One%20Page%20Upd.%2001.2022.pdf",
+      "date": "2022-01",
+      "date_precision": "month",
+      "passage": "Following the oil spill off the coast of Huntington Beach, Rep. Lieu and Rep. Brownley, co- chairs of the California Coastal Caucus, called for a ban on offshore drilling.",
+      "note": "Their office one-page issue paper on environment and climate, about an offshore drilling ban, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4291,6 +4352,21 @@
       "found": 7,
       "at": "2026-12-23T08:23:22.257Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ted Lieu\" California Congress oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/1516/ted-lieu/29/energy"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1894,6 +1894,90 @@
         "fetched_at": "2026-12-27T02:22:53Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c62fdb75186ebc22642fef9d3a596c0534ab18f6028cc4d4170fd3d551cf4530",
+      "kind": "own-words",
+      "url": "https://www.rosen.senate.gov/es/?p=15342",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "“That’s why I’m introducing this bill with Senator Cortez Masto to fight back against President Trump’s efforts and protect the Ruby Mountains from drilling. I’ll keep pushing back against this wrongheaded approach that threatens the Ruby Mountains and other beautiful parts of our state.”",
+      "note": "Statement on their Senate site about the Ruby Mountains Protection Act and drilling in the Ruby Mountains, as official.",
+      "subjects": [
+        "Ruby Mountains",
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "effc22429672d458f82bb38c4d62f51304286b496f95230dc01f221f32938a89",
+      "kind": "own-words",
+      "url": "https://www.rosen.senate.gov/2023/03/08/rosen-helps-introduce-legislation-to-protect-nevadas-ruby-mountains/",
+      "date": "2023-03-08",
+      "date_precision": "day",
+      "passage": "“I will fight to see that it remains protected, which is why I’m helping introduce legislation to prevent oil and gas companies from targeting these lands.”",
+      "note": "Statement on their Senate site about barring oil and gas leasing in the Ruby Mountains, as official.",
+      "subjects": [
+        "Ruby Mountains",
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e76284a3a0c40c5035562336b19ea7c14d98208e6b3798fd079a1af3ae328fab",
+      "kind": "own-words",
+      "url": "https://www.rosen.senate.gov/?p=10026",
+      "date": "2023-08-23",
+      "date_precision": "day",
+      "passage": "“It is imperative that the Ruby Mountains and the Ruby Marshes receive a higher level of protection to further safeguard these remarkable public spaces from development, and we strongly urge you to expedite the withdrawal of these areas from oil and gas leasing",
+      "note": "Letter to Interior Secretary signed with another senator, posted on their Senate site, on withdrawing the Ruby Mountains from oil and gas leasing. Signed paper.",
+      "subjects": [
+        "Ruby Mountains",
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "51ea1c466c9d69d9009ba882b9639835113914342f0f2852c7780fb126553555",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/rosen-co-sponsoring-bill-to-increase-royalties-fees-for-oil-and-gas-on-public-land",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "bipartisan, common-sense legislation that will require oil and gas companies to pay increased royalties for drilling, ensuring that our state and local governments in Nevada and across the nation receive fair compensation to fund critical education, infrastructure, and public health projects.",
+      "note": "Statement to The Nevada Independent about their bill raising oil and gas royalties on public land, as official.",
+      "subjects": [
+        "royalties",
+        "public lands drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1993,6 +2077,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jacky Rosen\" Nevada U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

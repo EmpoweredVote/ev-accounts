@@ -900,6 +900,26 @@
           "sha256": "2ffc3dbc368de2cbec3d9c04b5ebbc19b3a7553618a72e156f65da321d133154"
         }
       }
+    },
+    {
+      "id": "efaee3fcf93749ca120193f97b9d486f3b1ebbcbaee4c1d5dd9e552495535277",
+      "kind": "own-words",
+      "url": "https://jaredsolomon.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Jared is working to conserve and maintain our environment by supporting legislative efforts to hold corporate polluters, frackers, or illegal dumpers accountable when they commit environmental crimes.",
+      "note": "Their campaign site issues page, on fracking and environmental crimes, as candidate.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1108,6 +1128,20 @@
       "found": 0,
       "at": "2026-12-23T22:53:55.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jared Solomon\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

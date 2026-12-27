@@ -1182,6 +1182,48 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0297c13598e37f8e734d829fda921a221a00cd60239a9e27be8fb2bda0456996",
+      "kind": "own-words",
+      "url": "https://www.senatoredmcbroom.com/mcbroom-bringing-a-failed-california-energy-plan-to-michigan-will-hurt-our-residents/?print=1",
+      "date": "2023-10-26",
+      "date_precision": "day",
+      "passage": "When coal fired plants were slated to close with no replacements 10 years ago, U.P. residents were forced to pay special fees to keep the plants running.",
+      "note": "Their Senate release on voting against the Michigan clean energy bills, speaking on coal plant closures and natural gas plants.",
+      "subjects": [
+        "coal plants",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e18b8f89bb2b480fd8e737a1d4087dcbdb3fab949c870d1dabeb34508a98052f",
+      "kind": "own-words",
+      "url": "https://www.senatoredmcbroom.com/mcbroom-bringing-a-failed-california-energy-plan-to-michigan-will-hurt-our-residents/?print=1",
+      "date": "2023-10-26",
+      "date_precision": "day",
+      "passage": "The retirement of the coal-fired power plants and construction of these new highly efficient natural gas plants resulted in an 85% carbon dioxide (CO2) emissions reduction.",
+      "note": "Their Senate release on the Michigan clean energy bills and U.P. natural gas plants.",
+      "subjects": [
+        "coal retirement",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1351,6 +1393,21 @@
       "found": 2,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Edward McBroom\" Michigan state senator oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/1143/race/17689/election/898"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

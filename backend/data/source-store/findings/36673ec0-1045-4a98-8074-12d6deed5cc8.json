@@ -1672,6 +1672,48 @@
           "sha256": "d11c75d0c7d4bcb8fad58ed195dc3ee0487dcdad49b0bdbdf5fb51b2046a17f5"
         }
       }
+    },
+    {
+      "id": "d6f9ed50941ef9a0f85e5e4504aae6fe7a1b2bf945a29e45982fa79db6f12d72",
+      "kind": "own-words",
+      "url": "https://sites.google.com/a/oquinnfordelegate.com/main/campaign-issues/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Virginia has an abundance of coal and natural gas, which both play an integral part in Virginia’s future. Coal is the most affordable and proven method of electricity generation in Southwest Virginia.",
+      "note": "Their campaign site energy page, as candidate for delegate.",
+      "subjects": [
+        "coal",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "40f2cd2e3a1134b1954fd07023d9bb4ad4d50849969d7a3676258f30e9dd57b2",
+      "kind": "own-words",
+      "url": "https://sites.google.com/a/oquinnfordelegate.com/main/campaign-issues/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Virginia is blessed with natural resources that would allow us to scale down foreign oil consumption and stop sending our hard-earned money abroad.",
+      "note": "Their campaign site energy page, as candidate for delegate.",
+      "subjects": [
+        "fossil fuels",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1790,6 +1832,20 @@
       "found": 0,
       "at": "2026-12-24T06:45:42.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Israel O'Quinn\" Virginia state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

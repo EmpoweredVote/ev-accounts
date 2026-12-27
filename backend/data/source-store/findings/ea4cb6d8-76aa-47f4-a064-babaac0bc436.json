@@ -2613,6 +2613,68 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ff9f647229238a03adab7a011b1b289ab800b917c6c3d536c81b99cd3b8e29f5",
+      "kind": "own-words",
+      "url": "https://barrymoore.house.gov/media/press-releases/rep-barry-moore-fights-back-against-bidens-war-american-energy",
+      "date": "2022-03-31",
+      "date_precision": "day",
+      "passage": "We need to get our nation back to pumping gas immediately, instead of saddling the American people with rising gas prices.",
+      "note": "Press release on barrymoore.house.gov about resuming onshore oil and gas lease sales, as representative.",
+      "subjects": [
+        "lease sales",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8bbedba2e18af0e1f40cdc2c7572cc4f6af4cfad3589138b72ead0e3c701db8b",
+      "kind": "own-words",
+      "url": "https://barrymoore.house.gov/media/press-releases/rep-barry-moore-fights-back-against-bidens-war-american-energy",
+      "date": "2022-03-31",
+      "date_precision": "day",
+      "passage": "“The Biden administration launched a war on American energy when it imposed an illegal moratorium on federal onshore oil and gas lease sales,”",
+      "note": "Press release on barrymoore.house.gov about onshore oil and gas lease sales, as representative.",
+      "subjects": [
+        "lease sales",
+        "federal land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3e427ef20edf310ca68d843fcc280002b4f0576ce9c07bf71194857d51919063",
+      "kind": "own-words",
+      "url": "https://barrymoore.house.gov/media/press-releases/rep-barry-moore-supports-interior-and-environment-appropriations-bill",
+      "date": "2024-07-25",
+      "date_precision": "day",
+      "passage": "This legislation helps bring back fiscal responsibility and allows us to tap into our own resources and create more jobs, lower energy costs, and pave the way for a more prosperous America.",
+      "note": "Press release on barrymoore.house.gov about the FY25 Interior appropriations bill, as representative.",
+      "subjects": [
+        "domestic energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2668,6 +2730,20 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.239Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Barry Moore\" Alabama Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

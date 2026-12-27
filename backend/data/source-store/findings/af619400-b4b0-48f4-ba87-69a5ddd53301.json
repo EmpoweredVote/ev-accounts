@@ -1495,6 +1495,27 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3b84b103ad03074c7bac154b1f606b14967e4804fce0344a6b0ef9b2afa70a4a",
+      "kind": "own-words",
+      "url": "https://delegateleeware.net/the-issues.html",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Delegate Ware is a skeptic about our society’s ability to switch, within a matter of years, from fossil fuels to only wind, solar, etc., for meeting our needs for the generation of electricity.",
+      "note": "Their issues page on delegateleeware.net, as state delegate, on moving from fossil fuels to wind and solar.",
+      "subjects": [
+        "fossil fuels",
+        "electricity generation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1608,6 +1629,20 @@
       "found": 0,
       "at": "2026-12-24T06:46:51.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"R. Lee Ware\" Virginia state representative oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

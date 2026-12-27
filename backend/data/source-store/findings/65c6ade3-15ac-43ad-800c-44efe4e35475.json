@@ -1098,6 +1098,27 @@
           "sha256": "11b621d31a35b7f768cd38fcc521502b95dc6a61ecf04af21fd4a52f01dc03f2"
         }
       }
+    },
+    {
+      "id": "34c36e9729a12b798c9f1b1926b7fc7de5b296265cbd3e886dee8c7b60725eeb",
+      "kind": "own-words",
+      "url": "https://news.wfsu.org/wfsu-local-news/2025-05-01/florida-lawmakers-and-a-judge-thwart-oil-drilling-near-apalachicola-bay",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "We don’t have to choose between energy security and food security. We can have both. This bill does that",
+      "note": "WFSU News, as state representative, speaking in House discussion of the bill banning oil and gas drilling near Apalachicola Bay.",
+      "subjects": [
+        "drilling ban near Apalachicola",
+        "energy security"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1246,6 +1267,20 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dean Black\" Florida state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

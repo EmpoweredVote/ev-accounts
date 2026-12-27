@@ -20,6 +20,68 @@
         "fetched_at": "2026-12-24T04:52:50.063Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b1894485239753c8be23efcf9f995ac7cb611926323cd3651b50da6b9af68c62",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Kristina_Duggan#Campaign_themes",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The first examined the economic impacts to the City of Long Beach associated with California’s anticipated transition away from crude oil and natural gas production.",
+      "note": "Their Ballotpedia statement on audits they secured, as councilmember, about the shift from oil and gas production.",
+      "subjects": [
+        "oil and gas transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ebd2acacfd86f4e345fb36fadf32bd284326605e4cc36348019e7b46167145be",
+      "kind": "own-words",
+      "url": "https://longbeach.gov/district3/press-releases/154-acre-wetlands-restoration-project-in-long-beach-takes-critical-step-forward/",
+      "date": "2024-02-16",
+      "date_precision": "day",
+      "passage": "This historic occasion not only decommissions oil wells on the site over 15 years earlier than anticipated, but it also serves as a key milestone in our City's transition away from oil drilling and I am proud to lead this effort.",
+      "note": "Councilmember's press release on Los Cerritos Wetlands land exchange, quoted as councilmember and wetlands authority chair.",
+      "subjects": [
+        "oil wells",
+        "transition away from oil drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "720df197cb03dd5cff896676adffa32431aa42d8d4028f59786fcd5e54b94140",
+      "kind": "own-words",
+      "url": "https://longbeach.gov/district3/press-releases/154-acre-wetlands-restoration-project-in-long-beach-takes-critical-step-forward/",
+      "date": "2024-02-16",
+      "date_precision": "day",
+      "passage": "Over the past year, we rolled up our sleeves to come to terms on a deal that transitions 154 acres of private oil fields to beautiful coastal wetlands that can be enjoyed by everyone,",
+      "note": "Councilmember's press release on Los Cerritos Wetlands land exchange, quoted as councilmember.",
+      "subjects": [
+        "oil fields",
+        "Los Cerritos Wetlands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -138,6 +200,20 @@
       "found": 0,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kristina Duggan\" Long Beach California oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

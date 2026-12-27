@@ -2222,6 +2222,68 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "e54d3a9bedff79074db5f7fc552bd602cf57d11207bf978d8a6026ed8d7a8d4d",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg58962/html/CHRG-119hhrg58962.htm",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "My colleagues on the other side seem to be insinuating that we don't need any new oil expansion to maintain our energy security.",
+      "note": "Their question at a House Energy subcommittee hearing, 'Powering America's Future: Unleashing American Energy', about oil expansion.",
+      "subjects": [
+        "oil expansion",
+        "energy security"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "628a00eace4528da460ca6c1235375c9b1419ffa0d1b588f6881ed8860677b4e",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg58962/html/CHRG-119hhrg58962.htm",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "So would you like a moment to correct the record as to why we need new oil expansion, ma'am?",
+      "note": "Their question at a House Energy subcommittee hearing about new oil expansion.",
+      "subjects": [
+        "oil expansion"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aca74956d127c20b849f5c586f02a06c55c79bc8c14ba573d2ab99e2759eb946",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg58962/html/CHRG-119hhrg58962.htm",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Mrs. Eversole, can you speak to the need for meaningful permitting reform and why it is essential for more pipelines to be built to ensure America can get back on the path to energy dominance?",
+      "note": "Their question at a House Energy subcommittee hearing about permitting and pipelines.",
+      "subjects": [
+        "permitting",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2282,6 +2344,20 @@
       "found": 5,
       "at": "2026-12-23T08:23:22.228Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Diana Harshbarger\" Tennessee Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

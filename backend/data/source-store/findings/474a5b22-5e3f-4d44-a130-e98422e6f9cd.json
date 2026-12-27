@@ -123,6 +123,89 @@
         "fetched_at": "2026-12-24T09:01:21Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cb7734b2d1a12db985b436af83088d3af010306ca6f2028082ebb41ffec09304",
+      "kind": "own-words",
+      "url": "https://www.niemeyerforcongress.com/category/news/page/4/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "“The quickest way to becoming energy independent and having a clean economy is through prosperity, and prosperity comes from cheap, efficient fossil fuels.”",
+      "note": "Campaign news page quoting them on energy, as candidate for Congress.",
+      "subjects": [
+        "fossil fuels",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "61ca351879eb05a3575c5a5edc9b530557f8e77ae59f523d6d617a578aa4648d",
+      "kind": "own-words",
+      "url": "https://www.niemeyerforcongress.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I am committed to restoring American energy independence by supporting policies that prioritize domestic energy production, lower costs for Hoosier families, and create high-paying jobs.",
+      "note": "Their campaign site, Issues page, on domestic energy production, as candidate for Congress.",
+      "subjects": [
+        "domestic energy production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "512b6ad1e802b582cdd85b7a0d88c7e1be221057407344ab564c3abddc866972",
+      "kind": "own-words",
+      "url": "https://www.niemeyerforcongress.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We need to reduce our reliance on foreign energy sources, invest in innovative technologies, and cut the red tape that stifles American energy development.",
+      "note": "Their campaign site, Issues page, on energy development, as candidate for Congress.",
+      "subjects": [
+        "energy development",
+        "red tape"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "814a8e38b7f654b38ae070139f4264b666273e9ee1899faf95771c27c04c576b",
+      "kind": "own-words",
+      "url": "https://niemeyerforcongress.com/?p=12",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "It’s time to stop the rising taxes and inflation, cut the red tape hurting small businesses, bring back public safety, and restore American energy independence.",
+      "note": "Niemeyer for Congress campaign site, Meet Randy page; energy independence, as congressional candidate.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -241,6 +324,20 @@
       "found": 0,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Randy Niemeyer\" Lake County Indiana oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

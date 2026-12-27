@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-24T04:52:50.063Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e6d7d3ee5e0c7c6cb1d1272e0e6fd825b3177f8cf0e84ba1763df2c737c9702d",
+      "kind": "own-words",
+      "url": "https://tracipark.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "A strong advocate for environmental stewardship, Traci has also stood up to federal threats , including opposing offshore oil drilling under the Trump administration, to safeguard our coastlines and the communities that rely on them.",
+      "note": "Text of Traci Park's re-election campaign site, on offshore oil drilling, as council member.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -138,6 +158,20 @@
       "found": 0,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Traci Park\" Los Angeles California oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

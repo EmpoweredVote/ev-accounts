@@ -61,6 +61,68 @@
         "fetched_at": "2026-12-24T21:49:13Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2d7db5109c2dae26745cebb73876861ec12d6d1ec057126462969f046a9e4bd6",
+      "kind": "own-words",
+      "url": "https://www.alreporter.com/2026/02/05/opinion-its-time-to-stand-up-for-alabama-workers",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "passage": "Leftover energy policies from the Biden regime, pushed by radical environmental groups, do not reflect reality here in Alabama.",
+      "note": "Alabama Reporter opinion column under their name, as candidate for Public Service Commission, on energy policy and coal jobs.",
+      "subjects": [
+        "energy policy",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d951cd022c41c96ee6220cde9fc802336b12eaca28e210817de1acd3dc6737e5",
+      "kind": "own-words",
+      "url": "https://www.alabamagazette.com/story/2025/08/01/news/matt-gentry-addresses-etowah-county-republicans/7485.html",
+      "date": "2025-08",
+      "date_precision": "month",
+      "passage": "People are remining the coal ash ponds to continue to create energy. I am 100% pro coal",
+      "note": "Quoted in the Alabama Gazette at an Etowah County event, as Public Service Commissioner, on coal.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6c8cb9cff4f0504d9169e4ccf555080efbd313b84544b16bccb8a688b5cb9dbd",
+      "kind": "own-words",
+      "url": "https://www.cullmantribune.com/2026/02/03/op-ed-its-time-to-stand-up-for-alabama-workers/",
+      "date": "2026-02-03",
+      "date_precision": "day",
+      "passage": "When Alabama businesses are forced to move to “green mandates” without realistic planning, everyone suffers.",
+      "note": "Their op-ed in The Cullman Tribune, as candidate for Public Service Commission, on energy policy and coal jobs.",
+      "subjects": [
+        "energy policy",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -120,6 +182,20 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Matt Gentry\" Alabama Public Service Commissioner oil gas coal drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     },
     {
       "topic_key": "voting-rights",

@@ -1071,6 +1071,109 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1d85975ab8a1deb05d25b4e39de473bb22d190f831bf1880de1f89250e5f2215",
+      "kind": "own-words",
+      "url": "https://www.tuberville.senate.gov/?p=76996",
+      "date": "2025-01-16",
+      "date_precision": "day",
+      "passage": "Offshore energy development in the Gulf of Mexico is essential to our nation’s all-of-the-above energy strategy, offering immense economic, national security, and environmental advantages. We need to fully tap into our abundant energy resources, including in the Gulf.",
+      "note": "Statement in Senate press release on joining the Offshore Energy Security Act of 2025, as U.S. Senator.",
+      "subjects": [
+        "offshore drilling",
+        "Gulf of Mexico"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e66e9c26483126abbaa692bb5e6eea7d55c8bbff8dd751e119e9575b74fd8fb9",
+      "kind": "own-words",
+      "url": "https://www.tuberville.senate.gov/issues/energy/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I have once again joined the Offshore Energy Security Act of 2025 to require the Department of the Interior (DOI) to hold two offshore oil and gas lease sales per year for 10 years, resulting in 20 total lease sales.",
+      "note": "Their Senate issues page on energy, as U.S. Senator.",
+      "subjects": [
+        "offshore lease sales"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1fd0c727e9099bb7f3084343fb26b2d7915aed93030d08e5e797e84a77ead09b",
+      "kind": "own-words",
+      "url": "https://www.tuberville.senate.gov/?p=73152",
+      "date": "2024-01-18",
+      "date_precision": "day",
+      "passage": "We need an all-of-the-above approach to energy production to keep prices low and capacity high.",
+      "note": "Statement in Senate press release on cosponsoring the Offshore Energy Security Act of 2023, as U.S. Senator.",
+      "subjects": [
+        "all of the above",
+        "offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8ee458817317604afa0c0c8a8ccea2a7797ade57f6d7c6b1e4e0104606256e35",
+      "kind": "own-words",
+      "url": "https://www.tuberville.senate.gov/issues/energy/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I support an “all-of-the-above” approach to American energy, including increasing the use of environmentally-safe and affordable nuclear energy.",
+      "note": "Their Senate issues page on energy, as U.S. Senator.",
+      "subjects": [
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ac343e95ae2fb2c639a19d2d5eddc725a407fb08856e19c64b66bfb3b37830df",
+      "kind": "own-words",
+      "url": "https://www.tuberville.senate.gov/?p=77364",
+      "date": "2025-02-04",
+      "date_precision": "day",
+      "passage": "I look forward to seeing this disastrous methane tax overturned and working with President Trump to make America energy independent once again.",
+      "note": "Statement in Senate press release on a resolution to repeal the EPA methane rule on natural gas, as U.S. Senator.",
+      "subjects": [
+        "taxes on natural gas",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1123,6 +1226,20 @@
       "found": 1,
       "at": "2026-12-23T07:33:41.083Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tommy Tuberville\" Alabama U.S. Senate oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

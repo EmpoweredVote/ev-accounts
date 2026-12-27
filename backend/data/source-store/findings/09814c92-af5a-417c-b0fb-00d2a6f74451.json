@@ -833,6 +833,27 @@
           "sha256": "39b5be38400e63c01a75cb5cba7637b88dd7be0846babadee816d28cbeb18654"
         }
       }
+    },
+    {
+      "id": "a31798fc2538b6ade1272afdb10b98e1082aee9c54dcddb89dd2830e1bd611d9",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/politics/2024/06/08/brian-nielson-troy-shelley-both",
+      "date": "2024-06",
+      "date_precision": "month",
+      "passage": "Coal is clean energy. If you were around in the 1970s, you would be able to realize the difference in what goes up the chimney. The power plants have used amazing technology to capture the particulate matter, and in many cases, re-use it as a commodity.",
+      "note": "Their written answer to a Salt Lake Tribune candidate questionnaire on coal and fossil fuel energy, as candidate.",
+      "subjects": [
+        "coal",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -926,6 +947,20 @@
       "found": 0,
       "at": "2026-12-24T08:29:03.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Troy Shelley\" Utah state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ],
   "set_aside": [

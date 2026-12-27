@@ -1117,6 +1117,48 @@
         "fetched_at": "2026-12-27T02:24:27Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "084972beb1f63e573912738120bf76203921241d8df74eb89a4eeba1b7b658f2",
+      "kind": "own-words",
+      "url": "https://sorensen.house.gov/media/press-releases/sorensen-house-floor-energy-bill-does-nothing-lower-costs-illinoisans",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "At a time when people are struggling to keep their lights on and homes heated, we can't let big corporations sell natural gas overseas if that means higher prices for working families across my district,",
+      "note": "Press release on Rep. Sorensen's site about natural gas exports and a House energy bill, as a U.S. Representative.",
+      "subjects": [
+        "LNG exports",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bf51e4674aff14d30eca76b34c9888c9a06dee92731214a3c62d444b01b90538",
+      "kind": "own-words",
+      "url": "https://sorensen.house.gov/media/press-releases/sorensen-house-floor-energy-bill-does-nothing-lower-costs-illinoisans",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "My Republican colleagues decided to block this common-sense measure from their energy bill, choosing instead to line the pockets of big oil and gas companies while leaving Illinois families behind.",
+      "note": "Same press release on Rep. Sorensen's site about their amendment to the House energy bill, as a U.S. Representative.",
+      "subjects": [
+        "oil and gas",
+        "energy bill"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1246,6 +1288,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Eric Sorensen\" Illinois Congress oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

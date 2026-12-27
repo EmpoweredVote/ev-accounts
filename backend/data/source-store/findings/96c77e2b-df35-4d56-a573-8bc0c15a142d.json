@@ -2952,6 +2952,87 @@
           "sha256": "20843de8b311d233774285e1fb6f9ef96a2695d04f127d50d8adca5074922a21"
         }
       }
+    },
+    {
+      "id": "e3244687497705f059c64818870b8c21efa80c460243f6954734319b48c985ab",
+      "kind": "own-words",
+      "url": "https://sherman.house.gov/issues/environment?page=0",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "To preserve our local beaches and marine habitat, Sherman joined his California colleagues to reintroduce the Southern California Coast and Ocean Protection Act to stop offshore drilling along the Southern California Coast by prohibiting the Trump Administration from issuing any oil and gas leases.",
+      "note": "Their House office site, environment page, on offshore drilling off Southern California, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5854ccc9a5b7c86830b1cd30cf0b0afe216113539f17c8bae78514718e67d272",
+      "kind": "own-words",
+      "url": "https://sherman.house.gov/issues/environment?page=0",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "passage": "“We stand united with the overwhelming majority of Californians who fundamentally oppose any proposal that would expand offshore drilling and risk our state’s invaluable, ecologically unique coast,”",
+      "note": "Joint letter of California lawmakers, quoted on their House site, on offshore drilling plan, as U.S. Representative. Signed paper.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6fdab48bf9adb16b14fe5bc2a82914805b88f634e9c06dd0e082e6d2948ea247",
+      "kind": "own-words",
+      "url": "https://sherman.house.gov/issues/energy-independence",
+      "date": "2026-05-07",
+      "date_precision": "day",
+      "passage": "Congressman Brad Sherman introduced the Stop Oil Exports to Lower Gas Prices Act to protect American consumers from rising energy costs and economic instability by halting exports of U.S.-produced crude oil during the ongoing war with Iran.",
+      "note": "Press release on their House office site on halting crude oil exports, as U.S. Representative.",
+      "subjects": [
+        "oil exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f3ed8b7442194e7c58c7b34c2d746faf7228115fc2d1eaceb9759ffed4bcedbf",
+      "kind": "own-words",
+      "url": "https://sherman.house.gov/issues/environment?page=0",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The 2021 oil spill in Orange County demonstrated the damage that offshore drilling can have on our beaches, coastal ecosystems, and marine wildlife.",
+      "note": "Their House office site, environment page, on offshore drilling, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3089,6 +3170,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brad Sherman\" California Congress oil gas drilling energy production: finished",
+        "8 pages listed, 7 opened, 1 would not open",
+        "blocked: https://www.webharvest.gov/congress116th/20201123190004/https://sherman.house.gov/issues/environment"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

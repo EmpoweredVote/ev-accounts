@@ -928,6 +928,89 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9f7fa683d94f133b017e952d5506fd806b8540b076032eb26c98ac8cddceaaed",
+      "kind": "own-words",
+      "url": "https://www.britt.senate.gov/?p=9394",
+      "date": "2025-01-21",
+      "date_precision": "day",
+      "passage": "It is past time to unleash American energy dominance. Alabama’s Gulf Coast plays an essential role in fueling our nation and supporting our national security—I look forward to working with the Trump Administration to reverse leftwing policies and reckless federal overreach in order to drive down costs for hardworking Alabama families",
+      "note": "Senate press release on offshore oil and gas lease sales in the Gulf of Mexico, as Senator.",
+      "subjects": [
+        "offshore leasing",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "031a767a5520de60a836ee650726eda77969290674c339bd191ab704f6ee15fe",
+      "kind": "own-words",
+      "url": "https://www.britt.senate.gov/?p=6059",
+      "date": "2023-02-10",
+      "date_precision": "day",
+      "passage": "A strong, resilient economy is quite literally fueled by American energy independence and dominance",
+      "note": "Senate press release on the POWER Act, which limits blocking of energy and mineral leasing and permitting on federal lands and waters, as Senator.",
+      "subjects": [
+        "leasing and permitting",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "52b03caec7b7e5e5945ae2551595853c8b242915cb76aa959dcd7e380cf5ebc7",
+      "kind": "own-words",
+      "url": "https://www.britt.senate.gov/news/press-releases/u-s-senator-katie-britt-colleagues-introduce-legislation-boosting-american-energy-production",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "passage": "American national security starts with American energy dominance.",
+      "note": "Senate press release on the Unlocking Domestic LNG Potential Act on LNG export terminal permitting, as Senator.",
+      "subjects": [
+        "LNG permitting",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "99addd0c8964daafa30535f0006483ba8dff625001ad54ab324cb796c511d129",
+      "kind": "own-words",
+      "url": "https://www.britt.senate.gov/issues/energy-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "She supports an all-of-the-above energy approach that prioritizes affordability, reliability, and security.",
+      "note": "Senator's office website, Energy & Environment issue page, written in third person.",
+      "subjects": [
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -995,6 +1078,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Katie Britt\" Alabama U.S. Senate oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://insideclimatenews.org/?p=83835"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

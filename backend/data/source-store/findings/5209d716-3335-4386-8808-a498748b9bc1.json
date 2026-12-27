@@ -1059,6 +1059,109 @@
           "sha256": "57f1f50dee81a644f95e0ae86dc775097c126661bd56878eb64ec0d586b1e90b"
         }
       }
+    },
+    {
+      "id": "0fb61da97ef82e631fefd6dd35bbc53ad37e1250f38867d4059dbdcf4e1c5063",
+      "kind": "own-words",
+      "url": "https://repsmith.com/News/18820/Latest-News/Smith-Sworn-in-to-Serve-the-People-of-the-66th-Legislative-District",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "As a self-employed business owner who has created jobs and successfully met a budget/payroll across several different businesses for more than 20 years, I understand the importance of protecting family-sustaining jobs, reducing taxes, repealing crippling regulations, achieving energy independence and holding government fiscally accountable.",
+      "note": "Quoted in their swearing-in release on their site, mentioning energy independence, as state representative.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1169144cb6cbc738bfc1a1388257c97c6afba0f0e92d90be45d412e3b0b84f6c",
+      "kind": "own-words",
+      "url": "https://repsmith.com/News/38167/Latest-News/Smith--Nearly--704-000-in-Natural-Gas-Impact-Fees-Awarded-to-66th-District",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "If drilling is happening in a community, that community should see some of the benefit. These fees help cover important local services, improve infrastructure and protect our environment. It’s a smart, balanced way to manage energy development.",
+      "note": "Quoted in their office news release on natural gas impact fees.",
+      "subjects": [
+        "impact fees",
+        "natural gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9af0575c7a9b6934f9795a89dd0d92af2938beec828a52581706877e75cf46ac",
+      "kind": "own-words",
+      "url": "https://repsmith.com/News/36389/Latest-News/Smith--More-Than-$432-000-in-Natural-Gas-Impact-Fees-Awarded-to-66th-District",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The real benefit it provides is tens of thousands of good jobs and powering our homes and businesses. Improving our communities with these impact fees is just a nice bonus.",
+      "note": "Quoted in their office news release on natural gas impact fees.",
+      "subjects": [
+        "natural gas",
+        "impact fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6ccf4b9c32a04a5603a92ecf5ea7060bc973728e4a2d479a693e84b1ece7ca40",
+      "kind": "own-words",
+      "url": "https://repsmith.com/video/latestvideo",
+      "date": "2021-05-25",
+      "date_precision": "day",
+      "passage": "Representative Brian Smith speaks on legislation that will provide a legislative framework for regulations specific to conventional oil and gas producers in a way that protects the environment while preserving this valuable industry.",
+      "note": "Video description on their office site about the Conventional Oil and Gas Act.",
+      "subjects": [
+        "conventional oil and gas",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "321bac9c08eb7f987f83309591885a0aa199c6ef2f742c888f954be05a7fe2e5",
+      "kind": "own-words",
+      "url": "https://repsmith.com/about",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Brian understands the importance of protecting family-sustaining jobs, reducing taxes, repealing crippling regulations, achieving energy independence and holding government fiscally accountable.",
+      "note": "About page of their office site, on energy independence among priorities.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1207,6 +1310,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brian Smith\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

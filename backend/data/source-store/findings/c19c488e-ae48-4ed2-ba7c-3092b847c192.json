@@ -2466,6 +2466,107 @@
           "sha256": "f026ede8ec7f1c72039faf382369205b592e2c71d0e931534065f27c86e4687e"
         }
       }
+    },
+    {
+      "id": "98282b13231755d2387410e324738d99a6e63619eef3fbf23e3614d84f3b8e73",
+      "kind": "own-words",
+      "url": "https://www.whitehouse.senate.gov/news/release/senators-introduce-bipartisan-new-england-offshore-drilling-ban-2/",
+      "date": "2025-04-23",
+      "date_precision": "day",
+      "passage": "I’m committed to doing everything in my power to stop reckless oil and gas drilling off Rhode Island’s coast.",
+      "note": "Their Senate press release on the New England Coastal Protection Act, about offshore drilling, as a Senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3ecc5162fa300e9618a35ddf42f13aede638780f9637a04fa515b8831cb54633",
+      "kind": "own-words",
+      "url": "https://www.whitehouse.senate.gov/news/release/whitehouse-statement-on-offshore-drilling-executive-order/",
+      "date": "2017-04-28",
+      "date_precision": "day",
+      "passage": "There has never been commercial oil and gas production along the Northeast’s Atlantic coast and there never should be.",
+      "note": "Their Senate statement on an offshore drilling executive order.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d54cda8ae5cef2fdd545ac2482e754674b616b48d0a8e4693b54b27f860193b",
+      "kind": "own-words",
+      "url": "https://www.whitehouse.senate.gov/?p=7410",
+      "date": "2018-01-04",
+      "date_precision": "day",
+      "passage": "The Trump Administration’s reckless and unwelcome choice to allow oil and gas drilling off Rhode Island’s coast puts our entire coastal economy at risk.",
+      "note": "Their Senate statement on a federal plan to open waters to offshore drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "941bd1da358eb6ef5cc797b8e18496458cb2fd6a3d93604ebffe22c95fa2ba47",
+      "kind": "own-words",
+      "url": "https://whitehouse.senate.gov/news/release/whitehouse-lauds-president-biden-for-shielding-rhode-island-coast-from-drilling",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "President Biden has done well by Rhode Islanders in protecting our coast from the economic and environmental dangers of offshore drilling.",
+      "note": "Their Senate statement on a presidential action shielding the Rhode Island coast from drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1674cd03254d317c76dd30e34e07ea6373de37a6323c5ef1a1dd3df7679ccaba",
+      "kind": "own-words",
+      "url": "https://www.reed.senate.gov/news/releases/reed-and-whitehouse-demand-trump-reverse-plan-to-open-new-offshore-oil-and-gas-leases",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "The United States already leads the world in oil and gas production.",
+      "note": "From a letter to the President and Interior Secretary that they joined, on new offshore oil and gas leasing. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "federal leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2559,6 +2660,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sheldon Whitehouse\" Rhode Island U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1396,6 +1396,69 @@
         "fetched_at": "2026-12-23T08:05:02.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1a5c2c0fc11ce9f2c9384f4b413f72ed610ffe5411e5c2ee81bfbdceedc70686",
+      "kind": "own-words",
+      "url": "https://min.house.gov/media/press-releases/representative-min-announces-agenda-hold-offshore-oil-polluters-accountable",
+      "date": "2026-05-29",
+      "date_precision": "day",
+      "passage": "If a company wants to drill off our coast, it must operate safely, follow the law, and pay to clean up its own mess.",
+      "note": "Press release on min.house.gov about offshore oil and gas operator standards, as representative.",
+      "subjects": [
+        "offshore drilling",
+        "cleanup costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fe1d5491ff0d36bde429db88a02bb97f15f01c1ff3391c9af4437cf6a3875f6e",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=87530",
+      "date": "2026-02-25",
+      "date_precision": "day",
+      "passage": "The 2015 Refugio oil spill and the 2021 Huntington Beach oil spill further underscored the ongoing risks of offshore drilling and reinforced our strong opposition to any expansion of offshore oil and gas development.",
+      "note": "Letter co-led with other California lawmakers (reported on padilla.senate.gov) about new offshore leasing off California, as representative. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "California coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "319099402ffe9c7ed553c12e0148a85ce7e91a57573c11fae4bc480062201673",
+      "kind": "own-words",
+      "url": "https://californiaglobe.com/articles/bill-to-end-oil-gas-drilling-off-coast-of-california-blocked-in-senate-appropriations-cmte/",
+      "date": "2022-05-20",
+      "date_precision": "day",
+      "passage": "The bill would impact three oil rigs and won’t halt any oil drilling for at least a year and a half. We’re talking about a very, very small amount of oil. You can get rid of it, and it won’t affect oil prices even a cent.",
+      "note": "Quoted in California Globe about their state bill SB 953 on ending offshore oil leases, as state senator.",
+      "subjects": [
+        "offshore drilling",
+        "oil leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1466,6 +1529,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dave Min\" California Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

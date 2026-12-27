@@ -860,6 +860,69 @@
       }
     },
     {
+      "id": "20396b516105b034268c7eb57b3b1e6e9186593dc14b073459ca0fdae93ab848",
+      "kind": "own-words",
+      "url": "https://rulli.house.gov",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I support policies that expand domestic energy development including oil, natural gas, and clean coal, ensuring reliable and affordable energy for all Americans.",
+      "note": "Energy section of their House site, about oil, gas and coal.",
+      "subjects": [
+        "oil and gas",
+        "coal",
+        "domestic energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ad4e70f701ff8fef332e412b333588c86efdbd3e6ed89988f5bef467ac5532f3",
+      "kind": "own-words",
+      "url": "https://rulli.house.gov",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "By prioritizing traditional energy sources in our budget reforms, we can reduce reliance on foreign energy, create jobs, and drive economic growth.",
+      "note": "Energy section of their House site, about traditional energy sources.",
+      "subjects": [
+        "fossil fuels",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c1974eebb822e0546e593f13ab201f4d693b6ebfadc6ab9dccc87958e1b414ae",
+      "kind": "own-words",
+      "url": "https://www.vindy.com/news/local-news/2025/03/valley-ranks-high-in-energy-production",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "passage": "The oil and gas industry is a game-changer.",
+      "note": "Quoted in The Vindicator, from an email, about oil and gas in the Ohio Valley, as representative.",
+      "subjects": [
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
       "id": "d1e41fbe5856961f342264241600e6e0cf4f8ee674494ad29ce0173fd10cdae1",
       "kind": "record",
       "url": "https://www.legislature.ohio.gov/legislation/134/hb458",
@@ -947,6 +1010,20 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.254Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michael Rulli\" Ohio Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

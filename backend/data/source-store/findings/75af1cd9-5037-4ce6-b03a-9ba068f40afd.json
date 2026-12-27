@@ -775,6 +775,27 @@
         "fetched_at": "2026-12-24T06:20:34.259Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d9005502adac0f9ebefbcebd327130df24310634bafcf8606870a5e2178edd49",
+      "kind": "own-words",
+      "url": "https://senatedems.com/singh/?p=2343",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "During a time of economic instability, the Trump administration has continuously driven up energy prices for Michigan families by cancelling hundreds of renewable energy programs under the so-called “One, Big, Beautiful Bill” and forcing the inefficient, pollutive J.H. Campbell coal plant in West Michigan to stay open.",
+      "note": "Their Senate office site post on energy costs and Senate Resolution 104, as state senator.",
+      "subjects": [
+        "coal plant",
+        "energy prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -913,6 +934,20 @@
       "found": 1,
       "at": "2026-12-24T06:20:34.259Z",
       "by": "stage5-step25"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sam Singh\" Michigan state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

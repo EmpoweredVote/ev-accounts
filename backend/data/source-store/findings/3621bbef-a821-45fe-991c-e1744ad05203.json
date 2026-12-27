@@ -1419,6 +1419,113 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "26d0329dffe71638b658e67e7124963a2cfed0e2875ab2341657eee89e3d5198",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2012/3/boozman-calls-for-increased-domestic-production-to-fight-high-gas-prices",
+      "date": "2012-03",
+      "date_precision": "month",
+      "passage": "We need to lift the moratorium on offshore oil development, open ANWR for exploration and move the Keystone pipeline forward instead of further postponing the decision.",
+      "note": "Senate floor speech / press release on boozman.senate.gov about domestic oil production, as senator.",
+      "subjects": [
+        "offshore drilling",
+        "ANWR",
+        "Keystone XL"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e032f5178fe57a249d12d2595b381141eec9a5052231570789ba43fcafb040ca",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2012/3/boozman-calls-for-increased-domestic-production-to-fight-high-gas-prices",
+      "date": "2012-03",
+      "date_precision": "month",
+      "passage": "The Keystone XL pipeline, Arctic National Wildlife Refuge (ANWR), and drilling in the Eastern Gulf of Mexico alone would produce 3 million barrels of oil per day.",
+      "note": "Senate floor remarks on boozman.senate.gov about increasing domestic oil production, as senator.",
+      "subjects": [
+        "domestic oil production",
+        "ANWR",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0c23be007a4779f239f1d5bebbd405ff3ea689d2044d7a42587f576413f63609",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2021/4/shuttering-the-u-s-energy-renaissance-will-hit-american-families-finances",
+      "date": "2021-04",
+      "date_precision": "month",
+      "passage": "Policies like canceling the Keystone XL pipeline and pausing new oil and gas drilling on federal lands make little sense to Arkansans.",
+      "note": "Column on boozman.senate.gov about energy prices and federal drilling pause, as senator.",
+      "subjects": [
+        "federal lands drilling",
+        "Keystone XL"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "20c055386fe2b82534bbaa19b00416b2ad14d7405736e627bdfefb41dd549f7e",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2021/4/shuttering-the-u-s-energy-renaissance-will-hit-american-families-finances",
+      "date": "2021-04",
+      "date_precision": "month",
+      "passage": "That’s why I support an all-of-the-above approach to secure American energy independence including wind, solar and nuclear.",
+      "note": "Column on boozman.senate.gov about energy independence, as senator.",
+      "subjects": [
+        "all of the above",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ed8107320de40bf3e91e5ddd28e31fe6eeeef3a59409c48f5e6d84f2e404e764",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2022/3/boozman-answer-to-lower-gas-prices-staring-us-in-the-face",
+      "date": "2022-03",
+      "date_precision": "month",
+      "passage": "“This is a rare crisis where the answer is staring us in the face. We’ve got the resources and technology to produce our own energy and bring prices down – and in an environmentally-sensitive way,” Boozman said.",
+      "note": "Press release on boozman.senate.gov about gas prices and domestic energy production, as senator.",
+      "subjects": [
+        "domestic energy production",
+        "gas prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1484,6 +1591,21 @@
       "found": 4,
       "at": "2026-12-23T03:26:29.072Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Boozman\" Arkansas U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/27958/john-boozman/104/oil-and-gas"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

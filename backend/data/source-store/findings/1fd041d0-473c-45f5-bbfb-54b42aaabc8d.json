@@ -2569,6 +2569,67 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "164261b0a97befe7075be80bac7614616587bf9f09c725cabc9ebe1e8d6c0149",
+      "kind": "own-words",
+      "url": "https://rouzer.house.gov/energy/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I support an “all of the above” approach to energy production and usage in this country.",
+      "note": "Rouzer's House office website, energy page, as representative.",
+      "subjects": [
+        "all of the above",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "df1cd156707f1ea7b744cabaf15de0768eaba277d2f8b822f0033eb94b2d4f51",
+      "kind": "own-words",
+      "url": "https://rouzer.house.gov/energy/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Every natural resource we have should be on the table.",
+      "note": "Rouzer's House office website, energy page, as representative.",
+      "subjects": [
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9c5375187dceba7aa41cc8b5874f83f12d8483dad0b990d35e3b61521b2c70db",
+      "kind": "own-words",
+      "url": "https://www.whqr.org/local/2016-10-24/u-s-representative-david-rouzer-r-and-challenger-wesley-casteen-d-divided-on-energy-policy",
+      "date": "2016-10-24",
+      "date_precision": "day",
+      "passage": "It has to be done in the right way and you have to have the safeguards in place.",
+      "note": "WHQR interview report, on offshore drilling off North Carolina, as representative and candidate.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2637,6 +2698,20 @@
       "found": 5,
       "at": "2026-12-23T08:23:22.213Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Rouzer\" North Carolina Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -630,6 +630,127 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "146d6e647375059d94324ea0e1eff466579410b3f46e56595e52c9f9b2f9679e",
+      "kind": "own-words",
+      "url": "https://rileymoore.house.gov/sites/evo-subsites/rileymoore.house.gov/files/documents/2025RileyMooreAnnual.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "The bill also embraces fossil fuels to power our economy",
+      "note": "Their 2025 annual report, on the July 4 budget law and fossil fuels, as U.S. representative.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6d5f2c839d052341df2841fdac3390b08c31828567477d45c6dc986cf3b2731b",
+      "kind": "own-words",
+      "url": "https://rileymoore.house.gov/media/press-releases/rep-moore-applauds-presidents-trumps-coal-executive-order",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "We have hundreds of years of coal reserves under our feet in West Virginia, and extracting them will be critical to powering our AI revolution and continuing to provide cheap and reliable electricity for consumers.",
+      "note": "Statement on their House site about the coal executive order, as U.S. Representative.",
+      "subjects": [
+        "coal mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aa46a5be77d714e8228c66bc6682ca1c413ce5825051cc196765c2884e3c4007",
+      "kind": "own-words",
+      "url": "https://rileymoore.house.gov/media/press-releases/rep-moore-applauds-presidents-trumps-coal-executive-order",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "President Trump is the first president in my lifetime to highlight the critical need for coal to power our economy and ensure national security.",
+      "note": "Statement on their House site about the coal executive order, as U.S. Representative.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "50f946f4be7e34e0ae6e7b01eeda5290a20812b279fb4098549d882d305b54f2",
+      "kind": "own-words",
+      "url": "https://waysandmeans.house.gov/wp-content/uploads/2025/01/Moore-Riley-Testimony.pdf",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "A key pillar of President Trump’s mandate is to make America an energy superpower. That means prioritizing our reliable baseload energy sources, like coal, oil, and natural gas.",
+      "note": "Ways and Means Member Day hearing testimony, as U.S. Representative.",
+      "subjects": [
+        "coal, oil and gas",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "85f6a75011226ff9f53935a3797a1864ae3a7a30b82980f10a44716b41fcdb80",
+      "kind": "own-words",
+      "url": "https://waysandmeans.house.gov/wp-content/uploads/2025/01/Moore-Riley-Testimony.pdf",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "We should be a net energy exporter.",
+      "note": "Ways and Means Member Day hearing testimony, as U.S. Representative.",
+      "subjects": [
+        "energy exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f369a9c58a591a2c87abc42a8a182740d8110eb63ff5b508f9b8702a2493c91d",
+      "kind": "own-words",
+      "url": "https://waysandmeans.house.gov/wp-content/uploads/2025/01/Moore-Riley-Testimony.pdf",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "We should consider broadening this tax credit proposal to make all forms of energy eligible for this 30 percent O&M tax credit, if that producer can meet a certain required “X amount” of megawatts produced.",
+      "note": "Ways and Means Member Day hearing testimony on a tax credit for energy producers, as U.S. Representative.",
+      "subjects": [
+        "energy tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -661,6 +782,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Riley Moore\" West Virginia Congress oil gas coal drilling energy production: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 6,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

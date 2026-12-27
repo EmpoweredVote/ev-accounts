@@ -194,6 +194,48 @@
           "sha256": "255ddae6aeeddd41650f918dae5eb627afad5a0b08661a962cbb98ffcd8e9e00"
         }
       }
+    },
+    {
+      "id": "b1e41f60042c788f978f48f5c7e6aebb8457d6492ef1f5f407f22710feb58572",
+      "kind": "own-words",
+      "url": "https://alaskasenate.org/senator/stevens/031826_capitol_report.htm",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "This bill eliminates the ability of corporations to deduct gas lease expenditures from their oil production tax and applies a 9.4% corporate income tax to non-corporation entities shipping gas and providing other LNG-related activities. The bill establishes a 15c/mcf surcharge on large LNG processing plants, which could raise $150 million annually once the plants were at full capacity.",
+      "note": "Senator Stevens' Capitol Report newsletter, March 2026, describing a gas pipeline and LNG tax bill, as senator.",
+      "subjects": [
+        "gas taxes",
+        "LNG"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a409bdf32c58deb98fbf23d36cf1db11916f32457203d48c5e6f45da5915ec1d",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/2025/01/10/state-lawmakers-plan-to-continue-to-focus-on-the-need-for-new-cook-inlet-natural-gas/",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "“My charge to you is, for God’s sake, represent resources, not just oil and gas, not just mining, but fisheries is extremely important.”",
+      "note": "Quoted in Alaska Beacon at a resource-industry event, urging attention to seafood alongside oil, gas and mining, as senator.",
+      "subjects": [
+        "oil and gas",
+        "mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -324,6 +366,21 @@
       "found": 0,
       "at": "2026-12-24T10:34:57.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Gary Stevens\" Alaska state senator oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://www.petroleumnews.com/pnarchpop/695453572.shtml"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

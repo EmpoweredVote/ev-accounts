@@ -1489,6 +1489,27 @@
         "fetched_at": "2026-12-24T05:37:09.622Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "30b929e6c4cd3014f4d0a8c0ce376e2fb155283de53aa1999612b906a668793a",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/bill-to-improve-colorado%E2%80%99s-air-quality-passes-committee",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "“Thanks to our legislative efforts during the interim, this bill overhauls Colorado’s emissions permitting process and requires oil and gas operators in the nonattainment area to more thoroughly account for their emissions. Our bill also creates requirements for new oil and gas operations in the nonattainment area, which includes the Denver Metro and northern Front Range.",
+      "note": "Colorado House Democrats site, release on HB24-1330 passing committee, on oil and gas air permits, as state representative.",
+      "subjects": [
+        "oil and gas permits",
+        "Front Range"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1625,6 +1646,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jenny Willford\" Colorado state representative oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/71616/race/9972/election/950"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

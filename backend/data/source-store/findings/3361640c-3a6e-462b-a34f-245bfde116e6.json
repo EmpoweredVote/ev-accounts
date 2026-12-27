@@ -1213,6 +1213,87 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d893925b79a674f0635c7e92f6ae4d8e82be92e6696ea851eafe9e710b937abb",
+      "kind": "own-words",
+      "url": "https://www.coloradosenaterepublicans.com/bpelton",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "He will always be a staunch supporter of energy production and is committed to protecting the oil and gas industry from unnecessary regulations.",
+      "note": "Colorado Senate Republicans office page for Sen. Pelton, as state senator, on energy production and oil and gas regulation.",
+      "subjects": [
+        "oil and gas",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a43c05971a19bb763c38b54437ea3b1265a0ae05807b318cc566e3ec27b11fde",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2023/09/13/natural-gas-regs-affect-everything-from-food-costs-to-land-value-podium-6f4f35ca-51a5-11ee-ac5c-47dc42186f4d/",
+      "date": "2023-09",
+      "date_precision": "month",
+      "passage": "As a senator from a rural part of Colorado where agriculture is so vitally important, it’s important to me we have a healthy oil and natural gas industry in this state.",
+      "note": "Their column in Colorado Politics on ozone committee and oil and gas, as state senator.",
+      "subjects": [
+        "oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8c9030915f7c43123459336c7bc845dbe85fa5e84d188c5b4503c097c6f4c8b7",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2023/09/13/natural-gas-regs-affect-everything-from-food-costs-to-land-value-podium-6f4f35ca-51a5-11ee-ac5c-47dc42186f4d/",
+      "date": "2023-09",
+      "date_precision": "month",
+      "passage": "If Colorado’s oil and gas industry is upended by overreaching legislation, it doesn’t just hurt one company or one county, it hurts the entire state.",
+      "note": "Their column in Colorado Politics on oil and gas legislation, as state senator.",
+      "subjects": [
+        "oil and gas regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f2d9f4868bb41d16e19ca1f816392cfc5a8c360eb530b6f94839f0107e2105ff",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2023/09/13/natural-gas-regs-affect-everything-from-food-costs-to-land-value-podium-6f4f35ca-51a5-11ee-ac5c-47dc42186f4d/",
+      "date": "2023-09",
+      "date_precision": "month",
+      "passage": "If you want to punish oil and natural gas and agriculture, count me — and most of Colorado — out.",
+      "note": "Their column in Colorado Politics on ozone policy and oil and gas, as state senator.",
+      "subjects": [
+        "oil and gas regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1323,6 +1404,20 @@
       "found": 0,
       "at": "2026-12-24T08:46:01.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Byron Pelton\" Colorado state senator oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

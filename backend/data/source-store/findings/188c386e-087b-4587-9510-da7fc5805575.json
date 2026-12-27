@@ -1728,6 +1728,27 @@
         "fetched_at": "2026-12-27T05:06:02Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0a06d9ee305077296518dfd918e8b21b4b3a75068d747fa4c2099f80902efa98",
+      "kind": "own-words",
+      "url": "https://naturalresources.house.gov/UploadedFiles/GriffinTestimony06-04-12.pdf",
+      "date": "2012-06-04",
+      "date_precision": "day",
+      "passage": "Please look at the maps in your package and here displayed. Arizona has less than 13% of our lands in private property. Look at the map where oil and gas potential is. Most of the natural resources are buried in federal regulations.",
+      "note": "Written testimony to a U.S. House Natural Resources hearing, as state senator, on federal limits on land and oil and gas.",
+      "subjects": [
+        "federal limits",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1854,6 +1875,21 @@
       "found": 4,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Gail Griffin\" Arizona state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/2218/race/9814/election/904"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1536,6 +1536,26 @@
           "sha256": "a220939eba1862827f2f5dc08f16213a66ca51d84954eeb1fc8fbb3340c77b8f"
         }
       }
+    },
+    {
+      "id": "057399d0694fc8061d2effe538ce6b9ed91af62666f32ea7c90a06714cdc4729",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/n-c-lawmaker-hits-wrong-button-approves-fracking",
+      "date": "2012-07-04",
+      "date_precision": "day",
+      "passage": "It’s a very heavy responsibility because I just feel like the state is not ready.",
+      "note": "Interview quoted by Fox News/Wall Street Journal after the vote overriding the veto of the fracking bill, as state representative.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1731,6 +1751,20 @@
       "found": 0,
       "at": "2026-12-24T06:47:42.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Becky Carney\" North Carolina state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

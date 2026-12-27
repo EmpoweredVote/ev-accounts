@@ -1233,6 +1233,68 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e26a503805a22115563966a961bbf73f5e25c9cd1a0124409abbd05b6cad552f",
+      "kind": "own-words",
+      "url": "https://www.pahouse.com/FrielOtten/InTheNews/NewsRelease/?id=131332",
+      "date": "2023-11-02",
+      "date_precision": "day",
+      "passage": "This Monday, the House ERE Committee held a public hearing on unconventional well setbacks and my legislation, HB 170, a bill that would expand the required setbacks for fracking infrastructure.",
+      "note": "Statement on pahouse.com news release, as state representative, about setbacks for fracking wells (HB 170).",
+      "subjects": [
+        "fracking setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a636bf2adf7165c0cbad6731487c1acba62d8bf46d31718df3232375574bf320",
+      "kind": "own-words",
+      "url": "https://www.pahouse.com/FrielOtten/InTheNews/NewsRelease/?id=131332",
+      "date": "2023-11-02",
+      "date_precision": "day",
+      "passage": "Study after study -- and the lived experience of affected families -- has found that living in close proximity to fracked gas wells can cause severe health conditions -- especially in children -- and has a significant and detrimental impact on our public health.",
+      "note": "Statement on pahouse.com news release, as state representative, about fracking wells near homes.",
+      "subjects": [
+        "fracking",
+        "setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0ba7ddbef56301734cb57ecbcb56cb8fda6f8c2b9b76580f77e383709b576ca1",
+      "kind": "own-words",
+      "url": "https://www.pahouse.com/FrielOtten/NewsCenter/?pg=8",
+      "date": "2024-07-16",
+      "date_precision": "day",
+      "passage": "Carbon capture is an expensive, unproven technology that has shown no real evidence of reducing the negative environmental or public health impacts of the fossil fuel industry and conversely has the potential to do more harm.",
+      "note": "Their post on pahouse.com News Center, as state representative, on Senate Bill 831 (carbon capture).",
+      "subjects": [
+        "carbon capture",
+        "fossil fuel industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1416,6 +1478,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Danielle Friel Otten\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

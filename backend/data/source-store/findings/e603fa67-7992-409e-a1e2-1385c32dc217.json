@@ -1515,6 +1515,67 @@
           "sha256": "72df96ae1f3cf1681eeded64568703e552a16ce70c6a94aa90b8f3e08b68163b"
         }
       }
+    },
+    {
+      "id": "df25a025bf5cb8514f3051a6a12b540954508093c5d3b4e1271afbe0194138f7",
+      "kind": "own-words",
+      "url": "https://mcguire.house.gov/issues/congress",
+      "date": "2025-07-09",
+      "date_precision": "day",
+      "passage": "The One Big Beautiful Bill Act advances President Trump’s America First agenda, prevents the largest tax hike in American history, provides for American energy dominance, secures our border, supports families and small businesses, and cuts wasteful spending.",
+      "note": "Their office site press release on their vote for H.R. 1, as U.S. representative, mentioning energy dominance.",
+      "subjects": [
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7df44438f832b0169b444b8bee12e891b3b67373c28b514ba0ae575b46a858d8",
+      "kind": "own-words",
+      "url": "https://mcguire.house.gov/media/press-releases/rep-john-mcguire-votes-favor-protecting-american-energy-production-act",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "I voted for Congressman August Pfluger’s Protecting American Energy Production Act. We should make money on energy, not rely on our foreign adversaries.",
+      "note": "Their office press release on their House vote on a fracking moratorium bar, as U.S. Representative.",
+      "subjects": [
+        "fracking",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a03f4fbdedce375f01c9e38f241780d97b8580bc41e55faac100192346fbe8df",
+      "kind": "own-words",
+      "url": "https://mcguire.house.gov/media/press-releases/rep-john-mcguire-votes-favor-protecting-american-energy-production-act",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "It’s time to unleash American energy,",
+      "note": "Their office press release on their House vote on a fracking moratorium bar, as U.S. Representative.",
+      "subjects": [
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1637,6 +1698,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John McGuire\" Virginia Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/22688/embed"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

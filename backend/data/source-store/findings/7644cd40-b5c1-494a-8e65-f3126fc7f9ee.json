@@ -2514,6 +2514,27 @@
           "sha256": "7f2b24075dd6f290b847e24c8ee8a3a76e4fa301facd204b3d4b8f59dcdd3bff"
         }
       }
+    },
+    {
+      "id": "b0ecaa25bdfafbc798730b823838834dcc0fecfb3a86fd46446dec272deb21cd",
+      "kind": "own-words",
+      "url": "https://horsford.house.gov/media/press-releases/congressman-steven-horsford-defends-crucial-water-source-for-mesquite",
+      "date": "2019-11-26",
+      "date_precision": "day",
+      "passage": "I request that the BLM give serious weight to the communities who have voiced their concerns and are directly impacted when considering the current and future oil and gas lease sales in Nevada.",
+      "note": "Horsford letter to the Bureau of Land Management, quoted in their office's press release, on an oil and gas lease sale near Mesquite, as Representative. Signed paper.",
+      "subjects": [
+        "oil and gas leases",
+        "Nevada"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2602,6 +2623,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Steven Horsford\" Nevada Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

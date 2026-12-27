@@ -4293,6 +4293,27 @@
         "fetched_at": "2026-12-23T13:16:21Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a470de271e81e53a1e19d147465ff3f04f61674ac18ba9dc9bd627c3df460e34",
+      "kind": "own-words",
+      "url": "https://www.wpr.org/economy/pocan-introduces-bill-ban-fracking-publicly-owned-lands",
+      "date": "2014-12-12",
+      "date_precision": "day",
+      "passage": "I mean, we all as taxpayers, this is our land and if we’re going to be leasing this out we should know what’s going in our land and we should know what the safety risks are for the workers who could be at these facilities",
+      "note": "Quoted in Wisconsin Public Radio on their bill on drilling on federal lands, as U.S. Representative.",
+      "subjects": [
+        "fracking",
+        "federal lands leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4387,6 +4408,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark Pocan\" Wisconsin Congress oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/26238/mark-pocan/29/energy"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     },
     {
       "topic_key": "voting-rights",

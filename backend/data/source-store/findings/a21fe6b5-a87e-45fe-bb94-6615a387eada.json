@@ -600,6 +600,69 @@
           "sha256": "896b614c1c69ac239ee1212b29fed4666d45b26ee8925ea60e1b0d2580733ffc"
         }
       }
+    },
+    {
+      "id": "939a1fc38e88ced041df30dd50a29e8000704ed9c91ceb1d934a610d749da62e",
+      "kind": "own-words",
+      "url": "https://shreve.house.gov/issues/energy",
+      "date": "2025-02-25",
+      "date_precision": "day",
+      "passage": "U.S. Congressman Jefferson Shreve (IN-06) introduced the Protecting Domestic Mining Act of 2025 to protect American mining and restore domestic energy independence.",
+      "note": "Their office site energy page, press release on a mining bill, as U.S. representative.",
+      "subjects": [
+        "mining",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8832e6542fd0ff8bf5beacf8ca6660ca98ab6df409388ce849b2c2d2139f42ca",
+      "kind": "own-words",
+      "url": "https://shreve.house.gov/media/press-releases/congressman-shreve-delivers-conservative-promise-first-weeks-new-congress",
+      "date": "2025-01-15",
+      "date_precision": "day",
+      "passage": "This bill would lower energy prices by repealing President Biden's ban on offshore drilling, establishing US energy independence, and increasing oil and gas production in the US.",
+      "note": "Their office press release on the Restoring Executive Authority for Offshore Energy Leasing Act, as U.S. representative.",
+      "subjects": [
+        "offshore drilling",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "695fb15e8424a91d25804ad4d1eb33c57c7a902856ddcfd89300137294019e07",
+      "kind": "own-words",
+      "url": "https://shreve.house.gov/media/press-releases/congressman-shreve-introduces-bill-protecting-american-energy-production",
+      "date": "2025-02-25",
+      "date_precision": "day",
+      "passage": "My bill pushes back to protect American energy and eliminate reliance on our adversaries. It ensures critical mining projects can quickly receive the necessary permits and establish our nation as a prominent leader in energy production.",
+      "note": "Congressional press release on the Protecting Domestic Mining Act of 2025 (critical minerals), as representative.",
+      "subjects": [
+        "mining permits",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -667,6 +730,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jefferson Shreve\" Indiana Congress oil gas coal drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

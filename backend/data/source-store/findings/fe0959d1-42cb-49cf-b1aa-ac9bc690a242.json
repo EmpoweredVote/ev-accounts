@@ -2173,6 +2173,26 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bb9179b93f9e9fa4aa63664545dabd515d35026984efa1443d17d09bc0024e9b",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/water-conservation-legislation-moves-forward-",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "passage": "This legislation creates tools to increase the recycling and reuse of produced water in oil and gas operations. As we continue to combat the worst drought conditions of our lifetime, it’s vital for us to use every method at our disposal to preserve our water.",
+      "note": "Colorado House Democrats release on HB23-1242 on water use in oil and gas drilling, as state representative.",
+      "subjects": [
+        "oil and gas water use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2268,6 +2288,20 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Andrew Boesenecker\" Colorado state representative oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

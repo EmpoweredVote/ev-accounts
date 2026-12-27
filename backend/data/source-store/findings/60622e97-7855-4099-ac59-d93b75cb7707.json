@@ -313,6 +313,48 @@
         "fetched_at": "2026-12-24T05:37:09.623Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "54bcc8ba875b157066deb090099da487cbcd2daf788947c3e340c652a46b6c12",
+      "kind": "own-words",
+      "url": "https://www.ohiohouse.gov/members/bob-peterson/news/reps-rader-cockley-oppose-leasing-fracking-of-egypt-valley-wildlife-area-142013",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "passage": "Our parks and state wildlife areas are cherished by countless Ohioans, and opening these sites up to extraction and pollution is a step in the wrong direction.",
+      "note": "Ohio House news release on a letter opposing oil and gas permits under Egypt Valley Wildlife Area, as state representative.",
+      "subjects": [
+        "state land drilling",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0527e15fc677dbe6f7db83aa4a748f1049f8a74d351638e68fab12fe1d4b7bdf",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/tristan-rader/news/reps-rader-cockley-testify-on-bill-to-protect-ohios-state-parks-lake-erie-from-oil-and-gas-extractions-138609",
+      "date": "2025-10-15",
+      "date_precision": "day",
+      "passage": "This is a practical update to our laws that reflects the values of the people we represent,",
+      "note": "Ohio House news release on their testimony for HB 399, barring oil and gas extraction under Lake Erie and state parks.",
+      "subjects": [
+        "state parks drilling",
+        "Lake Erie"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -475,6 +517,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Christine Cockley\" Ohio state representative oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

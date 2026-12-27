@@ -309,6 +309,46 @@
         "fetched_at": "2026-10-31T01:46:15.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8e5f039de847cffbea8c375c308480deb45c9d6302e2afb9971643d0a188f2f6",
+      "kind": "own-words",
+      "url": "https://www.sanchezforgeorgia.com/our-vision#reproductive",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We’re in danger because oil and gas companies have lied and polluted our environment to make extra profits.",
+      "note": "Their campaign site issues page, on climate change and oil and gas companies, as candidate.",
+      "subjects": [
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "014e16349fb6d414959a0c89a292e59f1031278d258f026ec1fb51f767c535c4",
+      "kind": "own-words",
+      "url": "https://www.sanchezforgeorgia.com/our-vision#reproductive",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We must cut carbon emissions down to zero in Georgia by 2040.",
+      "note": "Their campaign site issues page, on climate change, as candidate.",
+      "subjects": [
+        "carbon emissions"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -470,6 +510,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Gabriel Sanchez\" Georgia state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }
