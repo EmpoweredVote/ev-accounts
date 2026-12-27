@@ -109,6 +109,10 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
 - A local record (ordinance or resolution) may support a local official's own words; it never seats alone. One exception, by ruling
   `local.lr1`: a Yes on the body's own numbered ordinance, on a topic whose local evidence basis is `record`. `checkCode` allows it
   only for the topics in `LOCAL_LEVER_TOPICS` (`scripts/lib/stage5Code.ts`); a resolution that states a position never does (`local.lr5`).
+- 🔴 **A city or county vote known only from a news page is not a record (codebook H15): do not cite it in a code or a
+  text.** Look for the body's own journal, minutes, ordinance or legislation page first; a signed ordinance often ends with
+  every roll call (Honolulu, `hnldoc.ehawaii.gov`). Store that page as the `local_record`. Not found: leave the vote out and
+  let the person's own words stand alone. Gun policy had 49 people with such votes on 2026-12-27 (step 69).
 - No party names or colours anywhere. Never infer a stance from silence.
 
 ## Who is in scope, and the 2026 election
@@ -1493,6 +1497,10 @@ cannot confirm (`below-threshold`), in this order:
      stay out; when they still say to open them together, open them (Chris Andrews, 2026-12-26). Never without the runner,
      and never by script. A rule in a note that says "never" is Chris's only when it quotes Chris: that day a session's own
      words were taken for Chris's, and eight useful pages were left closed.
+   - 🔴 **A voter guide has one questionnaire for each race.** The bare address of a person (`ivoterguide.com/candidate/<id>`) shows
+     one race only. Before you write "did not answer", open the page of every other race the person ran in
+     (`/race/<n>/election/<n>`), primaries too. On abortion (2026-12-27) one member of Congress had left three questionnaires
+     empty and had answered the fourth, and that answer gave the placement.
    - **Browser in use by another session:** never stop it. Open a second visible window with its own profile folder.
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
    speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
@@ -1504,6 +1512,8 @@ cannot confirm (`below-threshold`), in this order:
    checker cannot fetch the page again, so a placement goes through `approve-batch.ts --hand-checked`. That flag says a
    person saw the words on the page: use it only for rows of this list with result `words`, or for a page a session opened
    itself under "First, try the page yourself", with the TRAIL line.
+     It takes a row that cites **one** page only. Before the import, cut such a row to the page with the deciding words; the other
+     pages stay in the store. A row with two pages is refused after the import, and must be closed and sent again.
    - **A placed person who now fits no rung** needs two files in the write batch, or the old rung stays in the draft beside the new
      outcome: `blank-replaces-chair.json` (["<Full Name>"]) and `blank-required-urls.json` ({"<Full Name>": [the pages both the old
      and the new code rest on]}). Without them the blank row has no source and `approve-batch.ts` refuses it. Read the answer row back

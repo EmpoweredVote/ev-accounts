@@ -248,6 +248,70 @@
         "fetched_at": "2026-12-27T03:29:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "c2124dab8178e9f9c97a68bf1f2a2df9b3cfcc7bb3dbb82a8188800fd5d21fc2",
+      "kind": "own-words",
+      "url": "https://www.fox13now.com/2019/12/16/significant-change-made-on-some-gun-sales-conducted-at-gun-shows",
+      "date": "2019-12-16",
+      "date_precision": "day",
+      "passage": "Starting next month, background checks will be required of every person buying a firearm at events held at Salt Lake County-owned facilities,",
+      "note": "As Salt Lake County mayor, announcing the requirement",
+      "subjects": [
+        "background checks",
+        "gun shows"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 69)",
+        "fetched_at": "2026-12-27T14:27:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "55e5fe290c7d94faed731ded24ddcd0a6f20094db9ae29c6913830a69df554a9",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50335790/will-lawmakers-close-a-loophole-letting-salt-lake-co-require-background-checks-for-gun-shows",
+      "date": "2022-01-25",
+      "date_precision": "day",
+      "passage": "This common-sense and potentially life-saving measure has been effectively implemented with no impact to the gun shows, purchasers and sellers.",
+      "note": "As Salt Lake County mayor, in a letter to a state Senate committee against SB 115 (2022), on the county's rule of background checks for private gun sales in its venues",
+      "subjects": [
+        "background checks",
+        "gun shows",
+        "preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 69)",
+        "fetched_at": "2026-12-27T14:27:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d3722498a09a9d1a9c816f58a9e30fcd22c307ce2e9e467263f612b83cbfe444",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50335790/will-lawmakers-close-a-loophole-letting-salt-lake-co-require-background-checks-for-gun-shows",
+      "date": "2022-01-25",
+      "date_precision": "day",
+      "passage": "While background checks at gun shows are not a complete preventative tool, they do prevent known criminals from buying weapons from private sellers when in Salt Lake County facilities,",
+      "note": "Same letter against SB 115 (2022)",
+      "subjects": [
+        "background checks",
+        "gun shows"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 69)",
+        "fetched_at": "2026-12-27T14:27:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -380,6 +444,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page"
+      ],
+      "found": 3,
+      "at": "2026-12-27T14:27:20Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 69)"
     }
   ]
 }
