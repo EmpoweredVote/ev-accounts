@@ -111,6 +111,19 @@ export function houseRollCallIsFor(xml: string, billNumber: string, rollNum: num
     && Number(tag(xml, 'rollcall-num')) === rollNum;
 }
 
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+/** The roll call's own date and whole-House yea and nay totals. Null when the XML lacks any of them. */
+export function houseRollCallTotals(xml: string): { date: string; yes: number; no: number } | null {
+  const d = /^(\d{1,2})-([A-Z][a-z]{2})-(\d{4})$/.exec(tag(xml, 'action-date') ?? '');
+  const all = /<totals-by-vote>([\s\S]*?)<\/totals-by-vote>/.exec(xml)?.[1] ?? '';
+  const yes = tag(all, 'yea-total');
+  const no = tag(all, 'nay-total');
+  const month = d ? MONTHS.indexOf(d[2]) + 1 : 0;
+  if (!d || !month || !yes || !no) return null;
+  return { date: `${d[3]}-${String(month).padStart(2, '0')}-${d[1].padStart(2, '0')}`, yes: Number(yes), no: Number(no) };
+}
+
 /**
  * Build the canonical line for one member of a House roll call, chosen by bioguide id (`name-id`).
  * No surname guess is involved. The party attribute is never read. `null` when the member is not

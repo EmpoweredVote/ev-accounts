@@ -712,6 +712,19 @@ describe('checkNameProximity — municipal and county titles', () => {
   });
 });
 
+describe('checkNameProximity: a web or email address is not a title', () => {
+  // Signature block of an attorneys general letter: ".gov" of an email stood just before the surname "Brown".
+  const words = 'exclude all portions of the Atlantic and Pacific planning areas from the next program for offshore leasing';
+  const verdict = (before: string) => {
+    const page = `${before} ${words}`;
+    return checkNameProximity({ fullName: 'Nick Brown', lastName: 'Brown', pageText: page, matchOffsetInNormalized: page.toLowerCase().indexOf('exclude all') }).verdict;
+  };
+  for (const s of ['jane.doe@atg.wa.gov Brown', 'www.atg.wa.gov Brown', 'https://www.oag.state.md.us/gov/ Brown', 'mayor@example.org Brown', 'governor.example.org Brown', 'a.very.long.address@environment.atg.wa.gov Brown'])
+    it(`refuses "${s}"`, () => expect(verdict(s)).toBe('name_not_present'));
+  for (const s of ['Gov. Brown', 'Lt. Gov. Brown', 'Lt.Gov. Brown', 'Gov.Brown', 'Sen.Brown', 'mail x@wa.gov or Gov. Brown', 'Gov.Jerry Brown'])
+    it(`accepts "${s}"`, () => expect(verdict(s)).toBe('verified'));
+});
+
 describe('checkNameProximity: congress.gov cosponsor lists', () => {
   const at = (page: string, fullName: string, lastName: string) =>
     checkNameProximity({ fullName, lastName, pageText: page, matchOffsetInNormalized: 0 }).verdict;
