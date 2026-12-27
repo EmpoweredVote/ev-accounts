@@ -883,7 +883,7 @@ export function createVerificationFetchSession(
             return await httpFetch(url);
           } catch (e) {
             const wait = (e as Error).message === 'HTTP 429' ? waits.shift() : undefined;
-            if (wait === undefined) throw new Error('archived copy not read: ' + (e as Error).message + ' for ' + url);
+            if (wait === undefined) throw new Error('archived copy not read: ' + (e as Error).message + ' for ' + url, { cause: e });
             await (deps.sleep ?? ((ms: number) => new Promise<void>((r) => setTimeout(r, ms))))(wait);
           }
         }
