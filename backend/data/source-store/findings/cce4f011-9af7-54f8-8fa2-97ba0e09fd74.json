@@ -1,6 +1,27 @@
 {
   "politician_id": "cce4f011-9af7-54f8-8fa2-97ba0e09fd74",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7501c7d3a39ee05f89d430093e8e5bb52737819d8a15dd8863dd97ba35dd9011",
+      "kind": "own-words",
+      "url": "https://www.hawaiidemocrats.org/_files/ugd/cac0ab_1d49575814b64a15ba00b2115ecb7ef2.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I'm a strong supporter of Women's Reproductive Rights and LGBTQ+ rights.",
+      "note": "Own answer to a questionnaire for candidates.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

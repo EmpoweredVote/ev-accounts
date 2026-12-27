@@ -1,6 +1,27 @@
 {
   "politician_id": "311e6209-23ae-451d-9a63-c0ab73ccdc3a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "36ac550e5ccb486da6434d50d62e9116723ecdae038bcae365f99ec645306192",
+      "kind": "own-words",
+      "url": "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=176755",
+      "date": "2023-05-01",
+      "date_precision": "day",
+      "passage": "This is not a safe bill for Maine women. I urge you to vote ”No.",
+      "note": "Own testimony, as a resident of New Gloucester, against LD 1619, which let a doctor judge when an abortion after viability is needed.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

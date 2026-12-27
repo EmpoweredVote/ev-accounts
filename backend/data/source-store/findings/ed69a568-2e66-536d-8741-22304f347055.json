@@ -1,6 +1,27 @@
 {
   "politician_id": "ed69a568-2e66-536d-8741-22304f347055",
-  "findings": [],
+  "findings": [
+    {
+      "id": "abcf0666bcff42e92927470e68287dd4ad1ffd93271880ef11e5823d03d3d15d",
+      "kind": "own-words",
+      "url": "https://buckscountybeacon.com/?p=44761",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Late last year, she voted against placing a question on the ballot, which would ask voters whether they believe we have a constitutional amendment to reproductive freedom. She voted against that.",
+      "note": "Own words in an interview, about an opponent.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

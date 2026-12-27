@@ -209,6 +209,48 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9610cb3946e5edcddc636b93b90c6fcd6cf318747b014d260704e58351e3de0b",
+      "kind": "record",
+      "url": "https://www.wvlegislature.gov/legisdocs/2014/RS/votes/house/00481.pdf",
+      "date": "2014-03-08",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "As a state delegate, voted Yes on West Virginia HB 4588 (2014), passed 83 to 15. Only the title of the bill is on this page; we could not read the text of the bill.",
+      "note": "As a state delegate, voted Yes on West Virginia HB 4588 (2014), passed 83 to 15. Only the title of the bill is on this page; we could not read the text of the bill. The page says: prohibiting abortion after twenty",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dc9720081d5cd334bac6d269b9661fee776abe778f62c45c30fccf6aedbd2744",
+      "kind": "record",
+      "url": "https://www.wvlegislature.gov/legisdocs/2015/RS/votes/house/00332.pdf",
+      "date": "2015-03-04",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "As a state delegate, voted Yes on West Virginia HB 2568 (2015), passed 77 to 16, over the governor's veto. Only the title of the bill is on this page; we could not read the text of the bill.",
+      "note": "As a state delegate, voted Yes on West Virginia HB 2568 (2015), passed 77 to 16, over the governor's veto. Only the title of the bill is on this page; we could not read the text of the bill. The page says: The Pain-Capable Unborn Child",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
