@@ -203,6 +203,46 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6524ab4bdc520fe73e8be2116ad04a106ad178f17b52658092a8d0083fc52b01",
+      "kind": "own-words",
+      "url": "https://www.paigeforaustin.org",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I co-sponsored the GRACE Act directing police to de-prioritize investigations of people seeking abortion care, and drafted Austin's policy on free gun locks and safe storage education.",
+      "note": "Campaign site home page (2022 re-election run per page), says she drafted Austin's free gun lock and safe storage education policy",
+      "subjects": [
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a2382fcefcd4fdf1739342ffe271f7158e60ae66ccc5f75420719e448bfefaf6",
+      "kind": "own-words",
+      "url": "https://www.paigeforaustin.org/bio",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am pro-choice, I believe that Austin can be a leader in gun safety reform, and I believe the corporations moving here must pay their fair share.",
+      "note": "Own campaign site, bio page.",
+      "subjects": [
+        "gun safety in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -277,6 +317,51 @@
       "found": 0,
       "at": "2026-12-24T10:54:00.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 14 pages listed, 8 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 14 pages listed, 8 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 14 pages listed, 8 opened and read, 6 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
     }
   ]
 }

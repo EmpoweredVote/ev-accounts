@@ -1,6 +1,110 @@
 {
   "politician_id": "e83d4e27-df48-445b-bd2d-5f371ecfed9a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a3130db25edb43b5e1ede7397aca4747ad0dc5f7f8bea84212dd7f13139b4594",
+      "kind": "own-words",
+      "url": "https://communitynewspapers.com/palmetto-bay-news/commissioner-levine-cava-letter-to-ag-moody-re-gun-safety-and-states-preemption-law/",
+      "date": "2019-08-08",
+      "date_precision": "day",
+      "passage": "In fact, local leaders could lead the charge in passing some reforms, like universal background checks for guns sold in our county, and closing gun show loopholes, but the current leadership in Tallahassee has tied our hands through extremely onerous pre-emption laws. Those laws have rightfully been found, by a Florida state judge, to be unconstitutional and an overreach to local control.",
+      "note": "Letter to Attorney General Moody as Miami-Dade County Commissioner, District 8, on background checks, gun show sales and state preemption",
+      "subjects": [
+        "background checks",
+        "state preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "53ab45e7a30ab64b77bf0a6d463f5a6f61ee83a68711ed623a2630dd67b7b5f9",
+      "kind": "record",
+      "url": "https://communitynewspapers.com/palmetto-bay-news/commissioner-levine-cava-letter-to-ag-moody-re-gun-safety-and-states-preemption-law/",
+      "date": "2019-08-08",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed letter as County Commissioner, District 8, asking the Attorney General to drop the appeal on gun preemption penalties",
+      "local_record": true,
+      "note": "signed letter as County Commissioner, District 8, asking the Attorney General to drop the appeal on gun preemption penalties The page says: I respectfully request that you reconsider your decision in light of these tragic events, drop the appeal and allow the court’s ruling finding this law unconstitutional to stand. Too many lives have been lost to tie the hands of local leaders even one more day.",
+      "subjects": [
+        "state preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0354e7587eb591454d1e1e7019acb1b6263b91780a59edfd0dcc08f137b60130",
+      "kind": "own-words",
+      "url": "https://communitynewspapers.com/palmetto-bay-news/commissioner-levine-cava-letter-to-ag-moody-re-gun-safety-and-states-preemption-law/",
+      "date": "2019-08-08",
+      "date_precision": "day",
+      "passage": "I think you would agree that local leaders, those closest to the ground, should have the tools necessary to keep our communities safe and citizens protected. But as you know, we don’t.",
+      "note": "Same letter as County Commissioner, on local authority to pass gun rules",
+      "subjects": [
+        "state preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3a7b38ef3b86132953e13fe281b1f29ed23fbd417deb18b667f924b8bcf8dcb7",
+      "kind": "own-words",
+      "url": "https://communitynewspapers.com/?p=367239",
+      "date": "2024-05-07",
+      "date_precision": "day",
+      "passage": "“I am so proud to once again be recognized as a Moms Demand Action Gun Sense Candidate,” says Mayor Daniella Levine Cava.",
+      "note": "Campaign release as mayor on being named a Moms Demand Action Gun Sense Candidate",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cf954c36a16c7b1071e9f07cd5a72280e67e583c563b4fc9aa3d211df39f7aa4",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/miami/news/miami-dade-mayor-daniella-levine-cava-in-dc-to-discuss-gun-violence-with-president-biden/",
+      "date": "2021-06-23",
+      "date_precision": "day",
+      "passage": "\"The president is coming out early with this bold agenda that covers the gamut in terms of prevention strategies from a law enforcement perspective, illegal guns, and also prevention,\" she explains.",
+      "note": "As mayor in Washington, on the federal gun violence plan",
+      "subjects": [
+        "gun violence policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -74,6 +178,51 @@
       "found": 0,
       "at": "2026-12-24T11:02:21.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 16 pages listed, 6 opened and read, 10 not (refused, robots.txt, gone or skipped); 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 16 pages listed, 6 opened and read, 10 not (refused, robots.txt, gone or skipped); 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 16 pages listed, 6 opened and read, 10 not (refused, robots.txt, gone or skipped); 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
     }
   ]
 }

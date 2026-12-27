@@ -14,6 +14,9 @@
  * (lib/stage5RungCheck.ts; exceptions in `<research>/stage5/rung-check-ok.tsv`, each with its reason). The dry run also
  * writes `rung-carriers.json` beside `--csv-out`: what carries each seat's rung, read by verify-stance-research.ts.
  *
+ * It names each person about to be written as a blank whom an older season placed on a page that is not among their
+ * findings (lib/stage5OlderSeason.ts): read that page first. This is a warning; it refuses nothing.
+ *
  * DRY RUN BY DEFAULT: it reads the database only to resolve the season and prints what it would write.
  * `--apply` writes inform.topic_research_outcomes and inform.own_words_passages in one transaction, and only
  * after Chris Andrews' yes for this batch (Global Constraints). `--season` must name the draft season
@@ -43,6 +46,7 @@ import { readQuoteChecks } from './lib/stage5QuoteCheck.js';
 import { parseRosterTsv } from './lib/stage5Roster.js';
 import { loadRungContext } from './lib/stage5RungCheck.js';
 import { applyBatch, applyBlocker, assertDraftSeason, planBatch, refusePassagesNotOnPage } from './lib/stage5Write.js';
+import { olderSeasonUnread } from './lib/stage5OlderSeason.js';
 import { refuseWriteInSlimSession } from './lib/noWriteGuard.js';
 import { refusingBarred } from './lib/barredSites.js';
 
@@ -151,6 +155,21 @@ async function main(): Promise<number> {
     if (plan.refused.length) {
       console.log(`refused (${plan.refused.length}):`);
       for (const r of plan.refused) console.log(`  ${r.politician_id}  ${r.kind === 'code' ? 'CODE: ' : ''}${r.reason}`);
+    }
+
+    // A blank over an older season's placement: the page that carried it must be read first (a warning; nothing is refused).
+    const { rows: older } = await q(
+      `SELECT a.politician_id::text AS politician_id, s.name AS season, a.value::float AS value, c.sources
+         FROM inform.politician_answers a
+         JOIN inform.seasons s ON s.id = a.season_id
+         LEFT JOIN inform.politician_context c USING (politician_id, topic_id, season_id)
+        WHERE a.topic_id = ANY($1::uuid[]) AND a.season_id <> $2 AND a.value > 0 AND a.politician_id = ANY($3::uuid[])`,
+      [topicRows.map((r) => r.id), season.id, plan.outcomes.filter((x) => x.outcome !== 'seated').map((x) => x.politician_id)]);
+    const read = new Map([...findings].map(([id, f]) => [id, f.findings.filter((x) => x.topic_keys.includes(topic)).map((x) => x.url)]));
+    const unread = olderSeasonUnread(plan.outcomes, older, read);
+    if (unread.length) {
+      console.log(`OLDER SEASON PLACED THEM (${unread.length}) — read these pages before you write a blank:`);
+      for (const u of unread) console.log(`  ${u.politician_id}  ${names.get(u.politician_id) ?? ''}  ${u.season}, rung ${u.value}: ${u.unread.join(' ')}`);
     }
 
     if (!apply) {
