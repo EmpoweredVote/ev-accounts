@@ -1162,7 +1162,8 @@ A row it leaves pending (skipped, sent back, refused, no verified source) is a `
 A **blank** left pending `below-threshold` because its older sources are only Wikipedia, OnTheIssues or a page that refuses us needs
 a second run without `--auto`: `--topic <key> --unverifiable-blank "<name>"`, on the runner's yes for blanks. Log it in the TRAIL and close its `row-held` items.
 
-**16. Check that everyone is explained.** `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`.
+**16. Check that everyone is explained.** `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`. It also
+names a placed person with no stored quote. Run it again after any repair that removes stored passages.
 Exit 1 lists who lacks an answer, an explanation or a source, or whose placement text still uses our working words (a rung number, "counted act"). (`auto_yes.py` refuses such a text before the write, condition `plain-words`; for one already in the draft, copy its batch to a new batch folder holding only the reworded people, reword `research.csv` and the code file, and write that: a `refresh`.) A `doesnt-fit` person with a quoted passage and no reason
 fails too: the page would not say why it fits no rung. One with neither shows **nothing** on the profile. 🔴 **So section 7b is a required step for every `doesnt-fit` person**, not an
 extra: a topic is not finished before this exits 0. Nothing in the run order started 7b, so by 2026-12-22 only 144 of
@@ -1552,6 +1553,10 @@ cannot confirm (`below-threshold`), in this order:
 - **Quote seen, and still not confirmable:** `approve-batch.ts --hand-checked "Name" --hand-quote "Name" "exact words"`. Always
   give the words: the profile prints them. For a roll call give "House roll call N (year), <bill>, <motion>: <Name> (<ST>) voted <X>."; for a bill, its deciding sentence. Without them it stores and prints "Quote checked". Either way
   write in the TRAIL that Claude opened the page, when, and under which yes.
+- 🔴 **VOTE411 guides** (`onyourballot.vote411.org`) answer "Forbidden" to everyone, and the terms of the site forbid automated
+  queries and copying without the League's written permission. Do not open them one by one: ask archive.org once, then list the
+  people. The way in is a request to the League of Women Voters for a data export, one request for all topics
+  (`.planning/research/s3-prep-2020-presidential-election/stage5/e64/LEAGUE-REQUEST.md`; not sent as of 2026-12-27).
 - 🔴 **Barred by robots, refused, or a sign-in or human check:** do not try another way. Put it on the list below, hold only
   what rests on that page, and go on. Never ask Chris page by page: the list goes out once, when the topic is done.
 

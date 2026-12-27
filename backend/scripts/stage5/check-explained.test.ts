@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { codeMismatch, missing, unreadWords, laterWords, type ExplainedRow, unknownOptions, quotesSetAside, codedNotInDraft } from './check-explained.js';
 
 const row = (o: Partial<ExplainedRow>): ExplainedRow =>
-  ({ politician_id: 'p', outcome: 'seated', has_answer: true, has_explanation: true, sources: 1, passages: 0, ...o });
+  ({ politician_id: 'p', outcome: 'seated', has_answer: true, has_explanation: true, sources: 1, passages: 0, quotes: 1, ...o });
 
 describe('check-explained', () => {
   it('a placement needs an answer, an explanation and a source', () => {
@@ -10,6 +10,13 @@ describe('check-explained', () => {
     expect(missing(row({ sources: 0 }))).toMatch(/no source/);
     expect(missing(row({ has_explanation: false }))).toMatch(/no explanation/);
     expect(missing(row({ has_answer: false }))).toMatch(/no answer row/);
+  });
+  it('a placement needs a stored quote too: the profile shows it beside the source (2 people, 2020-election, 2026-12-27)', () => {
+    expect(missing(row({ quotes: 0 }))).toMatch(/no stored quote/);
+    expect(missing(row({ quotes: undefined }))).toMatch(/no stored quote/);
+    // someone who is not placed needs none
+    expect(missing(row({ outcome: 'doesnt-fit', has_answer: false, quotes: 0 }))).toBeNull();
+    expect(missing(row({ outcome: 'no-stance', has_answer: false, quotes: 0 }))).toBeNull();
   });
   it('a placement explained in our working words is not finished; the same words in a quotation are fine', () => {
     expect(missing(row({ reasoning: 'Ann Lee voted Yes on HB 2 (2025). That matches "Keep them".' }))).toBeNull();
