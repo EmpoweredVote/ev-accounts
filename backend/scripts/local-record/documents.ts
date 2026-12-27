@@ -140,7 +140,8 @@ async function main(): Promise<number> {
   return unread.some((r) => r.error) ? 1 : 0;
 }
 
-main().then((code) => process.exit(code)).catch((e) => {
+// exitCode, not exit(): a forced exit can cut off long output that is still being written to a pipe.
+main().then((code) => { process.exitCode = code; }).catch((e) => {
   console.error(e instanceof Error ? e.message : String(e));
-  process.exit(1);
+  process.exitCode = 1;
 });
