@@ -525,6 +525,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - **Searches by name: read `robots.txt` before a script opens pages.** Read it at the bare and the `www` address; the
   stricter one counts. A site that names ClaudeBot, Claude-User, Claude-Web or anthropic-ai is a refusal (iVoterGuide is
   one). On a page about one person keep every passage: a questionnaire prints the name once, at the top.
+  Newspapers count too: Yahoo News, latimes.com, lamag.com and spectrumnews1.com name Claude's agents (2026-12-27), and a rule
+  read for our own agent name alone lets them through. A link can also forward to another host: read that host's file as well.
   Of a voter guide only the person's own questionnaire answers count (ruling `stage5.guide-questionnaires`), and the store
   refuses a new finding on a barred site unless a person, or a session with the runner present (section 9), saved the page.
   **BallotReady** prints lines taken from elsewhere: open the page its "Learn more" link names (robots.txt first) and cite
