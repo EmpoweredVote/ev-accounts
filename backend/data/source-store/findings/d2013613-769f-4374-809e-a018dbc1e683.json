@@ -1,6 +1,29 @@
 {
   "politician_id": "d2013613-769f-4374-809e-a018dbc1e683",
-  "findings": [],
+  "findings": [
+    {
+      "id": "df2b923d3dbd33638f5480319040cb48e48d5e00d7bb4962046ddf709a58ea0e",
+      "kind": "record",
+      "url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-minutes/2021-09-27%20Annotated%20Agenda%20-%20Public%20Safety.pdf",
+      "date": "2021-09-27",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "seconded the motion and voted for it in the Public Safety Committee, to send the council a proposed city ordinance against guns and gun parts without serial numbers with a positive recommendation (all ayes).",
+      "local_record": true,
+      "note": "seconded the motion and voted for it in the Public Safety Committee, to send the council a proposed city ordinance against guns and gun parts without serial numbers with a positive recommendation (all ayes). The page says: M/S/C (Wengraf/Kesarwani) to send the item, with a positive recommendation, to Council",
+      "subjects": [
+        "guns without serial numbers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)",
+        "fetched_at": "2026-12-27T02:55:51Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -73,6 +96,21 @@
       "found": 0,
       "at": "2026-12-24T12:45:56.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 21 pages listed, 18 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T02:55:51Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)"
     }
   ]
 }

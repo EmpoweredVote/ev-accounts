@@ -62,6 +62,66 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "49630a87db2977323b63c913dbe6338ea299ecd79ff55d48fe3986ae5b58493d",
+      "kind": "own-words",
+      "url": "https://www.terrytaplin.com/news/memorandum-berkeley-ceasefire-community-advisory/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Reducing the supply and distribution of deadly firearms remains a significant challenge in the absence of much-needed state and federal reforms. However, local and individual incentives remain important.",
+      "note": "Memorandum on Berkeley Ceasefire Community Advisory posted on his council member site; on state and federal firearm reforms",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)",
+        "fetched_at": "2026-12-27T02:55:51Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2b45980555d1e8bbc04dc2f9aea2343a70ef5f149d1238ab5967af32d82f14f7",
+      "kind": "own-words",
+      "url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-attachments/2021-08-09%20Item%2001%20Revised%20Material%20-%20Pubic%20Safety.pdf",
+      "date": "2021-08-09",
+      "date_precision": "day",
+      "passage": "to prohibit any person other than a licensed manufacturer or importer from possessing, selling, offering for sale, transferring, purchasing, transporting, receiving, or manufacturing an unfinished firearm frame or receiver that has not been imprinted with a serial number",
+      "note": "Own report to the Berkeley City Council as its author: asks the city manager to draft a local ordinance that does this (dated July 27, 2021, revised for August 9, 2021).",
+      "subjects": [
+        "guns without serial numbers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)",
+        "fetched_at": "2026-12-27T02:55:51Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "623df9300b15852dc929da795c90821bbe43829e92f67b6845c94285a4555f83",
+      "kind": "own-words",
+      "url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-attachments/2021-08-09%20Item%2001%20Revised%20Material%20-%20Pubic%20Safety.pdf",
+      "date": "2021-08-09",
+      "date_precision": "day",
+      "passage": "The absence of a serial number on ghost guns hinders criminal investigations, endangering public safety.",
+      "note": "Same report by the council member, on why the city should act.",
+      "subjects": [
+        "guns without serial numbers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)",
+        "fetched_at": "2026-12-27T02:55:51Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -135,6 +195,21 @@
       "found": 2,
       "at": "2026-12-26T21:00:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 18 pages listed, 18 opened and read, 0 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T02:55:51Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)"
     }
   ]
 }

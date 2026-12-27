@@ -1,6 +1,29 @@
 {
   "politician_id": "40400e42-45fe-4baa-b794-bf201a1a8795",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3e2be806e3dc3fd2a308545f7c475b3089088ca3936b88b5a5e239c575eb9d27",
+      "kind": "record",
+      "url": "https://wowo.com/council-removes-language-prohibiting-firearms-city-parks/",
+      "date": "2016-10-18",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted against removing the city ban on guns in parks in the Fort Wayne City Council (it passed 6 to 3; state law had already made the ban void).",
+      "local_record": true,
+      "note": "voted against removing the city ban on guns in parks in the Fort Wayne City Council (it passed 6 to 3; state law had already made the ban void). The page says: The council voted 6-3 to remove the language prohibiting firearms, with Paddock, Russ Jehl, and Glynn Hines voting against it.",
+      "subjects": [
+        "guns in parks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)",
+        "fetched_at": "2026-12-27T02:55:51Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +95,21 @@
       "found": 0,
       "at": "2026-12-24T13:49:08.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 7 pages listed, 6 opened and read, 1 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T02:55:51Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)"
     }
   ]
 }
