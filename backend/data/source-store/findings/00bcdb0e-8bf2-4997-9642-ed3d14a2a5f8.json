@@ -21,6 +21,66 @@
         "fetched_at": "2026-12-27T07:10:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f1c2f4ca8ebd916014a8552fc4107e4e16da996a331525728fccb944af455b11",
+      "kind": "own-words",
+      "url": "https://plannedparenthoodaction.org/planned-parenthood-advocates-dc-maryland-nova/dc-pre-primary-questionnaire",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "Brian Schwalb YES YES YES YES YES",
+      "note": "Own answer as a candidate in the 2022 primary to a printed questionnaire of an advocacy group; each candidate could answer yes or no. The first question, answered here with the first word: \"Access to abortion: Do you support protecting and expanding access to reproductive healthcare services, including abortion?\" The question names no point in pregnancy.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 36 (officials missing from the list)",
+        "fetched_at": "2026-12-27T15:04:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "67f628a88d6f4a65857e8fc36c34545d2838a57d24f70078f30fc654de996baa",
+      "kind": "own-words",
+      "url": "https://www.washingtoninformer.com/d-c-attorney-general-candidates/",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "I will use every statutory, constitutional, regulatory, common law and political argument available to ensure that a woman’s right to choose remains legal, safe and accessible in our city.",
+      "note": "Own answer as a candidate for attorney general to a newspaper. The question: \"What’s your position on a woman’s right to choose?\"",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 36 (officials missing from the list)",
+        "fetched_at": "2026-12-27T15:04:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cf754b37e6d288a5fff1e0f90aa89ffdef857ae96d714b7fea61879946048a5a",
+      "kind": "own-words",
+      "url": "https://oag.dc.gov/node/2629",
+      "date": "2023-04-10",
+      "date_precision": "day",
+      "passage": "As of today, abortion care—including medication abortion—remains legal and available in DC, and we’ll continue fighting to keep it that way.",
+      "note": "Own words as attorney general in an official release, on joining a court brief with 23 other attorneys general to keep the abortion drug mifepristone available.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 36 (officials missing from the list)",
+        "fetched_at": "2026-12-27T15:04:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -66,6 +126,19 @@
       "found": 1,
       "at": "2026-12-27T06:55:00Z",
       "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Brian Schwalb\" Attorney General District of Columbia campaign website issues abortion life reproductive rights; \"Brian Schwalb\" Attorney General District of Columbia candidate questionnaire voter guide answers abortion exceptions weeks; \"Brian Schwalb\" Attorney General District of Columbia abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 5 opened, 4 would not open or are barred by the site's robots file; words or acts of the person on abortion found"
+      ],
+      "found": 3,
+      "at": "2026-12-27T15:04:00Z",
+      "by": "abortion Stage 5 step 36 (officials missing from the list)"
     }
   ]
 }
