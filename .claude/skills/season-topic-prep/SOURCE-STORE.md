@@ -79,10 +79,11 @@ npm run local-record:documents --prefix backend -- --scope <scope> [--from D] [-
 - 🔴 **"subjects the topic points at: (none)" means step 2 cannot see the topic, not that the person has no votes**
   (`surveillance-technology`, 2026-12-26). Then, and whenever step 2 finds nothing, search the documents for two or
   three plain phrases of the topic and for the person's surname with them.
-- "Our copies do not show it" is a gap, never "it did not happen". A `NOT READ` line is a document still to open.
+- "Our copies do not show it" is a gap, never "it did not happen". Open what it could not read or date: `NOT READ` (a scan),
+  `PARTLY READ` (pages without text) and `NOT PLACED` (a meeting document with no date we know).
 - The words around a hit may be another speaker's, or a packet's draft. Read who says it before you credit anyone.
 - Cite the official address on the file's `#` line, never our copy. Votes come from minutes or a memorandum; a packet
-  is written before the meeting and proves no vote.
+  or a passage marked `[agenda …]` is written before the meeting and proves no vote.
 - A place that is not in `--scopes`: search its official site as before.
 
 ## The topic-list hash

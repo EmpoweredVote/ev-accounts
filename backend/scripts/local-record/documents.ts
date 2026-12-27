@@ -12,24 +12,34 @@
  * with a first `#` line giving the official address to cite.
  *
  * 🔴 Finding nothing means our copies do not show it, never that it did not happen. A document with no known date is
- * searched whatever the dates asked for, and marked; a scan with no text is counted as NOT READ.
+ * searched whatever the dates asked for, and marked; a scan with no text is listed as NOT READ, and a PDF with some
+ * pages without text as PARTLY READ with the page numbers.
  *
  * Database: one read of local_record_source_documents (hundreds of rows) and legislative_roll_calls (about a thousand)
  * for one place, inside BEGIN READ ONLY with a 15 s limit. It never touches legislative_votes. Read text is kept in the
  * temporary folder by sha256, so a second search downloads nothing.
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, isAbsolute, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import pg from 'pg';
 import { flag, hasFlag, loadBackendEnv } from '../lib/cliEnv.js';
-import { findPassages, groupDocuments, parseMeetingList, selectDocuments, type LocalDocument, type StoredRow } from '../lib/localDocuments.js';
+import {
+  byDate, fileName, groupDocuments, parseMeetingList, printable, readBoardDocs, searchParts, selectDocuments, textVariants, withReadDate,
+  type LocalDocument, type StoredRow, type TextPart,
+} from '../lib/localDocuments.js';
 
 const backendDir = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const FLAGS = ['--scope', '--scopes', '--date', '--from', '--to', '--kind', '--search', '--out'];
 const KINDS = ['minutes', 'memorandum', 'packet', 'item_text', 'legislation_feed'];
 const AT_ONCE = 6;
+/** Kinds that belong to one meeting and print its date. An item's text prints other dates, so none is read from it. */
+const MEETING_KINDS = ['minutes', 'memorandum', 'packet'];
+
+/** What reading one stored copy gives. `emptyPages`: PDF pages with no text, a scan or a blank page. */
+interface ReadCopy { parts: TextPart[]; date: string | null; emptyPages: number[] }
+interface Result { d: LocalDocument; read: ReadCopy; error?: string }
 
 async function read<T extends pg.QueryResultRow>(sql: string, params: unknown[]): Promise<T[]> {
   const client = new pg.Client({ connectionString: process.env.DATABASE_URL });
@@ -75,52 +85,40 @@ async function main(): Promise<number> {
     return 0;
   }
   const rows = await read<StoredRow>(
-    `SELECT d.kind, d.source_url, d.sha256, d.storage_path, to_char(r.meeting_date, 'YYYY-MM-DD') AS vote_date
+    `SELECT d.kind, d.source_url, d.sha256, d.storage_path, to_char(r.meeting_date, 'YYYY-MM-DD') AS vote_date,
+            d.superseded_by IS NULL AS current, to_char(d.fetched_at AT TIME ZONE 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS.US') AS fetched_at
        FROM essentials.local_record_source_documents d
        LEFT JOIN (SELECT confirmed_from, min(meeting_date) AS meeting_date FROM essentials.legislative_roll_calls
                    WHERE city_scope = $1 AND confirmed_from IS NOT NULL GROUP BY 1) r ON r.confirmed_from = d.id
-      WHERE d.city_scope = $1 AND d.superseded_by IS NULL`, [scope]);
+      WHERE d.city_scope = $1`, [scope]);
   if (!rows.length) {
     const held = [...new Set((await listScopes()).map((r) => r.city_scope))];
     throw new Error(`we hold no documents for ${scope}. Places we hold: ${held.join(', ')}`);
   }
-  const { dated, undated } = selectDocuments(groupDocuments(rows, meetingListFor(scope)), { from, to, kind });
+  const reader = await makeReader();
+  let docs = groupDocuments(rows, meetingListFor(scope));
+  if (from || to) {
+    // A date range must not lose a meeting document only because no vote or list dates it: read the date it prints.
+    const noDate = docs.filter((d) => !d.date && MEETING_KINDS.includes(d.kind) && (!kind || d.kind === kind));
+    const dates = new Map((await reader(noDate)).map((r) => [r.d, r.read.date]));
+    docs = docs.map((d) => withReadDate(d, dates.get(d) ?? null)).sort(byDate);
+  }
+  const { dated, undated } = selectDocuments(docs, { from, to, kind });
   console.log(`${scope}: ${dated.length} document(s)${from || to ? ` from ${from ?? 'the start'} to ${to ?? 'now'}` : ''}; ${undated.length} more with no known date`);
-  const line = (d: LocalDocument) => `${d.date ?? 'NO DATE   '}  ${d.kind.padEnd(11)} ${d.url}`;
-  if (!search && !out) {
-    for (const d of dated) console.log(line(d));
-    if (undated.length) console.log(`The ${undated.length} undated are searched by --search whatever the dates.`);
-    return 0;
+  const line = (d: LocalDocument) => `${d.date ?? 'NO DATE   '}  ${d.kind.padEnd(11)} ${d.url}${d.dateFrom === 'document text' ? '  (date as printed in the document)' : ''}`;
+  if (!search) {
+    if (!out) for (const d of dated) console.log(line(d));
+    const meetings = undated.filter((d) => MEETING_KINDS.includes(d.kind));
+    for (const d of meetings) console.log(`NOT PLACED ${line(d)}`);
+    if (undated.length > meetings.length) console.log(`${undated.length - meetings.length} item texts and lists carry no meeting date; --search reads them whatever the dates.`);
+    if (!out) return 0;
   }
 
-  const { makeStorage } = await import('../../src/lib/localRecord/refresh.js');
-  const { supabaseAdmin } = await import('../../src/lib/supabase.js');
-  const { extractPdfText } = await import('../../src/lib/pdfText.js');
-  const storage = makeStorage(supabaseAdmin as any);
-  const cache = join(tmpdir(), 'ev-local-record-text');
-  mkdirSync(cache, { recursive: true });
-  const textOf = async (d: LocalDocument): Promise<string> => {
-    const file = join(cache, `${d.sha256}.txt`);
-    if (existsSync(file)) return readFileSync(file, 'utf8');
-    const bytes = await storage.download(d.readPath);
-    const text = d.readPath.endsWith('.pdf') ? await extractPdfText(bytes) : new TextDecoder().decode(bytes);
-    writeFileSync(file, text);
-    return text;
-  };
-
-  const todo = search ? [...dated, ...undated] : dated;
-  const results: { d: LocalDocument; text: string; error?: string }[] = new Array(todo.length);
-  let next = 0;
-  await Promise.all(Array.from({ length: AT_ONCE }, async () => {
-    while (next < todo.length) {
-      const i = next++;
-      try { results[i] = { d: todo[i], text: await textOf(todo[i]) }; }
-      catch (e) { results[i] = { d: todo[i], text: '', error: e instanceof Error ? e.message : String(e) }; }
-    }
-  }));
-  const unread = results.filter((r) => !r.text.trim());
-  const kept = results.filter((r) => r.text.trim())
-    .map((r) => ({ ...r, hit: search ? findPassages(r.text, search) : null }))
+  const results = await reader(search ? [...dated, ...undated] : dated);
+  const words = (r: Result) => r.read.parts.some((p) => p.text.trim());
+  const unread = results.filter((r) => !words(r));
+  const kept = results.filter(words)
+    .map((r) => ({ ...r, hit: search ? searchParts(r.read.parts, search) : null }))
     .filter((r) => !r.hit || r.hit.count > 0);
   for (const { d, hit } of kept) {
     console.log(line(d));
@@ -128,16 +126,68 @@ async function main(): Promise<number> {
     if (hit && hit.count > hit.passages.length) console.log(`    (${hit.count - hit.passages.length} more in this document)`);
   }
   if (search) console.log(`"${search}": in ${kept.length} of ${results.length - unread.length} document(s) read.${kept.length ? '' : ' Our copies do not show it; that is not proof it did not happen.'}`);
+  for (const r of results) if (words(r) && r.read.emptyPages.length) console.log(`PARTLY READ ${line(r.d)} (no text on page ${r.read.emptyPages.join(', ')}: a scan or a blank page)`);
   for (const r of unread) console.log(`NOT READ ${line(r.d)} (${r.error ?? 'no text: a scan'})`);
   if (out) {
     mkdirSync(out, { recursive: true });
-    for (const { d, text } of kept) {
-      writeFileSync(join(out, `${d.date ?? 'no-date'}.${d.kind}.${d.sha256.slice(0, 8)}.txt`),
-        `# ${d.kind} | meeting ${d.date ?? 'NOT KNOWN'}${d.dateFrom ? ` (from the ${d.dateFrom})` : ''} | cite ${d.url} | sha256 ${d.sha256}\n${text}\n`);
+    for (const { d, read: r } of kept) {
+      const text = printable(r.parts.map((p) => (p.label ? `[${p.label.toUpperCase()}]\n${p.text}` : p.text)).join('\n\n'));
+      const gaps = r.emptyPages.length ? ` | NO TEXT on page ${r.emptyPages.join(', ')}` : '';
+      writeFileSync(join(out, fileName(d)),
+        `# ${d.kind} | meeting ${d.date ?? 'NOT KNOWN'}${d.dateFrom ? ` (from the ${d.dateFrom})` : ''} | cite ${d.url} | sha256 ${d.sha256}${gaps}\n${text}\n`);
     }
     console.log(`wrote ${kept.length} file(s) to ${out}`);
   }
   return unread.some((r) => r.error) ? 1 : 0;
+}
+
+/** Reads stored copies, a few at a time, keeping what it read by sha256. A failed read is a result with `error`. */
+async function makeReader() {
+  const { makeStorage } = await import('../../src/lib/localRecord/refresh.js');
+  const { supabaseAdmin } = await import('../../src/lib/supabase.js');
+  const { extractPdfItems, extractPdfPages } = await import('../../src/lib/pdfText.js');
+  const { layoutLines, printedMeetingDate } = await import('../../src/lib/localRecord/onboard/minutes.js');
+  const { decodeBundle } = await import('../../src/lib/localRecord/boardDocs/run.js');
+  const storage = makeStorage(supabaseAdmin);
+  const cache = join(tmpdir(), 'ev-local-record-read-v2');
+  mkdirSync(cache, { recursive: true });
+
+  const readCopy = async (d: LocalDocument): Promise<ReadCopy> => {
+    const file = join(cache, `${d.sha256}.json`);
+    if (existsSync(file)) return JSON.parse(readFileSync(file, 'utf8')) as ReadCopy;
+    const bytes = await storage.download(d.readPath);
+    let out: ReadCopy;
+    if (d.readPath.endsWith('.pdf')) {
+      const pages = await extractPdfPages(bytes);
+      const text = layoutLines(await extractPdfItems(bytes)).join('\n');
+      const plain = pages.filter(Boolean).join('\n');
+      out = { parts: [{ label: null, text: text.trim() ? text : plain, variants: [...textVariants(text), plain] }],
+        date: printedMeetingDate(text), emptyPages: pages.flatMap((p, i) => (p ? [] : [i + 1])) };
+    } else {
+      const text = new TextDecoder().decode(bytes);
+      out = /^\s*\{\s*"kind"\s*:\s*"boarddocs-meeting"/.test(text)
+        ? { ...readBoardDocs(decodeBundle(bytes)), emptyPages: [] }
+        : { parts: [{ label: null, text, variants: textVariants(text) }], date: printedMeetingDate(text), emptyPages: [] };
+    }
+    // Write beside, then rename: a cut-off file would later be read as the whole document.
+    const part = `${file}.${process.pid}.${Math.random().toString(36).slice(2)}`;
+    writeFileSync(part, JSON.stringify(out));
+    renameSync(part, file);
+    return out;
+  };
+
+  return async (docs: LocalDocument[]): Promise<Result[]> => {
+    const results: Result[] = new Array(docs.length);
+    let next = 0;
+    await Promise.all(Array.from({ length: AT_ONCE }, async () => {
+      while (next < docs.length) {
+        const i = next++;
+        try { results[i] = { d: docs[i], read: await readCopy(docs[i]) }; }
+        catch (e) { results[i] = { d: docs[i], read: { parts: [], date: null, emptyPages: [] }, error: e instanceof Error ? e.message : String(e) }; }
+      }
+    }));
+    return results;
+  };
 }
 
 // exitCode, not exit(): a forced exit can cut off long output that is still being written to a pipe.

@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { baseUrl, findPassages, groupDocuments, parseMeetingList, selectDocuments, type StoredRow } from './localDocuments.js';
+import { readFileSync } from 'node:fs';
+import { baseUrl, fileName, findPassages, groupDocuments, parseMeetingList, readBoardDocs, searchParts, selectDocuments, textVariants, withReadDate, type StoredRow } from './localDocuments.js';
 
 const row = (o: Partial<StoredRow>): StoredRow => ({
   kind: 'minutes', source_url: 'https://x.gov/meetingFiles/1/download', sha256: 'a'.repeat(64),
-  storage_path: 'place-1/minutes/a.pdf', vote_date: null, ...o,
+  storage_path: 'place-1/minutes/a.pdf', vote_date: null, current: true, fetched_at: '2026-11-26', ...o,
 });
 
 describe('groupDocuments', () => {
@@ -66,5 +67,68 @@ describe('parseMeetingList / baseUrl', () => {
   });
   it('cuts only the copy marker', () => {
     expect(baseUrl('https://x/a?open&id=1#ocr-text')).toBe('https://x/a?open&id=1');
+  });
+});
+
+// Each of these once made the tool answer "our copies do not show it" for text we hold (review of PR #2653).
+describe('text we hold is found', () => {
+  it('finds an ordinary word split at a line end, and a hyphenated name with or without its hyphen', () => {
+    expect(findPassages('rent stabili-\nzation plan', 'rent stabilization').count).toBe(1);
+    for (const text of ['Piedmont-Smith', 'Piedmont-\nSmith', 'PiedmontSmith', 'Piedmont Smith']) expect(findPassages(text, 'Piedmont-Smith').count, text).toBe(1);
+  });
+  it('treats curly and straight quotation marks, and every dash, alike', () => {
+    expect(findPassages('the Governor\u2019s \u201cExecutive\u201d Orders 2020\u201321', 'Governor\'s "Executive" Orders 2020-21').count).toBe(1);
+  });
+  it('counts one place once when several spellings match it', () => {
+    expect(findPassages('Piedmont-Smith and Piedmont-Smith', 'Piedmont-Smith').count).toBe(2);
+  });
+  it('finds a phrase that wraps beside the margin column of two-column minutes', () => {
+    const text = readFileSync(new URL('../../src/lib/localRecord/onboard/__fixtures__/minutes/2021-04-07.txt', import.meta.url), 'utf8');
+    expect(findPassages(text, 'Isabel Piedmont-Smith').count).toBe(0); // the raw layout text does break it
+    const parts = [{ label: null, text, variants: textVariants(text) }];
+    expect(searchParts(parts, 'Isabel Piedmont-Smith').count).toBeGreaterThan(0);
+    expect(searchParts(parts, 'ROLL CALL').count).toBeGreaterThan(0); // margin headings are still searched
+  });
+});
+
+it('prints no control characters', () => {
+  expect(findPassages('rent\u0000 \u0001control', 'rent control').passages[0]).toBe('rent control');
+});
+
+describe('readBoardDocs', () => {
+  const bundle = { kind: 'boarddocs-meeting' as const, site: 's', meetingId: 'm', date: '2026-10-27', name: 'Regular',
+    minutesHtml: '<p><b>collective</b>&nbsp;bargaining</p><p>Vote</p>', agendaHtml: '<div>Approve &amp; adopt</div>' };
+  it('reads the words, not the markup, and keeps the agenda apart from the minutes', () => {
+    const r = readBoardDocs(bundle);
+    expect(r.date).toBe('2026-10-27');
+    expect(searchParts(r.parts, 'collective bargaining').passages[0]).not.toMatch(/agenda/);
+    expect(searchParts(r.parts, 'approve & adopt').passages[0]).toMatch(/^\[agenda/);
+    expect(r.parts.map((p) => p.text).join()).not.toMatch(/[<>]|&nbsp;/);
+  });
+});
+
+describe('copies and dates', () => {
+  const U = 'https://x.gov/meetingFiles/1/download';
+  it('reads the new PDF, not the text made from the old one, once the file changed', () => {
+    const text = row({ source_url: `${U}#inventory-text`, storage_path: 't.txt', fetched_at: '2026-11-26' });
+    const oldPdf = row({ storage_path: 'old.pdf', current: false, fetched_at: '2026-11-26' });
+    const newPdf = row({ storage_path: 'new.pdf', fetched_at: '2026-12-20' });
+    expect(groupDocuments([text, oldPdf, newPdf], new Map())[0].readPath).toBe('new.pdf');
+    // Fetched later but never changed: the text still belongs to it.
+    expect(groupDocuments([text, newPdf], new Map())[0].readPath).toBe('t.txt');
+  });
+  it('keeps the vote date of an older copy after the file changed', () => {
+    const [d] = groupDocuments([row({ current: false, vote_date: '2025-03-05', storage_path: 'old.pdf' }), row({ storage_path: 'new.pdf' })], new Map());
+    expect(d).toMatchObject({ date: '2025-03-05', readPath: 'new.pdf' });
+  });
+  it('a date read from the document fills a gap and never replaces a known date', () => {
+    const [none] = groupDocuments([row({})], new Map());
+    expect(withReadDate(none, '2026-12-09')).toMatchObject({ date: '2026-12-09', dateFrom: 'document text' });
+    const [known] = groupDocuments([row({ vote_date: '2025-03-05' })], new Map());
+    expect(withReadDate(known, '2026-12-09')).toMatchObject({ date: '2025-03-05', dateFrom: 'vote' });
+  });
+  it('gives the same bytes at two addresses two file names', () => {
+    const [a, b] = groupDocuments([row({ source_url: 'u1' }), row({ source_url: 'u2' })], new Map());
+    expect(fileName(a)).not.toBe(fileName(b));
   });
 });
