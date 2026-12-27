@@ -1135,6 +1135,55 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6a24ecb3b157583869f5d86e8812df5862f31a08aaa3a5b7a316bb7023fdff68",
+      "kind": "own-words",
+      "url": "https://voterguide.planetdetroit.org/candidates/natalie-price",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Before committing to decades of additional fossil fuel infrastructure, we should be asking whether that's the right long-term investment or whether the resources, and political capital, are better directed at accelerating the transition that makes it unnecessary.",
+      "note": "Own written answer in the Planet Detroit voter guide of 2026, to the question \"What is your position on the future of Line 5?\" (an oil and gas pipeline under the Straits of Mackinac).",
+      "subjects": [
+        "Line 5 pipeline",
+        "fossil fuel infrastructure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 45",
+        "fetched_at": "2026-12-27T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step45/pages/abe28285e16ad8c51ccd18c7.txt",
+          "sha256": "64c7fe8b10de57b1ac624232f05b248aecae649f92669c485017fa7e74419107"
+        }
+      }
+    },
+    {
+      "id": "52e884ca58aecc3d58a25770c410598b88bc515d879bb30b6ebe3c9319c79f18",
+      "kind": "own-words",
+      "url": "https://voterguide.planetdetroit.org/candidates/natalie-price",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Carbon capture and storage is the fossil fuel industry's most aggressive current play to extend the life of fossil infrastructure under a climate-friendly label.",
+      "note": "Own written answer in the Planet Detroit voter guide of 2026, about carbon capture.",
+      "subjects": [
+        "carbon capture"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 45",
+        "fetched_at": "2026-12-27T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step45/pages/abe28285e16ad8c51ccd18c7.txt",
+          "sha256": "64c7fe8b10de57b1ac624232f05b248aecae649f92669c485017fa7e74419107"
+        }
+      }
     }
   ],
   "searches": [

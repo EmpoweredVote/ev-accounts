@@ -123,6 +123,30 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cd9c24d2b9fffcd09448652d8e2d3421031e3e4cd07b9f0088db1b4513c84923",
+      "kind": "own-words",
+      "url": "https://voteverobish.com/#agenda",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Explore, Extract, and Preserve Pennsylvania Energy",
+      "note": "One line of the agenda list on the campaign home page, as candidate for the Pennsylvania House. Nothing else on the site speaks of energy.",
+      "subjects": [
+        "Pennsylvania energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 45",
+        "fetched_at": "2026-12-27T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step45/pages/93fe293060394727ae51010b.txt",
+          "sha256": "013da488896eb271bec52d9c3b46d465a477295cca5f69e23b1f172c63fbdbaa"
+        }
+      }
     }
   ],
   "searches": [
