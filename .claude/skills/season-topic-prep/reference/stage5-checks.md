@@ -15,6 +15,9 @@ method itself.
 - **Bill list:** build a state's list from what the rungs do and from the words of the text, not from a subject tag. Add
   bills with an empty summary or a very short title, and check the list against bills that searches for people name.
 - List the votes on file that carry no names (`openstates/coverage.py`): that is a gap, not a "no".
+- 🔴 **Scan state resolutions before any web search.** They are not in the bill table. Search their titles on disk (Open States)
+  with the topic's words, get the texts with `bill-text`, and read the whole paper, preamble included. On border-security this
+  came at step 32: 520 people with nothing found had backed one, and one preamble clause placed 17 sponsors.
 
 ## When a bill is read
 
@@ -40,6 +43,8 @@ method itself.
   by name placed 0 of 80, 0 of 80 and 0 of 107 people.
 - **Test the search wording** on 16 to 20 people whose own words we hold, mixed with people who have none, the pass mark
   set first. Methods in use found 3 of 7, 3 of 8, 9 of 16 and 28 of 40.
+- 🔴 **Never put a date limit in a search brief.** Collect words from any year, with their date and the office held then; the
+  coding rules decide what counts. A limit on border-security meant opening about 16,000 saved pages again.
 - **Two jobs:** searchers save addresses only; a script opens each page once and cuts the passages. Count searches from the
   run's log, never from the searcher's report. Name no model in `exam.json` for a web-search job.
 - 🔴 **A paper many people signed is read once, in full, and applied to every signer by id.** Signing is an act (`record`),
@@ -68,6 +73,12 @@ method itself.
   then for a longer passage with the full name. Run a slow page once more.
 - A reader without tools can open nothing: the codebook, rulings and texts stand in its prompt, and the command that
   prints the prompt checks that each input exists and holds the expected number of items.
+- **Choose acts by their number, words only for quotes.** Before readers start, count the people kept for each known bill and
+  compare with its full list of sponsors. A search for a program's name once missed two bills, the main act of 25 people.
+- **An act that counts on one side only:** list who has the act on each side, and look where other evidence places the people on
+  the side that gets nothing. Give a theme check the evidence, not our notes: the notes repeat the rule under test.
+- **After any hand edit of code files** run `ladder-health.ts`, which names each file that fails its check, and set
+  `evidence_basis` again when `finding_ids` changes. `check-explained.ts` compares only outcome and rung: 16 files stayed wrong for four days.
 - When ids change, map old to new for one person at a time.
 - **Report a sample check for each rung**, never only as a total; if one rung fails, check everyone on it. A check matched
   20 of 20 while 3 of 24 on one rung were wrong.
@@ -90,11 +101,22 @@ method itself.
 
 - When a checker refuses a sentence the bill table supports, read the full text with its struck words, and correct the
   **reading** if it is wrong, not only the sentence.
+- **The `motion` field holds the name of the paper, nothing more.** When it describes the paper in our words, take that part out
+  of the check pack, or a sentence can pass on our word alone. Without it, checkers found six passages too short.
 - Leave out coded people who have no draft row, and write the reason for every hold when you make it.
 - A fact given to checkers as settled carries its table and id, or its official page.
 - A scripted opening line counts only votes that count; when none does, say the votes do not show which way the person leans.
 - Plant wrong speakers with real people from the same page or body; an invented name is too easy to catch.
 - Name a crime as a felony or a misdemeanor, without its level number: the lint reads "Level 5" as ladder wording.
+
+## When listed pages are opened with the runner (STAGE5.md section 9)
+
+- **An automatic connection check** ("Robot Challenge Screen") may clear by itself: wait, touch nothing. If it asks for a click
+  or an answer, it is the runner's, or the page is closed.
+- **The session that opened the pages does not judge them.** It saves and registers them, writes what each gave, and leaves the
+  judging to a new step. Opening needs the runner; judging does not.
+- **Settle a reprint before the readers see it.** A copy of a report on a site that bars us is a lead: look for the original or a
+  recording first. Two readers who count the words do not make the copy a source.
 
 ## Cost and unattended runs
 
