@@ -67,6 +67,16 @@ describe('checkCode', () => {
     expect(checkCode(code({ finding_ids: [local.id, law.id] }), person([local, law])).join()).toMatch(/local record never seats alone/);
   });
 
+  it("lets the body's own numbered ordinance seat alone only where the body sets the rules (ruling local.lr1)", () => {
+    const f = (motion: string, act: 'yea' | 'nay' = 'yea', topic = 'fossil-fuels') => ({ ...local, motion, act, topic_keys: [topic] }) as Finding;
+    const try1 = (x: Finding, topic = 'fossil-fuels') => checkCode(code({ topic_key: topic, value: 1, finding_ids: [x.id] }), person([x])).join();
+    expect(try1(f('Los Angeles Ordinance No. 187709: no new oil or gas wells'))).toBe('');
+    expect(try1(f('Resolution R-314089 on Ordinance No. 12'))).toMatch(/never seats alone/);
+    expect(try1(f('Position on offshore drilling'))).toMatch(/never seats alone/);
+    expect(try1(f('Los Angeles Ordinance No. 187709', 'nay'))).toMatch(/never seats alone/);
+    expect(try1(f('Los Angeles Ordinance No. 187709', 'yea', 'voting-rights'), 'voting-rights')).toMatch(/never seats alone/);
+  });
+
   it('needs own words beside any local record a seat cites', () => {
     expect(checkCode(code({ finding_ids: [local.id, vote.id] }), person([local, vote])).join()).toMatch(/own words/);
   });
