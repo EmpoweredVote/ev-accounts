@@ -467,6 +467,26 @@
           "sha256": "e005bdc3912508ee31af01ac4f4a7398c4c6a75369e5cced71696037abedf828"
         }
       }
+    },
+    {
+      "id": "76b06c945d10d5a8425cbd72cedf6e7ab975fe3828dabc1aa6f00ff2516749e1",
+      "kind": "own-words",
+      "url": "https://houstongaines.com/issues/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "President Trump has totally shut down the southern border – border crossings are at a historic low. Deportations must continue, and the border must stay secure.",
+      "note": "Own campaign site, for the U.S. House, under \"Deport criminal illegals\". The page has no date; the year is the year of the campaign.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, pages opened by hand with the runner present (step 41)",
+        "fetched_at": "2026-12-27T18:39:07Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -631,6 +651,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "nine pages opened with the runner on 2026-12-27"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:39:07Z",
+      "by": "border-security, pages opened by hand with the runner present (step 41)"
     }
   ]
 }
