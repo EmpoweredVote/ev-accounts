@@ -200,6 +200,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3abc457328d4c05d4fd7584cb2bc0651e9de6388eb5dcb36a25a7ff75b60f576",
+      "kind": "own-words",
+      "url": "http://web.archive.org/web/20240613070142/https://www.oregonlegislature.gov/knopp/Documents/2024-2-6%20Oregon%20Republicans%20Stand%20with%20Texas%20on%20Securing%20the%20Border,%20Send%20Letter%20to%20Governor%20Greg%20Abbott.pdf",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "“Legal immigration has long been a part of America’s fabric, but let’s not forget we are also a nation of law and order. Opening the border to mass illegal migration ignores who we are as a country and disrespects those who came here for a better life the legal way,”",
+      "note": "Own words in a joint release on a letter about the Texas border, web archive copy.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -344,6 +364,20 @@
       "found": 0,
       "at": "2026-12-24T08:49:17.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
     }
   ]
 }

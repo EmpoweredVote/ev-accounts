@@ -1144,6 +1144,26 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "03a53ec0ab06e61e747f64ecfee5383dd91c42a1f1114c060eb43978a5301b05",
+      "kind": "own-words",
+      "url": "https://azpbs.org/horizon/2024/03/gop-legislative-update-senator-t-j-shope/",
+      "date": "2024-03",
+      "date_precision": "month",
+      "passage": "“Our view is that in the last few weeks and months we have seen, the state of Texas for example, obviously the state of Arizona, with thousands of people coming across the border claiming asylum, that probably isn’t the way we think of asylum, being claimed in a normal way over the last several decades,” said Senator Shope.",
+      "note": "Television interview after the veto of a state bill on crossing the border.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -1229,6 +1249,20 @@
       "found": 0,
       "at": "2026-12-27T03:04:42Z",
       "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
     }
   ]
 }

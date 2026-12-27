@@ -367,6 +367,46 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6f8d4a02e62b140059ceeef5159d7567d415ec42cdd2417b06e10883346b9548",
+      "kind": "own-words",
+      "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/interim/230824_cof_04a_HART_SEN_newswithviewsArizona-Mexico%20Border%20Crisis%20(1).pdf",
+      "date": "2023-05-26",
+      "date_precision": "day",
+      "passage": "At other border locations, non-government organizations (NGOs) are getting the illegal aliens across the border. The NGO’s even have staging areas and are also making money off of the U.S. Taxpayers. These people heading for the border are not politically persecuted, or religiously persecuted refugees that we offer asylum to. They are economically motivated immigrants.",
+      "note": "Own article after a visit to the border, on file with a committee of the state legislature.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fa7dbb41996ead244c039e6ab4f55243a61b7834632763b79314ce5793a16e18",
+      "kind": "own-words",
+      "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/interim/230824_cof_04a_HART_SEN_newswithviewsArizona-Mexico%20Border%20Crisis%20(1).pdf",
+      "date": "2023-05-26",
+      "date_precision": "day",
+      "passage": "There is no excuse for any of these gaps in the wall. On my day job I work as a civil and structural engineer. I could design a wall that would secure our border yet allow for monsoon sized flash flooding to pass through the wall while keeping illegal aliens out.",
+      "note": "Own article after a visit to the border, on file with a committee of the state legislature.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -425,6 +465,20 @@
       "found": 0,
       "at": "2026-12-24T08:26:22.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
     }
   ]
 }
