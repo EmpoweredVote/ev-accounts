@@ -450,6 +450,15 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   chamber's own journal, its session summary, or a veto message that quotes the bill can carry the deciding words. Set
   `version` to `other` and say in the title where the words come from.
 
+- **A vote stored outside the census needs its tally.** Write the tally in the note and work out the gate from it; never
+  write gate `none` by default. (gun-policy step 65, 2026-12-26: 8 votes of former legislators, such as 68-0 and 92-7,
+  stood as ordinary votes. No placement cited them. One explanation gave the wrong reason and was rewritten.)
+- **When a bill's deciding clause points to another section of law, put that section in front of the readers.** Two readers
+  called a permit repeal two-way over a new no-gun place, "a nuisance as defined in s. 289.55". That section is about tire
+  dumps, and the law the bill replaced barred more places. With both sections shown, two of three new readers placed the
+  bill (WI-AB-609-2025). Fix what each outcome will mean before they run, and settle the row (`settled_at`, with the
+  reason in `why`).
+
 ### 4b. One-person cases (spec 2026-12-11 §6.4)
 
 A disagreement about where ONE person sits **never stops a run**. The case goes to `<stage5>/one-person-cases.tsv`
