@@ -886,7 +886,10 @@ prints no party by the names. Otherwise cite a LegiScan line instead. The legisl
 |---|---|---|
 | WI | Assembly roll calls print a party letter by each name | LegiScan lines |
 | NC | roll calls print party headings and surnames only | LegiScan lines, matched by bill, date and motion |
-| AZ | the vote API prints `"Party":"R"` by each name (the sweep misses it) | LegiScan lines. To compare a House vote with an official record: the House Journal of each year, a PDF at `azhouse.gov/HouseJournals/<year> House Journal.pdf`, open to bots (2026-12-24); `apps.azleg.gov` bars them |
+| AZ | the vote API prints `"Party":"R"` by each name (the sweep misses it) | LegiScan lines. To compare a House vote with an official record: the House Journal of each year, a PDF at `azhouse.gov/HouseJournals/<year> House Journal.pdf`, open to bots (2026-12-24); the Senate Journal likewise at `azsenate.gov/SenateJournals/<year> Senate Journal.pdf` (2026-12-27); `apps.azleg.gov` bars them |
+| KS | the bill page gives tallies without names | the permanent journal of the year, one PDF a chamber, linked from `kslegislature.gov/b2023_24/house/journals-calendars/`: surnames, explanations of vote with their signers, and the full text of floor amendments (2026-12-27) |
+| GA | a plain fetch gets an empty page | open the bill page in a browser and click "Senate Vote #…": surname, district and vote, no party. Find the page with the search form's document number (2026-12-27) |
+| TN | robots.txt bars our tools on `capitol.tn.gov` and `wapp.capitol.tn.gov` | none found: leave the vote out |
 | MI | journal snippets mis-decoded, or cut from the attendance list | LegiScan lines |
 | IN | iga.in.gov is a JavaScript app to a plain fetch; the official MyIGA API reads it (2026-11-02) | official roll-call lines (`iga-votes.ts`, below); LegiScan as before when `IGA_API_KEY` is unset |
 | MA | House roll-call PDFs print a vote mark and a surname only (an initial where two share it); LegiScan has no record of some House roll calls | official roll-call lines (`ma-rollcall-votes.ts`, below). With `votes: ma`, sponsor lines are not looked up: when the gate says a co-sponsored bill page has no snippet, cite the same bill's official PDF (`/Bills/<court>/<bill>.pdf`), whose sponsor table names the person (2026-12-23) |

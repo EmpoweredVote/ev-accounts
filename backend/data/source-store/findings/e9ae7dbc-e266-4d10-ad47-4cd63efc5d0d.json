@@ -443,6 +443,27 @@
           "sha256": "2a50eb6f5c88dffa09ace56e37ce797e4e5aae9bb54b287e1db722b987150705"
         }
       }
+    },
+    {
+      "id": "31ce2588d0eca84bde47a12a0b95aa11fa28460d240c8c34f9ce28859fcfe6f4",
+      "kind": "record",
+      "url": "https://journals.senate.texas.gov/SJRNL/89R/PDF/89RSJ05-21-F.PDF",
+      "date": "2025-05-21",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Texas House Bill 247 (2025), a bill to exempt walls and other border security structures from property tax",
+      "note": "ACT: voted No in the state Senate on Texas House Bill 247 (2025), a bill to exempt walls and other border security structures from property tax, 23 to 8, on second reading. The text: \"\"Border security infrastructure\" means a wall, barrier, fence, road, trench, apparatus, or other improvement designed or adapted to surveil or impede the movement of persons or objects crossing the Texas-Mexico border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security stored votes on border resolutions (step 39)",
+        "fetched_at": "2026-12-27T17:18:50Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -628,6 +649,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call: Texas House Bill 247 (2025), a bill to exempt walls and other border security structures from property tax"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:18:50Z",
+      "by": "border-security stored votes on border resolutions (step 39)"
     }
   ]
 }

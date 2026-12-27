@@ -399,6 +399,27 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "ee5f4aaf6a8e7160104cd7b85a3da400da56ca9767cca10aefa4d1b2327c54c0",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/hjrnl/88R/pdf/88RDAY60FINAL.PDF",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Texas Senate Bill 1403 (2023), a bill to let the governor make an agreement with other states on border security",
+      "note": "ACT: voted No in the state House on Texas Senate Bill 1403 (2023), a bill to let the governor make an agreement with other states on border security, 95 to 49. The text: \"an interstate compact for border security, including building a border wall and sharing state intelligence and resources […] sharing state resources in order to build a physical barrier, a comprehensive technological surveillance system, or both, on state land to deter or detect illegal activity\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security stored votes on border resolutions (step 39)",
+        "fetched_at": "2026-12-27T17:18:50Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -591,6 +612,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call: Texas Senate Bill 1403 (2023), a bill to let the governor make an agreement with other states on border security"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:18:50Z",
+      "by": "border-security stored votes on border resolutions (step 39)"
     }
   ]
 }
