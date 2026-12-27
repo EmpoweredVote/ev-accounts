@@ -1,6 +1,31 @@
 {
   "politician_id": "19ba32ea-8370-564d-acb5-3fd72f9a8bed",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1eccecde2b0932dd0062de35f165752e0cb604f1c18ffaccb0b5d690d5e4c123",
+      "kind": "own-words",
+      "url": "https://www.inkfreenews.com/2022/02/16/gundrum-seeking-nomination-for-fulton-county-council-district-4/",
+      "date": "2022-02-16",
+      "date_precision": "day",
+      "passage": "A graduate of Caston class of 1975, he is a conservative who is pro-life, pro-gun and a spiritual man of integrity.",
+      "note": "News release of the candidate for the Fulton County Council in 2022, printed by a local news site under the label \"News Release\".",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 44 (saved_pages.py, a page that had been saved with no text before)",
+        "fetched_at": "2026-12-27T23:03:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/step44/pages/ff83ab541b65db47.2026-12-27.txt",
+          "sha256": "818f8beb910f2da9c017ec65216b45b3c4f57431405fe6ddc7010362141cc34b"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
