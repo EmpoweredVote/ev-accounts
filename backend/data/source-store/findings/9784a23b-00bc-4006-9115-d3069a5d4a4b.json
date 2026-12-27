@@ -43,6 +43,49 @@
         "fetched_at": "2026-12-24T13:39:55Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b1b4193891d67791313501378d21de5da69c03c323880e43934b8960e1d25e56",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/dekalbcountyga/matters/10592/histories",
+      "date": "2022-12-20",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as a DeKalb County commissioner, brought Resolution 2022-1764, which asks federal and state lawmakers to pass \"common sense gun control legislation\", and moved its adoption as a substitute, which carried. The substitute text (dekalbcountyga.legistar1.com/dekalbcountyga/attachments/2bcb4ba8-61e7-4822-818e-8659a77dbdde.pdf) says that DeKalb County \"supports the development of evidence-based policy and prevention recommendations for gun use and ownership, including background checks and banning the sale, transfer, manufacturing and importation of assault weapons, at the state and federal levels\".",
+      "local_record": true,
+      "note": "as a DeKalb County commissioner, brought Resolution 2022-1764, which asks federal and state lawmakers to pass \"common sense gun control legislation\", and moved its adoption as a substitute, which carried. The substitute text (dekalbcountyga.legistar1.com/dekalbcountyga/attachments/2bcb4ba8-61e7-4822-818e-8659a77dbdde.pdf) says that DeKalb County \"supports the development of evidence-based policy and prevention recommendations for gun use and ownership, including background checks and banning the sale, transfer, manufacturing and importation of assault weapons, at the state and federal levels\". The official record says: MOTION was made by Lorraine Cochran-Johnson, seconded by Ted Terry, that this agenda item be to approve the substitute.",
+      "subjects": [
+        "background checks",
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "063530259631b10627995a178d404792d9882f7a6911455d3cc79a7ca8f5e76f",
+      "kind": "own-words",
+      "url": "https://dekalbcountyga.gov/news/2022-07-22/metro-atlanta-elected-officials-unite-push-legislation-addressing-both-housing",
+      "date": "2022-07-22",
+      "date_precision": "day",
+      "passage": "Perhaps, if we all come together, we can force the hand of those who represent us at the highest level to act. So, if we must spell out the proper course of legislative action for them, I’m happy to do so.",
+      "note": "In a DeKalb County news release on the two resolutions (housing and gun violence) that Cochran-Johnson brought as a commissioner; about needed legislation on both subjects",
+      "subjects": [
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -159,6 +202,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 2,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }

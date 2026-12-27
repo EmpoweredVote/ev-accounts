@@ -228,6 +228,28 @@
         "fetched_at": "2026-12-27T03:43:34Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "32bcf4028b80977d7686c998ae1ac583da30f12d95cc938cb3266e1d9ac97bba",
+      "kind": "record",
+      "url": "https://mkcclegisearch.kingcounty.gov/View.ashx?GUID=604D96D0-26E0-480E-B365-22D49FDADD73&ID=640481&M=M",
+      "date": "2018-10-01",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "as a King County councilmember, voted for Ordinance 2018-0373 (enacted number 18806), which sets rules and penalties on storing firearms securely (passed as amended 6 to 3).",
+      "local_record": true,
+      "note": "as a King County councilmember, voted for Ordinance 2018-0373 (enacted number 18806), which sets rules and penalties on storing firearms securely (passed as amended 6 to 3). The official record says: AN ORDINANCE relating to the secure storage of firearms; adding a new chapter to K.C.C. Title 12 and prescribing penalties. … Yes: 6- Ms. Balducci, Mr. Dembowski,",
+      "subjects": [
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T15:05:43Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -360,6 +382,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:05:43Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }

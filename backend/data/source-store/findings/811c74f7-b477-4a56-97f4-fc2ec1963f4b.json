@@ -66,6 +66,26 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f8474be327db2ad106c600acfa3789813f19d323dadc4b0804d37c7dcf326202",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/nation/cities-in-michigan-arent-allowed-to-enforce-gun-free-zones-some-leaders-want-to-change-that",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "passage": "I believe that it's very important to let people know throughout the city … that we want to make some sort of changes as relates to gun violence in the city.",
+      "note": "At a Detroit City Council meeting on resolutions about gun-free zones, quoted by PBS NewsHour",
+      "subjects": [
+        "gun-free zones"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -154,6 +174,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }

@@ -44,6 +44,48 @@
         "fetched_at": "2026-12-24T07:50:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "83a374613b468cdf190fcff7f373aaa3155a8644f1b5f11e91e866aa6ecd50fc",
+      "kind": "record",
+      "url": "https://www.portland.gov/council/documents/ordinance/passed/192245",
+      "date": "2026-10-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "as a Portland city councilor, voted for Ordinance 192245 (passed as amended, 12 Ayes), which ends the exception that let people with a concealed handgun license have a gun in certain city buildings.",
+      "local_record": true,
+      "note": "as a Portland city councilor, voted for Ordinance 192245 (passed as amended, 12 Ayes), which ends the exception that let people with a concealed handgun license have a gun in certain city buildings. The official record says: to disallow affirmative defense for persons with concealed handgun licenses … Aye (12): Clark Green Zimmerman Avalos Smith",
+      "subjects": [
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1112b33b379feb74f76ecc416453acfac0a70d986e87f499a0c69c0a21483f86",
+      "kind": "own-words",
+      "url": "https://www.portland.gov/council/districts/1/loretta-smith/news/2026/2/19/councilor-smith-denounces-violence-city-hall",
+      "date": "2026-02-19",
+      "date_precision": "day",
+      "passage": "improving our security protocols is the best first action rather than an open carry ordinance",
+      "note": "In Smith's own news release as a Portland city councilor",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -131,6 +173,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 2,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }

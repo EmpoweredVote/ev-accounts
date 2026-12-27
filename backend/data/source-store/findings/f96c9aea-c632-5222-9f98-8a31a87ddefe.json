@@ -128,6 +128,28 @@
         "fetched_at": "2026-12-24T09:16:23.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "47b932a9f724280f5a75c1cfbc77486f5083005bf4092f70af0a43d10422a6f2",
+      "kind": "record",
+      "url": "https://www.co.marshall.in.us/egov/documents/1764188201_46087.pdf",
+      "date": "2025-11-17",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as a Marshall County commissioner, moved and voted for Marshall County Resolution 2025-15, which declares the county a Second Amendment Sanctuary County (carried 3-0; the minutes do not give its contents).",
+      "local_record": true,
+      "note": "as a Marshall County commissioner, moved and voted for Marshall County Resolution 2025-15, which declares the county a Second Amendment Sanctuary County (carried 3-0; the minutes do not give its contents). The official record says: Resolution 2025-15: Second Amendment Sanctuary County: Jesse Bohannon moved, second by Adam Faulstich, … Motion carried 3-0.",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -215,6 +237,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }

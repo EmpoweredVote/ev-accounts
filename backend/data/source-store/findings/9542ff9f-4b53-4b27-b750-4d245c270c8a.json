@@ -154,6 +154,28 @@
         "fetched_at": "2026-12-23T13:47:31Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "83626a266e0dfcd843d469b78f67614eb86e8b64c666000c352e572b529ca45b",
+      "kind": "record",
+      "url": "https://atlantacityga.iqm2.com/Citizens/Detail_LegiFile.aspx?Frame=None&ID=31626&MeetingID=3684",
+      "date": "2023-01-03",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "first-named sponsor of Atlanta resolution 22-R-4798, which asks the city to develop a program of free firearm lock boxes (adopted as amended 2023-01-03).",
+      "local_record": true,
+      "note": "first-named sponsor of Atlanta resolution 22-R-4798, which asks the city to develop a program of free firearm lock boxes (adopted as amended 2023-01-03). The official record says: A RESOLUTION BY COUNCILMEMBERS ANTONIO LEWIS, … Adopted as Amended",
+      "subjects": [
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -256,6 +278,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }

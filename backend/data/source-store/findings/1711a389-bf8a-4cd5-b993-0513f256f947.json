@@ -44,6 +44,26 @@
         "fetched_at": "2026-12-26T22:52:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "77899366c5f6b10205fb251dd21d2bff179f284e8ff4ce9a22eb8ce1760108d1",
+      "kind": "own-words",
+      "url": "https://tallahasseereports.com/?p=241667",
+      "date": "2025-11-11",
+      "date_precision": "day",
+      "passage": "Silence is not our best and strongest response.",
+      "note": "As a Leon County commissioner, quoted in the discussion of asking the state and Congress for four gun measures (background checks, secure storage, red-flag orders, reports of lost or stolen guns)",
+      "subjects": [
+        "gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -147,6 +167,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }

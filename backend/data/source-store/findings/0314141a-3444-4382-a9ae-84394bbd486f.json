@@ -88,6 +88,28 @@
         "fetched_at": "2026-12-27T14:07:12Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fd7df5ddd82c7e46fc2e16bff1736b43408e9de221e75adb83b15d6d4e4bc5fa",
+      "kind": "record",
+      "url": "https://santamonicacityca.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=1376&Inline=True",
+      "date": "2023-06-13",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "co-requested item 16.B, which directs city staff to draft an ordinance to restrict the sale of guns in Santa Monica and propose more duties for gun owners (approved by a unanimous voice vote of the members present).",
+      "local_record": true,
+      "note": "co-requested item 16.B, which directs city staff to draft an ordinance to restrict the sale of guns in Santa Monica and propose more duties for gun owners (approved by a unanimous voice vote of the members present). The official record says: Request of Councilmembers Torosis, Councilmember Zwick, … draft an ordinance for council adoption to restrict the sale of guns in Santa Monica and propose additional gun owner responsibilities. … The motion was unanimously approved by voice vote by all members present, with Councilmember de la Torre absent.",
+      "subjects": [
+        "local gun sales"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -175,6 +197,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }

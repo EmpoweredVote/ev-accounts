@@ -24,29 +24,6 @@
       }
     },
     {
-      "id": "ff005d59e1d65dcb7ab08053fd501724884dbf249d235f72475f76e4d4ee1b92",
-      "kind": "record",
-      "url": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-supervisors-approve-restrictions-on-ammunition/",
-      "date": "2013-03-05",
-      "date_precision": "day",
-      "act": "sponsor",
-      "motion": "San Francisco ordinances on ammunition: ban on possessing certain hollow-point bullets, and notice to police of purchases of 500+ rounds (co-sponsored with the mayor)",
-      "local_record": true,
-      "note": "A news story reports she co-sponsored two city ordinances limiting certain ammunition; the board gave them unanimous initial approval, with final approval due the next week. Ordinance numbers not confirmed.",
-      "subjects": [
-        "limits on ammunition sales and possession",
-        "local gun ordinance"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-13T01:27:26.617Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "d2a55887efa9c28173314503e0e6359d4c9de071c333fbe92ef71a9cdc30633c",
       "kind": "own-words",
       "url": "https://www.sco.ca.gov/eo_pressrel_27432.html",
@@ -83,6 +60,74 @@
       "provenance": {
         "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
         "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c9c7757f709f25cf6728bdf4e153f254708e7f042e9cb5296e8615cd2be56a87",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/sfgov/matters/26390/sponsors",
+      "date": "2013-01-15",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as a San Francisco supervisor, sponsor of file 130039 (Ordinance 37-13, passed 2013), which requires firearms dealers to report a sale of 500 or more rounds of ammunition to the Chief of Police.",
+      "local_record": true,
+      "note": "as a San Francisco supervisor, sponsor of file 130039 (Ordinance 37-13, passed 2013), which requires firearms dealers to report a sale of 500 or more rounds of ammunition to the Chief of Police. The official record says: \"MatterSponsorName\":\"Malia Cohen\"",
+      "subjects": [
+        "ammunition"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "10f0a19a536882ee9d63bf13fc9ab2a98cfd0a3a13661af9d0c360ddd33f489f",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/sfgov/matters/26391/sponsors",
+      "date": "2013-01-15",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as a San Francisco supervisor, sponsor of file 130040 (Ordinance 38-13, passed 2013), which bans having or selling certain ammunition, including Black Talon ammunition.",
+      "local_record": true,
+      "note": "as a San Francisco supervisor, sponsor of file 130040 (Ordinance 38-13, passed 2013), which bans having or selling certain ammunition, including Black Talon ammunition. The official record says: \"MatterSponsorName\":\"Malia Cohen\"",
+      "subjects": [
+        "ammunition"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5bc99f3a70b0ef4d13221c064de7b8619eb9f4bcd3214c6a48f0d4273b3602f9",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/sfgov/matters/26932/sponsors",
+      "date": "2013-06-04",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as a San Francisco supervisor, sponsor of file 130585 (Ordinance 249-13, passed 2013), \"Ordinance amending the Police Code to ban the possession of large capacity magazines for firearm ammunition\", with rules on lost or stolen guns and ammunition sales.",
+      "local_record": true,
+      "note": "as a San Francisco supervisor, sponsor of file 130585 (Ordinance 249-13, passed 2013), \"Ordinance amending the Police Code to ban the possession of large capacity magazines for firearm ammunition\", with rules on lost or stolen guns and ammunition sales. The official record says: \"MatterSponsorName\":\"Malia Cohen\"",
+      "subjects": [
+        "large magazines",
+        "ammunition",
+        "lost or stolen guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
         "method": "curl"
       }
     }
@@ -267,6 +312,48 @@
       "found": 0,
       "at": "2026-12-27T06:55:00Z",
       "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 3,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "ff005d59e1d65dcb7ab08053fd501724884dbf249d235f72475f76e4d4ee1b92",
+        "kind": "record",
+        "url": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-supervisors-approve-restrictions-on-ammunition/",
+        "date": "2013-03-05",
+        "date_precision": "day",
+        "act": "sponsor",
+        "motion": "San Francisco ordinances on ammunition: ban on possessing certain hollow-point bullets, and notice to police of purchases of 500+ rounds (co-sponsored with the mayor)",
+        "local_record": true,
+        "note": "A news story reports she co-sponsored two city ordinances limiting certain ammunition; the board gave them unanimous initial approval, with final approval due the next week. Ordinance numbers not confirmed.",
+        "subjects": [
+          "limits on ammunition sales and possession",
+          "local gun ordinance"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-13T01:27:26.617Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Never evidence: a reporter's account of a local act, not the person's own words or an official record. Replaced by the city's own legislative records (files 130039, 130040, 130585).",
+      "at": "2026-12-27T15:01:04Z"
     }
   ]
 }

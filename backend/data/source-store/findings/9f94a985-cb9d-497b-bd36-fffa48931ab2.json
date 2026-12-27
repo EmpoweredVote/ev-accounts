@@ -84,6 +84,48 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8d5f5df04122ab4eab49f2b9dac4efb911fc9c695961e721ec5d793aa64603bf",
+      "kind": "record",
+      "url": "https://boston.legistar1.com/boston/attachments/96188c54-fe39-4a9c-9c12-4390a17f1780.pdf",
+      "date": "2023-11-15",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as a Boston city councillor, sponsor with Ed Flynn of docket 2023-0455, an ordinance for a study and report on the trafficking of illegal firearms into Boston (committee report recommending passage in a new draft).",
+      "local_record": true,
+      "note": "as a Boston city councillor, sponsor with Ed Flynn of docket 2023-0455, an ordinance for a study and report on the trafficking of illegal firearms into Boston (committee report recommending passage in a new draft). The official record says: sponsored by Councilors Ed Flynn and Brian Worrell.",
+      "subjects": [
+        "illegal gun trafficking"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3c3b780fb74399289f9d46021fd5a707dbed20a16a0877869bfa7a1a872b0ed1",
+      "kind": "own-words",
+      "url": "https://thescopeboston.org/8979/q-a-changemakers/brian-worrell-on-gun-violence/",
+      "date": "2023-10-02",
+      "date_precision": "day",
+      "passage": "We are also signed on to an ordinance to amend the trafficking of illegal guns, so we want to ensure that we have all the data about how guns are coming into our community. We could start taking more proactive measures to stop guns from coming in.",
+      "note": "Interview with The Scope as Boston District 4 councillor, held in March and published October 2, 2023",
+      "subjects": [
+        "illegal gun trafficking"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -186,6 +228,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 2,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }

@@ -113,6 +113,13 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   text.** Look for the body's own journal, minutes, ordinance or legislation page first; a signed ordinance often ends with
   every roll call (Honolulu, `hnldoc.ehawaii.gov`). Store that page as the `local_record`. Not found: leave the vote out and
   let the person's own words stand alone. Gun policy had 49 people with such votes on 2026-12-27 (step 69).
+  **Where the official record is** (step 70, 2026-12-27; found for 21 of 37 people): the public Legistar API
+  (`webapi.legistar.com/v1/<client>/matters`, `/histories`, `/sponsors`, `/eventitems/<id>/votes`); Pima-style "Meeting
+  Summary" PDFs on `legistar.granicus.com`; `<city>.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=<n>` for minutes; `utah.gov/pmn`.
+  Look for the body's other votes on the topic too: Pima's summaries held two clearer votes than the one in the news.
+  Read the cited news page before writing "nothing found": one of seven people was quoted there. On a page of many interviews,
+  read whose answer it is. If nothing is left, move the account to `set_aside` with the reason; `split-codes.ts` refuses
+  "nothing found" while the account is still in use.
 - No party names or colours anywhere. Never infer a stance from silence.
 
 ## Who is in scope, and the 2026 election
