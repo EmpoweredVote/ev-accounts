@@ -4319,6 +4319,50 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "91618937f4e7bd7ceb72f6c9f113be0ebdc29ef47c132000e0ae9d2b54e43bb6",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/AB1116/id/1728796",
+      "date": "2026-10-19",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1116-2025",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (28-10).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2ae2d8521f2c254c6d8a64afdc5ac880faf8f9172cba494a7396a138fd612c3b",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/SB1174/id/1450277",
+      "date": "2024-05-21",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1174-2024",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (30-8).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4391,6 +4435,33 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mike McGuire\" California Congress official campaign website issues priorities",
+        "search: \"Mike McGuire\" California Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Mike McGuire\" California Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://VoteMikeMcGuire.com",
+        "https://calmatters.org/politics/2025/11/mcguire-1st-congressional-district/",
+        "https://www.mynspr.org/news/2026-05-05/mike-mcguire-interview-california-1st-congressional-district-2026",
+        "https://lostcoastoutpost.com/2025/nov/13/video-sen-mike-mcguire-launches-grassroots-campaig",
+        "https://giffords.org/candidates/mike-mcguire/",
+        "https://www.givegreen.com/candidates/mike-mcguire",
+        "https://860amtheanswer.com/regional/008641f5-dc59-4105-8e4b-ccba2f7c0f09",
+        "https://www.ijpr.org/politics-government/2025-11-13/democrat-mike-mcguire-challenges-gop-rep-doug-lamalfa-for-new-prop-50-seat",
+        "https://votemikemcguire.com/",
+        "https://votemikemcguire.com/about"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

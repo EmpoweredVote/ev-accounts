@@ -864,6 +864,8 @@ Steps:
    **Then check that each stored vote is the right roll call of its day:** `same_day_votes.py --store <source-store dir>
    --datasets <LegiScan datasets dir>`. A dataset can give the previous question, an amendment and passage one label. For each
    vote it lists, open the official page or journal and store passage. MO HB 194 and GA SB 98 were stored wrong (2026-12-24).
+   Read its NOT COMPARED line too: it reads only votes whose note says "LegiScan roll call", so a topic whose notes
+   say something else gets a clean answer about nothing (2026-12-26).
 
 Every LegiScan call counts against the monthly cap (`LEGISCAN_API_KEY`). The lines print no party.
 

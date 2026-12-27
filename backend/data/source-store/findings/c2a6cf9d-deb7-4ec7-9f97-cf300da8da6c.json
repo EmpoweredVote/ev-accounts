@@ -506,6 +506,70 @@
         "fetched_at": "2026-12-27T06:54:37Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ee86e3cdc4bb0820ccfe45ee1f309f115124f134fc953b1b4f1b9bbdedba30a1",
+      "kind": "record",
+      "url": "https://legis.la.gov/legis/BillInfo.aspx?i=247024",
+      "date": "2024-06-11",
+      "date_precision": "day",
+      "instrument_id": "LA-SB-436-2024",
+      "act": "signed",
+      "motion": "signed by the governor",
+      "note": "Signed as governor of Louisiana on June 11, 2024. The bill page says \"Signed by the Governor\"; the governor's own words of August 26, 2024 confirm it.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 16",
+        "fetched_at": "2026-12-26T23:30:00Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "04089b20ba379b68982f27b6e46d6958b02fc9d6e37533d178ad27f4bfbded1a",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/wwl/news/local/landry-signs-non-citizen-voting-order-fuel-trump-supporters",
+      "date": "2024-08-26",
+      "date_precision": "day",
+      "passage": "We signed, specifically, Senate Bill 436 by Senator Fesi that will allow the secretary of state to ask for prove of citizenship from those registering to vote.",
+      "note": "Said at the signing of an executive order on August 26, 2024, as quoted by WWL.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 16",
+        "fetched_at": "2026-12-26T23:30:00Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "920a8ab766ee997ecee840b3d052fbf9ed405416d47b6681b41e6612ade846e7",
+      "kind": "record",
+      "url": "https://legis.la.gov/legis/BillInfo.aspx?s=26RS&b=SB319&sbi=y",
+      "date": "2026-06-02",
+      "date_precision": "day",
+      "instrument_id": "LA-SB-319-2026",
+      "act": "signed",
+      "motion": "signed by the governor",
+      "note": "Signed as governor of Louisiana on June 2, 2026.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 16",
+        "fetched_at": "2026-12-26T23:30:00Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [

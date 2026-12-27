@@ -384,6 +384,49 @@
         "fetched_at": "2026-12-24T23:55:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8f62b8796afd8a4703e4207841bbbe308e919b83a435cea46b0fd3b76bc4f235",
+      "kind": "own-words",
+      "url": "https://californiaglobe.com/fl/nevada-dems-marital-melodrama-torres-claims-save-act-targets-wedded-women-but-facts-say-otherwise/",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "passage": "my birth certificate does not match my legal name. This is common. It’s legal. And it should never be used as a barrier to voting.",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Own post on X on the SAVE Act, quoted in full.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b582451e99bf52f0ba64a68cb7f61cc97304d21768c9c783679c961d743e4f42",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10471/Overview",
+      "date": "2023-06-03",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-443-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (28-14).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -414,6 +457,36 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Selena Torres-Fossett\" Nevada assembly official campaign website issues priorities",
+        "search: \"Selena Torres-Fossett\" Nevada assembly candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Selena Torres-Fossett\" Nevada assembly \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.leg.state.nv.us/App/Legislator/A/Assembly/84th2027/3",
+        "https://leg.state.nv.us/App/Legislator/A/Assembly/current/3",
+        "https://www.leg.state.nv.us/App/Legislator/A/Assembly/83rd2025/3",
+        "https://www.leg.state.nv.us/App/Legislator/A/Assembly/36th2025Special/3",
+        "https://www.leg.state.nv.us/App/Legislator/A/Assembly/81st2021/3",
+        "https://thenevadaindependent.com/article/i-grew-up-in-the-legislative-building-one-of-nevadas-youngest-legislators-retires/",
+        "https://thenevadaindependent.com/article/on-the-agenda-for-nevadas-first-gen-z-legislator-affordability/",
+        "https://develop.reviewjournal.com/news/politics-and-government/nevada/incumbent-assemblywoman-faces-political-newcomer-in-district-3-election-2417517",
+        "https://ballotpedia.org/Nevada_State_Assembly_District_3_candidate_surveys,_2022",
+        "https://ballotpedia.org/Selena_Torres-Fossett",
+        "https://californiaglobe.com/fl/nevada-dems-marital-melodrama-torres-claims-save-act-targets-wedded-women-but-facts-say-otherwise/",
+        "https://www.billtrack50.com/legislatordetail/23049",
+        "https://californiaglobe.com/?p=86273"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

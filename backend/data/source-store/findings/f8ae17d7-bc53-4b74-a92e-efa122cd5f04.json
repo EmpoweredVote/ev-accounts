@@ -523,6 +523,50 @@
         "fetched_at": "2026-12-26T22:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f06cec8d806c0edaea41ef5f06fbe23d1fa45f22e7faa380e4200a151bc7bb51",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H792/2021",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-792-2021",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan MA 192nd General Court H792: David Robertson is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ec5f7a2eaa0ba2b4c0d46ee8abdeb612e66aa285c2a2d692df6ddf5a960f5c61",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H658/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-658-2019",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan MA 191st General Court H658: David Robertson is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

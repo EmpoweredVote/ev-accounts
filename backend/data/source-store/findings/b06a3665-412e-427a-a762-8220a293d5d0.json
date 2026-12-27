@@ -120,6 +120,31 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "00f1adb2c780c5a3ad0ee06527847543490624bfcaf7a7c07741eee87d924f79",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-001",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-1-2025",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -178,6 +203,31 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Manny Rutinel\" Colorado Congress official campaign website issues priorities",
+        "search: \"Manny Rutinel\" Colorado Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Manny Rutinel\" Colorado Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://coloradosun.com/2026/05/28/manny-rutinel-shannon-bird-colorado-primary-issue-guide/",
+        "https://www.rmequality.org/post/2026-primary-election-candidates-for-congressional-district-8",
+        "https://guides.vote/guide/2026-colorado-ca-08-us-house-voters-guide/",
+        "https://ballotpedia.org/Manny_Rutinel",
+        "https://www.coloradopolitics.com/2026/10/02/gabe-evans-manny-rutinel-congressional-district-8/",
+        "https://www.notus.org/2026-election/colorado-primary-rutinel-bird",
+        "https://coloradosun.com/2026/06/23/do-democratic-primary-voters-in-colorados-8th-district-want-a-latino-candidate-or-a-woman-with-deep-local-roots/",
+        "https://www.denvergazette.com/?p=605984"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

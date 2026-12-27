@@ -184,6 +184,26 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e6c449e7e911e7fb1ee3963547803023c5176d4c21c1151976afd4c97732840b",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/politics/2026-07-06/sexting-tennessee-and-americas-sheriff-the-race-to-replace-andy-biggs-in-arizonas-deep-red-cd5",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I couldn’t think of a more important time in our history to ensure that the people who are voting in our elections are American citizens",
+      "note": "Words from a Facebook video, quoted by a reporter who links them to the SAVE Act; the quoted words name no bill and no proof.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -255,6 +275,31 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mark Lamb\" Arizona Congress official campaign website issues priorities",
+        "search: \"Mark Lamb\" Arizona Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Mark Lamb\" Arizona Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ballotpedia.org/Mark_Lamb",
+        "https://branch.vote/races/2024-arizona-primary-election-az-state-us-senator-az-state-r/candidates/mark-lamb",
+        "https://www.ballotready.org/people/mark-lamb",
+        "https://www.yahoo.com/news/articles/former-pinal-county-sheriff-mark-202513539.html",
+        "https://www.fox10phoenix.com/election/2026-election-arizona-cd-5-matchup-key-candidates-top-platform-issues",
+        "https://ktar.com/arizona-politics-news/election/mark-lamb-opponent-keenan",
+        "https://www.nhpr.org/2026-10-04/latter-day-saints-women-turn-away-from-scandal-plagued-republican-candidate-in-arizona",
+        "https://www.kjzz.org/politics/2026-07-06/sexting-tennessee-and-americas-sheriff-the-race-to-replace-andy-biggs-in-arizonas-deep-red-cd5"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

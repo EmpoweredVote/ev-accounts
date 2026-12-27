@@ -504,6 +504,28 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e6a1b6b46bcdd8373c54e3b89380cc72ef4e928ce91554d60753aea496c82942",
+      "kind": "record",
+      "url": "https://legiscan.com/MO/bill/HCR48/2026",
+      "date": "2026-02-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HCR-48-2026",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan MO 2026 Regular Session HCR48: John Hewkin is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

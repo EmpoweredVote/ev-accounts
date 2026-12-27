@@ -1,6 +1,53 @@
 {
   "politician_id": "e13dabd3-ccff-4164-96a7-ecf2444d62c7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e2983a871eb18227069a3a1b3161cde2c2a05dcf94e7ecfad68fbf5dd28f0249",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/pubs/sjweb/pdf/March%2023,%202017.pdf",
+      "date": "2017-03-23",
+      "date_precision": "day",
+      "instrument_id": "IA-HF-516-2017",
+      "act": "yea",
+      "motion": "Shall the bill pass? Yeas 26, Nays 21",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Senate Journal, March 23, 2017: listed among the Yeas as \"Smith\". The same page names Senator Roby Smith as the author of amendments to the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 24",
+        "fetched_at": "2026-12-27T07:10:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "467187fb5df5c2f84267ed2437afac59fa82849c10ee746ddbc22b0c57e0d59b",
+      "kind": "own-words",
+      "url": "https://www.radioiowa.com/2017/04/13/voter-verification-procedures-headed-for-governors-review/",
+      "date": "2017-04-13",
+      "date_precision": "day",
+      "passage": "It’s a common sense solution supported by the vast majority of Iowans",
+      "instrument_id": "IA-HF-516-2017",
+      "note": "Radio interview on the day the Senate voted on the final version of House File 516. The words are about the whole bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 24",
+        "fetched_at": "2026-12-27T07:10:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -105,6 +152,42 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Roby Smith\" Iowa Treasurer official campaign website issues priorities",
+        "search: \"Roby Smith\" Iowa Treasurer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Roby Smith\" Iowa Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://robysmith.com",
+        "https://www.iowatreasurer.gov/the-treasurers-office",
+        "https://www.iowatreasurer.gov/?page=18",
+        "https://www.stateside.com/sites/default/files/2026-07/Roby%20Smith%20Treasurer%20Profile.pdf",
+        "https://justfacts.votesmart.org/candidate/biography/57029/roby-smith",
+        "https://ballotpedia.org/Roby_Smith",
+        "https://www.surveymonkey.com/r/RobySmith",
+        "https://www.newsfromthestates.com/node/137435",
+        "https://www.pbs.org/video/1072022-iowa-treasurer-of-state-8wpnjw",
+        "https://goodparty.org/candidate/roby-smith/iowa-treasurer",
+        "https://www.ballotready.org/people/roby-smith",
+        "https://ipers.org/investments/investment-board/investment-board-members/roby-smith",
+        "https://robysmith.com/",
+        "https://robysmith.com/about/",
+        "https://robysmith.com/issues/",
+        "https://robysmith.com/about",
+        "https://robysmith.com/2025/12/02/gop-iowa-state-treasurer-roby-smith-is-running-for-reelection-in-2026/",
+        "https://robysmith.com/news/",
+        "https://robysmith.com/author/wordpressvictoryenterprises-com/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
     }
   ]
 }

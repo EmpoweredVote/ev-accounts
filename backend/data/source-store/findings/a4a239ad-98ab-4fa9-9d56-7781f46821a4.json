@@ -169,6 +169,28 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5e6f23eb3db975449f68938b23a3faee3a90af278c838717a8918f41e4cca77c",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0373",
+      "date": "2023-07-18",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-373-2023",
+      "act": "signed",
+      "motion": "Approved by Governor",
+      "note": "History on the page of the Michigan legislature: \"APPROVED BY GOVERNOR 07/18/2023\"; Public Act 87 of 2023. Gretchen Whitmer was governor of Michigan on that day. The law defines which cards count as identification for election purposes and says nothing on a voter who has none.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 25",
+        "fetched_at": "2026-12-27T10:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

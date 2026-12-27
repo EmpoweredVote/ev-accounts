@@ -1770,6 +1770,50 @@
           "sha256": "f77b6e9780393b2cf1a43f5f728f9423247a18117744ca48bf5737b5f1a5dda8"
         }
       }
+    },
+    {
+      "id": "248f127cdbaa1687059baea0a051038131af0802833e28c4218fbb235f2b9fc1",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/bill/HB1334/2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "Listed as a sponsor of the bill; an author, with two other House members, on the committee version.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e90ddf0c9fbf23cd4dc29778021875fd5834edabb2d80f4d66b259d31a4597cd",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1298526",
+      "date": "2023-04-11",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "yea",
+      "motion": "House concurred in Senate amendments",
+      "note": "Voted for Indiana House Bill 1334 (64-30) as a member of the Indiana House.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

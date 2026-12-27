@@ -1,6 +1,28 @@
 {
   "politician_id": "101d9309-dfa0-4f0f-904e-0ba3f980d129",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ef509d23a8bddd687ae591e9cc3b601c2ecad108c0763f2b282fad82217085d4",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/MNRAMSEY/bulletins/40d176d",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "passage": "New voter ID requirements in the Safeguard American Voter Eligibility Act (SAVE ACT) could disenfranchise new and current legal voters.",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Own report to residents, sent March 6, 2026.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 22",
+        "fetched_at": "2026-12-27T08:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

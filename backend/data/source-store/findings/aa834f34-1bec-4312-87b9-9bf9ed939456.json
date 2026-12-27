@@ -128,6 +128,26 @@
         "fetched_at": "2026-12-24T23:55:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "aa0489e8996bcd2fdde0be9b912faa5b5bbe399a657e0cb06854d6101687c976",
+      "kind": "own-words",
+      "url": "https://thepostmillennial.com/news/maine-dem-senate-candidate-comes-out-against-voter-id",
+      "date": "2026-10-06",
+      "date_precision": "day",
+      "passage": "No. As a working logger, many times I went to the polls without my ID.",
+      "note": "Debate answer, as a candidate for the U.S. Senate. The moderator asked, \"should voters be required to show ID at the polls? Yes or no.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -187,6 +207,52 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Troy Jackson\" Maine U.S. Senate official campaign website issues priorities",
+        "search: \"Troy Jackson\" Maine U.S. Senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Troy Jackson\" Maine U.S. Senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.pressherald.com/voter-guide/?p=4098",
+        "https://www.pressherald.com/voter-guide/?p=11544",
+        "https://pbs.org/newshour/politics/how-troy-jackson-went-from-maine-logger-to-democratic-nominee-for-senate-against-susan-collins",
+        "https://bangordailynews.com/2026/08/05/politics/elections/maine-election-senate-troy-jackson-susan-collins-foreign-policy",
+        "https://wtop.com/national/2026/08/how-troy-jackson-went-from-maine-logger-to-the-democratic-nominee-for-senate-against-susan-collins/",
+        "https://prospect.org/?p=143562",
+        "https://www.npr.org/transcripts/nx-s1-5911944",
+        "https://komonews.com/news/nation-world/maine-senate-race-intensifies-as-troy-jackson-and-susan-collins-spotlight-key-race-topics",
+        "https://thepostmillennial.com/maine-dem-senate-candidate-comes-out-against-voter-id",
+        "https://www.dailysignal.com/?p=213413",
+        "https://www.dailysignal.com/2026/07/15/democrats-search-new-nominee-maine/",
+        "https://dnyuz.com/?p=292937",
+        "https://www.themainewire.com/2023/04/does-troy-jackson-support-voter-id-after-allagash-recount/",
+        "https://wjla.com/news/nation-world/maine-republican-claims-troy-jackson-is-ineligible-to-run-for-us-senate-senator-susan-collins-graham-platner",
+        "https://thepostmillennial.com/news/maine-dem-senate-candidate-comes-out-against-voter-id",
+        "https://www.pbs.org/newshour/politics/troy-jackson-emerges-as-likely-senate-pick-for-maine-democrats",
+        "https://ballotpedia.org/Troy_Jackson",
+        "https://www.jacksonformaine.com",
+        "https://jacksonformaine.com/",
+        "https://jacksonformaine.com/priorities",
+        "https://jacksonformaine.com/about",
+        "https://jacksonformaine.com/troy-at-a-glance",
+        "https://jacksonformaine.com/news",
+        "https://jacksonformaine.com/news/troy-jackson-rallies-supporters-and-volunteers-across-maine-in-final-get-out-the-vote-efforts",
+        "https://jacksonformaine.com/news/election-day-troy-jackson-urges-mainers-to-vote-for-a-government-that-works-for-working-people",
+        "https://jacksonformaine.com/news/jackson-spends-final-days-ahead-of-election-rallying-mainers-across-the-state",
+        "https://jacksonformaine.com/news/on-the-final-day-of-early-vote-troy-jackson-emphasizes-whats-at-stake-in-this-election",
+        "https://jacksonformaine.com/news/sen-kelly-jackson-pingree-rep-pingree-connect-with-mainers-in-freeport-1-week-from-election-day",
+        "https://jacksonformaine.com/news/during-town-hall-for-students-troy-jackson-and-senator-elizabeth-warren-encourage-mainers-to-vote"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

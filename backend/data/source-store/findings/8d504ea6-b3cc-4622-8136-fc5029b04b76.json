@@ -100,6 +100,28 @@
         "fetched_at": "2026-12-27T03:29:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7db55f9d8011453374f8557a0081f42e6422a08796a0bd79ebdc3b0eb8345312",
+      "kind": "record",
+      "url": "https://www.oksenate.gov/sites/default/files/votes_documents/votes_2009/00530.pdf",
+      "date": "2009-03-10",
+      "date_precision": "day",
+      "instrument_id": "OK-SB-692-2009",
+      "act": "yea",
+      "motion": "Senate Third Reading",
+      "note": "Voted Yes (25-21), as an Oklahoma state senator.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -175,6 +197,41 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mike Mazzei\" Oklahoma Governor official campaign website issues priorities",
+        "search: \"Mike Mazzei\" Oklahoma Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Mike Mazzei\" Oklahoma Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.news9.com/oklahoma-elections/mike-mazzei-priorities-governor-oklahoma",
+        "https://www.news9.com/oklahoma-governor-mike-mazzei-priorities",
+        "https://www.news9.com/oklahoma-elections/mike-mazzei-cyndi-munson-oklahoma-governor-key-issues",
+        "https://www.news9.com/politics/mike-mazzei-outlines-runoff-strategy-tax-reform-plan-and-vision-for-oklahoma",
+        "https://www.news9.com/oklahoma-elections/oklahoma-governor-candidates-abortion-munson-mazzei",
+        "https://www.news9.com/oklahoma-elections/oklahoma-mazzei-munson-tax-plans",
+        "https://www.news9.com/oklahoma-elections/republican-gubernatorial-candidate-mike-mazzei",
+        "https://www.news9.com/mike-mazzei",
+        "https://ballotpedia.org/Mike_Mazzei",
+        "https://www.ballotready.org/people/mike-mazzei",
+        "https://goodparty.org/people/mike-mazzei-78183ad7",
+        "https://files.constantcontact.com/599efac8401/060ea5ac-4ff0-4e4d-9b1f-35f0342ad66e.pdf?rdr=true",
+        "https://www.yahoo.com/news/articles/republican-governor-ag-candidates-speak-184600348.html",
+        "https://pbs.org/newshour/politics/trump-endorsed-mike-mazzei-wins-gop-nomination-for-oklahoma-governor",
+        "https://www.news9.com/eye-on-oklahoma/as-voters-back-political-newcomers-mazzei-secures-gop-nomination-for-governor",
+        "https://www.tigerdroppings.com/rant/politics/oklahoma-r-governor-runoff-trump-endorsed-mike-mazzie-wins-close-race-5027-of-votes/124509345/",
+        "https://www.newsfromthestates.com/article/voters-set-determine-winner-gop-governor-primary-outcome-controversial-state-questions",
+        "https://www.pbs.org/newshour/politics/live-results-oklahomas-midterm-primary-runoff"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

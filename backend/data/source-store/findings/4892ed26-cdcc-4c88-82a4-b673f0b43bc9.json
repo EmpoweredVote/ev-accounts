@@ -384,6 +384,27 @@
           "sha256": "660fd0f613535959603bcf663c1a357c47b753ac441959f9018b04e3495c3ac0"
         }
       }
+    },
+    {
+      "id": "587012a509ba28174f28f94949f82ddcdbc2c07f9e584e4046a6054602760adf",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/pressrelease/zamarripa-condemns-steil-backed-save-act-as-direct-attack-on-wisconsin-voters/",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "passage": "that law disenfranchised far too many people",
+      "instrument_id": "WI-AB-7-2011",
+      "note": "Own press statement, on the Wisconsin voter ID law (\"voter ID, and that law\").",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -437,6 +458,40 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"JoCasta Zamarripa\" Wisconsin Secretary of State official campaign website issues priorities",
+        "search: \"JoCasta Zamarripa\" Wisconsin Secretary of State candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"JoCasta Zamarripa\" Wisconsin Secretary of State \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://votejocasta.com",
+        "https://wisconsinexaminer.com/2026/10/27/in-3-way-secretary-of-state-race-one-candidate-wants-to-take-over-elections/",
+        "https://www.wuwm.com/wisconsin-secretary-of-state-candidates-2026",
+        "https://wisconsinexaminer.com/voter-guides/contests/2026-general-secretary-of-state/",
+        "https://www.pbs.org/video/2026-candidate-statement-jocasta-zamarripa-wblfsb/",
+        "https://www.wispolitics.com/2026/zamarripa-campaign-zamarripa-condemns-steil-backed-save-act-as-direct-attack-on-wisconsin-voters/",
+        "https://urbanmilwaukee.com/pressrelease/zamarripa-condemns-steil-backed-save-act-as-direct-attack-on-wisconsin-voters/",
+        "https://redstate.com/kyle-becker/2026/10/16/wisconsin-sec-of-state-candidate-floors-voters-with-her-number-one-priority-if-she-gets-elected-n2208211",
+        "https://urbanmilwaukee.com/?p=946631",
+        "https://www.wispolitics.com/?p=405017",
+        "https://urbanmilwaukee.com/pressrelease/jocasta-zamarripa-elected-wisconsin-secretary-of-state/",
+        "https://wisconsinexaminer.com/2026/11/04/democratic-candidate-elected-secretary-of-state-in-3-way-contest/",
+        "https://wisconsinexaminer.com/?p=48519",
+        "https://ballotpedia.org/Jocasta_Zamarripa",
+        "https://votejocasta.com/",
+        "https://votejocasta.com/about-jocasta",
+        "https://votejocasta.com/issues"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

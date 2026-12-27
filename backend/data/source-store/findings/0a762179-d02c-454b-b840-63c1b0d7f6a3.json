@@ -1,6 +1,28 @@
 {
   "politician_id": "0a762179-d02c-454b-b840-63c1b0d7f6a3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f3dc6a7ee8e42adadb98ee55331098b11ea00613571b1bd30df6cbcc17887d1a",
+      "kind": "own-words",
+      "url": "https://www.fox5atlanta.com/news/georgia-secretary-state-nominees-split-voting-machines-access",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The SAVE Act would be detrimental to Georgians",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Said as a candidate for secretary of state. The line on existing photo ID rules is the reporter's.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -81,6 +103,34 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Penny Brown Reynolds\" Georgia Secretary of State official campaign website issues priorities",
+        "search: \"Penny Brown Reynolds\" Georgia Secretary of State candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Penny Brown Reynolds\" Georgia Secretary of State \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ballotpedia.org/Penny_Brown_Reynolds",
+        "https://www.newsfromthestates.com/node/405582",
+        "https://www.newsfromthestates.com/node/434998",
+        "https://www.pbs.org/video/georgia-secretary-of-state-democrats-i-atlanta-press-club-debates-8ds261/",
+        "https://www.pbs.org/video/secretary-of-state-i-atlanta-press-club-debate-8yq70k/",
+        "https://branch.vote/races/2026-georgia-general-election-ga-state-secretary-state-ga/candidates/penny-brown-reynolds",
+        "https://www.fox5atlanta.com/news/georgia-secretary-state-candidates-brown-reynolds-fleming",
+        "https://www.ballotready.org/people/penny-brown-reynolds",
+        "https://www.wabe.org/georgias-next-secretary-of-state-announces-transition-team/",
+        "https://www.fox5atlanta.com/news/georgia-secretary-state-nominees-split-voting-machines-access",
+        "https://www.fox5atlanta.com/news/georgia-secretary-state-candidates-brown-reynolds-fleming.amp"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

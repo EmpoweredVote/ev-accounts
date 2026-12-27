@@ -1,6 +1,47 @@
 {
   "politician_id": "7f677cff-5408-4ef6-9535-42fbdfea6a1a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a827c1b061be7057e8bcf333108e6d84578ca8aff28980ca03d9c1a4b4b05861",
+      "kind": "own-words",
+      "url": "https://www.lavernedaily.org/la-verne-council-candidates-answer-citizen-questions/",
+      "date": "2026-10-26",
+      "date_precision": "day",
+      "passage": "And so I do think that some safeguards should be in place.",
+      "note": "City council candidate debate of October 26, 2026, in answer to \"What is your stance on Proposition 39, voter ID?\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 22",
+        "fetched_at": "2026-12-27T08:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "279a81001c344cf22d9f4cf0534c1bc48712b8ccbc21fdd8e4c6e019484a86a0",
+      "kind": "own-words",
+      "url": "https://www.lavernedaily.org/la-verne-council-candidates-answer-citizen-questions/",
+      "date": "2026-10-26",
+      "date_precision": "day",
+      "passage": "However, I think that should be balanced against the fact that you have access to free identification.",
+      "note": "Same answer.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 22",
+        "fetched_at": "2026-12-27T08:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

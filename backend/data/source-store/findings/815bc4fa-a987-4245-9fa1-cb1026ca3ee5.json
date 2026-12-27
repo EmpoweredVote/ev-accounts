@@ -2363,6 +2363,50 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4fc1800f7dd42ed1cdf5a01d39304b0f72ad74299f988b72d6587d248d343ecb",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB22/2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-22-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan US 119th Congress HB22: Chip Roy is listed as a primary sponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "296d4211aabbe2c662d0892ee5df0db694d7eff6fa9696258ce7feb4f5f2c879",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB7296/2025",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7296-2026",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan US 119th Congress HB7296: Chip Roy is listed as a primary sponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

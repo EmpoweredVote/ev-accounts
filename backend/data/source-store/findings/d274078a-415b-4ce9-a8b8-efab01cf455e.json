@@ -104,6 +104,26 @@
         "fetched_at": "2026-12-27T08:14:20.053Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8c7071dcd666567c2a772395543b36e9dcedc5f907d3e11c64571e4db685548f",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/nwpb-and-lwv-presents-vote-congressional-district-4-gsfewx/",
+      "date": "2026-10-08",
+      "date_precision": "day",
+      "passage": "I want to see greater security in our voting, and the best way to do that is valid ID and proof of citizenship.",
+      "note": "Said in a debate, as a candidate for the U.S. House, in answer to a question on the SAVE Act.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -177,6 +197,33 @@
       "found": 1,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Amanda McKinney\" Washington Congress official campaign website issues priorities",
+        "search: \"Amanda McKinney\" Washington Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Amanda McKinney\" Washington Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://goodparty.org/candidate/amanda-mckinney/us-house-of-representatives-washington-4th-congressional-district",
+        "https://www.ballotready.org/people/amanda-mckinney-64d685c8-d8fb-40d6-811b-b0b0e6bbeb5f",
+        "https://washingtonstatestandard.com/tag/amanda-mckinney",
+        "https://washingtonstatestandard.com/voter-guides/contests/washington-4th-congressional-district-2026-primary/",
+        "https://www.fec.gov/data/candidate/H6WA04216/?cycle=2026",
+        "https://www.agweb.com/news/policy/politics/candidates-unveil-key-ag-priorities-central-washingtons-future",
+        "https://www.kuow.org/topics/soundside/2026-09-17/where-the-candidates-in-was-4th-district-stand-on-immigration-trade-data-centers",
+        "https://www.spokanepublicradio.org/regional-news/2026-01-08/as-barbs-fly-and-trump-wades-in-a-central-wa-congressional-race-heats-up",
+        "https://ballotpedia.org/Amanda_McKinney_(Washington)",
+        "https://www.pbs.org/video/nwpb-and-lwv-presents-vote-congressional-district-4-gsfewx/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

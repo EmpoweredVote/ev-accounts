@@ -80,6 +80,29 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8a1abb26d246a5e4a5cd9b9d5b6abb8c069f992e6df2a3a1c050df3b7081b234",
+      "kind": "record",
+      "url": "https://gc.nh.gov/bill_status/legacy/bs2016/roll_calls/billstatus_rcdetails.aspx?vs=56&sy=2024&lb=H&eb=HB1569",
+      "date": "2024-02-15",
+      "date_precision": "day",
+      "instrument_id": "NH-HB-1569-2024",
+      "act": "yea",
+      "motion": "Vote on the motion to table the bill.",
+      "against_bill": true,
+      "note": "Voted Yes (192-181). Vote on the motion to table the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -153,6 +176,39 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Luz Bay\" New Hampshire Executive Council official campaign website issues priorities",
+        "search: \"Luz Bay\" New Hampshire Executive Council candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Luz Bay\" New Hampshire Executive Council \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://luzbay.run",
+        "https://www.newsfromthestates.com/node/436846",
+        "https://www.citizenscount.org/candidate/luz-bay/running/2026-primary-nh-exec-council",
+        "https://citizenscount.org/candidate/luz-bay/history",
+        "https://citizenscount.org/candidate/luz-bay/serving",
+        "https://www.gmanetwork.com/news/pinoyabroad/dispatch/997427/luz-bay-cancer-survivor-new-hampshire-filam-state-representative/story/",
+        "https://www.aol.com/news/nh-house-candidate-2024-luz-090230995.html",
+        "https://bluevoterguide.org/fr/NH/candidate_Luz_Bay/369489",
+        "https://ballotpedia.org/Luz_Bay",
+        "https://www.aol.com/nh-executive-council-election-meet-090315969.html",
+        "https://www.citizenscount.org/elections/2026-nh-executive-council-primary",
+        "https://ballotready.org/people/luz-bay-1a118433-716e-40b4-9f6a-96437d51cb1c",
+        "https://luzbay.run/",
+        "https://luzbay.run/meet-luz",
+        "https://luzbay.run/priorities",
+        "https://luzbay.run/media"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

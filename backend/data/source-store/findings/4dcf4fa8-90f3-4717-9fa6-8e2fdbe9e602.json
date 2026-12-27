@@ -967,6 +967,50 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3d1137bce0f1fbed67ca90c89e85371b4ae85bdfb77bd190b9344a01588e6c5b",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1291245",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "note": "IN Senate, LegiScan IN 2023 Regular Session HB1334, roll call 1291245 (Senate, 2023-04-03, \"Senate - Third reading\"): Scott Baldwin voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6eea5e3dd3b35bbca23f6c3a0f9daef2dc02da6a744fc05101b8b1df84556d9b",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/SB0010/id/1480028",
+      "date": "2025-02-04",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-10-2025",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "note": "IN Senate, LegiScan IN 2025 Regular Session SB0010, roll call 1480028 (Senate, 2025-02-04, \"Senate - Third reading\"): Scott Baldwin voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

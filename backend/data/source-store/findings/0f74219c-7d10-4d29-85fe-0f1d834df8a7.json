@@ -646,6 +646,50 @@
         "fetched_at": "2026-12-27T08:14:20.053Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ce7256ab55ef22aea6fe4b8598bfc72a57527543f63bc2b50bff9b23991f86ed",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB1748/2013",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1748-2013",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a co-sponsor, as a U.S. House member from California.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "222391748ca6bc68ef0d954cdf3a444e4503a85277f8aba72edda3152f3973ed",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2006/roll459.xml",
+      "date": "2006-09-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4844-2005",
+      "act": "nay",
+      "motion": "On Passage",
+      "note": "Voted No (228-196), as a member of the U.S. House from California.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -715,6 +759,52 @@
       "found": 7,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Xavier Becerra\" California Governor official campaign website issues priorities",
+        "search: \"Xavier Becerra\" California Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Xavier Becerra\" California Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.xavierbecerra2026.com/priorities/",
+        "https://ballotpedia.org/Xavier_Becerra",
+        "https://calmatters.org/newsletter/xavier-becerra-campaign-policy/",
+        "https://www.axios.com/local/san-francisco/2026/10/07/xavier-becerra-california-governor-race-2026",
+        "https://calmatters.org/politics/2026/08/california-governor-becerra-profile-promises/",
+        "https://goodfest.westfield.com/2026/06/becerra-hilton-spar-over-electoral-integrity-as-trump-alleges-cheating/",
+        "https://www.nbcbayarea.com/news/local/xavier-becerra-general-election-campaign-steve-hilton/4096621/",
+        "https://wtop.com/national/2026/06/democrat-xavier-becerra-advances-to-general-election-in-race-for-california-governor/",
+        "https://abc7.com/post/xavier-becerra-advances-general-election-california-governors-race-ap-projects/19242976/",
+        "https://www.xavierbecerra2026.com/?p=551",
+        "https://www.nbclosangeles.com/news/local/xavier-becerra-general-election-campaign-steve-hilton/3901732/",
+        "https://www.kpbs.org/news/politics/2026/08/20/xavier-becerra-gets-to-play-it-safe-in-the-race-for-governor-and-he-isnt-making-promises",
+        "https://dailybruin.com/2026/11/02/gubernatorial-candidate-xavier-becerra-hosts-rally-with-gov-newsom-kamala-harris/",
+        "https://calmatters.org/rolling-cov-entry/governor-candidate-xavier-becerra-casts-his-ballot-in-sacramento/?rc_source=512723",
+        "https://www.kqed.org/news/12101560/xavier-becerra-keeping-low-profile-in-ca-gubernatorial-race",
+        "https://www.xavierbecerra2026.com/",
+        "https://www.xavierbecerra2026.com/bio/",
+        "https://www.xavierbecerra2026.com/priorities/health-care/",
+        "https://www.xavierbecerra2026.com/priorities/fighting-donald-trump/",
+        "https://www.xavierbecerra2026.com/priorities/housing/",
+        "https://www.xavierbecerra2026.com/priorities/economy-and-affordability/",
+        "https://www.xavierbecerra2026.com/priorities/energy-utilities/",
+        "https://www.xavierbecerra2026.com/priorities/california-disaster-preparedness-resilience/",
+        "https://www.xavierbecerra2026.com/priorities/ai/",
+        "https://www.xavierbecerra2026.com/priorities/homelessness/",
+        "https://www.xavierbecerra2026.com/news-room/",
+        "https://www.xavierbecerra2026.com/2026/07/31/becerra-announces-positions-on-key-november-ballot-measures/",
+        "https://www.xavierbecerra2026.com/2026/07/16/becerra-statement-on-president-trumps-threats-on-our-democracy/",
+        "https://www.xavierbecerra2026.com/2026/06/09/after-historic-primary-win-xavier-becerra-opens-general-election-campaign-visiting-with-voters-small-business-owners-at-mercado-la-paloma-in-los-angeles/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

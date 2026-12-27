@@ -64,6 +64,26 @@
         "fetched_at": "2026-12-27T08:14:20.053Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ed53b92b0bb9dde9fb086c9f7580c5f266e055e741285b3cc8a825e3e9ab55a2",
+      "kind": "own-words",
+      "url": "https://jimkingston.org/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I support voter ID requirements",
+      "note": "Own campaign page. The page has no date; it is the page of the 2026 race, so it is read as words of 2026.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -137,6 +157,35 @@
       "found": 1,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Jim Kingston\" Georgia Congress official campaign website issues priorities",
+        "search: \"Jim Kingston\" Georgia Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Jim Kingston\" Georgia Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.branch.vote/races/2026-georgia-general-election-ga-state-us-representative-ga-1/candidates/jim-kingston",
+        "https://www.wtoc.com/2026/11/03/jim-kingston-leans-affordability-trump-support-bid-georgias-1st-congressional-district/",
+        "https://www.wtoc.com/2026/10/29/jim-kingston-outlines-priorities-georgias-1st-congressional-district-race-if-elected-nov-3/?outputType=amp",
+        "https://www.clubforgrowth.org/candidates/jim-kingston/",
+        "https://www.ballotready.org/people/jim-kingston",
+        "https://thecurrentga.org/2026/05/11/kingston-campaign-gets-trump-nod-amid-questions-about-ties-to-father-district/",
+        "https://ballotpedia.org/Georgia%27s_1st_Congressional_District_election,_2026",
+        "https://www.localcandidates.org/politicians/james-kingston",
+        "https://branch.vote/races/2026-georgia-general-election-ga-state-us-representative-ga-1/candidates/jim-kingston",
+        "https://branch.vote/races/2026-georgia-primary-election-ga-state-us-representative-ga-1-r/candidates/jim-kingston",
+        "https://jimkingston.org/issues",
+        "https://jimkingston.org/issues-old"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

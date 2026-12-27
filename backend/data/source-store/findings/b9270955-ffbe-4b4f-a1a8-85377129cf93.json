@@ -662,6 +662,31 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "66d871ad2235b68f67f7b02e0e13f79df1b7b35d1f679c54ee1347a5bd4e3ac8",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-250",
+      "date": "2021-06-03",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-250-2021",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (40-23).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -719,6 +744,34 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Edie Hooton\" Colorado University of Colorado Board of Regents official campaign website issues priorities",
+        "search: \"Edie Hooton\" Colorado University of Colorado Board of Regents candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Edie Hooton\" Colorado University of Colorado Board of Regents \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://boulderreportinglab.org/govpack_profiles/edie-hooton/",
+        "https://boulderreportinglab.org/profile/edie-hooton/",
+        "https://boulderreportinglab.org/2026/06/11/who-will-represent-boulder-on-the-cu-board-of-regents-meet-the-three-democratic-candidates/",
+        "https://www.coloradopolitics.com/2026/10/16/board-of-regents-candidates-talk-issues-ahead-of-nov-3-election-3/",
+        "https://www.chalkbeat.org/colorado/2026/10/05/university-of-colorado-cu-board-of-regents-2026-voter-guide/",
+        "https://www.cpr.org/2026/06/30/cu-board-of-regents-primary-election-2026-results/",
+        "https://www.axios.com/local/boulder/2026/06/23/boulder-democrats-seek-cu-regent-seat-cd2",
+        "https://goodparty.org/candidate/edith-hooton/university-of-colorado-board-of-regents-district-2",
+        "https://bluevoterguide.org/CO/candidate_Edie_Hooton/16294",
+        "https://www.axios.com/local/boulder/2026/07/01/edie-hooton-wins-cu-regents-district-2-democratic-primary",
+        "https://www.ballotready.org/people/edith-hooton"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

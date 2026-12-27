@@ -525,6 +525,28 @@
           "sha256": "278b3ac2495e38fdecf1d41961b33c1307d0c6fbc155736dbc8d05a5c0823b26"
         }
       }
+    },
+    {
+      "id": "94e458bd1a3f8fa07b8aeb71ce671332df84e00f498fdaa32892227515e28fc5",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/sess119_2011-2012/bills/3003.htm",
+      "date": "2011-01-26",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3003-2011",
+      "act": "nay",
+      "motion": "Passage of Bill [version voted: 2011-01-26_Introduced]",
+      "note": "Printed as 'Christopher Hart', tally 74-45. Older act found in step 15 from the session files on this Mac; changes no rung.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

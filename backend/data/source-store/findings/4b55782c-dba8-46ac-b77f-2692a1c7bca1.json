@@ -594,6 +594,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d5218c55a6b457351c3cb51e23f951db5180e6647dae90c2f55d4f1dadce5fbd",
+      "kind": "record",
+      "url": "https://data.capitol.hawaii.gov/sessions/session2024/bills/HB1704_.PDF",
+      "date": "2024-01-18",
+      "date_precision": "day",
+      "instrument_id": "HI-HB-1704-2024",
+      "act": "sponsor",
+      "motion": "introduced by",
+      "note": "The last page of the bill, stamped JAN 18 2024, carries five handwritten signatures after \"INTRODUCED BY:\". The list of the bill's five introducers in the Open States files is Lauren Matsumoto, David Alcos, Diamond Garcia, Elijah Pierick and Gene Ward, all Hawaii House members. The bill's first stated purpose is \"requiring evidence of United States citizenship\"; it also covers cameras on ballot boxes, voter service centers, and mailing ballots only to voters who ask.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

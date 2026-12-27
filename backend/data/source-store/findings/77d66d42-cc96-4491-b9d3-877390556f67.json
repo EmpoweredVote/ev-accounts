@@ -849,6 +849,31 @@
           "sha256": "8a8af93cbca73eb7b7d5f23263803f22134236d6f468361b00d5ce5bfac22e83"
         }
       }
+    },
+    {
+      "id": "6a3df46c3ef7eaab8629a03908b57428fb1cfb92842fba6ee3ecc3f305d8a208",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/1021367",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (220-210).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -893,6 +918,35 @@
       "found": 6,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Debra Haaland\" New Mexico Governor official campaign website issues priorities",
+        "search: \"Debra Haaland\" New Mexico Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Debra Haaland\" New Mexico Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://debhaaland.com",
+        "https://sourcenm.com/2026/03/27/new-mexico-election-2026-trail-notes-6/",
+        "https://ballotpedia.org/Debra_Haaland",
+        "https://www.yahoo.com/news/articles/nm-governor-candidates-officially-file-015424548.html",
+        "https://www.pbs.org/newshour/politics/new-mexicans-vote-in-gubanatorial-primaries-as-revenue-soars-from-oil-boom",
+        "https://www.krwg.org/post/haaland-pushes-bill-requiring-same-day-voter-registration",
+        "https://debhaaland.com/",
+        "https://debhaaland.com/2026/10/haalands-new-spanish-ad-juntos-outlines-her-vision-for-new-mexicos-working-families/",
+        "https://debhaaland.com/2026/10/former-state-engineer-touts-haalands-record-on-water-in-latest-ad/",
+        "https://debhaaland.com/2026/10/deb-haaland-joins-law-enforcement-for-ride-along-shares-vision-for-public-safety-in-new-mexico/",
+        "https://debhaaland.com/2026/10/nm-filmworkers-union-endorses-deb-haaland-for-governor/",
+        "https://debhaaland.com/2026/10/families-share-support-of-deb-haaland-as-leader-to-protect-and-expand-universal-childcare/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

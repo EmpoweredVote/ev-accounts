@@ -43,13 +43,15 @@ def doubtful(stored, votes, every=False):
 def main(argv):
     arg = lambda n: argv[argv.index(n) + 1]
     store, data = arg('--store'), arg('--datasets')
-    stored = {}
+    stored, unread = {}, 0
     for f in glob.glob(store + '/instruments/**/*.json', recursive=True):
         d = json.load(open(f))
         for v in d.get('votes') or []:
             m = ROLL.search(v.get('note') or '')
             if m:
                 stored[int(m[1])] = d['id']
+            else:
+                unread += 1
     where = collections.defaultdict(set)
     for root, _, files in os.walk(data):
         if os.path.basename(root) != 'vote':
@@ -73,6 +75,7 @@ def main(argv):
                 for o in others:
                     print(f"    also {o['roll_call_id']} {o['yea']}-{o['nay']} \"{o['desc']}\"")
     print(f'{len(stored)} stored dataset votes, {len(found)} found in the datasets, {n} to look at')
+    print(f'NOT COMPARED: {len(stored) - len(found)} not in these datasets, {unread} whose note names no "LegiScan roll call". This run says nothing about them.')
     return 3 if not found else 1 if n else 0
 
 

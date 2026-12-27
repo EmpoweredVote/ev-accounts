@@ -778,6 +778,28 @@
         "fetched_at": "2026-12-24T23:55:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b582451e99bf52f0ba64a68cb7f61cc97304d21768c9c783679c961d743e4f42",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10471/Overview",
+      "date": "2023-06-03",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-443-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (28-14).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -827,6 +849,43 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Sandra Jauregui\" Nevada Lieutenant Governor of Nevada official campaign website issues priorities",
+        "search: \"Sandra Jauregui\" Nevada Lieutenant Governor of Nevada candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Sandra Jauregui\" Nevada Lieutenant Governor of Nevada \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://sandrafornevada.com/issues",
+        "https://sandrafornevada.com/my-story-1",
+        "https://www.fox5vegas.com/2026/10/23/got-minute-assembly-majority-leader-sandra-jauregui-discusses-housing-tourism-gun-violence-prevention-lieutenant-governor-race/",
+        "https://thenevadaindependent.com/article/where-do-nevada-lieutenant-governor-candidates-stand-on-the-issues",
+        "https://thenevadaindependent.com/article/sandra-jauregui-the-no-3-democrat-in-assembly-to-run-for-nevada-lieutenant-governor",
+        "https://giffords.org/candidates/sandra-jauregui/",
+        "https://news3lv.com/news/local/nevada-lieutenant-governor-candidate-las-vegas-tourism-the-strip-sandra-jauregui-stavros-anthony",
+        "https://californiaglobe.com/fr/progressive-state-democrat-launches-bid-for-nevada-lieutenant-governor/",
+        "https://thenevadaindependent.com/es/article/where-do-nevada-lieutenant-governor-candidates-stand-on-the-issues",
+        "https://www.ballotready.org/people/sandra-jauregui",
+        "https://wtop.com/news/2026/06/sandra-jauregui-wins-democratic-nomination-for-lieutenant-governor-in-nevada/",
+        "https://www.reviewjournal.com/?p=3510603",
+        "https://www.newsfromthestates.com/node/430425",
+        "https://www.kold.com/2026/06/02/arizona-senator-mark-kelly-endorses-jauregui-lt-governor/",
+        "https://picso101.sci.pitt.edu/CivicWatch/who/2355424106",
+        "https://www.leg.state.nv.us/App/Legislator/A/Assembly/83rd2025/41",
+        "https://ballotpedia.org/Sandra_Jauregui",
+        "https://thenevadaindependent.com/article/conozca-sandra-jauregui-latina-que-representara-al-distrito-41-en-la-asamblea-estatal",
+        "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:dde8b423-5fd3-4635-a9e5-653e57b5491d/original/as/Notice-Gen-Election-26G.pdf",
+        "https://sandrafornevada.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

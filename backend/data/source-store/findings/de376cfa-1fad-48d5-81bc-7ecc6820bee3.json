@@ -82,6 +82,28 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d01a3fbea1eef51b19293f0c089b240184a478c51bf33ab2a7197d2c50fbc798",
+      "kind": "record",
+      "url": "https://www.ilga.gov/documents/legislation/103/HB/10300HB5316.htm",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "IL-HB-5316-2024",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -140,6 +162,37 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"La Shawn Ford\" Illinois Congress official campaign website issues priorities",
+        "search: \"La Shawn Ford\" Illinois Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"La Shawn Ford\" Illinois Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://news.wttw.com/elections/voters-guide/2026-primary/lashawn-k-ford?st_source=ai_mode",
+        "https://news.wttw.com/elections/voters-guide/2026-primary/lashawn-k-ford",
+        "https://www.localcandidates.org/politicians/la-shawn-ford/positions",
+        "https://www.localcandidates.org/politicians/la-shawn-ford/about",
+        "https://www.localcandidates.org/politicians/la-shawn-ford",
+        "https://giffords.org/candidates/la-shawn-k-ford/",
+        "https://ballotpedia.org/LaShawn_Ford",
+        "https://www.fec.gov/data/candidate/H6IL07354/?cycle=2026",
+        "https://ballotpedia.org/La_Shawn_Ford",
+        "https://www.juf.org/wp-content/uploads/2026/02/US_House_7.pdf",
+        "https://www.ballotready.org/people/la-shawn-k-ford",
+        "https://news.wttw.com/node/53149",
+        "https://www.yahoo.com/news/articles/13-democrats-crowd-primary-race-001219572.html",
+        "https://news.wttw.com/node/55037"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

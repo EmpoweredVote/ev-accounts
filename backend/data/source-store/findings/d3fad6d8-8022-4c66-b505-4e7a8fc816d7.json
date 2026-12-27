@@ -2481,6 +2481,28 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "373727728114e5957f616ba6549ff17c63409c8212371e04984ba479f0e2067a",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5817/2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5817-2025",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The only sponsor, as a Washington state senator. Printed on the bill: \"By Senator Fortunato\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 24",
+        "fetched_at": "2026-12-27T07:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2615,6 +2637,46 @@
       "found": 1,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Phil Fortunato\" Washington state senate official campaign website issues priorities",
+        "search: \"Phil Fortunato\" Washington state senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Phil Fortunato\" Washington state senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://SenatorPhilFortunato.com",
+        "https://philfortunato.src.wastateleg.org",
+        "https://content.govdelivery.com/accounts/WALEGSRCFORTUNATO/bulletins/4073440",
+        "https://philfortunato.src.wastateleg.org/category/public-safety/",
+        "https://philfortunato.src.wastateleg.org/category/affordability/",
+        "https://philfortunato.src.wastateleg.org/wp-content/uploads/sites/46/2026/04/47068_Fortunato_EOS-Newsletter_2026_11x25_WEB.pdf",
+        "https://content.govdelivery.com/accounts/WALEGSRCFORTUNATO/bulletins/40b57ce",
+        "https://ballotpedia.org/Phil_Fortunato",
+        "https://spokesman.com/elections/2024/washington-general-election-nov-5/candidates/phil-fortunato",
+        "https://spokesman.com/elections/2024/washington-primary-election-aug-6/candidates/phil-fortunato",
+        "https://justfacts.votesmart.org/candidate/biography/26196/phil-fortunato",
+        "https://columbiabasinherald.com/news/2024/apr/09/western-wa-republican-lawmaker-running-for-secretary-of-state",
+        "https://kentreporter.com/northwest/auburns-phil-fortunato-announces-secretary-of-state-run",
+        "https://www.auburn-reporter.com/?p=62523",
+        "https://bluevoterguide.org/district/WA/Washington_State_Senate_District_31/55594/721",
+        "https://philfortunato.src.wastateleg.org/",
+        "https://philfortunato.src.wastateleg.org/about/",
+        "https://philfortunato.src.wastateleg.org/sen-phil-fortunato-named-ranking-republican-on-senate-law-and-justice-committee/",
+        "https://philfortunato.src.wastateleg.org/the-rising-cost-of-state-government/",
+        "https://philfortunato.src.wastateleg.org/news/",
+        "https://philfortunato.src.wastateleg.org/category/archive/",
+        "https://philfortunato.src.wastateleg.org/sen-phil-fortunato-warns-hb-1710-will-invite-lawsuits-burden-counties/",
+        "https://senatorphilfortunato.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
     }
   ]
 }
