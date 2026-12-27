@@ -208,6 +208,50 @@
         "fetched_at": "2026-12-27T04:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9523b763d4a1d040a3fe278c4afd99b5876c3b1765a21dbf0fe12d574ca5f13a",
+      "kind": "record",
+      "url": "https://www.usmayors.org/gun-violence/",
+      "date": "2019-08-08",
+      "date_precision": "day",
+      "passage": "We urge you to call the Senate back to session now to take up and pass these bills to help reduce gun violence and the terrible toll it takes in our cities and our nation.",
+      "act": "signed",
+      "motion": "Signed, by name as Mayor of Atlanta, GA, a letter from mayors to the Senate leaders (U.S. Conference of Mayors, 2019-08-08): it urges the Senate to pass H.R. 8, to require a background check for all gun purchases, and H.",
+      "note": "Signed, by name as Mayor of Atlanta, GA, a letter from mayors to the Senate leaders (U.S. Conference of Mayors, 2019-08-08): it urges the Senate to pass H.R. 8, to require a background check for all gun purchases, and H.R. 1112, to lengthen the time to finish a check from three to 10 business days.",
+      "subjects": [
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, signers of the mayors' letters of 2019 and 2021 matched to the roster (step 68)",
+        "fetched_at": "2026-12-27T14:01:37Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b2542db9d808544eb009dfd94cb2d4d0b6da743540bf95215c915366af1bcf5b",
+      "kind": "record",
+      "url": "https://www.usmayors.org/wp-content/uploads/2021/04/USCM-Letter-on-Background-Check-Bills-041321.pdf",
+      "date": "2021-04-13",
+      "date_precision": "day",
+      "passage": "We urge the Senate to schedule a vote on these bills as soon as possible and ask for your support for both pieces of legislation.",
+      "act": "signed",
+      "motion": "Signed, by name as Mayor of Atlanta, GA, a letter from mayors to U.S. senators (U.S. Conference of Mayors, 2021-04-13): it asks for a vote on and support for HR 8, to require a background check for all gun purchases, and",
+      "note": "Signed, by name as Mayor of Atlanta, GA, a letter from mayors to U.S. senators (U.S. Conference of Mayors, 2021-04-13): it asks for a vote on and support for HR 8, to require a background check for all gun purchases, and HR 1446, to help ensure that checks are finished before a gun is sold.",
+      "subjects": [
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, signers of the mayors' letters of 2019 and 2021 matched to the roster (step 68)",
+        "fetched_at": "2026-12-27T14:01:37Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -318,6 +362,19 @@
       "found": 1,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "signature lists of three letters of the U.S. Conference of Mayors on background checks: 2019-08-08, 2019-10-28 and 2021-04-13"
+      ],
+      "found": 2,
+      "at": "2026-12-27T14:01:37Z",
+      "by": "gun-policy Stage 5, signers of the mayors' letters of 2019 and 2021 matched to the roster (step 68)"
     }
   ]
 }

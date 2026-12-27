@@ -1207,6 +1207,10 @@ When a person's findings are exactly a colleague's, use the colleague's checked 
 | 7b | The check set | `auto_yes.py check summary-write <batch dir>` (exit 1 or 2: a `batch-held` item, no write) | `auto-yes-summary-write.json` |
 | 8 | Write | `summary-write.ts --profile … --batch <name> --apply --auto <batch dir>/auto-yes-summary-write.json --editor-id <the automatic writer's id>` | `old-context.jsonl`, `created-rows.jsonl`, `write-log.jsonl` |
 
+- 🔴 **After every write to the draft (step 8, an approval, a repair), run `npm run check:stance-sources` from `backend/`.** It
+  reads the live rows and runs in CI only on master, so a green PR says nothing about it. A row your write added to its
+  list is yours to repair before the step is done. Master was red for hours on 2026-12-26 and again on 2026-12-27,
+  one row each time, and every session's merge showed the failure.
 - **Step 3** sends a draft that fails the lint (a missing citation, an unknown finding id, a rung word, a party
   word) to `lint-refused.jsonl`. It never reaches a checker. A refused person, or one a checker failed, may be
   rewritten: put the new draft in `drafts/rewrite-<anything>.json` and run step 3 again. A clean rewrite
@@ -1400,6 +1404,9 @@ cannot confirm (`below-threshold`), in this order:
 - **Only the home page as the source:** link the page or section that carries the words. A placement that cites nothing but
   a home page turns master red (`check:stance-sources`), so `topic-stage5-write` refuses it. A site with one page and no
   section links gets one row in `backend/data/stance-source-baseline.json`, merged before the write.
+- **Only a Ballotpedia page as the source:** a survey answer is linked as `<page>#Campaign_themes`, in the finding too. A
+  placement on the plain page alone turns master red, so the approval gate and `summary-write.ts` refuse it. Add the
+  ending only after `check-survey-passages.ts` says the words are a survey answer.
 - **Page empty to our fetcher:** check the site's robots file, then open the page in Playwright, one page at a time.
   A page of about 60 characters that is only a title is drawn by a script: it is not empty, and "nothing on topic" would be false. When robots
   allow it, its words also stand in the script file the page loads (`/assets/index-….js`); this is not for a page that refuses us.
