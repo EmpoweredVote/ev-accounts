@@ -1,6 +1,76 @@
 {
   "politician_id": "6f4e9c86-1c23-4569-ad1a-7614463420f1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a239077fb5ca6f0b8d473cc18ba0f08edf6101cb0d51940a47ae8a16fc7afd00",
+      "kind": "record",
+      "url": "https://www.nlc.org/wp-content/uploads/2022/06/National-League-of-Cities-Open-Letter-to-Congress-PDF-Final-1.pdf",
+      "date": "2022-06-08",
+      "date_precision": "day",
+      "passage": "Requiring a waiting period of up to 30 days for the purchase or transfer of all guns so that local police agencies may check the criminal and mental health status of purchasers; 3. Banning the manufacture, sale, importation, or transfer of all automatic and semi-automatic assault- type weapons",
+      "act": "signed",
+      "motion": "Signed, by name with the city (as Mayor of Beaverton, OR), an open letter from local elected officials to Congress (National League of Cities, 2022-06-08): it calls on Congress to quickly enact stronger laws by nine step",
+      "note": "Signed, by name with the city (as Mayor of Beaverton, OR), an open letter from local elected officials to Congress (National League of Cities, 2022-06-08): it calls on Congress to quickly enact stronger laws by nine steps; these are the second and third.",
+      "subjects": [
+        "assault weapons ban",
+        "waiting periods"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)",
+        "fetched_at": "2026-12-27T04:30:54Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cb65f0c31bbbe0c82ee0eec36d481fba8ec0b00b21d348539a0eeb6b1ae2e57a",
+      "kind": "record",
+      "url": "https://www.usmayors.org/wp-content/uploads/2023/04/USCM-FINAL-FINAL-Mayors-Letter-on-Gun-Safety-Legislation-to-Congress-041923.pdf",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "passage": "to ban assault weapons and large capacity magazines and to strengthen the background check system, bills that could have prevented what happened in Louisville and Nashville",
+      "act": "signed",
+      "motion": "Signed an open letter from mayors to Congress (U.S. Conference of Mayors, 2023-04-19) as Mayor of Beaverton, OR: it urges Congress to immediately pass legislation to do this.",
+      "note": "Signed an open letter from mayors to Congress (U.S. Conference of Mayors, 2023-04-19) as Mayor of Beaverton, OR: it urges Congress to immediately pass legislation to do this.",
+      "subjects": [
+        "assault weapons ban",
+        "magazine limits",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)",
+        "fetched_at": "2026-12-27T04:30:54Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9205e68c7a7dcbb018f1f4cab40538db72385a80fb67fa9a4c196faa37eece13",
+      "kind": "record",
+      "url": "https://www.usmayors.org/wp-content/uploads/2022/06/USCM-Mayors-Letter-Urging-Senate-Passage-of-Background-Check-Bills-June-2022.pdf",
+      "date": "2022-06-02",
+      "date_precision": "day",
+      "passage": "H.R. 8 and H.R. 1112 are bipartisan, sensible gun safety bills that would make our cities and our people safer, and would in no way compromise gun owners’ rights.",
+      "act": "signed",
+      "motion": "Signed, as Mayor of Beaverton, OR, a letter from mayors to the Senate (U.S. Conference of Mayors, sent June 2022): it urges the Senate to pass both bills, which require a background check for every gun sale and give more",
+      "note": "Signed, as Mayor of Beaverton, OR, a letter from mayors to the Senate (U.S. Conference of Mayors, sent June 2022): it urges the Senate to pass both bills, which require a background check for every gun sale and give more time to finish a check.",
+      "subjects": [
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)",
+        "fetched_at": "2026-12-27T04:30:54Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +142,19 @@
       "found": 0,
       "at": "2026-12-24T11:54:41.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "signature lists of three public letters on gun laws: National League of Cities 2022-06-08, U.S. Conference of Mayors 2022-06-02 and 2023-04-19"
+      ],
+      "found": 3,
+      "at": "2026-12-27T04:30:54Z",
+      "by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)"
     }
   ]
 }

@@ -1,6 +1,29 @@
 {
   "politician_id": "2d6dfc75-7fef-4c68-9f14-e2078471a012",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c3717d63a6df96ea1624a184ed485a21ec0e950e37aa7d5882f38dae9d08f43c",
+      "kind": "record",
+      "url": "https://www.usmayors.org/wp-content/uploads/2022/06/USCM-Mayors-Letter-Urging-Senate-Passage-of-Background-Check-Bills-June-2022.pdf",
+      "date": "2022-06-02",
+      "date_precision": "day",
+      "passage": "H.R. 8 and H.R. 1112 are bipartisan, sensible gun safety bills that would make our cities and our people safer, and would in no way compromise gun owners’ rights.",
+      "act": "signed",
+      "motion": "Signed, as Mayor of Asheville, NC, a letter from mayors to the Senate (U.S. Conference of Mayors, sent June 2022): it urges the Senate to pass both bills, which require a background check for every gun sale and give more",
+      "note": "Signed, as Mayor of Asheville, NC, a letter from mayors to the Senate (U.S. Conference of Mayors, sent June 2022): it urges the Senate to pass both bills, which require a background check for every gun sale and give more time to finish a check.",
+      "subjects": [
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)",
+        "fetched_at": "2026-12-27T04:30:54Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +95,19 @@
       "found": 0,
       "at": "2026-12-24T11:00:17.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "signature lists of three public letters on gun laws: National League of Cities 2022-06-08, U.S. Conference of Mayors 2022-06-02 and 2023-04-19"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:30:54Z",
+      "by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)"
     }
   ]
 }

@@ -60,6 +60,9 @@ export function basisOf(cited: Finding[]): 'record' | 'own-words' | 'joint' {
   return kinds.size > 1 ? 'joint' : kinds.has('own-words') ? 'own-words' : 'record';
 }
 
+/** A letter or statement the person signed by name (codebook Q8): their own act, and it can place anyone at any level. A bill signed into law carries a bill id. */
+export const signedLetter = (f: Finding): boolean => f.kind === 'record' && f.act === 'signed' && !f.instrument_id && !f.local_record;
+
 /** Problems with one code, in plain words; an empty list means it passes. */
 export function checkCode(code: Stage5Code, pf: PersonFindings): string[] {
   const out: string[] = [];
@@ -81,8 +84,8 @@ export function checkCode(code: Stage5Code, pf: PersonFindings): string[] {
   if (code.outcome === 'seated') {
     if (code.value === undefined) out.push('a seat needs a value');
     if (code.value !== undefined && code.value > ladderSize(code.topic_key)) out.push(`${code.topic_key} has ${ladderSize(code.topic_key)} rungs, so ${code.value} is not a rung`);
-    if (cited.some((f) => f.local_record) && !cited.some((f) => f.kind === 'own-words')) {
-      out.push('a local record never seats alone: it supports their own words, so cite their own words too');
+    if (cited.some((f) => f.local_record) && !cited.some((f) => f.kind === 'own-words' || signedLetter(f))) {
+      out.push('a local record never seats alone: it supports their own words, so cite their own words, or a letter they signed, too');
     }
   } else if (code.value !== undefined) {
     out.push(`a ${code.outcome} code carries no value`);

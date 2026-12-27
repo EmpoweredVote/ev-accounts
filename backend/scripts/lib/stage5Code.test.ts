@@ -60,6 +60,13 @@ describe('checkCode', () => {
     expect(checkCode(code({ finding_ids: [local.id, words.id], evidence_basis: 'joint' }), person([local, words]))).toEqual([]);
   });
 
+  it('accepts a local record beside a letter the person signed, never beside the letter of a bill signing (guns step 67, ruling S121)', () => {
+    const letter = mk({ kind: 'record', url: 'https://x.example/letter.pdf', date: '2022-06-08', act: 'signed', passage: 'Ban them.', note: 'n', subjects: ['voter ID at the polls'] });
+    expect(checkCode(code({ finding_ids: [local.id, letter.id] }), person([local, letter]))).toEqual([]);
+    const law = mk({ kind: 'record', url: 'https://x.example/law', date: '2022-06-08', act: 'signed', instrument_id: 'IN-SB-1-2022', note: 'n', subjects: ['voter ID at the polls'] });
+    expect(checkCode(code({ finding_ids: [local.id, law.id] }), person([local, law])).join()).toMatch(/local record never seats alone/);
+  });
+
   it('needs own words beside any local record a seat cites', () => {
     expect(checkCode(code({ finding_ids: [local.id, vote.id] }), person([local, vote])).join()).toMatch(/own words/);
   });
