@@ -1190,6 +1190,47 @@
         "fetched_at": "2026-12-24T06:20:34.257Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "918ce167775eb3785a66fdf2eef9be40f9dd8c292789085ce8fc1fc1fad49408",
+      "kind": "own-words",
+      "url": "https://www.azhousedemocrats.com/post/dem-leaders-republicans-playing-politics-by-refusing-to-hear-governor-s-emergency-border-request",
+      "date": "2023-12-14",
+      "date_precision": "day",
+      "passage": "It's pretty clear that Republicans would rather perpetuate the crisis at the border for political purposes rather than take direct action or work together to address the problem,",
+      "note": "Quoted in House party press release on Governor's request for border funding amid migrant crossings and Lukeville port closure",
+      "subjects": [
+        "border security",
+        "border crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6cf77f6f9b0ffd6ec9ede2e64aefe9cbdfad7ee832b074df7eee622649b41d32",
+      "kind": "own-words",
+      "url": "https://www.azhousedemocrats.com/post/dem-leaders-republicans-playing-politics-by-refusing-to-hear-governor-s-emergency-border-request",
+      "date": "2023-12-14",
+      "date_precision": "day",
+      "passage": "We should be hearing the Governor's request today. But our colleagues across the aisle would rather point fingers and play politics.",
+      "note": "Quoted in House party press release on legislative committee not hearing Governor's emergency border request",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1268,6 +1309,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 10 pages listed, 3 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

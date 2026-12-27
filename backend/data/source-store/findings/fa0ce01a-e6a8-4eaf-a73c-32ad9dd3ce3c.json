@@ -937,6 +937,26 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "92d62c1a5aefa7e93b30ae5f24f1cc75eaf12022c17bbde4403d0861539092be",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/672243-debbie-mayfield-touts-donald-trump-backing-in-hd-32-race/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Florida truly has become the firewall for extremist policies that are destroying security at the Southern border, driving inflation through the roof and stifling opportunity for hard working families.",
+      "note": "Her prepared statement on an endorsement in her House District 32 race",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1069,6 +1089,20 @@
       "found": 0,
       "at": "2026-12-24T07:21:49.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 13 pages listed, 5 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

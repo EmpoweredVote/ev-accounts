@@ -696,6 +696,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "32b5c77049fb6a571c571fb5cc253faa232dc68b4ddf365665d41af99bc094e0",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Michael_Way",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Secure Arizona’s Border and Communities – A nation without borders in not a nation at all. The invasion at our southern border is dangerous and un-American. We must restore the rule of law and finally secure our border.",
+      "note": "His candidate survey answer listing key campaign messages",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "93b8f694c4b39151f29057795624b0414ee31d2c05b488b11c8321def7312704",
+      "kind": "own-words",
+      "url": "https://www.arizonaagenda.com/p/new-lawmaker-q-and-a-rep-michael",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "From a legislative position, doing whatever I can to support President Trump and trying to get Katie Hobbs to have a more secure border,",
+      "note": "Quoted in a new-lawmaker interview on what border security should look like in Arizona",
+      "subjects": [
+        "border security",
+        "state border action"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -886,6 +927,20 @@
       "found": 0,
       "at": "2026-12-23T21:47:52.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 12 pages listed, 5 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

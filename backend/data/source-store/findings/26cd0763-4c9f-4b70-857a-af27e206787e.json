@@ -1,6 +1,48 @@
 {
   "politician_id": "26cd0763-4c9f-4b70-857a-af27e206787e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e838259b75e7964f681e1b528d9011ed363f0ff8443bb95676b7b531c0fecc36",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Brett_Ligon",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The Texas border is a national crisis zone. It is the frontline of our sovereignty, safety, and economic stability. Open-border policies have unleashed unprecedented illegal immigration, drug trafficking, and human exploitation. Communities are overwhelmed, families are suffering, and Washington continues to fail in its duty. Texas cannot—and will not—wait. I will support policies that secure the border, strengthen enforcement, and ensure Texas has the tools to defend itself.",
+      "note": "Ballotpedia candidate survey answer on border security",
+      "subjects": [
+        "border security",
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a384daba1ecd3c1f4230b7f7f9fe171e3d082de681cde59fc4b577bc8a97452d",
+      "kind": "own-words",
+      "url": "https://ligonfortexas.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Border security is a public safety issue, plain and simple. Brett has seen firsthand how cartel activity, human trafficking, and drug smuggling tied to an unsecured border reach deep into Texas communities. These crimes do not stop at the Rio Grande. They show up in local courtrooms, strain law enforcement resources, and put families at risk. Texas must continue to take decisive action to secure the border, disrupt criminal networks, and support state and local law enforcement efforts. Sovereignty, safety, and the rule of law are not negotiable.",
+      "note": "Campaign site priorities page on border security",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -183,6 +225,20 @@
       "found": 0,
       "at": "2026-12-24T06:36:51.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 6 pages listed, 3 opened and read, 3 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

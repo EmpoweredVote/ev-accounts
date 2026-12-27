@@ -679,6 +679,26 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "fca5d80fcd4768fbcd3dfda62ada349ec9b30fffaaaa8fdef60f489b1bb07db2",
+      "kind": "own-words",
+      "url": "https://www.janielopez.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Reduce crime, invest in border security, support our local law enforcement and boost their pay to ensure that our families and communities are safe.",
+      "note": "Campaign site priorities, Keep Us Safe section",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -758,6 +778,20 @@
       "found": 0,
       "at": "2026-12-24T06:42:48.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 21 pages listed, 11 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

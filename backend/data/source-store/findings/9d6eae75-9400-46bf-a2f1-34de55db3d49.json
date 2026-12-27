@@ -1634,6 +1634,47 @@
         "fetched_at": "2026-12-24T23:15:52.098Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "bf4b51a0fcbc63e8b9d00b70b73db8fff4d482217df9a891c45a298a43a7958c",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Briscoe_Cain",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I strongly support securing the border, stopping illegal immigration, and ensuring dangerous ideologies have no place in our communities.",
+      "note": "His Ballotpedia candidate survey answer on key campaign messages",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1b5949c3e4d69ad315f5635d465d207637ede8b2a8fd0759d499cb36e4e83db9",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Briscoe_Cain",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Our greatest challenges include securing the border, controlling federal spending and debt, maintaining energy independence, and preserving our constitutional freedoms. The unchecked growth of the federal government threatens economic stability and personal liberty. At the same time, we face increasing global competition and rising threats to national security. If we fail to address border security, energy policy, and fiscal responsibility, future generations will pay the price.",
+      "note": "His Ballotpedia candidate survey answer on national challenges",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1691,6 +1732,20 @@
       "found": 2,
       "at": "2026-12-24T23:15:52.098Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 2 opened and read, 13 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

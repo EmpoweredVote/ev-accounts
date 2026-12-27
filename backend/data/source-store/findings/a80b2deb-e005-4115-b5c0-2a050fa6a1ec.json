@@ -1363,6 +1363,27 @@
           "sha256": "8a1f714da39116473a35407c5baaa2046f0ddb0b242e826e782d3ffc3bdd3809"
         }
       }
+    },
+    {
+      "id": "3b899823351460905bf3988d970c3e6d4b6cdb9fb6b76f22b71bec5c3eb722f2",
+      "kind": "own-words",
+      "url": "https://www.dennispaul.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Dennis understands that Texas must remain vigilant in defense of our border. He has consistently supported Operation Lone Star and the state’s aggressive border-security measures in the Legislature. In the Senate, he will continue championing strong enforcement and the resources needed to support federal action.",
+      "note": "State Senate campaign site issues page, on border security and Operation Lone Star",
+      "subjects": [
+        "border security",
+        "Operation Lone Star"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1434,6 +1455,20 @@
       "found": 3,
       "at": "2026-12-24T04:20:28.007Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 7 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

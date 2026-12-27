@@ -822,6 +822,26 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "3abeda691cf0cdae073224579408221abec65018ce9784707e77ae3249f6448e",
+      "kind": "own-words",
+      "url": "https://www.sherylcole.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The current political climate is very hostile to immigrants. Nationally, the Trump administration is pushing for travel bans and a wasteful wall.",
+      "note": "Campaign site immigration section, on the border wall",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -985,6 +1005,20 @@
       "found": 0,
       "at": "2026-12-24T06:43:30.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 10 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

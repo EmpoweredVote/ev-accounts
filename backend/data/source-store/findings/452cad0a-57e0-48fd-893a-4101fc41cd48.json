@@ -1690,6 +1690,72 @@
           "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
         }
       }
+    },
+    {
+      "id": "2701f07f97ac9c2bf3450b16acf4ea7d7b830735fc2f37960dc6a6cce1fe011a",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/reports/report.aspx?ID=author&LegSess=89R&Code=A1050",
+      "date": "2025-02",
+      "date_precision": "month",
+      "passage": "SB 81 Author : Hall Last Action: 02/03/2025 S Referred to Border Security Caption : Relating to the authority of the Department of Public Safety to act during a state of invasion or imminent danger on the Texas-Mexico border.",
+      "act": "author",
+      "motion": "SB 81 (2025): Relating to the authority of the Department of Public Safety to act during a state of invasion or imminent danger on the Texas-Mexico border.",
+      "note": "ACT: authored bill on DPS authority during a state of invasion on the Texas-Mexico border, 89th Legislature",
+      "subjects": [
+        "state border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6680035e4eeb831ba088aefbb4bfeb42f489ec6a8e3d88f02c16b2a8c3bd2607",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/reports/report.aspx?ID=author&LegSess=89R&Code=A1050",
+      "date": "2025-02",
+      "date_precision": "month",
+      "passage": "SB 136 Author : Hall Last Action: 02/03/2025 S Referred to Border Security Caption : Relating to the provisions required in an interstate compact on border security.",
+      "act": "author",
+      "motion": "SB 136 (2025): Relating to the provisions required in an interstate compact on border security.",
+      "note": "ACT: authored bill on an interstate compact on border security, 89th Legislature",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c527d6ee619c0fbf6a064bc94d4755dd97841de4f27ddb8939638b139d25d6f8",
+      "kind": "record",
+      "url": "http://capitol.texas.gov/tlodocs/89R/billtext/pdf/SB00081I.PDF",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "By: Hall S.B. No. 81 A BILL TO BE ENTITLED AN ACT relating to the authority of the Department of Public Safety to act during a state of invasion or imminent danger on the Texas-Mexico border. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1. The legislature finds this state is \"in such imminent [d]anger as will not admit of delay\" and declares authority to act as provided under Section 10, Article I, United States Constitution. SECTION 2. Subchapter A, Chapter 411, Government Code, is amended by adding Section 411.020945 to read as follows: Sec. 411.020945. ARTICLE I, SECTION 10 INVOCATION. Pursuant to a legislative finding or governor’s declaration of the existence of a state of invasion or imminent danger under Section 10, Article I, United States Constitution, the department may order personnel under the department’s authority to act, and the personnel may act, as follows to the extent consistent with the United States and Texas Constitutions: (1) detect, deter, repel, and prosecute persons attempting to unlawfully enter this state at locations other than ports of entry; (2) return to Mexico illegal aliens who: (A) have been observed unlawfully crossing the Texas-Mexico border; and (B) were apprehended, detained, or arrested in the vicinity of the Texas-Mexico border; (3) enhance the examination of aircraft, ships, vehicles, railcars, and cargo at or near ports of entry for the purposes of interdicting fentanyl and other dangerous drugs and interdicting human smuggling; and (4) use force to detect, repel, apprehend, detain, and arrest known transnational cartel operatives in the border region. SECTION 3. This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house, as provided by Section 39, Article III, Texas Constitution. If this Act does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2025.",
+      "act": "author",
+      "motion": "SB 81 (2025), as introduced",
+      "note": "ACT: author of S.B. 81 (2025), text as introduced, from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1780,6 +1846,20 @@
       "found": 2,
       "at": "2026-12-24T04:20:28.007Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 9 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

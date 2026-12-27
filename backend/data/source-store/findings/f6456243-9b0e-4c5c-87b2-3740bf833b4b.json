@@ -1,6 +1,27 @@
 {
   "politician_id": "f6456243-9b0e-4c5c-87b2-3740bf833b4b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1c8c4177bba0bc68a96eff2db23fa782c92245c1914fd6f538fb1f4ffeb088e6",
+      "kind": "own-words",
+      "url": "https://ltgov.nm.gov/2020/04",
+      "date": "2020-04-21",
+      "date_precision": "day",
+      "passage": "I am writing at this time to respectfully request that during the novel coronavirus (COVID-19) pandemic that now grips our country, all Border Wall construction halt...",
+      "note": "ACT: letter as Lt. Governor to federal officials asking that border wall construction stop during COVID-19",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -62,6 +83,20 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 16 opened and read, 0 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

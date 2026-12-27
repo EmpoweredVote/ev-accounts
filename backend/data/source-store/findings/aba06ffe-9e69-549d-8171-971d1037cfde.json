@@ -41,6 +41,26 @@
         "fetched_at": "2026-12-24T07:27:34Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e9d01c3723700c34ca8d49633c09d41f1aaa97193cd0b40c714d4f1d792223ee",
+      "kind": "own-words",
+      "url": "https://www.woodsideforflorida.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I believe a secure border is essential to protect the safety, security, and access to vital resources for citizens. I will champion policies within the Florida House to strengthen border security. I will support legislation that bolsters Florida’s cooperation with federal border patrol agencies and support policies to ensure essential services are prioritized for legal residents.",
+      "note": "Campaign platform page, Secure Border section",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -173,6 +193,20 @@
       "found": 0,
       "at": "2026-12-24T07:23:24.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 8 pages listed, 4 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

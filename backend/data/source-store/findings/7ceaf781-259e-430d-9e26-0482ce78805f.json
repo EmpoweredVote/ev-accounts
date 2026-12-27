@@ -455,6 +455,26 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d2ab1eb5d61aec77a6522e47e84ba95fdcb441413d193d516fc579c0ec93a386",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Vanessa_Oliver",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Back the Blue as they protect our borders and allow them to do their jobs.",
+      "note": "Own answer to Ballotpedia candidate questionnaire, key campaign messages; on protecting borders",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -602,6 +622,20 @@
       "found": 0,
       "at": "2026-12-24T07:24:16.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 6 pages listed, 2 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

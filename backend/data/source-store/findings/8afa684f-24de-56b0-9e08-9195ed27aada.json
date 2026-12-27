@@ -302,6 +302,46 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9a6bf69e293dc450f0753de03f82b7c0f7be2c1e344e3b34e6ff0c2a5121d0d5",
+      "kind": "own-words",
+      "url": "https://capitalsoup.com/2018/06/20/democratic-senator-daphne-campbell-calls-on-all-elected-officials-to-urge-governor-scott-to-continue-to-speak-out",
+      "date": "2018-06-20",
+      "date_precision": "day",
+      "passage": "Unless and until we see the Trump Administration not only halt his cruel policy, but reunite these children with their parents, we cannot stay silent,",
+      "note": "Statement as state senator on the 2018 policy separating children from parents detained at the border",
+      "subjects": [
+        "family separation at border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8e1a1ddb79603dda5ac22e2e89e1da2462d59d9001cad6a76273d34fbd2efabf",
+      "kind": "own-words",
+      "url": "https://capitalsoup.com/2018/06/20/democratic-senator-daphne-campbell-calls-on-all-elected-officials-to-urge-governor-scott-to-continue-to-speak-out",
+      "date": "2018-06-20",
+      "date_precision": "day",
+      "passage": "He needs to continue to press for this travesty to end.",
+      "note": "Statement urging the governor to press for an end to border family separation",
+      "subjects": [
+        "family separation at border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -449,6 +489,20 @@
       "found": 0,
       "at": "2026-12-24T07:21:40.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 12 pages listed, 7 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

@@ -1247,6 +1247,88 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "326fcc4d3373b61342fac9a197ac9fd73211c27b4e3f35f9e3c7d0f5f942f012",
+      "kind": "own-words",
+      "url": "https://www.azleg.gov/press/house/54LEG/1R/190326DUNN1.pdf",
+      "date": "2019-03-28",
+      "date_precision": "day",
+      "passage": "It’s unbelievable that Border Patrol is putting both the migrants and the communities in this situation. Even worse, this policy is likely to motivate even more migrants to cross the border. The emergency on the border has escalated to a crisis situation that will continue to cause a run on our southern border.",
+      "note": "Quoted in his House news release, on Border Patrol releasing migrants into border communities",
+      "subjects": [
+        "migrant release",
+        "border crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "07e254f0aaf348bd7264eb7a7560d47b2ce777f5610d3369a1611f98318ee7aa",
+      "kind": "own-words",
+      "url": "https://www.azleg.gov/press/house/54LEG/1R/190326DUNN1.pdf",
+      "date": "2019-03-28",
+      "date_precision": "day",
+      "passage": "While this is clearly a failure of the federal government, it’s imperative that the state do all that it can to assist these communities such as declaring a state of emergency,",
+      "note": "Quoted in his House news release, on state help to border communities",
+      "subjects": [
+        "border communities"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e1dc459f678c008e01d13d1a29997596c3a4db721ab6c277e9b6518ee2c33149",
+      "kind": "own-words",
+      "url": "https://www.azleg.gov/press/house/54LEG/1R/190326DUNN1.pdf",
+      "date": "2019-03-28",
+      "date_precision": "day",
+      "passage": "I am proud that we are a compassionate nation, but our border communities simply don’t have the resources to sustain this over the long-term.",
+      "note": "Quoted in his House news release, on migrant releases in border communities",
+      "subjects": [
+        "migrant release",
+        "border communities"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4188ef6fc38595d506271b5ce7999b35f9eceaa4b4c099a686f5618703bd22c9",
+      "kind": "own-words",
+      "url": "https://www.timdunnaz.com/issues.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I stand with President Trump on the border and immigration issues. For years, I have consistently advocated for securing our Border with a wall. I applaud the President for bringing the financially draining and inequitable use of chain migration to the forefront of the debate. And I believe we need to keep ICE and enforce the laws already on the books. When you enforce the laws those on the left start pushing back like we are doing an illegal act when in fact we are just following the law. With President Trump’s continued focus and renewed Congressional support, we can solve this issue. For immigration to work for our country, I believe we need a three-pronged approach. We need to secure the border, have workplace enforcement, and a legal temporary guest worker program that we can monitor and adjust as needed.",
+      "note": "Issues page of the own campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1345,6 +1427,20 @@
       "found": 0,
       "at": "2026-12-23T21:18:52.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 3 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 4 passages kept"
+      ],
+      "found": 4,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

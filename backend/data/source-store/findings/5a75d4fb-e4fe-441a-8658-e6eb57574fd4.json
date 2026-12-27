@@ -3819,6 +3819,26 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9e3ef5d5a1f9bae2c037622d64edcf4a0518b799d698e45069d0f84fc3b54c17",
+      "kind": "own-words",
+      "url": "https://speaker.asmdc.org/press-releases/20250203-we-do-not-trust-president-donald-trump-california-assembly-speaker-robert",
+      "date": "2025-02-03",
+      "date_precision": "day",
+      "passage": "They want to end asylum and change the Constitution to remove birthright citizenship. Their radical plans threaten our residents.",
+      "note": "Floor remarks posted on Speaker's office site, on federal administration plans including ending asylum",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3959,6 +3979,20 @@
       "found": 1,
       "at": "2026-12-24T05:37:09.624Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 25 pages listed, 25 opened and read, 0 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }
