@@ -1021,6 +1021,47 @@
           "sha256": "a4d2cc604925280957158aaf85aca48e3efbe66d9a07e594c112002b08509712"
         }
       }
+    },
+    {
+      "id": "89a430ec2bbed4b7f807b22a552aff45fd976c56075b0c80eaee850532a98d8c",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Thomas_Beadle#Campaign_themes",
+      "date": "2021-05",
+      "date_precision": "month",
+      "passage": "privately pressuring U.S. banks and financial institutions to refuse to lend to or invest in coal, oil, and natural gas companies, as part of a misguided strategy to eliminate the fossil fuel industry in our country.",
+      "note": "May 2021 letter to John Kerry co-signed by state treasurers, reported on Ballotpedia, about financing of coal, oil and gas. Signed paper.",
+      "subjects": [
+        "fossil fuel industry",
+        "bank financing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c031856c14eda4e9649a85d69f6024c817e4468a6fe4cee187bd10cc65132192",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Thomas_Beadle#Campaign_themes",
+      "date": "2021-05",
+      "date_precision": "month",
+      "passage": "strongly oppose the Biden Administration’s efforts to cut off financing for law-abiding industries that are essential to the economy and our citizens’ way of life.",
+      "note": "Same May 2021 letter to John Kerry, reported on Ballotpedia, as state treasurer. Signed paper.",
+      "subjects": [
+        "fossil fuel financing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1089,6 +1130,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Thomas Beadle\" North Dakota Treasurer oil gas coal drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

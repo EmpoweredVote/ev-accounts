@@ -239,6 +239,27 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "39b93931dc7a086dda701e471dbd91df228ab3fb12e3d9906778980dcdf5fd99",
+      "kind": "own-words",
+      "url": "https://adn.com/politics/2022/02/10/anchorage-state-sen-elvi-gray-jackson-is-first-democrat-to-enter-race-for-us-senate",
+      "date": "2022-02",
+      "date_precision": "month",
+      "passage": "She said she opposes Pebble mine and will support oil and gas drilling on federal lands in Alaska “if it’s done environmentally correct.”",
+      "note": "Anchorage Daily News report on their U.S. Senate campaign launch; the quoted fragment is hers, the rest is the reporter's summary, about drilling on federal lands in Alaska.",
+      "subjects": [
+        "federal lands drilling",
+        "Pebble mine"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -354,6 +375,20 @@
       "found": 1,
       "at": "2026-12-24T06:20:34.257Z",
       "by": "stage5-step25"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Elvi Gray-Jackson\" Alaska state senator oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -638,6 +638,89 @@
         "fetched_at": "2026-12-24T04:43:56Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b72e73c0915413c8c124ba21da1c55f196a239da2881847d4192757434ffb273",
+      "kind": "own-words",
+      "url": "https://kevinjmccabe.com/the-high-arctic/",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "passage": "The recent U.S. Bureau of Ocean Energy Management move to establish the High Arctic planning area is a big win for Alaska as it opens the door to offshore oil and gas leasing in federal waters off our northern coast.",
+      "note": "Own site column on federal High Arctic offshore leasing area, as official.",
+      "subjects": [
+        "offshore drilling",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ea5680a39d37dc8aae596bf45e1202904f2c9f94aa480dc9fc78e45390945e1e",
+      "kind": "own-words",
+      "url": "https://kevinjmccabe.com/the-high-arctic/",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "passage": "Alaska must take more control over how our resources are developed.",
+      "note": "Own site column on state control of resource development, as official.",
+      "subjects": [
+        "state control of development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3b31e8186a8cf6b0045159a63bac45c2e443a572dff222940ca753f8af470bcf",
+      "kind": "own-words",
+      "url": "https://kevinjmccabe.com/the-high-arctic/",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "passage": "By developing these resources right here at home, we make our country stronger and less dependent on foreign supplies.",
+      "note": "Own site column on Arctic oil and gas, as official.",
+      "subjects": [
+        "Arctic oil and gas",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cfb5cb2eba2fb3c043344823fb3b78380e6f70ab6f6fe91cb618d89d19f648df",
+      "kind": "own-words",
+      "url": "https://alaskawatchman.com/2026/02/21/opinion-alaskas-energy-future-is-within-reach-if-we-dont-regulate-it-away",
+      "date": "2026-02-21",
+      "date_precision": "day",
+      "passage": "Remove unnecessary obstacles. Maintain smart oversight. Protect ratepayers. Keep the long-term vision of energy dominance in front of us.",
+      "note": "Alaska Watchman opinion column on Alaska oil, gas and LNG development, as official.",
+      "subjects": [
+        "energy dominance",
+        "Alaska LNG"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -775,6 +858,21 @@
       "found": 3,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kevin McCabe\" Alaska state representative oil gas drilling energy production: finished",
+        "6 pages listed, 5 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/VR18m75XWU-JQNk31hTi8A/25895"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1948,6 +1948,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "23d6c34a5606854cf4a1489621228b03a09e4b4b0f21abead219afbb6bf4bec7",
+      "kind": "own-words",
+      "url": "https://hill.house.gov/media-center/press-releases/hill-reaffirms-commitment-enhancing-american-energy-resources",
+      "date": "2017-07-20",
+      "date_precision": "day",
+      "passage": "“We’re working hard to implement American energy policies that boost our energy independence, benefit consumers, protect our environment, and preserve our natural resources. The common sense bills we passed this week remove unnecessary red tape and provide flexibility to our states—creating jobs, moving towards energy independence, and promoting a strong national energy policy. Enhancing our energy resources across Arkansas and the nation will greatly increase jobs and benefit hardworking Americans.”",
+      "note": "Statement on their office site after House passed energy bills, on energy independence, as U.S. Representative.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1998,6 +2018,21 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.208Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"J. French Hill\" Arkansas Congress oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/146290/french-hill/104/oil-and-gas?s=date"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

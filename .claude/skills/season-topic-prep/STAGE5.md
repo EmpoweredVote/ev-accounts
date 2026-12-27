@@ -84,6 +84,11 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   question.** The search finds one member's words; the vote belongs to all of them. Fossil-fuels step 23 (2026-12-27):
   4 pages about Los Angeles, San Diego, Arlington and Boulder County would have left about 200 colleagues "nothing found".
   Read that vote first, then code the members. Six search jobs at once at most: at eight the search service refused 1 in 60.
+  **A letter one search finds belongs to every signer.** Fossil-fuels step 23 (2026-12-27): one legislator's search found a letter
+  signed by 28 members of a state legislature; four of them stood in the draft as "nothing found". Open the letter, match all its
+  names to the roster (`letter_signers.py`, or by hand when it prints districts), and file it for each of them at once.
+  When many pages or agents fail in the same minutes, test the internet connection first: a page that failed because the Mac was
+  offline is not "would not open". Delete those failures and fetch again before you count unread pages.
 - **Searching and coding are separate passes.** The searcher saves what it finds and decides nothing; the coder
   reads only the saved findings.
 - **Subagents.** Stage 5 runs searchers and coders as subagents, unlike research-stances STEP 1, because no one can

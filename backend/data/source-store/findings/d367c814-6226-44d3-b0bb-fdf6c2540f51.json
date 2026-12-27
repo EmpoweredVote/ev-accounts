@@ -2721,6 +2721,69 @@
           "sha256": "b0728ca6e7237cbf006998a2fe438435ce783fc63a4826ce9eaa299aaf6d024d"
         }
       }
+    },
+    {
+      "id": "1b91d451f5d334bc1fb75957060b203c69060ce92ff815b21d64fad129be802e",
+      "kind": "own-words",
+      "url": "https://fleischmann.house.gov/media/in-the-news/us-representative-our-bipartisan-commitment-to-energy-dominance",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "passage": "America must have an “all of the above” energy policy that exploits every strategic energy advantage we possess. As Congress and the administration partner with the private sector to incentivize energy production, especially the production of traditional fossil fuels that are necessary for the foreseeable future, we must ensure we also invest in new forms of energy production that are essential to power us through the rest of the 21st century, namely civil nuclear power.",
+      "note": "Column in The Dallas Morning News on energy dominance, as U.S. Representative.",
+      "subjects": [
+        "all of the above",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fafdb4171100a07322edf719cf13784242bf11bf171948455e1925267dbad0dc",
+      "kind": "own-words",
+      "url": "https://fleischmann.house.gov/media/in-the-news/us-representative-our-bipartisan-commitment-to-energy-dominance",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "passage": "In this great land, we have access to oceans of oil and natural gas beneath our feet, rich coal reserves that can be safely mined and cleanly burned, rolling rivers whose endless strength can be converted into power, thermal energy from the earth’s crust, vast expanses of land under the sun and wind that can be harnessed, and the intellectual know-how and grit to expand civil nuclear power.",
+      "note": "Same Dallas Morning News column, on oil, gas and coal resources.",
+      "subjects": [
+        "oil and gas",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b7e2b45a94975db16d7863c7085e48d9f6f2538ad38f63c34e5689259286c2a6",
+      "kind": "own-words",
+      "url": "https://fleischmann.house.gov/media/press-releases/chairman-fleischmann-applauds-passage-of-hr-1-the-lower-energy-costs-act",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "“America is blessed with abundant energy reserves that dwarf the size of other nation’s energy resources. There is no reason whatsoever not to unleash American-made energy to lower prices here at home, grow our economy, and secure America’s energy independence for future generations. I have long championed an ‘all-of-the-above’ energy policy that utilizes oil and natural gas, renewables, and nuclear power.",
+      "note": "Press release on their House site on passage of H.R. 1, the Lower Energy Costs Act, as U.S. Representative.",
+      "subjects": [
+        "energy independence",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2783,6 +2846,20 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.239Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Charles Fleischmann\" Tennessee Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

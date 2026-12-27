@@ -586,6 +586,26 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9efeed6e6718a484970be548194221cf14e521223781b3ae406cf016053c1e39",
+      "kind": "own-words",
+      "url": "https://www.doj.state.or.us/media-home/news-media-releases/trumps-energy-emergency-leaves-oregon-communities-in-dark-about-risks-to-their-health-homes-and-environment/",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "This order deliberately cuts out clean energy projects and puts our communities in Oregon in the dark about the risks to their health, their homes, and their environment",
+      "note": "Quoted in Oregon Department of Justice news release on a lawsuit over the federal energy emergency order, as Attorney General.",
+      "subjects": [
+        "federal energy emergency order"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -663,6 +683,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dan Rayfield\" Oregon Attorney General oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

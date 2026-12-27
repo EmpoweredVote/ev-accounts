@@ -2869,6 +2869,89 @@
         "fetched_at": "2026-12-27T01:26:18.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "07646808d9df6662b31f23dec53877f4c7c0fdd2370c90ccb9ef79aa22fd9a38",
+      "kind": "own-words",
+      "url": "https://www.booker.senate.gov/news/press/booker-padilla-reed-huffman-pallone-castor-lead-charge-to-block-trumps-dangerous-offshore-drilling-plan",
+      "date": "2025-06-17",
+      "date_precision": "day",
+      "passage": "“New, unnecessary lease sales will lock in decades more of pollution and climate impacts from an industry that already holds more than 2,000 offshore leases covering more than 12 million acres of federal water, of which only 469 leases are currently producing oil and gas.",
+      "note": "Joint letter to Interior Secretary on the federal offshore leasing program, posted on the senator's site, about new offshore leasing. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cb9157c592c35a77bfd55aa7465cedacf89971f315fcb6a837d498cd0a8a731b",
+      "kind": "own-words",
+      "url": "https://www.booker.senate.gov/news/press/booker-padilla-reed-huffman-pallone-castor-lead-charge-to-block-trumps-dangerous-offshore-drilling-plan",
+      "date": "2025-06-17",
+      "date_precision": "day",
+      "passage": "There is no need for increased leasing, especially when oil and gas companies continue to impose environmental and climate consequences, public health risks, and billions of dollars in cleanup costs on the American people.”",
+      "note": "Joint letter to Interior Secretary on the federal offshore leasing program, posted on the senator's site. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7a052b5679d12fc08dd6cea00126a8c634da1c3099014636c5ba968dcf360707",
+      "kind": "own-words",
+      "url": "https://www.booker.senate.gov/news/press/booker-padilla-huffman-pallone-demand-trump-reverse-plan-to-open-new-offshore-oil-and-gas-leases",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "Expanded oil and gas leasing poses risks to the health and livelihoods of our constituents, jeopardizes our tourism, fishing, and recreation economies, and threatens the marine life that inhabits our coastlines.”",
+      "note": "Joint letter to the President and Interior Secretary on new offshore oil and gas leases, posted on the senator's site. Signed paper.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d581cd59226259a5ad5f32f3079985ee1bf824dc6a2118477e120f1c19400033",
+      "kind": "own-words",
+      "url": "https://www.booker.senate.gov/news/press/booker-padilla-huffman-pallone-demand-trump-reverse-plan-to-open-new-offshore-oil-and-gas-leases",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "There is no justification for opening vast swaths of our oceans to leasing when existing leases remain largely unused, while imposing mounting environmental and economic costs on coastal communities.”",
+      "note": "Joint letter to the President and Interior Secretary on new offshore oil and gas leases, posted on the senator's site. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2970,6 +3053,22 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Cory Booker\" New Jersey U.S. Senate oil gas drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/76151/cory-booker/104/oil-and-gas?s=date",
+        "blocked: https://insurancenewsnet.com/oarticle/sen-booker-condemns-trump-administration-decision-to-expand-drilling-in-atlantic"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

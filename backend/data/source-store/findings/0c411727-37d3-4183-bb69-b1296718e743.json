@@ -1468,6 +1468,26 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "95b7dd8f5ff093ea4191b3831946b6cd0f9087c3462ab5ef8415c4fcff4d9284",
+      "kind": "own-words",
+      "url": "https://www.senate.state.oh.us/news/on-the-record/unanimous-progress-as-senate-approves-21st-century-energy-bill-powering-ohios-future",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We wanted to do more than just enough to keep the lights on, my colleagues and I prioritized a policy that makes Ohio a net exporter of power.",
+      "note": "Quoted in Ohio Senate release on Senate Bill 2 power generation bill, as Senate President; no direct oil, gas or coal statement.",
+      "subjects": [
+        "power generation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1627,6 +1647,21 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rob McColley\" Ohio state senator oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://picso101.sci.pitt.edu/CivicWatch/who/2242849801?topic=8"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

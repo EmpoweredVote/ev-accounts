@@ -3363,6 +3363,48 @@
           "sha256": "04ef7c93527c32f5a489b2c59fa10e294b00c86a355989429b6a0772f3bac5af"
         }
       }
+    },
+    {
+      "id": "d206b2a2b26f339f084514538d65aa7e0e1336ab42f851a332e7ab34656508e6",
+      "kind": "own-words",
+      "url": "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/evo-media-document/opening-statement_tonko_env_2024.1.10.pdf",
+      "date": "2024-01-10",
+      "date_precision": "day",
+      "passage": "Since the U.S. oil and gas sector is such a major source of methane emissions, I have been very pleased to see the attention provided by EPA to tackle this challenge.",
+      "note": "Opening statement at a House Energy and Commerce subcommittee hearing on methane rules for oil and gas, as official.",
+      "subjects": [
+        "methane rules",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "56ff70ce2799bf280c656c9868f16b668f212541212a5960511c9b7473ecd63d",
+      "kind": "own-words",
+      "url": "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/evo-media-document/opening-statement_tonko_env_2024.1.10.pdf",
+      "date": "2024-01-10",
+      "date_precision": "day",
+      "passage": "This includes finalizing a New Source Performance Standards rule last month, which is estimated to reduce methane emissions from these sources by 80% and provide nearly $100 billion in net benefits to Americans from 2024 to 2038.",
+      "note": "Opening statement at a House Energy and Commerce subcommittee hearing on EPA methane rule for oil and gas, as official.",
+      "subjects": [
+        "methane rules",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3451,6 +3493,23 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Paul Tonko\" New York Congress oil gas drilling energy production: finished",
+        "4 pages listed, 1 opened, 3 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/4403/paul-tonko/104/oil-and-gas",
+        "blocked: https://webarchive.library.unt.edu/web/20121030021452/http:/tonko.house.gov/energy-and-environment",
+        "blocked: https://webarchive.library.unt.edu/web/20130222201934/http:/tonko.house.gov/energy-and-environment"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

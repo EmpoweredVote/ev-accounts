@@ -1203,6 +1203,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8c8e96dde92cdd537253fe03fd5a61600bae0365aa8bc2f1ef511481cd128cb6",
+      "kind": "own-words",
+      "url": "https://senatorjudyward.com/enews/031326-2/",
+      "date": "2026-03-13",
+      "date_precision": "day",
+      "passage": "The Senate approved legislation to streamline plugging operations, eliminating uncertainty and accelerating cleanup efforts .",
+      "note": "Their e-news update on Senate action on plugging abandoned oil and gas wells, as state senator.",
+      "subjects": [
+        "abandoned wells",
+        "oil and gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1414,6 +1435,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Judy Ward\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

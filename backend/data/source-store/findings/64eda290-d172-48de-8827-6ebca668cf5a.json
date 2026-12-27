@@ -3220,6 +3220,48 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a528ecfdb0b4a7d461cf98ce36b4acb03470a561a6d46bbbcb00d9f685936657",
+      "kind": "own-words",
+      "url": "https://sd13.senate.ca.gov/node/136",
+      "date": "2021-04-23",
+      "date_precision": "day",
+      "passage": "Governor Newsom’s moves today enable our state to firmly turn the corner on these practices and launch California in a new direction. I believe this transition away from fracking and to chart pathways to end oil extraction are the way to achieve lasting positive change for our environment and our economy while ensuring clean, safe energy for Californians.",
+      "note": "Press release on their Senate site about the governor's actions on fracking and oil extraction, as state senator.",
+      "subjects": [
+        "fracking",
+        "oil extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "748a8839562c11da9dc6adb3c1d2717bda5d332ed9fd21342b143b63376a9389",
+      "kind": "own-words",
+      "url": "https://sd13.senate.ca.gov/node/136",
+      "date": "2021-04-23",
+      "date_precision": "day",
+      "passage": "The governor’s directive to CalGEM, the state Department of Conservation’s Geologic Energy Management Division, will stop the issuance of fracking permits by January 2024. Doubling down on our environment, Governor Newsom also asked the California Air Resources Board today to analyze ways to phase out oil extraction in California no later than 2045. These moves are unprecedented in our country.",
+      "note": "Press release on their Senate site describing the governor's fracking permit and oil phase-out directives, as state senator.",
+      "subjects": [
+        "fracking permits",
+        "oil extraction phase-out"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3354,6 +3396,20 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Josh Becker\" California state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

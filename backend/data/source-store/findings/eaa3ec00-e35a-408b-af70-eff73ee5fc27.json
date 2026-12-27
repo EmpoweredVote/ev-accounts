@@ -1001,6 +1001,26 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "11c8e2df13f12cbeaf2b1525afe120d51a483f7f21d439049a562ab505878c2a",
+      "kind": "own-words",
+      "url": "https://senatorscottmartinpa.com/2025/09/23/senator-martin-calls-for-accountability-from-governor-shapiro-on-energy-policy/",
+      "date": "2025-09-23",
+      "date_precision": "day",
+      "passage": "Governor Shapiro’s approach isn’t working, and it’s preventing us from expanding baseload capacity to prevent price increases and avoid potential blackouts in the years ahead. His unwillingness to reexamine issues like the RGGI appeal, moratoriums on natural gas drilling, and the deep flaws in his ‘RGGI lite’ Lightning plan are setting us back at a time when we need to move forward.",
+      "note": "Senator Martin's news release on the governor's energy policy, mentioning moratoriums on natural gas drilling, as state senator.",
+      "subjects": [
+        "natural gas drilling moratoriums"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1186,6 +1206,21 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Scott Martin\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://www.senatorgeneyaw.com/2021/06/07/op-ed-energy-production-important-to-pennsylvanias-environmental-future/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

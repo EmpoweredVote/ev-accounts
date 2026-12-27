@@ -790,6 +790,68 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e62fa7df80f2b70cd27c562a4cee51e8262f48db327faf1c446be3162c198709",
+      "kind": "own-words",
+      "url": "https://celesteforutah.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "She will continue fighting for American energy independence and affordability.",
+      "note": "Maloy campaign issues page (celesteforutah.com), on energy independence, as representative.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3bfa7e1ea63c3ff2eb6b7459c0a58f58f3643da86804f6da2d2385b9da22784e",
+      "kind": "own-words",
+      "url": "https://celesteforutah.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Celeste has voted to undo burdensome regulations that have stifled domestic energy production and driven up costs.",
+      "note": "Maloy campaign issues page (celesteforutah.com), on domestic energy production regulations, as representative.",
+      "subjects": [
+        "domestic energy production",
+        "federal regulations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b85562fe6853099e37932027522a41f9f73f447c215a2cbdaac21863fcb9fedf",
+      "kind": "own-words",
+      "url": "https://cresenergy.com/press-releases/icymi-cres-president-and-ceo-exclusive-interview-with-rep-celeste-maloy",
+      "date": "2026-02-23",
+      "date_precision": "day",
+      "passage": "Figuring out how to do it, like we do oil and gas, where there’s not much above ground, but you’ve got a large reach below ground, opens up places that aren’t like the rural areas in the west.",
+      "note": "Interview with the CRES president, mainly about geothermal energy, with a passing reference to oil and gas drilling.",
+      "subjects": [
+        "oil and gas drilling",
+        "geothermal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -881,6 +943,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Celeste Maloy\" Utah Congress oil gas coal drilling energy production: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

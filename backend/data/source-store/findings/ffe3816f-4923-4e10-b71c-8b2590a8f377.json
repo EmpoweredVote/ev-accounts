@@ -1477,6 +1477,88 @@
           "sha256": "7bcacf04fc312d225d517ee7852087a339a697b5c97dc2d00a0f3b1f2ec6a584"
         }
       }
+    },
+    {
+      "id": "2f12b4e8a254d8a03a0e2cad85c5b5905f0aafd2e9696e100d7be567e89cbb76",
+      "kind": "own-words",
+      "url": "https://www.kennedy.senate.gov/public/2025/6/gop-mission-to-clear-biden-admin-s-red-tape-will-help-louisiana-energy-producers-thrive",
+      "date": "2025-06-10",
+      "date_precision": "day",
+      "passage": "One of my top priorities is to establish mandatory oil and gas leasing thresholds so that future administrations cannot follow the Biden administration’s lead by refusing to distribute the permits Congress authorized.",
+      "note": "Their column in the Louisiana Oil and Gas Association Industry Report on oil and gas leasing, as U.S. Senator.",
+      "subjects": [
+        "leasing",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1956f80ad648b33519c14ef7c445abee8ef483263181f84f69086bda6043c50e",
+      "kind": "own-words",
+      "url": "https://www.kennedy.senate.gov/public/2025/1/congress-should-unwind-biden-s-disastrous-energy-policies-to-restore-the-american-economy",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "We should demand that the Department of Interior approve more lease sales, especially offshore.",
+      "note": "Their op-ed on their Senate site about federal oil and gas lease sales, as U.S. Senator.",
+      "subjects": [
+        "offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d22d9dc78dc78080a4d7ae49af8d1dd8ba86ebd7078b1bf2b697017f080fd707",
+      "kind": "own-words",
+      "url": "https://www.kennedy.senate.gov/public/2025/1/congress-should-unwind-biden-s-disastrous-energy-policies-to-restore-the-american-economy",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "Congress can reform the bureaucratic permitting process to reduce unnecessary judicial overview and make reviews concurrent rather than consecutive.",
+      "note": "Their op-ed on their Senate site about permitting for LNG and oil, as U.S. Senator.",
+      "subjects": [
+        "permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ab53ea8a9f6e8dbda9b23e95e0dbf861114080189befd5e64d7c3fd643c24dfd",
+      "kind": "own-words",
+      "url": "https://www.kennedy.senate.gov/public/2026/3/louisiana-s-energy-producers-make-it-possible-for-u-s-to-defend-its-national-security-interests",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "In fact, we can produce enough oil and gas to satisfy America’s energy needs and have some left over to sell to our friends in Europe, for instance.",
+      "note": "Their column on their Senate site about oil and gas production and LNG exports, as U.S. Senator.",
+      "subjects": [
+        "oil and gas production",
+        "LNG"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1568,6 +1650,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.239Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Kennedy\" Louisiana U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

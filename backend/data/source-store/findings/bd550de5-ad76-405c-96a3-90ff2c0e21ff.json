@@ -778,6 +778,90 @@
           "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
         }
       }
+    },
+    {
+      "id": "af8906ee6744ccb33dc944cdc606747aea30a39f49c049b2187e0b8c7fac8506",
+      "kind": "own-words",
+      "url": "https://patch.com/pennsylvania/limerick/take-back-gifts-drillers-restore-common-interests",
+      "date": "2016-02-06",
+      "date_precision": "day",
+      "passage": "Let the natural gas drilling industry pay its fair share with a robust extraction tax.",
+      "note": "Their column on Limerick Patch about a natural gas extraction tax, as candidate.",
+      "subjects": [
+        "extraction tax",
+        "natural gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b5fa6d34bfabffd2ed13a233c02446e1c5f6ab55764e622b4bdaeb3fff99188b",
+      "kind": "own-words",
+      "url": "https://patch.com/pennsylvania/limerick/take-back-gifts-drillers-restore-common-interests",
+      "date": "2016-02-06",
+      "date_precision": "day",
+      "passage": "But an energy source pulled from the ground - natural gas - is not taxed in Pennsylvania.",
+      "note": "Their column on Limerick Patch about taxing natural gas, as candidate.",
+      "subjects": [
+        "extraction tax",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1f89be1dcae761eeb0193ee809f657b7be8d6ad783cdd6099cc86ea906a5c210",
+      "kind": "own-words",
+      "url": "https://patch.com/pennsylvania/limerick/take-back-gifts-drillers-restore-common-interests",
+      "date": "2016-02-06",
+      "date_precision": "day",
+      "passage": "Lawmakers have failed to pass an extraction tax on the natural gas industry -- something nearly every other gas-producing state has done.",
+      "note": "Their column on Limerick Patch about a natural gas extraction tax, as candidate.",
+      "subjects": [
+        "extraction tax",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "004d2f09bc0284203ad3d0e293d6c1b28d1a5ed8585f0e1774718f379e9c07b5",
+      "kind": "own-words",
+      "url": "https://patch.com/pennsylvania/limerick/take-back-gifts-drillers-restore-common-interests",
+      "date": "2016-02-06",
+      "date_precision": "day",
+      "passage": "We need innovation in new, cleaner-burning energies, not a return to our polluting past.",
+      "note": "Their column on Limerick Patch about gas drilling rules and energy sources, as candidate.",
+      "subjects": [
+        "clean energy",
+        "drilling regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -888,6 +972,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Joe Ciresi\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://app.legiplex.com/profile/joseph-ciresi-17564/pa/legislatures/2023/2023-r/legislation/page/8"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

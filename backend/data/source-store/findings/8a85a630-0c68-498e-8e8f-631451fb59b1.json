@@ -1323,6 +1323,26 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9483a01f1e94f7fd2a5a1a622fbe84c7f114e90b00040574ec198c9955afe6c7",
+      "kind": "own-words",
+      "url": "https://www.misenategop.com/sen-victory-urges-trump-administration-to-emphasize-affordability-and-reliability-in-national-energy-policy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "American energy independence is essential to our national security and ensures affordable, reliable energy for people and businesses here in Michigan,",
+      "note": "Michigan Senate Republicans release on a letter to the Trump administration about national energy policy.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1537,6 +1557,21 @@
       "found": 2,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Roger Victory\" Michigan state senator oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/7160/race/17683/election/976"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

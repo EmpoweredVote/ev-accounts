@@ -1367,6 +1367,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bbaff009eb2630fec7e907df555dbe5e3fbf178f87019cba74c597b8c45333c3",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/media/press-releases/garbarino-kiggans-valadao-newhouse-amodei-fight-secure-americas-energy-future",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "passage": "Certainty for the energy industry is essential to securing American energy dominance, driving innovation, and lowering costs for consumers",
+      "note": "Quoted in their office's press release on the Certainty for Our Energy Future Act, as a U.S. Representative, about energy dominance.",
+      "subjects": [
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "03cc43d45708af0729623c13f650efa11464b9a8f6dc497d6b7f2fec7302aa7b",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/media/press-releases/garbarino-kiggans-valadao-newhouse-amodei-fight-secure-americas-energy-future",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "passage": "I look forward to working with my colleagues to responsibly deliver on the President’s energy agenda and meet our nation’s growing energy demand with a stronger, more secure energy future.",
+      "note": "Quoted in their office's press release on the Certainty for Our Energy Future Act, about energy supply.",
+      "subjects": [
+        "energy policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1493,6 +1533,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Andrew Garbarino\" New York Congress oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://webharvest.gov/congress117th/20220919231611/https://garbarino.house.gov/issues/energy"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

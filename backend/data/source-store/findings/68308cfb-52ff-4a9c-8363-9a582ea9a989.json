@@ -787,6 +787,48 @@
         "fetched_at": "2026-12-27T04:30:54Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "72227ae67d03ddbbe44a2ba0c91ba885f7592c0640e6aaf61ecdf5f8fbd0ec03",
+      "kind": "own-words",
+      "url": "https://www.kubyforsenate.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We must move beyond our mostly fossil fuel–powered state so we can build healthier and safer communities.",
+      "note": "Kuby for State Senate campaign site, priorities page, on moving off fossil fuels in Arizona, as candidate.",
+      "subjects": [
+        "fossil fuels",
+        "clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "238008379a35be80102a66be87fb14c1eb45b4b642897dc8e6a82f5377205b5b",
+      "kind": "own-words",
+      "url": "https://www.kubyforsenate.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "In the State Senate, I prioritize a “just transition” to support coal dependent communities and empower them to thrive in a new economy.",
+      "note": "Kuby for State Senate campaign site, priorities page, on coal dependent communities, as candidate.",
+      "subjects": [
+        "coal",
+        "just transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1012,6 +1054,20 @@
       "found": 1,
       "at": "2026-12-27T04:30:54Z",
       "by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lauren Kuby\" Arizona state senator oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

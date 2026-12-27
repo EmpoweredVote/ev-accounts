@@ -1407,6 +1407,47 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "040e90d7a8f9d604d9002cce02772fcf0d72ac7ef850dce428cda961c9ef1f26",
+      "kind": "own-words",
+      "url": "https://kysenaterepublicans.com/press-releases/2025/6/18/mills-celebrates-opening-of-new-henderson-county-coal-mine",
+      "date": "2025-06-18",
+      "date_precision": "day",
+      "passage": "This mine is more than just a local success story. It’s a powerful reminder that Kentucky coal keeps the lights on across this country",
+      "note": "Quoted in Kentucky Senate GOP release on a new Henderson County coal mine opening, as state senator.",
+      "subjects": [
+        "coal mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "51f0ba0e1280f4b33809d1fa59102ff7c5a545d846bf378d26d25dc5278371ad",
+      "kind": "own-words",
+      "url": "https://kysenaterepublicans.com/press-releases/2025/6/18/mills-celebrates-opening-of-new-henderson-county-coal-mine",
+      "date": "2025-06-18",
+      "date_precision": "day",
+      "passage": "These laws were designed to protect Kentucky’s energy backbone and preserve the livelihoods of the people who power our economy,",
+      "note": "Quoted in Kentucky Senate GOP release about their energy bills, as state senator.",
+      "subjects": [
+        "energy policy",
+        "fossil fuel plants"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1540,6 +1581,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Robby Mills\" Kentucky state senator oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ],
   "set_aside": [

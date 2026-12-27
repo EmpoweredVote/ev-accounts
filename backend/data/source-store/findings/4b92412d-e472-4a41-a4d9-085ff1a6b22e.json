@@ -863,6 +863,129 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3b97fc7b73799497bbdbc07ac3f327a1d78930ff580a6cd1283763c80c48215b",
+      "kind": "own-words",
+      "url": "https://votecampsen.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Turning Legislation Into Law. Offshore Drilling Ban Conservation Bank Act FutureScholars 529 Plan Public Invocation Act Spring-Fishburne Tunnel Drainage Project Equal Access Act",
+      "note": "Campaign site votecampsen.com lists an offshore drilling ban among legislation turned into law.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a46192ebbd5bede12fae85aa96ed20c3e60d14b34a5376cde3250b3deb7eddfd",
+      "kind": "own-words",
+      "url": "https://usa.oceana.org/sites/default/files/state_senator_chip_campsen_letter.pdf",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I do not support drilling for oil and gas off South Carolina’s coast.",
+      "note": "Letter to the Bureau of Ocean Energy Management on offshore drilling, as state senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ed3d2334c13c56d2e1f5a113781b461bf2f5a6a0aaa9016d8f022b8bfd7eaafc",
+      "kind": "own-words",
+      "url": "https://usa.oceana.org/sites/default/files/state_senator_chip_campsen_letter.pdf",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I agree, and urge the Bureau of Ocean Energy Management to not permit seismic testing or drilling for oil off South Carolina’s coast.",
+      "note": "Letter to the Bureau of Ocean Energy Management on seismic testing and offshore drilling, as state senator.",
+      "subjects": [
+        "offshore drilling",
+        "seismic testing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a384a39040eb0282aba8634dd53ad2c411c21d7a6eca20afcfbe1e1bc107bf81",
+      "kind": "own-words",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/17335/letter_to_bernhardt_signed.pdf",
+      "date": "2019-07",
+      "date_precision": "month",
+      "passage": "I respectfully request you exercise discretion pursuant to 43 U.S.C. § 1344 and exempt the coast of South Carolina from the 2019-2024 oil and gas leasing program.",
+      "note": "Signed letter to the Secretary of the Interior on federal offshore leasing, as state senator. Signed paper.",
+      "subjects": [
+        "offshore leasing",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c49434ed9780b3a81ef1a20605c8fab0e321a195bda6336343052f6d4e518269",
+      "kind": "own-words",
+      "url": "https://www.scstatehouse.gov/sess122_2017-2018/sj18/20180209.pdf",
+      "date": "2018-01-10",
+      "date_precision": "day",
+      "passage": "Oil drilling is simply incompatible with what has developed on our coast.",
+      "note": "Remarks printed in the Senate Journal of South Carolina on offshore drilling, as state senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d5ba8ba00d6301890e3bc20aa8f702771df18bf5544a527d6261da3b01dc0e17",
+      "kind": "own-words",
+      "url": "https://votecampsen.com/issues/offshore-drilling-ban/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Senator Campsen authored and passed into law a proviso in the 2019-20 budget that prohibits the licensing and permitting offshore oil related infrastructure in South Carolina.",
+      "note": "Campsen campaign site, Offshore Drilling Ban page, on offshore oil infrastructure permits.",
+      "subjects": [
+        "offshore drilling",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -933,6 +1056,20 @@
       "found": 0,
       "at": "2026-12-24T07:52:10.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"George Campsen\" South Carolina state senator oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 6,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

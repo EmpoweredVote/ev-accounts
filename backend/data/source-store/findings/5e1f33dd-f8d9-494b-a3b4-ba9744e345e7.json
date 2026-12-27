@@ -1350,6 +1350,47 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7743f72f568fbdb71057ca8f2adeab5e0349c525592ab1198b9b23b309efb35c",
+      "kind": "own-words",
+      "url": "https://www.senatorstefano.com/?p=8319",
+      "date": "2026-06-27",
+      "date_precision": "day",
+      "passage": "Without Pennsylvania’s reliable energy sources, including natural gas, coal and nuclear power, states like Maryland, New Jersey and Virginia would literally be in the dark.",
+      "note": "Senator's e-news update on their site about electricity costs, as state senator.",
+      "subjects": [
+        "natural gas",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ea57eee9d591a4ebff8829e883bea85b4a031d3ee842d4c8822e9bc7b366fcd5",
+      "kind": "own-words",
+      "url": "https://www.senatorstefano.com/enews/031326-2",
+      "date": "2026-03-13",
+      "date_precision": "day",
+      "passage": "The Senate approved legislation to streamline plugging operations, eliminating uncertainty and accelerating cleanup efforts .",
+      "note": "Senator's e-news update on their site about Senate Bill 712 on plugging abandoned oil and gas wells, as state senator.",
+      "subjects": [
+        "abandoned wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1605,6 +1646,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Patrick Stefano\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

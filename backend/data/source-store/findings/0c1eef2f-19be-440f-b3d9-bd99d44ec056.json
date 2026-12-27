@@ -3956,6 +3956,47 @@
           "sha256": "20843de8b311d233774285e1fb6f9ef96a2695d04f127d50d8adca5074922a21"
         }
       }
+    },
+    {
+      "id": "02478ab55e4020ff49793957735aea587338579139319ce6e018693a820d3ba7",
+      "kind": "own-words",
+      "url": "https://bluevirginia.us/2017/05/rep-don-beyer-urges-trump-administration-keep-atlantic-pacific-oceans-off-limits-new-oil-gas-leases",
+      "date": "2017-05",
+      "date_precision": "month",
+      "passage": "We do not believe that new oil and gas exploration or production activity in the Atlantic and Pacific Outer Continental Shelf is compatible with the sustainable coastal economies on which so many of our constituents and communities depend.",
+      "note": "Letter to the Interior Secretary led by this person, as quoted on Blue Virginia, about new offshore oil and gas leasing, as a U.S. Representative. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ed76f44b5b25eaa6073d46b731c324cb32bab48422657b76d886110ee126b434",
+      "kind": "own-words",
+      "url": "https://bluevirginia.us/2017/05/rep-don-beyer-urges-trump-administration-keep-atlantic-pacific-oceans-off-limits-new-oil-gas-leases",
+      "date": "2017-05",
+      "date_precision": "month",
+      "passage": "As you conduct a review of our nation’s existing oil and gas leases, we again strongly urge you to reject proposals to open the Atlantic and Pacific OCS Regions to new offshore drilling and exploration.",
+      "note": "Same letter led by this person, as quoted on Blue Virginia, about opening Atlantic and Pacific waters to drilling, as a U.S. Representative. Signed paper.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4028,6 +4069,22 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Don Beyer\" Virginia Congress oil gas coal drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/1707/don-beyer-jr/104/oil-and-gas?s=date",
+        "blocked: https://pubt.io/view/A80128592D25CB168C0C3939F193F4725AC3FDB4"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

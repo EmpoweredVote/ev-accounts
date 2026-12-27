@@ -1324,6 +1324,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b3d95013048c3c1b11b45941e41e8e478528a92ff8d7be6374e07ff77a51c786",
+      "kind": "own-words",
+      "url": "https://www.denvergazette.com/2024/03/29/colorado-lawmakers-reject-bill-to-ban-oil-and-gas-drilling-by-2030-cb706758-edd5-11ee-982b-dbb6634e698b",
+      "date": "2024-03-29",
+      "date_precision": "day",
+      "passage": "I’m no shill for oil and gas",
+      "note": "Denver Gazette, committee vote on SB 24-159 to end new oil and gas permits after 2030, as state senator.",
+      "subjects": [
+        "drilling ban",
+        "oil and gas revenue"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1433,6 +1454,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Janice Marchman\" Colorado state senator oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://theprowersjournal.com/?p=35155"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

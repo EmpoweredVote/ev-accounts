@@ -2245,6 +2245,110 @@
         "fetched_at": "2026-12-27T01:25:48.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7fcab2f5157021b8f96e7903514e7b942c420e693f75cff8ddd6c66f74513bd0",
+      "kind": "own-words",
+      "url": "https://barr.house.gov/2025/7/barr-introduces-bold-package-to-revitalize-and-reset-kentucky-coal",
+      "date": "2025-07-30",
+      "date_precision": "day",
+      "passage": "President Trump said we are going to put the miners back to work, and that’s exactly what this plan aims to do. We want to secure coal’s place going forward and deliver good paying Kentucky jobs for the future.",
+      "note": "Barr press release on their House site about a coal legislative package, as U.S. Representative.",
+      "subjects": [
+        "coal",
+        "permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8961039660c316efade5d312b03f2c4bbecf3829a881e3d58e622d6f9e37d704",
+      "kind": "own-words",
+      "url": "https://barrforsenate.com/wp-content/uploads/2026/01/Andy-Barr-Energy-Plan.pdf",
+      "date": "2026-01",
+      "date_precision": "month",
+      "passage": "I’m fighting alongside President Trump to Make us Energy Dominant Again — and that fight starts right here in Kentucky.",
+      "note": "Barr Senate campaign energy plan PDF on coal jobs, as candidate.",
+      "subjects": [
+        "energy dominance",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "56c4be6eba0c27ca77a5fc47f2b793bc55a21cf7b0e77ad6e2d74fb47d14e4a8",
+      "kind": "own-words",
+      "url": "https://barr.house.gov/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "It is imperative that our country work towards energy dominance and strong economic growth and security by rolling back onerous regulations and allowing for the innovation and development of fossil fuel technology.",
+      "note": "Energy issues page of Barr's House site, on fossil fuels and regulation, as U.S. Representative.",
+      "subjects": [
+        "fossil fuels",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9ef093afff214bf30e3fae3cb4919b280df0e69be7a6ca02d3e5e1a7eb0ad359",
+      "kind": "own-words",
+      "url": "https://barr.house.gov/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Adamantly and actively opposing the Green New Deal and the elimination of carbon-based fuels from our energy grid, which would jeopardize our national and economic security.",
+      "note": "Energy issues page of Barr's House site, on carbon-based fuels, as U.S. Representative.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c0ae90284457721472115021ed1525f1de1e494719c74a0c68d2ebd6959c760d",
+      "kind": "own-words",
+      "url": "https://barr.house.gov/2026/2/wtas-ky-energy-industry-leaders-praise-trump-and-barr-for-supporting-clean-beautiful-coal",
+      "date": "2026-02-13",
+      "date_precision": "day",
+      "passage": "From strengthening our electric grid to supporting the explosive growth of AI and advanced manufacturing, beautiful clean coal is essential to American energy dominance.",
+      "note": "Barr quoted in their House press release on a White House coal event, as U.S. Representative.",
+      "subjects": [
+        "coal",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2355,6 +2459,20 @@
       "found": 2,
       "at": "2026-12-23T18:05:39.572Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Andy Barr\" Kentucky U.S. Senate oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

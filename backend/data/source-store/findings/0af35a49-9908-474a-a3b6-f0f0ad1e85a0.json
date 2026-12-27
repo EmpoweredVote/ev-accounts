@@ -3733,6 +3733,50 @@
           "sha256": "edd787bc2084b9a0c9fecbe0606040dbad21a69b067ec5ba899e8bd29c2505f6"
         }
       }
+    },
+    {
+      "id": "32682e0dc1325d9309f657c4a595237d7707fb589f06b6c48904e6f887748dd3",
+      "kind": "own-words",
+      "url": "https://takano.house.gov/newsroom/press-releases/rep-takano-offers-amendments-to-protect-federals-lands-from-exploitation-and-drilling",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "passage": "The Strategic Production Response Act serves the interest of Big Oil, subverting policies that help lower gas prices for the American people and undermining the Administration’s ability to tap into the strategic petroleum reserve, all while opening up more Federal lands to exploitation by private sector interests,",
+      "note": "Press release on takano.house.gov about the Strategic Production Response Act, as U.S. Representative.",
+      "subjects": [
+        "federal lands drilling",
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b8210c16d8858e39a4dd4603d55180f3dcdcaab105720abc6bab4ad3433b5b8e",
+      "kind": "record",
+      "url": "https://tlaib.house.gov/posts/congresswomen-tlaib-jayapal-lead-27-members-in-letter-to-biden-administration-urging-climate-leadership-no-new-fossil-fuel-leases",
+      "date": "2022-07-19",
+      "date_precision": "day",
+      "passage": "urging President Biden and Interior Secretary Haaland to fulfill its visionary climate agenda by canceling the onshore fossil fuel leases offered and sold in June, issuing a final five-year offshore plan with no new leases, banning new fossil fuel leases on public lands and waters, and beginning the process of phasing out oil and gas production on federal land and waters",
+      "act": "signed",
+      "motion": "Letter of House members to the President and the Interior Secretary on fossil fuel leases",
+      "note": "Signed as a U.S. Representative: the release on the lead signer's House site names them among the co-signers. The passage is the release's account of what the letter asks; the letter itself did not open.",
+      "subjects": [
+        "no new federal leases",
+        "cancel leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3894,6 +3938,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark Takano\" California Congress oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/22337/mark-takano/29/energy?p=2&s=date"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

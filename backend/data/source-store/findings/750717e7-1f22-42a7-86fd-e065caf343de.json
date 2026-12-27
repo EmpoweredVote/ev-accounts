@@ -1485,6 +1485,111 @@
           "sha256": "5cc9210c8f4545012e85457912d05bcf61a0bffd8b8dce6c2ec5bde466213b45"
         }
       }
+    },
+    {
+      "id": "90f66da6646ab52494a2cb3e89c7602d303439441f547f340127ef9a63155dde",
+      "kind": "own-words",
+      "url": "https://www.cantwell.senate.gov/news/press-releases/cantwell-and-colleagues-introduce-bill-to-permanently-protect-the-pacific-ocean-from-offshore-drilling",
+      "date": "2025-04-22",
+      "date_precision": "day",
+      "passage": "We must permanently ban offshore drilling on the West Coast to protect our coastal communities, economies, and ecosystems against the risk of an oil spill.",
+      "note": "Quoted in their Senate press release on the West Coast Protection Act, as a Senator.",
+      "subjects": [
+        "offshore drilling",
+        "West Coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "354458111e541c82e262916bf28d8e02a0833d46233366bcffcf97533f79e1df",
+      "kind": "own-words",
+      "url": "https://www.cantwell.senate.gov/news/press-releases/cantwell-calls-for-removal-of-pacific-northwest-waters-from-offshore-oil-and-gas-drilling",
+      "date": "2018-01-11",
+      "date_precision": "day",
+      "passage": "Pacific Northwest waters should be removed from any further consideration of the National Outer Continental Shelf Oil and Gas Leasing Program for 2019-2024.",
+      "note": "Their statement as ranking member of the Senate Energy Committee on the offshore leasing program.",
+      "subjects": [
+        "offshore leasing",
+        "Pacific Northwest"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3aee6d25a1128dfd73c5581498932a0d53a41772dab20b06f4536e506281fcff",
+      "kind": "own-words",
+      "url": "https://cantwell.senate.gov/news/press-releases/cantwell-pushes-to-maintain-northwest-outer-continental-shelf-drilling-ban",
+      "date": "2006-07-30",
+      "date_precision": "day",
+      "passage": "We absolutely must protect our pristine shorelines and coastal economies from the risk of a devastating oil spill,",
+      "note": "Quoted in their Senate press release on extending the outer continental shelf drilling moratorium.",
+      "subjects": [
+        "offshore drilling",
+        "moratorium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8013a6ab54d4ed271c0b13e4b65750e784ff029f487b7c5171381c7e6a773ff3",
+      "kind": "own-words",
+      "url": "https://www.cantwell.senate.gov/news/press-releases/cantwell-continues-to-fight-drilling-in-the-arctic-national-wildlife-refuge",
+      "date": "2005-10-20",
+      "date_precision": "day",
+      "passage": "Destroying a national wildlife refuge is not the answer to our nation’s energy problems,",
+      "note": "Quoted in their Senate press release on opposing drilling in the Arctic National Wildlife Refuge.",
+      "subjects": [
+        "ANWR",
+        "drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e8d75d1acbe960050861035fb2dcf4828562da8031500899e2db03f5b6e42e3d",
+      "kind": "own-words",
+      "url": "https://www.cantwell.senate.gov/news/press-releases/cantwell-continues-to-fight-drilling-in-the-arctic-national-wildlife-refuge",
+      "date": "2005-10-20",
+      "date_precision": "day",
+      "passage": "In our haste to feed our oil addiction, we’re about to waive bedrock environmental safeguards and destroy irreplaceable federal lands for less than a year’s supply of oil.",
+      "note": "Quoted in their Senate press release on opposing drilling in the Arctic National Wildlife Refuge.",
+      "subjects": [
+        "ANWR",
+        "federal lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1611,6 +1716,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Maria Cantwell\" Washington U.S. Senate oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

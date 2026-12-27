@@ -498,6 +498,49 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d18f98c324bc6a2c3481379798ab794df24a15140bfa7b3c3a26b9b0e807ec06",
+      "kind": "own-words",
+      "url": "https://www.knoxpages.com/?p=197265",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "And we don’t have the resources going forward with the federal government taking the coal plants offline and prohibiting the construction of additional thermal plants such as natural gas or nuclear,",
+      "note": "KnoxPages interview, on federal limits on coal and gas plants and Ohio energy needs, as official.",
+      "subjects": [
+        "coal",
+        "natural gas",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "61652c2ffbc9a1e6c9030b197aef371458187455edfa81a943e6a73bac08eb81",
+      "kind": "own-words",
+      "url": "https://www.knoxpages.com/?p=197265",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "And when you look at the data, you see that solar and wind cannot compete. They don’t generate as much electricity as a typical coal plant or a natural gas plant would.",
+      "note": "KnoxPages interview, comparing coal and gas power with solar and wind, as official.",
+      "subjects": [
+        "coal",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -641,6 +684,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Beth Lear\" Ohio state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

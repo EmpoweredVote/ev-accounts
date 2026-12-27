@@ -2001,6 +2001,109 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b71e387324f99e821fe761986ee42bdd99b02e46ec7e212edc30f292f745872d",
+      "kind": "own-words",
+      "url": "https://hageman.house.gov/media/press-releases/natural-resources-committee-considers-hageman-bill-unleash-coal-production",
+      "date": "2026-03-25",
+      "date_precision": "day",
+      "passage": "In line with President Trump's executive order to revitalize the coal industry, H.R. 7872 removes barriers to new leasing by modernizing the bonus bid payment structure. Winning bids currently pay 20 percent of the bid up front, and then another 20 percent for the next four years.",
+      "note": "Press release on their House office site, on their bill for new coal leasing in the Powder River Basin, as official.",
+      "subjects": [
+        "coal leasing",
+        "Powder River Basin"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "40001b70f2f35203aefd32bdd3f9f4d9bda8e2d58346edcc78fd13c569a3e0a8",
+      "kind": "own-words",
+      "url": "https://hageman.house.gov/media/priorities/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Passed into law H.J. Res. 130 to overturn the Biden administration’s Buffalo RMPA ban on new Powder River Basin coal leasing and prohibit a similar ban in the future.",
+      "note": "Energy priorities page on their House office site, on coal leasing in the Powder River Basin, as official.",
+      "subjects": [
+        "coal leasing",
+        "Powder River Basin"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2975b60f3edbdc4bd1608677ba37ea57dc56bc2ee37023f61cd98359c27290dc",
+      "kind": "own-words",
+      "url": "https://hageman.house.gov/media/in-the-news/hageman-lummis-bash-biden-committing-ending-coal-2035",
+      "date": "2023-12-06",
+      "date_precision": "day",
+      "passage": "Coal will be needed for generations to come.",
+      "note": "Their post on X quoted in Cowboy State Daily, on ending coal plants by 2035, as official.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9905c8fdd5be1aaf16c04fba72823df9f1d32669a608e2e9f390dec5d29a2c91",
+      "kind": "own-words",
+      "url": "https://hageman.house.gov/media/in-the-news/hageman-lummis-bash-biden-committing-ending-coal-2035",
+      "date": "2023-12-06",
+      "date_precision": "day",
+      "passage": "This decision penalizes American consumers and producers, and only ensures that the United States will increasingly rely on dictators and despots from adversarial nations for the energy we need,",
+      "note": "Quoted in Cowboy State Daily, on the federal commitment to phase out coal plants, as official.",
+      "subjects": [
+        "coal",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6ed91f3bcd81673a3ab6bac9669c78dccb071ff327a6d2410087d1b949deff85",
+      "kind": "own-words",
+      "url": "https://hageman.house.gov/media/in-the-news/hageman-grills-blm-official-over-biden-administration-effort-end-oil-and-gas",
+      "date": "2023-09-20",
+      "date_precision": "day",
+      "passage": "Why in the world would the BLM want to incentivize even more frivolous lawsuits against energy development in this country?",
+      "note": "Question put to a BLM official at a House subcommittee hearing, reported by Cowboy State Daily, on oil and gas leases in litigation, as official.",
+      "subjects": [
+        "oil and gas leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2105,6 +2208,20 @@
       "found": 1,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Harriet Hageman\" Wyoming Congress oil gas coal drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

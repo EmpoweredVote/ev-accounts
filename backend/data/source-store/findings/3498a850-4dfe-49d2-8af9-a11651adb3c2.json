@@ -2742,6 +2742,26 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "95fa05d42bbbd5e33fe42b8a2ab7c68fbdca1c70f175bc628a1027a620c0b535",
+      "kind": "own-words",
+      "url": "https://adriansmith.house.gov/issue/energy",
+      "date": "2026-10-30",
+      "date_precision": "day",
+      "passage": "That is exactly what makes us well-positioned to help meet our nation’s growing energy needs and advance American energy independence.",
+      "note": "Their column on Nebraska's role in energy independence, on their office site, as a U.S. Representative.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2857,6 +2877,22 @@
       "found": 4,
       "at": "2026-12-23T08:23:22.226Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Adrian Smith\" Nebraska Congress oil gas drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/15847/embed",
+        "blocked: https://webarchive.library.unt.edu/eot2008/20080921131024/http://www.adriansmith.house.gov"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

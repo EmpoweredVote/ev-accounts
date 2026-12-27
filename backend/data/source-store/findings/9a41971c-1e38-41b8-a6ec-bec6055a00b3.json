@@ -1608,6 +1608,70 @@
           "sha256": "f7914dfe4caaa374a82227437ab751e2c4f41f3de6a09ef521ac6e13582f396f"
         }
       }
+    },
+    {
+      "id": "f24b5540a32816cb4b32395dc65f52a0387c56c0c2a96ef1706b96ee92e02d71",
+      "kind": "own-words",
+      "url": "https://www.risch.senate.gov/public/index.cfm/2023/12/risch-daines-lead-bill-to-unleash-american-energy",
+      "date": "2023-12-11",
+      "date_precision": "day",
+      "passage": "The Supporting Made in America Energy Act will force the administration to approve lease sales and move us toward energy independence.",
+      "note": "Quoted in their Senate press release on a bill requiring onshore and offshore oil and gas lease sales.",
+      "subjects": [
+        "lease sales",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f9b7ff0c2edd4d24a82f6792699008725ca7153be1020cd5710d4a6bce16aebb",
+      "kind": "own-words",
+      "url": "https://www.risch.senate.gov/public/index.cfm/2023/12/risch-daines-lead-bill-to-unleash-american-energy",
+      "date": "2023-12-11",
+      "date_precision": "day",
+      "passage": "The Biden administration’s failure to conduct legally required oil and gas lease sales has led to higher energy prices,",
+      "note": "Quoted in their Senate press release on a bill requiring oil and gas lease sales.",
+      "subjects": [
+        "lease sales",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "388cff0a86ddc829a57bfa98ad09a317cc842298dc04b305e45afd1cb57b2180",
+      "kind": "own-words",
+      "url": "https://www.risch.senate.gov/public/index.cfm/2024/5/risch-crapo-daines-lead-effort-to-overturn-biden-rule-shutting-down-small-oil-gas-producers",
+      "date": "2024-05-15",
+      "date_precision": "day",
+      "passage": "We must repeal this misguided rule and focus on creating more opportunities for American producers of oil and gas in order to bring down costs and reduce reliance on foreign governments.",
+      "note": "Quoted in their Senate press release on a resolution to overturn the BLM fluid mineral leasing rule.",
+      "subjects": [
+        "federal leasing",
+        "royalties",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1657,6 +1721,23 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.220Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"James Risch\" Idaho U.S. Senate oil gas drilling energy production: finished",
+        "7 pages listed, 4 opened, 3 would not open",
+        "blocked: https://www.risch.senate.gov/public/index.cfm/2022/5/risch-joins-efforts-to-increase-u-s-energy-production",
+        "blocked: https://www.risch.senate.gov/public/index.cfm/2023/1/risch-barrasso-introduce-legislation-to-prioritize-american-energy-production",
+        "blocked: https://www.risch.senate.gov/public/index.cfm/2024/7/risch-priorities-included-in-permitting-reform-bill-pass-committee"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -2502,6 +2502,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "08e58ecaa68b8fc66659be290fc73eec2a75d87eb8cd17df80bbe0e5608d7ba9",
+      "kind": "own-words",
+      "url": "https://www.denvergazette.com/?p=83042",
+      "date": "2024-07-17",
+      "date_precision": "day",
+      "passage": "If not, how can the agency be certain the drilling will not cause fractures and instability that threaten the mitigation strategies EPA has in place at LLSS?",
+      "note": "Denver Gazette quoting their July 2024 letter to EPA, as congressman, on proposed oil and gas wells near Aurora Reservoir. Signed paper.",
+      "subjects": [
+        "drilling near Superfund site",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a6c7841082f67eafd2e1b24307162fe3118e55764a1939c617a1641b3cfa5f97",
+      "kind": "own-words",
+      "url": "https://www.denvergazette.com/?p=83042",
+      "date": "2024-07-17",
+      "date_precision": "day",
+      "passage": "My office has further heard concerns regarding the safety of the Aurora Reservoir Dam and the reservoir itself; the impact of the CAP on compliance with EPA environmental standards, exposure to hazardous pollutants, and the 3-mile plume; and ensuring nothing threatens the work EPA has done to ensure continued access to safe, clean drinking water across the community",
+      "note": "Denver Gazette quoting their July 2024 letter to EPA, as congressman, on proposed oil and gas wells near Aurora Reservoir. Signed paper.",
+      "subjects": [
+        "drilling near Superfund site"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2587,6 +2628,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jason Crow\" Colorado Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

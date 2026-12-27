@@ -1386,6 +1386,109 @@
         "fetched_at": "2026-12-24T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "dd2e4b3ba513c5906fe801a93ba22daf3754d0fd2deec395345d370bf372a116",
+      "kind": "own-words",
+      "url": "https://www.oaoa.com/opinion/landgraf-defending-texas-energy/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This move would severely hamper oil and gas production in our region by impacting investment opportunities and increasing financial burdens for our energy industry.",
+      "note": "Odessa American column on federal ozone designation of the Permian Basin, as state representative.",
+      "subjects": [
+        "Permian Basin",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c97ce56efd2e144f094e476e5c0d9113ba45ef6db21568099c868ef17f0c2806",
+      "kind": "own-words",
+      "url": "https://www.oaoa.com/opinion/landgraf-defending-texas-energy/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This abrupt halt on new LNG export terminal permits wasn’t just a miscalculation; it’s a reckless gamble with our nation’s economic well-being.",
+      "note": "Odessa American column on the federal pause on LNG export approvals, as state representative.",
+      "subjects": [
+        "LNG permits",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ba040df6920b9c4b3d75850860e65724f7121302b57cc900e24502971c469b74",
+      "kind": "own-words",
+      "url": "https://www.oaoa.com/opinion/landgraf-defending-texas-energy/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Curtailing domestic production only empowers foreign regimes with questionable environmental and human rights records.",
+      "note": "Odessa American column on federal energy actions, as state representative.",
+      "subjects": [
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "28a37c172c6f39b9a9cd45a39e4f870dcd742cfebd5fc4c4c34ddef6a0d409b4",
+      "kind": "own-words",
+      "url": "https://www.aol.com/articles/watch-rep-brooks-landgraf-discusses-021207635.html",
+      "date": "2026-03-12",
+      "date_precision": "day",
+      "passage": "Instead of having to drill a new well to recover new hydrocarbons, whether it’s oil or natural gas, this bill allows operators to go down a well bore that’s already in existence, that’s already been drilled, and it incentivizes being able to have enhanced recovery operations for that well bore",
+      "note": "KMID/KPEJ interview on HB 3159, a severance tax break for restimulating inactive wells, as state representative.",
+      "subjects": [
+        "severance tax",
+        "oil and gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "44a8b25e93d296abd5b83ce07fce224c38dbc4998298e2a048c8be394693d188",
+      "kind": "own-words",
+      "url": "https://www.house.texas.gov/pdfs/newsletters/81/2019-Newsletter-10.21.2019.pdf",
+      "date": "2019-10",
+      "date_precision": "month",
+      "passage": "To do this, HJR 82 proposed an amendment to the Texas Constitution to dedicate 9% of the state’s oil and gas severance tax collections to the GROW Texas Fund.",
+      "note": "Their fall 2019 legislative newsletter on a proposed fund from oil and gas severance taxes, as state representative.",
+      "subjects": [
+        "severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1483,6 +1586,20 @@
       "found": 0,
       "at": "2026-12-24T06:41:46.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brooks Landgraf\" Texas state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

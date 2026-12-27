@@ -2308,6 +2308,69 @@
         "fetched_at": "2026-12-24T23:15:52.100Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "00fe12de936fb01578754156e8860a849aab86e00340e9dd4c1848c95b2d8a08",
+      "kind": "own-words",
+      "url": "https://emmer.house.gov/media-center/press-releases/icymi-emmer-cosponsors-resolution-to-recognize-american-oil-and-natural-gas",
+      "date": "2022-08-18",
+      "date_precision": "day",
+      "passage": "Domestic energy is essential to America’s national security and economic prosperity. Our domestic oil and natural gas reserves are important components of an all-of-the-above energy portfolio that will reduce costs for consumers, improve the reliability of our energy supply, and make our country energy independent once again.",
+      "note": "Their office's press release on a resolution supporting American oil and natural gas production, as U.S. Representative.",
+      "subjects": [
+        "oil and gas production",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ff232c1fd1d3a328870b47a58e699ee38470d61e7c02e2eb59f29f730a4a197d",
+      "kind": "own-words",
+      "url": "https://emmer.house.gov/media-center/press-releases/what-they-are-saying-emmer-minnesotans-celebrate-passage-of-lower-energy-costs-act",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "The core tenets of H.R. 1 are simple: lower costs for Americans, remove the bureaucratic red tape holding our energy industry back, and restore America's energy independence.",
+      "note": "Their office's release on House passage of the Lower Energy Costs Act, as U.S. Representative.",
+      "subjects": [
+        "energy independence",
+        "permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "46a44f683b74858ecfafd6175d501af93bc982064c6dc4e20030a4b5d729ecae",
+      "kind": "own-words",
+      "url": "https://emmer.house.gov/media-center/press-releases/making-america-an-energy-superpower",
+      "date": "2017-01-24",
+      "date_precision": "day",
+      "passage": "There is new hope we can get clearance for pipeline improvements from the North Dakota oilfields to the Port of Duluth bringing jobs and revenue to the state of Minnesota.",
+      "note": "Their statement on executive action on the Keystone XL and Dakota Access pipelines, as U.S. Representative.",
+      "subjects": [
+        "pipelines",
+        "oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2440,6 +2503,22 @@
       "found": 3,
       "at": "2026-12-24T23:15:52.100Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tom Emmer\" Minnesota Congress oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://emmer.house.gov/2022/3/emmer-fights-for-american-energy-independence",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/38894/tom-emmer/104/oil-and-gas"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

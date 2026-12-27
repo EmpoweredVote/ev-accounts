@@ -2502,6 +2502,109 @@
           "sha256": "38274900933ccd7c1e31532e908779e7150885ac8b0e3f946201c18f605f08be"
         }
       }
+    },
+    {
+      "id": "8e05014fb65e3185f2059e0f7a641d2147d0ed51b18d3491c330a376f5ad119b",
+      "kind": "own-words",
+      "url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-joins-merkley-huffman-to-get-the-federal-government-out-of-the-fossil-fuel-business",
+      "date": "2021-04-14",
+      "date_precision": "day",
+      "passage": "Ending drilling leases on our public lands will help do just that and will preserve these vital public entities for years to come. The federal government must lead by example and prioritize fighting climate change over the profits of oil and gas",
+      "note": "Senate office press release on Keep It in the Ground Act, as senator, about ending federal drilling leases.",
+      "subjects": [
+        "federal leases",
+        "public lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f5cee102541e03e75f4e0e3251168f11fc0bab0de2d4a7903e0990bd6f8eb46",
+      "kind": "own-words",
+      "url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-cardin-rebuke-trump-administrations-offshore-drilling-plan",
+      "date": "2018-01-09",
+      "date_precision": "day",
+      "passage": "Allowing drilling off our coasts directly threatens some of Maryland's key economic drivers, such as fishing and tourism, with the risk of an oil spill",
+      "note": "Senate office press release on Interior offshore drilling plan, as senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "220a8b62952dab13f3d83e54d4e2ce44ab3546cf8b1ea8b2ce458818d2e3487a",
+      "kind": "own-words",
+      "url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-cardin-rebuke-trump-administrations-offshore-drilling-plan",
+      "date": "2018-01-09",
+      "date_precision": "day",
+      "passage": "Offshore oil spills don't respect state boundaries and a spill off the coast of one state could easily do grave harm to another. With U.S. oil production at record high levels, this move is both reckless and unnecessary - and deeply unpopular.",
+      "note": "Senate office press release on Interior offshore drilling plan, as senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "05e499eef4ab6e3045623096a86aeebb6b5fb3862916aaae4628a9f8ababd984",
+      "kind": "own-words",
+      "url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-merkley-colleagues-press-interior-secretary-to-protect-the-arctic-from-new-oil-and-gas-drilling",
+      "date": "2020-02-20",
+      "date_precision": "day",
+      "passage": "Revising the IAP is unnecessary and threatens to sacrifice the Reserve as part of a larger push by the Trump administration to recklessly sell off America’s Arctic for oil and gas development without any regard for how it will harm the people who live in and near the Reserve, our climate, and the fish and wildlife that depend on the Arctic’s special places.",
+      "note": "Letter to Interior Secretary signed with other senators, on oil and gas in National Petroleum Reserve-Alaska. Signed paper.",
+      "subjects": [
+        "Arctic drilling",
+        "federal leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "30adf695afc63773354ff8f1c5f07f8c1b162d27d0a7d4fedc7e2fd3bff8012b",
+      "kind": "own-words",
+      "url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-carper-colleagues-urge-epa-to-strengthen-methane-actions",
+      "date": "2023-06-15",
+      "date_precision": "day",
+      "passage": "We urge you to swiftly finalize the proposed rules, with the addition of effective requirements to end wasteful routine flaring of gas, and rapidly implement the regulatory updates and financial support required under the Methane Emission Reduction Program in the Inflation Reduction Act.",
+      "note": "Letter to EPA Administrator signed with other senators, on methane rules for oil and gas production. Signed paper.",
+      "subjects": [
+        "methane rules",
+        "flaring"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2652,6 +2755,21 @@
       "found": 4,
       "at": "2026-12-23T03:26:29.090Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chris Van Hollen\" Maryland U.S. Senate oil gas drilling energy production: finished",
+        "6 pages listed, 5 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/6098/chris-van-hollen-jr/104/oil-and-gas"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

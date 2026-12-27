@@ -1506,6 +1506,68 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "652c31f427d8db451f1f5afbe24d0c67a4172ce30a56efe576f00c2463630f35",
+      "kind": "own-words",
+      "url": "https://www.senatoraricnesbitt.com/nesbitt-votes-for-resolution-urging-us-energy-independence-support-for-line-5/?print=1",
+      "date": "2022-03-09",
+      "date_precision": "day",
+      "passage": "“The policies of the Biden Administration and our own governor to crush domestic energy production are breaking the budgets of a growing number of Michiganders living paycheck to paycheck.",
+      "note": "Statement on their Senate site about a resolution on energy independence and Line 5, as senator.",
+      "subjects": [
+        "domestic energy production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9e1fc79ba36714b46a02c48003294c541c83da0e724cb7a97a334f944ccc538c",
+      "kind": "own-words",
+      "url": "https://www.wsjm.com/?p=184311",
+      "date": "2022-03-09",
+      "date_precision": "day",
+      "passage": "“One is our support of Line 5 and keeping Line 5 open, which means keeping these pipelines open and keeping American energy flowing through them,”",
+      "note": "Quoted by WSJM radio on the Senate energy independence resolution and Line 5, as senator.",
+      "subjects": [
+        "Line 5",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "69ef9d52c198cc19fc85f3717f3c3b90be00852aad25153af1fd4ddbedc3780b",
+      "kind": "own-words",
+      "url": "https://www.wsjm.com/?p=184311",
+      "date": "2022-03-09",
+      "date_precision": "day",
+      "passage": "“We’re calling on Governor Whitmer and Attorney General Dana Nessel to stop their lawsuits trying to shut that down.”",
+      "note": "Quoted by WSJM radio on Line 5 lawsuits, as senator.",
+      "subjects": [
+        "Line 5"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1718,6 +1780,20 @@
       "found": 2,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Aric Nesbitt\" Michigan state senator oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

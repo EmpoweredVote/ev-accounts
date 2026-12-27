@@ -1963,6 +1963,131 @@
         "fetched_at": "2026-12-27T00:20:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "adfdaaf055ab07ea7aa6975620e3d5ba6c6dff21cb6d6d426e65df42ef21af8f",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/about",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "From his position on the Senate Energy and Natural Resources Committee, Senator Hoeven is driving efforts to develop a thorough national energy plan, similar to the state’s EmPower North Dakota plan, to return the U.S. to energy dominance using both traditional and emerging energy resources.",
+      "note": "Senator's own office website 'About' page, on a national energy plan.",
+      "subjects": [
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4fe82a19899001f2c452d49557a2e45b6611686fe1e593aa8589ae1fd44711fc",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/about",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The senator’s work includes serving as the leading advocate for approving the Dakota Access pipeline and advancing measures to eliminate outdated and unnecessary regulations that prolong the approval process for new energy projects and discourage investment and innovation.",
+      "note": "Senator's own office website 'About' page, on the Dakota Access pipeline and energy project approvals.",
+      "subjects": [
+        "pipelines",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fa4e6d6368c6ee1a17bb8e678d9504da9fd2b5a4dea108317e163b4f9464509d",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/news/news-releases/hoeven-outlines-strategic-importance-of-us-energy-resources-need-to-develop-coal-oil-and-gas-reserves",
+      "date": "2024-01-19",
+      "date_precision": "day",
+      "passage": "Let’s make sure we have that energy here at home. Let’s not just be energy independent, but energy dominant.",
+      "note": "Senate floor remarks reported on hoeven.senate.gov, as U.S. Senator, about coal, oil and gas.",
+      "subjects": [
+        "energy dominance",
+        "coal oil gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fd42874c6229dbbac3a896dc96316315205eb512a4c4008e5a97d4d1078b4cd8",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/?p=11500",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "That’s why we need the Biden administration to reverse course on its harmful energy agenda and work with us to empower the U.S. to produce more energy with better environmental stewardship, like we’re doing in my home state.",
+      "note": "Press release on hoeven.senate.gov, as U.S. Senator, about U.S. energy production.",
+      "subjects": [
+        "more production",
+        "federal policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9368b222b4de842f5834c6aa8d5a47933e40cb1e8047dfdaf74c681a4ecf2a57",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/?p=10906",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Our vast taxpayer-owned energy reserves are a national strategic asset, ensuring our nation remains energy dominant.",
+      "note": "Press release on hoeven.senate.gov, as U.S. Senator, about federal access to energy reserves.",
+      "subjects": [
+        "federal lands",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "317252d533f0a42656a9a96778c51fd2d97845d0f736a1133e3b0b48c9affb79",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/?p=10906",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "There is a better approach, and it is taking the handcuffs off our energy producers and unleashing the full potential of our nation’s most valuable strategic asset – our abundant oil, gas and coal reserves.",
+      "note": "Press release on hoeven.senate.gov, as U.S. Senator, about oil, gas and coal reserves.",
+      "subjects": [
+        "oil gas coal",
+        "federal rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2020,6 +2145,20 @@
       "found": 4,
       "at": "2026-12-22T23:50:45.234Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Hoeven\" North Dakota U.S. Senate oil gas coal drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 6,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

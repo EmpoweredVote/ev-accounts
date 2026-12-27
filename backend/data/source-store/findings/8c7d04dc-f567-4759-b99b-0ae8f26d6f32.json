@@ -349,6 +349,69 @@
           "sha256": "9ff1be6a20b8038e28f7a91496a7b9bbafdd9f39d3cc4336a41d1962abc7947d"
         }
       }
+    },
+    {
+      "id": "2c2eeb6269c6ededf0c435cea838480ec46a4376ef81d2a2f28aa95c6d6c4531",
+      "kind": "own-words",
+      "url": "https://www.capeandislands.org/post/cape-rep-proposes-limiting-oil-and-gas-drilling-massachusetts-coast",
+      "date": "2019-01-11",
+      "date_precision": "day",
+      "passage": "And now it's at the same time that we are all jointly filing legislation in our respective states that ban offshore oil and gas exploration in our state waters.",
+      "note": "Interview transcript, WCAI/CAI, on their bill to ban offshore drilling off Massachusetts, as state representative.",
+      "subjects": [
+        "offshore drilling",
+        "ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a7c92f869e07835967f9ad6c37a7d6365f8544d5ea5cf46e67a50f96efe7acb6",
+      "kind": "own-words",
+      "url": "https://www.capeandislands.org/post/cape-rep-proposes-limiting-oil-and-gas-drilling-massachusetts-coast",
+      "date": "2019-01-11",
+      "date_precision": "day",
+      "passage": "And also in some cases, at least in the case of myself, I ban any stored on-land infrastructure that supports offshore drilling and exploration in state waters as well.",
+      "note": "Interview transcript, WCAI/CAI, on their offshore drilling bill, as state representative.",
+      "subjects": [
+        "offshore drilling",
+        "infrastructure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "62e22ba2e7ce0c466b248e4c01478cdce1bf6ef02e311376b002bc53ea833200",
+      "kind": "own-words",
+      "url": "https://www.capeandislands.org/post/cape-rep-proposes-limiting-oil-and-gas-drilling-massachusetts-coast",
+      "date": "2019-01-11",
+      "date_precision": "day",
+      "passage": "Well, I want to be really clear. My position is not that we are opposed to all energy production and exploration in the ocean.",
+      "note": "Interview transcript, WCAI/CAI, on offshore drilling and offshore wind, as state representative.",
+      "subjects": [
+        "offshore drilling",
+        "offshore wind"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -451,6 +514,21 @@
       "found": 0,
       "at": "2026-12-24T09:16:55.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dylan Fernandes\" Massachusetts state senator oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://capecod.com/?p=240556"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

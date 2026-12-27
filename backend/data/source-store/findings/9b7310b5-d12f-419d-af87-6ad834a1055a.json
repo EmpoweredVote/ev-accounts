@@ -736,6 +736,26 @@
           "sha256": "8905adf6b6d82632b889a794546e044dd6b534e9519b9ff96b60c579b4ecf860"
         }
       }
+    },
+    {
+      "id": "b16b613a7f4aed777b6d9ca965faa37c99482bcfe8d0d03987406202c186c71f",
+      "kind": "own-words",
+      "url": "https://ag.state.mn.us/Office/Communications/2025/05/09_EnergyEmergency.asp",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "passage": "“Once again, President Trump has unlawfully exceeded his authority, this time by fabricating a national emergency to bypass laws he disagrees with,”",
+      "note": "Quoted in Minnesota AG press release on the president's energy emergency declaration, as Attorney General.",
+      "subjects": [
+        "energy emergency"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -884,6 +904,22 @@
       "found": 0,
       "at": "2026-12-24T18:00:00Z",
       "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Keith Ellison\" Minnesota Attorney General oil gas drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/38982/keith-ellison/104/oil-and-gas?p=1&s=date",
+        "blocked: https://votesmart.org/candidate/public-statements/38982/keith-ellison/29/energy?p=1&s=date"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

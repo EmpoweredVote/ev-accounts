@@ -1478,6 +1478,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0f56867ee9b839dbd0a21f47f95efeefa6664570761131b1a25d8197ab012c16",
+      "kind": "own-words",
+      "url": "https://www.cotton.senate.gov/news/press-releases/2017/03/28/cotton-statement-on-executive-order-promoting-energy-independence-and-economic-growth",
+      "date": "2017-03-28",
+      "date_precision": "day",
+      "passage": "Now we can get back to creating more American-made energy and good-paying jobs for Arkansas families.",
+      "note": "Cotton Senate press release on the President's energy independence executive order, as Senator.",
+      "subjects": [
+        "American energy",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1556,6 +1577,22 @@
       "found": 6,
       "at": "2026-12-23T03:26:29.052Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tom Cotton\" Arkansas U.S. Senate oil gas drilling energy production: finished",
+        "6 pages listed, 4 opened, 2 would not open",
+        "blocked: https://www-ak-ms.foxnews.com/politics/tom-cotton-puts-biden-notice-demanding-answers-draining-nations-oil-stockpile.print",
+        "blocked: https://www.cotton.senate.gov/news/videos/watch/october-29-2025-cotton-qanda-at-energy-and-natural-resources-committee-hearing"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

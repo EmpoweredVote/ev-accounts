@@ -820,6 +820,26 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "115a26d1dbe7443144271ff897cbd571c905fb106956ed51139a9e2aa1e34961",
+      "kind": "own-words",
+      "url": "https://krsl.com/sites/default/files/2021-01/Rep%20Waymaster%20Newsletter%201-15-21.pdf",
+      "date": "2021-01",
+      "date_precision": "month",
+      "passage": "This bill would combine the two funds that can be used to plug abandoned oil and gas wells into one.",
+      "note": "Their legislative newsletter on a bill they introduced about abandoned oil and gas well plugging funds, as official.",
+      "subjects": [
+        "abandoned wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -988,6 +1008,21 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Troy Waymaster\" Kansas state representative oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://hayspost.com/posts/5e39ef5e7d7daa72b30ec7bc"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

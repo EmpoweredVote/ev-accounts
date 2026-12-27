@@ -3481,6 +3481,110 @@
           "sha256": "b0728ca6e7237cbf006998a2fe438435ce783fc63a4826ce9eaa299aaf6d024d"
         }
       }
+    },
+    {
+      "id": "5cc0a0a4ee85c473ee3e1447323a922b720f089e2a4569fa7b8fe8f1e7068de6",
+      "kind": "own-words",
+      "url": "https://clayhiggins.house.gov/2017/04/28/rep-higgins-issues-statement-trump-executive-order-expand-offshore-drilling",
+      "date": "2017-04-28",
+      "date_precision": "day",
+      "passage": "It’s refreshing to have a President who understands that the federal government should be a partner -not a predator- of the oil and gas industry.",
+      "note": "Statement on their House site on executive order to expand offshore drilling, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f3cb64604813c4e1761b431f2d3189b06d16ba38d53668859d08e942932ebee0",
+      "kind": "own-words",
+      "url": "https://clayhiggins.house.gov/2019/09/12/higgins-votes-no-3-democrat-bills-designed-cripple-american-oil-gas-production",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "passage": "Banning energy exploration in these areas threatens millions of American jobs, makes the United States more dependent on foreign oil, and jeopardizes our national security.",
+      "note": "Statement on their House site on their votes against bills banning leasing in Atlantic, Pacific, Arctic Refuge and Gulf areas.",
+      "subjects": [
+        "leasing bans",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ec802b74c80ae04cd64e6c771f65318d55541bb37e477090a1e83c239f7b6bd9",
+      "kind": "own-words",
+      "url": "https://clayhiggins.house.gov/2019/07/26/higgins-la-delegation-denounce-coercive-efforts-stall-oil-and-gas-production",
+      "date": "2019-07-26",
+      "date_precision": "day",
+      "passage": "I’m proud to have worked alongside President Trump to unleash America’s energy-producing potential, and I want to see that potential realized in Louisiana.",
+      "note": "Statement on their House site about a resolution on oil and gas production in Louisiana.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "677669fc9ec31c035855788c0652a39d7b40c454c6e126808332adaa1b1fbf12",
+      "kind": "own-words",
+      "url": "https://clayhiggins.house.gov/2023/04/03/op-ed-bidens-anti-american-energy-policies-have-hurt-america/",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "passage": "H.R. 1 repeals Biden’s $6 billion natural gas tax, reverses the harmful royalty rate hike on offshore energy production, and streamlines the approval of new energy infrastructure and development. Our bill forces the Biden Administration to resume lease sales on federal lands and waters and fully capitalize on America’s energy potential.",
+      "note": "Their op-ed in American Press on H.R. 1, as U.S. Representative.",
+      "subjects": [
+        "lease sales",
+        "royalties",
+        "natural gas tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9f1510d4bb8d6cfd0c4c45cef872abf1495ea87770e5f0cd08e989c47c0c4396",
+      "kind": "own-words",
+      "url": "https://clayhiggins.house.gov/2023/04/03/op-ed-bidens-anti-american-energy-policies-have-hurt-america/",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "passage": "During my time in Congress, I have supported many bills to override the Biden Administration’s war on oil and gas and help expand U.S. energy production.",
+      "note": "Their op-ed in American Press on energy production, as U.S. Representative.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3546,6 +3650,20 @@
       "found": 5,
       "at": "2026-12-23T08:23:22.238Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Clay Higgins\" Louisiana Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

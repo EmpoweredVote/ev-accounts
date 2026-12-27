@@ -3857,6 +3857,88 @@
           "sha256": "04ef7c93527c32f5a489b2c59fa10e294b00c86a355989429b6a0772f3bac5af"
         }
       }
+    },
+    {
+      "id": "c9b0a03f6e7d1d6081ebde6f7dfec188f11e4fcdb7c64a1f5bd24c62012b6b0e",
+      "kind": "own-words",
+      "url": "https://lofgren.house.gov/issues/energy-and-environment/environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Zoe strongly opposes new proposals to permit offshore drilling anywhere off the California coast and has fought efforts to weaken the moratorium that protects our coastal and marine treasures.",
+      "note": "Lofgren House office website, environment issues page, on offshore drilling off California.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8e5e87aff16332c4f5331f353bc78944fd6036dfce3e60f14448b336c1191b70",
+      "kind": "own-words",
+      "url": "https://lofgren.house.gov/media/press-releases/lofgren-joins-california-lawmakers-condemning-trumps-plan-allow-oil-drilling",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "passage": "We stand united with the overwhelming majority of Californians who fundamentally oppose any proposal that would expand offshore drilling and risk our state’s invaluable, ecologically unique coast,",
+      "note": "Letter to the President and Interior Secretary from California House and Senate members, which they joined, on the offshore oil and gas leasing plan. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "67a4cdd24a6e6e8cdf94667a4b9eee878f03c83a7ec5c5f98f68f443f645d679",
+      "kind": "own-words",
+      "url": "https://lofgren.house.gov/media/press-releases/lofgren-joins-over-100-lawmakers-demanding-trump-reverse-plan-open-new",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "The United States already leads the world in oil and gas production. The industry currently holds more than 2,000 offshore leases covering over 12 million acres of federal waters —yet fewer than 500 of those leases are actively producing oil and gas,",
+      "note": "Letter from over 100 lawmakers, which they joined, to the President and Interior Secretary on new offshore oil and gas leases. Signed paper.",
+      "subjects": [
+        "offshore leasing",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a0a990f69029a60e04adcb7df3d88c3656e23c9a2ed4c92878b10517e93701c4",
+      "kind": "own-words",
+      "url": "https://lofgren.house.gov/media/press-releases/lofgren-joins-over-100-lawmakers-demanding-trump-reverse-plan-open-new",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "There is no justification for opening vast swaths of our oceans to leasing when existing leases remain largely unused, while imposing mounting environmental and economic costs on coastal communities.",
+      "note": "Same letter of over 100 lawmakers, which they joined, on new offshore oil and gas leases. Signed paper.",
+      "subjects": [
+        "offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3918,6 +4000,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Zoe Lofgren\" California Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

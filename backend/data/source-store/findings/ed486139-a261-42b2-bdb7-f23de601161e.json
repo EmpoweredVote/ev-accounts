@@ -906,6 +906,27 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "12a2e9352bd4836d82d2d2790d65a2f711c1cd226c9a90c07cb11815008f2ef0",
+      "kind": "own-words",
+      "url": "https://www.wgcu.org/2019-03-04/senate-fracking-bill-draws-criticism",
+      "date": "2019-03",
+      "date_precision": "month",
+      "passage": "So, I’m open to suggestions on how we could make that process safer for that natural environment.",
+      "note": "Quoted by News Service of Florida on a Senate fracking ban bill and oil drilling in the Everglades, as committee chair.",
+      "subjects": [
+        "fracking",
+        "Everglades drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1049,6 +1070,21 @@
       "found": 1,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ben Albritton\" Florida state senator oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://floridianpress.com/2019/03/senate-fracking-bill-draws-criticism/amp"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

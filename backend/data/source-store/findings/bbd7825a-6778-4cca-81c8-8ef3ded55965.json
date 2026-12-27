@@ -2178,6 +2178,87 @@
           "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
         }
       }
+    },
+    {
+      "id": "94942706f8167665b70cafba1aced4fb80149bbf33cd5e1d7a31f2f7bce09ff5",
+      "kind": "own-words",
+      "url": "https://a60.asmdc.org/press-releases/20240926-statement-assemblymember-dr-corey-jackson-voting-yes-assembly-committee",
+      "date": "2024-09-26",
+      "date_precision": "day",
+      "passage": "These bills offer a balanced approach to addressing California’s gasoline supply needs, aiming to increase the availability of petroleum products while ensuring our communities are protected from the harmful impacts of the fossil fuel industry.",
+      "note": "Statement on their official Assembly website, as Assemblymember, on petroleum and gasoline supply bills.",
+      "subjects": [
+        "petroleum supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e6d47b391898d4f7cbabc8bc38b758ea0792c6d49a2d22ce2c66e4a0fcb4940b",
+      "kind": "own-words",
+      "url": "https://a60.asmdc.org/press-releases/20240926-statement-assemblymember-dr-corey-jackson-voting-yes-assembly-committee",
+      "date": "2024-09-26",
+      "date_precision": "day",
+      "passage": "The bills passed today aim to reduce gasoline costs by increasing supply, while also setting safeguards for the environment and public health.",
+      "note": "Statement on their official Assembly website, as Assemblymember, on gasoline supply bills.",
+      "subjects": [
+        "gasoline supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a1bd6e2ac19066f11bb0c9791d354589fe8eb2d8825cbb15bc356f167d4dcf8c",
+      "kind": "own-words",
+      "url": "https://jackson.asmdc.org/press-releases/20240926-statement-assemblymember-dr-corey-jackson-voting-yes-assembly-committee",
+      "date": "2024-09-26",
+      "date_precision": "day",
+      "passage": "These bills offer a balanced approach to addressing California’s gasoline supply needs, aiming to increase the availability of petroleum products while ensuring our communities are protected from the harmful impacts of the fossil fuel industry.",
+      "note": "Jackson statement on their Assembly site about a vote in the Petroleum and Gasoline Supply committee, as Assemblymember.",
+      "subjects": [
+        "petroleum supply",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c25394c7f3db82c8682124b5bfc0d5121555452637bdd008bfa836e1cef703ce",
+      "kind": "own-words",
+      "url": "https://jackson.asmdc.org/press-releases/20240926-statement-assemblymember-dr-corey-jackson-voting-yes-assembly-committee",
+      "date": "2024-09-26",
+      "date_precision": "day",
+      "passage": "The bills passed today aim to reduce gasoline costs by increasing supply, while also setting safeguards for the environment and public health.",
+      "note": "Jackson statement on their Assembly site about a vote in the Petroleum and Gasoline Supply committee, as Assemblymember.",
+      "subjects": [
+        "petroleum supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2328,6 +2409,20 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Corey Jackson\" California state representative oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

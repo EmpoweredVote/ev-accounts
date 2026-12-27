@@ -3234,6 +3234,90 @@
         "fetched_at": "2026-12-23T08:13:06Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0b383f0fdc9bc9e2aee7873a0aa24a37f7659537c87c556ba8a5c20ecf335c5c",
+      "kind": "own-words",
+      "url": "https://adamsmith.house.gov/news/press-releases/smith-opposes-resources-committee-energy-plan",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The bill passed out of the Resources Committee continues our country's dependence on fossil fuels and ignores any reasonable, balanced approach to resolve the energy crisis,",
+      "note": "Press release on adamsmith.house.gov on HR 2436, the Energy Security Act, as U.S. Representative.",
+      "subjects": [
+        "fossil fuels",
+        "public lands leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ee10d7dbef9e318f35f006e316f151ff6f17c51253541df19e7932fa2884f6f9",
+      "kind": "own-words",
+      "url": "https://adamsmith.house.gov/news/press-releases/smith-opposes-resources-committee-energy-plan",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The high price of energy ought to be incentive enough for businesses to drill for natural gas and oil on public lands,",
+      "note": "Press release on adamsmith.house.gov on royalty relief in HR 2436, as U.S. Representative.",
+      "subjects": [
+        "royalties",
+        "public lands drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5335d046ec528786f23d52389a15ef6d90f4d567dbafbaf378d8a09648abd1a7",
+      "kind": "own-words",
+      "url": "https://adamsmith.house.gov/news/press-releases/smith-opposes-resources-committee-energy-plan",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I certainly don't believe we should cheat the taxpayer by not charging fair market value for the resources on our public lands.",
+      "note": "Press release on adamsmith.house.gov on royalty relief in HR 2436, as U.S. Representative.",
+      "subjects": [
+        "royalties",
+        "public lands drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2b7dd750e29b17ecf2b7d74d308bbadb136a910e7a50cbfe862747e8503ebddc",
+      "kind": "own-words",
+      "url": "https://adamsmith.house.gov/news/press-releases/smith-opposes-resources-committee-energy-plan",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Simply authorizing more drilling on our public lands without relieving the congestion we already have in our energy infrastructure doesn't make sense.",
+      "note": "Press release on adamsmith.house.gov on HR 2436 and an Alaska gas pipeline alternative, as U.S. Representative.",
+      "subjects": [
+        "public lands drilling",
+        "natural gas pipeline"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3288,6 +3372,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Adam Smith\" Washington Congress oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/845/adam-smith/104/oil-and-gas?p=1&s=date"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -477,6 +477,69 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9ed4e0fc7ed45c6dfa5bb911340765eb2dddbda17e7753fca10a6bace2f470dc",
+      "kind": "own-words",
+      "url": "https://portal.ct.gov/ag/press-releases/2025-press-releases/attorney-general-tong-challenges-trump-fake-energy-emergency",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "This is Donald Trump’s go-to strategy—proclaim a fake emergency to seize power he does not have. Connecticut families desperately need relief from high energy costs, but Trump’s actions here will only make that worse while enriching fossil fuel industry profits and inflicting permanent damage to our land and climate. We are suing today to block this frivolous order, and to stop all illegal permitting pursuant to it",
+      "note": "Connecticut AG press release on suit over the federal energy emergency order and permitting, as attorney general.",
+      "subjects": [
+        "energy emergency",
+        "permitting",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7aeb1c3304c7334036d3fcfeb94d2a4bf266b8a44154cf0ec4044d17d9a99ea2",
+      "kind": "own-words",
+      "url": "https://portal.ct.gov/ag/press-releases/2025-press-releases/attorney-general-tong-statement-regarding-trump-executive-order-on-behalf-of-fossil-fuel-industry",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "Nothing in this order would save Connecticut families one cent on our energy bills. The reality is, burning coal is expensive and dirty, and it’s been phased out because it just doesn’t make any sense.",
+      "note": "Connecticut AG press release statement on federal executive orders reviving coal power, as attorney general.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "21792b2d19a1978645f491dc0e8b18920b1caaec1df12805170b17791d5408c5",
+      "kind": "own-words",
+      "url": "https://portal.ct.gov/ag/press-releases/2021-press-releases/ag-tong-urges-congress-to-void-rule-eliminating-key-limits-on-dangerous-pollutants",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "passage": "Congress should act immediately under the Congressional Review Act to protect clean air and our health",
+      "note": "Connecticut AG press release urging Congress to void the rule removing methane limits on oil and gas facilities, as attorney general.",
+      "subjects": [
+        "methane limits",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -548,6 +611,20 @@
       "found": 5,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"William Tong\" Connecticut Attorney General oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

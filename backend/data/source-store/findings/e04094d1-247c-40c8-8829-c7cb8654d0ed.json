@@ -1467,6 +1467,89 @@
         "fetched_at": "2026-12-27T01:25:46.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e067a29944aa5f9eed252c9ed4894807d7bdf523dd83d811513dec1ad0d16f1a",
+      "kind": "own-words",
+      "url": "https://mcclain.house.gov/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I am fighting to move our country towards energy independence. The only way to achieve this is by taking an “any and all” approach.",
+      "note": "McClain's House office energy issues page, as U.S. Representative.",
+      "subjects": [
+        "energy independence",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "596d46051064def0d9b873985e8562a49985aff6f1ca8974b81a0b5e525be126",
+      "kind": "own-words",
+      "url": "https://mcclain.house.gov/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Congress must pass laws that promote domestic production of this abundant resource to help lower energy costs for all Americans.",
+      "note": "McClain's House office energy issues page on domestic energy production, as U.S. Representative.",
+      "subjects": [
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1aeb0068eab1f453f2d1f1abbea80de08ee8e11e356d9398237a093590a17c7b",
+      "kind": "own-words",
+      "url": "https://mcclain.house.gov/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "One of the fastest ways to begin stemming the rising costs of energy is by completing the construction of the Keystone XL pipeline.",
+      "note": "McClain's House office energy issues page on the Keystone XL pipeline, as U.S. Representative.",
+      "subjects": [
+        "pipelines",
+        "oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a40d28b01218a078583b8538c3b193e5c5ed88f2ec090db046ac5fccb4d9d448",
+      "kind": "own-words",
+      "url": "https://www.gop.gov/?p=889",
+      "date": "2025-02-09",
+      "date_precision": "day",
+      "passage": "House Republicans are working to unleash America’s energy potential, utilize our resources to restore America’s energy dominance, and ultimately lower energy costs for the American people.",
+      "note": "McClain's statement on House passage of a bill barring a presidential halt to hydraulic fracturing, as Republican Conference Chairwoman.",
+      "subjects": [
+        "fracking",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1517,6 +1600,20 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.228Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lisa McClain\" Michigan Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -513,6 +513,27 @@
           "sha256": "f7914dfe4caaa374a82227437ab751e2c4f41f3de6a09ef521ac6e13582f396f"
         }
       }
+    },
+    {
+      "id": "e50b81ef929a961fafc38f05191604a3a0b1fd80bee9b1be10908d35d0e3cc0d",
+      "kind": "own-words",
+      "url": "https://www.sheehy.senate.gov/news/press-releases/sheehy-statement-on-president-trump-protecting-bull-mountains-mine-and-montana-jobs/",
+      "date": "2025-06-06",
+      "date_precision": "day",
+      "passage": "Thanks to the Trump Administration for protecting Montana jobs, unleashing our resource economy, and making energy affordable, accessible, and reliable again. Coal keeps the lights on, and this America First, commonsense move helps secure a stronger future for every Montana family,",
+      "note": "Senator Sheehy's press release on federal approval of the Bull Mountains coal mine plan modification.",
+      "subjects": [
+        "coal mining",
+        "Bull Mountains mine"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -576,6 +597,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tim Sheehy\" Montana U.S. Senate oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://www.washingtontimes.com/news/2026/sep/23/montana-energy-back-better-ever/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

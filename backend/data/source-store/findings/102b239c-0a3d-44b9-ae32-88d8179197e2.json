@@ -1145,6 +1145,49 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "aabb54ac664e29436ebf095c35de22d1c2701830b27ffa0b4cbab59c832267eb",
+      "kind": "own-words",
+      "url": "https://www.young.senate.gov/newsroom/press-releases/young-statement-on-russian-oil-ban-announcement",
+      "date": "2022-03",
+      "date_precision": "month",
+      "passage": "Before turning to brutal regimes like Iran or Venezuela to replace Russian oil, we should open the spigot on American energy. Through smart energy production, we can fulfill our domestic needs while simultaneously exporting oil and gas to our allies and decreasing their dependence on Russian energy.",
+      "note": "Senator Young's press release on the Russian oil import ban, about American oil and gas production.",
+      "subjects": [
+        "oil and gas production",
+        "exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "59a64f6c0fe981e7ecc863a24a0cda4f5d873b9642682e5768cd41d34e700f6b",
+      "kind": "own-words",
+      "url": "https://www.young.senate.gov/newsroom/press-releases/young-statement-on-russian-oil-ban-announcement",
+      "date": "2022-03",
+      "date_precision": "month",
+      "passage": "I urge the Administration to reverse its policies of the past fourteen months that have led to steadily increasing domestic energy prices and take sensible steps like reopening the Keystone pipeline and eliminating restrictions on U.S. oil and gas production. The price increases facing every American at the pump can be mitigated by accelerating production of our domestic energy resources.",
+      "note": "Senator Young's press release on the Russian oil import ban, about restrictions on oil and gas production.",
+      "subjects": [
+        "federal limits",
+        "Keystone pipeline",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1199,6 +1242,21 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.223Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Todd Young\" Indiana U.S. Senate oil gas coal drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/120345/todd-young/104/oil-and-gas?p=1&s=date"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1330,6 +1330,26 @@
         "fetched_at": "2026-12-24T05:37:09.626Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ba7709ea69b09df2b3a20aac0c3c69edc4b5c519aa518b4dbfc5cbb7e2d2cbca",
+      "kind": "own-words",
+      "url": "https://www.senate.state.oh.us/members/kyle-koehler/news/koehler-supports-21st-century-energy-policy-passed-by-senate",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Senate Bill 2 not only provides much-needed change in Ohio's energy industry, but most importantly, it finally puts to bed the bailouts of coal plants outside of Ohio and other incentives that were part of the entire House Bill 6 scandal,\" Senator Koehler said.",
+      "note": "Ohio Senate site, on Senate Bill 2 and coal plant bailouts, as state senator.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1411,6 +1431,22 @@
       "found": 1,
       "at": "2026-12-24T05:37:09.626Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kyle Koehler\" Ohio state senator oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://thestarnewsnetwork.com/2022/12/09/ohio-state-senate-passes-bill-recognizing-natural-gas-as-green-energy-facilitating-drilling-on-state-lands",
+        "blocked: https://ballotpedia.org/Kyle_Koehler"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

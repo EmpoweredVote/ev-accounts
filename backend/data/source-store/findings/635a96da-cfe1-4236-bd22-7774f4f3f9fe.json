@@ -1285,6 +1285,48 @@
         "fetched_at": "2026-12-27T00:20:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "890b5a3b5c7d32aaeaabdc9683114f41f0ed14cf3e36389ed88709ff706b8c3c",
+      "kind": "own-words",
+      "url": "https://www.jsumsnews.com/house-energy-chair-cockerham-sees-lucrative-research-jobs-profits-from-offshore-drilling/",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "passage": "I was really happy in 2017 when our president said we’re going to expand our offshore oil and drilling. Then, in July 2018, we saw a draft of the plan. It encompasses our Gulf of Mexico. I’m excited about the potential for offshore drilling with increased revenue and jobs for the state of Mississippi",
+      "note": "JSU Newsroom report of their remarks at the Mississippi Economic Council's Legislative Scrambler, as House Energy Committee chair, on offshore drilling.",
+      "subjects": [
+        "offshore drilling",
+        "Gulf of Mexico"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94b5587986f24093016c78d86f8b174edd2b402f4b651258e2b2ccb2aa5c961e",
+      "kind": "own-words",
+      "url": "https://www.jsumsnews.com/house-energy-chair-cockerham-sees-lucrative-research-jobs-profits-from-offshore-drilling/",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "passage": "We’re at the pinnacle in energy in Mississippi, and we don’t want to lose sight and focus,",
+      "note": "JSU Newsroom report of their remarks at the Mississippi Economic Council's Legislative Scrambler, as House Energy Committee chair, on energy.",
+      "subjects": [
+        "oil and gas",
+        "energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1485,6 +1527,21 @@
       "found": 0,
       "at": "2026-12-24T09:32:12.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Angela Cockerham\" Mississippi state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://www.jsumsnews.com/?p=34689"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

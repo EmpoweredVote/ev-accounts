@@ -298,6 +298,69 @@
           "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
         }
       }
+    },
+    {
+      "id": "b4c107a392d1f81aaad2a2e0f433832d1495cfa7d21740eb4b7015f3f87e9466",
+      "kind": "own-words",
+      "url": "https://www.adn.com/politics/alaska-legislature/2026/11/02/unopposed-sitka-state-senator-tops-campaign-fundraising-in-month-before-election/",
+      "date": "2026-11",
+      "date_precision": "month",
+      "passage": "“I represent the state, and we’re the landowner and the subsurface owner,” Stedman said.",
+      "note": "Quoted in Anchorage Daily News on oil and gas taxes, as state senator.",
+      "subjects": [
+        "oil taxes",
+        "state-owned resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8d8b18fe1c2850460a6931b3e5d95940ba0e7d3e98662009e00c007c667b2b9a",
+      "kind": "own-words",
+      "url": "https://www.adn.com/politics/alaska-legislature/2026/11/02/unopposed-sitka-state-senator-tops-campaign-fundraising-in-month-before-election/",
+      "date": "2026-11",
+      "date_precision": "month",
+      "passage": "giving billions of dollars away in credits and getting nothing back.",
+      "note": "Quoted in Anchorage Daily News on their view of the 2013 oil tax law (Senate Bill 21), as state senator.",
+      "subjects": [
+        "oil taxes",
+        "tax credits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a8e401b385fdf6479b7afae7dc791da807ecd1170de29570a38568a7b8132eaf",
+      "kind": "own-words",
+      "url": "https://www.adn.com/politics/alaska-legislature/2026/11/02/unopposed-sitka-state-senator-tops-campaign-fundraising-in-month-before-election/",
+      "date": "2026-11",
+      "date_precision": "month",
+      "passage": "“My concern is if oil production goes up and revenue goes down, it’s going to be very difficult to explain to the public,” Stedman said.",
+      "note": "Quoted in Anchorage Daily News on the oil severance tax structure, as state senator.",
+      "subjects": [
+        "oil taxes",
+        "severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -434,6 +497,20 @@
       "found": 0,
       "at": "2026-12-24T10:34:43.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bert Stedman\" Alaska state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

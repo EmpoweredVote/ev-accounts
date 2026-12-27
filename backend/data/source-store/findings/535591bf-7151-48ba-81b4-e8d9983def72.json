@@ -2048,6 +2048,90 @@
           "sha256": "008eab5d28d20ba5d9c6d18385c0030515996fe901db26019b4750ca2167cf1c"
         }
       }
+    },
+    {
+      "id": "02d964a9704f7d577cdf02b4d38dc8ff9dccc440e08b71ac01fb84963bd98c4b",
+      "kind": "own-words",
+      "url": "https://www.bennet.senate.gov/2024/03/29/press-releases-id-c19d1098-b22a-4a38-9308-3ffd286951a1/",
+      "date": "2024-03-29",
+      "date_precision": "day",
+      "passage": "I’m glad BLM followed our state’s example and is taking steps to cut down on these wasteful practices on our public and Tribal lands.",
+      "note": "Bennet press release on bennet.senate.gov, on the BLM rule on venting and flaring from oil and gas operations, as senator.",
+      "subjects": [
+        "venting and flaring",
+        "public lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e7eab2ee9959c0b6363f40159cce532d4f67057319149087e55e851d4a33435a",
+      "kind": "own-words",
+      "url": "https://www.bennet.senate.gov/2024/04/04/press-releases-id-5cd925ef-5e30-45d7-9dd8-a5bccea92add/",
+      "date": "2024-04-04",
+      "date_precision": "day",
+      "passage": "We urge your Administration to finalize pending regulations to modernize the Federal oil and gas leasing system by the end of April.",
+      "note": "Letter to President Biden signed by Bennet and colleagues, on the BLM onshore oil and gas leasing rule, as senator. Signed paper.",
+      "subjects": [
+        "federal leasing",
+        "bonding"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1283ee39684f9836af9f6c383812a43c114b935163aff25525588e406fc2828f",
+      "kind": "own-words",
+      "url": "https://www.bennet.senate.gov/2023/10/26/press-releases-id-4b67b241-54fb-410a-a824-4f6b6d73bc21",
+      "date": "2023-10-26",
+      "date_precision": "day",
+      "passage": "Bonding reform is essential to fix this broken system and help ensure that companies – not taxpayers – bear the costs for cleaning up drilling sites on our public lands.",
+      "note": "Letter to Interior Secretary and BLM Director signed by Bennet and colleagues, on oil and gas bonding, as senator. Signed paper.",
+      "subjects": [
+        "bonding",
+        "public lands drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7d066b06975786a2931248b0f9c9b0369b446ee4a8be921e2ac538d3e3ef946a",
+      "kind": "own-words",
+      "url": "https://www.bennet.senate.gov/?p=7326",
+      "date": "2021-09-23",
+      "date_precision": "day",
+      "passage": "As your agency moves to strengthen requirements for new oil and gas facilities and begins the process of addressing existing sources, we urge you to look to Colorado.",
+      "note": "Letter to EPA led by Bennet, on methane standards for oil and gas, as senator. Signed paper.",
+      "subjects": [
+        "methane rules",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2147,6 +2231,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michael Bennet\" Colorado U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1092,6 +1092,47 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a4c85bd07ffcb85484079c1ff4b57258d6101fa453ee204bf4e1ee3167710830",
+      "kind": "own-words",
+      "url": "https://www.senatorstevesantarsiero.com/category/climate/",
+      "date": "2021-02-25",
+      "date_precision": "day",
+      "passage": "I applaud the Delaware River Basin Commission (DRBC) on its historic vote today to protect our environment and public health by banning high-volume hydraulic fracturing. I will work to ensure this resolution is implemented here in Pennsylvania and is upheld in the courts.",
+      "note": "Their senate site statement on the DRBC fracking ban vote, as senator.",
+      "subjects": [
+        "fracking ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "de458131646c2613fb51b75869f038887ca2ba14fe2cfcc9e0199671cb8eebc1",
+      "kind": "own-words",
+      "url": "https://www.senatorstevesantarsiero.com/category/climate/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "“Methane emissions – especially those from oil and gas activities – are shown to have accelerated climate change significantly,”",
+      "note": "Their senate site, on regulating methane from oil and gas, as senator.",
+      "subjects": [
+        "methane",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1257,6 +1298,21 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Steven Santarsiero\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://legiscan.com/PA/sponsors/SB581/2023"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

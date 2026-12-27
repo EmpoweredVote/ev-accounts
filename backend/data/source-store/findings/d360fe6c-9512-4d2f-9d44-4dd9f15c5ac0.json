@@ -1611,6 +1611,26 @@
         "fetched_at": "2026-12-24T05:37:09.622Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "48a5433aa03fdbe2b393793246bea00b4d75be357c5fd2a5554e8695e0f35b9d",
+      "kind": "own-words",
+      "url": "https://www.denvergazette.com/2022/10/14/2022-colorado-general-election-guide-state-senate/",
+      "date": "2022-10-14",
+      "date_precision": "day",
+      "passage": "I fully support an approach that responsibly transitions from fossil fuels to renewable energy sources.",
+      "note": "Denver Gazette 2022 general election guide, candidate's answer on energy and climate, as state senate candidate.",
+      "subjects": [
+        "transition from fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1719,6 +1739,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nick Hinrichsen\" Colorado state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -275,6 +275,26 @@
         "fetched_at": "2026-12-24T04:43:38Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "801aeb72a1f1704f44a2709bf8d5c0605349b369ae8d2b678267d405b7b64e80",
+      "kind": "own-words",
+      "url": "https://www.utbb.org/blog/senate-district-s-candidate-questionnaire-responses",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Alaska is a resource development state with the long-held mentality of overlooking climate change.",
+      "note": "Their answer to United Tribes of Bristol Bay Senate District S questionnaire, on fossil fuel revenue and climate, as candidate.",
+      "subjects": [
+        "resource development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -408,6 +428,21 @@
       "found": 0,
       "at": "2026-12-24T10:34:43.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bryce Edgmon\" Alaska state representative oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://alaskabeacon.com/2025/01/10/state-lawmakers-plan-to-continue-to-focus-on-the-need-for-new-cook-inlet-natural-gas/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

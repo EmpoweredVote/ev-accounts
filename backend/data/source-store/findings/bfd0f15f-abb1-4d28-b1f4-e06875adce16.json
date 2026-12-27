@@ -2531,6 +2531,26 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b1676fd407ff0c913331616ca82970b528bca309b376e90e3f834ab4ba5bda22",
+      "kind": "own-words",
+      "url": "https://elections2018.news.baltimoresun.com/state-house/district-14/anne-r-kaiser/",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "Offshore drilling, suburban sprawl and road congestion are major problems Maryland must continue to address.",
+      "note": "Their answer to Baltimore Sun 2018 election guide questionnaire on the Chesapeake Bay, as delegate.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2652,6 +2672,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Anne Kaiser\" Maryland state representative oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://votesmart.org/bill/22676/58912/36115/anne-kaiser-co-sponsored-hb-1325-prohibits-fracking"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

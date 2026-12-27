@@ -2616,6 +2616,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1458e33246c0b508f625655a21efd51742566560130eac43f0df3cc93954cc84",
+      "kind": "own-words",
+      "url": "https://www.theurbanist.org/2020-endorsement-questionnaire-noel-frame-ld36-1/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "I support a combination of revenue solutions that includes highly progressive revenue streams, like a capital gains tax and increasing the estate tax, and increased taxes on products that cause societal harm, like fossil fuels and alcohol.",
+      "note": "Their answer to The Urbanist 2020 endorsement questionnaire, on taxes on fossil fuels, as candidate.",
+      "subjects": [
+        "fossil fuel taxes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "56766fd084a748e5aa1bfd20cf3207086cf8d892060d727a4faaefbcdb026d0b",
+      "kind": "own-words",
+      "url": "https://www.theurbanist.org/2020-endorsement-questionnaire-noel-frame-ld36-1/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "One possible solution is a carbon tax on transportation fuels.",
+      "note": "Their answer to The Urbanist 2020 endorsement questionnaire, on transportation revenue, as candidate.",
+      "subjects": [
+        "carbon tax",
+        "transportation fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2724,6 +2765,21 @@
       "found": 0,
       "at": "2026-12-24T08:53:18.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Noel Frame\" Washington state senator oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/31567/race/18109/election/984"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

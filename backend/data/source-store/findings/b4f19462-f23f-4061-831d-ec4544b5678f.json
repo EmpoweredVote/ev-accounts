@@ -1453,6 +1453,26 @@
           "sha256": "72df96ae1f3cf1681eeded64568703e552a16ce70c6a94aa90b8f3e08b68163b"
         }
       }
+    },
+    {
+      "id": "324da8ae7906ccd2d4ddd5e1ab5d44dd5a51dcffe01326c38174f1c90c71c995",
+      "kind": "own-words",
+      "url": "https://jenniferboysko.com/priorities/protecting-our-environment/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Senator Boysko believes a rapid transition to renewable energy will not only benefit our environment but also help boost the economy by creating high-quality jobs within the District.",
+      "note": "Text of their campaign site, environment priorities page, on moving to renewable energy.",
+      "subjects": [
+        "renewable energy transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1545,6 +1565,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jennifer Boysko\" Virginia state senator oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

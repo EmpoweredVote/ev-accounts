@@ -1050,6 +1050,48 @@
           "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
         }
       }
+    },
+    {
+      "id": "10e0b7d2465ddf0e41c0159905e178b4079deb2d4a8cefb9e15ab3248b24308e",
+      "kind": "own-words",
+      "url": "https://www.repmikejones.com/News/9385/Press-Releases/Jones-Wants-Flexibility-to-Use-Natural-Gas-Tax-Revenue-For-Stormwater-Management-",
+      "date": "2019-06-12",
+      "date_precision": "day",
+      "passage": "Thanks to Act 13 of 2012, York County has received more than $2.6 million from the impact fee/tax that is imposed on unconventional gas wells.",
+      "note": "Quoted in their office press release on using natural gas impact fee revenue, as state representative.",
+      "subjects": [
+        "impact fee",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0778ef26227bef4eb97acb27ea8c5b152cd60f9fc3c72930087974f10d5efea2",
+      "kind": "own-words",
+      "url": "https://www.repmikejones.com/News/9385/Press-Releases/Jones-Wants-Flexibility-to-Use-Natural-Gas-Tax-Revenue-For-Stormwater-Management-",
+      "date": "2019-06-12",
+      "date_precision": "day",
+      "passage": "Act 13 of 2012 was written in a way that balances ensuring drilling companies pay their fair share without driving them out of the Commonwealth.",
+      "note": "Quoted in their office press release on natural gas impact fee and a possible severance tax, as state representative.",
+      "subjects": [
+        "impact fee",
+        "severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1145,6 +1187,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Jones\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ballotpedia.org/Mike_Jones_(Pennsylvania)"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

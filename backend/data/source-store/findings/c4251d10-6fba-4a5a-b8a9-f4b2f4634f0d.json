@@ -2650,6 +2650,88 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "92e85eb3fd30a91a5fdc53a69c5d9b5c43dab94533cf3f84b1c90c9bb0d88bed",
+      "kind": "own-words",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-announces-all-of-the-above-energy-plan-to-help-lower-gas-oil-prices",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "passage": "Domestic oil producers must ramp up production as soon as humanly possible, leveraging existing wells. We need to produce more barrels domestically and import more barrels from allied countries like Canada, Mexico, and Colombia in the short term.",
+      "note": "Gottheimer's House office press release announcing their energy plan, on oil production and gas prices.",
+      "subjects": [
+        "oil production",
+        "existing wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "efb4eaa0724aec1c4cdc87c89221b56da4f5a8bb8409583b2b30a5a767c075ac",
+      "kind": "own-words",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-announces-all-of-the-above-energy-plan-to-help-lower-gas-oil-prices",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "passage": "We must take advantage of all of the resources we have here in America with an all-of-the-above approach to energy.",
+      "note": "Quoted in their House office press release announcing their energy plan.",
+      "subjects": [
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "57fa059b3263f109d4e421ba63ef789f82c5c1edf84d0bad71cddfaa88ba95c4",
+      "kind": "own-words",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-announces-all-of-the-above-energy-plan-to-help-lower-gas-oil-prices",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "passage": "We need to utilize our domestic production, use existing resources, and get more barrels domestically and from allied countries like Canada, Mexico, and Colombia in the short-term.",
+      "note": "Quoted in their House office press release on oil production and imports.",
+      "subjects": [
+        "oil production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "08392ba8be70a92d4db2984a7c62d347aa3d32b5dcd00881f2d889c253bb1e98",
+      "kind": "own-words",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-announces-all-of-the-above-energy-plan-to-help-lower-gas-oil-prices",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "passage": "The worst thing to do would be to cut off all of our domestic oil and gas production and suddenly have to rely even more on nefarious actors like Russia, Venezuela, and terrorist sympathizers like Iran.",
+      "note": "Text of their House office press release announcing their energy plan, on domestic oil and gas production.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2805,6 +2887,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Josh Gottheimer\" New Jersey Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

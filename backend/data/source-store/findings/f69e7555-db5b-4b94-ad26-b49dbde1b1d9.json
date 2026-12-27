@@ -2096,6 +2096,109 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "45a3e3cb5e14782e975871d669e18d6f3d987000b9600993939444b78ee6b417",
+      "kind": "own-words",
+      "url": "https://jasonsmith.house.gov/2023/03/31/taking-the-governments-boot-off-american-made-energy/",
+      "date": "2023-03-31",
+      "date_precision": "day",
+      "passage": "Our bill will help unleash American energy by stopping the Biden administration from blocking federal land and offshore lease sales for oil and gas development.",
+      "note": "Smith column on their House site about the Lower Energy Costs Act and oil and gas leasing.",
+      "subjects": [
+        "federal leasing",
+        "offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4f807487110cea9e066c548a8d1281f7a208e31920216e9ca27bfc91744deeba",
+      "kind": "own-words",
+      "url": "https://jasonsmith.house.gov/2022/10/07/restoring-americas-energy-independence",
+      "date": "2022-10-07",
+      "date_precision": "day",
+      "passage": "We’ll maximize production of reliable, American-made energy.",
+      "note": "Smith column on their House site about energy production.",
+      "subjects": [
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dc56cde9213568fcabf6b7cd617057f94e90d57ccb9b65a8a9a56ce047e0dede",
+      "kind": "own-words",
+      "url": "https://jasonsmith.house.gov/2022/10/07/restoring-americas-energy-independence",
+      "date": "2022-10-07",
+      "date_precision": "day",
+      "passage": "We’ll incentivize new energy exploration and reduce our reliance on foreign oil, prevent rolling blackouts, and lower the cost of gas and utilities by getting rid of the burdensome permitting process Biden put in place to stifle the creation of new large-scale refineries.",
+      "note": "Smith column on their House site about energy exploration and permitting.",
+      "subjects": [
+        "energy exploration",
+        "permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1741d02032201ab4b7d141249a8584e0c946b53e75b3986a3d801c1f0e93721a",
+      "kind": "own-words",
+      "url": "https://jasonsmith.house.gov/2022/10/07/restoring-americas-energy-independence",
+      "date": "2022-10-07",
+      "date_precision": "day",
+      "passage": "Instead of continuing his failed strategy of begging other countries to pump more oil, Biden should be doing everything he can to boost energy production in the U.S., which is home to a vast amount of natural resources and would help make us energy independent.",
+      "note": "Smith column on their House site about U.S. oil production.",
+      "subjects": [
+        "oil production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "262da762664524a84d78450abcf9f6a61164f78bfeaadcda1c359adceb818db0",
+      "kind": "own-words",
+      "url": "https://jasonsmith.house.gov/2022/06/24/video-smith-from-gas-to-groceries-families-are-feeling-the-pain-of-bidens-war-on-american-energy",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "He’s also banned new lease sales for oil and gas, and his regulatory onslaught is limiting U.S. energy production.",
+      "note": "Smith House floor remarks, transcript on their site, on oil and gas lease sales.",
+      "subjects": [
+        "lease sales"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2160,6 +2263,20 @@
       "found": 4,
       "at": "2026-12-23T08:23:22.228Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jason Smith\" Missouri Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

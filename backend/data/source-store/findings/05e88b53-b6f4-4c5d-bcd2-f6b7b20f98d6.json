@@ -3900,6 +3900,109 @@
         "fetched_at": "2026-12-27T05:32:29Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9d8305fd741d96ed0115d41c56279559b6c21b7e5722203fc6d0a09a0890c545",
+      "kind": "own-words",
+      "url": "https://quigley.house.gov/media-center/press-releases/quigley-introduces-amendment-to-protect-america-s-coastline",
+      "date": "2011-05-05",
+      "date_precision": "day",
+      "passage": "My amendment addresses the need to fix broken policies that lead us to the devastation of the Horizon spill in the first place, by amending the policies for oil and gas extraction in the Outer Continental Shelf (OCS).",
+      "note": "Testimony on their amendment to H.R. 1229, on their House office site, about offshore oil and gas policy, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fe7d17790de3ba33cf3fe2fe54807ed1ae49fa715e7bee0712cceb2df3a35716",
+      "kind": "own-words",
+      "url": "https://quigley.house.gov/media-center/press-releases/quigley-introduces-amendment-to-protect-america-s-coastline",
+      "date": "2011-05-05",
+      "date_precision": "day",
+      "passage": "We must pass legislation that reduces our foreign oil dependence, creates clean energy jobs and strengthens our economy, and protects our national security.",
+      "note": "Testimony on their amendment to H.R. 1229, on their House office site, about oil dependence, as U.S. Representative.",
+      "subjects": [
+        "oil dependence",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97b0ec8f97d3002444c1d32f001d502cb4776eb7b0b5c9188204e4347b399678",
+      "kind": "own-words",
+      "url": "https://quigley.house.gov/media-center/press-releases/quigley-introduces-bill-to-increase-protections-against-oil-and-gas",
+      "date": "2010-07-01",
+      "date_precision": "day",
+      "passage": "From the Gulf to the Great Lakes, we have a moral obligation to leave our planet inhabitable for future generations, and it begins with taking the necessary precautions against potentially catastrophic and irrevocable harm to our natural resources and precious ecosystems.",
+      "note": "Statement on their House office site about their Protecting our Oceans Act on offshore oil and gas drilling, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c9fbc6bc1dd80b39939536f58609c338f35161b3ad65629fc1a42ccfdec3a393",
+      "kind": "own-words",
+      "url": "https://quigley.house.gov/media-center/speeches/quigley-urges-no-vote-on-the-stop-the-war-on-coal-act-hr-3409",
+      "date": "2012-09-20",
+      "date_precision": "day",
+      "passage": "I oppose today's bill, as I've opposed these devastating measures in the past, and will continue to fight to bring the PTC successfully across the finish line.",
+      "note": "Floor statement on their House office site about H.R. 3409, the Stop the War on Coal Act, as U.S. Representative.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c47932eedff570e5cff9545e70f5280d0d1f9742043b9fdf0b75f1546d3af735",
+      "kind": "own-words",
+      "url": "https://quigley.house.gov/media-center/press-releases/quigley-applauds-final-rule-reduce-methane-emissions-wasted-gas-public",
+      "date": "2016-11-15",
+      "date_precision": "day",
+      "passage": "This final rule will play a key role in eliminating waste, preserving our natural gas supplies, and combating the emission of dangerous greenhouse gasses that are warming our world.",
+      "note": "Statement on their House office site about the Interior methane and waste rule for oil and gas operations on public lands, as U.S. Representative.",
+      "subjects": [
+        "methane rule",
+        "oil and gas on public land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4006,6 +4109,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Quigley\" Illinois Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

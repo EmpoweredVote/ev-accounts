@@ -2610,6 +2610,69 @@
         "fetched_at": "2026-12-23T08:13:32.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "931f1df24a6f6c0af37c0f9e402fe10c2a8cab2b0aa5dc077e8d018d49440235",
+      "kind": "own-words",
+      "url": "https://stansbury.house.gov/media/press-releases/rep-stansbury-statement-willow-project-decision",
+      "date": "2023-03-13",
+      "date_precision": "day",
+      "passage": "“As the future of our planet hangs in the balance, I join millions—including Indigenous leaders, scientists, and lawmakers—in opposing the Willow Project and urging the Biden administration to reconsider its approval of this project and its consequences for global climate change and the communities and ecosystems it will impact.”",
+      "note": "Statement on their House site about the Willow oil and gas project decision, as U.S. Representative.",
+      "subjects": [
+        "Willow Project",
+        "Alaska oil development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b6f27259dc88def4abb534cc8be1772a0b128b154223437130f8b87d74251518",
+      "kind": "own-words",
+      "url": "https://stansbury.house.gov/media/press-releases/rep-stansbury-stands-decades-long-effort-protect-chaco-canyon-oil-and-gas",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "You'll excuse my cynicism about this hearing called by our Republican colleagues to introduce a resolution that would strip away the authority of the administration to protect these sacred lands.",
+      "note": "Hearing remarks on their House site about oil and gas leasing near Chaco Canyon, as U.S. Representative.",
+      "subjects": [
+        "Chaco Canyon",
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "39755e0fc2fe323bfb42a63d111048b2448d25b34ca3793663948413100f2101",
+      "kind": "own-words",
+      "url": "https://stansbury.house.gov/media/press-releases/rep-stansbury-stands-decades-long-effort-protect-chaco-canyon-oil-and-gas",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "And those who are saying that this will somehow lock up development in the area do not understand that this landscape already has over 40,000 oil and gas wells in operation in it.",
+      "note": "Hearing remarks on their House site about drilling near Chaco Canyon, as U.S. Representative.",
+      "subjects": [
+        "Chaco Canyon",
+        "oil and gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2706,6 +2769,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Melanie Stansbury\" New Mexico Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

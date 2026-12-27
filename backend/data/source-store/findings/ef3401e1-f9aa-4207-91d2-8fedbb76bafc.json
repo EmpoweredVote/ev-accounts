@@ -1103,6 +1103,69 @@
           "sha256": "57f1f50dee81a644f95e0ae86dc775097c126661bd56878eb64ec0d586b1e90b"
         }
       }
+    },
+    {
+      "id": "dc3266561b0da41d4b75f086188564e082b36c5d6cb55a38a97940df94e99c94",
+      "kind": "own-words",
+      "url": "https://www.sungazette.com/news/top-news/2024/02/state-representative-hamm-believes-pennsylvania-needs-to-get-smarter-about-natural-gas-production/",
+      "date": "2024-02-26",
+      "date_precision": "day",
+      "passage": "\"We're seeing an attack on natural gas,\" Hamm said. \"We get a lot of fight when we try to put pipelines in the ground.\"",
+      "note": "Williamsport Sun-Gazette, on natural gas and pipelines, as state representative.",
+      "subjects": [
+        "natural gas",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9545c1bd207b5fed47bdda95842d1cc9451d7d1e822aa3d7e7b8cda9378a166e",
+      "kind": "own-words",
+      "url": "https://www.sungazette.com/news/top-news/2024/02/state-representative-hamm-believes-pennsylvania-needs-to-get-smarter-about-natural-gas-production/",
+      "date": "2024-02-26",
+      "date_precision": "day",
+      "passage": "\"There's no reason we should be trying to kill those two industries,\" he said.",
+      "note": "Williamsport Sun-Gazette, on natural gas and coal, as state representative.",
+      "subjects": [
+        "natural gas",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d5f6cbbcdb100f812b7685e3d8bf28252c16562273ae31b4de247bcc3fa0785",
+      "kind": "own-words",
+      "url": "https://www.sungazette.com/news/top-news/2023/10/reps-joe-hamm-jamie-flick-address-concerns-facing-state-legislators/",
+      "date": "2023-10",
+      "date_precision": "month",
+      "passage": "\"They want to kill it,\" he said. \"It doesn't make sense.\"",
+      "note": "Williamsport Sun-Gazette, on House bill to expand buffers around gas drilling, as state representative.",
+      "subjects": [
+        "drilling setbacks",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1213,6 +1276,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Joe Hamm\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

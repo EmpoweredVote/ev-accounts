@@ -1191,6 +1191,28 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1aa20a0967b5918efacf863ae34345f2c795ed65c7f03b135b07e87607419b4d",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/adam-holmes/news/rep-holmes-attends-white-house-state-leadership-conference-136766",
+      "date": "2025-08",
+      "date_precision": "month",
+      "passage": "We have to support this by increasing secure, reliable, abundant domestic energy sources: natural gas, nuclear, coal, oil",
+      "note": "Quoted in Ohio House news release on attending White House State Leadership Conference, as state representative, about energy sources.",
+      "subjects": [
+        "domestic energy",
+        "coal",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1299,6 +1321,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Adam Holmes\" Ohio state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

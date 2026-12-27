@@ -3286,6 +3286,88 @@
           "sha256": "20843de8b311d233774285e1fb6f9ef96a2695d04f127d50d8adca5074922a21"
         }
       }
+    },
+    {
+      "id": "2b7112cdde1df7ba23254b54183254c5fda4b6ff1d42b87d106cc7149167a68d",
+      "kind": "own-words",
+      "url": "https://hayes.house.gov/2019/9/ct-should-be-protected-offshore-drilling-do-you-agree",
+      "date": "2019-09-21",
+      "date_precision": "day",
+      "passage": "I voted for H.R. 1941, the Coastal Marine Economies Protection Act, which would prohibit oil and gas leases off the coast of Connecticut, H.R. 1146, the Arctic Cultural and Coastal Plain Protection Act, a nd H.R. 205, the Protecting and Securing Florida's Coastline Act.",
+      "note": "Hayes message on their House site about offshore oil and gas drilling bills.",
+      "subjects": [
+        "offshore drilling",
+        "leasing ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3bbdef97c7606baddb3e82484c57cf743d8ff561021e2c2c817608e500f857af",
+      "kind": "own-words",
+      "url": "https://hayes.house.gov/2019/9/ct-should-be-protected-offshore-drilling-do-you-agree",
+      "date": "2019-09-21",
+      "date_precision": "day",
+      "passage": "Offshore drilling releases toxic chemicals into the ocean, risks spills when oil and gas are transported back to shore, and threatens the health of our oceans, animals, and coastal economies that benefit from thriving tourism and fishing industries.",
+      "note": "Hayes message on their House site about offshore drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "418d6e680a60f23f367b8d758f03e8640733925d5146536d647e4385b5a06622",
+      "kind": "own-words",
+      "url": "https://hayes.house.gov/2019/9/ct-should-be-protected-offshore-drilling-do-you-agree",
+      "date": "2019-09-21",
+      "date_precision": "day",
+      "passage": "No less importantly, I cosponsored H.R. 287, the New England Coastal Protection Act , which would prohibit the Department of the Interior from issuing leases for oil and gas drilling off the coast of Connecticut and other New England states.",
+      "note": "Hayes message on their House site about leases off New England.",
+      "subjects": [
+        "offshore leasing",
+        "New England"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "61d8e15c7b4e7d6054f788a910a5345d772bb2aa96ee7c331301c07ff41e288d",
+      "kind": "own-words",
+      "url": "https://hayes.house.gov/2019/9/ct-should-be-protected-offshore-drilling-do-you-agree",
+      "date": "2019-09-21",
+      "date_precision": "day",
+      "passage": "Earlier this year, I also supported a provision for Fiscal Year 2020 that would prevent the Department of the Interior from spending money on drilling in the Atlantic Ocean.",
+      "note": "Hayes message on their House site about Atlantic drilling.",
+      "subjects": [
+        "Atlantic drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3374,6 +3456,22 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jahana Hayes\" Connecticut Congress oil gas drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open",
+        "blocked: https://projects.propublica.org/represent/members/H001081/bills-for-category/energy/117",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/181744/jahana-hayes/29/energy"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

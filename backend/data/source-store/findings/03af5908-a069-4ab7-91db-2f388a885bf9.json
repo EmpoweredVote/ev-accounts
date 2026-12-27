@@ -505,6 +505,48 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "68f60b4b1b5d34f9dc6eb671267fc227c37f7744911fa60f9cfbf2e5c4132fc1",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/ORLEG/bulletins/24ec1f7",
+      "date": "2019-07",
+      "date_precision": "month",
+      "passage": "A five-year ban was placed on hydraulic fracturing, also known as fracking—the risky underground injection of high-pressure liquids to extract oil and gas, which can contaminate drinking water, has the potential for spills and explosions, and continues our addiction to fossil fuels. HB 2623 prohibits use of fracking for oil and gas expiration for 2020-2025.",
+      "note": "Their July 2019 legislative session report, as state representative, on the fracking moratorium.",
+      "subjects": [
+        "fracking",
+        "ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8811201f34d278b206c84f619bb2b1583c1f97b856740a0efd5c2c170d713fc7",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/ORLEG/bulletins/24ec1f7",
+      "date": "2019-07",
+      "date_precision": "month",
+      "passage": "Without this bill the moratorium on oil, gas and sulfur leasing off the coast of Oregon would have expired. Instead, the ban was made permanent, protecting the 3-mile stretch of water controlled by the state. It also prohibits any new infrastructure that would facilitate drilling beyond the 3-mile point.",
+      "note": "Their July 2019 legislative session report, as state representative, on SB 256 offshore drilling ban.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -635,6 +677,20 @@
       "found": 0,
       "at": "2026-12-24T08:50:15.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Pam Marsh\" Oregon state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

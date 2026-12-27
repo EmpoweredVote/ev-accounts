@@ -478,6 +478,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "413d993d587f7d56970962b24b14481e7c7b9c1b12fb30d0e2c5cc1b4096cda4",
+      "kind": "own-words",
+      "url": "https://pasenate.com/tag/environment/",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "passage": "With the recent rise of oil and gas prices, we have heard a lot about how Pennsylvania should be an energy leader. We can be. We should be. And it should be clean energy – a move that increases job opportunities, economic development, and places us at the forefront of addressing the climate crisis.",
+      "note": "Op-ed on Pennsylvania Senate Democrats site, as state senator, on oil and gas prices and clean energy.",
+      "subjects": [
+        "oil and gas prices",
+        "clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -585,6 +606,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Amanda Cappelletti\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

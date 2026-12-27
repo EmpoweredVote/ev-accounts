@@ -1053,6 +1053,27 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d3004151cf2c62f60c5f858f62d6ed36de182d9a095f8210e58ff729457bfe71",
+      "kind": "own-words",
+      "url": "https://terrycanales.nationbuilder.com/about",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "“Texas is blessed as a mineral-rich state, but we must harvest those minerals from the earth in a responsible manner, so as not to pollute our precious water tables and delicate ecosystem.”",
+      "note": "Their campaign site about page, on harvesting minerals and oil and gas responsibly, as official.",
+      "subjects": [
+        "oil and gas",
+        "water protection"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1248,6 +1269,20 @@
       "found": 1,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Terry Canales\" Texas state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

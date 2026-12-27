@@ -998,6 +998,69 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bbedf274f756db1809117f69d3ccdca4e2b51b57b1a7b81314378a233540d6f2",
+      "kind": "own-words",
+      "url": "https://patch.com/pennsylvania/chestnuthill/haywood-supports-drilling-license-ban-state-land",
+      "date": "2015-01-30",
+      "date_precision": "day",
+      "passage": "I proud to stand with Governor Wolf, who built on Benjamin Rush’s example of forward-focused leadership by restoring the moratorium on drilling licenses on state land today.",
+      "note": "Quoted in Patch community post on the governor's order on drilling licenses on state land, as newly elected state senator.",
+      "subjects": [
+        "drilling licenses on state land",
+        "moratorium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a5275f4aa98a905abb585bc0ca3463f340aa7c614aee5eeed1e0924c58c1a4c9",
+      "kind": "own-words",
+      "url": "https://senatorhaywood.com/haywood-freeloader-frackers-have-no-shame/",
+      "date": "2015-06-02",
+      "date_precision": "day",
+      "passage": "They are freeloaders, using our schools, universities and more, without paying their fair share.",
+      "note": "Statement on their Senate site after a hearing on a severance tax on shale, as state senator.",
+      "subjects": [
+        "severance tax",
+        "shale gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e53d09ec544eddd11c8aa9c375e8e19bdf9ba2e0c13021e644a6fb84d2da258a",
+      "kind": "own-words",
+      "url": "https://senatorhaywood.com/haywood-freeloader-frackers-have-no-shame/",
+      "date": "2015-06-02",
+      "date_precision": "day",
+      "passage": "A significant severance tax on shale to fund our schools is affordable – and it’s the right thing to do.",
+      "note": "Statement on their Senate site after a hearing on a severance tax on shale, as state senator.",
+      "subjects": [
+        "severance tax",
+        "shale gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1120,6 +1183,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Art Haywood\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

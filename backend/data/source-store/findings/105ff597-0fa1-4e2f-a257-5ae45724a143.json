@@ -1178,6 +1178,26 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "027841d867f894d4160e792f4c5a7829ca11836ca6805d11d75b5b5de003edc6",
+      "kind": "own-words",
+      "url": "https://en.Wikipedia.com/wiki/Jean_Schmidt",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "What's really important is to adopt an environmental policy that advances the American economy and national security. I supported the energy bill recently passed by the U.S. House that will expand the use of alternative energy sources and additives like ethanol.",
+      "note": "Quoted from The Cincinnati Post in Wikipedia, on energy policy, as U.S. Representative.",
+      "subjects": [
+        "energy policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1262,6 +1282,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jean Schmidt\" Ohio state representative oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1425,6 +1425,27 @@
         "fetched_at": "2026-12-24T15:48:43.427Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5542788adf49b3720170d0d444c617ca448ba47e0c9ea084b6b30cf1ebc4d7c9",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/5263/Diamond-Denounces-Wolfs-Call-for-Severance-Tax-Minimum-Wage-Increase-?SiteID=1",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The governor also continues to push for the implementation of a severance tax, but doesn’t mention that the fees Pennsylvania charges gas companies to drill is already comparable to other states in the region. Further increasing the fees would drive out the business we do have without providing a stable source of funding that should be used to fund the Commonwealth’s expenses. Balancing the state budget with revenue from volatile energy markets leaves us vulnerable to an inability to pay for government when markets go bad, forcing working taxpayers to foot the bill.",
+      "note": "Their statement in a Pennsylvania House Republican Caucus release on the governor's call for a gas severance tax, as state representative.",
+      "subjects": [
+        "severance tax",
+        "natural gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1589,6 +1610,21 @@
       "found": 1,
       "at": "2026-12-24T15:48:43.427Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Russ Diamond\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/21267/race/11099/election/948"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -2289,6 +2289,108 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f09b5777b670e302e05660de9b9231afa960885d84ef2c9b97d3b79e37a82d3d",
+      "kind": "own-words",
+      "url": "https://stateimpact.npr.org/pennsylvania/2022/12/22/ohio-bill-to-spur-fracking-in-state-parks-and-forests-heads-to-governors-office",
+      "date": "2022-12-22",
+      "date_precision": "day",
+      "passage": "The key part of the amendments goes from ‘may’ to ‘shall,’",
+      "note": "Quoted by StateImpact Pennsylvania on their amendment on leasing Ohio state lands for oil and gas drilling, as state senator.",
+      "subjects": [
+        "state land leasing",
+        "drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1532ec75f7f3b27626a2e23c2c866ea8ccd3999532703145da0d00e033e77e1c",
+      "kind": "own-words",
+      "url": "https://stateimpact.npr.org/pennsylvania/2022/12/22/ohio-bill-to-spur-fracking-in-state-parks-and-forests-heads-to-governors-office",
+      "date": "2022-12-22",
+      "date_precision": "day",
+      "passage": "It’s designed to encourage the state agencies to see that the state legislature, that the General Assembly in Ohio, really intends for them to negotiate in good faith with these oil and gas producers,",
+      "note": "Quoted by StateImpact Pennsylvania on their amendment on oil and gas leases on state lands, as state senator.",
+      "subjects": [
+        "state land leasing",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4b783c82a4a1fe9d32e4c3f3b066e93a7ff874958d0221d79084d614158b51d3",
+      "kind": "own-words",
+      "url": "https://stateimpact.npr.org/pennsylvania/2022/12/22/ohio-bill-to-spur-fracking-in-state-parks-and-forests-heads-to-governors-office",
+      "date": "2022-12-22",
+      "date_precision": "day",
+      "passage": "I don’t know if it just wasn’t a high priority or what, but some of these deals have dragged on for years and years,",
+      "note": "Quoted by StateImpact Pennsylvania on state agencies' slow oil and gas leasing deals, as state senator.",
+      "subjects": [
+        "leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c84cdd284e052f24f49a3a5696510b6d1097bfd73ba4a5f37368a3c2fb01d31d",
+      "kind": "own-words",
+      "url": "https://www.senate.state.oh.us/members/tim-schaffer/news/letter-to-the-editor-in-response-to-the-ohio-river-valley-institutes-report",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "passage": "In reality, this industry has been a great benefit and integral component to Ohio’s economy and the entire Appalachian region.",
+      "note": "Their letter to the editor posted on Ohio Senate site, about oil and natural gas drilling, as state senator.",
+      "subjects": [
+        "oil and gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c75f17ea71c60cbf92b6f5702d03a5835a1bf9cd6a111de01c43bd024cc250f0",
+      "kind": "own-words",
+      "url": "https://www.senate.state.oh.us/members/tim-schaffer/news/schaffer-introduces-bill-supporting-ohios-oil-and-gas-industry",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "I am proud to support the oil and gas industry and all the Ohio families that depend on it.",
+      "note": "Quoted in Ohio Senate release on their Senate Bill 363 license plate bill, as state senator.",
+      "subjects": [
+        "oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2373,6 +2475,21 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tim Schaffer\" Ohio state senator oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://ohiosenate.gov/members/tim-schaffer/news/schaffer-defends-oil-and-gas-industry-jobs-in-ohio"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

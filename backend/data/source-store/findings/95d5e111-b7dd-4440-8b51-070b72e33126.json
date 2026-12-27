@@ -419,6 +419,46 @@
         "fetched_at": "2026-12-26T22:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f0b53ea5cd41a659ea5d0d14039e892fa41db012910b85c2fdc79ba6ed67275d",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2018_House_Jim-Hawkins.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "Yes. I have been working with the Citizens Against the Rehoboth Compressor Station (CARCS).",
+      "note": "Their answer on a 2018 endorsement questionnaire to whether they opposes expansion of gas pipelines in the state, as candidate.",
+      "subjects": [
+        "gas pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9315c5b94fda0f191b58222ceae81103dbc9d3c67292bc8dea899d759fdd38cc",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2018_House_Jim-Hawkins.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "We need to address everything we have access to including the use of fossil fuels, the use of cancer causing chemicals, and trash that will never decompose.",
+      "note": "Their answer on a 2018 endorsement questionnaire about the environment and fossil fuels, as candidate.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -522,6 +562,20 @@
       "found": 0,
       "at": "2026-12-24T09:29:47.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"James Hawkins\" Massachusetts state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

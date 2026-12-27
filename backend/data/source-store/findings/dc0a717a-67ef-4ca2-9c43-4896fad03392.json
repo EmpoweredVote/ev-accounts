@@ -1428,6 +1428,47 @@
           "sha256": "87bc126952d4230b3064e5cc85355a032146c403e7136cc528bfb666820ed747"
         }
       }
+    },
+    {
+      "id": "aa6b46f7444ae474875a5b85cb6c54c7d5652f97dde7b113d0e331020daeb0af",
+      "kind": "own-words",
+      "url": "https://finstad.house.gov/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Investments in nuclear, oil, natural gas, renewables, and next-generation technologies are helping us reduce reliance on foreign adversaries for our energy needs.",
+      "note": "Their House office site Energy page, about energy supply including oil and natural gas, as U.S. Representative.",
+      "subjects": [
+        "energy independence",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "42e26f6f35396916fa0d4494d2b2be5e33c4f49492baaef819a6513bfa8f4301",
+      "kind": "own-words",
+      "url": "https://finstad.house.gov/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "By restoring American energy independence, we can remain at the forefront of energy technology, production, and exports, ensuring our nation remains energy secure while safeguarding our environment for generations to come.",
+      "note": "Their House office site Energy page, about energy independence and production, as U.S. Representative.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1517,6 +1558,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brad Finstad\" Minnesota Congress oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/26275/embed"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

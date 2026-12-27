@@ -1495,6 +1495,89 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0a1fff6d30234a478ad857be9b6256a0a56ebf9285308fad11c2a05bfb988184",
+      "kind": "own-words",
+      "url": "https://scelp.org/news/mcmaster-fry-call-on-white-house-to-uphold-ban-on-offshore-oil-and-gas-drilling",
+      "date": "2025-06-10",
+      "date_precision": "day",
+      "passage": "“There is no question that our country must unleash American energy, expanding domestic production, cutting red tape and reassuring our energy independence,”",
+      "note": "Letter to Interior Secretary Burgum, reported by SCELP, on energy production and offshore leasing off South Carolina, as U.S. Representative. Signed paper.",
+      "subjects": [
+        "domestic production",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "be90619170c7727e3679acf25ae940bea2715aa46e8493a86345fff647111dd3",
+      "kind": "own-words",
+      "url": "https://scelp.org/news/mcmaster-fry-call-on-white-house-to-uphold-ban-on-offshore-oil-and-gas-drilling",
+      "date": "2025-06-10",
+      "date_precision": "day",
+      "passage": "“At the same time, I believe energy development must be pursued in a way that respects the distinct economic and environmental realities of each region.”",
+      "note": "Same letter to Interior Secretary Burgum on energy development by region. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "energy development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "698fbc4e9624b2cccc960971a38e7dcef5b601bccee35d7844cc44c8c3a55670",
+      "kind": "own-words",
+      "url": "https://rsc-pfluger.house.gov/media/press-releases/icymi-rep-fry-american-energy-production-key-lowering-costs",
+      "date": "2026-07-18",
+      "date_precision": "day",
+      "passage": "“When Washington tells American energy producers they cannot build, drill, transport, or export, the demand does not disappear. Instead, production, jobs, and geopolitical leverage simply move elsewhere, alongside American influence.”",
+      "note": "Op-ed in the Sun News quoted in an RSC press release, on drilling and energy production, as U.S. Representative.",
+      "subjects": [
+        "drilling",
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5c026c4fabed99045f67162c54aec0a518db870f1f30db47b75230f04162ec13",
+      "kind": "own-words",
+      "url": "https://rsc-pfluger.house.gov/media/press-releases/icymi-rep-fry-american-energy-production-key-lowering-costs",
+      "date": "2026-07-18",
+      "date_precision": "day",
+      "passage": "“Thankfully, President Trump and Republicans in Congress recognize this reality. We are working to reverse years of harmful anti-American energy policy by restoring an agenda centered on energy abundance, domestic production, and American competitiveness.",
+      "note": "Sun News op-ed quoted in an RSC press release, on domestic energy production.",
+      "subjects": [
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1546,6 +1629,21 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.259Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Russell Fry\" South Carolina Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://votesmart.org/public-statement/1647289/lower-energy-costs-act"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

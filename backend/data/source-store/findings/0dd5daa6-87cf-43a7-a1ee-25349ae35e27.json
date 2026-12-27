@@ -1078,6 +1078,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "57dd773e1fbcaab99973639b7d2f91db98574a1b4ccfdeabef5731b673b3d8cf",
+      "kind": "own-words",
+      "url": "https://www.hagerty.senate.gov/press-releases/2022/02/28/hagerty-hawley-colleagues-introduce-bill-to-restore-american-energy-independence-end-reliance-on-foreign-nations/",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "passage": "For the sake of our national and economic security, we must immediately reverse course and re-establish the energy independence created by the previous Administration’s policies, which is exactly what this legislation would do.",
+      "note": "Hagerty's Senate office press release on the American Energy Independence Act of 2022, as a senator.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e1b82885f74cf7acdc5f722ee1a38d1093194a94050576d03736dbd8063dd08c",
+      "kind": "own-words",
+      "url": "https://www.foxbusiness.com/energy/biden-admin-favors-international-killers-over-american-drillers-sen-bill-hagerty-says",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "passage": "They want to deal with international killers to put oil on the market rather than American drillers.",
+      "note": "Fox Business interview transcript on oil supply and domestic drilling, as a senator.",
+      "subjects": [
+        "domestic drilling",
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1147,6 +1188,22 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.237Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bill Hagerty\" Tennessee U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/128466/bill-hagerty/104/oil-and-gas",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/128466/bill-hagerty/29/energy"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

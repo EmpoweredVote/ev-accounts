@@ -2533,6 +2533,46 @@
         "fetched_at": "2026-12-27T02:21:56Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1b8259f7b9748b11f49a1cdff977fe3d5110f190eb23250721f55f823a9388a7",
+      "kind": "own-words",
+      "url": "https://torres.house.gov/media-center/press-releases/congresswoman-norma-j-torres-releases-statement-orange-county-oil-spill",
+      "date": "2021-10",
+      "date_precision": "month",
+      "passage": "We need more oversight for the offshore oil industry to prevent future disasters like this one",
+      "note": "House office press release on the Orange County oil spill, as representative.",
+      "subjects": [
+        "offshore oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0bf8150b38bf29513b4d98c3858457644addc58a3d3f1b4038d0d0be58a81890",
+      "kind": "own-words",
+      "url": "https://torres.house.gov/media-center/press-releases/congresswoman-norma-j-torres-releases-statement-orange-county-oil-spill",
+      "date": "2021-10",
+      "date_precision": "month",
+      "passage": "H.R. 653, the West Coast Ocean Protection Act is an important step to getting that oversight, and I'm proud to be a cosponsor.",
+      "note": "House office press release on the Orange County oil spill and the West Coast Ocean Protection Act, as representative.",
+      "subjects": [
+        "offshore leasing ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2599,6 +2639,21 @@
       "found": 5,
       "at": "2026-12-23T08:23:22.262Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Norma Torres\" California Congress oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://webharvest.gov/congress117th/20221209083707/https://torres.house.gov/issues/energy-and-environment"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

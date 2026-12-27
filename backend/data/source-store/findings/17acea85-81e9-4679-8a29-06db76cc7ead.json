@@ -586,6 +586,48 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9fa4b95f7b0fa53310154638225fe819ad737f3f4a632a9576f0abcc056e8aec",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/672277-corey-simon-slams-dep-plan-to-allow-oil-drilling-near-apalachicola-river",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "passage": "It is unconscionable that efforts to drill for oil are happening at the same time that we are fighting for the revitalization of the Apalachicola Bay,",
+      "note": "Prepared statement in Florida Politics on a state permit for exploratory oil drilling near the Apalachicola River, as state senator.",
+      "subjects": [
+        "oil drilling permit",
+        "Apalachicola"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e5aa4caa7c136734751472b84bbc4fc76134948f36b631db6bdd761e22c68685",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/672277-corey-simon-slams-dep-plan-to-allow-oil-drilling-near-apalachicola-river",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "passage": "We cannot allow the actions of one irresponsible body to impact the limited precious natural resources that belong to the entire region.",
+      "note": "Prepared statement in Florida Politics on the oil drilling permit near the Apalachicola River, as state senator.",
+      "subjects": [
+        "oil drilling permit",
+        "Apalachicola"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -729,6 +771,20 @@
       "found": 3,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Corey Simon\" Florida state senator oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

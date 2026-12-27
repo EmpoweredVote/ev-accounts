@@ -1908,6 +1908,48 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f531985f75a8abf1e270f62689d1685045b9a7074f797347efa450d563e2cbc4",
+      "kind": "own-words",
+      "url": "https://www.philking.com/?p=550",
+      "date": "2016-03-28",
+      "date_precision": "day",
+      "passage": "Oil and gas deposits don’t stop at city limits. One of our largest natural-gas-producing counties has by itself over 30 municipalities. A patchwork of inconsistent municipal regulations would undermine Texas’ preeminent role in regulating oil and gas development. Furthermore, few cities, if any, have the in-house expertise [needed] to regulate drilling and production.",
+      "note": "Their interview answer on their Senate site (Heartland Institute Q&A), as state representative, about city bans on fracking.",
+      "subjects": [
+        "fracking",
+        "local bans"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "164454f14e725e30763e1f054b61c4e784b079bb2be5a059d9d15eb1820b35da",
+      "kind": "own-words",
+      "url": "https://www.philking.com/?p=550",
+      "date": "2016-03-28",
+      "date_precision": "day",
+      "passage": "Our legislation affirmed a municipality’s authority to regulate aboveground activity, including fire and emergency response, traffic, lights, noise, and reasonable setbacks.",
+      "note": "Their interview answer on their Senate site (Heartland Institute Q&A), as state representative, about city rules on drilling.",
+      "subjects": [
+        "setbacks",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2004,6 +2046,20 @@
       "found": 8,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Phil King\" Texas state senator oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

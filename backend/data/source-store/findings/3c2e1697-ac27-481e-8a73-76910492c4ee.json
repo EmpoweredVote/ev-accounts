@@ -531,6 +531,27 @@
         "fetched_at": "2026-12-24T04:43:39Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ee03ad18a65e08973e039bb8cf24d6c56ed23d076288226aa05da7f075016a6b",
+      "kind": "own-words",
+      "url": "https://www.elections.alaska.gov/doc/oep/2024/Cronk,%20Mike_Sen%20R_Eng_07.27.24-PWeb.pdf",
+      "date": "2024-07",
+      "date_precision": "month",
+      "passage": "I support our military and veterans in Alaska, PCE for rural Alaskans, the PFD, funding education (funding that gets to our students), developing our resources the best, and solving our energy needs with by using: oil, natural gas,coal, hydro, wind, solar, and micro nuclear.",
+      "note": "Alaska Division of Elections candidate statement for Senate District R, on energy sources including oil, gas and coal, as candidate and legislator.",
+      "subjects": [
+        "oil, gas and coal",
+        "energy sources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -670,6 +691,21 @@
       "found": 0,
       "at": "2026-12-24T10:35:47.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Cronk\" Alaska state senator oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/VR18m75XWU-JQNk31hTi8A/25945"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

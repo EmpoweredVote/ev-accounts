@@ -2377,6 +2377,89 @@
           "sha256": "832116ddc13ba8cf57fac2c730d06c52ba331aecfb7fb28daa99a7d4de0c557e"
         }
       }
+    },
+    {
+      "id": "080700235a55428b3f6959cd64774e6f34671695af8bddc79b749f2e3f8ce829",
+      "kind": "own-words",
+      "url": "https://meuser.house.gov/media/press-releases/rep-meuser-speaks-support-protecting-energy-production-act",
+      "date": "2025-02-06",
+      "date_precision": "day",
+      "passage": "The whole world is fracking, but we do it best and we do it cleanest in Pennsylvania and throughout the United States.",
+      "note": "House floor remarks in their office press release, in support of the Protecting Energy Production Act.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b57d0428b56b2dc861f819bacb90c1852081e7a83c060bfc60a1f4999651cc0c",
+      "kind": "own-words",
+      "url": "https://meuser.house.gov/media/press-releases/congressman-meuser-applauds-president-trumps-executive-order-reinvigorate-0",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "His Executive Order embraces an all-of-the-above and all-of-the-below energy policy—one that values American oil and natural gas, nuclear, clean coal, hydropower, and more. This is the only realistic path to true energy dominance.",
+      "note": "Congressman Meuser's House office press release on the president's coal executive order.",
+      "subjects": [
+        "all of the above",
+        "coal",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9e7ecac67b8b0021df5dd2cab2f1eb39c6d32653ffdc173debbc68461cb836bc",
+      "kind": "own-words",
+      "url": "https://meuser.house.gov/media/press-releases/congressman-meuser-applauds-president-trumps-executive-order-reinvigorate-0",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "Today’s Executive Order marks a major step forward for clean coal and for the future of American energy. It reverses the damaging and ideological policies of the Biden Administration and opens the door for job creation, grid reliability, and economic growth—particularly here in Pennsylvania.",
+      "note": "Congressman Meuser's House office press release on the president's coal executive order.",
+      "subjects": [
+        "coal",
+        "federal policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aaa4d93166d5562a86b3409e0aff72c440721b91ae0bf4bdd5da0251ac574529",
+      "kind": "own-words",
+      "url": "https://foxbusiness.com/media/pennsylvania-republican-biden-complete-assault-american-energy",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "When they were seeking new oil and natural gas access, they sent a crew from the Department of Energy down to Venezuela. I don't remember seeing them coming up to Pennsylvania,",
+      "note": "Quoted in Fox Business on federal oil and natural gas access.",
+      "subjects": [
+        "oil and gas access"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2463,6 +2546,20 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.214Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Daniel Meuser\" Pennsylvania Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -2072,6 +2072,27 @@
         "fetched_at": "2026-12-27T01:26:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d5e2e020d1eda2940fd67947220bec1a4564478129511a040b2ce0a8947c211f",
+      "kind": "own-words",
+      "url": "https://bynum.house.gov/media/press-releases/bynum-merkley-wyden-bonamici-salinas-and-dexter-demand-trump-reverse-plan-open",
+      "date": "2025-11-03",
+      "date_precision": "day",
+      "passage": "There is no justification for opening vast swaths of our oceans to leasing when existing leases remain largely unused, while imposing mounting environmental and economic costs on coastal communities.",
+      "note": "Letter to the President and Interior Secretary signed with other Oregon lawmakers, quoted in a House press release, on new offshore oil and gas leasing, as a representative. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2143,6 +2164,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Andrea Salinas\" Oregon Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

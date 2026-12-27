@@ -4193,6 +4193,108 @@
           "sha256": "547b63fe7e833b3b3fa36b84082789850b86c7c5bc773b19d54bd946db1bdd45"
         }
       }
+    },
+    {
+      "id": "a0776767d07b1ad66bde010191316cbe45a05197275670874317bd438f4b65a7",
+      "kind": "own-words",
+      "url": "https://bonamici.house.gov/media/press-releases/bonamici-applauds-passage-bills-permanently-block-dangerous-offshore-drilling",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "passage": "Our ocean sustains life on this planet, and to protect it we must end our reliance on fossil fuels and transition to a clean energy economy,",
+      "note": "Press release on their House site about bills on offshore drilling, as representative.",
+      "subjects": [
+        "offshore drilling",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "93bfb327ded005ecd56342702224282f6470cdb5be4d8097b55f7733a52610fd",
+      "kind": "own-words",
+      "url": "https://bonamici.house.gov/media/press-releases/bonamici-applauds-passage-bills-permanently-block-dangerous-offshore-drilling",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "passage": "Banning offshore drilling is one step to safeguard the ocean and help it heal from climate-related threats.",
+      "note": "Press release on their House site about offshore drilling bans, as representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "919325f8b7a0e0dd8c84b66043d7c5ad7972050dbc5d93e859cfa6faf9edde73",
+      "kind": "own-words",
+      "url": "https://bonamici.house.gov/media/press-releases/bonamici-raises-concerns-about-arctic-drilling",
+      "date": "2015-07-30",
+      "date_precision": "day",
+      "passage": "We should be pursuing alternative energy solutions rather than promoting risky oil drilling.",
+      "note": "Statement on their House site about Arctic drilling, as representative.",
+      "subjects": [
+        "Arctic drilling",
+        "oil drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "178286cff4234fc943772bf68df906d2fa3077fb2c638937ffbcb62888c4ff74",
+      "kind": "own-words",
+      "url": "https://bonamiciforcongress.com/2019/04/08/not-drill",
+      "date": "2019-04-08",
+      "date_precision": "day",
+      "passage": "Donald Trump is planning to open up America's coastlines to oil drilling. This giveaway to Big Oil would devastate habitats and put coastal communities at risk for ecological disasters.",
+      "note": "Their campaign site post about coastal oil drilling off Oregon.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d5e2e020d1eda2940fd67947220bec1a4564478129511a040b2ce0a8947c211f",
+      "kind": "own-words",
+      "url": "https://bynum.house.gov/media/press-releases/bynum-merkley-wyden-bonamici-salinas-and-dexter-demand-trump-reverse-plan-open",
+      "date": "2025-11-03",
+      "date_precision": "day",
+      "passage": "There is no justification for opening vast swaths of our oceans to leasing when existing leases remain largely unused, while imposing mounting environmental and economic costs on coastal communities.",
+      "note": "Letter to the President and Interior Secretary they co-signed, posted on another member's House site, about offshore leasing. Signed paper.",
+      "subjects": [
+        "offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4278,6 +4380,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Suzanne Bonamici\" Oregon Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

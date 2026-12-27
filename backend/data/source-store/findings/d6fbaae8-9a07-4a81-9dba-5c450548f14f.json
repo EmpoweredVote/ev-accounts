@@ -1949,6 +1949,46 @@
         "fetched_at": "2026-12-24T08:03:57.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bbfc24af560dc34cdaf200a3416f0c77cc33f6aec7f5204d6f7e5306782f6108",
+      "kind": "own-words",
+      "url": "https://davids.house.gov/media/press-releases/davids-announces-586-million-clean-5400-abandoned-oil-wells-kansas",
+      "date": "2022-02-03",
+      "date_precision": "day",
+      "passage": "Abandoned oil and gas wells pose a serious threat to the health and well-being of communities across Kansas, with the vast majority of these sites in the eastern part of our state,",
+      "note": "Davids House press release on federal funds to plug abandoned oil and gas wells in Kansas, as official.",
+      "subjects": [
+        "abandoned oil and gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2881ae9db5ab16f2bec85192356e2fce33c1188b1ba92cc42d37c28cca125c80",
+      "kind": "own-words",
+      "url": "https://davids.house.gov/media/press-releases/davids-announces-586-million-clean-5400-abandoned-oil-wells-kansas",
+      "date": "2022-02-03",
+      "date_precision": "day",
+      "passage": "With funding from the bipartisan infrastructure law to clean up our communities and our environment, we are also creating jobs and inviting economic opportunity to these areas.",
+      "note": "Davids House press release on plugging abandoned oil and gas wells in Kansas, as official.",
+      "subjects": [
+        "abandoned oil and gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2056,6 +2096,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sharice Davids\" Kansas Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/181201/sharice-davids/29/energy"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -1234,6 +1234,89 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "dd5dca93c113a1c2d33fddade9cf1de2bca50b6a795f6c82f05d1dc1ede3fc03",
+      "kind": "own-words",
+      "url": "https://www.senatorscotthutchinson.com/2015/02/18/senate-approves-bill-promoting-conventional-oil-production-in-pa-2/",
+      "date": "2015-02-18",
+      "date_precision": "day",
+      "passage": "Oil and gas production is a part of the Commonwealth’s heritage and remains a key component of the economy of northwestern Pennsylvania,",
+      "note": "Their Senate office news release on a bill promoting conventional oil and gas production in Pennsylvania.",
+      "subjects": [
+        "conventional oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8d74d529ec7d626a1a3f5ee5f52b323de80f9221a0c82f2a57b553b7943674e5",
+      "kind": "own-words",
+      "url": "https://www.senatorscotthutchinson.com/2015/02/18/senate-approves-bill-promoting-conventional-oil-production-in-pa-2/",
+      "date": "2015-02-18",
+      "date_precision": "day",
+      "passage": "This industry is an important part of the regional economy. It should be supported by the state, not stymied by excessive and unnecessary regulatory burdens.",
+      "note": "Their Senate office news release on Senate Bill 279 and conventional oil and gas drilling.",
+      "subjects": [
+        "conventional oil and gas",
+        "drilling regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e2ceffa2a9138c7020450484e8f976997e3d61ad0a8973d9b3f1fff6711644df",
+      "kind": "own-words",
+      "url": "https://www.senatorscotthutchinson.com/2016/06/15/senate-approves-bill-protecting-conventional-oilgas-production-in-pa/",
+      "date": "2016-06-15",
+      "date_precision": "day",
+      "passage": "Instead, they embarked on a course to write new regulations for the 150 year-old conventional industry that are simply not workable and would truly be a death knell for the industry.",
+      "note": "Their Senate office news release on Senate Bill 279 and DEP drilling regulations for conventional oil and gas.",
+      "subjects": [
+        "drilling regulation",
+        "conventional oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "86104c43ebe6d017622a516ea322863c7590bad841a3c3c567b409904a8eb2be",
+      "kind": "own-words",
+      "url": "https://www.timesobserver.com/news/local-news/2022/05/lawmakers-propose-drilling-expansion-end-to-rggi/",
+      "date": "2022-05-07",
+      "date_precision": "day",
+      "passage": "The war, sanctions and the international effects on energy prices have reminded us of the importance of cultivating our own domestic resources,",
+      "note": "Times Observer, quoting the legislative memorandum they and another senator wrote for Senate Bill 1219 to expand natural gas production. Signed paper.",
+      "subjects": [
+        "natural gas production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1364,6 +1447,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Scott Hutchinson\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

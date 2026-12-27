@@ -1346,6 +1346,69 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "84f7d089b8fe18912dd5c78b3908d3e59cc7d8350843e120b32cf6be2cb55c8d",
+      "kind": "own-words",
+      "url": "https://steveawest.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Steve West is committed to defending Kentucky’s coal industry and protecting the livelihoods of those working in it.",
+      "note": "Their campaign site Issues page, on Kentucky coal, as state senator.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a0cfd48d53196e40270ce336363d6ae3ba20068fa89ed1bc2652e8ec8679cdf6",
+      "kind": "own-words",
+      "url": "https://steveawest.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "He believes in balancing environmental concerns with the need for affordable energy, and he opposes federal overreach that undermines Kentucky’s energy independence.",
+      "note": "Their campaign site Issues page, on federal limits on coal, as state senator.",
+      "subjects": [
+        "coal",
+        "federal limits",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "42b72f2317fdc69d7262bfb9a9a12fc140c999bfa9b10a3fc3e07ce03f53c416",
+      "kind": "own-words",
+      "url": "https://steveawest.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Steve West supports job training programs to help coal workers transition to other energy sectors, ensuring a balanced and prosperous energy future for Kentucky.",
+      "note": "Their campaign site Issues page, on coal workers, as state senator.",
+      "subjects": [
+        "coal",
+        "transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1433,6 +1496,21 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Stephen West\" Kentucky state senator oil gas coal drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://www.wmky.org/post/west-says-federal-regulations-hurt-coal-industry"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

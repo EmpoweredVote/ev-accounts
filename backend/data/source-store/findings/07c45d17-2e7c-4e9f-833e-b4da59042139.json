@@ -230,6 +230,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "eee3c755faa9de64a8dc1fe13fabf30df50dee61f42edd493d09c0cf3011aef5",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Scott_Fitzpatrick#Campaign_themes",
+      "date": "2022-04",
+      "date_precision": "month",
+      "passage": "Instead of asking Americans to purchase electric vehicles—which is simply not an option for a great number of American families—government leaders should eliminate barriers to and expand development of these critical resources, bringing down the price of gas at the pump,",
+      "note": "April 2022 letter to President Biden co-signed by 27 state financial officers, reported on Ballotpedia, about oil and gas development. Signed paper.",
+      "subjects": [
+        "oil and gas development",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e73d7b3b9f94f4433e5be0d12708b3b1ccf3f4ca928b49ed20e9483c74b6970f",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Scott_Fitzpatrick#Campaign_themes",
+      "date": "2021-05",
+      "date_precision": "month",
+      "passage": "privately pressuring U.S. banks and financial institutions to refuse to lend to or invest in coal, oil, and natural gas companies, as part of a misguided strategy to eliminate the fossil fuel industry in our country.",
+      "note": "May 2021 letter to John Kerry co-signed by 14 state treasurers, reported on Ballotpedia, about financing of coal, oil and gas. Signed paper.",
+      "subjects": [
+        "fossil fuel industry",
+        "bank financing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -317,6 +359,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Scott Fitzpatrick\" Missouri State Auditor oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://sfofexposed.org/?p=163"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

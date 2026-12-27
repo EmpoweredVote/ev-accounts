@@ -522,6 +522,48 @@
         "fetched_at": "2026-12-27T00:08:27.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2289e36eef3b549d624b465b1281301fc6c502071bb2184b20531f79413482b6",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/apc-congressional-district-three-debate-10-13-24-flfjyl",
+      "date": "2024-10-13",
+      "date_precision": "day",
+      "passage": "AND I WANT TO PURSUE POLICIES THAT UNLEASH AMERICAN ENERGY POTENTIAL AT HOME. I WANT US TO DEVELOP OIL AND GAS HERE AT HOME.",
+      "note": "Atlanta Press Club congressional district debate on PBS, on developing oil and gas, as candidate.",
+      "subjects": [
+        "oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e7e791d332f2ba8c3d7d64343ff319d0e838627597fc623a819a21e98da83467",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/apc-congressional-district-three-debate-10-13-24-flfjyl",
+      "date": "2024-10-13",
+      "date_precision": "day",
+      "passage": "ONE OF THE THINGS I WAS REALLY PROUD OF DOING IN THE TRUMP ADMINISTRATION WAS WORKING WITH PRESIDENT TRUMP TO ENSURE THAT WE HAD ACCELERATED PERMITTING APPROVAL, THAT WE BUILT MORE PIPELINES AND ENABLED ENERGY PRODUCERS TO DRILL, DRILL, DRILL.",
+      "note": "Atlanta Press Club congressional district debate on PBS, on permitting, pipelines and drilling, as candidate.",
+      "subjects": [
+        "permitting",
+        "pipelines",
+        "drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -611,6 +653,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brian Jack\" Georgia Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/29641/embed"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

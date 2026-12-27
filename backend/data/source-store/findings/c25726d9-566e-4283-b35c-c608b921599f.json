@@ -1434,6 +1434,27 @@
           "sha256": "da244fc9205b042744c371dfabc0dc7e563c23d17d6898f545ede97bf5c56ec8"
         }
       }
+    },
+    {
+      "id": "b9e4485bbf32e3d6fb6fab74aa251a20db66268f51a36215c3b7a4ce0025860d",
+      "kind": "own-words",
+      "url": "https://simondsfordelegate.com/?p=2814",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "She will always oppose the expansion of fracking and uranium mining in the Commonwealth.",
+      "note": "Their campaign site's environment page (third person), as delegate and candidate.",
+      "subjects": [
+        "fracking",
+        "uranium mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1511,6 +1532,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Shelly Simonds\" Virginia state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

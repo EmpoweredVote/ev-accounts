@@ -2050,6 +2050,27 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a0bc98a42e6009bef1033bbb1a43a03878895dc28c8844d66ece54bdc53481c2",
+      "kind": "own-words",
+      "url": "https://medium.com/@judyamabile/a-colorado-plan-for-climate-action-b231853f28b9",
+      "date": "2019-11",
+      "date_precision": "month",
+      "passage": "Prioritize carbon reduction ahead of the demands of the oil and gas industry, and give our communities local control.",
+      "note": "Their climate plan on Medium, as candidate for Colorado House, on oil and gas and local control.",
+      "subjects": [
+        "oil and gas",
+        "local control"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2145,6 +2166,20 @@
       "found": 1,
       "at": "2026-12-24T05:37:09.611Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Judy Amabile\" Colorado state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

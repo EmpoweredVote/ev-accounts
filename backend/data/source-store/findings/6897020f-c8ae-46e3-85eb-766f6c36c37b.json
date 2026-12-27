@@ -741,6 +741,47 @@
           "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
         }
       }
+    },
+    {
+      "id": "3f13d7bb09dcf51ab264b135864038110619af208356958fd43d6d7fc5a1679a",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Bizzarro/InTheNews/NewsRelease/?id=115670",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Stable, affordable, and diverse energy sources are needed. We must continue to rely on electricity, clean coal and natural gas while expanding on wind and solar resources. Now is not the time to cut resources and jobs without having a plan to properly transition our workforce into these industries.",
+      "note": "Quoted in their House news release on a vote about energy resources, as representative.",
+      "subjects": [
+        "coal",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "694f44034090a1a01c127b266ca4c57ccb78a949495db035e3b4e0af51636fdd",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Bizzarro/InTheNews/NewsRelease/?id=115670",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This legislation gives the General Assembly the ability to look out for the communities we represent and make sure that their livelihood and families are considered before we limit energy choices and cut jobs.",
+      "note": "Quoted in their House news release on a vote about limits on energy sources, as representative.",
+      "subjects": [
+        "energy limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -956,6 +997,20 @@
       "found": 0,
       "at": "2026-12-23T22:55:46.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ryan Bizzarro\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

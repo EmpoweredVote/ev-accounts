@@ -2158,6 +2158,112 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "dc2301f4e3bfd438c9fdb99285d5b71e04b90a52791c0ca5a9b7cf785556fae3",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/pflugers-protecting-american-energy-production-010400523.html",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "Fracking is a safe, clean, and effective way to produce affordable energy and strengthen our national security.",
+      "note": "Odessa American, statement on House passage of their bill barring a federal fracking moratorium, as U.S. Representative.",
+      "subjects": [
+        "fracking",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fc4824f4db354ca1ee03db9df5a11feadcdb967325be2afe6c8ad6853f9210cf",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/pflugers-protecting-american-energy-production-010400523.html",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "I am blessed to represent America's most prolific oil and gas producing region and am committed to unleashing energy in the Permian Basin this Congress.",
+      "note": "Odessa American, statement on House passage of their fracking bill, as U.S. Representative.",
+      "subjects": [
+        "Permian Basin",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9013bdbb2bc57ee4691a3c8dbdb887d8a60fdb6ae7fefe8da4be51838f1e9bee",
+      "kind": "own-words",
+      "url": "https://pfluger.house.gov/media/press-releases/pflugers-first-piece-legislation-safeguards-oil-gas-industry",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "My primary concern in Congress is to protect our oil and gas industry from the radical Democrats who will soon control the House, Senate, and White House.",
+      "note": "Own office press release on their bill barring a moratorium on new federal oil and gas drilling permits, as U.S. Representative.",
+      "subjects": [
+        "federal drilling permits",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "eb99dd639cc15bfda39ecb5405d1a97546b4b64b8205848d1cf8f1008a039cc9",
+      "kind": "own-words",
+      "url": "https://pfluger.house.gov/media/press-releases/rep-pfluger-introduces-energy-freedom-act-make-america-energy-dominant",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "passage": "I’m proud to work with Senator Cruz on this legislation to stop President Biden’s assault on our oil and gas industry.",
+      "note": "Own office press release introducing the Energy Freedom Act on leasing and permitting, as U.S. Representative.",
+      "subjects": [
+        "leasing",
+        "permitting",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d446c6cf5ac940a594363d311f8ce22fc8369d6974f744101ec3a0ebe7a31724",
+      "kind": "own-words",
+      "url": "https://pfluger.house.gov/media/press-releases/pfluger-slams-biden-administrations-new-oil-gas-regulations",
+      "date": "2021-06-14",
+      "date_precision": "day",
+      "passage": "This proposal of needless regulations will do nothing but kill energy jobs, cripple output, and make our Nation less safe in the process.",
+      "note": "Own office press release, statement on proposed venting and flaring rules for existing wells, as U.S. Representative.",
+      "subjects": [
+        "federal limits",
+        "venting and flaring"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2193,6 +2299,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.239Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"August Pfluger\" Texas Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

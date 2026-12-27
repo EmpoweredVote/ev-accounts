@@ -1680,6 +1680,27 @@
         "fetched_at": "2026-12-24T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "13b0f75cfb6b90ef6081cbb0a1bd1f2bedb05817b21e8d2c87c1bcfc50c5bd73",
+      "kind": "own-words",
+      "url": "https://www.willmetcalf.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We now see what losing America’s energy independence looks like. Texas oil and gas is a goldmine with untethered potential just waiting to be tapped into once again.",
+      "note": "Their office site (willmetcalf.com/issues), 'Support Texas Energy', as state representative.",
+      "subjects": [
+        "Texas oil and gas",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1774,6 +1795,20 @@
       "found": 3,
       "at": "2026-12-24T04:20:28.007Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Will Metcalf\" Texas state representative oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

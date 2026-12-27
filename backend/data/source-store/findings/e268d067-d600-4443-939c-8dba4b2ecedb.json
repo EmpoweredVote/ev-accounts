@@ -2959,6 +2959,27 @@
           "sha256": "27429a3a8275e70daf9fa9956513a53a583480398300054b929c26775232241f"
         }
       }
+    },
+    {
+      "id": "0375e5c0ae22ea8434d947edd180409b2b0492ffdef9179ce2421865a3dc32d9",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/pressrelease/congresswoman-gwen-moore-votes-no-on-polluters-over-people-act/",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "H.R. 1 is a gift to the fossil fuel industry and reverses Democrats’ work towards a clean energy transition.",
+      "note": "Their statement published by Urban Milwaukee on their vote against H.R. 1, as a representative.",
+      "subjects": [
+        "fossil fuels",
+        "H.R. 1"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3054,6 +3075,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Gwen Moore\" Wisconsin Congress oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/3457/gwen-moore/29/energy?p=1&s=date"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

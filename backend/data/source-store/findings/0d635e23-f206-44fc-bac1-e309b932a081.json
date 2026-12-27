@@ -2243,6 +2243,87 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3bd3a246e8ad28eb8c85579b8718442be865d6b518f0e25a510ff704f9ef1e5a",
+      "kind": "own-words",
+      "url": "https://bera.house.gov/news/press-releases/rep-ami-bera-condemns-trump-administration-s-offshore-drilling-announcement",
+      "date": "2018-01-04",
+      "date_precision": "day",
+      "passage": "Instead of embracing energy sources that keep our air and water clean, President Trump is doubling down on drilling California's coastline. I am seriously concerned about the potential environmental and public health risks that come with offshore drilling.",
+      "note": "Statement on bera.house.gov about the federal offshore drilling announcement, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "312e879b5a67c0dd59c66dda963b7a17014f9d9bf28b1a5261b416bc44cd56b2",
+      "kind": "own-words",
+      "url": "https://www.beraforcongress.com/issues/energy-and-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "No on Offshore Drilling The potential benefits of offshore drilling are easily outweighed by the profound risks posed to our oceans and coastal economies.",
+      "note": "Campaign site beraforcongress.com, energy and environment page, on offshore drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bfbe3bde9bdc82528123160e30f5a9b77b4575859c1471fce33e0922c227d191",
+      "kind": "own-words",
+      "url": "https://www.beraforcongress.com/issues/energy-and-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The transition from a carbon-based to a clean energy future will not happen overnight, and so we must continue to explore the smartest and safest measures to maximize domestic oil and natural gas production.",
+      "note": "Campaign site beraforcongress.com, energy and environment page, on domestic oil and gas production.",
+      "subjects": [
+        "domestic oil and gas production",
+        "enhanced oil recovery"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "09333b1a00d55db85aa5c1977c58ad8332c23853e5696c709039e14504b810fc",
+      "kind": "own-words",
+      "url": "https://www.beraforcongress.com/issues/energy-and-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Even worse is the proposed offshore drilling plans in federal waters off the California coast that will be both a disaster for our environment and economy.",
+      "note": "Campaign site beraforcongress.com, energy and environment page, on offshore drilling off California.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2360,6 +2441,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ami Bera\" California Congress oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

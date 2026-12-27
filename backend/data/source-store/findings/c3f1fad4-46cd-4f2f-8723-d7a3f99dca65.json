@@ -162,6 +162,46 @@
         "fetched_at": "2026-12-24T04:49:10Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5624f48c753577b92610bd9bc928a09b0da881eb957d5d32ec02f8a84943dfba",
+      "kind": "own-words",
+      "url": "https://marnivonwilpert.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Marni will protect our beaches and waters from Trump’s plan to drill for oil on our coast.",
+      "note": "Campaign site (marnivonwilpert.com) issues page, congressional candidate, on offshore oil drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9592fb3603b6388cfd0bf4a33067c00a0e350446e08aa98efea65546de6daba9",
+      "kind": "own-words",
+      "url": "https://marnivonwilpert.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "By making our country climate-friendly, we will lower costs for working families, strengthen our energy independence, and create good-paying jobs.",
+      "note": "Campaign site (marnivonwilpert.com) issues page, on energy independence.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -222,6 +262,20 @@
       "found": 0,
       "at": "2026-12-24T12:54:45.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Marni von Wilpert\" San Diego California oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

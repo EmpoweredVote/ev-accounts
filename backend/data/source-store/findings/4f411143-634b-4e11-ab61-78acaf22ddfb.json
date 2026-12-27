@@ -585,6 +585,90 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "102f650a03dd0c28ac01f50514eed341f635a97d14a3a3c80983544a4e702f16",
+      "kind": "own-words",
+      "url": "https://davemccormickpa.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The steel Pennsylvanians produced built cities and the coal and oil they extracted powered cars, factories, and people’s homes.",
+      "note": "Their campaign site issues page, as U.S. Senate candidate, on Pennsylvania coal and oil.",
+      "subjects": [
+        "coal",
+        "oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "42051511709e47e06b7de895ddfdaad55041b9929c4928663e78a23fb01c0afb",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/u-s-senate-candidate-dave-mccormick-tours-natural-gas-pad",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We just can't get access to them, and we can't get them into the hands of consumers around the United States and around the world.",
+      "note": "Quoted in Fox News, on Pennsylvania natural gas reserves, as Senate candidate.",
+      "subjects": [
+        "natural gas",
+        "access to reserves"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a0f54a86fb59e1a7c869ecac6c16624e326edb854729aab859676b28df72a645",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/u-s-senate-candidate-dave-mccormick-tours-natural-gas-pad",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We need pro-energy policies that open up the opportunity here in Pennsylvania.",
+      "note": "Quoted in Fox News, on energy policy and Pennsylvania production, as Senate candidate.",
+      "subjects": [
+        "energy policy",
+        "Pennsylvania production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ebf2b35a48c54ef2157fe8a186c6e3a0b70054075d47eecbc0be6181fc42d52b",
+      "kind": "own-words",
+      "url": "https://www.mccormick.senate.gov/news/op-eds/the-road-to-energy-dominance-runs-through-pennsylvania",
+      "date": "2025-04-28",
+      "date_precision": "day",
+      "passage": "For four years, we had an administration that held back domestic energy production. The costs were clear: inflation reached four-decade highs, and the world became more reliant on our adversaries for oil, gas, and other critical resources. American energy is now back in business.",
+      "note": "Their op-ed in The Washington Times, posted on their Senate site, about domestic energy production, as senator.",
+      "subjects": [
+        "domestic energy production",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -651,6 +735,20 @@
       "found": 5,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dave McCormick\" Pennsylvania U.S. Senate oil gas coal drilling energy production: finished",
+        "11 pages listed, 11 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

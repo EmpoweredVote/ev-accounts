@@ -1173,6 +1173,47 @@
           "sha256": "54c00d4200a225c3cd61d3e4282d50ad4b3751c7e4db17cc051531cbe69588fb"
         }
       }
+    },
+    {
+      "id": "32cfa791185205f461c639a16804a821f98079edc3a821459e557799b832e4fa",
+      "kind": "own-words",
+      "url": "https://carolinajournal.com/opinion/preparing-for-energy-security-and-sustainability",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "As we approach the legislative short session, I remain committed to fighting for a sustainable energy-independent future that works for families and businesses, keeping emissions low, and cutting costs for all North Carolinians.",
+      "note": "Their column in Carolina Journal on energy security, as state representative.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9b820a57bcae8f304210a61aeb276d3e7b780367a82e14f838f76291dcb96291",
+      "kind": "own-words",
+      "url": "https://carolinajournal.com/opinion/preparing-for-energy-security-and-sustainability",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "To secure our energy sources and enable the growth of sustainable clean solutions, we need to provide a free-market approach that allows businesses the room to innovate and invest in a safe, renewable, and lower carbon energy future.",
+      "note": "Their column in Carolina Journal on energy security, as state representative.",
+      "subjects": [
+        "energy policy",
+        "lower carbon energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1285,6 +1326,20 @@
       "found": 0,
       "at": "2026-12-24T06:47:34.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Charles Miller\" North Carolina state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

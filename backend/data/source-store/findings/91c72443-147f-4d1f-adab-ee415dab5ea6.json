@@ -3612,6 +3612,49 @@
           "sha256": "20843de8b311d233774285e1fb6f9ef96a2695d04f127d50d8adca5074922a21"
         }
       }
+    },
+    {
+      "id": "715d321d8b4e679c32dc7e114d71f9f5be41cc9e7ef8cdc1a0993efbb01cb7a0",
+      "kind": "own-words",
+      "url": "https://carson.house.gov/media/press-releases/congressman-carson-welcomes-gop-energy-discussion-encourages-colleagues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "It provides funds for the development of clean coal technologies, such as carbon capture and sequestration, which will help heavily coal-reliant states like Indiana.",
+      "note": "Press release on carson.house.gov about an energy bill, as representative.",
+      "subjects": [
+        "clean coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a29eb18d1ba4fe27aa39f903a07dfb85ae33707dd9bf1ca0ef96c6984ad9db1b",
+      "kind": "record",
+      "url": "https://d12t4t5x3vyizu.cloudfront.net/tlaib.house.gov/uploads/2023/09/9.14.23_Fossil-Fuel-Phase-Down-Congressional-Letter_Updated_Final2.pdf",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "we write to urge you to phase out oil and gas production on federal lands and waters by 2030.",
+      "act": "signed",
+      "motion": "Letter of House members to the President on oil and gas production on federal land and waters",
+      "note": "Signed as a U.S. Representative, one of the members named at the end of the letter. It asks the President to phase out oil and gas production on federal lands and waters by 2030, and for a five-year offshore plan with no new leases.",
+      "subjects": [
+        "phase out existing oil and gas production",
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3716,6 +3759,23 @@
       "found": 10,
       "at": "2026-12-23T08:23:22.254Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"André Carson\" Indiana Congress oil gas coal drilling energy production: finished",
+        "4 pages listed, 1 opened, 3 would not open",
+        "blocked: https://votesmart.org/public-statement/739972/issue-position-energy-and-environment&speechType=7",
+        "blocked: https://webarchive.library.unt.edu/eot2008/20090118225812/http://carson.house.gov/energy.shtml",
+        "blocked: https://www.webharvest.gov/congress114th/20170111232849/http://carson.house.gov/issues/energy"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

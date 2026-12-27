@@ -302,6 +302,48 @@
           "sha256": "02cd898b51e0ded74f685f5c34f8064269f5a91c69fcf5dabf2c391146d0ff2e"
         }
       }
+    },
+    {
+      "id": "c1f31369e0693db1fc258676787bc49e79ba94cb9c461f78479239f6d485e517",
+      "kind": "own-words",
+      "url": "https://www.adn.com/opinions/2026/08/20/opinion-alaska-can-lead-on-energy-but-projects-need-a-clear-path/",
+      "date": "2026-08-20",
+      "date_precision": "day",
+      "passage": "Alaska has never lacked resources. We have a long history of supplying America with oil and gas as well as minerals the country needs.",
+      "note": "First-person opinion column in Anchorage Daily News on Alaska energy and federal policy; byline not shown in the passage.",
+      "subjects": [
+        "oil and gas",
+        "federal policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "74b6252affbf6659fd0a72a5bda70989768b5e309e12fb8989ac5dc60bcebc64",
+      "kind": "own-words",
+      "url": "https://www.adn.com/opinions/2026/08/20/opinion-alaska-can-lead-on-energy-but-projects-need-a-clear-path/",
+      "date": "2026-08-20",
+      "date_precision": "day",
+      "passage": "From renewable hydroelectric power to oil and gas development, Alaska demonstrates an “all-of-the-above” energy approach that strengthens American energy independence.",
+      "note": "First-person opinion column in Anchorage Daily News on Alaska energy; byline not shown in the passage.",
+      "subjects": [
+        "all of the above",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -438,6 +480,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Julie Coulombe\" Alaska state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

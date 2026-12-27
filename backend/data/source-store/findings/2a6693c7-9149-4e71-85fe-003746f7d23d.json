@@ -1250,6 +1250,68 @@
           "sha256": "21e351466085d3e28674f7eed3cbf3c9c8451ca8804b5eb203208128ba5017dc"
         }
       }
+    },
+    {
+      "id": "efae2ac81437e77b5442201a369381b8aefdbb42e277611762b9749ec63b662b",
+      "kind": "own-words",
+      "url": "https://www.hickenlooper.senate.gov/press_releases/hickenlooper-bennet-heinrich-lujan-urge-trump-admin-to-protect-taxpayers-ensure-oil-gas-companies-pay-for-site-cleanup/",
+      "date": "2025-11-24",
+      "date_precision": "day",
+      "passage": "Reversing oil and gas bonding requirements would undo the first meaningful progress in decades toward ensuring fiscal accountability for oil and gas operations on federal lands.",
+      "note": "Letter they signed with three other senators to the Interior Secretary and BLM, on oil and gas bonding for federal lands, as official. Signed paper.",
+      "subjects": [
+        "oil and gas bonding",
+        "federal lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "59c0add61f7edac0d3c6e2f25a5b44475ed99637bf19f2748193b2615c192024",
+      "kind": "own-words",
+      "url": "https://www.hickenlooper.senate.gov/press_releases/hickenlooper-bennet-heinrich-lujan-urge-trump-admin-to-protect-taxpayers-ensure-oil-gas-companies-pay-for-site-cleanup/",
+      "date": "2025-11-24",
+      "date_precision": "day",
+      "passage": "We write to express strong opposition to the Bureau of Land Management’s (BLM) proposal to rescind the oil and gas bonding requirements in the 2024 Onshore Oil and Gas Leasing Rule.",
+      "note": "Letter they signed with three other senators to the Interior Secretary and BLM, on the onshore oil and gas leasing rule, as official. Signed paper.",
+      "subjects": [
+        "oil and gas leasing rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e3a0345b84026920f6464197c6ca1ff98b4398ccadf82965496310037c5d4212",
+      "kind": "own-words",
+      "url": "https://www.hickenlooper.senate.gov/press_releases/hickenlooper-bennet-cheer-final-rule-to-curb-harmful-methane-leaks-from-public-lands/",
+      "date": "2024-03-27",
+      "date_precision": "day",
+      "passage": "Colorado has led the way in reducing methane emissions. Taking basic steps to cut harmful emissions will go a long way to slowing climate change and keep pollutants out of our atmosphere.",
+      "note": "Statement on their Senate site about the BLM rule on methane from oil and gas on federal lands, as official.",
+      "subjects": [
+        "methane",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1353,6 +1415,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Hickenlooper\" Colorado U.S. Senate oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

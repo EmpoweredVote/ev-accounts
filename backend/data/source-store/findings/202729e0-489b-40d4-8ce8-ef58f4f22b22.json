@@ -1836,6 +1836,70 @@
         "fetched_at": "2026-12-27T01:26:14.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f7d9eaa8e4e07b67ab512a83acaf979cf56b043514eb00353303fe0b3900feff",
+      "kind": "own-words",
+      "url": "https://vtdigger.org/2022/08/03/pragmatism-vs-urgency-heres-where-the-frontrunners-for-us-house-stand-on-climate-policy/",
+      "date": "2022-04",
+      "date_precision": "month",
+      "passage": "We need to tax the hell out of fossil fuel companies in proportion to the harm they’ve caused. Because the era of their corporate greed needs to come to an end.",
+      "note": "Balint's Twitter post quoted by VTDigger, about taxing fossil fuel companies, as candidate for U.S. House.",
+      "subjects": [
+        "fossil fuel taxes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7c8e17972e9e1a9a5ed48c79d53db9bfee83830fe8f42d675bd87aa3d2da4f99",
+      "kind": "own-words",
+      "url": "https://vtdigger.org/2022/08/03/pragmatism-vs-urgency-heres-where-the-frontrunners-for-us-house-stand-on-climate-policy/",
+      "date": "2022-08",
+      "date_precision": "month",
+      "passage": "We can do that, we can fund that, by making sure we’re actually placing windfall profits taxes on fossil fuel companies, ending subsidies, making sure that we renew the solar tax credit that is about to lapse",
+      "note": "Quoted by VTDigger from a candidate debate, about windfall profits taxes on fossil fuel companies, as candidate for U.S. House.",
+      "subjects": [
+        "fossil fuel taxes",
+        "subsidies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a29eb18d1ba4fe27aa39f903a07dfb85ae33707dd9bf1ca0ef96c6984ad9db1b",
+      "kind": "record",
+      "url": "https://d12t4t5x3vyizu.cloudfront.net/tlaib.house.gov/uploads/2023/09/9.14.23_Fossil-Fuel-Phase-Down-Congressional-Letter_Updated_Final2.pdf",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "we write to urge you to phase out oil and gas production on federal lands and waters by 2030.",
+      "act": "signed",
+      "motion": "Letter of House members to the President on oil and gas production on federal land and waters",
+      "note": "Signed as a U.S. Representative, one of the members named at the end of the letter. It asks the President to phase out oil and gas production on federal lands and waters by 2030, and for a five-year offshore plan with no new leases.",
+      "subjects": [
+        "phase out existing oil and gas production",
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1948,6 +2012,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Becca Balint\" Vermont Congress oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

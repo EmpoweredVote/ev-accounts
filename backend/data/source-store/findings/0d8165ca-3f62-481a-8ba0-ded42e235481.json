@@ -1109,6 +1109,46 @@
           "sha256": "278b3ac2495e38fdecf1d41961b33c1307d0c6fbc155736dbc8d05a5c0823b26"
         }
       }
+    },
+    {
+      "id": "f07f7d97caa10fce1fe8b1bde8cf1854020137bbbaba67406ee1fdfbe0fcc0f6",
+      "kind": "own-words",
+      "url": "https://usa.oceana.org/sites/default/files/662/5.12.17._post_and_courier_editorial_hold_line_against_offshore_oil.pdf",
+      "date": "2017-05",
+      "date_precision": "month",
+      "passage": "We need to protect our beaches from the risk of drilling for oil and gas in the Atlantic,",
+      "note": "Quoted from their press release in a Post and Courier editorial on offshore drilling, as official.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6adeffbecbfb89d665122aedaac00c5642805b09bafb60ba03aae72f90308cd6",
+      "kind": "own-words",
+      "url": "https://usa.oceana.org/sites/default/files/662/5.12.17._post_and_courier_editorial_hold_line_against_offshore_oil.pdf",
+      "date": "2017-05",
+      "date_precision": "month",
+      "passage": "The specter of Washington, D.C., allowing risky drilling off South Carolina’s coast is an affront to every city and town — from North Myrtle Beach to Charleston to Hilton Head — that has already rejected drilling.",
+      "note": "Quoted from their press release in a Post and Courier editorial on offshore drilling, as official.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1257,6 +1297,20 @@
       "found": 0,
       "at": "2026-12-24T07:53:20.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Leonidas Stavrinakis\" South Carolina state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

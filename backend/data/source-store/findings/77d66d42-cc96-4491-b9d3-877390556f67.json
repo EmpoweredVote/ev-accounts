@@ -849,6 +849,48 @@
           "sha256": "8a8af93cbca73eb7b7d5f23263803f22134236d6f468361b00d5ce5bfac22e83"
         }
       }
+    },
+    {
+      "id": "48ce23c4e479de1641e4a951693a3d57d4b6a3a7e4d8f8f0040c4ff844c8466c",
+      "kind": "own-words",
+      "url": "https://www.eenews.net/articles/new-mexico-governors-race-may-hinge-on-oil-and-gas/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I will work to ensure extractive industries move toward cleaner operations, clean up after themselves, and ensure they are good community partners.",
+      "note": "Written statement to E&E News, as candidate for governor, about oil and gas and other extractive industries.",
+      "subjects": [
+        "oil and gas",
+        "extractive industries"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "47523b904b1866f91d877e60f32d4b9a3c2c8044d195577a75a2d813eec70dd5",
+      "kind": "own-words",
+      "url": "https://www.click2houston.com/news/politics/2025/01/28/deb-haaland-made-history-as-interior-secretary-now-shes-running-for-governor-of-new-mexico/",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "We really worked at zeroing in on where these leases should happen so that we can ensure that other land is open to conservation.",
+      "note": "Last interview as Interior secretary with the Associated Press, about where federal oil and gas leases should be.",
+      "subjects": [
+        "leasing",
+        "federal lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -893,6 +935,21 @@
       "found": 6,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Debra Haaland\" New Mexico Governor oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.nationalreview.com/2025/02/as-governor-deb-haaland-would-double-down-on-new-mexicos-failures/amp/"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

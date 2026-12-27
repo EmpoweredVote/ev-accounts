@@ -1604,6 +1604,70 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b5f339f3e32531dc42124feaca4e7011007bdf027b6b7edfae65c405017483ce",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/assets/press-releases/116713/files/15096.pdf",
+      "date": "2023-09-11",
+      "date_precision": "day",
+      "passage": "Without a doubt, any process allowing or denying drilling and fracking in our pristine state parks is controversial, but these recent allegations suggest the process has been overrun by scammers and out-of-state groups trying to rig OGLMC’s approval process.",
+      "note": "Letter to the Ohio Attorney General about public comments on oil and gas leasing in state parks, as House Minority Leader. Signed paper.",
+      "subjects": [
+        "state parks drilling",
+        "fracking",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2f1064e0c7026b9940a0a186a8f321996eb683251cebe0290f80c7282ea40619",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/assets/press-releases/116713/files/15096.pdf",
+      "date": "2023-09-11",
+      "date_precision": "day",
+      "passage": "To this end, I am also recommending to the ODNR Director and the OGLMC Clerk that they direct the commission to deny any pending leasing nominations currently being considered in regards to oil and gas exploration in our state parks until your investigation is complete.",
+      "note": "Letter to the Ohio Attorney General about pending oil and gas leasing nominations in state parks, as House Minority Leader. Signed paper.",
+      "subjects": [
+        "state parks drilling",
+        "leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2e4f5a5fe472e72d07282fbf955946c20b2674458d93144c75d37445ed2ec95d",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/c-allison-russo/news/leader-russo-calls-for-investigation-into-stolen-identities-used-for-fraudulent-letters-sent-to-ohio-department-of-natural-resources-116713",
+      "date": "2023-09-11",
+      "date_precision": "day",
+      "passage": "Without a doubt, any process allowing or denying drilling and fracking in our pristine state parks is controversial, but these recent allegations suggest that the process has been overrun by scammers and out-of-state groups trying to rig OGLMC’s approval process",
+      "note": "Quoted in Ohio House press release on oil and gas leasing in state parks, as House Minority Leader.",
+      "subjects": [
+        "state parks drilling",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1718,6 +1782,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"C. Allison Russo\" Ohio state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

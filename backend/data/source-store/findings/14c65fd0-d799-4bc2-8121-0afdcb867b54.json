@@ -1012,6 +1012,47 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5de4315c26dd530107edb3a8ed82f4c9766d6bec6cd2a2f919be62d46d03c610",
+      "kind": "own-words",
+      "url": "https://www.cityandstatepa.com/personality/2024/04/cspa-q-state-sen-carolyn-comitta/395413/?oref=cspa-next-story",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "We have been a major energy producer and exporter for generations; now we are facing a climate crisis, and we have a responsibility and a role to play that is very important.",
+      "note": "City & State Pennsylvania Q&A on energy in the state, as Senator.",
+      "subjects": [
+        "energy production",
+        "climate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fbda7579f092f7b89b1a2397169f9d5eaa4f9c0c77ac0ef208dc714e6370a107",
+      "kind": "own-words",
+      "url": "https://www.cityandstatepa.com/personality/2024/04/cspa-q-state-sen-carolyn-comitta/395413/?oref=cspa-next-story",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "I believe that Pennsylvania should be and can be a national and global leader in the clean energy transition.",
+      "note": "City & State Pennsylvania Q&A on energy in the state, as Senator.",
+      "subjects": [
+        "clean energy transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1138,6 +1179,21 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Carolyn Comitta\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://vista.today/2024/04/carolyn-comitta-environmental/"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

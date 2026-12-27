@@ -1614,6 +1614,68 @@
         "fetched_at": "2026-12-27T03:04:42Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "85e7e8b0d3ee31903d3404634514800bb270e50647778a85ae8bc96f094c95c8",
+      "kind": "own-words",
+      "url": "https://votefinchem.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I support expanding affordable energy sources, including oil, gas, and coal, to create jobs and lower energy costs for American families. Energy independence is key to our national security and economic stability.",
+      "note": "Campaign site votefinchem.com issues page, on expanding energy sources, as state senator and candidate.",
+      "subjects": [
+        "oil gas coal expansion",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "79fa4357be6d5edf922d73b6b28c5e4149c811e968bbdeb0608ee9417162279b",
+      "kind": "own-words",
+      "url": "https://votefinchem.com/?p=2843",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Finchem introduced SB 1087 because Arizona should support strategic resource development while maintaining strong environmental standards based on real risk, not blanket assumptions.",
+      "note": "Text of votefinchem.com (campaign site) on a bill exempting helium wells from aquifer protection permits.",
+      "subjects": [
+        "drilling permits",
+        "helium wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ab010dac571ffc678fb91b9c11cd71810253c365fba5d9451911e8069ff1fc1c",
+      "kind": "own-words",
+      "url": "https://votefinchem.com/?p=2843",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This reform targets regulatory overreach that treats all drilling the same, regardless of actual environmental impact.",
+      "note": "Text of votefinchem.com (campaign site) on a bill exempting helium wells from aquifer protection permits.",
+      "subjects": [
+        "drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1798,6 +1860,20 @@
       "found": 1,
       "at": "2026-12-27T03:04:42Z",
       "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark Finchem\" Arizona state senator oil gas drilling energy production: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ],
   "set_aside": [

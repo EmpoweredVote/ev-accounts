@@ -2504,6 +2504,90 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "155fad210c38e6ea1d2f6dafe6cd4505e428858793d831bd3c99292e89950dc4",
+      "kind": "own-words",
+      "url": "https://fulcher.house.gov/2025/05/07/id-0154f366-3888-4311-a6f5-c2fdafd0f8b0",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "This legislation will restore U.S. energy dominance, reduce the risk of wildfires by ensuring wise stewardship of our natural resources and lands, bring the cost of energy down for Americans, and deliver on our commitment to reinstitute fiscal sanity in Washington, D.C.",
+      "note": "Statement on their House site about the Natural Resources reconciliation package, as U.S. Representative.",
+      "subjects": [
+        "energy dominance",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d9790063d634176d6c359914fad1bc5b727bd25a9d0ba6b9160044dc28e7ab4c",
+      "kind": "own-words",
+      "url": "https://fulcher.house.gov/2024/08/15/id-484772bd-5342-4fde-af18-30fdbe2e8309/",
+      "date": "2024-08",
+      "date_precision": "month",
+      "passage": "At a time of increasing global instability, it is paramount the United States prioritize the development of our abundant natural resources to not only strengthen our national security but to also deliver financial relief to millions of Americans who are now paying 48 percent more at the pump due to the Biden-Harris administration’s bankrupt energy policies.",
+      "note": "Statement on their House site after an Alaska trip about resource development and energy independence, as U.S. Representative.",
+      "subjects": [
+        "resource development",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3d80ad94e9f119049f5b69b65ef7a633c03cfa4133870ee09d8f3c984c9fa149",
+      "kind": "own-words",
+      "url": "https://fulcher.house.gov/2024/04/11/id-5f0fe165-e9af-4542-aaa0-58ce01979f35",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "This proposed rule by the EPA is a prime example of federal overreach that will inhibit oil and gas producers and cause energy prices to skyrocket.",
+      "note": "Statement on their House site about the EPA methane fee rule, as U.S. Representative.",
+      "subjects": [
+        "methane fee",
+        "federal limits on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b0a55ba7dd42e03b3a620c81eda1a43f2000d5cf972153a0c219f61eedd3a2fe",
+      "kind": "own-words",
+      "url": "https://fulcher.house.gov/2024/04/11/id-5f0fe165-e9af-4542-aaa0-58ce01979f35",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "The EPA’s proposed rules blatantly violate Congressional intent and create an unworkable regulatory structure for oil and gas producers.",
+      "note": "Letter to the EPA Administrator on the methane fee that they joined with other House members, as U.S. Representative. Signed paper.",
+      "subjects": [
+        "methane fee",
+        "federal limits on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2632,6 +2716,20 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.214Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Russ Fulcher\" Idaho Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

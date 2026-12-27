@@ -651,6 +651,48 @@
         "fetched_at": "2026-12-27T00:20:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7b35a87b8a239914247d5f18ebf46b928ca8ce1a9ccbd65ef540e5cead1f2116",
+      "kind": "own-words",
+      "url": "https://www.justice.senate.gov/newsroom/press-releases/senator-justice-speaks-at-west-virginia-coal-association/",
+      "date": "2025-08-08",
+      "date_precision": "day",
+      "passage": "West Virginia is the coal state, and I jump at every opportunity I get to discuss the industry and listen to what folks working in coal would like to see out of Washington. These people go to bat every day to heat our homes, support jobs across industries, and keep America moving – we ought to do everything we can to keep our miners mining. I am an energy guy from an energy state and will continue to support our coal producers as long as the Good Lord gives me the breath to do it,",
+      "note": "Statement in a Senate office press release on speaking to the West Virginia Coal Association, as senator, about coal.",
+      "subjects": [
+        "coal mining",
+        "coal producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6b44aef1221ca585f51b6865886582bbafba8c5f648064f44d79773c44dafbd2",
+      "kind": "own-words",
+      "url": "https://www.justice.senate.gov/newsroom/press-releases/senator-justice-attends-president-trumps-executive-order-signing-at-white-house-applauds-action-to-boost-coal-production/",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "West Virginia is a leader in energy and is well poised to power America. It’s all about energy, plain and simple – I know that, President Trump knows that, and Americans know that. This order continues to highlight the President’s commitment to unleash American energy and shows an understanding as to how important the coal industry is to powering America. I’m proud to stand with him to ensure West Virginia can continue to lead the way in energy production for generations to come,",
+      "note": "Statement in a Senate office press release after attending the signing of an executive order on coal, as senator.",
+      "subjects": [
+        "coal",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -742,6 +784,20 @@
       "found": 2,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jim Justice\" West Virginia U.S. Senate oil gas coal drilling energy production: finished",
+        "9 pages listed, 9 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -2562,6 +2562,48 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "16a0b66eb08b389dd3f5188058e252321fc685098af2f08acce54cc2ffb5966f",
+      "kind": "own-words",
+      "url": "https://contracosta.news/2025/09/15/california-bill-aimed-at-expanding-oil-production-heads-to-governors-desk-more-standards-for-offshore-drilling/",
+      "date": "2025-09-15",
+      "date_precision": "day",
+      "passage": "The legislation strengthens safety standards for offshore oil and gas pipelines, directs state agencies to evaluate consumer protections at the pump, prohibits drilling permits in health protection zones, and takes steps to stabilize gasoline prices for California families.",
+      "note": "Press release announcing Senate Bill 237 as published by Contra Costa News, by the Assemblywoman, about offshore pipelines and drilling permits.",
+      "subjects": [
+        "drilling permits",
+        "offshore pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "038e863b656ffef6c31fbb582c296f200543e002f3856182007566fb6374977e",
+      "kind": "own-words",
+      "url": "https://contracosta.news/2025/09/15/california-bill-aimed-at-expanding-oil-production-heads-to-governors-desk-more-standards-for-offshore-drilling/",
+      "date": "2025-09-15",
+      "date_precision": "day",
+      "passage": "SB 237 is about managing change responsibly while protecting California families, workers, and communities.",
+      "note": "Their quoted statement in Contra Costa News press release on SB 237 and refinery closures, as Assemblywoman.",
+      "subjects": [
+        "oil production",
+        "refineries"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2711,6 +2753,21 @@
       "found": 1,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lori Wilson\" California state representative oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.aol.com/articles/california-lawmakers-pass-measures-expand-235541153.html"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

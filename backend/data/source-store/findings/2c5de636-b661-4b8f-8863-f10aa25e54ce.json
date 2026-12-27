@@ -1327,6 +1327,27 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "2e085e91932a47b6db663d03d602800c6c419e41b39e6d399df45ca1765e1ca8",
+      "kind": "own-words",
+      "url": "https://house.texas.gov/pdfs/newsletters/68/2023-88th-Legislative-Update-Newsletter-09.08.2023.pdf",
+      "date": "2023-09",
+      "date_precision": "month",
+      "passage": "SB 2627 - Enables the Public Utility Commission to approve low- interest loans to provide dispatchable electric generation facilities to the ERCOT power region. Dispatchable power generation includes facilities using coal, nuclear, and natural gas as fuels.",
+      "note": "Their office's 2023 legislative update newsletter, describing a bill on power plants that can burn coal and gas, as official.",
+      "subjects": [
+        "coal and gas power plants",
+        "grid reliability"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1420,6 +1441,20 @@
       "found": 3,
       "at": "2026-12-24T04:20:28.008Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Spiller\" Texas state representative oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

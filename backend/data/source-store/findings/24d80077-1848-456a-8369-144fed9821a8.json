@@ -1444,6 +1444,48 @@
           "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
         }
       }
+    },
+    {
+      "id": "f25562796e9326681690065369087ef9730518a103e3c2158ae0977aa015e7df",
+      "kind": "own-words",
+      "url": "https://www.repnelson.com/News/36407/Latest-News/Nelson--Natural-Gas-Dollars-to-Benefit-Local-Communities",
+      "date": "2025-06-27",
+      "date_precision": "day",
+      "passage": "Pennsylvania’s natural gas industry is a perfect example of how a thriving energy sector has a huge positive impact for our residents.",
+      "note": "Statement on their office site about natural gas impact fee payments to Westmoreland County, as state representative.",
+      "subjects": [
+        "natural gas",
+        "impact fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "622304d8230669578349e1cd6d0641b4d6847f443095e4f40bc225d10fabfeb3",
+      "kind": "own-words",
+      "url": "https://www.repnelson.com/News/36407/Latest-News/Nelson--Natural-Gas-Dollars-to-Benefit-Local-Communities",
+      "date": "2025-06-27",
+      "date_precision": "day",
+      "passage": "This is, of course, in addition to family-sustaining wage paying careers and the growth of ancillary businesses that serve the natural gas field.",
+      "note": "Statement on their office site about natural gas impact fee payments, as state representative.",
+      "subjects": [
+        "natural gas",
+        "jobs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1596,6 +1638,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Eric Nelson\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

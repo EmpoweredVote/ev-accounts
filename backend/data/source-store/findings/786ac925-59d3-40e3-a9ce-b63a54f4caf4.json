@@ -404,6 +404,27 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ac28bd1812073c8694ecebb394372ce38ba17447e65c5aea19c25541f3d745ef",
+      "kind": "own-words",
+      "url": "https://sanantonioreport.org/?p=5404746",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Our state’s willingness to harness our homegrown energy resources plays a crucial role in securing American energy independence.",
+      "note": "First-person commentary in San Antonio Report on Texas energy policy, as state representative.",
+      "subjects": [
+        "energy independence",
+        "energy resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -520,6 +541,20 @@
       "found": 3,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Marc LaHood\" Texas state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

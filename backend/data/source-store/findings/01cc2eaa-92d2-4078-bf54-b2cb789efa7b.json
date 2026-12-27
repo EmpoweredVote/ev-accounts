@@ -1194,6 +1194,47 @@
           "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
         }
       }
+    },
+    {
+      "id": "5e41c1631154f4e17e436af5ca84920a94429bdf22f7bf46d144d8d08877d1c7",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/26401/Washington-County-House-Members-Call-on-White-House-to-Seek-Domestic-Energy-Solutions-in-Light-of-Ukraine-Invasion?SiteID=1",
+      "date": "2022-02-25",
+      "date_precision": "day",
+      "passage": "We should not be reliant on dictators, despots or adversaries on the world stage when we have the ability to produce our own energy.",
+      "note": "Joint statement of the Washington County House members on domestic oil and gas after the Ukraine invasion, as official.",
+      "subjects": [
+        "domestic oil and gas",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e822a1182b955ef2664f2b107483036da305d5ffe3925bf9a6a6e7f823692771",
+      "kind": "own-words",
+      "url": "https://webcms.pahousegop.com/News-Print/26401/Washington-County-House-Members-Call-on-White-House-to-Seek-Domestic-Energy-Solutions-in-Light-of-Ukraine-Invasion?SiteID=1",
+      "date": "2022-02-25",
+      "date_precision": "day",
+      "passage": "The United States should be looking to domestic oil and gas producers to help solve our energy crisis, not the enemy.",
+      "note": "Joint statement of the Washington County House members on domestic oil and gas, as official.",
+      "subjects": [
+        "domestic oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1341,6 +1382,20 @@
       "found": 0,
       "at": "2026-12-23T22:53:38.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jason Ortitay\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

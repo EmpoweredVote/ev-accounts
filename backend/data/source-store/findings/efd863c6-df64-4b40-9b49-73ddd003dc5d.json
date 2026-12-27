@@ -4445,6 +4445,26 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a4ebde88ee710a75e1c25f87c763f1425cafcade2a1b6c7263b49c3c6642e639",
+      "kind": "own-words",
+      "url": "https://westerncaucus-gosar.house.gov/news/documentquery.aspx?Page=59",
+      "date": "2019-12-02",
+      "date_precision": "day",
+      "passage": "Dan Brouillette's track record of success and service makes him the ideal person to fill the void left behind by Rick Perry at the Department of Energy. Brouillette has been a tireless advocate for President Trump's energy dominance agenda, and…",
+      "note": "Statement on Western Caucus site on the Senate confirmation of the Energy Secretary, as caucus chairman.",
+      "subjects": [
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4514,6 +4534,22 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.239Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Paul Gosar\" Arizona Congress oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://www.pressreader.com/malaysia/the-borneo-post/20170209/283321817127282",
+        "blocked: https://webarchive.library.unt.edu/web/20121014045640/http://gosar.house.gov/issue/energy"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

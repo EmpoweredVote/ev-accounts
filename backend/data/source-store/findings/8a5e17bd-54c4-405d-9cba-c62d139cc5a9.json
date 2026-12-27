@@ -2215,6 +2215,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "85a27739dc263f0344199ee1ff9f098c7934b02508d8729600124824083a07c4",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/politics/2024/01/13/unlike-other-states-utah",
+      "date": "2024-01-13",
+      "date_precision": "day",
+      "passage": "But the question has to be asked if we shut down our coal power — our coal power generation, by the way, is some of the cleanest in the world — then what?",
+      "note": "Salt Lake Tribune, as Utah House Speaker, on keeping coal power running.",
+      "subjects": [
+        "coal power",
+        "moving off coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2ac5c5e97a330fad014f6a02349951020fb566a3a681cfab5d9233ad66b0f042",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/politics/2024/01/13/unlike-other-states-utah",
+      "date": "2024-01-13",
+      "date_precision": "day",
+      "passage": "If there are other states that want to gamble on their state’s energy future ... go ahead and let them do that.",
+      "note": "Salt Lake Tribune, as Utah House Speaker, at a Capitol media briefing on energy and Rocky Mountain Power.",
+      "subjects": [
+        "clean energy vs coal",
+        "energy policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2310,6 +2352,20 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Schultz\" Utah state representative oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

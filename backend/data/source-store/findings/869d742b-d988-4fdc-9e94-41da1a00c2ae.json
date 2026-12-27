@@ -1329,6 +1329,49 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9874801c24615c28badc1c4bfdc09ed2f404a900de78672ac0accffbdb51c7d1",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=2890153",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "passage": "“I believe that Kentucky needs to continue forward with an all-of-the-above approach,”",
+      "note": "Washington Examiner, on their Senate Bill 198 on nuclear energy, as state senator, saying Kentucky should use a mix including coal and natural gas.",
+      "subjects": [
+        "all of the above",
+        "coal",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "15239c98b4ecfa442d0c2d3c12a18e6f451ef05c4b42a7c94a8072843491b64d",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=2890153",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "passage": "“I don’t want anyone to be misled or to think that this bill is in any way being critical of coal, natural gas, any of the renewables, any other source of energy that we utilize at this point,”",
+      "note": "Washington Examiner, on their Senate Bill 198 on nuclear energy and other energy sources, as state senator.",
+      "subjects": [
+        "coal",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1441,6 +1484,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Danny Carroll\" Kentucky state senator oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

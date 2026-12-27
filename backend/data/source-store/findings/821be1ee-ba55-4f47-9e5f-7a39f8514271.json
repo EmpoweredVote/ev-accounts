@@ -3540,6 +3540,110 @@
           "sha256": "7f2b24075dd6f290b847e24c8ee8a3a76e4fa301facd204b3d4b8f59dcdd3bff"
         }
       }
+    },
+    {
+      "id": "34c3dca3d57a8a2729c0f203deb5fb139d82b72b8838d1d7bdc33486e4f6dff6",
+      "kind": "own-words",
+      "url": "https://levin.house.gov/media/press-releases/rep-mike-levin-fights-to-ban-drilling-off-of-california-and-florida-coasts",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "passage": "So I rise today to offer an amendment to prohibit leasing activities for oil and gas off the coast of California and in the Eastern Gulf near Florida.",
+      "note": "Remarks at House Appropriations Committee markup, posted on their House site, on offshore oil and gas leasing, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9ba4ac0fdf6f81162c7d87d89b3e53a9ca314646b7832005507f1f3c4dba5b96",
+      "kind": "own-words",
+      "url": "https://levin.house.gov/media/press-releases/rep-mike-levin-criticizes-the-trump-administrations-announcement-to-allow-more-offshore-drilling-in-california",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "Let me be clear: drilling off the Southern California coast must be banned entirely.",
+      "note": "Statement on their House site about the five-year offshore leasing plan, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0237e2c892c87ad84c32f687ccb648114f7ffb47f85961b10ad436772ff32dd5",
+      "kind": "own-words",
+      "url": "https://levin.house.gov/media/press-releases/rep-mike-levin-opposes-trump-administrations-moves-to-open-californias-coast-to-offshore-drilling",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "We won’t tolerate the Trump Administration’s intent to auction off California’s coast for offshore drilling to the highest bidder.",
+      "note": "Statement on their House site after BOEM announced intent to offer leasing in California, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f853cf12e0f21519fee9c68c298332a9175b56a7869e6f000828bddffc6fad56",
+      "kind": "own-words",
+      "url": "https://levin.house.gov/media/op-eds/the-levin-letter-why-southern-california-should-reject-offshore-drilling",
+      "date": "2025-12-11",
+      "date_precision": "day",
+      "passage": "That understanding guides my strong opposition to new offshore drilling off the Southern California coast.",
+      "note": "The Levin Letter column on their House site about offshore drilling, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2e284e2c32c4c32287e98c54cbffa8a22c6887fa15dbb46b22be6743d5f6952e",
+      "kind": "own-words",
+      "url": "https://levin.house.gov/media/op-eds/the-levin-letter-why-southern-california-should-reject-offshore-drilling",
+      "date": "2025-12-11",
+      "date_precision": "day",
+      "passage": "The bill would permanently ban new offshore drilling in federal waters off our region.",
+      "note": "The Levin Letter column on their House site about their Southern California bill, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3652,6 +3756,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Levin\" California Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

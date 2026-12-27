@@ -1337,6 +1337,27 @@
         "fetched_at": "2026-12-27T00:20:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a66cefb61b379098ad1e72e12754621b154fed808e46795a677e65d41903b74a",
+      "kind": "own-words",
+      "url": "https://www.rounds.senate.gov/issues/list/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Energy independence is of vital importance to our national security. Americans should be using American energy from domestic sources rather than relying on our adversaries – like Russia and Iran – to heat their homes and start their cars. To create energy independence, I believe we need an “all of the above” approach, using wind, solar and hydropower to complement our proven energy sources. Maintaining steady, balanced energy production will also allow the United States to export additional energy around the world to grow our economy.",
+      "note": "Energy issue page of the senator's office site, as senator.",
+      "subjects": [
+        "energy independence",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1390,6 +1411,20 @@
       "found": 4,
       "at": "2026-12-22T23:50:45.259Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Rounds\" South Dakota U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

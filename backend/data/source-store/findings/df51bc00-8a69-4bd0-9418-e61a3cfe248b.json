@@ -1792,6 +1792,47 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5e5f56fcce56a26f7d8fcfd4856d6ff3f17ef628e33b64d5538fe31f11c68904",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/James_Morefield#Campaign_themes",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "In my time as Delegate, I have fought hard to advocate for coal and natural gas jobs.",
+      "note": "Campaign statement on Ballotpedia, 'Coal' issue, as delegate.",
+      "subjects": [
+        "coal",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "112bec877b3a4a1d6d8a8c8b386471ec9646c1083071698f73b72e3a4c1085b1",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/James_Morefield#Campaign_themes",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I know the significant role coal plays in our community and in our state!",
+      "note": "Campaign statement on Ballotpedia, 'Coal' issue, as delegate.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1885,6 +1926,21 @@
       "found": 0,
       "at": "2026-12-24T06:45:42.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"James Morefield\" Virginia state representative oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://wevoteproject.com/officials/james-w-morefield"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

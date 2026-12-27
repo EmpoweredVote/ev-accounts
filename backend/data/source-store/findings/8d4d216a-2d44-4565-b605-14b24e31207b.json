@@ -3736,6 +3736,87 @@
           "sha256": "547b63fe7e833b3b3fa36b84082789850b86c7c5bc773b19d54bd946db1bdd45"
         }
       }
+    },
+    {
+      "id": "ecbc8821450d02cb2eee2bc90d3deadb63f17bcbd973e490fa1cb4101b556d9b",
+      "kind": "own-words",
+      "url": "https://www.congress.gov/107/crec/2001/06/29/modified/CREC-2001-06-29-pt1-PgE1284.htm",
+      "date": "2001-06-27",
+      "date_precision": "day",
+      "passage": "I strongly oppose drilling of any kind beneath the Great Lakes and urge my colleagues to support the Bonior amendment.",
+      "note": "Congressional Record, House floor speech on energy and water appropriations, as representative, on drilling under the Great Lakes.",
+      "subjects": [
+        "Great Lakes drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "08f10b3b593517d1c873e7dd7d5f4217fa56318c3435565150cf29ad8159cad0",
+      "kind": "own-words",
+      "url": "https://mccollum.house.gov/media/press-releases/mccollum-statement-trump-decision-expand-offshore-drilling",
+      "date": "2018-01-04",
+      "date_precision": "day",
+      "passage": "The Trump administration's decision to allow offshore drilling off all U.S. coasts— including protected areas of the Acrtic and the Atlantic — threatens the safety of American communities and the health of our environment.",
+      "note": "Their House office press release, on expanding offshore oil and gas drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "863c54ae5363abe13ce7ff02a68e9596c3765af28946eef6fda28766fcbe1df5",
+      "kind": "own-words",
+      "url": "https://mccollum.house.gov/media/press-releases/mccollum-statement-trump-decision-expand-offshore-drilling",
+      "date": "2018-01-04",
+      "date_precision": "day",
+      "passage": "Now, I plan to work with across the aisle with my colleagues and with concerned Americans to overturn Secretary Zinke's disastrous decision and protect our coasts from dangerous drilling.",
+      "note": "Their House office press release, on expanding offshore oil and gas drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7ebd3647e26eaeecf53c83e24b7c65772eb82d5280efdb2f63989e1d95c1dd95",
+      "kind": "own-words",
+      "url": "https://mccollum.house.gov/media/press-releases/mccollum-leads-democrats-interior-department-appropriations-hearing",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "There is a place for responsible oil and gas development on our public lands, but it must be balanced and sustainable.",
+      "note": "Their House office press release on Interior Department appropriations hearing, as ranking member, on oil and gas on public lands.",
+      "subjects": [
+        "public lands",
+        "oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3790,6 +3871,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Betty McCollum\" Minnesota Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

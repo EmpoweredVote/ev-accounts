@@ -184,6 +184,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a734948efaf2152e58019d1c60b07f9d27332fb31e0e6cd84e537a891229c14e",
+      "kind": "own-words",
+      "url": "https://www.ohiohouse.gov/members/derrick-hall/news/rep-hall-introduces-the-fracking-accountability-and-chemical-transparency-act-145398",
+      "date": "2026-06-05",
+      "date_precision": "day",
+      "passage": "The F.A.C.T. Act does not impact Ohio's ability to access these natural resources, nor does it restrict the processes used in oil and gas well operations.",
+      "note": "Ohio House news release on their office page about their bill on chemical disclosure in oil and gas wells, as state representative.",
+      "subjects": [
+        "fracking",
+        "oil and gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -337,6 +358,20 @@
       "found": 0,
       "at": "2026-12-24T08:22:23.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Derrick Hall\" Ohio state representative oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

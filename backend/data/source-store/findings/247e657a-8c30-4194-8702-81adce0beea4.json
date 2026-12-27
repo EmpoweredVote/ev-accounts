@@ -2497,6 +2497,68 @@
         "fetched_at": "2026-12-27T00:07:00.000Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "5835f31c5751421db38f49ec55b87e83f803749844331b9fb66221d00e18a54c",
+      "kind": "own-words",
+      "url": "https://politicalemails.org/messages/946428/html_body",
+      "date": "2023-01-30",
+      "date_precision": "day",
+      "passage": "Now that Republicans control the House of Representatives, we are prioritizing unleashing American energy production and working to reestablish American energy dominance for generations to come.",
+      "note": "Their constituent email newsletter about the Strategic Petroleum Reserve and federal leasing, as U.S. Representative.",
+      "subjects": [
+        "energy production",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7de628a4057ba433f7eebaee0cd59237f02ff6224e2386eeda8d8cc6e35871a3",
+      "kind": "own-words",
+      "url": "https://politicalemails.org/messages/946428/html_body",
+      "date": "2023-01-30",
+      "date_precision": "day",
+      "passage": "I am pleased to let you know that on Friday, the House passed the Strategic Production Response Act , which limits the drawdown of petroleum in the SPR for non-emergency purposes until the Department of Energy develops a plan to increase the percentage of federal lands leased for oil and gas production.",
+      "note": "Their constituent email newsletter about oil reserve and federal lands leasing, as U.S. Representative.",
+      "subjects": [
+        "federal leasing",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c8931ce23987519b07d9f5a2b6916292daeaa00b94b04e1fe2d0310447f0d37d",
+      "kind": "own-words",
+      "url": "https://justthenews.com/index%2ephp/government/gop-congressman-biden-worsening-crisis-tapping-oil-reserves-should-reverse-anti-energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "And so in a way, he's making it worse, because if you tap the reserve today, that means that reserve won't be there tomorrow.",
+      "note": "Quoted on Just The News from John Solomon Reports podcast about tapping the oil reserve, as U.S. Representative.",
+      "subjects": [
+        "oil reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2566,6 +2628,22 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.221Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Austin Scott\" Georgia Congress oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://votesmart.org/public-statement/522393/issue-position-energy&speechType=7",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/11812/austin-scott/29/energy"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

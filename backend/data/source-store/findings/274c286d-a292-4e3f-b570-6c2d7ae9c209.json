@@ -781,6 +781,48 @@
         "fetched_at": "2026-12-27T04:58:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1517443bba370115a389bac1f2d96789108291bfe3f29f47edc1e7cb16341db3",
+      "kind": "own-words",
+      "url": "https://pjmedia.com/cameronarcand/2022/03/06/interview-missouri-attorney-general-eric-schmitt-says-america-needs-to-drill-baby-drill-n1564221",
+      "date": "2022-03-06",
+      "date_precision": "day",
+      "passage": "On day one, Joe Biden really declared war on American energy independence and working families. They canceled the Keystone XL pipeline. We’re part of the lawsuit on that.",
+      "note": "PJ Media interview, on energy independence, the Keystone XL pipeline and drilling on federal lands, as candidate for U.S. Senate and state attorney general.",
+      "subjects": [
+        "energy independence",
+        "pipeline",
+        "federal lands drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f0143b3ee9cfe16164dc0c0ac914cfd218323c32ae7b2b1e93c5b47bc34f866c",
+      "kind": "own-words",
+      "url": "https://pjmedia.com/cameronarcand/2022/03/06/interview-missouri-attorney-general-eric-schmitt-says-america-needs-to-drill-baby-drill-n1564221",
+      "date": "2022-03-06",
+      "date_precision": "day",
+      "passage": "So President Trump was in office, and there was no bigger defender of the America-First agenda that brought us energy independence and more take-home pay, and a secure border.",
+      "note": "PJ Media interview, on energy independence, as candidate for U.S. Senate.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -862,6 +904,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Eric Schmitt\" Missouri U.S. Senate oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

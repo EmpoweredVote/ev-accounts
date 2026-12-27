@@ -440,6 +440,27 @@
         "fetched_at": "2026-11-12T21:40:30Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c4dbcf53e1eb48188ec0fd877de2fcf13caa289ad0336950256b092d5f4ab4ed",
+      "kind": "own-words",
+      "url": "https://www.kathysteinhoff.com",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Sun, wind, hydrogen, groundwater, and oceans all play a role in make us less dependent on fossil fuels.",
+      "note": "Their campaign site issues text, on climate and clean energy, as candidate.",
+      "subjects": [
+        "fossil fuels",
+        "clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -620,6 +641,20 @@
       "found": 0,
       "at": "2026-12-24T07:49:00.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kathy Steinhoff\" Missouri state representative oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

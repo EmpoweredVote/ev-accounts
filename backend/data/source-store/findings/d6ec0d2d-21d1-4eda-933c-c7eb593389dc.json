@@ -972,6 +972,68 @@
           "sha256": "0f8709f495f9841386878ab52aa00a0d9d17e36f7a58dfb2e3b909c7a650a816"
         }
       }
+    },
+    {
+      "id": "2135fd3efeab6aec1fac49b72a998428b1cff4032ef1826c1ea6d006b3e18b32",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15538/51980",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The dumbest idea is the climate superfund bill, which would be close to a $7,000 tax increase on families if fully enacted.",
+      "note": "Their legislative news page on the Minnesota House site, on a climate superfund bill, as representative.",
+      "subjects": [
+        "climate superfund",
+        "fossil fuel fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8b65bb1d51150ca8ed8ca69e9faf758844ef616e4cc898c857c486ff50bbe9c5",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15538/51980",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "As stated previously, the Democrats want to create a climate “superfund” that would require large fossil fuel companies to pay fees for damages related to greenhouse gas emissions.",
+      "note": "Their legislative news page on the Minnesota House site, on fees on fossil fuel companies, as representative.",
+      "subjects": [
+        "fossil fuel company fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4f4d5456e36a4daac26695c59f5ba93818b0d1f6679f396c59a97f9623fba604",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15538/51980",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We’re talking gas prices that will jump by $1 per gallon, and significant price hikes for electricity and heat.",
+      "note": "Their legislative news page on the Minnesota House site, on fuel prices under the superfund bill, as representative.",
+      "subjects": [
+        "gas prices",
+        "climate superfund"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1030,6 +1092,22 @@
       "found": 0,
       "at": "2026-12-24T07:26:25.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Burkel\" Minnesota state representative oil gas drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/194044",
+        "blocked: https://app.legiplex.com/profile/john-burkel-13217/mn/legislatures/2025/2025-r/legislation/page/6"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

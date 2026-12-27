@@ -1284,6 +1284,112 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "699ab17faf071043de7ea94c8cb70ad5a3236ddb43b41752e2cb6a4537898cb1",
+      "kind": "own-words",
+      "url": "https://senatorfontana.com/enews/2011_5_3_MarcellusShale.htm",
+      "date": "2011-05",
+      "date_precision": "month",
+      "passage": "We should improve access to information on the chemicals and compounds used in hydrofracking. We should consider construction standards for private water wells and Marcellus shale wells. We should review bonding requirements for oil and gas wells and determine whether those amounts need to be increased. We need to ensure proper distances and set backs between well sites and water sources. We need to improve records and access to complaints and inspection reports to the public. We need to allow local communities to make decisions that are best for them in determining whether to allow drilling within their borders.",
+      "note": "News & Views column on their Senate site about Marcellus shale drilling, as state senator.",
+      "subjects": [
+        "Marcellus shale",
+        "setbacks",
+        "local control"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f1b22530281ee59f4194a318f3b8e91d178826faa03568c8cede72cdbdd7d5a5",
+      "kind": "own-words",
+      "url": "https://senatorfontana.com/enews/2012_2_14_MarcellusShale.htm",
+      "date": "2012-02",
+      "date_precision": "month",
+      "passage": "Please know I voted against the Marcellus shale legislation for several reasons. To begin, this legislation restricts local municipalities’ ability to provide zoning regulations over the Industry within their individual municipalities. Local officials need be able to work with residents and make decisions about drilling that best fits the needs of their communities.",
+      "note": "News & Views column on their Senate site about HB 1950 and Marcellus shale drilling, as state senator.",
+      "subjects": [
+        "Marcellus shale",
+        "local zoning"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b3e2250efb6ea2cb169c2886330b99ba3cb0bcd9ee22356a31b2d733fac76137",
+      "kind": "own-words",
+      "url": "https://senatorfontana.com/enews/2012_2_14_MarcellusShale.htm",
+      "date": "2012-02",
+      "date_precision": "month",
+      "passage": "For quite some time, I have advocated for a meaningful impact fee on the Industry. I believe the fee in HB 1950 needed to be higher.",
+      "note": "News & Views column on their Senate site about the Marcellus shale impact fee, as state senator.",
+      "subjects": [
+        "impact fee",
+        "Marcellus shale"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4238208346b6f4c47dabdf5927ca80f5099bd4cebbfd9a32031279bcf138d026",
+      "kind": "own-words",
+      "url": "https://senatorfontana.com/fontana-seeks-to-boost-job-creation-with-new-shale-plan",
+      "date": "2011-08-08",
+      "date_precision": "day",
+      "passage": "The industry is permanently removing a resource from the Commonwealth – and financially benefitting from that removal – and should be contributing to the overall well-being of the Commonwealth in return,",
+      "note": "Quoted in their Senate press release about a severance fee on Marcellus shale drilling, as state senator.",
+      "subjects": [
+        "severance fee",
+        "Marcellus shale"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "51e89bb51837ba89130b57354c42bc469b1f564b3da5551f6e9108bdb3d126b8",
+      "kind": "own-words",
+      "url": "https://whyy.org/articles/op-ed-gas-drillers-need-to-work-with-our-communities-not-against-them",
+      "date": "2016-10-24",
+      "date_precision": "day",
+      "passage": "Our communities deserve a say in where gas drilling should take place, how it can be safely conducted, and what precautions should be in place.",
+      "note": "Op-ed in WHYY about state gas drilling regulations, as state senator.",
+      "subjects": [
+        "gas drilling regulations",
+        "local say"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1399,6 +1505,20 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Wayne Fontana\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

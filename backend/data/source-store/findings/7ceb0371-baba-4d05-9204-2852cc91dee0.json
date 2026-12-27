@@ -745,6 +745,27 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "fc63d5de8c9132923fd631db6306214c73545548b549307ffe1b7c27f2e66395",
+      "kind": "own-words",
+      "url": "https://www.lcv.org/bio/sam-liccardo/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Accelerating the transition from fossil fuels will require everyone’s participation. Congress must do more to free itself, and our country, from the grip of the powerful gas and oil industry.",
+      "note": "Quote credited to Liccardo for Congress on the League of Conservation Voters page, as candidate, about moving off fossil fuels.",
+      "subjects": [
+        "fossil fuels",
+        "transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -838,6 +859,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sam Liccardo\" California Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.aol.com/articles/california-lawmakers-push-back-against-201000032.html"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -2297,6 +2297,111 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5692c948aa5ae77b3a726c7023ed5afa0702d6d12862670a4ea3295fb92d733a",
+      "kind": "own-words",
+      "url": "https://mann.house.gov/media/press-releases/rep-mann-votes-restore-american-energy-independence",
+      "date": "2025-02-10",
+      "date_precision": "day",
+      "passage": "America needs a robust energy strategy that prioritizes renewable energy, fossil fuels, natural gas, and oil, not Green New Deal policies that pick and choose winners and losers for the sake of pleasing a radical base,",
+      "note": "Mann House press release statement on their vote for a bill barring federal fracking moratoriums, as U.S. Representative.",
+      "subjects": [
+        "fracking",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "405edf27b91b6525c766c2f7901286bbb1c6a267306f8c38dda70b76e21beb34",
+      "kind": "own-words",
+      "url": "https://mann.house.gov/media/press-releases/rep-mann-votes-restore-american-energy-independence",
+      "date": "2025-02-10",
+      "date_precision": "day",
+      "passage": "I voted for the Protecting American Energy Production Act to promote America's energy independence and defend our energy supply from federal overregulation.",
+      "note": "Mann House press release statement on their vote for H.R. 26 on hydraulic fracturing, as U.S. Representative.",
+      "subjects": [
+        "fracking",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "67b6a2072d2577b7847b9e530811271f6e82b6ea741f8f09954f4708fe00513a",
+      "kind": "own-words",
+      "url": "https://mann.house.gov/issues/energy?page=1",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "They understand that we need an all-of-the-above energy strategy that prioritizes American oil, gas, biofuels, and renewables, not a Green New Deal agenda that picks winners and losers.",
+      "note": "Energy issue page on Mann's House site, on energy strategy, as U.S. Representative.",
+      "subjects": [
+        "all of the above",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "81c269aabb4c980de138071cdaed51b3f07b95ce73cac05c7cd3ff6bf0ebe3e5",
+      "kind": "own-words",
+      "url": "https://mann.house.gov/media/press-releases/mann-arrington-pfluger-challenge-biden-administrations-burdensome-methane",
+      "date": "2024-04-11",
+      "date_precision": "day",
+      "passage": "This rule will crush energy producers and consumers alike. Americans don’t need more government overreach in their lives threatening their livelihoods. I will continue to fight against burdensome federal red-tape that compromises our economy, energy independence, and national security.",
+      "note": "Mann House press release on a resolution to nullify the EPA methane rule for oil and gas, as U.S. Representative.",
+      "subjects": [
+        "federal limits on drilling",
+        "methane rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c1235476cb61f3e0c898f0bfdd8f0017ed70bed1c7354c9b5a96200f445b9779",
+      "kind": "own-words",
+      "url": "https://mann.house.gov/media/press-releases/mann-marshall-fight-epa-regulatory-expansion-behalf-oil-and-gas-industry",
+      "date": "2022-01-31",
+      "date_precision": "day",
+      "passage": "Burdening the oil and natural gas industry at this time would be a colossal mistake that would further exacerbate this trend. Higher energy costs harm all Americans. We urge you to withdraw this proposed rule pending further environmental and economic study.",
+      "note": "Letter to the EPA Administrator on a proposed oil and gas rule, led by Mann and others, on their House site. Signed paper.",
+      "subjects": [
+        "federal limits on drilling",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2389,6 +2494,20 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.237Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tracey Mann\" Kansas Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

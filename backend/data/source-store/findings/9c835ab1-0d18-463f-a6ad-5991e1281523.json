@@ -1505,6 +1505,67 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "6b856662f871780d80563528e7274b36907a46617373534def967de16072dd29",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15350/6135",
+      "date": "2013-01-31",
+      "date_precision": "day",
+      "passage": "I will continue to support the development of our own natural resources, including hydraulic fracking, clean coal energy and the repeal of the nuclear power plant ban.",
+      "note": "Their column on the Minnesota House site on fracking, as state representative.",
+      "subjects": [
+        "fracking",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "df06c50fc489914be172ab46d88821bc32f6f04fe1b3f06b74fcc3e63fe379c8",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15350/6135",
+      "date": "2013-01-31",
+      "date_precision": "day",
+      "passage": "With large reserves of silica sand in South East Minnesota, fracking has the potential to create thousands of high-paying jobs in our state.",
+      "note": "Their column on the Minnesota House site on fracking, as state representative.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "422f00539d2a5b50de6552187778f5d5f6d0aad05da77eb3e66994418ee4d020",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15350/6135",
+      "date": "2013-01-31",
+      "date_precision": "day",
+      "passage": "Not only can we become energy independent, but we can also stop funding Middle East terrorist organizations.",
+      "note": "Their column on the Minnesota House site, as state representative.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1558,6 +1619,20 @@
       "found": 1,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Glenn Gruenhagen\" Minnesota state senator oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

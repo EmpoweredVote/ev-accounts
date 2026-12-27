@@ -1025,6 +1025,66 @@
         "fetched_at": "2026-12-27T01:50:42Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a351de49453b415ff5c2b54812ca2d8ae50e1b695c3d3f5c7d30892de4cc041f",
+      "kind": "own-words",
+      "url": "https://www.spokesman.com/stories/2017/mar/02/idaho-lawmakers-eye-changes-to-natural-gas-and-oil/",
+      "date": "2017-03-02",
+      "date_precision": "day",
+      "passage": "This is a complete rewrite of the oil and gas code,",
+      "note": "Associated Press via Spokesman-Review, introducing their Idaho oil and gas regulation bill in committee.",
+      "subjects": [
+        "oil and gas code"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9dce6f18c3fb8b613d26d7577f2eb8a2d05fa272bfc75d33c3499555f4241bdf",
+      "kind": "own-words",
+      "url": "https://www.spokesman.com/blogs/boise/2017/mar/22/house-unanimously-endorses-amended-oil-and-gas-bill-boyle-says-its-become-compromise-bill/",
+      "date": "2017-03-22",
+      "date_precision": "day",
+      "passage": "This bill would protect private property rights, the endowment and the taxpayers,",
+      "note": "Spokesman-Review, speaking on House floor on their oil and gas bill HB 301.",
+      "subjects": [
+        "oil and gas regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e2b7a70ee766553defe37526def83beed731f1b3fc06bb780c5deac308a42d7e",
+      "kind": "own-words",
+      "url": "https://www.spokesman.com/blogs/boise/2017/mar/22/house-unanimously-endorses-amended-oil-and-gas-bill-boyle-says-its-become-compromise-bill/",
+      "date": "2017-03-22",
+      "date_precision": "day",
+      "passage": "It will update our laws in accordance with the other Rocky Mountain states.",
+      "note": "Spokesman-Review, speaking on House floor on their oil and gas bill HB 301.",
+      "subjects": [
+        "oil and gas regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1070,6 +1130,21 @@
       "found": 0,
       "at": "2026-12-24T08:25:26.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Judy Boyle\" Idaho state representative oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.washingtontimes.com/news/2017/apr/27/overhaul-of-idaho-oil-and-gas-laws-includes-new-co/"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

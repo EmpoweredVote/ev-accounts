@@ -2317,6 +2317,48 @@
         "fetched_at": "2026-12-23T21:12:48.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7e2f047f5e178562ab134a258175a2c8ab23229250cf0bf55ffc97c92966224e",
+      "kind": "own-words",
+      "url": "https://floridianpress.com/2023/03/frost-scolds-biden-over-willow-oil-drilling-project/",
+      "date": "2023-03-15",
+      "date_precision": "day",
+      "passage": "I’m very disappointed in the President for approving the Willow Project. Youth voter turnout was at its highest in 2020 & young folks supported him because of commitments such as “no more drilling on federal land”. That commitment has been broken. We deserve a livable future.",
+      "note": "Post on X, quoted by The Floridian, about the Willow oil drilling project in Alaska, as U.S. Representative.",
+      "subjects": [
+        "Willow Project",
+        "federal land drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ed7fbb9c62602662730d18e57c311d6db4d502d14a68f419e36ba539dd2bcd0d",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/democrats-pleased-state-republicans-keeping-221046817.html",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "Florida Republicans will stand by what has traditionally been a bipartisan issue, which is that we don't want new drilling off the coasts of the state of Florida.",
+      "note": "Phone interview quoted by the Florida Phoenix on the offshore drilling ban off Florida, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "Florida coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2407,6 +2449,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Maxwell Frost\" Florida Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

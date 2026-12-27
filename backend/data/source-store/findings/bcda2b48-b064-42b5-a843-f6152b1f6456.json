@@ -1607,6 +1607,69 @@
         "fetched_at": "2026-12-27T01:51:42Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5b4154389cd3ff826592f3d6ce2d0188de66cc484bce42531d290bf43821332c",
+      "kind": "own-words",
+      "url": "https://votejeremymoss.com/node/148",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "When outstate developers came to our district to drill for oil in our neighborhoods, Jeremy quickly acted to introduce legislation that would protect our safety and welfare from such activities .",
+      "note": "Their campaign site, Preserving Our Environment page, on oil drilling in their district, as state senator.",
+      "subjects": [
+        "oil drilling",
+        "local control"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "de6faa2626d6c1f6760ee256a68f688088025fe6509b769579057b3da5ca7ed6",
+      "kind": "own-words",
+      "url": "https://senatedems.com/moss/?p=5090",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "passage": "A local community should be allowed to determine what type of development can and cannot be allowed within its own neighborhoods.",
+      "note": "Quoted in their Senate press release on bills limiting oil and gas drilling permits, as state senator.",
+      "subjects": [
+        "oil and gas drilling",
+        "local control"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7b3eb62a5bc421b16c620e195c113826ac754827f02d67273460c8484ee53718",
+      "kind": "own-words",
+      "url": "https://senatedems.com/moss/?p=5090",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "passage": "When oil and gas companies are motivated by profits to encroach on densely-populated communities, the state must listen to residents who voice concerns about the potential risks to their health, the environment and our water resources,",
+      "note": "Quoted in their Senate press release on bills limiting oil and gas drilling permits, as state senator.",
+      "subjects": [
+        "oil and gas drilling",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1786,6 +1849,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jeremy Moss\" Michigan state senator oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/25595/race/17655/election/976"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

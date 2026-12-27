@@ -2386,6 +2386,26 @@
         "fetched_at": "2026-12-24T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a37db3e6962dbae8a8eaa2c9e2420c233eae0f7ba3d728e0ea2049e198542cb4",
+      "kind": "own-words",
+      "url": "https://zbur.asmdc.org/newsletters",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "My legislative package also reflects my other top priorities in office, including housing and homelessness, a clean energy environment free of dirty fossil fuels, and LGBTQ+ and all civil rights.",
+      "note": "Newsletter on assembly member's official site, on priorities including fossil fuels.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2543,6 +2563,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rick Chavez Zbur\" California state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

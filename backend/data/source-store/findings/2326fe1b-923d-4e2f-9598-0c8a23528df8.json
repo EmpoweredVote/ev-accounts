@@ -1702,6 +1702,26 @@
         "fetched_at": "2026-12-27T05:06:02Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f1314e53cc06d1953af92c958a0e9bb2c4951bf12d6b68f0990fe3aad7a869e9",
+      "kind": "own-words",
+      "url": "https://350action.org/wp-content/uploads/2020/02/350-Action-2019-Esmerelda-Soria-2_11_20.pdf",
+      "date": "2020-02",
+      "date_precision": "month",
+      "passage": "I support a Green New Deal.",
+      "note": "350 Action 2019 candidate questionnaire answer, as candidate for U.S. House CA-16, to a question on a Green New Deal that ends fossil fuels.",
+      "subjects": [
+        "Green New Deal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1852,6 +1872,20 @@
       "found": 1,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Esmeralda Soria\" California state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

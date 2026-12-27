@@ -168,6 +168,46 @@
         "fetched_at": "2026-12-24T10:35:38Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ece2492ef0fe5d10cec9690eb29604cfad406cf6ab28bec2750ab67f8a2146e6",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/race-details/alaska-state-house-district-27-candidates-election-2024/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "We need to create a more streamlined process for our oil and gas companies to be able to acquire permitting to extract our natural resources responsibly.",
+      "note": "Their answer in the Alaska Beacon 2024 voter guide on the Railbelt energy question, as candidate.",
+      "subjects": [
+        "oil and gas permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "453d473366bd2fab1fa066d6120480005cc36b7f74f5deabc58897f14a6fe0dd",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/race-details/alaska-state-house-district-27-candidates-election-2024/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "In the short term, incentivize natural gas exploration.",
+      "note": "Their answer in the Alaska Beacon 2024 voter guide on oil's role in Alaska's economy, as candidate.",
+      "subjects": [
+        "natural gas exploration"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -297,6 +337,20 @@
       "found": 0,
       "at": "2026-12-24T10:34:55.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jubilee Underwood\" Alaska state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

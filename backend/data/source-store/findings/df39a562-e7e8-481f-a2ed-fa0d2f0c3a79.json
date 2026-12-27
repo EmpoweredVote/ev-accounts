@@ -1768,6 +1768,47 @@
           "sha256": "87592f157444a0c1587cb862bee47d128a2a15e90256bcfc4dc951b42e58011e"
         }
       }
+    },
+    {
+      "id": "2896168011cec092f2d941ed046055b71b05f63e8ade30bc776e18c03ecfef88",
+      "kind": "own-words",
+      "url": "https://burlison.house.gov/media/press-releases/burlison-joins-push-scrap-bidens-1-trillion-energy-scam-0",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "passage": "Each of these subsidies props up unreliable energy sources while displacing dependable, proven energy like coal and natural gas.",
+      "note": "Letter to Ways and Means chairman joined by the representative, on burlison.house.gov, about repealing energy subsidies. Signed paper.",
+      "subjects": [
+        "coal",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "44e27bdee8e56c5622ee00bb81fc57bc81b213ec652f6a7d0a227c8926a84430",
+      "kind": "own-words",
+      "url": "https://burlison.house.gov/media/press-releases/burlison-joins-push-scrap-bidens-1-trillion-energy-scam-0",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "passage": "Leaving IRA subsidies intact will actively undermine America’s return to energy dominance and national security.",
+      "note": "Letter to Ways and Means chairman joined by the representative, on burlison.house.gov, about energy subsidies. Signed paper.",
+      "subjects": [
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1816,6 +1857,20 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.229Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Eric Burlison\" Missouri Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

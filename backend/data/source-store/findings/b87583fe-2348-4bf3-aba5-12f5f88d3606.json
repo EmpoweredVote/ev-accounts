@@ -1777,6 +1777,67 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f16f70a3d7d53f3b6a6e36a4dfe49b990328cd4414e5bb01a8502ec87b86a43d",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/utah/2024/04/24/john-curtis-senate-race-rebuilding-trust-energy-policy-public-lands/",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "I’ve done more to change the false narrative that fossil fuels are bad and they need to be eradicated than anybody I know,”",
+      "note": "Deseret News, told the editorial board as a Senate candidate, about fossil fuels.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7e5fcd0d9c1c04388ad86f6b713c33c1b8667d99cc432dbe0ca18125a5535c5f",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/utah/2024/04/24/john-curtis-senate-race-rebuilding-trust-energy-policy-public-lands/",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "A Republican approach to this is that you don’t have to give up energy independence, you don’t have to give up affordability, like Europe did, to reduce emissions and you don’t have to demonize fossil fuels.”",
+      "note": "Deseret News, as a Senate candidate, on energy independence and fossil fuels.",
+      "subjects": [
+        "energy independence",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bed6625524232aa4ba21f9bcf3229c5f4bf4932eec20ed304c620f49fc8c4ee7",
+      "kind": "own-words",
+      "url": "https://www.curtis.senate.gov/about/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Energy and Environment: Advancing American energy solutions that unleash U.S. clean fuels, strengthen the economy, enhance national security, ensure energy independence, and reduce global emissions.",
+      "note": "Their Senate office website, About page, priorities listing.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1845,6 +1906,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.255Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Curtis\" Utah U.S. Senate oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -2473,6 +2473,132 @@
         "fetched_at": "2026-12-27T01:25:48.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "23a5bd66ebf1c413e392f943972fee70869b98c807d96443075cff55cceb99c1",
+      "kind": "own-words",
+      "url": "https://cowboystatedaily.com/2020/12/21/barrasso-accepts-biden-as-president-elect/",
+      "date": "2020-12-21",
+      "date_precision": "day",
+      "passage": "The impact of that on our economy, on jobs, it cuts the throat of my state",
+      "note": "Quoted in Cowboy State Daily, as U.S. senator, on a Secretary of Energy pick who is not a big proponent of fossil fuels.",
+      "subjects": [
+        "fossil fuels",
+        "energy policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "69a9cdfa56ab3ee3608cdd8629b76d9d3e008fd912eec3b3c7e58802461db32b",
+      "kind": "own-words",
+      "url": "https://www.energy.senate.gov/2021/4/barrasso-energy-production-on-federal-lands-is-critical-to-wyoming-western-states-the-nation",
+      "date": "2021-04",
+      "date_precision": "month",
+      "passage": "Increasing royalty rates will only further discourage oil and gas companies from investing in federal programs.",
+      "note": "Barrasso's remarks at a Senate Energy Committee hearing on federal onshore oil and gas leasing, as ranking member.",
+      "subjects": [
+        "royalties",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5d4b84cc039bc9ab3a472ff9cd1be178007946911750e678e139f80f737174ad",
+      "kind": "own-words",
+      "url": "https://www.energy.senate.gov/2023/7/barrasso-congress-must-fix-the-broken-leasing-and-permitting-process-on-federal-land",
+      "date": "2023-07",
+      "date_precision": "month",
+      "passage": "Congress still needs to fix the broken leasing and permitting process for oil, natural gas, and coal production on federal land.",
+      "note": "Barrasso's remarks at a Senate Energy Committee hearing on permitting reform, as Senator.",
+      "subjects": [
+        "leasing",
+        "permits",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1e230dd67c69d13ec2723320b05ac1585b8839c5addf71269f6aea834532accb",
+      "kind": "own-words",
+      "url": "https://www.barrasso.senate.gov/?p=11988",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "The Working Families Tax Cuts law opens more energy production onshore, offshore, and in Alaska. That includes oil and gas as well as clean coal.",
+      "note": "Barrasso's news release and remarks on the Working Families Tax Cuts law, as Senate Majority Whip.",
+      "subjects": [
+        "onshore and offshore drilling",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2e44f6099714a5aca57a5908c17f98958d15658b450f412c0f344adfa7956789",
+      "kind": "own-words",
+      "url": "https://www.barrasso.senate.gov/?p=11988",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "The new law also lowered the tax rate for coal production on federal land.",
+      "note": "Barrasso's news release and remarks on the Working Families Tax Cuts law, as Senate Majority Whip.",
+      "subjects": [
+        "coal",
+        "taxes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "91d168babac4983d33ceffee2f800adc3797eb8de9a5b05b2848fbf8a2a0d5a4",
+      "kind": "own-words",
+      "url": "https://www.energy.senate.gov/2024/4/barrasso-president-biden-is-choking-off-affordable-and-reliable-american-energy",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "So while oil production is at a record high, we actually should be producing even more.",
+      "note": "Barrasso's remarks at a Senate Energy Committee hearing with the Energy Secretary, as Senator.",
+      "subjects": [
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2552,6 +2678,20 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.269Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Barrasso\" Wyoming U.S. Senate oil gas coal drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 6,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

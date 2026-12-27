@@ -2792,6 +2792,48 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9d0a04604a8a3f10c2fab29c80770981d18c9aa97a8a44c43a7a7dc318c4475c",
+      "kind": "own-words",
+      "url": "https://cloud.house.gov/posts/newsletter-cutting-red-tape-securing-american-energy",
+      "date": "2025-10-28",
+      "date_precision": "day",
+      "passage": "The current approval process for our LNG exports is burdened by bureaucratic red tape that risks American energy independence and dominance, which is why, alongside Senator Cruz, I introduced the Natural Gas Expansion Act.",
+      "note": "Their office newsletter on approvals for LNG exports, as U.S. Representative.",
+      "subjects": [
+        "LNG exports",
+        "natural gas",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1ca85cec86effdeeece0413322492115411f79ecaac673457815c927afa065fc",
+      "kind": "own-words",
+      "url": "https://cloud.house.gov/posts/congressman-cloud-defends-american-oil-and-gas-workers",
+      "date": "2022-07-14",
+      "date_precision": "day",
+      "passage": "American oil and gas workers strengthen this nation, criminal cartels destroy it.",
+      "note": "Quoted on their House office website about oil and gas workers, as U.S. Representative.",
+      "subjects": [
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2859,6 +2901,21 @@
       "found": 5,
       "at": "2026-12-23T08:23:22.214Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michael Cloud\" Texas Congress oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://www.isidewith.com/candidates/michael-cloud/policies/environmental/oil-drilling"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

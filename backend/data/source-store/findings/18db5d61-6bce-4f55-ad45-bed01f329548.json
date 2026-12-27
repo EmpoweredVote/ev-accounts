@@ -1767,6 +1767,48 @@
           "sha256": "f9138583af8f703438cac9b6e374b8a1dd22dc53eb31c2b6820e8399c0da147f"
         }
       }
+    },
+    {
+      "id": "30cff410de1d3654df3e6d8e3be8cdd0afa5cfb1f3f96731316ae96b4af07685",
+      "kind": "own-words",
+      "url": "https://obernolte.house.gov/media/press-releases/rep-obernolte-cosponsors-legislation-reduce-gas-prices-increase-domestic",
+      "date": "2022-04-06",
+      "date_precision": "day",
+      "passage": "If history has taught us anything, it is that America is safest when we are energy independent. I am proud to join my colleagues in supporting this series of bills to restore American energy independence, lower the skyrocketing gas prices that are hurting American families, and promote all-of-the-above energy solutions that will make our world cleaner in the long term.",
+      "note": "Press release on Rep. Obernolte's site about bills to restart oil and gas lease sales and speed drilling permits, as a U.S. Representative.",
+      "subjects": [
+        "energy independence",
+        "lease sales",
+        "drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "66b07978ebf2fae73a1064b54050a967db687b86feaaddeddeb86f9dfea80d60",
+      "kind": "own-words",
+      "url": "https://obernolte.house.gov/media/press-releases/rep-obernolte-cosponsors-legislation-reduce-gas-prices-increase-domestic",
+      "date": "2022-04-06",
+      "date_precision": "day",
+      "passage": "In the face of high gas prices, the federal government has continued its policies to suppress domestic energy production, turned to Venezuela as a potential new western energy supplier, sought to mend relations with Saudi Arabia, and requested OPEC boost their oil production further",
+      "note": "Same press release on Rep. Obernolte's site about federal policy and domestic energy production, as a U.S. Representative.",
+      "subjects": [
+        "domestic energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1805,6 +1847,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jay Obernolte\" California Congress oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

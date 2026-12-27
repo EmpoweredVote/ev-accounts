@@ -3770,6 +3770,111 @@
           "sha256": "edd787bc2084b9a0c9fecbe0606040dbad21a69b067ec5ba899e8bd29c2505f6"
         }
       }
+    },
+    {
+      "id": "caf15995d4596c7404ac0158a86f67f027e7539311f9df722bbf37484e07f933",
+      "kind": "own-words",
+      "url": "https://floridianpress.com/2025/11/darren-soto-slams-trump-over-talks-of-reopening-oil-drilling-sites-off-florida-and-californias-coast/",
+      "date": "2025-11",
+      "date_precision": "month",
+      "passage": "“This is a TERRIBLE idea in Florida! It would trash our environment, and hurt tourism and fishing, two top industries here,”",
+      "note": "Statement quoted by The Floridian on plans to reopen offshore oil drilling off Florida and California, as Representative.",
+      "subjects": [
+        "offshore drilling",
+        "Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b30541e1dce2fc7a41e08065dd4975dac6d2088129999932e584e74c70713516",
+      "kind": "own-words",
+      "url": "https://buchanan.house.gov/2025/12/05/id-cfed1f06-9e8e-4039-935d-afe9ee44311e/",
+      "date": "2025-12",
+      "date_precision": "month",
+      "passage": "We write as members of Florida’s congressional delegation to express our strong opposition to any attempts to expand offshore oil and gas drilling off Florida’s coasts.",
+      "note": "Florida delegation letter to the President, published on Rep. Buchanan's site, signed by Soto among others, on offshore leasing. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fdd393b67fa315a6abfc5aa382d0190f9171c075c39b7a7ad9549b5356e8b1e6",
+      "kind": "own-words",
+      "url": "https://buchanan.house.gov/2025/12/05/id-cfed1f06-9e8e-4039-935d-afe9ee44311e/",
+      "date": "2025-12",
+      "date_precision": "month",
+      "passage": "For these reasons, we urge you to uphold your existing moratorium and keep Florida’s coasts off the table for oil and gas leasing.",
+      "note": "Florida delegation letter to the President, published on Rep. Buchanan's site, signed by Soto among others, on the leasing moratorium. Signed paper.",
+      "subjects": [
+        "leasing moratorium",
+        "Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "55ae1b632ea28a34b98407b9c002d1b04eeab9318c370bc4167208068ddb72f3",
+      "kind": "own-words",
+      "url": "https://soto.house.gov/media/press-releases/rep-soto-fires-back-trump-administration-over-oil-drilling-deregulation-plans",
+      "date": "2018-01-02",
+      "date_precision": "day",
+      "passage": "The Trump Administration's plans to roll back production safety regulations for offshore drilling operations is a setback for Floridians.",
+      "note": "Soto press release on offshore drilling safety rules, as Representative.",
+      "subjects": [
+        "offshore drilling",
+        "safety rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6bfd350598fc5f46d994460e19e3ac17a28dc05d7191ad56976cbdba76fc89ae",
+      "kind": "own-words",
+      "url": "https://soto.house.gov/media/press-releases/rep-darren-soto-battles-atlantic-coastal-drilling",
+      "date": "2017-07-13",
+      "date_precision": "day",
+      "passage": "\"There was a time in our country when we embraced the future, like solar and wind and hydroelectric, biofuels and nuclear,\" said Rep. Darren Soto.",
+      "note": "Soto press release on the Gulf drilling moratorium and Atlantic seismic testing, as Representative.",
+      "subjects": [
+        "energy independence",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3889,6 +3994,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Darren Soto\" Florida Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

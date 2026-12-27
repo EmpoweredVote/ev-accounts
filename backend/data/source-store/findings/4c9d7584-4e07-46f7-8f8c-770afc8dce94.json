@@ -151,6 +151,69 @@
         "fetched_at": "2026-12-27T05:40:39.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "163f6c705cfc5382dd987b1d8d49a4da7d804a436ae0d12d2bfcf200359fa0c1",
+      "kind": "own-words",
+      "url": "https://www.longbeach.gov/mayor/mayor-priorities/climate-action-and-sustainability/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Mayor Richardson has led Long Beach to launch a long-term plan to phase out reliance on local oil revenues.",
+      "note": "City of Long Beach mayor's office site, on phasing out local oil revenue, as mayor.",
+      "subjects": [
+        "oil revenue",
+        "phase out"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e75c30c855c5587df6cc114b5deafb2bf8e5d2302b9b02bafdef54b494e9266d",
+      "kind": "own-words",
+      "url": "https://www.longbeach.gov/mayor/mayor-priorities/climate-action-and-sustainability/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "In 2023, he committed to ending the use of oil production revenues in the City’s General Fund by 2030, reducing the city's exposure to volatile fossil fuel markets.",
+      "note": "City of Long Beach mayor's office site, on ending oil production revenue in the general fund, as mayor.",
+      "subjects": [
+        "oil production revenue",
+        "fossil fuel markets"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "152644c1e7937cbfa93d6b7df619e1f9ace2b875a9a5659fff4ce1b86875b7aa",
+      "kind": "own-words",
+      "url": "https://longbeach.gov/press-releases/groundbreaking-launches-154-acre-los-cerritos-wetlands-restoration-in-long-beach--single-largest-increase-in-open-space-in-long-beach-in-decades/",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "Long Beach is moving beyond its legacy of oil production and is finding innovative ways to transform both our environment and our economy,",
+      "note": "Long Beach city press release on the Los Cerritos Wetlands groundbreaking; quoted as mayor on moving beyond oil production.",
+      "subjects": [
+        "oil production",
+        "wetlands restoration of oil field"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -298,6 +361,20 @@
       "found": 2,
       "at": "2026-12-27T05:40:39.000Z",
       "by": "border-security unread pages opened one by one (step 26)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rex Richardson\" Long Beach California oil gas drilling energy production: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

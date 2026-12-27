@@ -4662,6 +4662,71 @@
           "sha256": "547b63fe7e833b3b3fa36b84082789850b86c7c5bc773b19d54bd946db1bdd45"
         }
       }
+    },
+    {
+      "id": "da261fcb92919fa6c833bfe2a8ed02d1a8a77ba44b7e6fa82f114d8e2bc7ce4d",
+      "kind": "own-words",
+      "url": "https://barragan.house.gov/2021/12/17/barragan-asks-state-to-revise-rules-to-establish-3200-foot-buffer-between-oil-gas-extraction-and-homes",
+      "date": "2021-12-17",
+      "date_precision": "day",
+      "passage": "I strongly urge CalGEM to consider the health and safety of our communities by revising the Draft Rule to establish a 3,200-foot setback distance between all new and existing oil and gas extraction sites, and to end all permitting for fossil fuel extraction within the 3,200-foot setback zone until the rule goes into effect",
+      "note": "Their letter to California's oil and gas regulator on a draft well setback rule, as U.S. Representative.",
+      "subjects": [
+        "setbacks from homes",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e713be62ae86f8763e45fe64f9b27cecb0dff618d72bfe3b53afaf6348903e33",
+      "kind": "own-words",
+      "url": "https://barragan.house.gov/2022/06/02/congresswoman-nanette-diaz-barragan-ca-44-communities-for-a-better-environment-and-stand-la-demand-action-against-warren-energy-power-for-illegal-drilling-activities/",
+      "date": "2022-06-02",
+      "date_precision": "day",
+      "passage": "Unpermitted oil drilling is illegal, it must be shut down immediately, and the operator needs to be held fully accountable by the City and County of Los Angeles.",
+      "note": "Their office press release on a Wilmington, CA press conference about an oil operator's drilling, as U.S. Representative.",
+      "subjects": [
+        "urban oil drilling",
+        "permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a29eb18d1ba4fe27aa39f903a07dfb85ae33707dd9bf1ca0ef96c6984ad9db1b",
+      "kind": "record",
+      "url": "https://d12t4t5x3vyizu.cloudfront.net/tlaib.house.gov/uploads/2023/09/9.14.23_Fossil-Fuel-Phase-Down-Congressional-Letter_Updated_Final2.pdf",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "we write to urge you to phase out oil and gas production on federal lands and waters by 2030.",
+      "act": "signed",
+      "motion": "Letter of House members to the President on oil and gas production on federal land and waters",
+      "note": "Signed as a U.S. Representative, one of the members named at the end of the letter. It asks the President to phase out oil and gas production on federal lands and waters by 2030, and for a five-year offshore plan with no new leases.",
+      "subjects": [
+        "phase out existing oil and gas production",
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4803,6 +4868,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nanette Diaz Barragán\" California Congress oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://votesmart.org/candidate/public-statements/166270/nanette-barragan/104/oil-and-gas?p=1&s=date"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

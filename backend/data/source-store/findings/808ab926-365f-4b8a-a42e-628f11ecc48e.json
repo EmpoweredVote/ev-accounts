@@ -1587,6 +1587,69 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "94fa703f0eab42598e34f9a2ca745c19852ac9462ab385839cd047de9b58147e",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/sen-blackburn-rips-bidens-treatment-us-oil-industry-high-gas-prices-unfriendly-uncaring",
+      "date": "2022-07-14",
+      "date_precision": "day",
+      "passage": "They have not been able to get drill permits for existing leases, and they want them. [Biden] needs to go back to fracking. He needs to allow more natural gas, the cleanest fuel, into the pipeline. What he needs to do is restart the Keystone, go back and drill in Alaska. Taking a million acres off-line in Alaska is wrong. Go back offshore, go down to Louisiana.",
+      "note": "Fox News interview on \"America Reports\" about drilling permits, fracking, Alaska and offshore drilling, as U.S. Senator.",
+      "subjects": [
+        "drilling permits",
+        "fracking",
+        "Alaska and offshore"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "10028dbc41076393510b852a2a02222ed5c0c446d21980ffbc73f77104d0dead",
+      "kind": "own-words",
+      "url": "https://www.blackburn.senate.gov/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Senator Blackburn has consistently supported energy policies that promote a diverse, domestic energy supply and reduce our dependence on foreign countries.",
+      "note": "Energy issue page on their Senate site, as U.S. Senator.",
+      "subjects": [
+        "domestic energy",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "61d07ddced0f44d6b5c5818e5b88bad2c14b27363dbf2f9e4dd690959bb4a9a2",
+      "kind": "own-words",
+      "url": "https://www.blackburn.senate.gov/2023/3/issues/energy/blackburn-barrasso-lead-letter-to-sec-yellen-on-biden-administration-s-latest-attack-on-american-energy",
+      "date": "2023-03",
+      "date_precision": "month",
+      "passage": "Specifically, the letter focuses on the $100 billion in targeted tax increases on energy, including the production of oil, gas, and coal.",
+      "note": "Release on their Senate site about a letter they co-led to the Treasury Secretary on taxes on energy producers, as U.S. Senator.",
+      "subjects": [
+        "taxes on oil, gas and coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1662,6 +1725,22 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.238Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Marsha Blackburn\" Tennessee U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://benzinga.com/z/36736673",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/25186/marsha-blackburn/104/oil-and-gas"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

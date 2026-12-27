@@ -2520,6 +2520,69 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2e076c290a55d86edf3a5f7bdc4ee927be8c897e71464e5df0cf112f606c1e1b",
+      "kind": "own-words",
+      "url": "https://castro.house.gov/media-center/press-releases/congressman-castro-pushes-to-limit-new-oil-and-gas-leases-on-polluted-federal-lands",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "passage": "I rise to offer an amendment to the Strategic Production Reserve Act to prohibit the Secretary of Energy from approving new oil and gas leases on federal lands that have high concentrations of orphaned oil and gas wells.",
+      "note": "Remarks as prepared, posted on their House office site, on an amendment about new oil and gas leases on federal lands, as official.",
+      "subjects": [
+        "federal leases",
+        "orphaned wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "628254af4a446efdacf5023d85bfb7262fe330d42ab0d7b55425d52ff3387b06",
+      "kind": "own-words",
+      "url": "https://castro.house.gov/media-center/press-releases/congressman-castro-pushes-to-limit-new-oil-and-gas-leases-on-polluted-federal-lands",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "passage": "This amendment does not ask oil companies to repay taxpayers for the billions that we’ve already spent to clean up their toxic wells, and it does not prevent further drilling. Instead, it pauses new drilling leases on federal lands with the highest concentration of orphaned wells – giving the government a chance to catch up with the cleanup efforts that are already underway.",
+      "note": "Remarks as prepared, on their House office site, describing what their lease amendment does, as official.",
+      "subjects": [
+        "federal leases",
+        "drilling pause"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d4db6e79137ff2ceb2b5da0d937ba5adfa1a3d8f10dd13512339fb5e6768d065",
+      "kind": "own-words",
+      "url": "https://castro.house.gov/media-center/press-releases/congressman-castro-pushes-to-limit-new-oil-and-gas-leases-on-polluted-federal-lands",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "passage": "As taxpayers cover the tab for the mess that oil companies created, we should not be signing leases that open the door to a new generation of orphaned wells.",
+      "note": "Remarks as prepared, on their House office site, about signing new oil and gas leases, as official.",
+      "subjects": [
+        "federal leases",
+        "orphaned wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2595,6 +2658,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Joaquin Castro\" Texas Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

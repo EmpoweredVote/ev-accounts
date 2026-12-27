@@ -2170,6 +2170,110 @@
         "fetched_at": "2026-12-24T07:27:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "80756464930c17ee7eab4dfd4da3d79feabb358118968b02a5cf49f227dc1fe1",
+      "kind": "own-words",
+      "url": "https://bice.house.gov/media/press-releases/bice-supports-protecting-american-energy-production-act",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "Modern drilling techniques are safe, effective, and crucial to maintaining our energy independence.",
+      "note": "House floor remarks in office press release on H.R. 26 and hydraulic fracturing, as U.S. Representative.",
+      "subjects": [
+        "fracking",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9bc62075d2958612ca254cff76acb9aec87d3b81b5aa269e2a05ef21694b510a",
+      "kind": "own-words",
+      "url": "https://bice.house.gov/media/weekly-columns/protecting-american-energy-production",
+      "date": "2025-02-14",
+      "date_precision": "day",
+      "passage": "We are working to ensure that no president can unilaterally impose a ban on hydraulic fracturing without Congressional approval.",
+      "note": "Weekly column on their office site about H.R. 26 and fracking, as U.S. Representative.",
+      "subjects": [
+        "fracking ban",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2c755cbaa56c7c2ab1bcefb01f77d97cc5d62c7f02d6607fbba3eebffd6fbc53",
+      "kind": "own-words",
+      "url": "https://bice.house.gov/media/press-releases/icymi-bice-featured-hill",
+      "date": "2022-09-28",
+      "date_precision": "day",
+      "passage": "Domestically, if we want to halt energy price spikes, the administration cannot afford to increase royalty rates on federal lands or increase acreage fees from $2 to $10 .",
+      "note": "Their opinion piece in The Hill, posted on their office site, about federal royalties and leasing fees, as U.S. Representative.",
+      "subjects": [
+        "royalties",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a16107c2b254e69c811ab4aea684a844438909bed91ddece3085f095c4681137",
+      "kind": "own-words",
+      "url": "https://bice.house.gov/media/press-releases/icymi-bice-featured-hill",
+      "date": "2022-09-28",
+      "date_precision": "day",
+      "passage": "In the short term, Congress must encourage oil and gas companies to increase domestic production and increase refining capacity.",
+      "note": "Their opinion piece in The Hill, posted on their office site, about oil and gas production, as U.S. Representative.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a6ce53aad4893df2fe63fcdb463bba8073cc0861aa173efe6a62641cdfcd618c",
+      "kind": "own-words",
+      "url": "https://bice.house.gov/media/press-releases/bice-introduces-bill-streamline-and-improve-energy-development-permitting",
+      "date": "2023-03",
+      "date_precision": "month",
+      "passage": "Our legislation will allow the BLM to better utilize its resources and give power back to mineral owners.",
+      "note": "Quoted in office press release on a bill to streamline BLM oil and gas permitting, as U.S. Representative.",
+      "subjects": [
+        "drilling permits",
+        "federal land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2249,6 +2353,20 @@
       "found": 6,
       "at": "2026-12-22T23:50:45.255Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Stephanie Bice\" Oklahoma Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

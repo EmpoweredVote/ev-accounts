@@ -1849,6 +1849,48 @@
           "sha256": "72df96ae1f3cf1681eeded64568703e552a16ce70c6a94aa90b8f3e08b68163b"
         }
       }
+    },
+    {
+      "id": "d3a3aab05c52248de769516ca06f33162cc0daac4f639bb7b366c58cdb3b66fb",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/news/rasoul-renewable-energy-bill-puts-moratorium-new-pipelines-fossil-fuel-projects/",
+      "date": "2018-01-29",
+      "date_precision": "day",
+      "passage": "We cannot continue to push off the transition to a 100 % clean energy. We must aggressively work to get off of fossil fuels for the health, and sake of our community and Commonwealth,",
+      "note": "Quoted in Augusta Free Press on their bill HB 1490, as state delegate.",
+      "subjects": [
+        "fossil fuels",
+        "clean energy transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a71da9488bec6fb173f7d07ae7caf36556f0db5a9c6cbcf271183476bc40153d",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/rasoul-renewable-energy-bill-puts-moratorium-new-pipelines-fossil-fuel-projects/",
+      "date": "2018-01-29",
+      "date_precision": "day",
+      "passage": "The time is now. We cannot continue to push off the transition to a 100 % clean energy. We must aggressively work to get off of fossil fuels for the health, and sake of our community and Commonwealth",
+      "note": "Quoted in Augusta Free Press on their HB 1490, as an official, about moving off fossil fuels.",
+      "subjects": [
+        "fossil fuels",
+        "moratorium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1961,6 +2003,20 @@
       "found": 0,
       "at": "2026-12-24T06:46:35.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sam Rasoul\" Virginia state representative oil gas coal drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

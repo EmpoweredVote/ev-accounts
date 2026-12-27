@@ -1938,6 +1938,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "65b10d61d0719c9b61c3d6459d9284aec74eba47865878e80453e8131a4158fd",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/politics/2022/03/04/new-hampshire-democrat-rep-chris-pappas-flip-flops-american-energy",
+      "date": "2022-03",
+      "date_precision": "month",
+      "passage": "Developing more domestic energy is an important step forward. We should be looking to maximize our production, ‘all of the above.’",
+      "note": "Quoted by Breitbart from a radio interview, as U.S. Representative, on domestic energy production.",
+      "subjects": [
+        "domestic production",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2049,6 +2070,22 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chris Pappas\" New Hampshire U.S. Senate oil gas drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open",
+        "blocked: https://nhjournal.com/?p=49054",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/42635/chris-pappas/29/energy?s=date"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

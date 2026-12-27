@@ -2368,6 +2368,69 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "5b4cac8e790b0bf22172e02cb799005d11f10e6a00f9c8717d6de6e6ef958a2b",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-09-27/html/CREC-2021-09-27-pt1-PgH5454.htm",
+      "date": "2021-09-27",
+      "date_precision": "day",
+      "passage": "We need an energy policy that gives America greater energy independence, not one where we are forced to rely on unstable foreign markets. We have the resources and technology at home, right here, to give us that independence, yet Democrat leadership continues to ignore it in favor of the Green New Deal.",
+      "note": "Their House floor remarks in the Congressional Record on energy independence.",
+      "subjects": [
+        "energy independence",
+        "domestic resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5e416d99229d015cf477ed9d8d6576b407d36dfa9977e0a5b71b4c30d84c2c14",
+      "kind": "own-words",
+      "url": "https://bergman.house.gov/UploadedFiles/MI_Delegation_Letter_-_OPEC_and_Gas_Prices.pdf",
+      "date": "2022-10-24",
+      "date_precision": "day",
+      "passage": "Instead of unleashing American energy, the administration unsuccessfully campaigned for OPEC to increase production.",
+      "note": "Letter to the Energy Secretary from Michigan House members including them, on domestic oil and gas production. Signed paper.",
+      "subjects": [
+        "domestic energy production",
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94a49a5a8647c7d975200589b0e6156574fca76611b0d82d0f42425623b7108d",
+      "kind": "own-words",
+      "url": "https://bergman.house.gov/UploadedFiles/MI_Delegation_Letter_-_OPEC_and_Gas_Prices.pdf",
+      "date": "2022-10-24",
+      "date_precision": "day",
+      "passage": "As gas prices rise again in our shared home state of Michigan, we continue to be concerned about the lack of action to increase domestic energy production from the U.S. Department of Energy and the Biden administration.",
+      "note": "Letter to the Energy Secretary from Michigan House members including them, on increasing domestic energy production. Signed paper.",
+      "subjects": [
+        "domestic energy production",
+        "gas prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2406,6 +2469,20 @@
       "found": 4,
       "at": "2026-12-23T08:23:22.226Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jack Bergman\" Michigan Congress oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

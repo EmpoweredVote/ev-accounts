@@ -1232,6 +1232,69 @@
         "fetched_at": "2026-12-27T05:06:02Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9a80c6bc02c98d1381a9b3d96e21e2b6e7a94b1e0a807a035d13b7d3a2cb0f58",
+      "kind": "own-words",
+      "url": "https://www.lassennews.com/?p=66981",
+      "date": "2025-06-26",
+      "date_precision": "day",
+      "passage": "Provide for emergency permitting authority for domestic oil production to resume in California without costly and unnecessary regulations and mandates.",
+      "note": "Their column in Lassen News, as assemblymember, on oil production permits in California.",
+      "subjects": [
+        "oil permits",
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7fc08c9d08cfc5bc825ff37a745ea6fcc34fa9793264482d1a31b48b655bd6e7",
+      "kind": "own-words",
+      "url": "https://www.lassennews.com/?p=66981",
+      "date": "2025-06-26",
+      "date_precision": "day",
+      "passage": "Repeal laws and regulations that have made it economically impossible to refine gas within the state of California – leading to the shutdown of more than 50 percent of California’s refining capacity since 2010.",
+      "note": "Their column in Lassen News, as assemblymember, on California refining.",
+      "subjects": [
+        "refining",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "64915b33a781016a570e3a548ae406f577c5460e5502f01039b7af05bdbe620e",
+      "kind": "own-words",
+      "url": "https://www.lassennews.com/?p=66981",
+      "date": "2025-06-26",
+      "date_precision": "day",
+      "passage": "The insane regulations and mandates imposed on oil and gas markets by Governor Gavin Newsom and California Democrats are singularly to blame.",
+      "note": "Their column in Lassen News, as assemblymember, on California oil and gas rules.",
+      "subjects": [
+        "oil and gas",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1373,6 +1436,21 @@
       "found": 4,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Carl DeMaio\" California state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ad75.asmrc.org/?p=8244"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -2989,6 +2989,48 @@
           "sha256": "edd787bc2084b9a0c9fecbe0606040dbad21a69b067ec5ba899e8bd29c2505f6"
         }
       }
+    },
+    {
+      "id": "bc87806ee486e20226e347c9ed1ae9f553b2dd5daf7b0c78e68136ac4a9d12fc",
+      "kind": "own-words",
+      "url": "https://gluesenkampperez.house.gov/posts/reps-gluesenkamp-perez-delbene-kilmer-offer-amendment-to-protect-pacific-northwest-from-offshore-drilling",
+      "date": "2023-01-25",
+      "date_precision": "day",
+      "passage": "My amendment would protect the Washington and Oregon coasts from the fossil fuel industry’s dangerous efforts to expand offshore drilling.",
+      "note": "Quoted in a press release on gluesenkampperez.house.gov about an amendment on offshore drilling, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "Washington/Oregon coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "735bc89cfdb1e8a810576191f91ed8f080bf06998f3e0ce81b99c2be77ff75a7",
+      "kind": "own-words",
+      "url": "https://gluesenkampperez.house.gov/posts/reps-gluesenkamp-perez-delbene-kilmer-offer-amendment-to-protect-pacific-northwest-from-offshore-drilling",
+      "date": "2023-01-25",
+      "date_precision": "day",
+      "passage": "Protecting our environment is foundational to the Pacific Northwest’s heritage, culture, and quality of life. The federal government should be focused on transitioning to greener energy sources, not increasing the risks of disastrous oil spills in our region,",
+      "note": "Quoted in a press release on gluesenkampperez.house.gov about offshore drilling, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "energy transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3081,6 +3123,22 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Suzan DelBene\" Washington Congress oil gas drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open",
+        "blocked: https://www.publicnow.com/view/B4CC0E5DC57D712337B1BBB69F212C32145D2D5E",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/126272/suzan-delbene/104/oil-and-gas"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

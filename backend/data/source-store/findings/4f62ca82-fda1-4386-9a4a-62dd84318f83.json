@@ -1749,6 +1749,69 @@
           "sha256": "f7914dfe4caaa374a82227437ab751e2c4f41f3de6a09ef521ac6e13582f396f"
         }
       }
+    },
+    {
+      "id": "459028dd60185e6e93702de418edd4b4ff080315a5c8ac8c874ddd3542d211c7",
+      "kind": "own-words",
+      "url": "https://www.energy.senate.gov/2025/6/chairman-lee-releases-enr-budget-reconciliation-text",
+      "date": "2025-06",
+      "date_precision": "month",
+      "passage": "We’re cutting billions in unused Biden-era climate slush funds, opening up energy and resource development, turning federal liabilities into taxpayer value, while making housing more affordable for hardworking American families.",
+      "note": "Statement as Energy and Natural Resources chairman on energy.senate.gov about the committee's budget reconciliation text.",
+      "subjects": [
+        "energy development",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "391e236a48ee14f87d7a4c5393f55e19dff2b1aaabefefe746933eb84b65186a",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/environment/2024/11/19/mike-lee-lead-senate-energy",
+      "date": "2024-11",
+      "date_precision": "month",
+      "passage": "“It’s time to harness our nation’s abundant natural resources to achieve energy independence, stimulate economic growth, and return stewardship of our beautiful lands to the American people who know them best,”",
+      "note": "Statement quoted by the Salt Lake Tribune on being chosen to chair the Senate energy committee.",
+      "subjects": [
+        "energy independence",
+        "natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1359739fbc76ddf44f955e5a299783df9d545bac4411d05146002af1506120de",
+      "kind": "own-words",
+      "url": "https://www.lee.senate.gov/2025/9/lee-supports-trump-energy-agenda-with-protections-for-utah-energy-producers",
+      "date": "2025-09-09",
+      "date_precision": "day",
+      "passage": "It’s bad for refineries, bad for American families, and bad for American energy independence.",
+      "note": "Press release on lee.senate.gov, as U.S. Senator, about refinery fuel-standard costs.",
+      "subjects": [
+        "refineries",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1785,6 +1848,21 @@
       "found": 6,
       "at": "2026-12-23T03:26:29.063Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Lee\" Utah U.S. Senate oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.lee.senate.gov/2022/7/sen-lee-fights-biden-s-war-on-energy/353612d1-5a1c-4c35-a6e8-07b09a551a8b"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

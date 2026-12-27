@@ -825,6 +825,48 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9aee73ea036229e2c430868f39c378e4b388f05adef39b21ab299535d8e2202f",
+      "kind": "own-words",
+      "url": "https://www.senatorbaker.com/2026/06/18/baker-fritz-susquehanna-county-to-receive-nearly-21-million-in-natural-gas-impact-fee-revenue/",
+      "date": "2026-06-18",
+      "date_precision": "day",
+      "passage": "The impact fee is crucial to the region with these funds being used to enhance community, conservation and environmental protection projects. It is essential we have proper balance between job creation and community safety and the impact fee helps us to accomplish just that.",
+      "note": "Senator Baker's site, joint release with Rep. Fritz, on the natural gas impact fee paid by drillers, as state senator.",
+      "subjects": [
+        "gas impact fee",
+        "drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94666009bd4a535bc212d5dd2d3c19bb105238fa3918ee940c272a140e1b284f",
+      "kind": "own-words",
+      "url": "https://www.senatorbaker.com/enews/031626-2/",
+      "date": "2026-03-16",
+      "date_precision": "day",
+      "passage": "There are an estimated 350,000 abandoned oil and gas wells statewide posing safety and environmental risks. The Senate approved legislation to streamline plugging operations, eliminating uncertainty and accelerating cleanup efforts",
+      "note": "Senator Baker's e-news update, on Senate passage of a bill to speed plugging of abandoned oil and gas wells.",
+      "subjects": [
+        "abandoned wells",
+        "well plugging"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -960,6 +1002,21 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lisa Baker\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://www.senatorbaker.com/?p=9131"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

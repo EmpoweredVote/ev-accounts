@@ -653,6 +653,27 @@
           "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
         }
       }
+    },
+    {
+      "id": "b01cccb78e422cb25b0d4be51f0a001023bee6eba12951a837c74a09707db372",
+      "kind": "own-words",
+      "url": "https://conservationpa.org/node/191",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "And we must insist that drillers pay their fair share.",
+      "note": "Quoted in a Conservation Voters of Pennsylvania endorsement notice, on drillers and a severance tax, as candidate.",
+      "subjects": [
+        "drilling tax",
+        "severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -762,6 +783,21 @@
       "found": 0,
       "at": "2026-12-23T22:54:35.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kyle Mullins\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/44401/race/3854/election/948"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

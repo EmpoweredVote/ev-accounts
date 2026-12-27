@@ -2945,6 +2945,27 @@
           "sha256": "10f1245e0f39fcfae00bb4f6af4e80954b8179cb25b7a7a6df4c9623ee629b1d"
         }
       }
+    },
+    {
+      "id": "e26861e73116137702862059dd2a2ad5ee93689fde47c0106453dcf3d8795cd9",
+      "kind": "own-words",
+      "url": "https://boyle.house.gov/media-center/press-releases/congressman-boyle-s-statement-condemning-trump-administration-s-decision",
+      "date": "2019-08-29",
+      "date_precision": "day",
+      "passage": "I'm outraged by the Trump Administration's decision to remove regulations on methane emissions, a known greenhouse gas linked to climate change,",
+      "note": "Statement in congressman's press release on the EPA rollback of methane rules for oil and gas operations, as representative.",
+      "subjects": [
+        "methane rules",
+        "oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3045,6 +3066,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brendan Boyle\" Pennsylvania Congress oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

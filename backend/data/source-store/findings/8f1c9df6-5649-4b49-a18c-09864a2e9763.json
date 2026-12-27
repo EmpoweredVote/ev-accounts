@@ -2030,6 +2030,109 @@
           "sha256": "d3cc3fe04570e97a4fb37a956ad8085f7bf8fb52cadaa73aa193495a2256eff3"
         }
       }
+    },
+    {
+      "id": "950f2405512515d8e1547a9064fdb5b71ae3575932a2f20201ef0f3ee0e65394",
+      "kind": "own-words",
+      "url": "https://halrogers.house.gov/2025/4/congressman-rogers-applauds-president-trump-s-executive-order-to-revive-america-s-coal-industry",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "This is welcomed news for Eastern Kentucky’s coal country and restoring affordable energy in the United States.",
+      "note": "Quoted in their office press release on executive orders on coal leasing, as U.S. Representative.",
+      "subjects": [
+        "coal leasing",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "69f4cdf97edc5222daf63b048d2132a5fd10a4ee9e2192a104b8d627c5ce4545",
+      "kind": "own-words",
+      "url": "https://halrogers.house.gov/2025/4/congressman-rogers-applauds-president-trump-s-executive-order-to-revive-america-s-coal-industry",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "It will take time to rebuild this industry, but coal needs to be a part of our energy portfolio for future generations to remain competitive,",
+      "note": "Quoted in their office press release on executive orders on coal, as U.S. Representative.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7332ea8004e888670b539f83d0ab5eaa71be8ba572f8bf0c0639ab9c550306c7",
+      "kind": "own-words",
+      "url": "https://halrogers.house.gov/2021/2/congressman-rogers-calls-on-president-biden-to-rescind-job-killing-executive-order-on-the-energy-industry",
+      "date": "2021-02-09",
+      "date_precision": "day",
+      "passage": "We urge you to rescind this Executive Order and work with us to support safe, sustainable, all-of-the-above energy production in the United States.",
+      "note": "House letter they joined, in their office press release, on a pause on new federal oil and gas leases, as U.S. Representative. Signed paper.",
+      "subjects": [
+        "federal leasing",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3adb5c0c7eeec2e4818f78ebaa8f04a8e82de0bc923d98f94e5237fc8755c0a6",
+      "kind": "own-words",
+      "url": "https://halrogers.house.gov/2023/1/congressman-rogers-votes-to-strengthen-the-nation-s-energy-supply",
+      "date": "2023-01",
+      "date_precision": "month",
+      "passage": "This legislation would allow us to expand access to our abundant fossil fuel reserves on federal land with a plan to ensure that domestic energy is always maintained at a safe level.",
+      "note": "Quoted in their office press release on a bill on federal leasing and the oil reserve, as U.S. Representative.",
+      "subjects": [
+        "federal leasing",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bedf55b2d795b1b9f696a592552b685a9d48e3ae7bc78df6d23ad2350825ae15",
+      "kind": "own-words",
+      "url": "https://halrogers.house.gov/2013/10/rogers-joins-coal-miners-at-rally-in-dc",
+      "date": "2013-10-29",
+      "date_precision": "day",
+      "passage": "This administration needs to realize that coal keeps America running.",
+      "note": "Remarks at Rally for American Energy Jobs, in their office press release, about coal, as U.S. Representative.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2104,6 +2207,20 @@
       "found": 5,
       "at": "2026-12-23T03:26:29.056Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Harold Rogers\" Kentucky Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

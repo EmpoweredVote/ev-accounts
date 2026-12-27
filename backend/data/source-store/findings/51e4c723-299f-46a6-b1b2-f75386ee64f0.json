@@ -2301,6 +2301,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c421a7591849477570c11ae2dc8bc76d69af39f567b17db494ae299af459177b",
+      "kind": "own-words",
+      "url": "https://sarajacobs.house.gov/news/press-releases/rep-sara-jacobs-votes-against-massive-giveaway-to-fossil-fuel-industry",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "As one of the youngest Members of Congress, I know that it’s a false choice between protecting and preserving our environment and guaranteeing our energy security.",
+      "note": "Quoted in their office press release on voting against H.R. 1 and aid to oil, gas and mining, as U.S. Representative.",
+      "subjects": [
+        "energy security",
+        "fossil fuel industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2361,6 +2382,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sara Jacobs\" California Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

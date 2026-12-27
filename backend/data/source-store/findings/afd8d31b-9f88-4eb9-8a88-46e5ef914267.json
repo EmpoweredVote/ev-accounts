@@ -2133,6 +2133,110 @@
           "sha256": "f026ede8ec7f1c72039faf382369205b592e2c71d0e931534065f27c86e4687e"
         }
       }
+    },
+    {
+      "id": "96ab12d33359bf7cfd19c036bc0ae7ab011dbc32b7a8fd3acc9f3f1b8454870d",
+      "kind": "own-words",
+      "url": "https://www.reed.senate.gov/news/releases/reed-and-booker-reintroduce-coast-anti-drilling-act-to-reinforce-permanent-protections-against-offshore-oil-development",
+      "date": "2025-04-10",
+      "date_precision": "day",
+      "passage": "Offshore drilling in the Atlantic Ocean would open up the eastern seaboard to considerable risk, and we have seen the destruction that an accident can cause.",
+      "note": "Senate press release on reintroducing the COAST Anti-Drilling Act, as senator, about Atlantic offshore drilling.",
+      "subjects": [
+        "offshore drilling",
+        "Atlantic"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "22c8b928c414cd1407cfcaaa7f450abd754b30a4b8474198bbc126867e8dce0f",
+      "kind": "own-words",
+      "url": "https://www.reed.senate.gov/news/releases/reed-urges-riers-to-make-their-voices-heard-today-on-trump-admins-proposed-offshore-drilling-plan",
+      "date": "2018-02-28",
+      "date_precision": "day",
+      "passage": "I strongly oppose this shortsighted proposal to turn the Atlantic Ocean into an oilfield because it could endanger our waters, coastline, and economy.",
+      "note": "Senate press release on the federal offshore leasing plan, as senator, about drilling off New England.",
+      "subjects": [
+        "offshore drilling",
+        "leasing plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e8aa48d871e168dfda052119695c080719b7a88903016ac24b45bc4b98adb0ca",
+      "kind": "own-words",
+      "url": "https://www.reed.senate.gov/news/releases/reed-backs-biden-ban-on-drilling-off-ri-coast-and-vows-to-use-legislative-tools-to-block-trump-from-reversing-executive-order",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "I commend President Biden for drawing a line in the sand to protect our environment, economy, and American fishing, tourism, and outdoor recreation industries for generations to come.",
+      "note": "Senate press release backing the offshore drilling ban, as senator.",
+      "subjects": [
+        "offshore drilling",
+        "ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f1c4646c0bd7556b20ed67b4582f076d6f4f1735c3e8c8702165d6e4478490e9",
+      "kind": "own-words",
+      "url": "https://www.reed.senate.gov/news/releases/reed-and-whitehouse-demand-trump-reverse-plan-to-open-new-offshore-oil-and-gas-leases",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "There is no justification for opening vast swaths of our oceans to leasing when existing leases remain largely unused, while imposing mounting environmental and economic costs on coastal communities.",
+      "note": "Letter to the President and Interior Secretary joined by the senator, about new offshore oil and gas leasing. Signed paper.",
+      "subjects": [
+        "offshore leasing",
+        "existing leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1329638438961ae60825bcbc66da1368eab6d13751a27b3b5639ae4dd848e612",
+      "kind": "own-words",
+      "url": "https://www.reed.senate.gov/news/releases/reed-strongly-opposes-trumps-plan-to-massively-expand-offshore-drilling",
+      "date": "2018-01-04",
+      "date_precision": "day",
+      "passage": "I will do everything I can to oppose this short-sighted decision and protect our waters.",
+      "note": "Senate statement on the federal plan to expand offshore drilling, as senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2229,6 +2333,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jack Reed\" Rhode Island U.S. Senate oil gas drilling energy production: finished",
+        "6 pages listed, 6 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

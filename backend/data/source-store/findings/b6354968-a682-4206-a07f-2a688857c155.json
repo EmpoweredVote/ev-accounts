@@ -1014,6 +1014,87 @@
           "sha256": "43c644c2c41551365611862a55e903202b08f017d6cc47119e7a1da4e811e6a3"
         }
       }
+    },
+    {
+      "id": "dcdb1411a24efc9a3080e511401ee726668d8615a808f1a53aa70c12525a1a44",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/ohio-state-senator-proposes-dedicated-085527269.html",
+      "date": "2025-10-16",
+      "date_precision": "day",
+      "passage": "My opinion is volume, volume, volume,",
+      "note": "Yahoo/Ohio Capital Journal article: said in a Senate hearing on their oil and gas well bill, answering a question on raising severance taxes, as state senator.",
+      "subjects": [
+        "oil and gas production",
+        "severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1ed64ac40e65facbd52a3f5a5eda0a67a0e4bed1d31f65abe3374fcd1ae3df3e",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/ohio-state-senator-proposes-dedicated-085527269.html",
+      "date": "2025-10-16",
+      "date_precision": "day",
+      "passage": "We're solidifying the oil and gas industry in Ohio,",
+      "note": "Yahoo/Ohio Capital Journal article: Landis on their oil and gas bill increasing production, as state senator.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d18eece493ef034b2812f6b5b69b90e6096f82c2047bb0b5976a46a0534bb102",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/ohio-state-senator-proposes-dedicated-085527269.html",
+      "date": "2025-10-16",
+      "date_precision": "day",
+      "passage": "I hope this bill is the first step in updating Ohio's occasionally outdated laws when it comes to realities of the oil and gas industry,",
+      "note": "Yahoo/Ohio Capital Journal article: Landis on their oil and gas regulation bill, as state senator.",
+      "subjects": [
+        "oil and gas regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3925ae0b680fff28a03ecaa5d8b9436ea9156401c579aaa0ea6332b69da341bb",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/ohio-state-senator-proposes-dedicated-085527269.html",
+      "date": "2025-10-16",
+      "date_precision": "day",
+      "passage": "Once again, energy is national security. In Ohio, our state plays a pivotal role in supporting it.",
+      "note": "Yahoo/Ohio Capital Journal article: Landis on their oil and gas bill, as state senator.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1113,6 +1194,20 @@
       "found": 0,
       "at": "2026-12-24T08:21:33.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Al Landis\" Ohio state senator oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -895,6 +895,27 @@
         "fetched_at": "2026-12-24T15:36:42Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "37b0fcd85b28759343202ce425ae2a71ab2e7b2b0104316a864bdba1832c70e9",
+      "kind": "own-words",
+      "url": "https://www.philskaggs.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Against Big Coal and Oil by requiring 100% clean energy",
+      "note": "Campaign site for state senate, on coal and oil and clean energy requirement, as state representative and candidate.",
+      "subjects": [
+        "coal and oil",
+        "clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1029,6 +1050,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Phil Skaggs\" Michigan state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/74199/race/8619/election/976"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }
