@@ -2,23 +2,22 @@
   "politician_id": "9e28793b-bb53-433c-be6f-44db5bf2e780",
   "findings": [
     {
-      "id": "58b7401c775d8aff8a9a4c83012e0d53beab06dc9224793d5e3e7243a05b080a",
+      "id": "bb2a4f2b1d03eee4d05621e94478cbaf29cce348ec410ede846aae6b6c2e66b4",
       "kind": "own-words",
-      "url": "https://ballotpedia.org/Eric_Jones_(California)#Campaign_themes",
+      "url": "https://web.archive.org/web/20260528010451/https://www.ericjones.us/climate",
       "date": "",
       "date_precision": "unknown",
       "passage": "I support holding oil and gas corporations accountable for their role in the climate crisis, ending fossil fuel subsidies, and reinvesting those funds into clean energy, wildfire mitigation, and climate resilience for impacted communities.",
-      "note": "Campaign issues text quoted on Ballotpedia, Big Oil section, as candidate; fossil fuel subsidies.",
+      "note": "Own campaign site (ericjones.us), climate page as archived 2026-05-28, as candidate for Congress.",
       "subjects": [
-        "fossil fuel subsidies",
-        "oil and gas"
+        "fossil fuels"
       ],
       "topic_keys": [
         "fossil-fuels"
       ],
       "provenance": {
-        "fetched_by": "fossil-fuels Stage 5 step 23 search",
-        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "fetched_by": "fossil-fuels Stage 5 step 39, page behind a Ballotpedia reprint",
+        "fetched_at": "2026-12-27T15:16:09.000Z",
         "method": "curl"
       }
     }
@@ -119,6 +118,33 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "58b7401c775d8aff8a9a4c83012e0d53beab06dc9224793d5e3e7243a05b080a",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Eric_Jones_(California)#Campaign_themes",
+        "date": "",
+        "date_precision": "unknown",
+        "passage": "I support holding oil and gas corporations accountable for their role in the climate crisis, ending fossil fuel subsidies, and reinvesting those funds into clean energy, wildfire mitigation, and climate resilience for impacted communities.",
+        "note": "Campaign issues text quoted on Ballotpedia, Big Oil section, as candidate; fossil fuel subsidies.",
+        "subjects": [
+          "fossil fuel subsidies",
+          "oil and gas"
+        ],
+        "topic_keys": [
+          "fossil-fuels"
+        ],
+        "provenance": {
+          "fetched_by": "fossil-fuels Stage 5 step 23 search",
+          "fetched_at": "2026-12-27T08:14:20.053Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia only reprints this text; it is not a survey answer. The same words are filed from the original page (fossil-fuels Stage 5 step 39).",
+      "at": "2026-12-27T15:16:18Z"
     }
   ]
 }

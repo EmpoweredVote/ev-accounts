@@ -42,26 +42,6 @@
       }
     },
     {
-      "id": "fcf7e5306101780f6aeb5f28083c0d39ba67f3680a95a44e15959b7637768a3c",
-      "kind": "own-words",
-      "url": "https://ballotpedia.org/Erick_Russell#Campaign_themes",
-      "date": "",
-      "date_precision": "unknown",
-      "passage": "Developing a comprehensive plan for moving away from fossil fuels",
-      "note": "Campaign site policy focus item quoted on Ballotpedia, as candidate for Connecticut treasurer.",
-      "subjects": [
-        "moving away from fossil fuels"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "fossil-fuels Stage 5 step 23 search",
-        "fetched_at": "2026-12-27T08:14:20.053Z",
-        "method": "curl"
-      }
-    },
-    {
       "id": "d2b63c067448f4a2cf1fa302ee787d1a4e61d6d93ba9146c526ba70463d49c80",
       "kind": "own-words",
       "url": "https://ctmirror.org/2026/06/30/erick-russell-fred-wilms-treasurer-ct-investing/",
@@ -79,6 +59,26 @@
       "provenance": {
         "fetched_by": "fossil-fuels Stage 5 step 23 search",
         "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2e35f8fa834a69620dd100abf5c2746a4a26e682b9cfec8af7e7e0b8d8be90c4",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20221207055049/https://www.erickforct.com/platform/socially-responsible-investment-and-corporate-governance/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Developing a comprehensive plan for moving away from fossil fuels",
+      "note": "Own campaign site (erickforct.com), platform page on responsible investment, archived in 2022, as candidate for Connecticut treasurer.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 39, page behind a Ballotpedia reprint",
+        "fetched_at": "2026-12-27T15:16:09.000Z",
         "method": "curl"
       }
     }
@@ -271,6 +271,30 @@
       },
       "reason": "Ballotpedia's reprint of a campaign site; the campaign's own page with the same words is now the source.",
       "at": "2026-12-26T19:05:00Z"
+    },
+    {
+      "finding": {
+        "id": "fcf7e5306101780f6aeb5f28083c0d39ba67f3680a95a44e15959b7637768a3c",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Erick_Russell#Campaign_themes",
+        "date": "",
+        "date_precision": "unknown",
+        "passage": "Developing a comprehensive plan for moving away from fossil fuels",
+        "note": "Campaign site policy focus item quoted on Ballotpedia, as candidate for Connecticut treasurer.",
+        "subjects": [
+          "moving away from fossil fuels"
+        ],
+        "topic_keys": [
+          "fossil-fuels"
+        ],
+        "provenance": {
+          "fetched_by": "fossil-fuels Stage 5 step 23 search",
+          "fetched_at": "2026-12-27T08:14:20.053Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia only reprints this text; it is not a survey answer. The same words are filed from the original page (fossil-fuels Stage 5 step 39).",
+      "at": "2026-12-27T15:16:18Z"
     }
   ]
 }

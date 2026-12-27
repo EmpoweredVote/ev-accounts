@@ -2,23 +2,22 @@
   "politician_id": "7a0a5ed5-2a17-4fa8-8197-a589a4f5e2ab",
   "findings": [
     {
-      "id": "7934f44ff55e1f0e2bd72cf9f1113b9866ccc3e2029a4268ad3b80f96c6321eb",
+      "id": "74e29c45320f781aa97348a2b04c5b0e185398999ae4169c5e13e6f6505a7986",
       "kind": "own-words",
-      "url": "https://ballotpedia.org/Young_Boozer#Campaign_themes",
+      "url": "https://treasurer.utah.gov/wp-content/uploads/Traditional-Energy-Banking-Letter.pdf",
       "date": "2021-11-22",
       "date_precision": "day",
-      "passage": "to notify you that we will be taking collective action in response to the ongoing and growing economic boycott of traditional energy production industries by U.S. financial institutions.",
-      "note": "November 2021 letter from state financial officers to U.S. banks, as Alabama treasurer, on financing of energy production. Signed paper.",
+      "passage": "we will be taking collective action in response to the ongoing and growing economic boycott of traditional energy production industries by U.S. financial institutions",
+      "note": "November 2021 letter from state financial officers to U.S. banks, signed as Alabama treasurer; on how banks finance energy companies. Signed paper.",
       "subjects": [
-        "energy production financing",
-        "fossil fuel industry"
+        "fossil fuels"
       ],
       "topic_keys": [
         "fossil-fuels"
       ],
       "provenance": {
-        "fetched_by": "fossil-fuels Stage 5 step 23 search",
-        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "fetched_by": "fossil-fuels Stage 5 step 39, page behind a Ballotpedia reprint",
+        "fetched_at": "2026-12-27T15:16:09.000Z",
         "method": "curl"
       }
     }
@@ -151,6 +150,33 @@
       "found": 0,
       "at": "2026-12-27T06:55:00Z",
       "by": "voting-rights Stage 5 web search by name, step 24"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "7934f44ff55e1f0e2bd72cf9f1113b9866ccc3e2029a4268ad3b80f96c6321eb",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Young_Boozer#Campaign_themes",
+        "date": "2021-11-22",
+        "date_precision": "day",
+        "passage": "to notify you that we will be taking collective action in response to the ongoing and growing economic boycott of traditional energy production industries by U.S. financial institutions.",
+        "note": "November 2021 letter from state financial officers to U.S. banks, as Alabama treasurer, on financing of energy production. Signed paper.",
+        "subjects": [
+          "energy production financing",
+          "fossil fuel industry"
+        ],
+        "topic_keys": [
+          "fossil-fuels"
+        ],
+        "provenance": {
+          "fetched_by": "fossil-fuels Stage 5 step 23 search",
+          "fetched_at": "2026-12-27T08:14:20.053Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia only reprints this text; it is not a survey answer. The same words are filed from the original page (fossil-fuels Stage 5 step 39).",
+      "at": "2026-12-27T15:16:18Z"
     }
   ]
 }

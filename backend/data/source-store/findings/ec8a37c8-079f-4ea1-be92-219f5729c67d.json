@@ -24,26 +24,6 @@
       }
     },
     {
-      "id": "9dd4cf8c09cda8976f45f9ad55abde5067e6bc524acafa704896b5dfc05ce68b",
-      "kind": "own-words",
-      "url": "https://ballotpedia.org/Matt_Weyer#Campaign_themes",
-      "date": "2026-07-25",
-      "date_precision": "day",
-      "passage": "We must protect our natural resources, including our water and marine resources, preserve critical agricultural lands, better manage tourism, improve our parks and public spaces, and reduce our reliance on fossil fuels.",
-      "note": "His campaign website text as quoted on Ballotpedia, as candidate, about reducing reliance on fossil fuels.",
-      "subjects": [
-        "fossil fuels"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "fossil-fuels Stage 5 step 23 search",
-        "fetched_at": "2026-12-27T08:37:17.413Z",
-        "method": "curl"
-      }
-    },
-    {
       "id": "836184d34c3868dbb24a02dbe82a5b319db5288a9fe8499af1fa1e295e3fcad4",
       "kind": "record",
       "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=16901",
@@ -62,6 +42,26 @@
       "provenance": {
         "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 69)",
         "fetched_at": "2026-12-27T14:27:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "91a894d550305b162c8b5b693b68468ed0a31c7f6470fee23e1b4596f0bed708",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20221104220335/https://www.mattweyer.com/platform",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "We must protect our natural resources, including our water and marine resources, preserve critical agricultural lands, better manage tourism, improve our parks and public spaces, and reduce our reliance on fossil fuels.",
+      "note": "Own campaign site (mattweyer.com), platform page as archived 2022-11-04, as candidate for city council.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 39, page behind a Ballotpedia reprint",
+        "fetched_at": "2026-12-27T15:16:09.000Z",
         "method": "curl"
       }
     }
@@ -224,6 +224,32 @@
       "found": 1,
       "at": "2026-12-27T14:27:20Z",
       "by": "gun-policy Stage 5, official records in place of news pages (step 69)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "9dd4cf8c09cda8976f45f9ad55abde5067e6bc524acafa704896b5dfc05ce68b",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Matt_Weyer#Campaign_themes",
+        "date": "2026-07-25",
+        "date_precision": "day",
+        "passage": "We must protect our natural resources, including our water and marine resources, preserve critical agricultural lands, better manage tourism, improve our parks and public spaces, and reduce our reliance on fossil fuels.",
+        "note": "His campaign website text as quoted on Ballotpedia, as candidate, about reducing reliance on fossil fuels.",
+        "subjects": [
+          "fossil fuels"
+        ],
+        "topic_keys": [
+          "fossil-fuels"
+        ],
+        "provenance": {
+          "fetched_by": "fossil-fuels Stage 5 step 23 search",
+          "fetched_at": "2026-12-27T08:37:17.413Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia only reprints this text; it is not a survey answer. The same words are filed from the original page (fossil-fuels Stage 5 step 39).",
+      "at": "2026-12-27T15:16:18Z"
     }
   ]
 }
