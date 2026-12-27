@@ -1490,6 +1490,11 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    refusal can still be read from disk: check the quote there and approve with `--hand-checked`, and say so in the TRAIL.
    A batch rebuilt after a text changed can bring an old text back: the federal step restores `research-pre-federal.csv`.
    Move the `research-pre-*` copies aside first, and compare the final texts with the code files before the write.
+   A batch built before a text was corrected holds the old text, and the read-back does not see it: it compares the draft with
+   the batch, not with the code file. Three people got an old text that way. `desk.py write` now stops on such a batch
+   (`stale_text.py`); build it again from step 0. After the write, compare each text in the draft with its code file too.
+   A signed pledge whose own page prints no names needs a second page: the list of signers. Save both on the day you find
+   them. Nine people wait because the pledge page has moved and the web archive refuses our tools.
    A bare home page is refused as a source even when the quote is on it: look for the inner page (`/issues`) that prints it.
    Have the script refuse to start a pack that would pass the token stop, and plan who is read in which run: after four runs only 3 of
    79 waiting own-words seats were new to the readers.
