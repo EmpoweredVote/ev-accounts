@@ -63,12 +63,15 @@ TOPICS["2020-election"] = (re.compile(r"\b(2020 (general |presidential )?electio
     r"2020|elector|biden|trump|stolen|certif")
 # fossil-fuels (2026-12-22): drilling and mining for oil, gas and coal. Wide on purpose: the ladder's act often sits in a bill titled
 # only "oil and gas" or "minerals". Pipelines, taxes and clean-up are cut by the title triage, not here.
+# Extraction taxes (2026-12-26): their titles often name no fuel ("severance tax", "severing gases"), so those words are in the list.
 TOPICS["fossil-fuels"] = (re.compile(r"\b(fossil fuels?|oil (and|or|&) (natural )?gas|oil,? (natural )?gas,? (and|or) (coal|other)|petroleum|"
                  r"natural gas|gas wells?|oil wells?|oil|coal|frack?ing|hydraulic(ally)? fractur\w*|drilling|well stimulation|"
-                 r"offshore|outer continental shelf|mineral (leas\w+|rights?|estates?|interests?)|mining|mines?|mountaintop|strip min\w+)\b", re.I),
+                 r"offshore|outer continental shelf|mineral (leas\w+|rights?|estates?|interests?)|mining|mines?|mountaintop|strip min\w+|"
+                 r"severance tax\w*|sever(ing|ed|ance of) (natural )?gas(es)?|gases from the earth|gas (road|severance)|gross production tax\w*|"
+                 r"(oil|gas|coal) ?fields?|stripper wells?)\b", re.I),
     re.compile(r"land ?mines?|data mining|(crypto\w*|bitcoin|digital asset)[^.]{0,30} mining|essential oils?|cooking oil|used oil|"
                  r"motor oil|heating oil|offshore wind|water well|dental|undermin\w+", re.I),
-    r"oil (and|or|&) (natural )?gas|fossil|frack?ing|fractur|coal|petroleum|drilling")
+    r"oil (and|or|&) (natural )?gas|fossil|frack?ing|fractur|coal|petroleum|drilling|severance tax")
 # homelessness-response (2026-12-23): housing, shelter and services for homeless people. Many of the bills name only the tool ("supportive
 # housing", "housing support services", "rapid rehousing"), so those words are kept. Camping bans place nobody but are kept: such a bill
 # can also fund shelter. Checked on the 750 bills our own tags gave this topic; the counts are in the pull request.

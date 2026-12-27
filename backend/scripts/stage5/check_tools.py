@@ -1095,6 +1095,22 @@ def bill_scan_list_for_homelessness_finds_the_bills_that_name_only_the_tool(t):
 
 
 @check
+def bill_scan_list_for_fossil_fuels_finds_taxes_on_taking_gas_out_of_the_ground(t):
+    """Fossil fuels, 2026-12-26: Virginia HB 1579 (2025) keeps a local tax on gas extraction but its title never says natural gas,
+    oil or drilling, so the scan missed it. Pennsylvania's and Colorado's severance taxes were missed the same way."""
+    os.makedirs(t); titles = {
+        1: 'License taxes, local; severing gases from the earth, sunset provision.', 2: 'Repeal Severance Tax Exemption for Stripper Wells',
+        3: 'Extending the gross production tax rate.', 4: 'Oilfield services; revise tax.', 5: 'Imposing a natural gas severance tax.',
+        6: 'Severance pay for state employees.', 7: 'Income tax rate; reduce.', 8: 'Used oilfield cooking oil: rendering.', 9: 'Severability of contracts.'}
+    d = f'{t}/ds/XX-1/a/b/bill'; os.makedirs(d)
+    for i, title in titles.items():
+        json.dump({'bill': dict(bill_id=i, title=title, description=title, subjects=[], bill_type='B', bill_number=f'HB{i}', state_link='', url='', status=1, sponsors=[], votes=[],
+                                session=dict(session_name='s', year_start=2023, special=0))}, open(f'{d}/{i}.json', 'w'))
+    run('scan_bills.py', f'{t}/ds', 'XX', f'{t}/out.json', '--topic', 'fossil-fuels')
+    got = sorted(x['bill_id'] for x in json.load(open(f'{t}/out.json'))); assert got == [1, 2, 3, 4, 5], got
+
+
+@check
 def desk_start_refuses_a_topic_whose_lists_are_not_on_master(t):
     """Voting-rights Minnesota, 2026-12-03: the bill-scan keyword list sat on an unmerged branch, so leg A stopped to
     patch scan_bills.py. `desk.py start` checks origin/master for each of the topic's lists before it takes a lease."""

@@ -843,6 +843,33 @@
           "sha256": "da244fc9205b042744c371dfabc0dc7e563c23d17d6898f545ede97bf5c56ec8"
         }
       }
+    },
+    {
+      "id": "af5d4dbb92181ad6a1e366f5534e8349eee5f8e689222bb86cc9c5a6b57f3187",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB825",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-825-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of VA-SB-825-2026 (LegiScan sponsor list): Coal Surface Mining Reclamation Fund; surface mining pool bond fees.",
+      "subjects": [
+        "raises the fees coal mine operators pay into the state reclamation bond fund",
+        "sets the reclamation tax on coal output by the price of coal, from the present rates up"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 29)",
+        "fetched_at": "2026-12-27T02:14:05Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step29/texts/VA-SB-825-2026.txt",
+          "sha256": "dbc6f944bce05560c13abf466a95e18cd7ef0156f013b5bff2b8421d7d79eead"
+        }
+      }
     }
   ],
   "searches": [
