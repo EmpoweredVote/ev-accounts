@@ -208,7 +208,7 @@ class LiveStore:
         if r.returncode:
             said = r.stderr.strip()[:400]
             raise (Refused if re.search(r'violates|invalid input|syntax error|does not exist|permission denied', said) else StoreDown)(said)
-        return [json.loads(x) for x in r.stdout.splitlines() if x.strip()]
+        return [json.loads(x) for x in r.stdout.split('\n') if x.strip()]   # not splitlines(): a page's text can hold U+2028
 
     def http(self, method, path, body=None, ctype=None):
         """(status, bytes). Three tries for a lost connection, 429 or 5xx."""

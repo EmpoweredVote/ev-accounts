@@ -159,6 +159,11 @@ class T(unittest.TestCase):
                 with self.assertRaises((ps.StoreDown, ps.Refused)): s.sql('x')
                 self.assertEqual(q.call_count, n)
 
+    def test_a_text_with_odd_line_breaks_comes_back_whole(self):
+        import unittest.mock as m; t = 'one\u2028two\x85three\x0cfour'   # str.splitlines() breaks a line at each of these; the database does not
+        with m.patch.object(ps.subprocess, 'run', return_value=subprocess.CompletedProcess([], 0, json.dumps({'s': 'k', 't': t}, ensure_ascii=False) + '\n', '')), m.patch.object(ps.lc, '_pg_env', return_value={}):
+            self.assertEqual(ps.LiveStore().texts(['k']), {'k': t})
+
     def test_robots_longest_rule_and_both_groups(self):
         g = lambda t: ps.robots_groups('200', t); a = ps.robots_answer
         self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/b/c'), 'allowed'); self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/c'), 'bars every robot')
