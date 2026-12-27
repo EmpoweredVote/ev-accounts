@@ -1503,7 +1503,7 @@ cannot confirm (`below-threshold`), in this order:
 - 🔴 **Read everything the page says about the person, not only the quote.** On 2026-12-26 the page of a confirmed quote also
   reported an older, stricter signed form that three searches had missed. Give both acts to the blind readers.
 - **Quote seen, and still not confirmable:** `approve-batch.ts --hand-checked "Name" --hand-quote "Name" "exact words"`. Always
-  give the words: the profile prints them. Without them it stores and prints "Human verified during review". Either way
+  give the words: the profile prints them. Without them it stores and prints "Quote checked". Either way
   write in the TRAIL that Claude opened the page, when, and under which yes.
 - 🔴 **Barred by robots, refused, or a sign-in or human check:** do not try another way. Put it on the list below, hold only
   what rests on that page, and go on. Never ask Chris page by page: the list goes out once, when the topic is done.

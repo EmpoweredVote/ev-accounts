@@ -17,10 +17,10 @@
  * --hand-checked names a queued row whose one cited page the runner opened and confirmed by hand, when the verifier
  * cannot tie the passage to the person (the name is too far from it on the page). That page is passed as a
  * human-verified source, the same path the admin review page uses, and is stored with the snippet
- * "[Human verified during review]". A row citing no page or more than one is refused (handCheckedUrl). Use it only
+ * "[Quote checked]". A row citing no page or more than one is refused (handCheckedUrl). Use it only
  * on the runner's own statement that they checked that page (ruling 2026-11-11, Joe White, sc-01), or, on a draft season,
- * for a page the session opened itself and saw the quote on (ruling 2026-12-26; STAGE5.md section 9). The stored snippet
- * says "Human verified" either way, so the topic's TRAIL must say that Claude opened the page.
+ * for a page the session opened itself and saw the quote on (ruling 2026-12-26; STAGE5.md section 9). The record
+ * says "quote checked", not who checked, so the topic's TRAIL must say that Claude opened the page.
  * --hand-quote "Full Name" "exact words" stores those words as the snippet instead of that note, because the profile prints
  * the snippet. Give one unbroken stretch, seen on the page, without a party label.
  *
