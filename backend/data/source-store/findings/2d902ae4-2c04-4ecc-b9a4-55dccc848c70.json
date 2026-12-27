@@ -617,6 +617,46 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "8c027f21895d6eae3adb87c0276a2216060d147b956abc54bf1bc83a8c8bce78",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Katrina_Pierson",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Secure the border. Defend gun rights. Secure elections.",
+      "note": "Ballotpedia candidate survey answer, key campaign messages",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7311e3046032027ca3b6cd75de294749ac9c729abad344cda3c775c422515b9b",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Katrina_Pierson",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Border security, election integrity, 2A, education, taxes, and mental health.",
+      "note": "Ballotpedia candidate survey answer, policy areas she is passionate about",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -724,6 +764,20 @@
       "found": 0,
       "at": "2026-12-24T06:42:47.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 13 pages listed, 3 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

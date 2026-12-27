@@ -1235,6 +1235,46 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6b48e9e132da63aa727c180e3048a9aeb1fc21f68e32f049b2f59f676644413f",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-05-22/content-1880716-arizona-senate-republicans-advance-controversial-border-ballot-measure",
+      "date": "2024-05",
+      "date_precision": "month",
+      "passage": "“Each time that I was stopped, I asked why. Majority of the time, they said, ‘no, prove your citizenship,’ or something like that,” she said. “They didn’t tell me how I broke the law. To me, I believe they didn’t have probable cause, stopping me because of what I looked like.”",
+      "note": "Arizona Senate debate on a ballot measure making illegal border crossing a state crime; on her experience under SB 1070",
+      "subjects": [
+        "state border arrest law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "65acfd748534b5f8b07365166d71cc40250bbc88d5b6a18fca4e12fb522d7a12",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-03-21/content-1874843-arizona-democratic-lawmakers-walk-out-vote-controversial-immigration-bills",
+      "date": "2024-03",
+      "date_precision": "month",
+      "passage": "Sens. Rosanna Gabaldón (D-Green Valley) and Flavio Bravo (D-Phoenix) said there was no need to debate the bills again after Hobbs’ veto.",
+      "note": "ACT: named among party senators who walked out of a committee vote on HB 2748 and HB 2821, which make illegal border crossing a state crime; reason paraphrased by reporter",
+      "subjects": [
+        "state border arrest law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1403,6 +1443,20 @@
       "found": 1,
       "at": "2026-12-24T06:20:34.258Z",
       "by": "stage5-step25"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 9 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

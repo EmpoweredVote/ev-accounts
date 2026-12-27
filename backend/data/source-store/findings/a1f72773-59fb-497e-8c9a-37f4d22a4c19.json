@@ -1051,6 +1051,60 @@
           "sha256": "f0c6d65375430ec81bee7e65a808e203ea522b0fefbab8aee922a4f3aae017bc"
         }
       }
+    },
+    {
+      "id": "de7d2e3bab778fdfde8c4abf374a8775547d656b45e25ce57a39f5059a3a454d",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/sb1000",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1000-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-1000-2017 (LegiScan sponsor list): Providing for volumetric severance tax and for multi-well permitting; and making a related repeal..",
+      "subjects": [
+        "adds a severance tax on natural gas from unconventional wells",
+        "one permit for several wells on a site"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 16)",
+        "fetched_at": "2026-12-27T02:32:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/recode-16/pa-tax/texts/PA-SB-1000-2017.introduced.txt",
+          "sha256": "f3ea0ad90d030df9f2d2f8988e1e8a3d96f04030f8230ff8e319d2087bd8f609"
+        }
+      }
+    },
+    {
+      "id": "4b788875537bbbdf756123d35d2529df42086fda258d035a453f6f9566ed8db3",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/sb1276",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1276-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-SB-1276-2017 (LegiScan sponsor list): Providing for education reinvestment, for severance tax, for public school building renovation and rehabilitation, for public school building renovation and rehabilitation bonds, for public school building renovation and rehabilitation grant program and for comprehensive public school safety program; and making a related repeal..",
+      "subjects": [
+        "adds a severance tax on natural gas",
+        "school building bonds and grants"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 16)",
+        "fetched_at": "2026-12-27T02:32:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/recode-16/pa-tax/texts/PA-SB-1276-2017.introduced.txt",
+          "sha256": "787d7011184b04ae2b6078dddc87a63fd224f253e8927758701264c7f6dd391a"
+        }
+      }
     }
   ],
   "searches": [

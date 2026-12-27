@@ -396,6 +396,47 @@
           "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
         }
       }
+    },
+    {
+      "id": "25e94f7c95215dd92820c5e89a1b5d5475feabff4cf7ce910c5058d03cfff700",
+      "kind": "own-words",
+      "url": "https://www.sparkers-soapbox.com/wp-content/uploads/2024/09/HD81-Benarroch-State-Rep-Candidate-Questionnaire.pdf",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "Regarding illegal immigration, I will advocate for stronger border security and rigorous enforcement of immigration laws to safeguard local jobs and community resources.",
+      "note": "Her answer to a 2024 candidate questionnaire on border security",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "efb98b725f17485484cdf1f98e5457cfbc67f6754492d6b91ea8be7d6dd53a64",
+      "kind": "own-words",
+      "url": "https://www.yvetteforflorida.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Yvette stands with President Trump and Governor DeSantis to stop illegal immigration in Florida. Yvette supports the rule of law and putting Floridians first.",
+      "note": "Campaign site issues page on stopping illegal immigration",
+      "subjects": [
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -542,6 +583,20 @@
       "found": 0,
       "at": "2026-12-24T07:24:16.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 12 pages listed, 7 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

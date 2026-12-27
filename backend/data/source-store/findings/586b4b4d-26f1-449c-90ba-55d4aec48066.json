@@ -889,6 +889,26 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "1bf085d5b8a8246d725f5f884a94de7b16f0fa9ad8c33975087b34ba70491d99",
+      "kind": "own-words",
+      "url": "https://www.crosstimbersgazette.com/?p=65109",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "I plan on being a fighter for property tax reform, securing our southern border and limiting government.",
+      "note": "Candidate questionnaire mission statement for HD 63 (2022 election per page dates)",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -993,6 +1013,20 @@
       "found": 0,
       "at": "2026-12-24T06:41:46.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 6 opened and read, 13 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

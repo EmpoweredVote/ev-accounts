@@ -599,6 +599,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "120bf6d6d5528a81c45fa46799021356d1daeed6f8bc1be166fe1325088d3859",
+      "kind": "own-words",
+      "url": "https://www.wlrn.org/government-politics/2026-01-12/collins-announces-bid-for-governor-as-desantis-wavers-on-whether-to-endorse",
+      "date": "2026-01-12",
+      "date_precision": "day",
+      "passage": "As governor, I will be a strong partner to President Trump in fighting for secure borders, a strong economy, and an America First agenda that puts families and freedom first.",
+      "note": "Statement announcing run for governor, quoted in news report; on secure borders",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7ed7637a69b458bdf5ace776f86d115a8a8a3e7e23691e7962b28a32df21e08a",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/752697-collins-business-usual",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "failed border policy",
+      "note": "Phrase quoted from his remarks in California on an extradition case, blaming a truck driver's licensing on border policy",
+      "subjects": [
+        "border policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -690,6 +730,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 7 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

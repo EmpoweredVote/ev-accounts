@@ -365,6 +365,67 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "1f47e2d66f68642ad2dc8f6237d6f10db94361eedf5beea13b94e48ad69ffe30",
+      "kind": "own-words",
+      "url": "https://communityimpact.com/houston/pearland-friendswood/election/2024/09/24/qa-meet-the-candidates-running-for-district-29-of-the-texas-house",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "The first step would be to control the border. Many people don't understand the effect of the open border policy of the [Joe] Biden/[Kamala] Harris White House. This issue affects everything from groceries to doctors offices to hospitals. We must control the border to strengthen our ability to manage our state…",
+      "note": "Candidate Q&A answer on economic policy and control of the border",
+      "subjects": [
+        "border security",
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2b55abb799dd8bdfd30ca55501d21bd24f1d1765a89bd6c2cd6386f7ad3b1be9",
+      "kind": "own-words",
+      "url": "https://www.votejeffbarry.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "What crosses our southern border doesn't stay there. Cartels and smugglers are moving fentanyl and trafficking human beings straight into our communities. Jeff Barry will make border security a top priority by increasing our border security resources and putting more law enforcement on the front lines.",
+      "note": "Campaign site issues page on securing the border",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2f898644a3d721bbbe6bed2cd8e92670825eea497b07481f59c2914aec5826cf",
+      "kind": "own-words",
+      "url": "https://www.votejeffbarry.com/#:~:text=Secure%20the%20Border",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Secure the Border",
+      "note": "Campaign site list of priorities",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -472,6 +533,20 @@
       "found": 0,
       "at": "2026-12-24T06:42:48.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 7 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

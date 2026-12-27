@@ -470,6 +470,27 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "bb4e104f924cafbe65ab580f0251c62ff6e0b086d41fd144a3ebe2a182757ab1",
+      "kind": "own-words",
+      "url": "https://teachthevote.atpe.org/Candidates/Jolanda-Jones",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "More funding ideas: Stop spending money on Abbott’s border wall folly.",
+      "note": "Teach the Vote questionnaire answer on school funding, on state border wall spending",
+      "subjects": [
+        "border wall",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -670,6 +691,20 @@
       "found": 0,
       "at": "2026-12-24T06:42:45.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 9 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

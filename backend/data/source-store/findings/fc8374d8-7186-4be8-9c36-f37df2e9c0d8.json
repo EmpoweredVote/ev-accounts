@@ -2542,6 +2542,26 @@
           "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
         }
       }
+    },
+    {
+      "id": "49588aa77e2794e6776c6af566467bd64e813d50fcb8e563283de1b3c8fd8f73",
+      "kind": "own-words",
+      "url": "https://a11.asmdc.org/press-releases/20250206-statement-assemblywoman-lori-d-wilson-reports-deportation-flights-travis",
+      "date": "2025-02-06",
+      "date_precision": "day",
+      "passage": "While it is important to prevent illegal entry into our country and deport those committing crimes, there is a way to do this while treating people with dignity and respect.",
+      "note": "Office statement on deportation flights from Travis Air Force Base; mentions preventing illegal entry",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2677,6 +2697,20 @@
       "found": 0,
       "at": "2026-12-24T10:28:24.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 14 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

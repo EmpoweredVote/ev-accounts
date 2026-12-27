@@ -720,6 +720,27 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "2bd08850e52f12b7485525df5b90254e630ba5e85514069c45eeb9e183484053",
+      "kind": "own-words",
+      "url": "https://www.davidlowefortexas.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Time for action: When it comes to border security, the federal government has failed. While securing and protecting American borders is actually within the realm of the federal government's responsibilities, decade after decade, they have neglected to resolve Texas' border security crisis. It is up to the Texas legislature to finally take charge and secure the Texas border.",
+      "note": "Campaign site issues page, Secure the Border section on state action",
+      "subjects": [
+        "border security",
+        "state border action"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -821,6 +842,20 @@
       "found": 0,
       "at": "2026-12-24T06:41:56.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 4 opened and read, 15 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

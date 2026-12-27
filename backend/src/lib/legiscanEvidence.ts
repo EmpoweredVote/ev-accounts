@@ -246,6 +246,15 @@ const LEGISCAN_SURNAME_MISSPELLINGS: Readonly<Record<string, readonly string[]>>
   boerner: ['boerner horvath'],
 };
 
+/**
+ * People a record made before a change of name lists under the earlier one, each checked by hand (one member number in
+ * LegiScan for both names): our full name → the whole name the record prints. Exact entries only.
+ * - CA, 2026-12-26: Akilah Weber Pierson (member 22918) is printed "Akilah Weber" in the sessions before 2025.
+ */
+const LEGISCAN_FORMER_NAMES: Readonly<Record<string, readonly string[]>> = {
+  'akilah weber pierson': ['akilah weber'],
+};
+
 /** A title before the name ("Dr. Darshana R. Patel", CA 2026-11-13) is not a given name. */
 const TITLE = /^\s*(?:dr|rev|hon|sen|rep)\.?\s+/i;
 
@@ -265,6 +274,7 @@ const TITLE = /^\s*(?:dr|rev|hon|sen|rep)\.?\s+/i;
  *   so it counts only when no one else of that surname in the record fits.
  */
 function personFit(p: Json, fullName: string, lastName: string): 0 | 1 | 2 {
+  if (LEGISCAN_FORMER_NAMES[fold(fullName)]?.includes(fold(p.name ?? ''))) return 2;
   const last = fold(lastName);
   let recLast = fold(p.last_name ?? '');
   if (LEGISCAN_SURNAME_MISSPELLINGS[last]?.includes(recLast)) recLast = last;
@@ -305,8 +315,13 @@ function personFit(p: Json, fullName: string, lastName: string): 0 | 1 | 2 {
   const whole = (w: string) => w.length >= 3;
   const given = words.slice(0, Math.max(1, words.lastIndexOf(last.split(' ')[0])));
   if (given.slice(1).some((g) => whole(g) && have.includes(g))) return 1;
+  // Pennsylvania, 2026-12-26: the record prints an initial before the name the person goes by ("H. Scott" Conklin / Scott).
+  const after = /^[A-Za-z]\.?\s+(\S+)$/.exec((p.first_name ?? '').trim());
+  if (after && whole(fold(after[1])) && given[0] === fold(after[1])) return 1;
   const middle = fold(joinInitials(p.middle_name ?? '')).split(' ')[0] ?? '';
   if (!whole(middle)) return 0;
+  // ... or splits one given name in two ("Mary" "Louise" Isaacson / MaryLouise).
+  if (given[0] === first + middle) return 1;
   if (given[0] === middle) return 1;
   if (given[0].length === 1 && given[1] === middle && first.startsWith(given[0])) return 1;
   return 0;
