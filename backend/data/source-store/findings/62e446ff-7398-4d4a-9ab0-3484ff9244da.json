@@ -1,6 +1,27 @@
 {
   "politician_id": "62e446ff-7398-4d4a-9ab0-3484ff9244da",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f34e483837392c7d2b6e6d2a5662243c07810f64d27ab9c0d932f75cc1a7d3be",
+      "kind": "own-words",
+      "url": "https://fouglobal.com/texas-pastor-plans-to-continue-preaching-on-sundays-even-if-elected-to-congress/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need to have security on the border, but we can do that without the terrorism that is taking place,",
+      "note": "Quoted in a news story on the campaign for the U.S. House; the paragraph before is about immigration agents (ICE). The day of the story was not found.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -114,6 +135,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

@@ -126,6 +126,26 @@
         "fetched_at": "2026-12-27T15:57:11.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fa3975cc3b89c56c189fe50adce777f47481f3536f4cdbede90487df96832386",
+      "kind": "own-words",
+      "url": "https://home.treasury.gov/news/press-releases/sb0595",
+      "date": "2026-08-06",
+      "date_precision": "day",
+      "passage": "President Trump has taken historic action to seal our southern border.",
+      "note": "Speech as Secretary of the Treasury to bankers in Arizona, on the site of the department.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -260,6 +280,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

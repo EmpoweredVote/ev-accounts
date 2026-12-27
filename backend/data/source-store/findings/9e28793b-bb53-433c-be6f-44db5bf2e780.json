@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-27T15:16:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7489e938753bc7ac80001b2632ee47b86c8c749ec15b445c43e0c174735d5ce4",
+      "kind": "own-words",
+      "url": "https://www.ericjones.us/answers",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "a strong border and compassionate reform are not opposites. We need both, done the right way and under the Constitution. Secure the border, with a hard focus on fentanyl, human trafficking, and organized smuggling.",
+      "note": "Answers page of the campaign site, on immigration.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -118,6 +138,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ],
   "set_aside": [

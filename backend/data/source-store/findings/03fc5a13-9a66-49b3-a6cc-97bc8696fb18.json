@@ -147,6 +147,26 @@
         "fetched_at": "2026-12-22T23:50:45.205Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "67f45be8f576a3e1548d727be512ac26f662bbed3d34ee51afcafa31d368586b",
+      "kind": "own-words",
+      "url": "https://www.rgvbusinessjournal.com/news/04/08/2026/energy-secretary-visas-port-brownsville-refinery/",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "We want to end illegal immigration and the criminality that comes with illegal immigration.",
+      "note": "Said as Secretary of Energy on a visit to Brownsville, Texas, as quoted in a news story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -331,6 +351,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

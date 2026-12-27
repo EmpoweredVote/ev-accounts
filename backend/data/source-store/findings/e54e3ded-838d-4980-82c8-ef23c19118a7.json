@@ -703,6 +703,26 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "ef06c147d633dfbec687bb15d142d2d14685c281d8d70ee5ec6de6a3fa807bcb",
+      "kind": "own-words",
+      "url": "https://1819news.com/news/item/figures-attempts-to-downplay-dobson-border-concerns-brings-up-private-sector-actions-during-al-2-debate",
+      "date": "2024-10-02",
+      "date_precision": "day",
+      "passage": "So we have to make sure that we have smarter border protection policies [and] reforming our immigration system in a manner that actually makes sense and reflects the true values of this country.",
+      "note": "Said in a debate of the candidates for the U.S. House in Alabama, as quoted in a news story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -801,6 +821,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

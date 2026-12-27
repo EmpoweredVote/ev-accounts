@@ -81,6 +81,12 @@ describe('lintSummary', () => {
     expect(lintSummary(led('Smith backs the Roe v. Wade standard.'), ctx(fs)).join()).not.toMatch(/more than one sentence/);
     expect(lintSummary(led('Smith backs Roe v. Wade. Jones does not.'), ctx(fs)).join()).toMatch(/more than one sentence/);
   });
+  it('refuses a cited quotation that ends in its own full stop (border-security, 2026-12-27)', () => {
+    expect(lintSummary(led('Smith wrote: "We must secure the border."'), ctx(fs)).join()).toMatch(/full stop inside the quotation mark/);
+    expect(lintSummary(led('Smith wrote: “We must secure the border.”'), ctx(fs)).join()).toMatch(/full stop inside the quotation mark/);
+    expect(lintSummary(led('Smith wrote: "We must secure the border".'), ctx(fs)).join()).not.toMatch(/full stop inside/);
+    expect(lintSummary(led('Smith spoke of "Washington, D.C."'), ctx(fs)).join()).not.toMatch(/full stop inside/);
+  });
   it('refuses the word rung and a rung number', () => {
     expect(lintSummary(led('Holds rung 3.'), ctx(fs)).join(' ')).toMatch(/rung/i);
     expect(lintSummary(led('Sits on the ladder.'), ctx(fs)).join(' ')).toMatch(/ladder/i);

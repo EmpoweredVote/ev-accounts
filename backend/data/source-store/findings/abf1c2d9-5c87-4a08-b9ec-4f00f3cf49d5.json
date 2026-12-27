@@ -60,6 +60,26 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7a1c09af7f5292f6549adb2cdec5fa597619b344747fdcd7d0401b91e9022b26",
+      "kind": "own-words",
+      "url": "https://www.juf.org/wp-content/uploads/2026/02/US_House_2.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The US has always been a leader on the global stage in providing support where it is needed most to prevent unnecessary loss of life, and to provide asylum to those facing injustice. We have a responsibility to reclaim that role and ensure this assistance is inclusive, in particular of the African diaspora which is so often forgotten.",
+      "note": "Own written answer to a question on refugee support agencies, in the candidate questionnaire of the Jewish United Fund for the U.S. House race. The answers were collected in December 2025 and January 2026.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -164,6 +184,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

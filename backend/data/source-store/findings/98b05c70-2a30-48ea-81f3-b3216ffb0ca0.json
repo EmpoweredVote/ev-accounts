@@ -1304,6 +1304,26 @@
         "fetched_at": "2026-12-27T00:19:14.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8070ac9fe48b933517003aa126f6c6ac4880d83e4348beb6962a2aa49541bb9f",
+      "kind": "own-words",
+      "url": "https://indiawest.com/vas-suhas-subramanyam-my-daughters-have-a-multi-cultural-identity-like-kamala-harris/",
+      "date": "2024-08-16",
+      "date_precision": "day",
+      "passage": "And then I want to be a strong voice for making sure our border is protected. And that we prevent illegal immigration as well.",
+      "note": "Said in an interview with a newspaper during the 2024 campaign for the U.S. House.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1387,6 +1407,20 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.266Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

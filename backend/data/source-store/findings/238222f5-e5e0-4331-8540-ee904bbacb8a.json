@@ -143,6 +143,26 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "883e8bc65a425926761812cbf7c5954f8da2ff2c30faee3f98cd58a8fa4d67be",
+      "kind": "own-words",
+      "url": "https://yourislandnews.com/election-2026-u-s-senate-candidates-differ-on-health-care-spending-federal-oversight/",
+      "date": "2026-10-30",
+      "date_precision": "day",
+      "passage": "I support investing in border security to stop drug trafficking and human smuggling, enforcing our laws and ensuring a fair and efficient asylum process.",
+      "note": "Own written answer to a newspaper's questions to the candidates for the U.S. Senate. The question asked about border security and asylum. The date is the one printed on the page.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -244,6 +264,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ef69c2212464a7a5e818364407aa6bf2958a5af9c3dc0b1822096edc71e254d4",
+      "kind": "own-words",
+      "url": "https://www.buzzsprout.com/458470/episodes/19890825-2026-watauga-county-meet-the-candidates-chuck-hubbard-us-house-nc-5?t=0",
+      "date": "2026-10-01",
+      "date_precision": "day",
+      "passage": "We gotta make sure we have a secure border.",
+      "note": "Spoken at the 2026 Watauga County \"Meet the Candidates\" event, for the U.S. House race; transcript of the recording. The date is the day the recording was put online.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -121,6 +141,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }
