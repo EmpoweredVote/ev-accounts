@@ -1492,6 +1492,10 @@ cannot confirm (`below-threshold`), in this order:
      stay out; when they still say to open them together, open them (Chris Andrews, 2026-12-26). Never without the runner,
      and never by script. A rule in a note that says "never" is Chris's only when it quotes Chris: that day a session's own
      words were taken for Chris's, and eight useful pages were left closed.
+   - 🔴 **A voter guide has one questionnaire for each race.** The bare address of a person (`ivoterguide.com/candidate/<id>`) shows
+     one race only. Before you write "did not answer", open the page of every other race the person ran in
+     (`/race/<n>/election/<n>`), primaries too. On abortion (2026-12-27) one member of Congress had left three questionnaires
+     empty and had answered the fourth, and that answer gave the placement.
    - **Browser in use by another session:** never stop it. Open a second visible window with its own profile folder.
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
    speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
@@ -1503,6 +1507,8 @@ cannot confirm (`below-threshold`), in this order:
    checker cannot fetch the page again, so a placement goes through `approve-batch.ts --hand-checked`. That flag says a
    person saw the words on the page: use it only for rows of this list with result `words`, or for a page a session opened
    itself under "First, try the page yourself", with the TRAIL line.
+     It takes a row that cites **one** page only. Before the import, cut such a row to the page with the deciding words; the other
+     pages stay in the store. A row with two pages is refused after the import, and must be closed and sent again.
    - **A placed person who now fits no rung** needs two files in the write batch, or the old rung stays in the draft beside the new
      outcome: `blank-replaces-chair.json` (["<Full Name>"]) and `blank-required-urls.json` ({"<Full Name>": [the pages both the old
      and the new code rest on]}). Without them the blank row has no source and `approve-batch.ts` refuses it. Read the answer row back
