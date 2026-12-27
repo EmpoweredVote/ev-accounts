@@ -145,6 +145,20 @@ class T(unittest.TestCase):
         self.assertEqual(self.run_('check', '--topic', 'lamps').returncode, 1); self.assertEqual(self.run_('sync').returncode, 0)
         self.assertEqual({p['address'][len(self.u):]: p['usable'] for p in self.pages()}, {'/a': True, '/shut': False}); self.assertEqual(self.run_('check', '--topic', 'lamps').returncode, 0)
 
+    def test_check_asks_for_its_own_topic_first(self):
+        import page_scan, saved_pages; asked = []
+        class S(ps.FolderStore):
+            def held(self, topic=None): asked.append(topic); return super().held(topic)
+        self.file('p1.txt', 'the lamp'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists'); go = lambda t: page_scan.check(os.path.join(self.d, 'person-pages'), self.d, t, [], saved_pages.missing_lines, S(self.store), '2026-12-28')
+        self.assertEqual(go('lamps'), 0); self.assertEqual(asked, ['lamps'])
+
+    def test_a_lost_connection_is_asked_again_once_and_a_refusal_is_not(self):
+        import unittest.mock as m; s = ps.LiveStore()
+        for said, n in (('SSL connection has been closed unexpectedly', 2), ('violates check constraint', 1)):
+            with m.patch.object(ps.time, 'sleep'), m.patch.object(s, '_sql', side_effect=(ps.StoreDown if n == 2 else ps.Refused)(said)) as q:
+                with self.assertRaises((ps.StoreDown, ps.Refused)): s.sql('x')
+                self.assertEqual(q.call_count, n)
+
     def test_robots_longest_rule_and_both_groups(self):
         g = lambda t: ps.robots_groups('200', t); a = ps.robots_answer
         self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/b/c'), 'allowed'); self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/c'), 'bars every robot')

@@ -190,6 +190,13 @@ class LiveStore:
     def __init__(self, jobs=16): self.jobs, self.local = jobs, threading.local()
 
     def sql(self, statement, rows=None, timeout=120):
+        """_sql, asked once more when the connection was lost: each call is one transaction and safe to repeat."""
+        try: return self._sql(statement, rows, timeout)
+        except StoreDown as e:
+            if not re.search(r'connection|SSL|closed|lost', str(e)): raise
+            time.sleep(3); return self._sql(statement, rows, timeout)
+
+    def _sql(self, statement, rows=None, timeout=120):
         """One transaction. `rows` (dicts) arrive as temp table j(d jsonb), through stdin: no value is pasted into the SQL."""
         a = ['psql', '-X', '-A', '-t', '-q', '-1', '-v', 'ON_ERROR_STOP=1']
         if rows is not None:
