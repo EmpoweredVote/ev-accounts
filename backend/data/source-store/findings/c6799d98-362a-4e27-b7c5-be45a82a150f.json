@@ -64,6 +64,26 @@
         "fetched_at": "2026-12-27T08:37:17.413Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6ed4afad5f62d6b88fdc1ae32aa808666ecb4ca89090b323ba767c04682b4ae9",
+      "kind": "own-words",
+      "url": "https://www.wweek.com/news/2025/06/18/where-should-oregon-stand-up-to-donald-trump/",
+      "date": "2025-06-18",
+      "date_precision": "day",
+      "passage": "People are being displaced and criminalized, and the U.S. continues to fund and support policies that drive global instability, only to punish those who seek refuge here.",
+      "note": "Own answer, as a city councilor, to a newspaper that asked what Oregon should stand up to; the answer is about deportation and federal immigration agents in cities.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -166,6 +186,22 @@
       "found": 2,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages saved for other topics",
+        "press releases of the Indiana House caucus",
+        "the page of each quote"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:16:00Z",
+      "by": "border-security closing step, unread leads in saved pages (step 38)"
     }
   ]
 }

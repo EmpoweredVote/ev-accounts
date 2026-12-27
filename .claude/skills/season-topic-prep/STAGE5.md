@@ -257,6 +257,11 @@ New federal people are the exception: 28 of 47 had evidence that counts (step 37
 - **Someone returning to Congress has old votes.** Read the roll calls of their first terms at clerk.house.gov; `bill-text` does not hold those old bills.
 - **Read the robots file before the first request to any host, a legislature's too.** Oklahoma's bars our tools; files were taken before
   it was read, then deleted unused.
+  It happened again in step 38: an open page linked a PDF in a folder that the robots file closes to everyone, and `curl` ran in
+  the same command as the check. For a page or file you found by hand use `fallback-fetch.ts`, which asks the robots file first and
+  stops; never put a bare `curl` after a check.
+- **One statement on a caucus site is often one of a set.** When a caucus answers one event, it issues a page per member or pair of
+  members, each with its own quote. Search the event's title once on that site and match every member. In step 38 one lead became 19 people.
 - **A reprint is not the source.** If the person's own site bars us, list the page for the runner; do not cite the copy on a voter guide.
 
 🔴 **A bill scan reads titles, and a tax bill's title may not name the subject.** Virginia HB 1579 (2025), a gas extraction tax,
