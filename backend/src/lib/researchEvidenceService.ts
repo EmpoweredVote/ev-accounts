@@ -747,8 +747,9 @@ function cleanHumanVerifiedUrls(urls: string[]): string[] {
     });
 }
 
-/** The snippet of a hand-checked page when the checker gave no words. A note, never a quote. */
-export const HUMAN_VERIFIED_NOTE = '[Human verified during review]';
+/** The snippet of a hand-checked page when the checker gave no words. A note, never a quote. It says what was done, not who did
+ * it: a session may open the page itself (Chris Andrews, 2026-12-27). Rows written before then say "Human verified". */
+export const HUMAN_VERIFIED_NOTE = '[Quote checked]';
 
 /**
  * Approve a queued review row: write its stance, then its machine-verified citations, then any
@@ -907,7 +908,7 @@ export async function resolveResearchReview(
   // different chair publishes none — and a re-approval always overwrites, so a tier from an earlier
   // approval of another chair cannot survive.
   const tierToPublish = row.consensusValue !== null && row.consensusValue === finalValue ? row.evidenceTier : null;
-  const batchId = `human-review-${id}`;
+  const batchId = `quote-checked-${id}`;
   // A row pre-staged into a DRAFT season writes THERE (its answer, context and evidence), never into
   // the open season; every other row keeps the open-season behaviour. Voters see none of it until the
   // season opens (SEASON_IS_PUBLISHED on every voter read).

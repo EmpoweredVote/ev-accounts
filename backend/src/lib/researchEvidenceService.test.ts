@@ -677,7 +677,7 @@ describe('resolveResearchReview — citations written on approval, not at queue 
       ['', '   ', 'not-a-url', 'javascript:alert(1)', '  https://b.example  ']);
     const evidenceCalls = mockClientQuery.mock.calls.filter((c) => String(c[0]).includes('politician_context_evidence'));
     expect(evidenceCalls).toHaveLength(1);
-    expect(evidenceCalls[0][1]).toEqual(['p1', 't1', 'https://b.example', '[Human verified during review]', 'human-review-rev-1']);
+    expect(evidenceCalls[0][1]).toEqual(['p1', 't1', 'https://b.example', '[Quote checked]', 'quote-checked-rev-1']);
   });
   // 2026-12-26: 60 draft placements showed "[Human verified during review]" where the quote belongs.
   describe('humanQuotes', () => {
@@ -692,7 +692,7 @@ describe('resolveResearchReview — citations written on approval, not at queue 
     it('stores the words the person saw instead of the note', async () => {
       await run([{ url: 'https://a.example', snippet: '  We had a free and fair election  ' }]);
       const calls = mockClientQuery.mock.calls.filter((c) => String(c[0]).includes('politician_context_evidence'));
-      expect(calls.map((c) => c[1])).toEqual([['p1', 't1', 'https://a.example', 'We had a free and fair election', 'human-review-rev-1']]);
+      expect(calls.map((c) => c[1])).toEqual([['p1', 't1', 'https://a.example', 'We had a free and fair election', 'quote-checked-rev-1']]);
     });
     it.each([
       ['a party label', { url: 'https://a.example', snippet: 'Republicans continued their attack' }, /party label/],
