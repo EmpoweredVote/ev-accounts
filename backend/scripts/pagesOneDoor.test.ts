@@ -45,6 +45,16 @@ const scripts = files(...['backend/scripts/stage5', 'backend/scripts/lib', '.cla
 
 const savesAnotherWay = (list: Array<[string, string]>): string[] => list.filter(([f, s]) => NET.test(s) && KEEPS.test(s) && !DOOR.test(s) && !(f in NOT_PAGES)).map(([f]) => f);
 const curlWithoutDoor = (list: Array<[string, string]>): string[] => list.filter(([, s]) => /`curl[^`]*-s?L|one `curl`/.test(s) && !DOOR.test(s)).map(([f]) => f);
+/** An instruction that sends a session to the web must say, in the same file, where we look first. */
+const WEB = /\bWebSearch\b|\bWebFetch\b|\bweb (?:search|research)\b/i;
+const STORE = /npm run (?:-s )?(?:page|bill-text|local-record:documents)\b|`bill-text\b/;
+const NO_STORE_NEEDED: Record<string, string> = {
+  '.claude/skills/research-stances/reference/step0.6-record-leads.md': 'it is itself the look in what we hold',
+  '.claude/skills/research-stances/reference/step4a-prepush-qa.md': 'it proves a quote on the live page',
+  '.claude/skills/season-topic-prep/templates/BRIEF-second-reader-local.md': 'a second reader may open nothing',
+  '.claude/skills/season-topic-prep/templates/stage5-cited-law-collector-prompt.md': 'cited_law.py locate looks in the law store before it writes the prompt',
+};
+const webWithoutStore = (list: Array<[string, string]>): string[] => list.filter(([f, s]) => WEB.test(s) && !STORE.test(s) && !(f in NO_STORE_NEEDED)).map(([f]) => f);
 /** Our copy, its tables or its bucket, named in code that serves voters. */
 const COPY = /saved_copy|savedCopy|saved_pages|saved_page_files|saved-pages/;
 
@@ -70,6 +80,13 @@ describe('saved web pages have one door', () => {
     const docs = files(':(glob).claude/skills/**/*.md').filter((f) => !/\/lessons\//.test(f));
     expect(docs.length).toBeGreaterThan(20);
     expect(curlWithoutDoor(docs.map((f) => [f, read(f)]))).toEqual([]);
+  });
+
+  it('no skill or agent file sends a session to the web without naming a store to look in first', () => {
+    expect(webWithoutStore([['x.md', 'Use WebSearch to find it.'], ['y.md', 'First `npm run page -- find`, then WebSearch.']])).toEqual(['x.md']); // control
+    const docs = files(':(glob).claude/skills/**/*.md', ':(glob).claude/agents/*.md').filter((f) => !/\/lessons\//.test(f));
+    expect(webWithoutStore(docs.map((f) => [f, read(f)])), 'name the store, or name the file in NO_STORE_NEEDED with the reason').toEqual([]);
+    for (const f of Object.keys(NO_STORE_NEEDED)) expect(docs, f).toContain(f);
   });
 
   it('nothing a voter can see names our copy: a citation links the original page', () => {

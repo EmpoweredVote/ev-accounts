@@ -2,7 +2,8 @@
 
   find   --words "<regex>" (--people <file of ids> | --person <id>) [--out <tsv>] [--context 1]
   save   --url <address> [--url ...] | --urls <file: address[TAB]people a line>
-         --topic <key> (--people "<id> <id>" | --nobody) [--dir <folder>]      fetches politely, keeps, sends
+         --topic <key> (--people "<id> <id>" | --nobody) [--dir <folder>]      looks in the store, then fetches politely, keeps, sends
+         ON FILE = we had the page: nothing was opened, and the people and the topic were added to our copy. --again fetches a new copy
   save   --manifest <tsv>      pages you saved from a browser; columns: file, url, people (ids, spaces), topic, how, date
   sync   [--lists]             send what is waiting; --lists also compares both lists with the store
   check  --topic <key>         exit 1 while a saved page of this topic is not in the store (part of closing a topic)
@@ -174,6 +175,24 @@ def add(root, research, manifest):
     return deliver(root, research, [hand_row(root, research, r)[0] for r in new])
 
 
+def already(research, want, topic):
+    """Says which pages are on file, adds their people and topic there, and returns only the ones to fetch."""
+    store = ps.open_store(); key = lambda u: ps.address_key(ps.clean_address(u))
+    try:
+        have = store.on_file(sorted({key(u) for u, _ in want})); more = {}
+        for u, p in want:
+            if key(u) in have:
+                x, day, s, _ = have[key(u)]; r = more.setdefault(s + x, dict(address=x, saved_on=day, file_sha256=s, people=[], topics=[topic]))
+                r['people'] = sorted({*r['people'], *(i for i in ids_of(p) if UUID.fullmatch(i))})
+        if more: store.also_for(list(more.values())); from_store([r['file_sha256'] for r in more.values()])
+    except ps.StoreDown as e: print(f'the store did not answer ({str(e)[:160]}): not known whether these pages are on file, so they are opened', file=sys.stderr); return want
+    for u, _ in want:
+        if key(u) not in have: continue
+        _, day, s, f = have[key(u)]; here = os.path.join(research, f or '')
+        print(f"ON FILE\t{u}\tsaved {day}\t{here if here.endswith('.txt') and os.path.exists(here) else os.path.join(CACHE, s)}", flush=True)
+    return [x for x in want if key(x[0]) not in have]
+
+
 def save(root, research, a):
     """Fetch, keep, send. One line a page: SAVED, or why not."""
     want = [(u, a.people or '') for u in a.url or []]
@@ -183,6 +202,8 @@ def save(root, research, a):
     for u, p in want:
         if not re.match(r'https?://\S', u): sys.exit(f'not an address: {u!r}')
         if not a.nobody and not [x for x in ids_of(p) if UUID.fullmatch(x)]: sys.exit(f'name the people the page is saved for (--people), or --nobody: {u}')
+    if not a.again: want = already(research, want, a.topic)
+    if not want: return deliver(root, research, []) if waiting(root) else 0
     today = datetime.date.today().isoformat()
     d = os.path.realpath(a.dir or os.path.join(research, 'saved-pages', a.topic))
     if not d.startswith(os.path.realpath(research) + os.sep): sys.exit(f'--dir must be inside the research folder: {d}')
@@ -356,6 +377,7 @@ def main():
     ap.add_argument('--url', action='append')
     ap.add_argument('--nobody', action='store_true')
     ap.add_argument('--lists', action='store_true')
+    ap.add_argument('--again', action='store_true', help='save: open the page even when we have a copy (it may have changed)')
     ap.add_argument('--write', action='store_true')
     ap.add_argument('--findings', default=os.path.join(HERE, '..', '..', 'data', 'source-store', 'findings'))
     ap.add_argument('--limit', type=int)

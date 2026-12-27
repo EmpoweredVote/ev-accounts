@@ -38,6 +38,10 @@ migration under the program's guards, never a query run directly against this se
 
 ### TOOL RULE — search to find, fetch to cite
 
+Look in what we hold first. Pages saved for any topic: `npm run page --prefix backend -- find --words "<regex>" --person <id>`.
+Bill texts: `npm run bill-text --prefix backend -- get <bill>`, never the state's site. Open and save a page with
+`npm run page --prefix backend -- save --url "<address>" --topic <key> --people <id>`: `ON FILE` means that we had it and nothing was opened.
+
 Use WebSearch to find where a source lives (a campaign site, a vote page, a questionnaire) when the
 URL patterns below do not reach it; a "no web presence" result usually means the URL was not found.
 Cite only pages you fetched with WebFetch and backed with a verbatim snippet in evidence.csv — a

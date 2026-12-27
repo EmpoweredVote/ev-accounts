@@ -26,6 +26,13 @@ class T(unittest.TestCase):
         n = len(self.bucket); code, said = self.save(); self.assertEqual((code, said.count('already there'), len(self.bucket)), (0, 3, n))
         self.run_('get', 'supplements-KS', '--out', str(self.d / 'out')); self.assertEqual((self.d / 'out/supplements/KS/a/v.json').read_text(), '{"vote": 1}')
 
+    def test_restore_puts_an_extract_back_and_never_writes_over_a_file(self):
+        f = self.d / 'cache/openstates/extracts/2026-11/ks/personvote.tsv'; f.parent.mkdir(parents=True); f.write_text('a\tb\n'); self.save(); go = ('restore', 'extracts-2026-11-ks', '--cache', str(self.d / 'cache'))
+        with self.assertRaises(SystemExit) as e: self.run_(*go)
+        self.assertIn('already on this computer', str(e.exception)); f.unlink(); f.parent.rmdir()
+        self.assertEqual(self.save()[0], 0); self.assertIn('extracts-2026-11-ks', c.index())   # deleted here: its line stays in the list
+        self.assertEqual(self.run_(*go)[0], 0); self.assertEqual(f.read_text(), 'a\tb\n')
+
     def test_check_fails_for_a_changed_part(self):
         self.save(); p = next(p for p in self.bucket if 'name_overrides' in p); q = next(p for p in self.bucket if 'supplements-KS' in p); self.bucket[p] = self.bucket[q]
         code, said = self.run_('check'); self.assertEqual(code, 1); self.assertIn('FAILED name_overrides.json', said)

@@ -12,7 +12,9 @@ own roll-call page and checked against it (`src/lib/stateRollCallEvidence.ts`).
 
 ```bash
 W=<work dir>          # a LOCAL folder outside the repo; it holds id_registry.json, name_overrides.json and extracts/
-# 1. The monthly dump: about 11 GB, no sign-in. Ask the runner before a download this size.
+# 0. Look first: the 2026-11 extracts of 32 states and Puerto Rico are in private storage, not on the Mac (list: scripts/legiscan/cache-copies.tsv).
+#    python3 scripts/legiscan/cache_copies.py restore extracts-<YYYY-MM>-<st>   # then go to step 3
+# 1. Only for a state or month we do not hold. The monthly dump: about 11 GB, no sign-in. Ask the runner before a download this size.
 #    https://data.openstates.org/postgres/monthly/YYYY-MM-public.pgdump
 # 2. One state's rows -> $W/extracts/<YYYY-MM>/<st>/ (needs pg_restore 17: brew install postgresql@17; about 3 minutes)
 python3 -I scripts/stage5/openstates/extract.py <dump> ut $W

@@ -73,6 +73,7 @@
  */
 import 'dotenv/config';
 import fs from 'node:fs';
+import { missingExtract } from '../lib/openStatesExtract.js';
 import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
@@ -94,6 +95,8 @@ if (!state || !/^[A-Z]{2}$/.test(state) || !extract) {
   console.error('usage: --state XX --extract <extract dir> [--sessions <list|before-legiscan>] [--dry-run] [--json <file>] [--crosscheck <dir>]');
   process.exit(2);
 }
+const away = missingExtract(extract);
+if (away) { console.error(away); process.exit(2); }
 const apply = argv.includes('--apply');
 const subjectsOnly = argv.includes('--subjects-only');
 const includeHeld = argv.includes('--include-held');
