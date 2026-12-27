@@ -228,8 +228,10 @@ def missing_lines(root, held):
     """Lines of the two lists that the store does not have, or has without some of their people: [('hand' or 'scan', line)]."""
     have = {}
     for h in held:
-        for k in ((h[0], h[1]), (h[5], h[2])): have.setdefault(k, set()).update(h[7])
-    lacks = lambda k, r: k not in have or {p for p in ids_of(r['people']) if UUID.fullmatch(p)} - have[k]
+        for k in ((h[0], h[1]), (h[5], h[2]), (h[5], h[4])): have.setdefault(k, set()).update(h[7])
+    def lacks(k, r):   # by its text or bytes; a file over the store's limit is known by its place on this computer
+        k = k if k in have else (ps.clean_address(r['address']), r['file'])
+        return k not in have or {p for p in ids_of(r['people']) if UUID.fullmatch(p)} - have[k]
     return ([('hand', r) for r in rows(os.path.join(root, 'hand-pages.tsv')) if lacks((ps.clean_address(r['address']), r['hash']), r)]
             + [('scan', r) for r in rows(os.path.join(root, 'pages.tsv')) if lacks((ps.address_key(r['address']), r['hash']), r)])
 
