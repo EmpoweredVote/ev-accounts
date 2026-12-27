@@ -174,6 +174,10 @@ abortion, more placements than 130 searches did (18 of the 24 new placements). F
 🔴 **Look in the pages already saved for every topic before the first search** (`saved_pages.py find`,
 [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). It takes no model call.
 
+🔴 **Local and school-board officials: look in the votes and documents we hold first** (`npm run local-record:documents
+--prefix backend -- --scopes`, then [SOURCE-STORE.md](SOURCE-STORE.md) "Local votes and documents"). The pre-fill in step 2
+does not read local votes. Search the web only for places we do not hold and for what those documents do not show.
+
 Order: **federal** as one batch; then **states one at a time**, the first two or three chosen to differ on the topic
 (they are the early check); then the rest; then **local**; then candidates' remaining gaps.
 Federal own words: first read, by script, the Congressional Record for the days the topic's bills or amendments were

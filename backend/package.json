@@ -9,6 +9,7 @@
     "start": "node dist/index.js",
     "test": "vitest run",
     "local-record:report": "tsx scripts/local-record/report.ts",
+    "local-record:documents": "tsx scripts/local-record/documents.ts",
     "local-record:first-load": "tsx scripts/local-record/first-load.ts",
     "topic:seat-rate": "tsx scripts/topic-seat-rate.ts",
     "reach:report": "tsx --env-file=.env scripts/reach-report.ts",

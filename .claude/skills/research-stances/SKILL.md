@@ -82,9 +82,11 @@ cd backend && npx tsx scripts/list-discovered-sources.ts --politician <uuid> [--
 If they are on a race, also `extract-otr.mjs --race <race_id> --names "Full Name 1,Full Name 2"`.
 🔴 **Always pass `--names`**, or every news interview is silently missed.
 
-## STEP 0.6 — Record leads (optional) → Read `reference/step0.6-record-leads.md`
+## STEP 0.6 — Record leads (required for local and school officials) → Read `reference/step0.6-record-leads.md`
 
 `scripts/record-topics/candidate-record-items.ts`. 🔴 A candidate item is a LEAD, never evidence.
+🔴 For a `local` or `school` politician, run it and look in the documents we hold
+(`npm run local-record:documents --prefix backend -- --scopes`) before any web search. Optional for the other levels.
 
 ## STEP 1 — Research each politician yourself → Read `reference/step1-research-contract.md`
 
