@@ -172,6 +172,8 @@ a voter guide questionnaire asks about ten topics at once.
 
   A hit only shows that the words stand on a page saved for this person. Read the page: who says it, and is it this person?
   Pages that have the words and name nobody go to `<out>.nobody.tsv`: match them by the name on the page or in the address.
+  🔴 `N pages were NEVER READ` in its output: under 400 characters came for them, so no hit there is not "nothing found"
+  (`<out>.unread.tsv` names the people; STAGE5.md section 9 says what to do with them).
 - 🔴 **Save every page with one command**, script or session:
   `npm run page -- save --url "<address>" --topic <key> --people "<ids>"` (`--nobody` when it is about no one; `--urls <file>` for a
   list, one `address<TAB>ids` a line). It asks the robots file, waits between pages of one site, keeps the page on this computer

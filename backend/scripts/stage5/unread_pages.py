@@ -6,6 +6,9 @@
        a voter guide or questionnaire that held an answer needs --sisters: what you did with its pages for the other races
   check <tsv> --codes <dir> [--words <wide regex>]                     people coded "nothing found" whom an unread page still names (exit 1);
        --words: also the rows of priority 2 and 3 whose title or address holds these words (use the topic's plain name)
+  list and check also read the shared lists of saved pages (--lists, default <research>/person-pages): a page that ANY topic saved with
+       under 400 characters, never well, about somebody with "nothing found", is unread. `list` adds those with the topic's words or a
+       questionnaire in the address; `check --words` exits 1 for one with the words that stands on no row, and counts the questionnaires
 Sources: `blocked: <url>` notes in the store's searches, pages a script listed but could not read, and leads that need a page.
 It opens nothing and uses no model. `list` can run again at any time: rows already done keep their result. People already on a rung are left out.
 Priority 0 = a lead somebody wrote down; 1 = the title, note or address holds the topic's words; 2 = a questionnaire, debate or voter guide;
@@ -14,15 +17,17 @@ import argparse, csv, glob, hashlib, json, os, re, sys, urllib.parse as up
 csv.field_size_limit(10**9)
 COLS = ['n', 'priority', 'state', 'who', 'title', 'date', 'why_not_read', 'url', 'result', 'note', 'ids']
 RESULTS = ('words', 'nothing', 'not-them', 'closed', 'gone', 'skip', 'later')   # skip: the title shows it is about something else; not opened. later: may hold words, set aside for now; still unread
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+LISTS = os.path.join(os.environ.get('EV_RESEARCH') or os.path.expanduser('~/Documents/GitHub/.planning/research'), 'person-pages')
 STORE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'data', 'source-store', 'findings')
 # Directories and trackers: a tracker's label is never evidence, so nothing on them can place anybody.
 JUNK = re.compile(r'ontheissues|wikipedia|wikiwand|ballotpedia|billtrack50|pluralpolicy|multistate\.us|legistorm|trackbill|linkedin|fastdemocracy|legiscan|'
                   r'opensecrets|followthemoney|quiverquant|govtrack|votesmart|bluevoterguide|goodparty|powervoter|ballotready', re.I)
 TABLE = re.compile(r'(?:election|race|primary|runoff|general) results|results? (?:for|of|:)|unofficial results|certified results|sample ballot|campaign finance', re.I)
-ASKED = re.compile(r"questionnaire|\bq ?(?:&|and) ?a\b|where .{0,40} stand|candidate (?:survey|forum|debate|profile|answers)|\bdebate\b|on the issues|in their own words|voters?.? guide", re.I)
+ASKED = re.compile(r"questionnaire|\bq ?(?:&|and|n)? ?a\b|where .{0,40} stand|candidate (?:survey|forum|debate|profile|answers)|\bdebate\b|on the issues|in their own words|voters?.? guide", re.I)
 
 # A page of a set that asked the candidates of many races the same questions (not a story on where one person stands).
-GUIDE = re.compile(r"questionnaire|\bq ?(?:&|and) ?a\b|candidates? (?:survey|answers|profile)|in their own words|voters?.? guide", re.I)
+GUIDE = re.compile(r"questionnaire|\bq ?(?:&|and|n)? ?a\b|candidates? (?:survey|answers|profile)|in their own words|voters?.? guide", re.I)
 
 
 def plain(url):   # a space ends an address for curl: "PR Docs/Letter.pdf" was never opened (2026-12-27)
@@ -34,6 +39,16 @@ def key(url):
 
 
 def saved(d, url): return os.path.join(d, hashlib.sha256(url.encode()).hexdigest()[:24])
+
+
+def short_saved(lists, codes):
+    """[(address, people with "nothing found", why, date)] for the pages of the shared lists that nobody could read."""
+    import saved_pages
+    L = saved_pages.short_pages(lists, os.path.dirname(os.path.abspath(lists))) if os.path.isdir(lists) else {}
+    return [(g['url'], ids, g['why'], g['date']) for g in L.values() if (ids := sorted(i for i in g['people'] if codes.get(i) == 'no-stance'))]
+
+
+def named_by(words, title, url): return words.search(title + ' ' + re.sub(r'[-_/+]', ' ', up.unquote(url))) and not JUNK.search(up.urlparse(url).netloc)
 
 
 def cmd_list(a):
@@ -73,6 +88,10 @@ def cmd_list(a):
                 s = saved(a.saved, u) if a.saved else ''
                 why = 'the site bars automated readers' if u in closed else 'never opened' if not s or not os.path.exists(s) else 'gave our script no text' if os.path.getsize(s) < 400 else None
                 if why: seen += 1; add(u, i, re.sub(r'\s+', ' ', p.get('why') or '')[:220], why, str(p.get('date') or ''))
+    for u, ids, why, date in short_saved(a.lists, codes):
+        if key(u) not in pages and (named_by(words, '', u) or named_by(ASKED, '', u)):
+            seen += 1
+            for i in ids: add(u, i, '', why, date)
     rows = []
     for g in pages.values():
         ids = [i for i in g['ids'] if codes.get(i) != 'seated']
@@ -135,8 +154,14 @@ def cmd_check(a):
         unread = r['result'] in ('', 'later', 'closed') or (r['result'] == 'skip' and 'not a plain miss' in r['note'].lower())
         ids = [i for i in r['ids'].split() if i in out]; seen += len(ids)
         # 2026-12-27: `list` ran with narrow words (weeks, heartbeat, viability), so 433 pages with "abortion" in the title stood at priority 2 or 3, where nothing looked.
-        named = wide and wide.search(r['title'] + ' ' + re.sub(r'[-_/+]', ' ', up.unquote(r['url']))) and not JUNK.search(up.urlparse(r['url']).netloc)
+        named = wide and named_by(wide, r['title'], r['url'])
         if unread and (r['priority'] in ('0', '1') or named): bad += [(i, r) for i in ids if out[i] == 'no-stance']
+    on = {key(r['url']) for r in rows if r['url']}; asked = {r['url'] for r in rows if r['result'] in ('', 'later', 'closed') and named_by(ASKED, r['title'], r['url']) and any(out.get(i) == 'no-stance' for i in r['ids'].split())}
+    for u, ids, why, _ in short_saved(a.lists, out):
+        if key(u) in on: continue
+        if wide and named_by(wide, '', u): bad += [(i, dict(n='(not on this list: run `list` again)', who='', result=why, url=u)) for i in ids]
+        elif named_by(ASKED, '', u): asked.add(u)
+    if asked: print(f'{len(asked)} questionnaire{"s" * (len(asked) > 1)} or debate pages about people with "nothing found" were never read, for example {sorted(asked)[0]}')
     print(f'{len(rows)} rows, {seen} people on them with a code: {len({i for i, _ in bad})} "nothing found" with an unread page')
     for i, r in bad: print(f"  row {r['n']}  {i[:8]}  {r['who'][:60]}  {r['result'] or 'open'}  {r['url'] or r['title'][:120]}")
     if not rows or not seen: print('NOTHING EXAMINED: check the list and --codes', file=sys.stderr); return 2
@@ -152,6 +177,7 @@ def main():
     n = s.add_parser('next'); n.set_defaults(go=cmd_next); n.add_argument('tsv'); n.add_argument('--n', type=int, default=1); n.add_argument('--all', action='store_true')
     d = s.add_parser('done'); d.set_defaults(go=cmd_done); d.add_argument('tsv'); d.add_argument('--n', type=int, required=True); d.add_argument('--result', choices=RESULTS, required=True); d.add_argument('--note', default=''); d.add_argument('--sisters', default='')
     c = s.add_parser('check'); c.set_defaults(go=cmd_check); c.add_argument('tsv'); c.add_argument('--codes', required=True); c.add_argument('--words')
+    for x in (l, c): x.add_argument('--lists', default=LISTS)
     a = p.parse_args(); return a.go(a)
 
 

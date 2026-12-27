@@ -49,6 +49,23 @@ describe('saved_pages.py', () => {
     expect(out).not.toContain('https://shut.org');
   });
 
+  it('counts a page under 400 characters as unread, for each person, and writes it down (2026-12-27: 21 characters stood as "saved")', () => {
+    const head = ['address', 'file', 'topic', 'people', 'robots', 'state', 'chars', 'best'];
+    const long = 'Other words here.\n'.repeat(40);
+    page('s1.txt', 'refused'); page('s2.txt', 'thin words'); page('s3.txt', long);
+    const line = (u: string, f: string, state: string, robots = 'allowed') => [u, f, 'abortion', 'p1,p2', robots, state, '9', 'yes'].join('\t');
+    writeFileSync(join(dir, 'person-pages/pages.tsv'), [head.join('\t'), line('https://a.org/qa-guns', 's1.txt', 'refused', 'bars Claude by name'), line('https://b.org/guns', 's2.txt', 'thin'),
+      line('https://c.org/guns', 's3.txt', 'text'), line('https://www.c.org/guns/', 's1.txt', 'refused'), line('https://d.org/guns', 's1.txt', 'gone')].join('\n') + '\n');
+    run('add', '--manifest', manifest([page('h.txt', 'Just a menu'), 'https://hand.org/x', 'p1', 'abortion', 'saved by a person', '2026-12-26'], [page('h2.txt', 'Carry guns? Yes'), 'https://hand.org/y', 'p1', 'abortion', 'typed by a person', '2026-12-26']));
+    const out = join(dir, 'o.tsv');
+    const r = run('find', '--words', 'guns', '--person', 'p1', '--out', out);
+    expect(r.stderr).toMatch(/3 pages were NEVER READ/);
+    const unread = readFileSync(out + '.unread.tsv', 'utf8').trim().split('\n').slice(1).map((x) => x.split('\t')[1]).sort();
+    expect(unread).toEqual(['https://a.org/qa-guns', 'https://b.org/guns', 'https://hand.org/x']);
+    expect(readFileSync(out, 'utf8')).toContain('https://hand.org/y');
+    expect(run('find', '--words', 'guns', '--person', 'p9').stderr).not.toMatch(/NEVER READ/);
+  });
+
   it('finds a scanned page for everybody it was listed for: pages.tsv parts people with commas', () => {
     page('e.txt', 'guns');
     const head = ['address', 'file', 'topic', 'people', 'robots', 'state', 'best'];

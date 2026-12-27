@@ -16,6 +16,9 @@ does not answer, the page waits in person-pages/waiting.jsonl and goes with the 
 It reads robots.txt first and opens no site that bars us, no VOTE411 page, and nothing behind a sign-in.
 `add --manifest` is the old name of `save --manifest`.
 
+A page with under 400 characters of text counts as UNREAD, never as read: `save` says UNREAD and does not list it as a page to
+search, and `find` counts such pages for the people asked (with --out: <out>.unread.tsv). No hit on them is not "nothing found".
+
 `find` asks the store who has pages, reads a page from this computer when it is here and from the store when it is not, and
 falls back to the two local lists (person-pages/hand-pages.tsv and pages.tsv) when the store does not answer. A scanned page is
 read only when its robots answer starts with "allowed"; a hand-added page always. A hit shows that a page saved for this person
@@ -221,8 +224,8 @@ def save(root, research, a):
         with open(name + '.txt', 'w', encoding='utf-8') as f: f.write(f'Address: {u}\nOpened: {today} by saved_pages.py; ended on {final}; HTTP {code}\n\n' + re.sub(r'\n\s*\n+', '\n', ps.safe(t)))
         how = f'fetched by saved_pages.py, robots file {robots}'; ids = ids_of(p)
         row = page_row(root, research, name + '.txt', u, ids, [a.topic], how, today, 'command', robots, state in ('text', 'thin'), state, final if final != u else None, ps.text_key(t))[0]
-        h = dict(zip(COLS, [u, row['local_file'], row['file_sha256'], a.topic, ' '.join(ids), how, today])) if state in ('text', 'thin') and ids else None
-        return f'{"SAVED" if state in ("text", "thin") else state.upper()}\t{u}\t{len(t.strip())} characters\t{name}.txt', row, h
+        h = dict(zip(COLS, [u, row['local_file'], row['file_sha256'], a.topic, ' '.join(ids), how, today])) if state == 'text' and ids else None
+        return f'{"SAVED" if state == "text" else "UNREAD (short)" if state == "thin" else state.upper()}\t{u}\t{len(t.strip())} characters\t{name}.txt', row, h
     with ThreadPoolExecutor(8) as ex:
         for said, row, h in ex.map(one, want):
             print(said, flush=True); out += [row] if row else []; hand += [h] if h else []
@@ -326,6 +329,28 @@ def from_store(shas):
             os.replace(os.path.join(CACHE, s + '.tmp'), os.path.join(CACHE, s))
 
 
+def body_length(path):
+    """Characters of the page itself, without the two lines our own tools write above it. 0 when the file is gone."""
+    try: return len('\n'.join(l for l in text_of(path).split('\n') if not l.startswith(('Address:', 'Opened:'))).strip())
+    except (OSError, ValueError, ps.Refused): return 0
+
+
+def short_pages(root, research):
+    """{address key: dict(url, people, why, date)}: pages of the two lists that no copy, under any spelling of the address, let anybody
+    read. A page that is gone (404) is not one of them: there is nothing left to open."""
+    read, bad = set(), {}
+    def short(r, why, date):
+        g = bad.setdefault(ps.address_key(r['address']), dict(url=r['address'], people=set(), why=why, date=date)); g['people'] |= set(ids_of(r['people']))
+    for r in rows(os.path.join(root, 'pages.tsv')):
+        if r['state'] == 'text': read.add(ps.address_key(r['address']))
+        elif r['state'] != 'gone': short(r, f"saved with only {r.get('chars') or 0} characters ({r['state']}; robots file: {r['robots']})", r.get('date_saved') or '')
+    for r in rows(os.path.join(root, 'hand-pages.tsv')):
+        n = body_length(os.path.join(research, r['file']))
+        if n >= ps.SHORT or not os.path.exists(os.path.join(research, r['file'])): read.add(ps.address_key(r['address']))   # a file gone from here stands in the store
+        else: short(r, f'saved with only {n} characters', r['date_saved'])
+    return {k: g for k, g in bad.items() if k not in read}
+
+
 def find(root, research, words, people, ctx, out):
     todo, nobody, where = [], [], {}
     for r in rows(os.path.join(root, 'hand-pages.tsv')):
@@ -365,6 +390,13 @@ def find(root, research, words, people, ctx, out):
             print('politician_id\taddress\tfile\tsaved_for\twords\tpage_starts', file=dest)
             for x in found:
                 print('\t'.join(y.replace('\t', ' ') for y in x), file=dest)
+    hit = {ps.address_key(x[1]) for x in lines}; have = {ps.address_key(t[1]) for t in todo if t[2].startswith('store:')}
+    unread = [(p, g['url'], g['why'], g['date']) for k, g in sorted(short_pages(root, research).items()) if k not in hit | have for p in sorted(g['people'] & set(people))]
+    if out:
+        with open(out + '.unread.tsv', 'w', encoding='utf-8') as f: f.writelines('\t'.join(x) + '\n' for x in [('politician_id', 'address', 'why', 'date'), *unread])
+    if unread:
+        print(f'🔴 {len({x[1] for x in unread})} pages were NEVER READ (under {ps.SHORT} characters came), about {len({x[0] for x in unread})} of these people: '
+              f'no hit there is not "nothing found"' + (f'; see {out}.unread.tsv' if out else '; --out lists them'), file=sys.stderr)
     print(f'{len(people)} people asked, {len({t[0] for t in todo})} have saved pages, {len({t[2] for t in todo})} pages read, '
           f'{len({x[0] for x in lines})} people with the words, {len(gone)} files gone; '
           f'{len({x[1] for x in apart})} pages with the words name nobody' + (f', see {out}.nobody.tsv' if out else ''), file=sys.stderr)

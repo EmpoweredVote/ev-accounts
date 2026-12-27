@@ -33,7 +33,7 @@ def run(tool, *args, ok=True, env=None):
     if str((env or {}).get('OPENROUTER_BASE_URL') or '').startswith('http://127.0.0.1'):
         env = {**env, 'EV_ALLOW_OPENROUTER': '1'}   # a local stand-in only (D89: no real OpenRouter call is ever allowed here)
     p = subprocess.run([sys.executable, '-I', os.path.join(TOOLS, tool), *args], capture_output=True, text=True,
-                       env={**{k: v for k, v in os.environ.items() if not k.startswith('LEGISCAN_')}, **(env or {})})
+                       env={**{k: v for k, v in os.environ.items() if not k.startswith('LEGISCAN_')}, 'EV_RESEARCH': '/nonexistent', **(env or {})})
     if ok and p.returncode != 0: raise AssertionError(f'{tool} exit {p.returncode}: {p.stderr[-600:]}')
     return p
 
@@ -14113,6 +14113,26 @@ def check_unread_pages_check_with_wide_words_reaches_the_low_priorities(t):
     p = go(); assert p.returncode == 0, p
     p = go('--words', 'bike lanes?'); assert p.returncode == 1 and re.findall(r'row (\d)', p.stdout) == ['1', '2'], p
     p = go('--words', ' '); assert p.returncode == 2, p
+
+
+@check
+def check_unread_pages_finds_the_pages_every_topic_saved_only_as_a_refusal(t):
+    """2026-12-27: another topic had saved a candidate Q&A as 21 characters. The page stood in the shared list as saved, no check called it unread, and the people in it were filed as "nothing found"."""
+    os.makedirs(f'{t}/codes'); os.makedirs(f'{t}/pp'); tsv = f'{t}/u.tsv'; A, B = 'a' * 36, 'b' * 36
+    json.dump(dict(outcome='no-stance'), open(f'{t}/codes/{A}.json', 'w')); json.dump(dict(outcome='seated'), open(f'{t}/codes/{B}.json', 'w'))
+    H = 'address file topic people robots state chars best'.split()
+    P = [('https://n.org/bike-lanes', 'empty', A), ('https://n.org/qa-with-ann', 'refused', f'{A},{B}'), ('https://n.org/bike-lanes-read', 'thin', A), ('https://www.n.org/bike-lanes-read/', 'text', A),
+         ('https://n.org/bike-lanes-gone', 'gone', A), ('https://n.org/bike-lanes-seated', 'empty', B), ('https://n.org/parade', 'empty', A), ('https://ballotpedia.org/bike-lanes', 'empty', A)]
+    open(f'{t}/pp/pages.tsv', 'w').write('\n'.join('\t'.join(x) for x in [H, *((u, 'f', 'guns', w, 'allowed', s, '21', 'yes') for u, s, w in P)]) + '\n')
+    go = lambda cmd, *more: run('unread_pages.py', cmd, *more, '--codes', f'{t}/codes', '--lists', f'{t}/pp', ok=False)
+    lst = lambda: go('list', '--topic', 'bikes', '--words', 'bike lanes?', '--out', tsv, '--store', f'{t}/none')
+    p = lst(); R = {r['url']: r for r in csv.DictReader(open(tsv), delimiter='\t')}; assert p.returncode == 0 and set(R) == {P[0][0], P[1][0]}, (p, R)
+    assert R[P[0][0]]['priority'] == '1' and R[P[1][0]]['priority'] == '2' and '21 characters' in R[P[0][0]]['why_not_read'], R
+    p = go('check', tsv); assert p.returncode == 1 and P[0][0] in p.stdout and '1 questionnaire' in p.stdout, p
+    run('unread_pages.py', 'done', tsv, '--n', R[P[0][0]]['n'], '--result', 'nothing'); p = go('check', tsv); assert p.returncode == 0, p
+    with open(tsv) as h: keep = [l for l in h if 'bike-lanes' not in l]
+    open(tsv, 'w').writelines(keep); p = go('check', tsv, '--words', 'bike lanes?'); assert p.returncode == 1 and 'not on this list' in p.stdout and P[0][0] in p.stdout, p   # the list is older than the pages
+    p = go('check', tsv, '--words', 'parade'); assert P[6][0] in p.stdout and P[7][0] not in p.stdout, p
 
 
 @check
