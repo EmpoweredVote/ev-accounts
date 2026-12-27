@@ -159,7 +159,9 @@ def write_pids(c, b):
     import one_person
     held |= set(one_person.held(c['stage5']))
     # A local unit names its states (local:wa, or local:ca,local:or); one that names none keeps the whole level.
-    states = {c['state'].upper()} if c['level'] == 'state' else {u.split(':')[1].strip().upper() for u in (c.get('unit') or '').split(',') if u.strip().startswith('local:')}
+    # So does a state unit (state:ca,state:or); one that names none keeps the recipe's own state.
+    states = {u.split(':')[1].strip().upper() for u in (c.get('unit') or '').split(',') if u.strip().startswith(c['level'] + ':')}
+    if c['level'] == 'state' and not states: states = {c['state'].upper()}
     rows = [r for r in csv.DictReader(open(c['roster']), delimiter='\t')
             if r['level'] == c['level'] and (not states or r['state'].upper() in states)]
     ids = [r['politician_id'] for r in rows if r['politician_id'] in have and r['politician_id'] not in held]
