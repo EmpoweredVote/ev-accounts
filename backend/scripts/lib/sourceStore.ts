@@ -634,6 +634,22 @@ function setAsideProblems(root: string): { file: string; error: string }[] {
   });
 }
 
+/**
+ * One address on bills of two states: a builder put another bill's link into them. On 2026-12-27 fifteen Virginia and Texas
+ * bills listed the text of a Pennsylvania bill (fossil-fuels step 36), and no check saw it.
+ */
+function otherStateLinkProblems(root: string): { file: string; error: string }[] {
+  const seen = new Map<string, { scope: string; file: string }[]>();
+  for (const f of walkJson(join(root, 'instruments'))) {
+    let d: { scope?: string; urls?: string[] };
+    try { d = JSON.parse(readFileSync(f, 'utf8')); } catch { continue; }
+    if (!d.scope?.startsWith('state:') || !Array.isArray(d.urls)) continue;
+    for (const u of new Set(d.urls)) seen.set(u, [...(seen.get(u) ?? []), { scope: d.scope, file: relative(root, f) }]);
+  }
+  return [...seen].flatMap(([u, at]) => (new Set(at.map((x) => x.scope)).size < 2 ? []
+    : at.map((x) => ({ file: x.file, error: `${u} is also on a bill of another state (${at.find((y) => y.scope !== x.scope)!.file}); keep it only on the bill it belongs to` }))));
+}
+
 /** How many files of the store `validateStore` reads. 0 for a folder that is missing or is not a store. */
 export function storeFileCount(root: string): number {
   return ['instruments', 'people', 'jurisdictions', 'findings', 'law'].reduce((n, d) => n + walkJson(join(root, d)).length, 0)
@@ -650,6 +666,7 @@ export function validateStore(root: string): { file: string; error: string }[] {
   problems.push(...addressProblems(root));
   problems.push(...barredSiteProblems(root));
   problems.push(...setAsideProblems(root));
+  problems.push(...otherStateLinkProblems(root));
   for (const f of walkJson(join(root, 'law'))) checkFile(f, LawSchema, problems, root);
   const dead = storePaths(root).deadEnds;
   if (existsSync(dead)) {

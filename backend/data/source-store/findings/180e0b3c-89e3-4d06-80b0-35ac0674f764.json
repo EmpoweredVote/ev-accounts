@@ -965,6 +965,58 @@
           "sha256": "8d5abd46a2931f2fe9223ad0e8cfdfbe4664a2e55feee3e1fb8a3f269c917206"
         }
       }
+    },
+    {
+      "id": "1e70d475208f866164e3de3c0a6a1fa242a2ba1988f85eaf22553e9bdff8402f",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2023/pdf/SB/2600-2699/SB2697PS.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2697-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MS-SB-2697-2023 (LegiScan sponsor list): Oil and gas severance taxes; extend repealers on lower rate for production from horizontally drilled wells..",
+      "subjects": [
+        "extends a lower severance tax rate for horizontal wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/MS-SB-2697-2023.introduced.txt",
+          "sha256": "0890fe93527d571ac57d3f8f727a53fdefe1825e636b22eca10d0c51512141f4"
+        }
+      }
+    },
+    {
+      "id": "b60110c064677ad7ac2bee46aa2942f153b7ffa0b37e15724b4f481f9c6535ba",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/SB/2900-2999/SB2990PS.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2990-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MS-SB-2990-2024 (LegiScan sponsor list): Taxation of oilfield services; restructure..",
+      "subjects": [
+        "lower sales tax on drilling equipment and services"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/MS-SB-2990-2024.introduced.txt",
+          "sha256": "fcd07e6b3703b4468511992ad092d9f5d6b6c53020d7dbc4da083ac1e3672e5b"
+        }
+      }
     }
   ],
   "searches": [

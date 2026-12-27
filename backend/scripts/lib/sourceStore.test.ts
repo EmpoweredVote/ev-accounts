@@ -473,3 +473,19 @@ describe('law', () => {
     }
   });
 });
+
+describe('a link on bills of two states (2026-12-27: a Pennsylvania text on 15 Virginia and Texas bills)', () => {
+  const pa = 'https://www.palegis.us/legislation/bills/text/PDF/2023/0/HB0113/PN0089';
+  it('refuses both bills', () => {
+    upsertInstrument(root, inst({ id: 'PA-HB-113-2023', scope: 'state:pa', urls: [pa] }));
+    upsertInstrument(root, inst({ id: 'VA-SB-44-2016', scope: 'state:va', urls: ['https://example.org/va', pa] }));
+    const p = validateStore(root);
+    expect(p).toHaveLength(2);
+    expect(p.every((x) => x.error.includes('another state'))).toBe(true);
+  });
+  it('leaves two bills of one state with one act alone', () => {
+    upsertInstrument(root, inst({ id: 'TN-HB-1093-2025', scope: 'state:tn', urls: [pa] }));
+    upsertInstrument(root, inst({ id: 'TN-SB-1075-2025', scope: 'state:tn', urls: [pa] }));
+    expect(validateStore(root)).toEqual([]);
+  });
+});

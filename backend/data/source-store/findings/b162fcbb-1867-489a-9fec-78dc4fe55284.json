@@ -2492,6 +2492,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7a5b32cf93647c4d3cfd8f129038add50f400e387d36f25434f20ba025e185f2",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1449.html",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "ND-HB-1449-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of ND-HB-1449-2019 (LegiScan sponsor list): A BILL for an Act to amend and reenact sections 57‑39.2‑26.1, 57‑51.1‑02, and 57‑51.1‑07 of the North Dakota Century Code, relating to the state aid distribution fund and the oil extraction tax rate and distributions; and to provide an effective date..",
+      "subjects": [
+        "raises the oil extraction tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/ND-HB-1449-2019.introduced.txt",
+          "sha256": "9214ab4fa322fdc22fb62b3dd1551d5910c0d2ff2913ed37a158b20ec2f71765"
+        }
+      }
     }
   ],
   "searches": [

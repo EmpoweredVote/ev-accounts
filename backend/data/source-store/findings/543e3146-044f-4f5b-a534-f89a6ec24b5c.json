@@ -1227,6 +1227,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c1a869857fb69322aee1ef684fa96b2bdfe00f941c11b0d30d6e1b9fe8ba117c",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2023/pdf/HB/0200-0299/HB0255IN.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-255-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MS-HB-255-2023 (LegiScan sponsor list): Oil & gas severance taxes; extend repealers on lower rate for production from horizontally drilled wells..",
+      "subjects": [
+        "extends a lower severance tax rate for horizontal wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/MS-HB-255-2023.introduced.txt",
+          "sha256": "9d2243791ae53b1f86b12be53910a7ed1bf8413cf712f6792813dd988636c33a"
+        }
+      }
     }
   ],
   "searches": [

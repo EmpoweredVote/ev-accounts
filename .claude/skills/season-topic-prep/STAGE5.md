@@ -1529,6 +1529,9 @@ cannot confirm (`below-threshold`), in this order:
      Two-column signature pages: our saved text runs across the columns and the verifier's does not, so cut the line from the
      verifier's own fetch. A RE-RESEARCH row in the step 12 dry run is a stop: fix it or hold the person before the write.
      (fossil-fuels step 32, 2026-12-27: five seats were written, sent back, undone and written again)
+     Mississippi's printed bills have the same trouble on page 1, where the sponsor's name is: the two readers put the line numbers in
+     different places. `verifier-pages.ts <batch>` saves the verifier's own reading of those PDFs; its header says how to go on from there
+     (fossil-fuels step 36: 3 of 3 people came back RE-RESEARCH, and all passed after it, with the same threshold).
    - Copy a list on a page **one item a passage**. Text copied over two items ("...programs.• I do NOT...") passes our own page check and
      is then "not on the page when re-fetched", so the words stay off the page. In guns step 64 that hid the words of two people.
    - Read what the draft already holds for each person first. The page may already be cited, and a full statement may hold a

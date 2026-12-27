@@ -1390,6 +1390,33 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "97cc915170d06e23e251015760c54304214155ceb7e133618712c32d5b237557",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=SB2553",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-2553-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-2553-2023 (LegiScan sponsor list): Relating to the establishment of a strategic reserve of gas and crude oil and a severance tax credit for delivering gas and oil to the reserve..",
+      "subjects": [
+        "state oil and gas reserve",
+        "production tax paid in kind"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/TX-SB-2553-2023.introduced.txt",
+          "sha256": "a77ff4c7d03b6be2e617d9b1f9d0174dbe811b81e5243d9049a0dda003f8ef72"
+        }
+      }
     }
   ],
   "searches": [

@@ -1348,6 +1348,32 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "41ff1a62a809a6fb8583f5b61b821087accef46a98fb56487121e72c4c6b3927",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB2056",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-2056-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-2056-2023 (LegiScan sponsor list): Relating to a severance tax exemption for oil and gas produced from certain restimulation wells; providing a civil penalty..",
+      "subjects": [
+        "tax break for restimulated wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/TX-HB-2056-2023.introduced.txt",
+          "sha256": "702d8bce401a23c51b414c1cf933f8d98b97691769825aa9b54a0f06a6bf9453"
+        }
+      }
     }
   ],
   "searches": [
