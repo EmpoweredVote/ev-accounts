@@ -264,16 +264,17 @@
       "date_precision": "day",
       "act": "yea",
       "motion": "HR 2231, on passage",
-      "note": "HR 2231 (Offshore Energy and Jobs Act): yea, 235-186. From our vote records. Cast as a U.S. Representative, another kind of office than the one held now. The subject comes from the official summary in our records; the bill text was not read.",
+      "note": "HR 2231 (Offshore Energy and Jobs Act): yea, 235-186. From our vote records (House Clerk). Cast as a U.S. Representative; now attorney general. The bill text as passed by the House was read.",
       "subjects": [
-        "requires leasing half of the unleased offshore acreage in the areas with the most oil and gas"
+        "requires leasing half of the unleased offshore acreage in the areas with the most oil and gas",
+        "requires offshore lease sales off Virginia, South Carolina and Southern California that the federal plan left out"
       ],
       "topic_keys": [
         "fossil-fuels"
       ],
       "provenance": {
         "fetched_by": "fossil-fuels Stage 5 step 17 (head)",
-        "fetched_at": "2026-12-24T06:32:28.291Z",
+        "fetched_at": "2026-12-27T04:38:09Z",
         "method": "api"
       }
     },
@@ -389,6 +390,27 @@
         "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
+      }
+    },
+    {
+      "id": "70f01704bb0bf466587a99f4b7cde83d9e332f25f6f004ac20853d8190831457",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/1965",
+      "date": "2013-11-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "HR 1965, on passage",
+      "note": "HR 1965 (Federal Lands Jobs and Energy Security Act of 2013): yea, 228-192. From our vote records (House Clerk). Cast as a U.S. Representative; now attorney general. The bill text as passed by the House was read.",
+      "subjects": [
+        "sets deadlines for onshore drilling permits and requires a minimum amount of leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 17 (head)",
+        "fetched_at": "2026-12-27T04:38:09Z",
+        "method": "api"
       }
     }
   ],
