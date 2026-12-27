@@ -1,6 +1,47 @@
 {
   "politician_id": "acbbfc14-8fa0-4b81-8660-bf385701c160",
-  "findings": [],
+  "findings": [
+    {
+      "id": "06555908ea983af6e2ed44796407443dd28373513865415ae85047023a3acf7f",
+      "kind": "own-words",
+      "url": "https://plannedparenthoodaction.org/planned-parenthood-advocates-dc-maryland-nova/dc-pre-primary-questionnaire",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "Trayon White YES No response received YES No response received YES",
+      "note": "Own answer as a candidate in the 2022 primary to a printed questionnaire of an advocacy group; each candidate could answer yes or no. The first question, answered here with the first word: \"Access to abortion: Do you support protecting and expanding access to reproductive healthcare services, including abortion?\" The question names no point in pregnancy.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 36 (officials missing from the list)",
+        "fetched_at": "2026-12-27T15:04:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3a29c0866c038efaeff48100e5a60ecd555e46c7443b8109417f5c9e8753d114",
+      "kind": "own-words",
+      "url": "https://plannedparenthoodaction.org/planned-parenthood-advocates-dc-maryland-nova/dc-pre-primary-questionnaire",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "Trayon White supports the rights of women to make their own decisions about their health including reproductive health.",
+      "note": "Own comment printed under the same questionnaire.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 36 (officials missing from the list)",
+        "fetched_at": "2026-12-27T15:04:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "border-security",
@@ -15,6 +56,19 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Trayon White\" Washington DC Council campaign website issues abortion life reproductive rights; \"Trayon White\" Washington DC Council candidate questionnaire voter guide answers abortion exceptions weeks; \"Trayon White\" Washington DC Council abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 6 opened, 4 would not open or are barred by the site's robots file; words or acts of the person on abortion found"
+      ],
+      "found": 2,
+      "at": "2026-12-27T15:04:00Z",
+      "by": "abortion Stage 5 step 36 (officials missing from the list)"
     }
   ]
 }
