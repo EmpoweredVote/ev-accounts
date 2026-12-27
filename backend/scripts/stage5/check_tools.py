@@ -1668,6 +1668,12 @@ def recipe_keeps_a_local_batch_to_the_states_of_its_unit(t):
     assert got('local:ca,local:or', state='US') == ['p-ca', 'p-or'], 'every state of the unit'
     assert got('local') == ['p-wa', 'p-ca', 'p-or'], 'no state named: the whole level, as before'
     assert got('state:wa', 'state') == ['p-wa-state']
+    # fossil-fuels step 14 (2026-12-26): 31 statewide officers of 21 states in one batch got an empty pids.txt, because a
+    # state batch read only the recipe's own `state` ("US" for a batch of several states).
+    open(f'{t}/r.tsv', 'a').write('p-ca-state\tstate\tCA\np-or-state\tstate\tOR\n')
+    for i in ('p-ca-state', 'p-or-state'): open(f'{t}/codes/{i}.json', 'w').write('{}')
+    assert got('state:ca,state:or', 'state', 'US') == ['p-ca-state', 'p-or-state'], 'every state of a state unit'
+    assert got('state', 'state') == ['p-wa-state'], 'a state unit that names no state keeps the recipe\'s own state'
 
 
 @check

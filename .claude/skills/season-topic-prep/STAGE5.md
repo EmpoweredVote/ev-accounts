@@ -626,6 +626,18 @@ held person. They follow in a small batch of their own (`<unit>-NN-<name>`) once
 `setup_batch.py <abs>/stage5 <abs>/stage5/write/<unit>-NN-<name> --level state --state XX <pid>…` (`--level federal`
 for a federal one) writes its `pids.txt` and puts every other coded id in the unit in its `moved.txt`, so only those
 people are written.
+Three facts about such a batch (fossil-fuels, 2026-12-26). `moved.txt` is a photograph: someone coded in the unit after it was
+made walks into the batch, so make it again before a re-run (step 0's count shows the extra person). One batch may hold people of
+several states: `"unit": "state:ca,state:or"`, `"state": "US"`, `"votes": "none"` in `recipe.json`, with every other coded id of
+those states in `moved.txt`. A person with no context row in this season but an answer in an earlier one must go through a batch, blank or not:
+`summary-write.ts --check-db` refuses them until then.
+
+**The desk check is a statement about this batch.** `desk-check.json` says which roll calls were compared **for this batch, this
+time**. Never carry over counts from an earlier batch: compare the whole roll calls again (it takes seconds from saved pages), flip
+one vote in each to see the script catch it, and write in `note` what was compared with what, and what was **not** compared (sponsorships,
+a chamber, a second copy in place of the legislature's own record). Fossil-fuels, 2026-12-24: a sign-off that counted an
+earlier batch's comparison was rightly refused by the session's safety check. Whole-roll sources that worked: the House Clerk's XML (by bioguide id),
+California's bulk file `BILL_DETAIL_VOTE_TBL.dat` (`.planning/research/legiscan-cache/pubinfo/<session>/`), and the state journals the batch saved.
 
 **0. Dry run 0.**
 
@@ -1061,7 +1073,9 @@ tool-less call, with different neighbours in the two passes, and with the rules 
 trusting a call shape, run it on about 20 summaries with planted errors (a flipped side, a wrong year, "let" turned into
 "require", a reach the bill does not have): both checks must fail every one. Store the clause that proves each piece of
 the sentence: a true sentence fails when the stored excerpt leaves its clause out. Show the bill with its change marks,
-so the words it deletes are there too. Three more rules from library books (2026-12-23, 737 people):
+so the words it deletes are there too. The summary printed on a bill's own front page may describe the bill **as introduced**: a checker that
+saw only that page failed a true sentence (Colorado HB 1242, 2023). Give it the operative clause of the version voted on.
+When a person's findings are exactly a colleague's, use the colleague's checked wording, and still run both checks. Three more rules from library books (2026-12-23, 737 people):
 - Group people by the finding itself, never by a note on it. Grouping by note gave one person another person's quote.
   Compare every quote with that person's own source before any check runs.
 - A bill or policy known only by its title gets no description. Say what the record does not show.
