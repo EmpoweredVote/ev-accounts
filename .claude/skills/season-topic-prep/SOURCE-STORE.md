@@ -201,6 +201,27 @@ a voter guide questionnaire asks about ten topics at once.
   `npm run page -- sync --lists`. About 10,000 files had no address in any record and could not go in.
 - Some pages are kept and never found: sites that bar us and VOTE411 (`usable = false`). A copy is not permission to use it.
 
+## Working files of a closed topic: private storage, then off the Mac
+
+Chris Andrews, 2026-12-27: put the research files in Supabase, then delete them, "other than the Legiscan and Open States files".
+Only when the topic is closed, no session uses its folder, and `npm run page -- check --topic <key>` says 0 wait and 0 are not
+in the store. Pages with an address go into the store of web pages above and nowhere else. The rest (notes, readers' answers, undo
+files, before-and-after copies, old page files without an address) is no evidence and is never cited; it goes here:
+
+```bash
+# from backend/. <topic folder> is the real folder name, not a link
+python3 scripts/legiscan/research_copies.py save <topic folder>        # pack, store, read back; can stop and go on
+python3 scripts/legiscan/research_copies.py free <topic folder>        # the plan; add --go to delete what was read back and is equal
+python3 scripts/legiscan/research_copies.py find <topic folder> <regex>          # which piece holds a file
+python3 scripts/legiscan/research_copies.py restore <topic folder> <piece>       # put it back; never writes over a file
+```
+
+- The list is `scripts/legiscan/research-copies.tsv`: commit it before `free --go`. Without it nobody finds the pieces.
+- Links are never followed. Look first whether another folder links INTO this one: `s3-prep-gun-policy` holds the LegiScan
+  sessions (`stage5/legiscan/ds`) and is used by most topics, and `s3-prep-voting-rights/stage5/remaining-states/{ky,tn,sc}` holds more.
+  🔴 Never free those, nor `legiscan-cache/` or `bill-history/`.
+- These stay on the Mac: files at the top of the topic folder and of each stage folder, `stage5/codes`, `stage5/blind-check`, `stage5/legiscan`.
+
 ## One-time import of the pilots
 
 What the Season 3 pilots already hold in structured form (instruments, tallies and member votes, rosters, session
