@@ -1,6 +1,53 @@
 {
   "politician_id": "9f0f1719-3d68-4ea9-b0a4-c46013cd8b30",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4586e2763ade29155af9ab853a45421629b78f0b3c02bc601fcd1f15ab04e880",
+      "kind": "record",
+      "url": "https://www.usmayors.org/wp-content/uploads/2023/04/USCM-FINAL-FINAL-Mayors-Letter-on-Gun-Safety-Legislation-to-Congress-041923.pdf",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "passage": "to ban assault weapons and large capacity magazines and to strengthen the background check system, bills that could have prevented what happened in Louisville and Nashville",
+      "act": "signed",
+      "motion": "Signed an open letter from mayors to Congress (U.S. Conference of Mayors, 2023-04-19) as Mayor of Redmond, WA: it urges Congress to immediately pass legislation to do this.",
+      "note": "Signed an open letter from mayors to Congress (U.S. Conference of Mayors, 2023-04-19) as Mayor of Redmond, WA: it urges Congress to immediately pass legislation to do this.",
+      "subjects": [
+        "assault weapons ban",
+        "magazine limits",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)",
+        "fetched_at": "2026-12-27T04:30:54Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6635d29db35671d4889a715693a49e2bb18b43fc6a1186ff4ef1fd7e4bbd4149",
+      "kind": "record",
+      "url": "https://www.usmayors.org/wp-content/uploads/2022/06/USCM-Mayors-Letter-Urging-Senate-Passage-of-Background-Check-Bills-June-2022.pdf",
+      "date": "2022-06-02",
+      "date_precision": "day",
+      "passage": "H.R. 8 and H.R. 1112 are bipartisan, sensible gun safety bills that would make our cities and our people safer, and would in no way compromise gun owners’ rights.",
+      "act": "signed",
+      "motion": "Signed, as Mayor of Redmond, WA, a letter from mayors to the Senate (U.S. Conference of Mayors, sent June 2022): it urges the Senate to pass both bills, which require a background check for every gun sale and give more t",
+      "note": "Signed, as Mayor of Redmond, WA, a letter from mayors to the Senate (U.S. Conference of Mayors, sent June 2022): it urges the Senate to pass both bills, which require a background check for every gun sale and give more time to finish a check.",
+      "subjects": [
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)",
+        "fetched_at": "2026-12-27T04:30:54Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +119,19 @@
       "found": 0,
       "at": "2026-12-24T11:57:39.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "signature lists of three public letters on gun laws: National League of Cities 2022-06-08, U.S. Conference of Mayors 2022-06-02 and 2023-04-19"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:30:54Z",
+      "by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)"
     }
   ]
 }

@@ -14139,6 +14139,15 @@ def check_letter_signers_needs_the_full_name_and_the_same_state(t):
     out = run('letter_signers.py', f'{t}/l.txt', '--roster', f'{t}/r.tsv', '--codes', f'{t}/codes').stdout.strip().split('\n')[1:]
     assert [l.split('\t')[0] for l in out] == ['a1', 'd1'], out   # not Bob (other state), Cy (longer name), Ed (the first state after the name is another)
     assert out[0].endswith('Madison, WI\tno-stance') and out[1].endswith('no code file'), out
+    # guns step 67: six real signers were missed, because the roster and the letter write the first name in two ways
+    open(f'{t}/r2.tsv', 'w').write('politician_id\tfull_name\tlevel\tstate\toffice\n'
+        'f1\tKim Driver\tstate\tMA\tx\ng1\tDr. Mona Sand\tlocal\tCA\tx\nh1\tJorge (Jorgito) Paz\tlocal\tPR\tx\ni1\tPat Roe\tlocal\tCA\tx\nj1\tKaren Ruth Bay\tlocal\tCA\tx\nk1\tKim Driver\tstate\tTX\tx\n')
+    open(f'{t}/l2.txt', 'w').write('Ann Able Mayor Racine, WI Kimberley Driver Mayor of Salem, MA Mona Sand Mayor of Pico, CA Jorge A. Paz Hered Alcalde Utuado, PR Lee Roe Mayor of Perris, CA Karen Bay Mayor of Lomita, CA')
+    open(f'{t}/both.tsv', 'w').write(open(f'{t}/r.tsv').read() + ''.join(open(f'{t}/r2.tsv').readlines()[1:]))
+    p = run('letter_signers.py', f'{t}/l2.txt', '--roster', f'{t}/both.tsv')
+    assert [l.split('\t')[0] for l in p.stdout.strip().split('\n')[1:]] == ['a1'], p.stdout
+    look = [l.split('\t')[1] for l in p.stderr.split('\n') if l.startswith('LOOK\t')]
+    assert look == ['f1', 'g1', 'h1', 'j1'], p.stderr   # not Pat Roe (another first name), not the Kim Driver of Texas
     open(f'{t}/none.txt', 'w').write('Ann Able     Bob Baker\nAlder        Mayor')
     p = run('letter_signers.py', f'{t}/none.txt', '--roster', f'{t}/r.tsv', ok=False); assert p.returncode and 'nobody matched' in p.stderr, p.stderr
 

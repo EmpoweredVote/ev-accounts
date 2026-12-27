@@ -9,8 +9,11 @@ not `pdftotext -layout`, which prints columns side by side. A hit needs the full
 person's own state code within 80 characters after it. It prints those characters: check the CITY and the office yourself,
 because two people in one state can share a name. With --codes it adds the saved result, so that signers with nothing
 found stand out.
+
+The match is exact, so a nickname, a title or a second given name hides a signer. Those with the same surname and state and a
+like first name are printed on stderr as LOOK lines: read each by hand (guns step 67: six of nine were real signers).
 """
-import argparse, csv, json, os, re, unicodedata
+import argparse, csv, json, os, re, sys, unicodedata
 
 INITIAL = re.compile(r'(?<=\s)[A-Z]\.\s+')
 
@@ -37,6 +40,24 @@ def signers(text, roster, reach=80):
     return out
 
 
+def look_alikes(text, roster, found, reach=80):
+    """[(roster row, the letter's words)] for people not in `found`: same surname and state, and a first name that starts alike."""
+    t = plain(text)
+    out = []
+    for r in roster:
+        given = re.sub(r'[^\w\s\'-]', ' ', re.sub(r',? (Jr|Sr|II|III|IV)\.?$', '', plain(r['full_name']))).split()
+        if r['politician_id'] in found or len(given) < 2 or not r.get('state'):
+            continue
+        starts = {g[:3].lower() for g in given[:-1] if len(g) > 2}
+        for m in re.finditer(r'(\S+ (?:\S+ )?)' + re.escape(given[-1]) + r'(?!\w)', t):
+            after = t[m.end():m.end() + reach]
+            first = re.search(r',\s*([A-Z]{2})(?!\w)', after)
+            if first and first.group(1) == r['state'] and any(w[:3].lower() in starts for w in m.group(1).split()):
+                out.append((r, m.group(0) + after[:first.end()]))
+                break
+    return out
+
+
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument('letter'); a.add_argument('--roster', required=True); a.add_argument('--codes')
@@ -53,6 +74,8 @@ def main():
             c = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
             res = ' '.join(str(x) for x in (c.get('outcome', 'no code file'), c.get('value')) if x is not None)
         print('\t'.join([r['politician_id'], r['full_name'], r.get('level', ''), r['state'], r.get('office', ''), after, res]))
+    for r, words in look_alikes(text, roster, {r['politician_id'] for r, _ in hits}):
+        print('\t'.join(['LOOK', r['politician_id'], r['full_name'], r['state'], r.get('office', ''), words]), file=sys.stderr)
     if not hits:
         raise SystemExit('nobody matched: check that the text reads "Name Office City, ST" in one line before you say nobody signed')
 
