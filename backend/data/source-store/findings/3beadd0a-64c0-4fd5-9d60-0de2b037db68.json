@@ -81,6 +81,26 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1ac745ae38025bbf636a37da59235f1cf6954c9f7daf7593dcb0714107a6d95d",
+      "kind": "own-words",
+      "url": "https://phlcouncil.com/?p=25403",
+      "date": "2018-06-27",
+      "date_precision": "day",
+      "passage": "I am disheartened to learn that our Supreme Court granted the president the ability to exercise a discriminatory Muslim travel ban that will disproportionately affect asylum seekers from certain Middle East and African countries, as well as nations in South America and Asia.",
+      "note": "Own statement on the City Council site on the Supreme Court decision to uphold the travel ban.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -188,6 +208,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "web pages found by the search test of step 36"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
     }
   ]
 }

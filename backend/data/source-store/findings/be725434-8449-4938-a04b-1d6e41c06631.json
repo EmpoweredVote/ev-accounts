@@ -1744,6 +1744,26 @@
         "fetched_at": "2026-12-27T14:07:12Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5045de35c946e176a746f1beba62107de5de502f01c622c56d3cf035c2decd43",
+      "kind": "own-words",
+      "url": "https://www.denvergazette.com/2026/02/03/immigration-resolution-ignites-hours-of-debate-in-colorado-house/",
+      "date": "2026-02",
+      "date_precision": "month",
+      "passage": "terrorizing our friends, our neighbors, our families … people who cross borders in search of dignity, safety, and life.",
+      "note": "Said of the Trump administration in the Colorado House debate on an immigration resolution, as quoted in a news story of 2026-02-03.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1872,6 +1892,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "web pages found by the search test of step 36"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
     }
   ]
 }

@@ -222,6 +222,16 @@ roll call whole with the Clerk's XML, then file the acts. Also:
 On a hit, first settle who is speaking. On fossil-fuels (2026-12-26) 43 people had a hit and 6 had words of their own; the
 rest were a rival's or a colleague's words, page menus, or a voter guide's summary of the person's site (a lead: open the site).
 
+🔴 **Keep each web search short, and let a script choose the links** (border-security step 36, 2026-12-27). Long queries padded with
+"interview debate op-ed" returned general pages: 14 of 20 missed people were missed because the page never came up. On 16 of those
+misses the old wording found 0 known pages, four short ones found 9. In the test the new search found words that count for 33 of 40 known people (mark 32).
+The four, one person each: `<name> <place> <office> official website issues <topic>`; `What has <office> <name> of <place> said about
+<topic>?`; `<name> <place> <topic> op-ed interview letter` (these three in `extended` mode); `<name> <place> <topic>` (`standard`). The
+searcher only runs them. A script takes every result from the saved session, crawls the person's own site, opens the pages and looks
+for every person of the run on every page. Run 3 searchers at a time: more gave "too_many_requests", which looks like "nothing found".
+Finding words is not placing people: of 7 found people who already had a rung, 3 got words that give it again. And it finds little
+where nothing was found before: 3 of 40 border-state officials, 0 of 40 in other states, 1 of 40 local. Test 40 before you search a whole group.
+
 🔴 **A bill scan reads titles, and a tax bill's title may not name the subject.** Virginia HB 1579 (2025), a gas extraction tax,
 is titled "License taxes; local gas road improvement". Put the tax's own names in the topic's `scan_bills.py` list.
 🔴 **When a ruling widens what places people, go back to the titles the first triage cut.** Fossil-fuels cut tax bills on
@@ -506,6 +516,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   border-security 46 bill records and 2 signed papers explained 516 people with no search per person (2026-12-27). Two traps: a chamber can
   vote on a version without the part you quote (Mississippi SB 2114, March 10), and a Yes on "ought not to pass" is a vote
   to reject the bill (Maine). Write what the vote did, not the word Yes.
+  Then look for border resolutions by their own names, not only by "asylum": step 35 missed Texas SB 4 (fourth special session,
+  2023), which explained 38 people, and one letter to a governor explained 34 more (border-security step 36, 2026-12-27).
 - 🔴 **A state with no `bill-table-<xx>.json` has not been searched for votes.** Before "nothing found" stands, list the states of
   the roster that have no bill table and look for the topic's main bills there, back through each person's earlier offices
   (abortion step 31, 2026-12-26: Oklahoma had no table; two corporation commissioners stood as "nothing found" with two

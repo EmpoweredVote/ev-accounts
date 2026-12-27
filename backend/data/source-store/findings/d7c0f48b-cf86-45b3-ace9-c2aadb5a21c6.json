@@ -831,6 +831,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c7189be32a924ad420501b0267dadb2def20f5d0c89efa46dc831834c4688ff8",
+      "kind": "own-words",
+      "url": "https://gov.georgia.gov/press-releases/2024-02-13/gov-kemp-directs-georgia-guard-reinforcements-southern-border",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "passage": "The massive increase in illegal immigration has caused a humanitarian, public safety, and economic crisis across the country -- and cannot continue.",
+      "note": "Quoted in a release of the Governor of Georgia on sending the Georgia Guard to the southern border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -936,6 +956,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "web pages found by the search test of step 36"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
     }
   ]
 }

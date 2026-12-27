@@ -1269,6 +1269,28 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "82a9e7db4c00a3dc756bd34d8fe26bd586a5bc0a1d133027bd7fce9782ca9b63",
+      "kind": "record",
+      "url": "http://www.pahousegopnews.com/AttachedFiles/Letter%20to%20Governor%20Shapiro..pdf",
+      "date": "2024-01-31",
+      "date_precision": "day",
+      "passage": "we urge you to send much-needed personnel and resources to combat the historic rise in illegal immigration in Texas. […] offering vital support to the efforts undertaken by the state of Texas to secure the southern border of the United States",
+      "act": "signed",
+      "motion": "Letter of Pennsylvania state House members to the governor on Texas and the southern border",
+      "note": "ACT: signed. Printed among the signers, with the same House district. The letter has no printed date: the date is the day the file was made, and a news report of 2024-02-05 describes the letter. A paper with many signers is an act, not the person's own words.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1472,6 +1494,20 @@
       "found": 3,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "letter of Pennsylvania state House members"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
     }
   ]
 }

@@ -1261,6 +1261,26 @@
         "fetched_at": "2026-12-24T15:48:43.427Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "77cf69c8d5879c0e4259ae44f0f0386e80c33bdc640d0aae8ae3e5f403a81a25",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/2024/02/13/nation/georgia-republican-gov-brian-kemp-sets-the-stage-to-aid-texas-governors-border-standoff-with-biden/",
+      "date": "2024-02",
+      "date_precision": "month",
+      "passage": "This list of opportunities to secure the border thrown in the trash can by congressional Republicans is long,",
+      "note": "Said in the Georgia Senate debate on a border resolution, as quoted in a news story of 2024-02-13.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1424,6 +1444,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "web pages found by the search test of step 36"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
     }
   ]
 }
