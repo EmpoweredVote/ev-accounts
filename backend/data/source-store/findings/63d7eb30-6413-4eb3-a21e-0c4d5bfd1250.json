@@ -547,6 +547,32 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ab4bda7e7726278819d644097ceaa07148417419f84cfbb7b8e05d537d7b4e80",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb910",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-910-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-910-2025 (LegiScan sponsor list): Providing for natural gas severance tax; and repealing expiration provision relating to unconventional gas well fees..",
+      "subjects": [
+        "adds a severance tax on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-SB-910-2025.introduced.txt",
+          "sha256": "34d34f6c7f65bdbad836d068fa5cc1258afdcbb919f001eafd19cf07acb314cf"
+        }
+      }
     }
   ],
   "searches": [
