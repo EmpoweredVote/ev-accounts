@@ -229,7 +229,10 @@ npm run topic:stage5-find --prefix backend -- import --topic <key> --season draf
 
 A refused file names the person and the problem: fix the file or re-brief that person. A `LOOK` line names a
 quotation that stands only in a note: open the saved page, and store the whole sentence if it is the person's own.
-Coders place people on passages; two senators had no rung for a day because theirs stood in a note. **To resume after a stop,
+Coders place people on passages; two senators had no rung for a day because theirs stood in a note. **The finding must
+carry every fact its text will state** (asylum step 31: 36 of 81 texts failed their first check for this). The note names the
+newspaper or site, says whether the person spoke as an official or a candidate, and says in plain words what a bill or
+ballot measure named in the passage does; the passage starts early enough to show who or what it is about. **To resume after a stop,
 import first, then run `next` again**: it lists only people with no search for this topic and season, so files
 written but not imported would be listed again. Commit the store's
 `findings/` with the stage PR (`npm run source-store --prefix backend -- validate` first).
