@@ -54,7 +54,7 @@ def ask(method, path, body=None):
     raise RuntimeError(f'{method} {path}: {status} {b[:160]!r}')
 
 
-def fetch(r): return b''.join(ask('GET', place(r['name'], r['contents_sha256'], i)) for i in range(int(r['parts'])))
+def stored(r): return b''.join(ask('GET', place(r['name'], r['contents_sha256'], i)) for i in range(int(r['parts'])))
 
 
 def index():
@@ -70,11 +70,11 @@ def main():
     if a.cmd == 'get':
         out = Path(a.out or sys.exit('--out is needed'))
         if out.exists() and any(out.iterdir()): sys.exit(f'{out} is not empty')
-        with zstd.open(io.BytesIO(fetch(have[a.name]))) as z, tarfile.open(fileobj=z, mode='r|') as t: t.extractall(out, filter='data')
+        with zstd.open(io.BytesIO(stored(have[a.name]))) as z, tarfile.open(fileobj=z, mode='r|') as t: t.extractall(out, filter='data')
         return 0
     if a.cmd == 'check':
         for n, r in have.items():
-            ok = contents(in_tar(fetch(r))) == (r['contents_sha256'], int(r['files']), int(r['bytes'])); bad += not ok; print('ok    ' if ok else 'FAILED', n, r['files'], 'files', flush=True)
+            ok = contents(in_tar(stored(r))) == (r['contents_sha256'], int(r['files']), int(r['bytes'])); bad += not ok; print('ok    ' if ok else 'FAILED', n, r['files'], 'files', flush=True)
         print(f'{len(have)} pieces read back, {bad} failed'); return 1 if bad or not have else 0
     todo, base = pieces(a.cache)
     for n, files in todo.items():
@@ -87,7 +87,7 @@ def main():
         b = buf.getvalue(); parts = [b[i:i + PART] for i in range(0, len(b), PART)]
         for i, x in enumerate(parts): ask('POST', place(n, sha, i), x)
         r = dict(zip(COLS, map(str, (n, k, size, len(b), len(parts), sha, __import__('datetime').date.today()))))
-        if contents(in_tar(fetch(r))) != (sha, k, size): bad += 1; print('FAILED the read-back', n, flush=True); continue
+        if contents(in_tar(stored(r))) != (sha, k, size): bad += 1; print('FAILED the read-back', n, flush=True); continue
         have[n] = r; INDEX.write_text('\n'.join('\t'.join(x) for x in [COLS, *([y[c] for c in COLS] for y in have.values())]) + '\n')
         print('saved', n, k, 'files', f'{size / 1e6:.0f} MB -> {len(b) / 1e6:.0f} MB in {len(parts)} part(s), read back equal', flush=True)
     return 1 if bad else 0
