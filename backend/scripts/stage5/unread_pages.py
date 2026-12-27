@@ -20,8 +20,12 @@ TABLE = re.compile(r'(?:election|race|primary|runoff|general) results|results? (
 ASKED = re.compile(r"questionnaire|\bq ?(?:&|and) ?a\b|where .{0,40} stand|candidate (?:survey|forum|debate|profile|answers)|\bdebate\b|on the issues|in their own words|voters?.? guide", re.I)
 
 
+def plain(url):   # a space ends an address for curl: "PR Docs/Letter.pdf" was never opened (2026-12-27)
+    return re.sub(r'\s', '%20', url.strip())
+
+
 def key(url):
-    u = up.urlparse(url); return (re.sub(r'^www\.', '', u.netloc.lower()) + u.path.rstrip('/') + ('?' + u.query if u.query else '')).lower() or url
+    u = up.urlparse(plain(url)); return (re.sub(r'^www\.', '', u.netloc.lower()) + u.path.rstrip('/') + ('?' + u.query if u.query else '')).lower() or url
 
 
 def saved(d, url): return os.path.join(d, hashlib.sha256(url.encode()).hexdigest()[:24])
@@ -38,7 +42,7 @@ def cmd_list(a):
 
     def add(url, pid, title, why, date=''):
         if re.fullmatch(r'[A-Z]{2}-\d+', pid): names[pid] = ('nobody named (found by a search of the state)', pid[:2])
-        g = pages.setdefault(key(url), dict(url=url, title='', why=why, date=date, ids=[]))
+        g = pages.setdefault(key(url), dict(url=plain(url), title='', why=why, date=date, ids=[]))
         if pid not in g['ids']: g['ids'].append(pid)
         if len(title) > len(g['title']): g['title'] = title
         g['date'] = g['date'] or date
