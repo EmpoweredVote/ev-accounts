@@ -1,6 +1,27 @@
 {
   "politician_id": "dcb96be4-6f05-4d2c-9d6e-a23c97c6175f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9282839231badb9c7d60fde7584d894f4b11dc0ae44118625648be5ff613f190",
+      "kind": "own-words",
+      "url": "https://www.amyslavensky.com/what-i-stand-for",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "strengthened my commitment to advocating for women’s rights, reproductive freedom",
+      "note": "Own campaign website as a candidate for the California Assembly, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

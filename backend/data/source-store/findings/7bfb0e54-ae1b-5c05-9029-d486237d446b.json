@@ -1,6 +1,27 @@
 {
   "politician_id": "7bfb0e54-ae1b-5c05-9029-d486237d446b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7ffb8a13de5508aa21fbfef5ef2157ec729cf46842611567e1a7f3e6b8f01941",
+      "kind": "own-words",
+      "url": "https://www.meganforthepeople.com/platform",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Decisions about pregnancy and reproductive health should remain between patients, their families, and their doctors, not politicians.",
+      "note": "Own campaign website as a candidate for the Idaho House, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

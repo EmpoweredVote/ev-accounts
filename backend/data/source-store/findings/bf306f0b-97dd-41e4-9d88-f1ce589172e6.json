@@ -1,6 +1,27 @@
 {
   "politician_id": "bf306f0b-97dd-41e4-9d88-f1ce589172e6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "dba5a1a77a8bb5258f04f5c4ca4bd0ef20c174589d857b01a78df40fdc983c3e",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Dan_Watermeier",
+      "date": "2012",
+      "date_precision": "year",
+      "passage": "vote for pro-life causes",
+      "note": "Own campaign website as a candidate for the Nebraska Legislature in 2012, as reprinted by Ballotpedia.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

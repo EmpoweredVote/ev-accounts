@@ -1,6 +1,27 @@
 {
   "politician_id": "963a508d-5fea-460d-bb97-85729a3a098c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "241b6c53d3b7084fa24367244dc155421cd23dc248483a997a070506d1ecb964",
+      "kind": "own-words",
+      "url": "https://votemargetas.com/#priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Support measures to preserve the sanctity of life.",
+      "note": "Own campaign website as a candidate for the Pennsylvania House, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,27 @@
 {
   "politician_id": "7c8dea94-8ba3-4f11-b9cb-28ead6724977",
-  "findings": [],
+  "findings": [
+    {
+      "id": "36d7c451c2300b4c1309adde8feec8e6fe2bb7c269cfc2594b2387d4c431e3f2",
+      "kind": "own-words",
+      "url": "https://www.amyforwi.com/why",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Women must be trusted to manage their own reproductive health care needs.",
+      "note": "Own campaign website as a candidate for the Wisconsin Assembly, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

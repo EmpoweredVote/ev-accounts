@@ -268,6 +268,48 @@
           "sha256": "2f5dc12ef153c0522ded230925540f44679a8e8bf8d246ad23dd814badc35b98"
         }
       }
+    },
+    {
+      "id": "abbb280b7ab449628729ab5d923af903433653eeb7d4c2070b56c843b2699365",
+      "kind": "own-words",
+      "url": "https://www.votebobbrinson.com/platform",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "We need to continue to roll back abortion.",
+      "note": "Own campaign website as a candidate for the North Carolina Senate, undated (read in December 2026). It asks for a vote on November 5th, the date of the 2024 election.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7763d25ecb323a931e163b5581ab538186d21ffd03196ceab86e5d10aa20961c",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H192v3.pdf",
+      "date": "2025-09-22",
+      "date_precision": "day",
+      "passage": "do not want their tax dollars subsidizing abortions [...] Disenroll Planned Parenthood Federation of America, Inc., and associated entities as Medicaid providers.",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of House Bill 192 in the Senate, 28 to 20",
+      "note": "Voted yes on House Bill 192 in the Senate on 2025-09-22 (28 to 20), which bars Planned Parenthood from the state’s Medicaid program.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

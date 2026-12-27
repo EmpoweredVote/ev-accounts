@@ -1,6 +1,27 @@
 {
   "politician_id": "d1a320a9-39e9-4152-85a0-11cab602fdc9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6626205c31fb23044d39f920b3fa22cef1503f2f298c3a79bb73fef1631aeeac",
+      "kind": "own-words",
+      "url": "http://sfgreens.org/questionnaires/2020/sauter_d3.html",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "[ ] [- ] [ ] Require parental consent for minors seeking an abortion [ ] [- ] [ ] Require parental notification for minors seeking an abortion",
+      "note": "Own answers as a candidate for San Francisco supervisor in 2020 to the questionnaire of a political group. The columns are + (support), - (oppose) and ? (undecided).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

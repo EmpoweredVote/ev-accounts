@@ -1,6 +1,27 @@
 {
   "politician_id": "61ade0f1-b80d-4339-a811-9a1a969abf5f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "df59fbdfa5d4f03bf183df166427d05dbeb428c92ee604c5ab909a658c5299f0",
+      "kind": "own-words",
+      "url": "https://www.ibj.com/articles/58058-hamilton-countys-state-candidates-weigh-in-on-new-abortion-law",
+      "date": "2016-04-12",
+      "date_precision": "day",
+      "passage": "I would not have voted for it [...] I am pro-life, but I do agree with exceptions",
+      "note": "Told a business newspaper as a candidate for the Indiana Senate in 2016. The question was about a new state law that banned abortion because of a disability or of the race or gender of the fetus.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

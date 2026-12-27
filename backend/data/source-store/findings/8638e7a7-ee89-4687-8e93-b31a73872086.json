@@ -1,6 +1,27 @@
 {
   "politician_id": "8638e7a7-ee89-4687-8e93-b31a73872086",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f16b1859c5ad168dc4b862c541dc804b478ec5fe9415be98fc50a22b50517996",
+      "kind": "own-words",
+      "url": "https://www.news5cleveland.com/news/politics/ohio-politics/tressel-punts-question-on-future-gubernatorial-run-instead-talks-osu-scandal-abortion-marijuana",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "When it's the law, you support it",
+      "note": "Said to a television station as lieutenant governor of Ohio, asked about the abortion and marijuana measures that Ohio voters had approved. The abortion measure of 2023 protects a right to abortion until viability, and later when needed for the patient's life or health.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",

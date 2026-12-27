@@ -1,6 +1,27 @@
 {
   "politician_id": "e9563d61-c677-5514-aee9-fddbe7af7e73",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2ac4a7bd90812697b8fbadd2100e5605e9b47a98b8283b271f5393b20b41ca4f",
+      "kind": "own-words",
+      "url": "https://www.owenfarnsworth.com/healthcare",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I don't know how to talk about this issue without bringing up just how much we failed when we failed to protect Roe v. Wade . Women die because we won't let their doctors do what's necessary.",
+      "note": "Own campaign website as a candidate for the Tennessee House, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
