@@ -101,6 +101,68 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1b44e68882d40ce4fb8ec73fcc7b5aae6172d29567a81ee714e76dcd41b13196",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/iowa-press-debates-4th-congressional-district-oghkbq/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We need to increase our access to energy. We've talked about the affordability crisis. Part of that is the cost of energy.",
+      "note": "Iowa Press debate on PBS, as candidate, answering on rollback of coal plant emission rules.",
+      "subjects": [
+        "energy access",
+        "coal plant rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7833c840de6918dace87c3223f807190a1a262847a6f1cca623af02ef957e402",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/iowa-press-debates-4th-congressional-district-oghkbq/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Do I think they need to close more plants? I think we saw Texas learn a hard lesson a couple of years ago, when temperatures got cold and people couldn't have access to heating oil, electricity, energy. So, I'm an advocate for a robust energy policy.",
+      "note": "Iowa Press debate on PBS, as candidate, on closing more coal plants.",
+      "subjects": [
+        "coal plants",
+        "energy policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0a2a285fe7ed05d8ec1e3c92107cb5eaedca1340f00a2d6c23681c154f381b4a",
+      "kind": "own-words",
+      "url": "https://mcgowanforiowa.com/vision",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I’ll join the administration in putting America First and standing up to China, bringing jobs back to America, and restoring energy independence.",
+      "note": "Vision page of mcgowanforiowa.com, as candidate; energy independence.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -218,6 +280,20 @@
       "found": 4,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chris McGowan\" Iowa Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

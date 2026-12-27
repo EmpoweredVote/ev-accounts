@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-24T08:33:54.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a44e2779c5b335d9c538cf25104901d2f5421625d5c5b536cdd1cd4b11e66d10",
+      "kind": "own-words",
+      "url": "https://thewestendnews.com/?p=19811",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "And reducing our carbon footprint begins with reducing our dependence on fossil fuels.",
+      "note": "His answer in The West End News mayoral candidates Q&A, on reducing fossil fuel dependence.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -94,6 +114,20 @@
       "found": 0,
       "at": "2026-12-24T11:22:45.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Pious Ali\" Portland Maine oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

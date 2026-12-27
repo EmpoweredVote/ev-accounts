@@ -1,6 +1,48 @@
 {
   "politician_id": "fbec8ba0-4a3c-4704-b4a5-9cddc42a3635",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f2352ffa7f57d76e33137cc1087823fee9dce2ce2a33e65c71786b909b2cb565",
+      "kind": "own-words",
+      "url": "https://www.andreakelley.org/where-andrea-stands.html",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I support mixed-use, transit oriented development, fixing gas leaks, limiting more gas lines for new construction, reducing waste, switching to renewable energy, making small, daily personal decisions in the direction of environmentally sound changes.",
+      "note": "Where Andrea Stands page on her own site, as city councilor, about gas lines and renewable energy.",
+      "subjects": [
+        "gas lines",
+        "renewable energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8e5b23a2beacd88ffec25fc77700a1c9acc8203d309b8c534328329cb6b2d778",
+      "kind": "own-words",
+      "url": "https://www.andreakelley.org/where-andrea-stands.html",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "It's an important step in reducing the use of fossil fuels and helping with climate change.",
+      "note": "Where Andrea Stands page on her own site, about Newton Power Choice.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -58,6 +100,20 @@
       "found": 0,
       "at": "2026-12-26T21:00:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Andrea Kelley\" Newton Massachusetts oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

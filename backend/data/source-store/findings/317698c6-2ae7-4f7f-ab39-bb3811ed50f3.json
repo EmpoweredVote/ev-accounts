@@ -1,6 +1,27 @@
 {
   "politician_id": "317698c6-2ae7-4f7f-ab39-bb3811ed50f3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6c4698c8a93f28a2e5f0ecd61567dae3779519885f584108dd41cc39ac520a26",
+      "kind": "own-words",
+      "url": "https://eunissesforthepeople.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Pushed forward environmental justice legislation to address brownfields and orphaned oil wells",
+      "note": "Her campaign site list of accomplishments as council member.",
+      "subjects": [
+        "orphaned oil wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -117,6 +138,20 @@
       "found": 0,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Eunisses Hernandez\" Los Angeles California oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

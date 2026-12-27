@@ -103,6 +103,86 @@
         "fetched_at": "2026-12-27T02:02:44Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5cce922024874feadcdbabd0fb2d493125049ad5a6664d67217db49133d39207",
+      "kind": "own-words",
+      "url": "https://www.miaminewtimes.com/news/miami-dade-county-wants-to-ban-fracking-8811797/",
+      "date": "2016-10-03",
+      "date_precision": "day",
+      "passage": "In this kind of acid fracking, the chemicals are potentially very dangerous and not disclosed. The risk of them entering our water supply through our porous limestone substrate is too high.",
+      "note": "Miami New Times, on her county fracking ban ordinance, as commissioner.",
+      "subjects": [
+        "fracking ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a1cf616085a3a2442e1d9cf865c87a7e75ea0147ca9047388378cd6fd9ff2cc3",
+      "kind": "own-words",
+      "url": "https://health.wusf.usf.edu/health-news-florida/2016-10-10/miami-dade-county-bans-fracking-citing-multiple-environmental-concerns",
+      "date": "2016-10-10",
+      "date_precision": "day",
+      "passage": "The risk of leaching of those chemicals into the aquifer is very real,",
+      "note": "WLRN/Health News Florida, on the Miami-Dade fracking ban, as commissioner.",
+      "subjects": [
+        "fracking ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4440edc440f29f9f76b7149eeb279333a0cf90b2de918be7aaab75857bb1c2c4",
+      "kind": "own-words",
+      "url": "https://www.local10.com/news/local/2026/01/21/we-cannot-risk-it-florida-leaders-push-back-as-offshore-drilling-deadline-looms",
+      "date": "2026-01-21",
+      "date_precision": "day",
+      "passage": "One spill could undo hundreds of years of environmental stewardship,",
+      "note": "Local 10 News, on federal offshore drilling plan, as mayor.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "996e100e9af8fc45ba5904c9ef6957744c2e7d1c6eeaf85106e8db6f8ea1b46c",
+      "kind": "own-words",
+      "url": "https://www.local10.com/news/local/2026/01/21/we-cannot-risk-it-florida-leaders-push-back-as-offshore-drilling-deadline-looms",
+      "date": "2026-01-21",
+      "date_precision": "day",
+      "passage": "Frankly, outrage, absolutely no place for offshore drilling,",
+      "note": "Local 10 News, on federal offshore drilling plan, as mayor.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -223,6 +303,20 @@
       "found": 5,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Daniella Levine Cava\" Miami-Dade County Florida oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

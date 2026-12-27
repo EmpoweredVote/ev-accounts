@@ -163,6 +163,46 @@
         "fetched_at": "2026-12-27T03:43:34Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "92368eabdcd494fd6f336f1e6c93bf0ca89bf910f7dccdc22a49af6f706ed7cd",
+      "kind": "own-words",
+      "url": "https://barha.clubexpress.com/handlers/celinks.ashx?id=106837",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Boulder has set ambitious climate goals, and I fully support the transition away from fossil fuels.",
+      "note": "Answer to Boulder Area Rental Housing Association candidate questionnaire, as candidate, about climate policy.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "738959f7514aac40fe6b210393babb519a9657917cf355e09ae31139bfe7fe57",
+      "kind": "own-words",
+      "url": "https://barha.clubexpress.com/handlers/celinks.ashx?id=106837",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Locally, we have little direct influence on where our energy comes from, but we can influence it by what type of energy we demand.",
+      "note": "Answer to Boulder Area Rental Housing Association candidate questionnaire, about energy sources.",
+      "subjects": [
+        "energy sources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -237,6 +277,20 @@
       "found": 8,
       "at": "2026-12-27T03:43:34Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Matt Benjamin\" Boulder Colorado oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

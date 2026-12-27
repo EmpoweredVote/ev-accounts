@@ -870,6 +870,90 @@
         "fetched_at": "2026-12-22T19:25:39.892Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "03795565380cb9d1112b1bb19665bcdb0ffce43b8ff5e9888e28323d1ce43e07",
+      "kind": "own-words",
+      "url": "https://www.alreporter.com/2021/01/29/carl-says-bidens-moratorium-on-oil-and-gas-leases-on-public-lands-will-cost-jobs/",
+      "date": "2021-01-29",
+      "date_precision": "day",
+      "passage": "With the stroke of a pen, President Biden’s latest action will destroy 24,000 Alabama jobs over the next four years. Instead of working with the private sector to move forward toward more free-market innovations and clean-energy solutions, President Biden is declaring war on the oil and gas industry, destroying jobs and threatening America’s energy independence.",
+      "note": "Alabama Political Reporter, statement as U.S. Representative on the federal oil and gas leasing moratorium.",
+      "subjects": [
+        "federal leasing moratorium",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "937e04e0455bf4bbc3ed7c6154c2c83b9271b87e916deb0ae82495a47baf2563",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/rep-jerry-carl-calls-for-more-u-s-energy-production-dont-go-to-saudi-arabia-mr-president",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Let’s stay here and let our people, Mr. Seals, get and drill. Release our energy.",
+      "note": "Yellowhammer News, House floor remarks as U.S. Representative on domestic oil production.",
+      "subjects": [
+        "domestic drilling",
+        "offshore oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d9f113f8b2a5e29b4e9e9b33321a0b601e2e40bddfb57fe1491e51f247faf08",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/rep-jerry-carl-calls-for-more-u-s-energy-production-dont-go-to-saudi-arabia-mr-president",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "President Biden has been driving fuel costs through the roof, and we have been begging him to unleash American energy production for a year and a half.",
+      "note": "Yellowhammer News, tweet as U.S. Representative on American energy production.",
+      "subjects": [
+        "energy production",
+        "fuel prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "def3736138475fbbb8fd55d1d810ec99b3aa1e5f45be434aa2ad2f214d60c40f",
+      "kind": "own-words",
+      "url": "https://altoday.com/archives/56037-jerry-carl-wants-to-make-america-energy-independent",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "They do not want new production of anything carbon-related. Until we can change the environment attitude of government as a whole and how we deal with energy, we’re in trouble.",
+      "note": "AL Today, interview remarks as U.S. Representative on new energy production.",
+      "subjects": [
+        "energy production",
+        "federal policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -941,6 +1025,21 @@
       "found": 8,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jerry Carl\" Alabama Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://votesmart.org/public-statement/1605639/carl-introduces-legislation-to-unleash-american-energy-production"
+      ],
+      "found": 4,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

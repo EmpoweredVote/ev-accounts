@@ -349,6 +349,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2d3c5e4a68c1252e429454773c6b67bdcd36195b4e8e84af08f3a286902e33bd",
+      "kind": "own-words",
+      "url": "https://www.pahouse.com/steele/InTheNews/NewsRelease/?id=129281",
+      "date": "2023-06-07",
+      "date_precision": "day",
+      "passage": "As such, it is important that we collect all the information available to us through an audit by a politically neutral agency such as the Legislative Budget and Finance Committee to determine the potential revenue lost due to not imposing a severance tax.",
+      "note": "Quoted in a House news release on her resolution H.R. 131, about a severance tax on oil and gas, as state representative.",
+      "subjects": [
+        "severance tax",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "df954558b24a28b806313fbe39f9877b640302badb43f5bd98f005e11184b734",
+      "kind": "own-words",
+      "url": "https://pahouse.com/steele/InTheNews/NewsRelease/?id=129655",
+      "date": "2023-06-29",
+      "date_precision": "day",
+      "passage": "We have an opportunity to set Pennsylvania up as a worldwide energy leader in the coming carbon neutral economy, and that path begins with gathering as much information as we can about the current lay of the land.",
+      "note": "Quoted in a House news release on House adoption of her resolution on the oil and gas impact fee, as state representative.",
+      "subjects": [
+        "oil and gas",
+        "impact fee"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -482,6 +524,20 @@
       "found": 0,
       "at": "2026-12-23T22:54:50.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mandy Steele\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

@@ -81,6 +81,27 @@
         "fetched_at": "2026-12-26T19:32:28Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e945e97b48f078680d2fa974614ff92d8cce074ed91622ca94453af20c8e2d12",
+      "kind": "own-words",
+      "url": "https://www.marissaroy.com/the-people-s-platform",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Marissa has helped hold big oil companies accountable for misleading the public about fossil fuels’ impact on climate.",
+      "note": "Campaign site 'The People's Platform', as candidate for City Attorney, on oil company accountability.",
+      "subjects": [
+        "oil companies",
+        "climate accountability"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -154,6 +175,20 @@
       "found": 0,
       "at": "2026-12-24T13:15:04.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Marissa Roy\" Los Angeles California oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

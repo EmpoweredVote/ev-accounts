@@ -1,6 +1,70 @@
 {
   "politician_id": "0cb83889-8336-4c5f-9a23-553965d9ef6f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4a60f025e5bf7967a6deb1adde5ed9bfd9241dc9835cdf9a2e9ad56e4e78a0b3",
+      "kind": "own-words",
+      "url": "https://cleanenergy.org/?p=43937",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I will continue to combine the megawatts of nuclear energy, decommission out-of-date coal facilities and increasing solar power in the state.",
+      "note": "Quoted in a Southern Alliance for Clean Energy candidate profile, as Public Service Commissioner and candidate, on coal, nuclear and solar.",
+      "subjects": [
+        "coal retirement",
+        "energy mix"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e46fd06a869acc1933a73d48872b50a57a5a3faccaa67e93535c5bee39992fb5",
+      "kind": "own-words",
+      "url": "https://cleanenergy.org/?p=43937",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "not necessarily because we don’t like coal, it’s the fact that they’re worn out, they’re tired, they’re not economically retrofittable to go with combined cycle natural gas…so we’ve moved in other directions.",
+      "note": "Quoted in a Southern Alliance for Clean Energy candidate profile, as Public Service Commissioner, on coal plant retirements.",
+      "subjects": [
+        "coal retirement",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9e808657417964efbafaec43f062370d3de17349f7a1948110f3a74640197557",
+      "kind": "own-words",
+      "url": "https://cleanenergy.org/?p=43937",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Fuel from the sun is free, natural gas is a commodity.",
+      "note": "Quoted in a Southern Alliance for Clean Energy candidate profile, as Public Service Commissioner, on solar and natural gas.",
+      "subjects": [
+        "natural gas",
+        "solar"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -98,6 +162,20 @@
       "found": 0,
       "at": "2026-12-23T22:19:27.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lauren McDonald\" Georgia Public Service Commissioner oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

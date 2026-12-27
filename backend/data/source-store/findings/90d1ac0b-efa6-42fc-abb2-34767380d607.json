@@ -100,6 +100,48 @@
         "fetched_at": "2026-12-27T02:02:44Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "190c41ec0e02b36605c9794e47268f6380ff0f52c94a5195b0da53d56335b04f",
+      "kind": "own-words",
+      "url": "https://www.wilsonforseattle.com/climateaction",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "But in the past four years, the city has barely budged in its climate goals because current Mayor Bruce Harrell is afraid to stand up to billionaire real estate investors, gas companies, and other wealthy special interests that want to keep us hooked on oil and gas as long as possible.",
+      "note": "Campaign site (wilsonforseattle.com) climate page, as candidate, on oil and gas.",
+      "subjects": [
+        "oil and gas",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "560115fa6d53eef1b5512cb6d184bc9f4323f5208b9bca985e2fa5c349a708f6",
+      "kind": "own-words",
+      "url": "https://www.wilsonforseattle.com/climateaction",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "By accelerating heat pump conversions we can bring life-saving clean air and cooling to homes and workplaces across Seattle, while transitioning them off fossil fuels.",
+      "note": "Campaign site (wilsonforseattle.com) climate page, as candidate, on moving buildings off fossil fuels.",
+      "subjects": [
+        "fossil fuels",
+        "heat pumps"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -232,6 +274,20 @@
       "found": 3,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Katie Wilson\" Seattle Washington oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

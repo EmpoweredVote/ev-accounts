@@ -510,6 +510,69 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b09efa362c6051c75305b7891fea59e90229781169c6d4c5dcabda9430b1379a",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/opinion/prairie-chicken-bidens-latest-weapon-war-fossil-fuels.print",
+      "date": "2023-05-02",
+      "date_precision": "day",
+      "passage": "The listing is a direct attack on the economy of Kansas, which is home to over 70 percent of the lesser prairie chicken population. It will make it virtually impossible to drill any new oil wells.",
+      "note": "Fox News opinion column by Kris Kobach on the lesser prairie chicken listing and oil drilling, as Attorney General.",
+      "subjects": [
+        "oil drilling",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "41ac7bc6b232bafa26f795635b1a0f91825961e2a34d7c22898e5a0064a9c3e1",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/opinion/prairie-chicken-bidens-latest-weapon-war-fossil-fuels.print",
+      "date": "2023-05-02",
+      "date_precision": "day",
+      "passage": "The left’s war on fossil fuels knows no boundaries.",
+      "note": "Fox News opinion column by Kris Kobach on the lesser prairie chicken listing, as Attorney General.",
+      "subjects": [
+        "fossil fuels",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "586245baf215ebed557768a1487fd88d80124e900ff97725acbd718e6294fba1",
+      "kind": "own-words",
+      "url": "https://ag.ks.gov/media-center/news-releases/2023/01/31/ag-kris-kobach-announces-he-will-sue-biden-administration-over-lesser-prairie-chicken-rule",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "passage": "The Biden administration’s listing of this species will have a devastating impact on Kansas ranchers, Kansas oil producers, and Kansas wind farms.",
+      "note": "Kansas Attorney General's office release announcing intent to sue over the lesser prairie chicken rule, as Attorney General.",
+      "subjects": [
+        "oil production",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -619,6 +682,20 @@
       "found": 0,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kris Kobach\" Kansas Attorney General oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

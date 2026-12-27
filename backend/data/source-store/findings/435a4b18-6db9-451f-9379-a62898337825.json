@@ -1,6 +1,28 @@
 {
   "politician_id": "435a4b18-6db9-451f-9379-a62898337825",
-  "findings": [],
+  "findings": [
+    {
+      "id": "af4091a3b404ca7f03538096604e9519b9327b2d9a06fbcae26773182efca87e",
+      "kind": "own-words",
+      "url": "https://www.culvercity.gov/News/IOF-Settlement-Agreement",
+      "date": "2023-12-07",
+      "date_precision": "day",
+      "passage": "The City is pleased to announce the formalization of this momentous process through signing of the Settlement Agreement. We look forward to the transformation of our hillside area away from oil uses and the future use of this area as an integral part of our Culver City community,”",
+      "note": "Culver City news release on settlement with Sentinel Peak Resources ending Inglewood Oil Field operations, as Mayor.",
+      "subjects": [
+        "oil field closure",
+        "Inglewood Oil Field"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +94,21 @@
       "found": 0,
       "at": "2026-12-24T12:46:37.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Albert Vera\" Culver City California oil gas drilling energy production: finished",
+        "8 pages listed, 7 opened, 1 would not open",
+        "blocked: https://sierraclub.org/press-releases/2023/12/culver-city-and-sentinel-peak-agree-phase-out-dangerous-oil-field"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

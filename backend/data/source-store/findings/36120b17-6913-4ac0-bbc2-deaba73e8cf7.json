@@ -927,6 +927,88 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "18196cfa4c7998823a4e9060b4d2c08c211713d1c08c900578b575e3bc09bd3a",
+      "kind": "own-words",
+      "url": "https://www.scag.gov/about-the-office/news/ag-alan-wilson-moves-to-join-lawsuit-to-block-seismic-testing-and-offshore-drilling-off-sc-coast/",
+      "date": "2019-01",
+      "date_precision": "month",
+      "passage": "We understand the need to have a long-term, reliable energy supply. However, any comprehensive energy strategy must comply with the rule of law. While oil and gas exploration could bring in billions of dollars, doing it without adequate study and precautions could end up costing billions of dollars and cause irreversible damage to our economy and coast.",
+      "note": "South Carolina Attorney General's office release on joining suit against seismic testing and offshore drilling, as Attorney General.",
+      "subjects": [
+        "offshore drilling",
+        "seismic testing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9c146b706354d375f9159680d4c9504936559e0af79cf3fc5fd4d0f5628afb3a",
+      "kind": "own-words",
+      "url": "https://www.scag.gov/about-the-office/news/ag-wilson-applauds-president-trump-s-moratorium-on-offshore-exploration-and-drilling/",
+      "date": "2020-09",
+      "date_precision": "month",
+      "passage": "We had sued the federal government to protect South Carolina’s coast from oil and gas exploration and drilling.",
+      "note": "South Carolina Attorney General's office statement on the offshore drilling moratorium, as Attorney General.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "265668995cdb6a7270ea0ede4cceeb11bacbbee4d5208f564f3a3fa7e9cd68c2",
+      "kind": "own-words",
+      "url": "https://www.scag.gov/about-the-office/news/attorney-general-alan-wilson-supports-president-trump-s-efforts-to-unleash-american-energy-production-to-meet-growing-needs/",
+      "date": "2025-03",
+      "date_precision": "month",
+      "passage": "If we don’t start producing more electricity by expanding fossil fuel energy sources, large parts of this country won’t have the power they need for everyday life.",
+      "note": "South Carolina Attorney General's office release on a 23-state letter supporting expanded energy production, as Attorney General.",
+      "subjects": [
+        "fossil fuel production",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "11185dd3b08d22e67b6fe1b17e8f048e208c0542e32c28615dd200c6a3ff355e",
+      "kind": "own-words",
+      "url": "https://www.scag.gov/about-the-office/news/ag-alan-wilson-moves-to-join-lawsuit-to-block-seismic-testing-and-offshore-drilling-off-sc-coast/",
+      "date": "2019-01",
+      "date_precision": "month",
+      "passage": "We are challenging the legality of the federal government authorizing testing and drilling off South Carolina’s coast.",
+      "note": "South Carolina Attorney General's office release on lawsuit against offshore testing and drilling, as Attorney General.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1053,6 +1135,21 @@
       "found": 6,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Alan Wilson\" South Carolina Attorney General oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://www.scag.gov/about-the-office/news/attorney-general-wilson-cautiously-optimistic-about-federal-government-s-decision-to-halt-expansion-of-offshore-drilling/"
+      ],
+      "found": 4,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

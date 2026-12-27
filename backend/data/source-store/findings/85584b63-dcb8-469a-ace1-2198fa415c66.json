@@ -611,6 +611,28 @@
           "sha256": "b335c0960b6cba1e8e681d7288d16dc90352eac093b18e72ef6fcdfb061316c3"
         }
       }
+    },
+    {
+      "id": "3a7aa32e3c996d4dc157a688cd733aae786f5ea446775c7224bb0863f43351a2",
+      "kind": "own-words",
+      "url": "https://andersonobserver.com/news/observer-election-24-sc-rep-thomas-beach-house-dist-10",
+      "date": "2024-10-18",
+      "date_precision": "day",
+      "passage": "My solution is some combination of more gas pipelines, more nuclear reactors, more coal plants, and drilling in certain areas off the coast.",
+      "note": "His answer to Anderson Observer election questionnaire about energy needs, as candidate for SC House.",
+      "subjects": [
+        "offshore drilling",
+        "coal plants",
+        "gas pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -668,6 +690,20 @@
       "found": 0,
       "at": "2026-12-24T07:53:47.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Thomas Beach\" South Carolina state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

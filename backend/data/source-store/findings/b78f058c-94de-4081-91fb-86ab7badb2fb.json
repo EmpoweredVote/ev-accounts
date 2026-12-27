@@ -343,6 +343,48 @@
           "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
         }
       }
+    },
+    {
+      "id": "fd0ef28bde0f71d97df492449987468bf7df2c465c157d9daf501d2202a16eb6",
+      "kind": "own-words",
+      "url": "https://utahpolicy.com/archive/21644-mcadams-bipartisan-bill-seeks-fair-taxpayer-return-for-oil-and-gas-drilling-on-public-lands",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Taxpayers deserve a fair return for industry development of these resources. The revenue received is important non-tax revenue for states and rural counties. It also brings in significant amounts for a rural water projects fund",
+      "note": "Utah Policy, on his bill to raise federal onshore oil and gas royalties, as congressman.",
+      "subjects": [
+        "oil and gas royalties",
+        "public lands drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f9b9e7e921a197fca4b16d30c3c400837b0a03b91e5ac670b28689ff0cd7eb86",
+      "kind": "own-words",
+      "url": "https://utahpolicy.com/archive/21644-mcadams-bipartisan-bill-seeks-fair-taxpayer-return-for-oil-and-gas-drilling-on-public-lands",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This measure brings royalty and rental rates in line with what states such as Utah are charging, ensuring the public receives a fair return in exchange for allowing commercial companies to drill.",
+      "note": "Utah Policy, on royalty and rental rates for drilling on public lands, as congressman.",
+      "subjects": [
+        "oil and gas royalties",
+        "drilling rentals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -441,6 +483,20 @@
       "found": 6,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ben McAdams\" Utah Congress oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

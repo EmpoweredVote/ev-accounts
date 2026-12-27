@@ -170,6 +170,47 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "24b5c28fe013bef80b6361bcb11792a8563eb81f5dd9b3cd1a58cc664460a2ee",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/wp-content/uploads/2021/11/PM-2021-Legislative-Questionnaire_Edwards.pdf",
+      "date": "2021-10-11",
+      "date_precision": "day",
+      "passage": "5. Fossil Fuel Infrastructure. Do you oppose the expansion of gas pipelines in the state? YES",
+      "note": "Her answer on the Progressive Massachusetts legislative questionnaire, as state senate candidate, on gas pipelines.",
+      "subjects": [
+        "gas pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c9fd7fd59f34226d9da7dacd9697aab44fd0ced5180a79a51c084afbcdb7d099",
+      "kind": "own-words",
+      "url": "https://www.lydiaedwards.org/about",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "She co-sponsored legislation to divest Boston’s funds from fossil fuels, a years-long effort that culminated in a historic ordinance signed into law by Mayor Wu in 2021.",
+      "note": "Her own About page, as state senator, on co-sponsoring Boston fossil fuel divestment.",
+      "subjects": [
+        "fossil fuels",
+        "divestment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -356,6 +397,20 @@
       "found": 0,
       "at": "2026-12-24T09:30:30.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lydia Edwards\" Massachusetts state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

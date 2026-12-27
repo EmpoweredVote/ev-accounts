@@ -1,6 +1,49 @@
 {
   "politician_id": "0a0736c2-3e12-4296-9abe-d2b7a793c8b8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "99d5db56d4efb9cc5ecc86dc5fecf9837c292a9e148b2d9f33a6e77c41c37e4b",
+      "kind": "own-words",
+      "url": "https://treasurer.sc.gov/about-us/newsroom/loftis-joins-letter-warning-energy-dependence",
+      "date": "2022-04-11",
+      "date_precision": "day",
+      "passage": "The Russian invasion of Ukraine exposed just how detrimental international dependence on oil and gas has been for countries like Germany, whose commitment to green energy resulted in significant reliance on Russian oil and gas,",
+      "note": "Text of an April 2022 letter to the President co-signed with 26 other state financial officers, quoted on the State Treasurer's site, about energy dependence. Signed paper.",
+      "subjects": [
+        "energy independence",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "53ae0a4f43dcf6462e2c8d33a1d9ca19d66b6307d681cb16babdcda5571a1a27",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Curtis_Loftis#Campaign_themes",
+      "date": "2022-04",
+      "date_precision": "month",
+      "passage": "Instead of asking Americans to purchase electric vehicles—which is simply not an option for a great number of American families—government leaders should eliminate barriers to and expand development of these critical resources, bringing down the price of gas at the pump,",
+      "note": "Text of an April 2022 letter to the President co-signed by him and 26 other state financial officers, as quoted by Ballotpedia, about oil and gas development. Signed paper.",
+      "subjects": [
+        "oil and gas development",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -123,6 +166,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Curtis Loftis\" South Carolina Treasurer oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

@@ -20,6 +20,48 @@
         "fetched_at": "2026-12-24T09:05:28Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b07bd19383df20bdcf5dae889e0b5ec7f6a3d5af68a8d5c23f837e83714c7e49",
+      "kind": "own-words",
+      "url": "https://maryallenforcongress.com/priorities",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The current administration has further pulled back on regulations to protect our health, delaying regulation of coal ash and PFAs in drinking water, pulling back mercury and air toxin standards for power plants, and repealing methane emission standards for the oil and gas sector.",
+      "note": "Her congressional campaign site, Priorities page, on federal limits on coal and oil and gas.",
+      "subjects": [
+        "federal limits",
+        "oil and gas methane",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d89c1b69d9341c449bf2b1a9830d532c897cde80cc8b353f768c31c3b7585e26",
+      "kind": "own-words",
+      "url": "https://maryallenforcongress.com/priorities",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Our kids are missing school because of rising asthma rates linked to outdated, polluting coal plants in our backyards.",
+      "note": "Her congressional campaign site, Priorities page, on coal plants.",
+      "subjects": [
+        "coal plants"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -94,6 +136,20 @@
       "found": 0,
       "at": "2026-12-27T03:43:34Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mary Allen\" Evansville Indiana oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

@@ -21,6 +21,27 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c98e65a7763d9aa07e1d7e5325e3d8611f643eeca6ef1822e1465194a054f3ba",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Trever_Nehls#Campaign_themes",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I support President Trump’s agenda to unleash Texas oil, gas, and nuclear energy to restore full U.S. energy dominance. I will fight to end any remaining Biden anti-energy policies and focus on legislation that expands domestic production and cuts burdensome regulations that drive up gas prices for families.",
+      "note": "Candidate survey answer on Ballotpedia, energy independence, as candidate for Texas House.",
+      "subjects": [
+        "oil and gas production",
+        "regulations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -80,6 +101,20 @@
       "found": 1,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Trever Nehls\" Texas Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

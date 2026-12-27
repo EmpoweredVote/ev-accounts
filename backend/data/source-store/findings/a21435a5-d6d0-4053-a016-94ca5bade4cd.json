@@ -61,6 +61,27 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0d01a4d78ce5630a396e0833659e98b4e63da8174689df0a368650e318bff0ff",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/stefany-shaheen/running/2026-primary-us-house",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "No. And I think we need to, let me just say we have to fight this tooth and nail. The roadless rule that is threatening to be Returned in October later this month, could expose 200,000 acres of the White Mountain National Forest. It has not, can't go forward.",
+      "note": "Answer quoted on Citizens Count candidate page, asked if drilling, logging or mining should be expanded on public lands including the White Mountain National Forest, as candidate.",
+      "subjects": [
+        "drilling on public lands",
+        "White Mountain National Forest"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -105,6 +126,20 @@
       "found": 1,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Stefany Shaheen\" New Hampshire Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

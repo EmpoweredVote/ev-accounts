@@ -1,6 +1,27 @@
 {
   "politician_id": "1512eb0b-df87-4288-a598-0212d5520d02",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7634e4c94bdb72ee4c7771e1c8fea402da4688dbde97fa0992e2684913451540",
+      "kind": "own-words",
+      "url": "https://madisonbiz.com/wp-content/uploads/D2-Will-Ochowicz.pdf",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "passage": "I am also concerned about climate change, and the impact that fossil fuels have on climate change.",
+      "note": "Madison Common Council candidate questionnaire, answer on why seeking office, as candidate.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -88,6 +109,20 @@
       "found": 0,
       "at": "2026-12-27T02:55:51Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Will Ochowicz\" Madison Wisconsin oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

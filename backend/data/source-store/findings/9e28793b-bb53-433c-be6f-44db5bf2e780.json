@@ -1,6 +1,28 @@
 {
   "politician_id": "9e28793b-bb53-433c-be6f-44db5bf2e780",
-  "findings": [],
+  "findings": [
+    {
+      "id": "58b7401c775d8aff8a9a4c83012e0d53beab06dc9224793d5e3e7243a05b080a",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Eric_Jones_(California)#Campaign_themes",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I support holding oil and gas corporations accountable for their role in the climate crisis, ending fossil fuel subsidies, and reinvesting those funds into clean energy, wildfire mitigation, and climate resilience for impacted communities.",
+      "note": "Campaign issues text quoted on Ballotpedia, Big Oil section, as candidate; fossil fuel subsidies.",
+      "subjects": [
+        "fossil fuel subsidies",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -58,6 +80,20 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Eric Jones\" California Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

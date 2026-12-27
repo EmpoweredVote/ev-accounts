@@ -121,6 +121,90 @@
         "fetched_at": "2026-12-24T07:50:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a7b26d14eda057c5043f96d9a6b60c01abd7e063f5e64cfa4e95a4f7234db0f3",
+      "kind": "own-words",
+      "url": "https://bouldercounty.gov/news/boulder-county-commissioners-reject-lease-offer-for-open-space-mineral-rights-for-oil-and-gas-development/",
+      "date": "2022-11-02",
+      "date_precision": "day",
+      "passage": "The county has a long-time practice of not voluntarily leasing its mineral rights for development,",
+      "note": "Boulder County news release, as Commissioner, on leasing county-owned mineral rights for oil and gas.",
+      "subjects": [
+        "mineral leases",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e2a5dbd5a2c65050d8567089e6034198e6676ba2dda3fbbc566b31d8861b3bfa",
+      "kind": "own-words",
+      "url": "https://bouldercounty.gov/news/boulder-county-commissioners-reject-lease-offer-for-open-space-mineral-rights-for-oil-and-gas-development/",
+      "date": "2022-11-02",
+      "date_precision": "day",
+      "passage": "If the result of our decision is an application to force Boulder County to allow Extraction Oil & Gas to develop our mineral interests, we will fight that.",
+      "note": "Boulder County news release, as Commissioner, on forced pooling of county minerals for drilling.",
+      "subjects": [
+        "forced pooling",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b3981e761042803f7cb55916597b6c5893b8b3ed1432d10e026bc7a2a13d652b",
+      "kind": "own-words",
+      "url": "https://bouldercounty.gov/news/extraction-oil-gas-inc-suspends-blue-paintbrush-drilling-plans/",
+      "date": "2023-05-04",
+      "date_precision": "day",
+      "passage": "We are dedicated to protecting the property our taxpayers have purchased for conservation and to protecting the public health and safety and the environment from the impacts of oil and gas development and fossil fuel combustion.",
+      "note": "Boulder County news release, as Commissioner, on the Blue Paintbrush drilling plans.",
+      "subjects": [
+        "oil and gas development",
+        "open space"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b8a402fdc3fb894b1ce284c82ba31555d130b9dc25cfc9763cf88c9c9c0a452c",
+      "kind": "own-words",
+      "url": "https://bouldercounty.gov/news/new-legislation-protects-county-owned-minerals/",
+      "date": "2024-05-24",
+      "date_precision": "day",
+      "passage": "Finally, we are empowered to protect county-owned lands from the extraction of oil and gas the way the public wants us to be.",
+      "note": "Boulder County news release, as Commissioner, on SB24-185 and county-owned minerals.",
+      "subjects": [
+        "forced pooling",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -195,6 +279,20 @@
       "found": 0,
       "at": "2026-12-24T11:52:32.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Claire Levy\" Boulder County Colorado oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

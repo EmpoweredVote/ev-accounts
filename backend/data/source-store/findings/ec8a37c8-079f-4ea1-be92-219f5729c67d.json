@@ -22,6 +22,26 @@
         "fetched_at": "2026-12-27T02:02:44Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9dd4cf8c09cda8976f45f9ad55abde5067e6bc524acafa704896b5dfc05ce68b",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Matt_Weyer#Campaign_themes",
+      "date": "2026-07-25",
+      "date_precision": "day",
+      "passage": "We must protect our natural resources, including our water and marine resources, preserve critical agricultural lands, better manage tourism, improve our parks and public spaces, and reduce our reliance on fossil fuels.",
+      "note": "His campaign website text as quoted on Ballotpedia, as candidate, about reducing reliance on fossil fuels.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -155,6 +175,20 @@
       "found": 1,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Matt Weyer\" Honolulu Hawaii oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

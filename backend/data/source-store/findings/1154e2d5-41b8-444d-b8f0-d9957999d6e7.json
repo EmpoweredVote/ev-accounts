@@ -934,6 +934,46 @@
         "fetched_at": "2026-12-22T19:23:19.939Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "aa40207a477d448e87a3a59124216064b85c153651ab6e1454f3e4db341673a6",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2024/09/18/allred-takes-down-anti-fracking-group-endorsement/",
+      "date": "2024-09-18",
+      "date_precision": "day",
+      "passage": "We need an all-of-the-above energy strategy that keeps costs low and helps create a more reliable electric grid,",
+      "note": "Text of his Senate campaign website as quoted by Colorado Politics, about energy strategy.",
+      "subjects": [
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "271a84dcfedc2301220a4347c335ef9005f96d0f8ad8d5a16d2808ac40911079",
+      "kind": "own-words",
+      "url": "https://www.dailysignal.com/2024/09/06/frack-flopper-colin-allred-takes-pro-energy-stances-campaign-trail-but-voting-record-mixed/",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "Fracking is incredibly important for us,",
+      "note": "Daily Signal, quoting a campaign stop as U.S. Senate candidate, about fracking.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -950,6 +990,22 @@
       "found": 11,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Colin Allred\" Texas Congress oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://preview-prod.w.houstonchronicle.com/politics/texas/article/colin-allred-oil-and-gas-19656013.php",
+        "blocked: https://www.isidewith.com/candidates/colin-allred/policies/environmental/oil-drilling"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

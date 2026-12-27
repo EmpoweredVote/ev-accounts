@@ -906,6 +906,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3af63739e287a749ffadd89b2542f19f021dc6d8b710c0c749a38566ad1c3610",
+      "kind": "own-words",
+      "url": "https://www.house.leg.state.mn.us/members/profile/news/15517/36394",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This legislation will require the state’s utilities to use entirely carbon-free sources for electricity production by 2040.",
+      "note": "His legislative update on the Minnesota House site; as representative, about the 100% by 2040 electricity law.",
+      "subjects": [
+        "carbon-free electricity"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "06dcf130a7ee6bbb5dcf6ff68b25b9d7f6af422e876b92282e0ada17554cac73",
+      "kind": "own-words",
+      "url": "https://www.house.leg.state.mn.us/members/profile/news/15517/36394",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Scientists know climate change driven by fossil fuels is impacting our environment, infrastructure, and our health.",
+      "note": "Same update; as representative, about fossil fuels and climate.",
+      "subjects": [
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1046,6 +1086,22 @@
       "found": 0,
       "at": "2026-12-24T07:28:10.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Steve Elkins\" Minnesota state representative oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://ivoterguide.com/candidate/46074/race/12206/election/981",
+        "blocked: https://justfacts.votesmart.org/candidate/77012"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

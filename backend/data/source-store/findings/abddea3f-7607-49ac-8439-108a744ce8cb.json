@@ -1,6 +1,47 @@
 {
   "politician_id": "abddea3f-7607-49ac-8439-108a744ce8cb",
-  "findings": [],
+  "findings": [
+    {
+      "id": "715453407b123f34a1dc1db61bacd2bd59c444c1c7d4bf1fb329b0b2e7a43325",
+      "kind": "own-words",
+      "url": "https://www.irrc.state.pa.us/docs/3256/COMMENTS_PUBLIC/3256%2007-31-20%20CITY%20OF%20PHILADELPHIA.pdf",
+      "date": "2020-07-27",
+      "date_precision": "day",
+      "passage": "We respectfully request that DEP consider amending the rule to require all oil and gas facilities in the state to comply with these perfectly reasonable and cost-effective safety measures.",
+      "note": "Signed comment letter to Pennsylvania DEP on proposed rule on VOC emissions from oil and natural gas sources, as council member. Signed paper.",
+      "subjects": [
+        "oil and gas emissions rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5e2e62cb6a05d5d5b7e39001780c4e63a94d80d9a3f91abf381aa9372ae7f7e6",
+      "kind": "own-words",
+      "url": "https://www.irrc.state.pa.us/docs/3256/COMMENTS_PUBLIC/3256%2007-31-20%20CITY%20OF%20PHILADELPHIA.pdf",
+      "date": "2020-07-27",
+      "date_precision": "day",
+      "passage": "This rule, while moving the Commonwealth forward on reductions of toxic air pollutants. is too weak to effectively protect our most vulnerable residents.",
+      "note": "Signed comment letter to Pennsylvania DEP on proposed rule on VOC emissions from oil and natural gas sources, as council member. Signed paper.",
+      "subjects": [
+        "oil and gas emissions rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -119,6 +160,20 @@
       "found": 0,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Katherine Gilmore Richardson\" Philadelphia Pennsylvania oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

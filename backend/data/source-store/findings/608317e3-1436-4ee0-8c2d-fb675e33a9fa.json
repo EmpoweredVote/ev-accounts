@@ -1,6 +1,48 @@
 {
   "politician_id": "608317e3-1436-4ee0-8c2d-fb675e33a9fa",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5481892689503394faf7f4b02a2f79d884f227b786e04ec1fce34e58cd428ad2",
+      "kind": "own-words",
+      "url": "https://thebaynet.com/?p=774862",
+      "date": "2019-01-30",
+      "date_precision": "day",
+      "passage": "Our main concern is potential impacts offshore drilling may have on our waterfront and our watermen,",
+      "note": "Quoted in The BayNet on the county commissioners' resolution opposing offshore drilling, as commissioner president.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bcc0c0c449cc924f8a8031d842d04a055ff03146e50542a43926fe8ec8cda726",
+      "kind": "own-words",
+      "url": "https://thebaynet.com/?p=774862",
+      "date": "2019-01-30",
+      "date_precision": "day",
+      "passage": "Offshore drilling may require significant onshore infrastructure, such as pipelines or refineries, which would harm the character of Maryland’s coastline.",
+      "note": "Quoted in The BayNet on the county commissioners' resolution opposing offshore drilling, as commissioner president.",
+      "subjects": [
+        "offshore drilling",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -73,6 +115,20 @@
       "found": 0,
       "at": "2026-12-24T12:20:05.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"James Guy\" St. Mary's County Maryland oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

@@ -61,6 +61,48 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8c2e02b6dacf708eb12b4e6c2b040c2488ac623b6aebbd0eec78317be30dfbce",
+      "kind": "own-words",
+      "url": "https://benforstaterepma.com/accomplishments",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Following the State Legislature’s 2022 creation of a pilot program allowing 10 municipalities to ban fossil fuels in new construction, Councilor Ewen-Campen successfully passed a home rule petition to put Somerville on that list.",
+      "note": "Accomplishments page on his campaign site (third person), about a fossil fuel ban in new construction.",
+      "subjects": [
+        "fossil fuel ban",
+        "new construction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "710260c70b91f34b9651216e4f67192280d4c4d84d3f161c4c6b0a79d5011a38",
+      "kind": "own-words",
+      "url": "https://benforstaterepma.com/accomplishments",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "To achieve carbon neutrality, we will need to eliminate fossil fuel usage in new buildings - today, nearly 65% of Somerville’s fossil fuel emissions come from energy usage in buildings.",
+      "note": "Accomplishments page on his campaign site, about eliminating fossil fuel use in new buildings.",
+      "subjects": [
+        "fossil fuels",
+        "new buildings"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -134,6 +176,20 @@
       "found": 0,
       "at": "2026-12-24T12:23:04.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ben Ewen-Campen\" Somerville Massachusetts oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

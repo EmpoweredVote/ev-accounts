@@ -1,6 +1,49 @@
 {
   "politician_id": "575e5ae0-04b2-496c-b25d-27092e6e0b99",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6697f179480ca11c3861e9ec05997faf976db1e168c8517e82b6833f3241db23",
+      "kind": "own-words",
+      "url": "https://www.okenergytoday.com/2025/06/legislator-active-in-energy-efforts-announces-candidacy-for-corporation-commission",
+      "date": "2025-06-18",
+      "date_precision": "day",
+      "passage": "As Corporation Commissioner, I will fight every day to protect ratepayers, support our oil and gas and utility sectors, and ensure Oklahoma remains a national leader in energy production, economic development, and job creation.",
+      "note": "Quoted in Oklahoma Energy Today on announcing his run for Corporation Commission, about oil and gas and energy production.",
+      "subjects": [
+        "oil and gas",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "daac18f2b0b8d25b8da37e8527b3a757fbed919aeadbf1fca7af7fe88ef32aad",
+      "kind": "own-words",
+      "url": "https://www.okenergytoday.com/2025/08/boles",
+      "date": "2025-08-25",
+      "date_precision": "day",
+      "passage": "This bill most definitely changes current rules on the plugging of gas wells which was the purpose/intent of the bill.",
+      "note": "Quoted in Oklahoma Energy Today as a state representative and candidate, about SB132 on plugging idle gas wells.",
+      "subjects": [
+        "idle gas wells",
+        "plugging"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -58,6 +101,20 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brad Boles\" Oklahoma Corporation Commissioner oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

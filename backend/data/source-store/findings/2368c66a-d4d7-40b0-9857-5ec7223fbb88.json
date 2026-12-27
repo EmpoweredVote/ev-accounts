@@ -457,6 +457,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "443dab254d80f3992fc8ac49bbdb1831d4c61c783e6d11696ab8d78223ee54cd",
+      "kind": "own-words",
+      "url": "https://scsbc.org/?p=10459",
+      "date": "2017-10-11",
+      "date_precision": "day",
+      "passage": "I’m not here to endorse any industry or throw my support behind drilling, that’s not the purpose of my testimony today",
+      "note": "Quoted in news article on his testimony to a U.S. House subcommittee on offshore drilling, as state senator.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -527,6 +547,20 @@
       "found": 0,
       "at": "2026-12-24T07:53:57.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Stephen Goldfinch\" South Carolina state senator oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ],
   "set_aside": [

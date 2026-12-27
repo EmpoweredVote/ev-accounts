@@ -140,6 +140,47 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "00a46099953f83c843e1af67fec4cbbbdbcbd2bd222b46e78a654a6fe937441e",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Claire_Valdez#Campaign_themes",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Claire will fight to cut pollution and lower costs by winning a Green New Deal that puts working people in charge of our energy system.",
+      "note": "Campaign platform text quoted on Ballotpedia, livable planet section, as candidate.",
+      "subjects": [
+        "Green New Deal",
+        "fossil fuel pollution"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4091174b66f05d384b5dca8ee7889963b50981f8f64db9b837e8073692225456",
+      "kind": "own-words",
+      "url": "https://clairevaldezforcongress.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Donors like you will fuel this campaign, not AIPAC or the fossil fuel industry.",
+      "note": "Campaign site clairevaldezforcongress.com, on campaign funding and the fossil fuel industry.",
+      "subjects": [
+        "fossil fuel industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -199,6 +240,20 @@
       "found": 3,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Claire Valdez\" New York Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

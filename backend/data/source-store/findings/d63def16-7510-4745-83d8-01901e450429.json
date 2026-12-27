@@ -208,6 +208,27 @@
         "fetched_at": "2026-12-27T04:30:54Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8d8cb13cf1021f3bdd32723e481c1a0085460c7ce8fa0ec57827f619293f9d60",
+      "kind": "own-words",
+      "url": "https://www.boston.gov/departments/mayors-office/michelle-wu",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "She has divested City funds from fossil fuels and ended their use in all new City construction and major renovations; saved residents and businesses more than $230 million in energy costs through Boston’s Community Choice Electricity Program; secured funding for thousands of new jobs to protect Boston’s coastline; and doubled the number of trees planted on Boston’s streets every year.",
+      "note": "Mayor's office page on boston.gov (third person), about city funds and fossil fuels.",
+      "subjects": [
+        "fossil fuels",
+        "city construction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -294,6 +315,20 @@
       "found": 2,
       "at": "2026-12-27T04:30:54Z",
       "by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michelle Wu\" Boston Massachusetts oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }
