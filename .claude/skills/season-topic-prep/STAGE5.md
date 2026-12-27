@@ -96,6 +96,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   `--one-state` for lists that print no state code), read every line, and check the city; (3) file **one** finding per signer
   and letter with the deciding request as its passage: the store keeps one finding per signed paper, so a second passage
   replaces the first. A news story or a third party's list of signers is a lead, not the letter.
+  Read the filed quote alone before you go on: it must say what is asked, and for which place or fuel. The letter's subject line is
+  sometimes the best quote. The letter is one act; weigh it with the person's whole record (section 8, checks (c) and (d)).
   When many pages or agents fail in the same minutes, test the internet connection first: a page that failed because the Mac was
   offline is not "would not open". Delete those failures and fetch again before you count unread pages.
 - **Searching and coding are separate passes.** The searcher saves what it finds and decides nothing; the coder
@@ -1380,6 +1382,9 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    whole record, so the coder must too. (d) The quote filed for a letter carries its request by itself; a reader sees only that quote and
    the note. Fossil-fuels run 4 (2026-12-27: 103 of 111, mark 106) failed on both: one weak quote cost both signers drawn, and 28 share it.
    Count one token per 2.5 characters of a pack in the estimate, not one per 4.
+   A re-read of whole records (not the blind check itself) can print each bill as its agreed reading instead of its text, which
+   cuts the pack to a third. Then print the bill's title too, and any place it names: "closes a named offshore area" hid that the
+   area was off the person's own state (fossil-fuels step 37). Plant two or three invented people with known answers.
    A batch whose people have no vote on file cannot pass the automatic write check (it needs two roll calls compared). Leave them
    waiting and say so; do not add a person with votes only to pass it.
 1. **Draw the sample.** List the topic's own-words-only seats: codes with outcome `seated` and
