@@ -83,6 +83,11 @@ export function stripMargin(text: string): string {
     .join('\n');
 }
 
+/** The right margin column alone (headings, vote tallies), one margin line per line: what stripMargin leaves out. */
+export function marginText(text: string): string {
+  return layoutRows(text).flatMap((r) => (!r.blank && r.margin ? [r.margin] : [])).join('\n');
+}
+
 /** Join wrapped lines: a line ending in a hyphen after a letter or digit joins with no space ("Piedmont-" "Smith"). */
 function joinLines(lines: string[]): string {
   let s = '';
