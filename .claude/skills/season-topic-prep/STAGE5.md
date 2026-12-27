@@ -1291,6 +1291,10 @@ leaves files in `<stage5>/summaries/<batch>/`.
   A changed link changes the finding id, so the codes and drafts must be updated before the texts are assembled.
 - **Read the older pages** that the dry run of `topic-stage5-write.ts` names under "OLDER SEASON PLACED THEM". A council vote
   or signed act there that is not in our store holds the person: store the official record first.
+- **Look up every part of each sentence in the passage it cites** (abortion step 39, 2026-12-27: 161 sentences failed the first
+  round, mostly because the stored passage did not show one part of the sentence). Who decides ("voters"), how far it reaches
+  ("state health coverage" for one plan) and what the crime is must each stand in the passage. If one does not, store a longer
+  passage or drop the words. A near-unanimous vote to amend an old ban is not one of "several measures" against abortion.
 
 **When many people did the same thing** (ranked-choice-voting, 2026-12-22: 607 blanks, 41 bills), a script may write the
 draft from one sentence per bill that a person has read against the bill's text, with the name, year and citations filled
