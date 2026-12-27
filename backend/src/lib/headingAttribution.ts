@@ -20,9 +20,10 @@
  */
 import { parseHTML } from 'linkedom';
 import { normalizeText } from './researchVerifier.js';
+import { isRecordPage, recordAttribution } from './recordSpeaker.js';
 
 export interface AttributionNames { fullName: string; lastName: string; aliases?: string[] }
-export type Attribution = { ok: true; by: 'section' | 'title' | 'form' } | { ok: false; why: string };
+export type Attribution = { ok: true; by: 'section' | 'title' | 'form' | 'record' } | { ok: false; why: string };
 
 export interface Line { text: string; heading: number; bold: boolean; caption: boolean; credit: boolean }
 
@@ -247,7 +248,12 @@ export function createHeadingCheck(
   fetchHtml: (url: string) => Promise<string>,
 ): (url: string, span: string, pageText: string, names: AttributionNames) => Promise<Attribution> {
   const pages = new Map<string, Promise<Line[] | { why: string; pdf: boolean }>>();
+  const records = new Map<string, Promise<string>>();
   return async (url, span, pageText, names) => {
+    if (isRecordPage(url)) {  // the Congressional Record: its speaker labels, never its headings
+      if (!records.has(url)) records.set(url, fetchHtml(url));
+      try { return recordAttribution(await records.get(url)!, span, names); } catch (e: any) { return { ok: false, why: String(e?.message ?? e) }; }
+    }
     if (!pages.has(url)) pages.set(url, fetchHtml(url).then(pageLines).catch((e: any) => ({ why: String(e?.message ?? e), pdf: e?.code === 'not_html' && /pdf/i.test(String(e?.message)) })));
     const page = await pages.get(url)!;
     if (Array.isArray(page)) return headingAttribution(page, span, names);

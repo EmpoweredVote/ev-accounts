@@ -1752,6 +1752,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "cc9c5d46b6a762b8a7947ed5dc588ea67ba477fdccedc4292cbef230c36a3999",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-02-12/html/CREC-2024-02-12-pt1-PgS859-9.htm",
+      "date": "2024-02-12",
+      "date_precision": "day",
+      "passage": "Unfortunately, President Biden won the Presidency, and he made good on that promise.",
+      "note": "On the Senate floor (Congressional Record). On immigration.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:26:08.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "95f7abb170d7b512e639b51e6b4a5b547091495074403d17aaeffb09b5842b62",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-03-18/html/CREC-2026-03-18-pt1-PgS1162.htm",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "passage": "They took advantage of that situation and literally doubled the number of absentee ballots while--certainly in my State, the State of Wisconsin, there were all kinds of irregularities in terms of ballots being cured by election clerks, which is not lawful, balloting in the park, improper assisting of seniors in nursing homes. There were all kinds of irregularities that in the end were never adjudicated. Like some of the court cases in the 2020 election, they were just thrown out of court, dismissed, because, let's face it, our judicial system really doesn't want to get involved in elections. I don't fault them for that, but it is just the reality of the situation.",
+      "note": "On the Senate floor (Congressional Record). On the SAVE America Act.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:26:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

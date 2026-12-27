@@ -1151,6 +1151,26 @@
           "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
         }
       }
+    },
+    {
+      "id": "ab7d0c99ce0a1fedaa9def09a7327dee98ef28199fe59c5516d7c60e855dce63",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-11-20/html/CREC-2025-11-20-pt1-PgH4823.htm",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "These are Senators who may have had knowledge or even participated in efforts to overturn the 2020 Presidential election.",
+      "note": "On the House floor (Congressional Record). On a law that lets eight senators claim money because their records were searched.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:26:17.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
