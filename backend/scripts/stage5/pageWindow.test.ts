@@ -1,0 +1,33 @@
+import { createRequire } from 'node:module';
+import { describe, expect, it } from 'vitest';
+
+const { parseArgs, looksUnfinished, manifestLine } = createRequire(import.meta.url)('./page_window.cjs');
+
+const ID = '1f6efcdf-be32-42d5-82c9-cabd050085d1';
+const FOR = ['--topic', 'fossil-fuels', '--people', ID];
+
+describe('page_window', () => {
+  it('reads one address and an absolute folder', () => {
+    expect(parseArgs(['open', '01-page', 'https://example.org/a', '--out', '/tmp/x', '--port', '9400', ...FOR])).toMatchObject({ cmd: 'open', name: '01-page', url: 'https://example.org/a', out: '/tmp/x', port: 9400 });
+  });
+  it.each([
+    [['open', '01', 'https://example.org/a', '--out', '/tmp/x']],
+    [['open', '01', 'https://example.org/a', '--out', '/tmp/x', '--topic', 'fossil-fuels', '--people', 'nobody']],
+    [['open', '01', 'https://example.org/a', ...FOR]],
+    [['open', '01', 'https://example.org/a', '--out', 'relative', ...FOR]],
+    [['open', '../01', 'https://example.org/a', '--out', '/tmp/x', ...FOR]],
+    [['open', '01', 'example.org', '--out', '/tmp/x', ...FOR]],
+    [['window']],
+    [['window', '--profile', '../shared']],
+    [['loop', 'list.tsv']],
+    [['open', '01', 'https://example.org/a', '--out', '/tmp/x', ...FOR, '--all', 'yes']],
+  ])('refuses %j', (args) => { expect(() => parseArgs(args)).toThrow(); });
+  it('writes the manifest line saved_pages.py takes', () => {
+    expect(manifestLine('/tmp/x/01.txt', { people: `${ID}, ${ID}`, topic: 'guns' }, 'https://example.org/a', '2026-12-27')).toBe(`/tmp/x/01.txt\thttps://example.org/a\t${ID} ${ID}\tguns\topened in a visible browser window (page_window.cjs)\t2026-12-27\n`);
+  });
+  it('waits longer for a 202 or a page with almost no text, and not for a full page', () => {
+    expect(looksUnfinished(202, 5000)).toBe(true);
+    expect(looksUnfinished(200, 12)).toBe(true);
+    expect(looksUnfinished(200, 5000)).toBe(false);
+  });
+});
