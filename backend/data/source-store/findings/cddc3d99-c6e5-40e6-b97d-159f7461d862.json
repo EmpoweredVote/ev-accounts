@@ -1,6 +1,53 @@
 {
   "politician_id": "cddc3d99-c6e5-40e6-b97d-159f7461d862",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6cd680fb9407a09154c5d7569098e05b522fed3a811fd2ecea2e3bd442a4a437",
+      "kind": "own-words",
+      "url": "https://www.wlrn.org/news/2018-04-22/fort-lauderdale-mayor-dean-trantalis-on-the-wave-gun-shows-and-public-service",
+      "date": "2018-04-22",
+      "date_precision": "day",
+      "passage": "I had been advocating for the gun show to not be operating their shows for many years. It wasn't just because of what happened at the Marjory Stoneman Douglas High School - that just triggered the movement even further. You know, no one is saying that you can't own or sell guns in Fort Lauderdale. It's just that, you know, having it operate in the middle of a playground and where families come. It just was not the appropriate place. We shouldn't have to wait for someone to be hurt or killed before we take action.",
+      "note": "Interview as Fort Lauderdale mayor on ending gun shows at the city-owned War Memorial Auditorium",
+      "subjects": [
+        "gun shows",
+        "gun sales",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)",
+        "fetched_at": "2026-12-27T02:55:51Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9fd03344c27dc5d7e52c86f68cdb6726b19663089e0ff95eb1b6096e3bd49887",
+      "kind": "record",
+      "url": "https://www.usmayors.org/wp-content/uploads/2023/04/USCM-FINAL-FINAL-Mayors-Letter-on-Gun-Safety-Legislation-to-Congress-041923.pdf",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "passage": "to ban assault weapons and large capacity magazines and to strengthen the background check system, bills that could have prevented what happened in Louisville and Nashville",
+      "act": "signed",
+      "motion": "Signed an open letter from mayors to Congress (U.S. Conference of Mayors, 2023-04-19) as Mayor of Fort Lauderdale, FL: it urges Congress to immediately pass legislation to do this.",
+      "note": "Signed an open letter from mayors to Congress (U.S. Conference of Mayors, 2023-04-19) as Mayor of Fort Lauderdale, FL: it urges Congress to immediately pass legislation to do this.",
+      "subjects": [
+        "assault weapons ban",
+        "magazine limits",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)",
+        "fetched_at": "2026-12-27T02:55:51Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +119,21 @@
       "found": 0,
       "at": "2026-12-24T11:01:16.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 14 pages listed, 6 opened and read, 8 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T02:55:51Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)"
     }
   ]
 }

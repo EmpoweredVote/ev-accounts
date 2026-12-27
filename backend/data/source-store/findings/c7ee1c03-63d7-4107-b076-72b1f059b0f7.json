@@ -1,6 +1,30 @@
 {
   "politician_id": "c7ee1c03-63d7-4107-b076-72b1f059b0f7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "bfe18080fddec93a40cc1c7230b1ac3e22cf81c12719fafbd53ccc805eb16588",
+      "kind": "record",
+      "url": "https://www.nlc.org/wp-content/uploads/2022/06/National-League-of-Cities-Open-Letter-to-Congress-PDF-Final-1.pdf",
+      "date": "2022-06-08",
+      "date_precision": "day",
+      "passage": "Requiring a waiting period of up to 30 days for the purchase or transfer of all guns so that local police agencies may check the criminal and mental health status of purchasers; 3. Banning the manufacture, sale, importation, or transfer of all automatic and semi-automatic assault- type weapons",
+      "act": "signed",
+      "motion": "Signed, by name with the city, an open letter from local elected officials to Congress (National League of Cities, 2022-06-08): it calls on Congress to quickly enact stronger laws by nine steps; these are the second and ",
+      "note": "Signed, by name with the city, an open letter from local elected officials to Congress (National League of Cities, 2022-06-08): it calls on Congress to quickly enact stronger laws by nine steps; these are the second and third.",
+      "subjects": [
+        "assault weapons ban",
+        "waiting periods"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)",
+        "fetched_at": "2026-12-27T02:55:51Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -73,6 +97,21 @@
       "found": 0,
       "at": "2026-12-23T23:44:32.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 7 pages listed, 4 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T02:55:51Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)"
     }
   ]
 }
