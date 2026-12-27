@@ -3049,6 +3049,48 @@
         "fetched_at": "2026-10-29T19:01:14.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "371558e02c6fb951e4a23730765e905baa2b305b78b719f28f2026d84d60dff6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/2824",
+      "date": "2014-03-25",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "HR 2824, on passage",
+      "note": "HR 2824 (Preventing Government Waste and Protecting Coal Mining Jobs in America): yea, 229-192. From our vote records, compared with the House Clerk (roll call 141, 2014). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "puts an older, looser coal-mining stream rule in place of a newer one"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 19 (head)",
+        "fetched_at": "2026-12-27T05:32:29Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "415388bb1dc6989506619e46fb83d5065ba932c697c9150e04b1a634fec9e1e2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/1644",
+      "date": "2016-01-12",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HR 1644, on passage",
+      "note": "HR 1644 (STREAM Act): nay, 235-188. From our vote records, compared with the House Clerk (roll call 42, 2016). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "delays a stricter coal-mining stream rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 19 (head)",
+        "fetched_at": "2026-12-27T05:32:29Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
