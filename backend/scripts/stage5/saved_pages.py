@@ -238,6 +238,9 @@ def sync(root, research, a):
     if waiting(root) and deliver(root, research, []): return 1
     if waiting(root): return 1
     if not a.lists: print('nothing waits'); return 0
+    gate = open(os.path.join(root, '.sync-lists'), 'w')   # on 2026-12-27 two sessions sent the same 40,000 lines side by side
+    try: fcntl.flock(gate, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError: print('another session is comparing the lists now: waiting for it, then sending what is left', flush=True); fcntl.flock(gate, fcntl.LOCK_EX)
     store = ps.open_store(); todo = missing_lines(root, store.held())
     todo = todo[:a.limit] if a.limit else todo
     print(f'{len(todo)} list lines are not in the store', flush=True); new, bad = 0, []

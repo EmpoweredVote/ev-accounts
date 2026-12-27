@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "homelessness-response Stage 5 places search",
         "fetched_at": "2026-12-22T23:55:00Z",
-        "method": "unrecorded"
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "saved-pages/4001dd92bc2789b4224a6dd54a0df5a51ffd7341e21728f1d469dd85098825c9",
+          "sha256": "4001dd92bc2789b4224a6dd54a0df5a51ffd7341e21728f1d469dd85098825c9"
+        }
       }
     },
     {
@@ -61,7 +65,11 @@
       "provenance": {
         "fetched_by": "person-pages, re-read of saved pages (step 10)",
         "fetched_at": "2026-12-24T11:59:23Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d869fe3a1ff764a5d4ff21097ee2f9dc5dab7df728c48f54b2209a1eefcc32d9",
+          "sha256": "d869fe3a1ff764a5d4ff21097ee2f9dc5dab7df728c48f54b2209a1eefcc32d9"
+        }
       }
     },
     {
@@ -82,7 +90,11 @@
       "provenance": {
         "fetched_by": "fossil-fuels Stage 5 step 23 search",
         "fetched_at": "2026-12-27T08:37:17.413Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b39b44b9f31e831728df2f568ee002c5f7aaa488c5d5002d2af72edb5db73883",
+          "sha256": "b39b44b9f31e831728df2f568ee002c5f7aaa488c5d5002d2af72edb5db73883"
+        }
       }
     }
   ],

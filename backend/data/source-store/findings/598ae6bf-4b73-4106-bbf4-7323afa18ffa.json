@@ -220,7 +220,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-05T22:08:22.809Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4b4167e9bdc7dcbeb53c303f918b7d25459530415a929ff8b0c1e74ef2239f69",
+          "sha256": "4b4167e9bdc7dcbeb53c303f918b7d25459530415a929ff8b0c1e74ef2239f69"
+        }
       }
     },
     {
@@ -306,7 +310,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (abortion step 17)",
         "fetched_at": "2026-12-24T08:17:10Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ab83205909e79ae942120ce5392a75961b4e2e427dd86bd3fc58c4e42d989ed2",
+          "sha256": "ab83205909e79ae942120ce5392a75961b4e2e427dd86bd3fc58c4e42d989ed2"
+        }
       }
     }
   ],

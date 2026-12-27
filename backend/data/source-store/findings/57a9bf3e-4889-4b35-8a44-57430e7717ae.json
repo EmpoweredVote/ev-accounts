@@ -360,7 +360,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-23T22:39:12.297Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5775ef83b277a5b2a958bb825bfd65d9299fb35d57377a180a018fecaadec8da",
+          "sha256": "5775ef83b277a5b2a958bb825bfd65d9299fb35d57377a180a018fecaadec8da"
+        }
       }
     },
     {
@@ -406,7 +410,11 @@
       "provenance": {
         "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
         "fetched_at": "2026-12-24T05:15:00.000Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3ce6616671c95730d4f04f8d607656402cab96aeae3594c57ee0cdd6855f9e67",
+          "sha256": "3ce6616671c95730d4f04f8d607656402cab96aeae3594c57ee0cdd6855f9e67"
+        }
       }
     },
     {
@@ -485,7 +493,11 @@
       "provenance": {
         "fetched_by": "border-security, pages opened by hand with the runner present (step 41)",
         "fetched_at": "2026-12-27T18:39:07Z",
-        "method": "browser"
+        "method": "browser",
+        "saved_copy": {
+          "path": "saved-pages/05bccf792090c4bd1e29c5178cd06130778ec0a8f65bfa15f048e5edb33c27c6",
+          "sha256": "05bccf792090c4bd1e29c5178cd06130778ec0a8f65bfa15f048e5edb33c27c6"
+        }
       }
     }
   ],

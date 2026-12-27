@@ -1824,7 +1824,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (2020-election step 47)",
         "fetched_at": "2026-12-23T08:13:41.000Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e9d7a6451470e6b87d5f03629cfe6624fc836a01c00e4a9314f4fc8c09833087",
+          "sha256": "e9d7a6451470e6b87d5f03629cfe6624fc836a01c00e4a9314f4fc8c09833087"
+        }
       }
     },
     {
@@ -1844,7 +1848,11 @@
       "provenance": {
         "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
         "fetched_at": "2026-12-27T01:26:19.000Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/605d89f6b41063ebc88cb2a9f6303a3fe0a9989bf7be4297e7bd18416c78f524",
+          "sha256": "605d89f6b41063ebc88cb2a9f6303a3fe0a9989bf7be4297e7bd18416c78f524"
+        }
       }
     }
   ],
