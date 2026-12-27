@@ -1,6 +1,29 @@
 {
   "politician_id": "570c385b-469f-4951-af6c-d6f6960d1279",
-  "findings": [],
+  "findings": [
+    {
+      "id": "774f15dda431d12ba0f4791918812210836626466f94999cb59f216d3b3cb201",
+      "kind": "record",
+      "url": "https://www.usmayors.org/gun-violence/",
+      "date": "2019-08-08",
+      "date_precision": "day",
+      "passage": "We urge you to call the Senate back to session now to take up and pass these bills to help reduce gun violence and the terrible toll it takes in our cities and our nation.",
+      "act": "signed",
+      "motion": "Signed, by name as Mayor of Calabasas, CA, a letter from mayors to the Senate leaders (U.S. Conference of Mayors, 2019-08-08): it urges the Senate to pass H.R. 8, to require a background check for all gun purchases, and ",
+      "note": "Signed, by name as Mayor of Calabasas, CA, a letter from mayors to the Senate leaders (U.S. Conference of Mayors, 2019-08-08): it urges the Senate to pass H.R. 8, to require a background check for all gun purchases, and H.R. 1112, to lengthen the time to finish a check from three to 10 business days.",
+      "subjects": [
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, signers of the mayors' letters of 2019 and 2021 matched to the roster (step 68)",
+        "fetched_at": "2026-12-27T14:01:37Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -86,6 +109,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "signature lists of three letters of the U.S. Conference of Mayors on background checks: 2019-08-08, 2019-10-28 and 2021-04-13"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:01:37Z",
+      "by": "gun-policy Stage 5, signers of the mayors' letters of 2019 and 2021 matched to the roster (step 68)"
     }
   ]
 }
