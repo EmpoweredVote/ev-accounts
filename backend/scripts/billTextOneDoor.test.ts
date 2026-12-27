@@ -43,6 +43,7 @@ const MAY_FETCH: Record<string, string> = {
   "backend/scripts/stage5/openstates/extract.py": "names the monthly dump in its help text",
   "backend/scripts/stage5/openstates/me-member-lists.ts": "Maine member lists",
   "backend/scripts/stage5/page_store.py": "web pages read for research (npm run page), never a bill text",
+  "backend/scripts/stage5/page_window.cjs": "one page at a time in a visible browser, opened with the runner (STAGE5.md section 9)",
   "backend/scripts/stage5/pdf_pages.py": "the cited PDF itself, to show a reader can open it",
   "backend/scripts/stage5/record_speeches.py": "speeches in the Congressional Record (govinfo.gov), no bill texts",
   "backend/scripts/stage5/state_legiscan.py": "the cited vote page, for its tally",

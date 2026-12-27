@@ -4,12 +4,14 @@
  * (STAGE5.md section 9, "Open them together"). Use it when the shared Playwright browser belongs to another session.
  *
  *   node scripts/stage5/page_window.cjs window --profile <name> [--port 9328]      keep running (background); opens nothing by itself
- *   node scripts/stage5/page_window.cjs open <file name> <address> --out <abs dir> [--port] [--keep <host>]
- *   node scripts/stage5/page_window.cjs pdf  <file name> [address] --out <abs dir> [--port] [--keep <host>]
+ *   node scripts/stage5/page_window.cjs open <file name> <address> --out <abs dir> --topic <key> --people "<id> <id>" [--port] [--keep <host>]
+ *   node scripts/stage5/page_window.cjs pdf  <file name> [address] --out <abs dir> --topic <key> --people "<id> <id>" [--port] [--keep <host>]
+ *   npm run page -- save --manifest <abs dir>/manifest.tsv          then: the pages go to the one store (saved_pages.py)
  *
  * open: goes to ONE address and saves .html, .txt and .png (.pdf when the answer is a PDF). A page that answers 202, or
  *       that has almost no text, gets up to 20 seconds more before it is read: some sites answer 202 while they load.
  * pdf:  saves the PDF the open page shows (its viewer frame, or an address on the same site), fetched from inside the page.
+ * Both add a line to <out>/manifest.tsv (file, address, people, topic, how, date), the list saved_pages.py takes.
  * --keep <host>: never use the tab that shows this site (for example a page the runner is working on).
  * It never answers a "prove you are human" page and never loops over a list: that is the runner's to do or to leave.
  */
@@ -34,7 +36,7 @@ function parseArgs(argv) {
     const a = argv[i];
     if (!a.startsWith('--')) { o.rest.push(a); continue; }
     const k = a.slice(2), v = argv[++i];
-    if (!['profile', 'port', 'out', 'keep'].includes(k) || v === undefined) throw new Error(`unknown or empty option ${a}`);
+    if (!['profile', 'port', 'out', 'keep', 'topic', 'people'].includes(k) || v === undefined) throw new Error(`unknown or empty option ${a}`);
     o[k] = k === 'port' ? Number(v) : v;
   }
   const [cmd, name, url] = o.rest;
@@ -42,9 +44,20 @@ function parseArgs(argv) {
   else if (cmd === 'open' || cmd === 'pdf') {
     if (!name || !/^[\w.-]+$/.test(name)) throw new Error(`${cmd} needs a plain file name`);
     if (!o.out || !path.isAbsolute(o.out)) throw new Error(`${cmd} needs --out <absolute folder>`);
+    if (!o.topic || !/[0-9a-f]{8}-/.test(o.people || '')) throw new Error(`${cmd} needs --topic and --people <ids>: a page saved without them is lost to the other topics`);
     if (cmd === 'open' && !/^https?:\/\//.test(url || '')) throw new Error('open needs one address');
   } else throw new Error('usage: page_window.cjs window|open|pdf (see the header)');
   return { cmd, name, url, ...o };
+}
+
+/** One line for saved_pages.py: the file with readable words, the address, whom it is for, how and when it was read. */
+function manifestLine(file, a, address, today) {
+  return [file, address, a.people.trim().split(/[\s,]+/).join(' '), a.topic, 'opened in a visible browser window (page_window.cjs)', today].join('\t') + '\n';
+}
+function toManifest(file, a, address) {
+  const m = path.join(a.out, 'manifest.tsv');
+  if (!fs.existsSync(m)) fs.writeFileSync(m, 'file\turl\tpeople\ttopic\thow\tdate\n');
+  fs.appendFileSync(m, manifestLine(file, a, address, new Date().toLocaleDateString('sv')));
 }
 
 async function textOf(page) {
@@ -72,6 +85,7 @@ async function main() {
     let text = await textOf(p), waited = 0;
     while (!/pdf/.test(type) && looksUnfinished(waited ? 200 : r && r.status(), text.trim().length) && waited < 20) { await p.waitForTimeout(4000); waited += 4; text = await textOf(p); }
     fs.writeFileSync(out + '.html', await p.content().catch(() => '')); fs.writeFileSync(out + '.txt', text);
+    if (fs.existsSync(out + '.pdf') || text.trim()) toManifest(fs.existsSync(out + '.pdf') ? out + '.pdf' : out + '.txt', a, a.url);
     await p.screenshot({ path: out + '.png' }).catch(() => {});
     console.log(JSON.stringify({ status: r && r.status(), type, final: p.url(), title: await p.title().catch(() => ''), chars: text.trim().length, waited, err }));
   } else {
@@ -82,10 +96,10 @@ async function main() {
     }, a.url);
     const buf = Buffer.from(r.body, 'base64'); console.log(r.status, r.type, buf.length, r.address);
     if (buf.slice(0, 4).toString() !== '%PDF') { console.log('NOT A PDF, nothing saved:', buf.slice(0, 200).toString()); process.exit(1); }
-    fs.writeFileSync(out + '.pdf', buf);
+    fs.writeFileSync(out + '.pdf', buf); toManifest(out + '.pdf', a, r.address);
   }
   process.exit(0);
 }
 
-module.exports = { parseArgs, looksUnfinished, loadPlaywright };
+module.exports = { parseArgs, manifestLine, looksUnfinished, loadPlaywright };
 if (require.main === module) main().catch((e) => { console.log('FAILED', e.message.slice(0, 400)); process.exit(1); });
