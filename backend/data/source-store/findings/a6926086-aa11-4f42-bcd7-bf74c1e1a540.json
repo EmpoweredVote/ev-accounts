@@ -1,6 +1,27 @@
 {
   "politician_id": "a6926086-aa11-4f42-bcd7-bf74c1e1a540",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0ceb83a5f17f9db23dbde564546d93c93f1b62cb1b9aea14f4953b1fc9ad10f8",
+      "kind": "own-words",
+      "url": "https://secure.actblue.com/donate/voteforamyoliver",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Ensuring Hoosiers have access to a full range of reproductive healthcare services.",
+      "note": "Own fundraising page as a candidate for the Indiana House, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

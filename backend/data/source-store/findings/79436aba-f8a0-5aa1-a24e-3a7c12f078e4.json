@@ -1,6 +1,27 @@
 {
   "politician_id": "79436aba-f8a0-5aa1-a24e-3a7c12f078e4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b08ef48b9d33da1a10a2a404456295bd219ab7e5ab6da139224a71d0672f7cab",
+      "kind": "own-words",
+      "url": "https://ashleyforfloridahouse.com/healthcare",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Repeal the six-week abortion ban and write the right to abortion straight into Florida law. [...] file a joint resolution for a renewed constitutional amendment and a statutory Right to Reproductive Freedom Act (the path Minnesota, New Mexico, and Oregon used in 2023).",
+      "note": "Own campaign website as a candidate for the Florida House, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

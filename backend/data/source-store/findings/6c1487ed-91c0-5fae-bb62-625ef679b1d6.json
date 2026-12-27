@@ -1,6 +1,27 @@
 {
   "politician_id": "6c1487ed-91c0-5fae-bb62-625ef679b1d6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e6d8dfcd60091c6e6d972a620f2de820d1a160fbedf4ce8713e28ec04d74aaf5",
+      "kind": "own-words",
+      "url": "https://aquamarine-clam-963221.hostingersite.com/#priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Stand for pro-life principles",
+      "note": "Own campaign website as a candidate for the North Dakota House, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

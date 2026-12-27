@@ -1,6 +1,27 @@
 {
   "politician_id": "f42d0120-f51e-451c-b79e-2a7db2aec953",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1fc889513f996755d771b323c2a0a02b6d7cbea27903c924034f03922df5434c",
+      "kind": "own-words",
+      "url": "https://www.beckynicholsforassembly.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will work to increase and protect access to affordable, high-quality healthcare, reproductive rights",
+      "note": "Own campaign website as a candidate for the Wisconsin Assembly, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

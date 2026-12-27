@@ -1,6 +1,27 @@
 {
   "politician_id": "fb2c4c3e-5384-5455-8798-768156558b68",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8fabd44f1b4425ce93c9bdbb9774e3512d3a1cce09dbf2a2303c9cae91abe91a",
+      "kind": "own-words",
+      "url": "https://bradforpa.com/issues/healthcare",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Work to codify Women’s reproductive rights into the Pennsylvania Constitution.",
+      "note": "Own campaign website as a candidate for the Pennsylvania House, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

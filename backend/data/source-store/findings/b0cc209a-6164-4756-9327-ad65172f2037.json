@@ -1,6 +1,27 @@
 {
   "politician_id": "b0cc209a-6164-4756-9327-ad65172f2037",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7f62966b59948eef1d3f2bd8e8938f102d0c11a00dce881aef9775f8ff5bd3fe",
+      "kind": "own-words",
+      "url": "https://brooksformaryland.org/issues/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We must protect access to reproductive healthcare, including a patient's right to an abortion",
+      "note": "Own campaign website as a candidate for the Maryland House of Delegates, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

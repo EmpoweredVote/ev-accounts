@@ -183,6 +183,50 @@
         "fetched_at": "2026-12-24T04:56:42.218Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "daa83a38d22349d42dbe7a41c10fd42e184df09812ef456b09f4bbccf8ab2119",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H192v3.pdf",
+      "date": "2025-09-22",
+      "date_precision": "day",
+      "passage": "do not want their tax dollars subsidizing abortions [...] Disenroll Planned Parenthood Federation of America, Inc., and associated entities as Medicaid providers.",
+      "act": "nay",
+      "motion": "Voted no on the final passage of House Bill 192 in the Senate, 28 to 20",
+      "note": "Voted no on House Bill 192 in the Senate on 2025-09-22 (28 to 20), which bars Planned Parenthood from the state’s Medicaid program.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4764b14d4824bca684c9d73ba59e28ae05535661a16f0f8cb23b5957047e44a5",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S247v1.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "AN ACT REDIRECTING FUNDS APPROPRIATED TO THE DEPARTMENT OF HEALTH AND HUMAN SERVICES, DIVISION OF PUBLIC HEALTH, FOR CRISIS PREGNANCY CENTERS TO INSTEAD BE USED TO SUPPORT THE EXPANSION OF EVIDENCE-BASED MATERNAL AND INFANT HEALTH PROGRAMS",
+      "act": "sponsor",
+      "motion": "Sponsor or co-sponsor of Senate Bill 247 of 2025",
+      "note": "Sponsor or co-sponsor of Senate Bill 247 of 2025, which would move state money from crisis pregnancy centers to health programs for mothers and infants.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
