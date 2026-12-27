@@ -1,6 +1,31 @@
 {
   "politician_id": "856009a9-d2f9-4984-bbe9-76c261c72f94",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b01c423b7677dd9e989923452daa8bd97a720ea83ebc81feb7f63db25b2bf027",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/incumbent-faces-challenger-indiana-district-132200397.html",
+      "date": "2022-10-26",
+      "date_precision": "day",
+      "passage": "He said he is \"glad\" the legislation was passed, \"but it's not perfect.\" [...] \"They were in a time crunch, but I would like to see in the future, if we are going to pass that pro-life legislation, I think we also need to recognize that we also need to supplement that with adoptions and look into that system and see how we can make that more effective,\" Hawkins said.",
+      "note": "Interview with a local newspaper as a candidate for the Indiana House in 2022. The words \"pro-life\", \"glad\" and \"but it's not perfect\" and the last quotation are the candidate's own; the rest is the reporter's sentence. The legislation is Indiana's 2022 law, which bans abortion with exceptions for rape, incest, a fatal condition of the fetus, and risk to the mother's life or serious risk to health. The reporter, not the candidate, says that the candidate supports the exceptions in it. Page opened with Chris present.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 43 (own words on pages opened with Chris present)",
+        "fetched_at": "2026-12-27T22:29:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/pages-opened-2026-12-27b/245-in-yahoo-hawkins.txt",
+          "sha256": "c4d265ed86f1fc17825315bcd22df92a6a6c249abd793e10c8762f9358f55772"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
