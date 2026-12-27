@@ -1,6 +1,31 @@
 {
   "politician_id": "22b63306-1c9d-50b3-810d-f3f1c8adf750",
-  "findings": [],
+  "findings": [
+    {
+      "id": "51d371685bd83887c3eceab5b3376cc6f50f19eb3b7afd88c1ae5c9686416450",
+      "kind": "own-words",
+      "url": "https://www.inkfreenews.com/2024/04/11/4-running-for-3-fulton-county-council-seats/",
+      "date": "2024-04-11",
+      "date_precision": "day",
+      "passage": "I am a firm believer in family values and supporter of Right to Life!",
+      "note": "Own written statement as a candidate for re-election to the Fulton County Council in 2024, printed by a local news site.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 44 (saved_pages.py, a page that had been saved with no text before)",
+        "fetched_at": "2026-12-27T23:03:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/step44/pages/051d975e04855ff0.2026-12-27.txt",
+          "sha256": "13b929b239960aef8881eecd6326a9f11695f48e12d1db82813a5baa2c8df340"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
