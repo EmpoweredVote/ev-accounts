@@ -502,6 +502,32 @@
         "fetched_at": "2026-12-27T14:07:12Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0d9d7db1ba3328ac4bf3c899ec850f73977a7e5bd9d032db207387ca51071aa0",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB247",
+      "date": "2026-01-20",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-247-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, official bill page",
+      "note": "prime sponsor of AK-HB-247-2025, named on the official bill page as \"JOSEPHSON\": a new surcharge of 20 cents on each barrel of oil produced in the state.",
+      "subjects": [
+        "adds a surcharge on oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 40: official Alaska bill page and text",
+        "fetched_at": "2026-12-27T15:57:11.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step40/pages/hb247t.raw",
+          "sha256": "d136920614ba6e08552e02a0dff949472590fd8bf0036d7c9c9863889c4d3b93"
+        }
+      }
     }
   ],
   "searches": [

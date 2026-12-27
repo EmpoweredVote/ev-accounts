@@ -1399,6 +1399,10 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    prompted it. Fossil-fuels run 5 (2026-12-27: 34 of 36 own-words seats, mark 35) failed on this: the note "praise for a bill or an order
    places nobody by itself" was written the step before, and two older codes still rested on praise. The readers followed the note; the
    codes did not. (f) The pack also marks a sponsorship of a bill our table reads as "several subjects".
+   (g) Before a doubtful own-words seat goes to the readers, the whole page behind the quote was opened again, and any act it reports was
+   looked up on the official site. Fossil-fuels step 40: of 21 doubtful seats, an interview led to a sponsored tax bill and an editorial to
+   two signed orders, so two seats now rest on acts. The bill had been missed because the title word list lacked "surcharge": when a bill
+   turns up outside the scans, find the word that hid it and scan every state's titles for that word.
    Have the script refuse to start a pack that would pass the token stop, and plan who is read in which run: after four runs only 3 of
    79 waiting own-words seats were new to the readers.
    Count one token per 2.5 characters of a pack in the estimate, not one per 4.
