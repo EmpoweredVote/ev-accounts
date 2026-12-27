@@ -215,6 +215,68 @@
         "fetched_at": "2026-12-27T10:32:08Z",
         "method": "api"
       }
+    },
+    {
+      "id": "45423c1233e145ffeb9241515c94263749231e8cd6e37bf91f70c68b0976931e",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20210119213759/https://cgrs.uchastings.edu/news/san-francisco-los-angeles-leaders-call-federal-government-restore-asylum-domestic-violence",
+      "date": "2019-11-22",
+      "date_precision": "day",
+      "passage": "Los Angeles County will continue to defend, protect, and fight for its most vulnerable residents by speaking out against this Administration’s cruel, unconstitutional, and hateful immigration enforcement policies. This is a question of moral clarity and human dignity. This Administration does not understand either.",
+      "note": "Statement as lead sponsor of a motion of the Los Angeles County Board of Supervisors, passed that week, that decried the 2018 Matter of A-B- ruling of the attorney general, which denied asylum to survivors of domestic violence. Statement title: \"Protecting Domestic Violence Survivors Seeking Asylum\". The date is the day of the page that prints the statement; the page is read in its archive copy, because the site no longer answers.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bede635e4b0e5c2d182fbaa98adbce075629947d5fe098c5d0972fd407470cc6",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2005/roll031.xml",
+      "date": "2005-02-10",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "REAL ID Act of 2005 (H.R. 418), a bill on driver's licenses, asylum and a border fence",
+      "note": "ACT: voted No in the House on final passage of H.R. 418, passed 261 to 161. The bill (H.R. 418, \"REAL ID Act of 2005\", 109th Congress), as its title says: \"to establish and rapidly implement regulations for State driver's license and identification document security standards, to prevent terrorists from abusing the asylum laws of the United States, to unify terrorism-related grounds for inadmissibility and removal, and to ensure expeditious construction of the San Diego border fence\". On asylum: \"The burden of proof is on the applicant to establish that the applicant is a refugee\"; the applicant must show that a protected ground \"was or will be a central reason for persecuting the applicant\"; a judge may ask for evidence which \"corroborates otherwise credible testimony\", and it \"must be provided unless the applicant does not have the evidence and cannot reasonably obtain the evidence\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a87233326d14171ee265fd2d603985b4543e8dab68a17da7f205b2b594329e72",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2005/roll661.xml",
+      "date": "2005-12-16",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "H.R. 4437 (2005), a bill on border security, immigration crimes and removal",
+      "note": "ACT: voted No in the House on final passage of H.R. 4437, passed 239 to 182. The bill (H.R. 4437, \"Border Protection, Antiterrorism, and Illegal Immigration Control Act of 2005\", 109th Congress) is a long bill on border security, crimes, detention, removal, employers and a border fence. Section 407 widens fast-track removal: it \"shall apply\" to a person not from a neighbouring country who was not admitted and \"is apprehended within 100 miles of an international land border of the United States and within 14 days of entry\". Section 407 does not change the screening of people who say they fear persecution.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -320,6 +382,20 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 3,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

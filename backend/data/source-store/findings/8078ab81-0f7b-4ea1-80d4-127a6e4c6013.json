@@ -169,6 +169,26 @@
         "fetched_at": "2026-12-26T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c836c8b14b8460b7dc4e16da3613f72b0183d05cd44b67ded7d2b5d0c07c92d5",
+      "kind": "own-words",
+      "url": "https://www.tedfordforcongress.com/#:~:text=Every%20nation%20has%20the%20right%20to%20secure%20its%20borders",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Every nation has the right to secure its borders, enforce its laws, and put its citizens first.",
+      "note": "Priorities part of the campaign site, which is one page; the link opens at the words.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -377,6 +397,20 @@
       "found": 2,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

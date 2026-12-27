@@ -1,6 +1,27 @@
 {
   "politician_id": "1de0327f-2f4a-4e79-99be-e71344592204",
-  "findings": [],
+  "findings": [
+    {
+      "id": "90e89d6246f02fa9a5a5594a70afc1aad8138763b06d608b340dffb87beffc9a",
+      "kind": "own-words",
+      "url": "https://ustr.gov/about/policy-offices/press-office/speeches-and-remarks/2025/september/ambassador-jamieson-greers-remarks-2025-national-conservatism-conference",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "passage": "We signed away our sovereignty by opening our borders to unprecedented, and nearly unlimited, flows of foreign labor, capital, goods, and services.",
+      "note": "Speech as U.S. Trade Representative at a conference, on the site of the office. \"We\" means past leaders of the country.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -147,6 +168,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

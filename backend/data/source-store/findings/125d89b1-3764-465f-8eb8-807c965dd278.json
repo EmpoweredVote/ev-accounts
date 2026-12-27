@@ -1,6 +1,27 @@
 {
   "politician_id": "125d89b1-3764-465f-8eb8-807c965dd278",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2de4ad124bc9fdc0c99790baf18c8301321d7ee36a0d1d103740ce30ff15eeba",
+      "kind": "own-words",
+      "url": "https://www.fox6now.com/news/wisconsin-election-congress-steil-berman-102626",
+      "date": "2026-10-26",
+      "date_precision": "day",
+      "passage": "We need a safe and secure border, period. Violent criminals who are in the country illegally should be deported,",
+      "note": "Statement of the campaign for the U.S. House, as quoted in a news story on the election.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -103,6 +124,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

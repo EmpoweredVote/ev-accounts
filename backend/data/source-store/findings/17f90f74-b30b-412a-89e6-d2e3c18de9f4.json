@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "54fb6ca17419d14ba26a6709f44809be7baa60bd2c2e3688f31884356fe56de5",
+      "kind": "own-words",
+      "url": "https://www.wuky.org/wuky-news/2026-07-07/6th-district-congressional-forum-sees-democrat-republican-adopting-different-strategies-on-trump",
+      "date": "2026-07-07",
+      "date_precision": "day",
+      "passage": "The previous administration, their approach to border security at the southern border, I thought was ridiculous. As a veteran and as a prosecutor, I'll tell you this administration's approach to immigration is ridiculous, inhumane, and unconstitutional,",
+      "note": "Said at a forum of the candidates for the U.S. House in Kentucky, as quoted in a news story. The date is the day of the story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -118,6 +138,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

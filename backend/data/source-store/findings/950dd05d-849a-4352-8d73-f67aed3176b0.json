@@ -41,6 +41,26 @@
         "fetched_at": "2026-10-30T15:03:17.810Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d926a5a90ac3589aae437edf57de04dfd82c1b7b06ec7af42183d00b28f48c3a",
+      "kind": "own-words",
+      "url": "https://charliehatcher.com/platform/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A country without a secure border cannot remain secure. Charlie supports enforcing America’s immigration laws, providing Border Patrol with the personnel, technology, infrastructure, and resources necessary to do its job, and stopping illegal drugs, human trafficking, and criminals from entering the country.",
+      "note": "Platform page of the campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -139,6 +159,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

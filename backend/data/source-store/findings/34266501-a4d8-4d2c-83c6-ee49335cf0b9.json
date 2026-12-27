@@ -2105,6 +2105,26 @@
           "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
         }
       }
+    },
+    {
+      "id": "2ac6bf627ebb19665bc43942cff95b89d7c0d7330ce466f65de0b8d7946b98c8",
+      "kind": "own-words",
+      "url": "https://johnnygarrettforcongress.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Johnny knows that border security is national security. Too many leaders before Donald Trump refused to act, and every state has become a border state. That’s why Johnny took action in the Tennessee House to implement a State Border Czar who will work hand in glove with ICE to deport all illegal aliens from the Volunteer State. Johnny believes that a physical border wall is a necessity to keep our border secure for years to come.",
+      "note": "Issues page of the campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2169,6 +2189,20 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

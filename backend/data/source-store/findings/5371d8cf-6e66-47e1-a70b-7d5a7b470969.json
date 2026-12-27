@@ -1,6 +1,27 @@
 {
   "politician_id": "5371d8cf-6e66-47e1-a70b-7d5a7b470969",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9e0a3c9424cb17d2ba77f504f35715b9da3ec2dd82609d2e23602b181487b2a5",
+      "kind": "own-words",
+      "url": "https://poindexterforcongress.com/law-enforcement/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I support a secure border and would work with anyone to make sure our border is strong and secure. We should know who is coming in and out of our country. Our immigration system can be secure without being cruel.",
+      "note": "Law enforcement page of the campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -96,6 +117,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

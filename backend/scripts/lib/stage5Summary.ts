@@ -354,6 +354,9 @@ export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; cod
         const where = ps.length > 1 ? `${at}, part ${j + 1}` : at;
         if (!p.text.trim() && ps.length > 1) problems.push(`${where}: empty`);
         if (p.cites.length === 0) problems.push(`${where}: no citation`);
+        // The page puts the marker and its own full stop after the text, so `border."` prints as `border." [1].`
+        // (border-security steps 36 and 37). A quotation that ends in an abbreviation ("D.C.") keeps its point.
+        if (/(?<!\b[A-Z])\.["”]\s*$/.test(p.text)) problems.push(`${where}: ends in a full stop inside the quotation mark; the page would print two ("border." [1].). End the quotation without it: "border".`);
         for (const id of p.cites) if (!ids.has(id)) problems.push(`${where}: cites ${id}, which is not one of this person's findings`);
       });
     }
