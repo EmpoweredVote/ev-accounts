@@ -1,6 +1,27 @@
 {
   "politician_id": "f6dabace-a344-53ba-a2d3-a5c3d9cf5f3c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "36c472291955221f9da18cb5eb51b7bf17e5de054559427e321df36e9054c783",
+      "kind": "own-words",
+      "url": "https://oviedocommunitynews.org/profile/nik-dean/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "While we must have strong and secure borders and the federal government should deport undocumented immigrants with a history of violent crimes, there must also be a clear pathway to citizenship for the hardworking people who are an essential part of our community",
+      "note": "Own answer in the 2026 voter guide of a local news site, to a question on immigration enforcement.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -174,6 +195,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

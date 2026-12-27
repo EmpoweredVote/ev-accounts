@@ -809,6 +809,26 @@
         "fetched_at": "2026-12-24T15:56:57.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b730c9f826b6ac04951ef01efe5d790eb90bd9cd2c3481df68ad9dd49ee4d0d5",
+      "kind": "own-words",
+      "url": "https://www.arizonasenatedemocrats.com/post/arizona-legislative-democrats-walk-out-in-protest-during-border-czar-s-speech",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "I walked out today in protest because I refuse to be propagandized to about what the real issue is. Let’s be clear, this issue is not about border militarization. The issue is a broken immigration system and bad foreign policy.",
+      "note": "Statement as a state representative after a walkout from the border adviser's speech to the Arizona Legislature, in a press release of state lawmakers.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -977,6 +997,20 @@
       "found": 0,
       "at": "2026-12-27T03:04:42Z",
       "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

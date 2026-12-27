@@ -236,6 +236,11 @@ roll call whole with the Clerk's XML, then file the acts. Also:
 [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). It takes no model call.
 On a hit, first settle who is speaking. On fossil-fuels (2026-12-26) 43 people had a hit and 6 had words of their own; the
 rest were a rival's or a colleague's words, page menus, or a voter guide's summary of the person's site (a lead: open the site).
+Read `<out>.nobody.tsv` too: about 4,700 saved pages name nobody in the list, so the search by person cannot reach them
+(border-security step 40, 2026-12-27: a senator's own questionnaire answers were in one). Do this before the web searches:
+three of that step's 30 people were found only here, after four searches each. Then look a state's voter guide up by the
+address pattern (Arizona: `azvoterguide.com/candidate/<office>/<last>-<first>/`) and in the web archive for earlier years: a
+person who declined this year may have answered before.
 
 🔴 **Keep each web search short, and let a script choose the links** (border-security step 36, 2026-12-27). Long queries padded with
 "interview debate op-ed" returned general pages: 14 of 20 missed people were missed because the page never came up. On 16 of those

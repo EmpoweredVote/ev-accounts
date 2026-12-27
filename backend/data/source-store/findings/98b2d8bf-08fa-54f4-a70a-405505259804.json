@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-27T17:38:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e759e45ba072d64281676027bf191c332e5f58939300483084d5a612870281a4",
+      "kind": "own-words",
+      "url": "https://realimpact.us/voter-guide/california-assembly-district-34",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I fully support President Trump in securing our border.",
+      "note": "Own answer in a voter guide for the 2026 election, to a question on President Trump's measures on border security.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -213,6 +233,20 @@
       "found": 1,
       "at": "2026-12-27T17:38:00Z",
       "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

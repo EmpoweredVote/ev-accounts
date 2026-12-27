@@ -436,6 +436,26 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7ba640c28ff2cd8a77502bca5572ee204e1980511f69bb6567e5596eddab2536",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20240718085123/https://www.azvoterguide.com/candidate/state-senate/angius-hildy/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Securing the border by preventing all illegal crossings. S* If we don't do something about this border, our Country will be gone.",
+      "note": "Own answer, as a candidate for the state Senate in 2024, to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not. The page is read in its archive copy of July 2024.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:55:47.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -564,6 +584,34 @@
       "found": 0,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites, pages saved for other topics"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:55:47.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }
