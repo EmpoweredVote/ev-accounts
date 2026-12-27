@@ -199,6 +199,58 @@
           "sha256": "f31b2110efdbf3720ba0371620a4c83d42ca1b77e2bf0f1d39cefd5fb63406ed"
         }
       }
+    },
+    {
+      "id": "3ccdd5c184c8486397c6d2f3865c0e34e28740ea6e2827397d738363306d7c5b",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1129987",
+      "date": "2019-05-01",
+      "date_precision": "day",
+      "passage": "HB 183 BY COX",
+      "act": "yea",
+      "motion": "Louisiana HB 183 (2019): official vote sheet, final passage in the House",
+      "note": "Official vote sheet of the Louisiana House, final passage, 2019-05-01: yea (57 to 34), as state representative. It prints \"Landry, N.\" among the Yes votes. The bill adds a new yearly fee on coal and lignite mines, on top of the fee of eight cents per ton.",
+      "subjects": [
+        "new yearly fee on coal mines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 47",
+        "fetched_at": "2026-12-27T20:52:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/62v-la.txt",
+          "sha256": "5e61ad391d9ca2fc0591573800d7681f7abff4ec4a30d5deb92d2e487d49c40c"
+        }
+      }
+    },
+    {
+      "id": "d87a7e2aaf634de7d91ee64a28268d92143a7f93ab2d57299b30ba02d99b4a90",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1126975",
+      "date": "2019-05-01",
+      "date_precision": "day",
+      "passage": "an annual reclamation fee of six dollars for each acre of land included within the approved mine permit area",
+      "act": "yea",
+      "motion": "Louisiana HB 183 (2019), final passage in the House",
+      "note": "The text the Louisiana House voted on, 2019-05-01: yea (57 to 34), as state representative (the name stands on the official vote sheet, a separate page). The fee comes on top of eight cents per ton on coal and lignite. The money pays for enforcing the state's surface mining law.",
+      "subjects": [
+        "new yearly fee on coal mines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 47",
+        "fetched_at": "2026-12-27T20:52:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/62t-la.txt",
+          "sha256": "0116ed0b0cbfdab12efcb39c4c465c43a273d19ebeb949d726fa1589ac6740b2"
+        }
+      }
     }
   ],
   "searches": [
