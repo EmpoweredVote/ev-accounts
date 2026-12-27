@@ -446,6 +446,28 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7505ca9e9dfd37e9d80e0155af904e5dbc6e801aaf8ccf4a0ed60cba615b4deb",
+      "kind": "record",
+      "url": "https://data.capitol.hawaii.gov/sessions/session2026/bills/GM1167_.PDF",
+      "date": "2026-05-29",
+      "date_precision": "day",
+      "instrument_id": "HI-SB-2239-2026",
+      "act": "signed",
+      "motion": "Signed into law",
+      "note": "Message of the governor to the legislature: \"on May 29, 2026, the following bill was signed into law: S.B. NO. 2239\"; Act 067. The page is signed Josh Green, M.D., Governor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 25",
+        "fetched_at": "2026-12-27T10:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

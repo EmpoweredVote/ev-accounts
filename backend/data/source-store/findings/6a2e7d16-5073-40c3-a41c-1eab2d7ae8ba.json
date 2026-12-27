@@ -408,6 +408,31 @@
         "fetched_at": "2026-12-27T08:14:20.053Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4ab19e0c5c791e6683c11019ccb0c1eb2c4ec70d84915b0d41a38351c26b32e1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/14/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-14-2023",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -465,6 +490,48 @@
       "found": 3,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mary Peltola\" Alaska U.S. Senate official campaign website issues priorities",
+        "search: \"Mary Peltola\" Alaska U.S. Senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Mary Peltola\" Alaska U.S. Senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://marypeltola.com",
+        "https://alaskabeacon.com/voter-guides/contests/2026-u-s-senate/",
+        "https://elections.alaska.gov/doc/oep/2026/PELTOLA,%20MARY_US%20Sen_Eng_06.29.26-PWeb",
+        "https://elections.alaska.gov/doc/oep/2026/PELTOLA,MARY_US%20Sen_Eng_v1.pdf",
+        "https://political.org/2026/10/31/dozens-of-democrats-who-endorsed-mary-peltola-decline-to-address-alleged-second-dan-sullivan-ballot-effort-in-alaska-senate-race/",
+        "https://pbs.org/newshour/politics/peltola-denies-knowing-about-alaska-spoiler-candidate-as-justice-department-escalates-investigation",
+        "https://ballotpedia.org/Mary_Peltola",
+        "https://emilyslist.org/candidate/mary-peltola/",
+        "https://www.pbs.org/newshour/politics/democrat-mary-peltola-barrier-breaking-ex-alaska-congresswoman-is-challenging-republican-dan-sullivan",
+        "https://www.yahoo.com/news/articles/ex-alaska-democratic-representative-launches-165703137.html",
+        "https://alaskabeacon.com/?p=30694",
+        "https://www.pbs.org/newshour/politics/dan-sullivan-another-dan-sullivan-and-an-ex-congresswoman-face-off-in-alaskas-u-s-senate-primary",
+        "https://marypeltola.com/",
+        "https://marypeltola.com/priorities/",
+        "https://marypeltola.com/priorities/affordability/",
+        "https://marypeltola.com/priorities/fixing-the-rigged-system/",
+        "https://marypeltola.com/priorities/fisheries/",
+        "https://marypeltola.com/priorities/energy/",
+        "https://marypeltola.com/priorities/veterans/",
+        "https://marypeltola.com/newsletter/",
+        "https://marypeltola.com/press/",
+        "https://marypeltola.com/press/releases/",
+        "https://marypeltola.com/press/peltola-campaign-statement-on-recent-ballot-drop-marys-continued-path-to-victory/",
+        "https://marypeltola.com/press/photos-mary-peltola-casts-her-ballot-joins-get-out-the-vote-efforts-in-anchorage/",
+        "https://marypeltola.com/press/mary-peltola-heads-into-election-day-with-grassroots-momentum-powering-alaska-first-campaign/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

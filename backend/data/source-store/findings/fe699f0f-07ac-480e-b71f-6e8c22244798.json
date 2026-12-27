@@ -499,6 +499,28 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e125721e6a0b3763fcb333b5ab90cc48450592f721a631d076ed1676d9770dd7",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/bill/SB953/2023",
+      "date": "2023-10-13",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-953-2023",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan PA 2023-2024 Regular Session SB953: Amanda Cappelletti is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

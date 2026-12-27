@@ -1018,6 +1018,28 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "812ac776d8359e015bc13713777a9a924a52e1f081f44a1d8197d28734c4a2a3",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/77624",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "AZ-SCR-1046-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, SCR1046P: as introduced (printed version)",
+      "note": "Printed as 'Warren Petersen'. Older act found in step 15 from the session files on this Mac; changes no rung.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

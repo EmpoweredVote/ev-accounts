@@ -1292,6 +1292,94 @@
           "sha256": "8a1f714da39116473a35407c5baaa2046f0ddb0b242e826e782d3ffc3bdd3809"
         }
       }
+    },
+    {
+      "id": "2f3f5d0be70a43272084e50fe456f7bfc9aea894d66bc570e67e2ce3bc96f096",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=HB1079",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1079-2017",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The history page lists the authors: Schofield, Bonnen (Greg), Springer, Bonnen (Dennis), Miller. Greg Bonnen was a Texas House member. The state first looks for the applicant in its own records; an applicant whose citizenship is not found there must give papers, or is rejected.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c22476bd49f1af49b265b1294ffaed4b92cb2a52b8d37e772a073e890e9ec728",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB378",
+      "date": "2018-11-16",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-378-2019",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The history page lists Bonnen (Greg) as a co-author. The bill was filed on 2018-11-16 for the session of 2019. Its rule on proof of citizenship is the same as in HB 1079 of 2017.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "90e3a93e96f2a65b3c2967ca025da4da36b5c34d02e6edb7bce58ae2a971ba31",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/rollcall/SB5/id/650062",
+      "date": "2017-05-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-5-2017",
+      "act": "yea",
+      "motion": "Read 3rd time RV#1715",
+      "note": "TX House, LegiScan TX 85th Legislature Regular Session SB5, roll call 650062 (House, 2017-05-24, \"Read 3rd time RV#1715\"): Greg Bonnen voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "63a4569117ea82bc310aa1d8b5a001268492df4aabb6e4883ce7486e52db2f41",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/SB5/2017",
+      "date": "2017-02-21",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-5-2017",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan TX 85th Legislature Regular Session SB5: Greg Bonnen is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

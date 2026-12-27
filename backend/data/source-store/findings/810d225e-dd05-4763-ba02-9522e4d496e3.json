@@ -154,6 +154,28 @@
         "fetched_at": "2026-12-27T00:20:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3271f91ed2036efe933f96a393d36fa8b4211790769928383fd31f8f01142dc4",
+      "kind": "record",
+      "url": "https://legiscan.com/MO/rollcall/HB1631/id/541343",
+      "date": "2016-05-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1631-2016",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted for Missouri House Bill 1631 on May 3, 2016, as a member of the Missouri Senate. Voters must show photo ID at the polls. A voter who has none may sign a sworn statement, show another paper such as a utility bill, and cast a regular ballot. The bill says: \"No form of personal identification other than the forms listed in this section shall be accepted to establish a voter's qualifications to vote\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

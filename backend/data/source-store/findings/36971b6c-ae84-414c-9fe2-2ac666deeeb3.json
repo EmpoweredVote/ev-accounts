@@ -244,6 +244,27 @@
         "fetched_at": "2026-12-27T08:14:20.053Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "683ac4e207899849212f9f3892b2d7e735a922e023b47c94536fe26cfb5fdd87",
+      "kind": "own-words",
+      "url": "https://mmingest.pbswi.wisc.edu/SkyCloud/DigitalDub/_Whisper/Output/7thDistrict_RepublicanDebate_20260707.txt",
+      "date": "2026-07-07",
+      "date_precision": "day",
+      "passage": "And on day one, we will re-put through, yet again, the Save America Act. We can only have United States citizens voting in American elections.",
+      "instrument_id": "US-HR-7296-2026",
+      "note": "Closing statement in a debate, as a candidate for the U.S. House; the host had just said \"Mr. Alfonso, your vision for the future of the country.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -317,6 +338,37 @@
       "found": 6,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Michael Alfonso\" Wisconsin Congress official campaign website issues priorities",
+        "search: \"Michael Alfonso\" Wisconsin Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Michael Alfonso\" Wisconsin Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.ballotready.org/people/michael-alfonso",
+        "https://www.localcandidates.org/politicians/michael-alfonso/about",
+        "https://www.pbs.org/video/2026-candidate-statement-michael-alfonso-us-house-7th-congressional-district-ioarox/",
+        "https://www.wpr.org/news/wisconsin-7th-congressional-district-alfonso-clark",
+        "https://www.foxnews.com/politics/scoop-pro-trump-conservative-grandson-cuban-refugees-launches-bid-congress-wisconsin",
+        "https://ballotpedia.org/Michael_Alfonso",
+        "https://www.washingtonexaminer.com/?p=3867673",
+        "https://www.wispolitics.com/2026/fitzgerald-steil-and-wied-campaigns-endorse-michael-alfonso-for-congress/?pdf=408157",
+        "https://spectrumnews1.com/wi/madison/news/2026/07/06/michael-alfonso-congressional-race-wisconsin-sean-duffy",
+        "https://www.wpr.org/news/duffy-son-in-law-michael-alfonso-wins-bruising-gop-primary-in-7th-congressional-district",
+        "https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district",
+        "https://mmingest.pbswi.wisc.edu/SkyCloud/DigitalDub/_Whisper/Output/7thDistrict_RepublicanDebate_20260707.txt",
+        "https://thefederalist.com/2026/08/12/federalist-contributor-michael-alfonso-wins-wisconsin-congressional-primary/",
+        "https://thefederalist.com/?p=391909"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

@@ -1334,6 +1334,28 @@
         "fetched_at": "2026-12-25T03:40:52.192Z",
         "method": "api"
       }
+    },
+    {
+      "id": "aa35d7de5efc4a36d43d20e1166bab7a150cf5ba52c23c645afbcdc926394c80",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB4225/2023",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-S-4225-2023",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "Joined as a sponsor of U.S. Senate Bill 4225 (2024), as a U.S. senator. Nobody could vote in a local election in Washington, D.C., without showing proof of citizenship. The bill covers only those elections. The bill says: \"An individual may not vote in a local election unless the individual ... demonstrates proof of such citizenship to the Board of Elections\". As governor, signed Indiana Senate Bill 10 into law on April 16, 2025. It keeps photo ID for voters and asks for citizenship papers only ",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

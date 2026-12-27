@@ -458,6 +458,48 @@
         "fetched_at": "2026-12-24T05:13:20.455Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8c526bd4b718e554b435872e37914226199bf0e8e1fcf543134ef8f90b05c7da",
+      "kind": "own-words",
+      "url": "https://governor.nebraska.gov/sites/default/files/doc/press/Budget-Reconciliation-Package-Letter.pdf",
+      "date": "2026-07-29",
+      "date_precision": "day",
+      "passage": "the urgent need to pass the commonsense election integrity measures included in the SAVE America Act",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Letter of 18 governors to the President, dated July 29, 2026. Signed by name: \"Governor Brian Kemp, State of Georgia\". The letter asks for a budget resolution in the Senate as the first step to pass election measures of the SAVE America Act; it also speaks of defense money and aid to farmers.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 24",
+        "fetched_at": "2026-12-27T07:10:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d9910a8f31d6f390914f70ea920a0e2f9f2fd283a7dd9f52c0be2060d1340b13",
+      "kind": "own-words",
+      "url": "https://governor.nebraska.gov/sites/default/files/doc/press/Budget-Reconciliation-Package-Letter.pdf",
+      "date": "2026-07-29",
+      "date_precision": "day",
+      "passage": "The SAVE America Act includes commonsense measures that are critical for restoring Americans' trust in our electoral process.",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Same letter.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 24",
+        "fetched_at": "2026-12-27T07:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -565,6 +607,43 @@
       "found": 0,
       "at": "2026-12-24T18:00:00Z",
       "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Brian Kemp\" Georgia Governor official campaign website issues priorities",
+        "search: \"Brian Kemp\" Georgia Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Brian Kemp\" Georgia Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://gov.georgia.gov/contacts/governor-brian-p-kemp",
+        "https://gov.georgia.gov/node/15021",
+        "https://gov.georgia.gov/press-releases/2026?page=11",
+        "https://gov.georgia.gov/press-releases/2026?page=10",
+        "https://gov.georgia.gov/press-releases/2025?page=10",
+        "https://gov.georgia.gov/sitemap",
+        "https://gov.georgia.gov/about-us/administration",
+        "https://georgia.gov/brian-kemp",
+        "https://sites.google.com/healthstatgeorgia.org/hstatgeorgia/advocacy/voter-guide/governor/brian-kemp-r",
+        "https://states.aarp.org/georgia/bulletin-governor-q-and-a",
+        "https://www.ajc.com/politics/contrasts-on-voting-laws-and-ballot-access-define-georgia-candidates/7QT7XHSAGNGVXBNQPZ64AX56OU",
+        "https://www.ajc.com/news/state--regional-govt--politics/brian-kemp-his-pitch-conservatives-leans-hard-law-and-order/2NgJDxTNp6xqvCGSg3pXtM",
+        "https://ballotpedia.org/Georgia_gubernatorial_election,_2022_(May_24_Republican_primary)",
+        "https://ballotpedia.org/Georgia_gubernatorial_election,_2018_(July_24_Republican_primary_runoff)",
+        "https://wjla.com/news/beyond-the-podium/georgia-gop-leaders-who-stood-up-to-trump-back-voting-bills",
+        "https://www.washingtonexaminer.com/opinion/columnists/4453054/brian-kemp-jim-crow-accusations-false/",
+        "https://www.upi.com/Top_News/US/2021/03/25/Georgia-Gov-Brian-Kemp-signs-sweeping-election-rule-changes-into-law/2171616713633/",
+        "https://www.ajc.com/politics/gov-kemp-signs-new-voter-challenge-and-election-security-laws/5D7L7RBZKRFR7MWNPVU6ZMVNCI/?n=%40",
+        "https://abcnews.go.com/Politics/wireStory/2024-presidential-contest-looming-georgia-governor-signs-new-110006827",
+        "https://www.rstreet.org/commentary/georgia-prevents-noncitizen-voting-while-minimizing-red-tape-for-americans/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

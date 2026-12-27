@@ -803,6 +803,28 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5db554147a94975f7eaf35b363d0e643bce803f0bec8dfa201c35b6c3d4a0a1f",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/bill/HB270/2019",
+      "date": "2019-02-12",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-270-2019",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan GA 2019-2020 Regular Session HB270: Don Parsons is listed as a primary sponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

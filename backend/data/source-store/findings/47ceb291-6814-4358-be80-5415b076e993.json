@@ -971,6 +971,50 @@
           "sha256": "6621766a1d8a9194e0a84faa1aa109d9dfe353de5d726a87c437b4dd1b7e709e"
         }
       }
+    },
+    {
+      "id": "fcd6c50b3cebee12af68862d7144598b02d12ef501a73d559d8852188aa110ff",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/HB4765/id/1683988",
+      "date": "2026-04-14",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4765-2025",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call #107",
+      "note": "MI House, LegiScan MI 103rd Legislature HB4765, roll call 1683988 (House, 2026-04-14, \"House Third Reading: Given Immediate Effect Roll Call #107\"): Rachelle Smit voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "472119c3bf08f7998ca87da2cb5d88d60a6f07bbeb30d7316dbd02ca13b97204",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/bill/HR0244/2025",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "MI-HR-244-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan MI 103rd Legislature HR0244: Rachelle Smit is listed as a primary sponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

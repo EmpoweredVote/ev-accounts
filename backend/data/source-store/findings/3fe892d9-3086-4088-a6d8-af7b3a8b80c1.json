@@ -921,6 +921,50 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d1e41fbe5856961f342264241600e6e0cf4f8ee674494ad29ce0173fd10cdae1",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/hb458",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-458-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, As Passed by the Senate (04_PS)",
+      "note": "Printed as 'Michael A. Rulli'. Older act found in step 15 from the session files on this Mac; changes no rung.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a576c7e32a79f3339df78ca9e7c4ac33e131334f241c6fb768fef8c6b986f830",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hb458/actions/",
+      "date": "2022-12-13",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-458-2022",
+      "act": "yea",
+      "motion": "passage (Senate floor, Sub. H.B. 458 as passed by the Senate)",
+      "note": "Printed as 'Michael A. Rulli', tally 24-7. Older act found in step 15 from the session files on this Mac; changes no rung.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -287,6 +287,28 @@
         "fetched_at": "2026-12-27T05:40:39.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2bf8136320be5c7af76eb5dc27702a11f98b84c0a1c77e776c0e17513d13bcb9",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=SB643",
+      "date": "2017-01-27",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-643-2017",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The history page lists one author, Watson, a Texas state senator. Filed on 2017-01-27. A voter without photo ID signs a sworn statement of what kept the voter from getting one, and shows another paper.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

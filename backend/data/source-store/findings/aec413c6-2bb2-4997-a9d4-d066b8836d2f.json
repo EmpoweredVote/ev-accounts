@@ -306,6 +306,27 @@
         "fetched_at": "2026-12-27T08:14:20.053Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "278cb731e61bf75ff65a02e366878b5b1e85fda752555848ddf0e3eabeccafcf",
+      "kind": "own-words",
+      "url": "https://micahlasher.com/platform-and-policies/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Fight to pass the For the People Act",
+      "instrument_id": "US-HR-1-2021",
+      "note": "Own campaign page. The page has no date; it is the page of the 2026 race, so it is read as words of 2026.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -364,6 +385,37 @@
       "found": 3,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Micah Lasher\" New York Congress official campaign website issues priorities",
+        "search: \"Micah Lasher\" New York Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Micah Lasher\" New York Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.micahlasher.com/issues",
+        "https://micahlasher.com/?p=1394",
+        "https://micahlasher.com/?p=1544",
+        "https://jimowles.org/news/candidate-answers-to-joldc-micah-lasher-for-us-congress-ny-12",
+        "https://citizensunion.org/wp-content/uploads/2024/06/AD69_MicahLasher.pdf",
+        "https://www.givegreen.com/candidates/micah-lasher",
+        "https://www.localcandidates.org/politicians/micah-lasher",
+        "https://micahlasher.com/?p=687",
+        "https://www.vitalcitynyc.org/micah-lasher-on-housing-immigration/",
+        "https://www.micahlasher.com/",
+        "https://micahlasher.com/meet-micah-lasher/",
+        "https://micahlasher.com/platform-and-policies/",
+        "https://micahlasher.com/news-updates/",
+        "https://micahlasher.com/new-york-lawmakers-push-to-curb-corporate-influence-in-elections/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

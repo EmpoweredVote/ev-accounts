@@ -1841,6 +1841,50 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f18d09f983a6f2cc4c0f429fcb4ed6be47459f8de92755f56938cc85f19b04d4",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/SB67/2021/X2",
+      "date": "2021-08-10",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-67-S2-2021",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan TX 87th Legislature 2nd Special Session SB67: Cesar Blanco is listed as a primary sponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a89879df239819839810feef9abaa05022f0c4ac51fc39c616bd9968ea406163",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/SB45/2021/X1",
+      "date": "2021-07-09",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-45-S1-2021",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan TX 87th Legislature 1st Special SB45: Cesar Blanco is listed as a primary sponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

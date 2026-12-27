@@ -3405,6 +3405,50 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0d73576b41d1b75ad6d2ec1d0fa8dceb055e2043cdc60fdafcc69fb4ff83954e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB2854/2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2854-2017",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "Joined as a sponsor of U.S. House Bill 2854 (2017). In any state that asks for ID, voters could give a sworn written statement of who they are instead, and then vote a regular ballot. So photo ID would not be required. The bill says: \"the State shall permit the individual to meet the requirement ... with a sworn written statement, signed by the individual under penalty of perjury\". Also joined as a sponsor of an earlier version of the same bill: U.S. House Bill 1748 (2013).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1da6fda2d3b537474ed3942d1f1bbbcf3284bd426fd41c71c788d3556b522c5c",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB1748/2013",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1748-2013",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "Joined as a sponsor of U.S. House Bill 2854 (2017). In any state that asks for ID, voters could give a sworn written statement of who they are instead, and then vote a regular ballot. So photo ID would not be required. The bill says: \"the State shall permit the individual to meet the requirement ... with a sworn written statement, signed by the individual under penalty of perjury\". Also joined as a sponsor of an earlier version of the same bill: U.S. House Bill 1748 (2013).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

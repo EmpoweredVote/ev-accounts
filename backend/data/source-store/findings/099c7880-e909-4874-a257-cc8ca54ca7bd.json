@@ -1090,6 +1090,72 @@
         "fetched_at": "2026-12-27T05:40:39.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2ac0cdaf2bb48f25a276859790f50d427cf88bc6f1b9f5728d88a195e33cbe76",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/SB16/2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-16-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan TX 89th Legislature Regular Session SB16: Richard Hayes is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ec406df0e0fa333280eae4e0254aab4a59c72ecc34fc7d313818df65acb26336",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/HB2332/2025",
+      "date": "2025-02-03",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-2332-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan TX 89th Legislature Regular Session HB2332: Richard Hayes is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "86c9a6aa401c6713454bae82b1a1ca7900bbdd8202508a8262526e56b2554620",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/HB2424/2025",
+      "date": "2025-02-04",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-2424-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan TX 89th Legislature Regular Session HB2424: Richard Hayes is listed as a primary sponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

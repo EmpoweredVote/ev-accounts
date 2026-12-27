@@ -1154,6 +1154,28 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "84021f1c81d22aa71bc4457a233322e051c4de025ce281f5a81f8d737a92f227",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/HB5669/id/724881",
+      "date": "2018-03-15",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-5669-2018",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 172",
+      "note": "MI House, LegiScan MI 99th Legislature HB5669, roll call 724881 (House, 2018-03-15, \"House Third Reading: Given Immediate Effect Roll Call # 172\"): Michael Webber voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

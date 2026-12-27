@@ -1,3 +1,5 @@
+import contextlib
+import io
 import json
 import os
 import sys
@@ -37,6 +39,14 @@ class SameDay(unittest.TestCase):
             put('/ds/MO/vote/2.json', dict(roll_call=dict(bill_id=9)))
             put('/ds/MO/bill/HB1.json', dict(bill=dict(bill_id=9, votes=[v(1, 117, 40, 'T'), v(2, 110, 45, 'T')])))
             self.assertEqual(s.main(a), 1)
+
+    def test_votes_it_cannot_read_are_named(self):  # voting rights, 2026-12-26: none of the topic's votes was compared, and it looked like a pass
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(d + '/store/instruments/state-mo'); os.makedirs(d + '/ds')
+            json.dump(dict(id='X', votes=[dict(note='House roll call 12, official journal'), dict(note='LegiScan roll call 2')]), open(d + '/store/instruments/state-mo/X.json', 'w'))
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out): code = s.main(['--store', d + '/store', '--datasets', d + '/ds'])
+            self.assertEqual(code, 3); self.assertIn('NOT COMPARED: 1 not in these datasets, 1 whose note', out.getvalue())
 
 
 if __name__ == '__main__':

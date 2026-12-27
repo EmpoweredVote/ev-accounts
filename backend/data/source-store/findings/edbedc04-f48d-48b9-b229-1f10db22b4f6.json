@@ -46,28 +46,6 @@
       }
     },
     {
-      "id": "980320bc02213caf8da7c8021947ea0d04637a532bfa0879390a1d478b2763ba",
-      "kind": "record",
-      "url": "https://capitol.texas.gov/BillLookup/Authors.aspx?LegSess=89R&Bill=HB5337",
-      "date": "",
-      "date_precision": "unknown",
-      "instrument_id": "TX-HB-5337-2025",
-      "act": "other",
-      "motion": "HB 5337, coauthor, proof of citizenship to register to vote; creating criminal offenses",
-      "note": "She is listed among the 56 coauthors of HB 5337, relating to requiring a person to submit proof of citizenship to register to vote and creating criminal offenses. The date she signed on is not shown on the page.",
-      "subjects": [
-        "proof of citizenship to register or vote"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector-wave2",
-        "fetched_at": "2026-10-28T15:27:28.087Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "1ad81ff7cb9968e9cc4b10eb86d38a3345e18ee92cf89c289ad8a674b6c41e3c",
       "kind": "record",
       "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HJR103",
@@ -727,6 +705,28 @@
         "fetched_at": "2026-12-27T05:06:02Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cb3d7e83bddd1066ff47f0abe8151a7232653a55279ada44434e794c80b74f87",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/HB5337/2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-5337-2025",
+      "act": "sponsor",
+      "motion": "listed as a coauthor",
+      "note": "Listed as a coauthor on the Texas Legislature's own list of authors.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -822,6 +822,34 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "980320bc02213caf8da7c8021947ea0d04637a532bfa0879390a1d478b2763ba",
+        "kind": "record",
+        "url": "https://capitol.texas.gov/BillLookup/Authors.aspx?LegSess=89R&Bill=HB5337",
+        "date": "",
+        "date_precision": "unknown",
+        "instrument_id": "TX-HB-5337-2025",
+        "act": "other",
+        "motion": "HB 5337, coauthor, proof of citizenship to register to vote; creating criminal offenses",
+        "note": "She is listed among the 56 coauthors of HB 5337, relating to requiring a person to submit proof of citizenship to register to vote and creating criminal offenses. The date she signed on is not shown on the page.",
+        "subjects": [
+          "proof of citizenship to register or vote"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector-wave2",
+          "fetched_at": "2026-10-28T15:27:28.087Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Same act, filed again as a co-sponsorship: this copy gave the act as \"other\", which the tools do not count.",
+      "at": "2026-12-27T13:00:00Z"
     }
   ]
 }

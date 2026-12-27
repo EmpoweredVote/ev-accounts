@@ -1564,6 +1564,50 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "43bd39585ea999f8e99cae34f2002b1c5bcebb66a1f370ba76615273c25b296f",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/documents/23-0315-01000.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "ND-SB-2157-2023",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "The first page of the bill lists \"Senators Lee, Paulson, Rummel\". Every voter must show proof of citizenship before getting a ballot.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9203799b2950c96f59127dee947f89304fdca9c5ebe9fdf2f351d1c36f2f0141",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-actions/ba2157.html",
+      "date": "2023-02-10",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2157-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No on final passage in the Senate (3-43). Nearly every member voted No.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

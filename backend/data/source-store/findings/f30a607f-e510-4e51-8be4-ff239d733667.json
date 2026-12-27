@@ -104,6 +104,27 @@
         "fetched_at": "2026-12-24T05:04:29Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5a84fbff5599d88d6b994da72926b4a9d4467f8155d7d5a865150a84e8524ced",
+      "kind": "own-words",
+      "url": "https://www.news5cleveland.com/news/politics/ohio-politics/democrat-amy-acton-breaks-with-party-to-support-issue-3",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Yeah, I believe that we have to have a way to have voter ID, so I will support this",
+      "instrument_id": "OH-SJR-10-2026",
+      "note": "Asked by a reporter \"Do you support having a photo ID to vote?\", about Issue 3 (Senate Joint Resolution 10), as a candidate for governor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -175,6 +196,41 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Amy Acton\" Ohio Governor official campaign website issues priorities",
+        "search: \"Amy Acton\" Ohio Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Amy Acton\" Ohio Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ohiocitizen.org/team/amy-acton/",
+        "https://ohiocitizen.org/?p=6577",
+        "https://www.fox19.com/2026/08/05/acton-lands-ohio-firefighters-endorsement-pitches-affordability-agenda-governors-race/",
+        "https://www.wvxu.org/2026-04-06/ohio-governor-race-acton-releases-lots-of-affordability-ideas-but-few-specifics-on-funding-them",
+        "https://www.cleveland19.com/2026/10/20/acton-outlines-affordability-plan-defends-refusal-debate-ramaswamy/?outputType=amp",
+        "https://www.ballotready.org/people/amy-acton",
+        "https://goodparty.org/candidate/amy-acton/ohio-governor",
+        "https://secure.actblue.com/donate/duforacton26/",
+        "https://www.acluohio.org/app/uploads/2026/06/OhioGovernor-CandidateProfile_260519w1.pdf",
+        "https://www.dailysignal.com/2026/08/12/ohio-democrats-disarray-voter-id/",
+        "https://www.dailysignal.com/2026/09/08/amy-acton-at-odds-own-party/",
+        "https://www.wcpo.com/news/state/state-ohio/democrat-amy-acton-breaks-with-party-to-support-issue-3",
+        "https://www.news5cleveland.com/news/politics/ohio-politics/democrat-amy-acton-breaks-with-party-to-support-issue-3",
+        "https://signalohio.org/amy-acton-ohio-medicaid-voter-id-transgender-athletes-positions-november-election-2026/",
+        "https://www.ibtimes.sg/A000Nxc",
+        "https://www.nationalreview.com/news/democratic-ohio-governor-candidate-amy-acton-vows-to-cooperate-with-ice/amp/",
+        "https://ground.news/article/democrat-amy-acton-breaks-with-party-to-support-issue-3",
+        "https://www.bizpacreview.com/2026/11/04/ohio-enshrines-voter-id-into-state-constitution-and-elects-a-democrat-who-opposes-it-1666132/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

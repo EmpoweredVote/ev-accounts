@@ -1489,6 +1489,50 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "83b8d077c0ff2538123fe9363af499948cd023d6f104a11b26b953f6fb2446d7",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/SB16/2025",
+      "date": "2025-03-11",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-16-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan TX 89th Legislature Regular Session SB16: Brooks Landgraf is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "90e3a93e96f2a65b3c2967ca025da4da36b5c34d02e6edb7bce58ae2a971ba31",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/rollcall/SB5/id/650062",
+      "date": "2017-05-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-5-2017",
+      "act": "yea",
+      "motion": "Read 3rd time RV#1715",
+      "note": "TX House, LegiScan TX 85th Legislature Regular Session SB5, roll call 650062 (House, 2017-05-24, \"Read 3rd time RV#1715\"): Brooks Landgraf voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

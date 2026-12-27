@@ -40,6 +40,27 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "17e6e523e3d4e468b1731d733abae7bf1c6a83b4808f47454687efb9d01e3d60",
+      "kind": "own-words",
+      "url": "https://petersenfornebraska.com/press.html",
+      "date": "2026-11-12",
+      "date_precision": "day",
+      "passage": "Read the fact sheet, sign the Citizen Pledge and call Nebraska’s senators. The SAVE America Act needs a Senate vote before January 3, 2027.",
+      "instrument_id": "US-HR-7296-2026",
+      "note": "Own statement, after winning the race for secretary of state.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -113,6 +134,44 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Scott Petersen\" Nebraska Secretary of State official campaign website issues priorities",
+        "search: \"Scott Petersen\" Nebraska Secretary of State candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Scott Petersen\" Nebraska Secretary of State \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.wowt.com/2026/10/13/nebraska-secretary-state-candidates-outline-priorities/",
+        "https://www.wowt.com/2026/10/26/nebraska-secretary-state-candidates-split-election-security-with-one-week-until-election-day/",
+        "https://www.wowt.com/2026/11/05/nebraska-secretary-state-elect-talks-about-next-steps-future-mail-in-voting/",
+        "https://www.votebeat.org/national/2026/10/30/nebraska-secretary-state-scott-petersen-mail-early-voting-restrictions/",
+        "https://www.votebeat.org/national/2026/12/04/nebraska-scott-petersen-secretary-state-legislature-election/",
+        "https://nebraskapublicmedia.org/en/news/news-articles/petersen-says-secretary-of-state-win-will-help-restore-confidence-in-nebraska-gop-leaders/",
+        "https://www.wowt.com/2026/03/02/scott-petersen-challenges-nebraska-secretary-state-bob-evnen-right/?outputType=amp",
+        "https://klin.com/2026/02/19/omaha-businessman-launches-campaign-for-secretary-of-state/",
+        "https://www.ballotready.org/people/scott-petersen-8f14ef0d-37b0-4e96-9b63-45a92d0c57de",
+        "https://www.branch.vote/races/2026-nebraska-primary-election-ne-state-secretary-of-state-ne-state-r/candidates/scott-petersen",
+        "https://goodparty.org/candidate/scott-petersen/nebraska-secretary-of-state",
+        "https://petersenfornebraska.com",
+        "https://petersenfornebraska.com/about.html",
+        "https://petersenfornebraska.com/day-one.html",
+        "https://petersenfornebraska.com/plan.html",
+        "https://petersenfornebraska.com/policy-authentication-groups.html",
+        "https://petersenfornebraska.com/post/mail-in-ballots-pro-life-nebraska.html",
+        "https://petersenfornebraska.com/post/petersen-election-rules-assessment-nebraska.html",
+        "https://petersenfornebraska.com/post/petersen-names-danna-seevers-chief-of-staff.html",
+        "https://petersenfornebraska.com/press.html",
+        "https://rightcheer.substack.com/p/scott-petersen-prepares-to-challenge"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

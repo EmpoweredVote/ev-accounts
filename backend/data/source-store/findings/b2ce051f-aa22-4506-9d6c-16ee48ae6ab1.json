@@ -1007,6 +1007,28 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8d1d241d0340a05409ecb4acb31eb2c4548247872c73182794799f134823db58",
+      "kind": "record",
+      "url": "https://legiscan.com/KY/rollcall/SB2/id/941929",
+      "date": "2020-03-03",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-2-2020",
+      "act": "yea",
+      "motion": "House: Third Reading RCS# 169",
+      "note": "KY House, LegiScan KY 2020 Regular Session SB2, roll call 941929 (House, 2020-03-03, \"House: Third Reading RCS# 169\"): Derek Lewis voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

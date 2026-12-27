@@ -2204,6 +2204,31 @@
           "sha256": "8aaeffb865968f99589a5de2d8bc517a7f6e7da94e80c63266c96700735bace7"
         }
       }
+    },
+    {
+      "id": "58eba1eb115eba9d1ec0eba3754e8e1ce92242e752617a70e318a8fe6e56c70a",
+      "kind": "record",
+      "url": "https://legiscan.com/MD/bill/HB964/2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-964-2026",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor, as a Maryland House member.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 22",
+        "fetched_at": "2026-12-27T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

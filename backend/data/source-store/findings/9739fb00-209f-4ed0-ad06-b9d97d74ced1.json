@@ -243,6 +243,28 @@
         "fetched_at": "2026-12-24T05:13:20.455Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "70c212a84415d74c75cf84bcbadca15eb5f2b9ed0af3d49415d834b11ea90711",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/hb458/status",
+      "date": "2023-01-06",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-458-2022",
+      "act": "signed",
+      "motion": "Signed By The Governor",
+      "note": "The status page of the Ohio legislature: \"1-6-2023 Signed By The Governor\". Mike DeWine was governor of Ohio on that day. The law: a voter without photo ID may cast only a provisional ballot, and it counts only if the voter shows photo ID at the board of elections within four days of election day, or has sworn to a religious objection to being photographed.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 25",
+        "fetched_at": "2026-12-27T10:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

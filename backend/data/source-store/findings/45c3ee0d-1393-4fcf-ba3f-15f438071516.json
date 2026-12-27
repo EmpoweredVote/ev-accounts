@@ -122,6 +122,56 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2b5df1a17bdccd961ff3accfbfc04b53ca8695cea76d31e99cceb60cccc3baf2",
+      "kind": "record",
+      "url": "https://legiscan.com/IA/rollcall/HF2501/id/1683467",
+      "date": "2026-04-15",
+      "date_precision": "day",
+      "instrument_id": "IA-HF-2501-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (31-16).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4332b785fd0973defe07f1e10e9e64ff3cb47c219ea998c7d5c21f6327b43aef",
+      "kind": "record",
+      "url": "https://legiscan.com/IA/rollcall/HF954/id/1538655",
+      "date": "2025-04-07",
+      "date_precision": "day",
+      "instrument_id": "IA-HF-954-2025",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (32-15).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -195,6 +245,36 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Sarah Trone Garriott\" Iowa Congress official campaign website issues priorities",
+        "search: \"Sarah Trone Garriott\" Iowa Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Sarah Trone Garriott\" Iowa Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://emilyslist.org/candidate/sarah-trone-garriott/",
+        "https://www.wowt.com/2026/07/07/iowa-house-candidate-sarah-trone-garriott-pushes-medicaid-restoration-cancer-research-funding/",
+        "https://www.wowt.com/2026/10/27/sarah-trone-garriott-this-is-what-election-is-all-about/",
+        "https://www.kttc.com/2026/10/27/sarah-trone-garriott-this-is-what-election-is-all-about/",
+        "https://www.yahoo.com/news/trone-garriott-running-iowa-3rd-123701957.html",
+        "https://www.iowapublicradio.org/ipr-news/2025-05-05/democratic-state-sen-sarah-trone-garriott-announces-run-for-rep-zach-nunns-seat-in-2026",
+        "https://www.thegazette.com/sarah-trone-garriott",
+        "https://www.foxnews.com/politics/vulnerable-dems-campaign-pitch-clashes-radical-voting-record-culture-war-issue",
+        "https://guides.vote/guide/2026-iowa-ia-03-us-house-voters-guide/",
+        "https://guides.vote/wp-content/uploads/2026/07/Iowa-IA-03-Guide-2026.pdf",
+        "https://guides.vote/?p=5424",
+        "https://ballotpedia.org/Sarah_Garriott",
+        "https://bluevoterguide.org/district/IA/Iowa_District_3/34275/545"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

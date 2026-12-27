@@ -437,6 +437,26 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6e76fe7a3feb73e0396c89f9b9ee154f39c7d1335621ee5ad20e5d130e6aa62f",
+      "kind": "own-words",
+      "url": "https://yvetteforflorida.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Yvette supports mandatory voter ID",
+      "note": "Own campaign page. No date is printed; it says \"Since Yvette was elected in 2024\", so it is the page of the 2026 race.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 24",
+        "fetched_at": "2026-12-27T07:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -611,6 +631,33 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Yvette Benarroch\" Florida house of representatives official campaign website issues priorities",
+        "search: \"Yvette Benarroch\" Florida house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Yvette Benarroch\" Florida house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.YvetteforFlorida.com",
+        "https://yvetteforflorida.com/issues",
+        "https://www.sparkers-soapbox.com/wp-content/uploads/2024/07/HD81-Yvette-Benarroch-Soapbox-Questionnaire.pdf",
+        "https://www.sparkers-soapbox.com/wp-content/uploads/2024/09/HD81-Benarroch-State-Rep-Candidate-Questionnaire.pdf",
+        "https://www.sparkers-soapbox.com/florida-house-district-81-general-election-2026/",
+        "https://www.sparkers-soapbox.com/yvette-benarroch-charles-work-florida-district-81-candidates/",
+        "https://www.ballotready.org/people/yvette-benarroch",
+        "https://flvoicenews.com/?p=42499",
+        "https://www.yvetteforflorida.com/",
+        "https://www.yvetteforflorida.com/issues"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
     }
   ]
 }

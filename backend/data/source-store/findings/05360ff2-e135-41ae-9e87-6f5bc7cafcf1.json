@@ -446,6 +446,50 @@
           "sha256": "081ec9934e94e2ba4e9aee579f34bc25463143aa1c5058ca9d8c64590889b2b9"
         }
       }
+    },
+    {
+      "id": "5cbdd9423f6d13d72c959fa2aed1e580a3c81a176c24bdbbe01046baa7a77d00",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hb458/actions/",
+      "date": "2021-12-09",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-458-2022",
+      "act": "yea",
+      "motion": "passage (House floor, Sub. H.B. 458 as passed by the House)",
+      "note": "Printed as 'Tavia Galonski', tally 68-22. Older act found in step 15 from the session files on this Mac; changes no rung.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "30be5ded8a1e66e037ba6ade30fc535ac1954afb16cc3ed34720d450a5e7569d",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hb458/actions/",
+      "date": "2022-12-14",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-458-2022",
+      "act": "nay",
+      "motion": "concurrence in Senate amendments (House floor; final passage)",
+      "note": "Printed as 'Tavia Galonski', tally 55-34. Older act found in step 15 from the session files on this Mac; changes no rung.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

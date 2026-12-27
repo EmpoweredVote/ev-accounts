@@ -236,6 +236,53 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "58eba1eb115eba9d1ec0eba3754e8e1ce92242e752617a70e318a8fe6e56c70a",
+      "kind": "record",
+      "url": "https://legiscan.com/MD/bill/HB964/2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-964-2026",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor, as a Maryland House member.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 22",
+        "fetched_at": "2026-12-27T08:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b1c6d9ae6f187a3e792fe5b591afc176e811e2174c0c22d9046438d982db1066",
+      "kind": "record",
+      "url": "https://legiscan.com/MD/bill/HB454/2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-454-2026",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a co-sponsor, as a Maryland House member.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 22",
+        "fetched_at": "2026-12-27T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

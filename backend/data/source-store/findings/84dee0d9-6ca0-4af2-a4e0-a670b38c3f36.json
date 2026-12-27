@@ -573,6 +573,31 @@
         "fetched_at": "2026-12-26T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8866f387f3717a15401793972d085256b0621f68ad0c88985045923a91415bd5",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-250",
+      "date": "2021-06-03",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-250-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (40-23).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -645,6 +670,39 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Terri Carver\" Colorado state senate official campaign website issues priorities",
+        "search: \"Terri Carver\" Colorado state senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Terri Carver\" Colorado state senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://terricarver.org/",
+        "https://www.terricarver.org/news/transportation",
+        "https://www.terricarver.org/home",
+        "https://www.coloradopolitics.com/2026/06/17/colorado-state-senate-meet-the-primary-election-candidates/",
+        "https://www.denvergazette.com/2026/06/17/colorado-state-senate-meet-the-primary-election-candidates/",
+        "https://krdo.com/2026-state-senate-races/2026/06/15/terri-carver/",
+        "https://www.coloradopolitics.com/2026/10/13/terri-carver-william-moses-senate-district-9/",
+        "https://www.denvergazette.com/2026/10/13/terri-carver-william-moses-senate-district-9/",
+        "https://www.coloradopolitics.com/2026/10/05/terri-carver-william-moses-senate-district-9/",
+        "https://terricarver.org",
+        "https://www.ballotready.org/people/terri-carver-8edd920d-f394-4e90-91f2-70e821680066",
+        "https://www.sos.state.co.us/pubs/newsRoom/pressReleases/2026/PR20260327Carver.html",
+        "https://www.terricarver.org/news/election-integrity",
+        "https://ballotpedia.org/Terri_Carver",
+        "https://www.terricarver.org/",
+        "https://www.terricarver.org/about-4"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

@@ -1372,6 +1372,28 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5f31bb3d2d5e2bbf57b6e45161afb7a5a758217bd902300532ea0d44a16f2ea6",
+      "kind": "record",
+      "url": "https://legiscan.com/KY/rollcall/SB2/id/905189",
+      "date": "2020-01-23",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-2-2020",
+      "act": "yea",
+      "motion": "Senate: Third Reading W/scs1 RSN# 1160",
+      "note": "KY Senate, LegiScan KY 2020 Regular Session SB2, roll call 905189 (Senate, 2020-01-23, \"Senate: Third Reading W/scs1 RSN# 1160\"): Danny Carroll voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

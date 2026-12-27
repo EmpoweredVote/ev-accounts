@@ -1186,6 +1186,52 @@
         "fetched_at": "2026-12-24T23:55:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f80b159a917fc4068e8d2082eaf646f034068fa52eb5f95e7fedf1d588792c6f",
+      "kind": "record",
+      "url": "https://legiscan.com/ME/rollcall/LD38/id/1584864",
+      "date": "2025-06-04",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-38-2025",
+      "act": "yea",
+      "motion": "Vote to accept the committee report \"Ought Not To Pass\".",
+      "against_bill": true,
+      "note": "Voted Yes (20-13). Vote to accept the committee report \"Ought Not To Pass\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "465fc9575b16b08e64f178454eeb4de9dfdd969363c92b107893b629c16e219b",
+      "kind": "record",
+      "url": "https://legiscan.com/ME/rollcall/LD1365/id/1346058",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1365-2023",
+      "act": "yea",
+      "motion": "Vote to accept the committee report \"Ought Not To Pass\".",
+      "against_bill": true,
+      "note": "Voted Yes (22-12). Vote to accept the committee report \"Ought Not To Pass\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1237,6 +1283,40 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Anne Carney\" Maine state senate official campaign website issues priorities",
+        "search: \"Anne Carney\" Maine state senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Anne Carney\" Maine state senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.anneformaine.com/anne-1",
+        "https://www.mainesenate.org/?p=14527",
+        "https://www.mainesenate.org/tag/anne-carney/",
+        "https://www.pressherald.com/2022/10/12/letter-we-need-carney-in-the-maine-senate/",
+        "https://www.pressherald.com/2022/10/19/letter-carney-has-shown-commitment-to-health-care-coverage/",
+        "https://pressherald.com/2024/10/23/senate-district-29-2",
+        "https://ballotpedia.org/Anne_Carney",
+        "https://www.ballotready.org/people/anne-m-carney",
+        "https://bluevoterguide.org/ME/candidate_Anne_Carney/299825",
+        "https://www.anneformaine.com/backup",
+        "https://www.pressherald.com/?p=7383345",
+        "https://goodparty.org/candidate/anne-carney/maine-state-senate-district-29",
+        "https://www.mainesenate.org/?p=16942",
+        "https://www.maineconservation.org/bill/an-act-to-require-photograph-identification-for-voting/",
+        "https://mainelegislature.org/uploads/visual_edit/roll-call-355-ld-38.pdf",
+        "https://www.billtrack50.com/public/scorecard/legislator/65ytIn01ukW2Fvs1pPQEKw/23325",
+        "https://www.anneformaine.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

@@ -312,6 +312,72 @@
           "sha256": "c67933bd9cef00a5a3f639b30da89db787e237557af680a609327717974894eb"
         }
       }
+    },
+    {
+      "id": "e3723253789d7bd95c19a69f4502217bdd39a1ec9f469f86bea5d223db152a22",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=HB1005",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1005-2017",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The history page lists the authors: Israel, Hernandez, Thompson (Senfronia), Anchía; and the co-authors: Allen, Arévalo, Bernal, Blanco, Davis (Yvonne), Gervin-Hawkins, Lucio III, Ortega, Perez, Raymond, Reynolds, Rodriguez (Eddie), Rose, Wu. All were Texas House members. Filed on 2017-01-12. The bill strikes the photo ID rule. A voter shows the voter registration certificate; a voter without it signs a statement and shows other proof, such as a utility bill or bank statement.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d02796647b871511c8fdf62356c2dabcbd9bdc45e5f78294ace784d977144203",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB526",
+      "date": "2018-12-13",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-526-2019",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The history page lists one author, Israel. The bill has the same ID rule as House Bill 1005 of 2017. Filed on 2018-12-13.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "167fa6fbaf3ba498eaa7afb490923f7be06b40137d8f7a8ab8389206c72578fe",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1366",
+      "date": "2021-01-26",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-1366-2021",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The history page lists one author, Israel. The bill has the same ID rule as House Bill 1005 of 2017. Filed on 2021-01-26.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

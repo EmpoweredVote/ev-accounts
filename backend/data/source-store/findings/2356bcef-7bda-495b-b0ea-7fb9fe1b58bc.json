@@ -304,6 +304,26 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6e4c8d444f25ae39aa35aafda863db4d105fec718ce458a3fec3a4c458ff23da",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/andrew-sorrell-announces-bid-for-secretary-of-state-in-2026",
+      "date": "2025-02-24",
+      "date_precision": "day",
+      "passage": "I believe that you should vote in person on Election Day with a photo ID on a paper ballot.",
+      "note": "Interview when announcing the campaign for secretary of state. The page calls the speaker \"Alabama State Auditor Andrew Sorrell\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 24",
+        "fetched_at": "2026-12-27T07:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -396,6 +416,44 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Andrew Sorrell\" Alabama Auditor official campaign website issues priorities",
+        "search: \"Andrew Sorrell\" Alabama Auditor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Andrew Sorrell\" Alabama Auditor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.andrewsorrell.com/issues",
+        "https://auditor.alabama.gov/bio.aspx",
+        "https://auditor.alabama.gov/?p=13401",
+        "https://1819news.com/news/item/state-auditor-andrew-sorrell-running-for-secretary-of-state-alabamians-deserve-to-know-that-every-vote-that-counted-was-a-legal-one",
+        "https://yellowhammernews.com/andrew-sorrell-weve-got-to-get-an-election-audit-bill-done-here-in-alabama",
+        "https://news.ballotpedia.org/2022/09/06/all-candidates-for-alabama-auditor-complete-ballotpedias-candidate-connection-survey/",
+        "https://ballotpedia.org/Andrew_Sorrell",
+        "https://justfacts.votesmart.org/candidate/biography/180561/",
+        "https://www.newsfromthestates.com/article/alabama-state-auditor-race-candidates-highlight-election-administration",
+        "https://abc3340.com/news/beyond-the-podium/alabama-state-auditor-candidates-discuss-taxpayer-property-transparency-and-priorities",
+        "https://www.ballotready.org/people/andrew-sorrell",
+        "https://yellowhammernews.com/andrew-sorrell-points-to-fort-deposit-election-fraud-as-a-reason-state-needs-a-new-division-for-election-security",
+        "https://asthegirlturns.substack.com/p/at-the-71st-shoals-republican-club",
+        "https://aldailynews.com/sorrell-its-time-for-post-election-audits/",
+        "https://www.alreporter.com/2025/03/14/opinion-legislature-must-pass-post-election-audit-legislation-to-combat-fraud-at-the-ballot-box/",
+        "https://auditor.alabama.gov/mission/",
+        "https://auditor.alabama.gov/?p=13617",
+        "https://yellowhammernews.com/andrew-sorrell-announces-bid-for-secretary-of-state-in-2026",
+        "https://aldemocrats.org/sorrell_petition",
+        "https://www.andrewsorrell.com/",
+        "https://www.andrewsorrell.com/about"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
     }
   ]
 }

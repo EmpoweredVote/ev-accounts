@@ -422,6 +422,17 @@ class T(unittest.TestCase):
         self.assertEqual((first['state_link'][-4:], first['type']), ('0832', 'Introduced'))
         self.assertEqual(bt.wanted(L, 'amended')['state_link'][-4:], '1284')
 
+    def test_maine_lists_amendments_as_introduced(self):   # ME LD 1083, 322, 253 (2021, 2019) and 1365 (2023): a committee amendment was stored as the bill as filed
+        u = 'https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0798&item=%d&snum=130'
+        L = [{'type': 'Introduced', 'date': '', 'state_link': u % n} for n in (3, 1, 2)]
+        first, last = bt.wanted(L, 'introduced'), bt.wanted(L, None)
+        self.assertEqual((first['state_link'], first['type']), (u % 1, 'Introduced'))
+        self.assertEqual((last['state_link'], last['type']), (u % 3, 'Item 3, not as filed'))
+        self.assertIsNone(bt.wanted([L[0]], 'introduced'))   # only an amendment listed: a gap, never called the bill as filed
+        named = [L[1], dict(L[2], type='Amended')]; self.assertEqual(bt.wanted(named, None)['type'], 'Amended')
+        d = {'version_name': 'Introduced', 'version_date': None, 'source_url': u % 3}   # stored under the wrong name before this fix
+        self.assertIn('check on the page itself', bt.held([d], last, None)['_note'])
+
     def test_a_new_version_is_a_new_row(self):
         self.plant(cand('/plain', typ='Introduced', date='2023-01-10')); bt.get(self.s, self.ID)
         self.plant(cand('/lib')); d, how = bt.get(self.s, self.ID); self.assertEqual((how, d['version_name'], len(self.s._t('docs'))), ('fetched', 'Enrolled', 2))

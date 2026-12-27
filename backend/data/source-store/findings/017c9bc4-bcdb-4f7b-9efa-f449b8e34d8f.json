@@ -1,6 +1,28 @@
 {
   "politician_id": "017c9bc4-bcdb-4f7b-9efa-f449b8e34d8f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "31badce64b2c54862aae4688e902e7e6b0ecb031c8e5cfd4e144a59129261390",
+      "kind": "own-words",
+      "url": "https://boltsmag.org/?p=10771",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I was not in opposition of the premise, but the practice is challenging for some folks",
+      "instrument_id": "WY-HB-156-2025",
+      "note": "Said to a reporter as a candidate for secretary of state, after winning the primary, when asked about the proof-of-citizenship law that passed in 2025 (House Bill 156).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -72,6 +94,35 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Robert Short\" Wyoming Secretary of State official campaign website issues priorities",
+        "search: \"Robert Short\" Wyoming Secretary of State candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Robert Short\" Wyoming Secretary of State \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://projects.wyofile.com/election-guide-2026/candidates/short-robert/",
+        "https://www.wyomingpublicmedia.org/politics-government/2026-07-16/republican-candidates-for-secretary-of-state-share-priorities-for-elections-administration-business-regulation",
+        "https://boltsmag.org/?p=10771",
+        "https://wyofile.com/republican-candidates-for-secretary-of-state-share-priorities-for-elections-administration-business-regulation/",
+        "https://www.ballotready.org/people/robert-g-short",
+        "https://cowboystatedaily.com/2026/03/04/converse-county-commissioner-announces-run-for-secretary-of-state/",
+        "https://buckrail.com/robert-short-announces-bid-for-wyoming-secretary-of-state/",
+        "https://cowboystatedaily.com/2026/08/18/robert-short-wins-gop-nomination-for-secretary-of-state/",
+        "https://cowboystatedaily.com/2026/11/03/robert-short-wins-secretary-of-state/",
+        "https://www.pbs.org/video/vote-2026-wyoming-secretary-of-state-republican-primary-debate-uc4s7m/",
+        "https://891khol.org/make-the-office-boring-again-secretary-of-state-hopeful-makes-his-pitch-to-jackson-hole/",
+        "https://wyofile.com/converse-county-commissioner-robert-short-announces-campaign-for-secretary-of-state/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

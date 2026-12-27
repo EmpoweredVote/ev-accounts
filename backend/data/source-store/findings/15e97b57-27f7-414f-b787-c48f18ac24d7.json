@@ -66,6 +66,50 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2c59fb9b355cc97599426fdda682ce10b02f9acde16450baf266653c3e8df8ce",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20200705084152/https://senado.pr.gov/Legislations/ps1314-19.pdf",
+      "date": "2019-06-10",
+      "date_precision": "day",
+      "instrument_id": "PR-PS-1314-2019",
+      "act": "author",
+      "motion": "filed",
+      "note": "Read from the public web archive copy, because the Senate page is gone. The first page says \"Presentado por el señor Rivera Schatz\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 16",
+        "fetched_at": "2026-12-26T23:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "986464281cd870d5b7d6892dd0d942a035af13df20ca0e98cd4123242f7a4c44",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/medidas_legislativas/ps0717-25.pdf",
+      "date": "2025-09-08",
+      "date_precision": "day",
+      "instrument_id": "PR-PS-717-2025",
+      "act": "author",
+      "motion": "filed",
+      "note": "The first page says \"Presentado por el señor Rivera Schatz\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 16",
+        "fetched_at": "2026-12-26T23:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

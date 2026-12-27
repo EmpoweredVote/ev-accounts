@@ -949,6 +949,28 @@
           "sha256": "6a221959f23adac59378b17e02c58a2b728623a8842647a611fc291d70888c93"
         }
       }
+    },
+    {
+      "id": "b7ba5292eb262fe7012ed404ccfd60fdc3449e09d6951487a0c558afdde6ad88",
+      "kind": "record",
+      "url": "https://legiscan.com/MO/bill/SB1122/2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-1122-2026",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The only sponsor, as a Missouri state senator. Printed on the bill: \"INTRODUCED BY SENATOR SCHROER.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 22",
+        "fetched_at": "2026-12-27T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

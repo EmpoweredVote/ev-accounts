@@ -5546,6 +5546,50 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0754fba26a36ee79ae1be4dcc05f8697a70d74eb032923237116ac7fb033d305",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/AB1116/id/1584402",
+      "date": "2025-06-03",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1116-2025",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (60-18).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "18b8841ff37f5ef472e814cc27e3b385885eea95fcf68512df396e76dc384ea8",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/SB1174/id/1465843",
+      "date": "2024-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1174-2024",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (57-16).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -5618,6 +5662,32 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Jacqui Irwin\" California Congress official campaign website issues priorities",
+        "search: \"Jacqui Irwin\" California Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Jacqui Irwin\" California Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://jacquiirwin.com/",
+        "https://www.localcandidates.org/politicians/jacqui-irwin/positions",
+        "https://www.givegreen.com/candidates/jacqui-irwin",
+        "https://www.localcandidates.org/politicians/jacqui-irwin",
+        "https://www.localcandidates.org/politicians/jacqui-irwin/about",
+        "https://goodparty.org/people/jacqui-irwin-dc3a4157",
+        "https://docs.google.com/document/d/1zY7LE9-cd0lJOZf6R3in3G2202JTjRHr/export?format=pdf",
+        "https://jacquiirwin.com/about-jacqui",
+        "https://jacquiirwin.com/about-1"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

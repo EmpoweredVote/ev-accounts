@@ -1097,6 +1097,28 @@
         "fetched_at": "2026-12-27T01:25:45.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b7375feb623767795dda55d1e5f112970b0516af1994d6355443fd86db954975",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s4292.xml",
+      "date": "2024-05-09",
+      "date_precision": "day",
+      "instrument_id": "US-S-4292-2024",
+      "act": "sponsor",
+      "motion": "co-sponsor list",
+      "note": "The official status file of S. 4292 lists Marco Rubio, senator from Florida, as a co-sponsor since 2024-05-09.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -1,6 +1,32 @@
 {
   "politician_id": "54309178-628d-42cf-af6d-fe25b65e402e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7869089df565f047b23cdd9177addf82e3db3519d19c79a1c12be29b6415eb95",
+      "kind": "record",
+      "url": "https://www.nebraskalegislature.gov/bills/view_votes.php?KeyID=9764",
+      "date": "2023-06-01",
+      "date_precision": "day",
+      "instrument_id": "NE-LB-514-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "Voted Yes (38-1). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -72,6 +98,32 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Wendy DeBoer\" Nebraska Public Service Commission official campaign website issues priorities",
+        "search: \"Wendy DeBoer\" Nebraska Public Service Commission candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Wendy DeBoer\" Nebraska Public Service Commission \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://napeafscme.org/?p=4096",
+        "https://www.ballotready.org/people/wendy-deboer",
+        "https://bluevoterguide.org/district/NE/Nebraska_Public_Service_Commission_District_2/47343/783",
+        "https://ballotpedia.org/Wendy_DeBoer",
+        "https://onyourballot.vote411.org/race-detail.do?id=6700033",
+        "https://ballotpedia.org/Nebraska_Public_Service_Commission_election,_2026",
+        "https://assets.noviams.com/novi-file-uploads/nam/pdfs-and-documents/Advocacy/2024_Nebraska_Legislative_Voter_Questionnaire-_FINAL.pdf",
+        "https://leg.ne.gov/FloorDocs/108/PDF/Transcripts/FloorDebate/r1day60.pdf",
+        "https://www.nebraskalegislature.gov/FloorDocs/108/PDF/Transcripts/Judiciary/2023-01-26.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

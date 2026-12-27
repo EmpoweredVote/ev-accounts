@@ -1009,6 +1009,28 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "926c97ae046cd8de17cb97651c275053c26d9fe636fe950cfd60d35975710797",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/hb436",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-436-2017",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The bill page lists PHILLIPS-HILL among the sponsors of House Bill 436 of 2017, a bill of the Pennsylvania House. Introduced on 2017-02-10. The bill lets a voter without photo ID show one other paper instead, such as a utility bill or a bank statement.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

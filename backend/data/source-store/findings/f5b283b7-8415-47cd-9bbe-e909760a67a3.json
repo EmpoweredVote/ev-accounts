@@ -121,6 +121,50 @@
         "fetched_at": "2026-12-24T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2c65013733044f0e0ca4bad82a5297c217d33b57897f1da68bcb90e010d12e5d",
+      "kind": "record",
+      "url": "https://legiscan.com/TN/bill/HB1316/2025",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-1316-2025",
+      "act": "signed",
+      "motion": "Signed by Governor",
+      "note": "Action list of the legislature as copied in the LegiScan file: \"Signed by Governor.\" Bill Lee was governor of Tennessee on that day. The law says a digital driver license must not be accepted to verify identity for voting.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 25",
+        "fetched_at": "2026-12-27T10:10:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2fe5fe4ef911ace5734d64408d802a15c7464e9a07c5c5a6ea6e0ad254a93023",
+      "kind": "record",
+      "url": "https://legiscan.com/TN/bill/HB2185/2025",
+      "date": "2026-04-21",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2185-2026",
+      "act": "signed",
+      "motion": "Signed by Governor",
+      "note": "Action list of the legislature as copied in the LegiScan file: \"Signed by Governor.\" Bill Lee was governor of Tennessee on that day. Read from the official summary only; the full text was not open to us.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 25",
+        "fetched_at": "2026-12-27T10:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

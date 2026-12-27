@@ -1048,6 +1048,72 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "69db90425c2eb5bb25158e56209933b67009beb16fa93c0c7109bcb6d83a2f04",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/SB65/id/946122",
+      "date": "2020-03-07",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-65-2020",
+      "act": "yea",
+      "motion": "Senate: Conference report agreed to by Senate (21-Y 19-N)",
+      "note": "VA Senate, LegiScan VA 2020 Regular Session SB65, roll call 946122 (Senate, 2020-03-07, \"Senate: Conference report agreed to by Senate (21-Y 19-N)\"): Ghazala Hashmi voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fb7ef7a2ff4b751438f18b7b4ae128a89fd8de62052de935c5d28274b1b8c42d",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/HB19/id/932405",
+      "date": "2020-02-24",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-19-2020",
+      "act": "yea",
+      "motion": "Senate: Passed Senate with substitute (21-Y 19-N)",
+      "note": "VA Senate, LegiScan VA 2020 Regular Session HB19, roll call 932405 (Senate, 2020-02-24, \"Senate: Passed Senate with substitute (21-Y 19-N)\"): Ghazala Hashmi voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c4f65d6e76e4645e3ff3c2291b98e6da3b8d36e08ac651b9372e9dba74e3a196",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/SB65/id/915312",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-65-2020",
+      "act": "yea",
+      "motion": "Senate: Passed Senate (21-Y 19-N)",
+      "note": "VA Senate, LegiScan VA 2020 Regular Session SB65, roll call 915312 (Senate, 2020-02-04, \"Senate: Passed Senate (21-Y 19-N)\"): Ghazala Hashmi voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1000,6 +1000,28 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "31fc1b1d910d3895d53eab16d0e1dd29c41350fe240d790c0b57255825bf5f93",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=HB3943",
+      "date": "2017-03-10",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3943-2017",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The history page lists one author, Turner. Chris Turner was the only Texas House member named Turner in the session of 2017. Filed on 2017-03-10. Photo ID is one way to be accepted; the other is a paper such as a utility bill together with a sworn declaration of identity.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

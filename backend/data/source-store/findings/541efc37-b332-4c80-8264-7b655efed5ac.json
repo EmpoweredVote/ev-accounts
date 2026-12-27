@@ -474,6 +474,50 @@
         "fetched_at": "2026-12-26T22:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4a6ccd9e8263388675558845b1dc810748f4430c04d33826f4f4df67ee2967ac",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H569/2015",
+      "date": "2015-01-20",
+      "date_precision": "day",
+      "instrument_id": "MA-H-569-2015",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan MA 189th General Court H569: Nicholas Boldyga is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ad662cb97e8d2a9baa7fe0a56e159020acf2b2467563cfa6ebec8a14aa2e50a2",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H372/2017",
+      "date": "2017-01-23",
+      "date_precision": "day",
+      "instrument_id": "MA-H-372-2017",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan MA 190th General Court H372: Nicholas Boldyga is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
