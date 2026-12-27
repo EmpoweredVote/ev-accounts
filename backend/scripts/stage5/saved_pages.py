@@ -17,6 +17,12 @@ csv.field_size_limit(sys.maxsize)
 COLS = ['address', 'file', 'hash', 'topic', 'people', 'how', 'date_saved']
 
 
+def ids_of(cell):
+    """pages.tsv parts people with commas, a manifest with spaces. Splitting on spaces alone hid every page listed for more
+    than one person: 107,048 of 158,957 person-and-page pairs, until 2026-12-27."""
+    return re.findall(r'[^\s,]+', cell)
+
+
 def text_of(path):
     raw = open(path, encoding='utf-8', errors='replace').read()
     if raw.startswith('%PDF'):
@@ -43,7 +49,7 @@ def add(root, research, manifest):
         p = os.path.realpath(r['file'])
         if not p.startswith(os.path.realpath(research) + os.sep):
             sys.exit(f'outside the research folder: {p}')
-        if not r['people'].split() or not r['url'].startswith('http') or not r['how'].strip():
+        if not ids_of(r['people']) or not r['url'].startswith('http') or not r['how'].strip():
             sys.exit(f'people, url and how are needed: {r["file"]}')
         body = open(p, 'rb').read()
         if not text_of(p).strip():
@@ -73,11 +79,11 @@ def scan(job):
 def find(root, research, words, people, ctx, out):
     todo, nobody = [], []
     for r in rows(os.path.join(root, 'hand-pages.tsv')):
-        todo += [(p, r['address'], r['file'], r['how']) for p in r['people'].split() if p in people]
+        todo += [(p, r['address'], r['file'], r['how']) for p in ids_of(r['people']) if p in people]
     for r in rows(os.path.join(root, 'pages.tsv')):
         if r['best'] == 'yes' and r['state'] == 'text' and r['robots'].startswith('allowed'):
-            todo += [(p, r['address'], r['file'], r['topic']) for p in r['people'].split() if p in people]
-            if not r['people'].split():
+            todo += [(p, r['address'], r['file'], r['topic']) for p in ids_of(r['people']) if p in people]
+            if not ids_of(r['people']):
                 nobody.append(('', r['address'], r['file'], r['topic']))
     files = sorted({t[2] for t in todo + nobody})
     with multiprocessing.Pool() as pool:
