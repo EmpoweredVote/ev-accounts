@@ -1,6 +1,31 @@
 {
   "politician_id": "77fc9292-25a4-52d7-acbd-dec60eb63b87",
-  "findings": [],
+  "findings": [
+    {
+      "id": "81b4189d3460f70112bace51ac7d439f9bc9fb0f775fef6b6b8cfffc5122a278",
+      "kind": "own-words",
+      "url": "https://www.aclusc.org/app/uploads/2026/09/2026-SC-House-Candidate-Responses.pdf",
+      "date": "2026-09",
+      "date_precision": "month",
+      "passage": "66 Heather Hart No No No No No No",
+      "note": "Own answer as a candidate for the South Carolina House in 2026 to the printed questionnaire of an advocacy group. The table prints one yes or no for each question. The third question, answered here with the third word (No): \"Would you vote for legislation that further restricts access to abortion in South Carolina?\" State law then already banned most abortions after about six weeks. The question names no limit and no exceptions.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6ae1d9258e1df9894b49928335a0bb0f7e12671532e33098e9abc01661733816",
+          "sha256": "6ae1d9258e1df9894b49928335a0bb0f7e12671532e33098e9abc01661733816"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -160,6 +185,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Heather Hart South Carolina state representative campaign website issues abortion; Heather Hart South Carolina candidate questionnaire forum abortion Roe v. Wade; What has state representative Heather Hart of South Carolina said about abortion?); 18 pages listed or crawled, 9 opened, 7 barred by the site's robots file, 2 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

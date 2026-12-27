@@ -223,6 +223,54 @@
           "sha256": "255ddae6aeeddd41650f918dae5eb627afad5a0b08661a962cbb98ffcd8e9e00"
         }
       }
+    },
+    {
+      "id": "6d6688e511c6bb0feeef579f3d2489ffd8c130e66c57c547d12ed6a0d4c439e6",
+      "kind": "own-words",
+      "url": "https://andvsa.org/wp-content/uploads/2026/10/261013-Galvin-ANDVSA-Candidate-Survey-2026-1.pdf",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "10. Do you believe abortion access should be legally protected for survivors of rape or incest? X Yes No",
+      "note": "Own answer as a candidate for the Alaska House in 2026 to the survey of a network against domestic violence. The box \"Yes\" is marked.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c2243bfcf2b0e6a44de89d61b24b85fe77cd380ff1ef7169219824a8ce51d939",
+          "sha256": "c2243bfcf2b0e6a44de89d61b24b85fe77cd380ff1ef7169219824a8ce51d939"
+        }
+      }
+    },
+    {
+      "id": "4b86db255db898b53fee7051801c74938c74f70d5dca50eb8f692de1bc63efa3",
+      "kind": "own-words",
+      "url": "https://www.alyse4alaska.com/healthcare",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We must ensure that women have full, unlimited access to reproductive health services. I believe that the issue of abortion is a private matter between a woman, her doctor, and her faith.",
+      "note": "Own campaign website from an earlier campaign for the U.S. House, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4fd41501170cd212fd29c94c14370b850bae670b028f489c84e8f766047ff6b6",
+          "sha256": "4fd41501170cd212fd29c94c14370b850bae670b028f489c84e8f766047ff6b6"
+        }
+      }
     }
   ],
   "searches": [
@@ -376,6 +424,19 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Alyse Galvin Alaska state representative campaign website issues abortion; Alyse Galvin Alaska candidate questionnaire forum abortion Roe v. Wade; What has state representative Alyse Galvin of Alaska said about abortion?); 15 pages listed or crawled, 3 opened, 11 barred by the site's robots file, 1 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 2,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

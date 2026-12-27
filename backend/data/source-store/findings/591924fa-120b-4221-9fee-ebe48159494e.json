@@ -1,6 +1,31 @@
 {
   "politician_id": "591924fa-120b-4221-9fee-ebe48159494e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0d191eb0f200514ea8ff4d20166973e2d99bd1f962692ad6388857f372110684",
+      "kind": "own-words",
+      "url": "https://upnorthnewswi.com/news/politics/ben-brist-ad61-wi-legislative-race/",
+      "date": "2026-10-26",
+      "date_precision": "day",
+      "passage": "We should all be able to agree that decisions about abortion should not belong to a legislator in Madison,",
+      "note": "Quoted by a news site as a candidate for the Wisconsin Assembly in 2026.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6103490be75162233894ae22f7c357cc0e8b647cc1d881a5b6f0f94290adc33b",
+          "sha256": "6103490be75162233894ae22f7c357cc0e8b647cc1d881a5b6f0f94290adc33b"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -103,6 +128,19 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Ben Brist Wisconsin assembly member campaign website issues abortion; Ben Brist Wisconsin candidate questionnaire forum abortion Roe v. Wade; What has assembly member Ben Brist of Wisconsin said about abortion?); 17 pages listed or crawled, 10 opened, 4 barred by the site's robots file, 3 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

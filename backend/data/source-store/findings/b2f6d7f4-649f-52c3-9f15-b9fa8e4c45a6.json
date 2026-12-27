@@ -1,6 +1,31 @@
 {
   "politician_id": "b2f6d7f4-649f-52c3-9f15-b9fa8e4c45a6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ed5ce98e95915c9d19ccc7fcfe3b5f7ff5f5a0d59c41ec6b3d2e3c0f1faf1c25",
+      "kind": "own-words",
+      "url": "https://adagop.org/candidate/kelly-walton/",
+      "date": "2026-04-29",
+      "date_precision": "day",
+      "passage": "I want to ban abortifacients / chemical abortions and add this provision to Idaho’s Defense of Life ACT. [...] I played and integral role on the board of directors that led to the passage of Idaho’s Trigger Law and Defense of Life Act [...] I’m proudly pro-life and helped author the Idaho Defense of Life Act.",
+      "note": "Own answers as a candidate for the Idaho House in 2026 to a county party's questionnaire. Idaho's Trigger Law, now called the Defense of Life Act (Idaho Code 18-622), bans abortion at every stage except to prevent the woman's death and, in the first trimester, for reported rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/925a6d57a6ce2e9b305461e75041fdc96c8f2eab0331cd427c8d8ce0885d4a13",
+          "sha256": "925a6d57a6ce2e9b305461e75041fdc96c8f2eab0331cd427c8d8ce0885d4a13"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -154,6 +179,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Kelly Walton Idaho state representative campaign website issues abortion; Kelly Walton Idaho candidate questionnaire forum abortion Roe v. Wade; What has state representative Kelly Walton of Idaho said about abortion?); 13 pages listed or crawled, 5 opened, 6 barred by the site's robots file, 2 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

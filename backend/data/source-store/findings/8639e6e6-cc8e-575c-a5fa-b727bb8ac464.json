@@ -1,6 +1,33 @@
 {
   "politician_id": "8639e6e6-cc8e-575c-a5fa-b727bb8ac464",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f381590a67dd201b0deb3f9e330c53dbef90fd8f7cdd33c772d1f0fbad2290b0",
+      "kind": "record",
+      "url": "https://www.cltampa.com/news/tampa-city-council-passes-abortion-resolution-but-councilwoman-says-it-doesnt-go-far-enough-14010286/",
+      "date": "2022-08-19",
+      "date_precision": "day",
+      "passage": "Guido Maniscalco, Luis Viera, Charlie Miranda, Bill Carlson and Joe Citro all voted in favor of the city’s resolution.",
+      "act": "yea",
+      "motion": "Voted for a Tampa city council resolution on reproductive rights, 5 to 2",
+      "note": "News report. As a Tampa city council member, voted for a resolution on reproductive rights, passed 5 to 2 in August 2022. A resolution of a city council changes no abortion law.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2c88a67ce44389e0dd7b9b268eedb4d59f16b9d3b6d3f026822e10013726871c",
+          "sha256": "2c88a67ce44389e0dd7b9b268eedb4d59f16b9d3b6d3f026822e10013726871c"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -188,6 +215,19 @@
       "found": 0,
       "at": "2026-12-27T17:51:07.000Z",
       "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Luis Viera Florida state representative campaign website issues abortion; Luis Viera Florida candidate questionnaire forum abortion Roe v. Wade; What has state representative Luis Viera of Florida said about abortion?); 17 pages listed or crawled, 6 opened, 9 barred by the site's robots file, 2 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }
