@@ -316,7 +316,11 @@
       "provenance": {
         "fetched_by": "person-pages, re-read of saved pages (step 12)",
         "fetched_at": "2026-12-24T08:49:25Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c1e086057da157dcf258770912f6f5b3b842cd6ddc3fcdbf7dacaf8cf02a9ee8",
+          "sha256": "c1e086057da157dcf258770912f6f5b3b842cd6ddc3fcdbf7dacaf8cf02a9ee8"
+        }
       }
     },
     {
@@ -336,7 +340,11 @@
       "provenance": {
         "fetched_by": "person-pages, re-read of saved pages (step 12)",
         "fetched_at": "2026-12-24T08:49:31Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2d30d78d535418a6ed8fb81a5f271a7043a0e805e3585f63d5c6be8cfb3f5944",
+          "sha256": "2d30d78d535418a6ed8fb81a5f271a7043a0e805e3585f63d5c6be8cfb3f5944"
+        }
       }
     },
     {
@@ -379,7 +387,11 @@
       "provenance": {
         "fetched_by": "border-security unread pages opened one by one (step 26)",
         "fetched_at": "2026-12-27T05:40:39.000Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f8edb275f674a1f945c902d59a621765b1eb80ec60bb1c826c440f76329777e7",
+          "sha256": "f8edb275f674a1f945c902d59a621765b1eb80ec60bb1c826c440f76329777e7"
+        }
       }
     }
   ],

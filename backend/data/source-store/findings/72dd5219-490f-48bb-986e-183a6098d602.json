@@ -135,7 +135,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T20:02:11.511Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4fc786369de88e1c6244f67468cfff35d571eff15c051dda1912422e3f639d3c",
+          "sha256": "4fc786369de88e1c6244f67468cfff35d571eff15c051dda1912422e3f639d3c"
+        }
       }
     },
     {
@@ -1062,7 +1066,11 @@
       "provenance": {
         "fetched_by": "orchestrator, gun-policy Stage 5 held follow-up (2026-11-04)",
         "fetched_at": "2026-11-04T18:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cc70897f4224994ed28c4d8060a5c0786e695e1100d0c21ab4c851307c178a55",
+          "sha256": "cc70897f4224994ed28c4d8060a5c0786e695e1100d0c21ab4c851307c178a55"
+        }
       }
     },
     {

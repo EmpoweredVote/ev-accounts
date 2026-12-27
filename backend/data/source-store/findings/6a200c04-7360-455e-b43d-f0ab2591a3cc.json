@@ -547,7 +547,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (abortion step 17)",
         "fetched_at": "2026-12-24T09:39:16Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ad1480cc227eff28824fa90389e8fc0b3eaca4a6571c89b992a4604b57a63b10",
+          "sha256": "ad1480cc227eff28824fa90389e8fc0b3eaca4a6571c89b992a4604b57a63b10"
+        }
       }
     },
     {
@@ -567,7 +571,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (abortion step 17)",
         "fetched_at": "2026-12-24T09:40:59Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d6d9944d0089487644d66ca824beaac6d38299f4211cd7625963a8168d46a790",
+          "sha256": "d6d9944d0089487644d66ca824beaac6d38299f4211cd7625963a8168d46a790"
+        }
       }
     },
     {
@@ -633,7 +641,11 @@
       "provenance": {
         "fetched_by": "border-security, pages opened by hand with the runner present (step 41)",
         "fetched_at": "2026-12-27T18:39:07Z",
-        "method": "browser"
+        "method": "browser",
+        "saved_copy": {
+          "path": "saved-pages/9e1274d51913d7377dce1717d50b6769c598a0df6570bf62ef6ff3ddffc503f8",
+          "sha256": "9e1274d51913d7377dce1717d50b6769c598a0df6570bf62ef6ff3ddffc503f8"
+        }
       }
     }
   ],

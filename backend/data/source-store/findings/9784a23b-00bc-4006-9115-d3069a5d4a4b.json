@@ -41,7 +41,11 @@
       "provenance": {
         "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
         "fetched_at": "2026-12-24T13:39:55Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a9d793591785c86355987a3e4dd43b17f0d226a9cd514d74aaed6b9777062b55",
+          "sha256": "a9d793591785c86355987a3e4dd43b17f0d226a9cd514d74aaed6b9777062b55"
+        }
       }
     },
     {
@@ -84,7 +88,11 @@
       "provenance": {
         "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
         "fetched_at": "2026-12-27T14:56:04Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3a331540658aaca865edf917517944509d2171c0b1dabdea4f2de6583ee2ef2f",
+          "sha256": "3a331540658aaca865edf917517944509d2171c0b1dabdea4f2de6583ee2ef2f"
+        }
       }
     }
   ],

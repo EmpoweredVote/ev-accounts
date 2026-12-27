@@ -1388,7 +1388,11 @@
       "provenance": {
         "fetched_by": "claude-sonnet-search",
         "fetched_at": "2026-12-22T23:50:45.229Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bde3fc9b05a99e343f7fab9ed98b2bb696d01132c07428f79419c1a265d5a698",
+          "sha256": "bde3fc9b05a99e343f7fab9ed98b2bb696d01132c07428f79419c1a265d5a698"
+        }
       }
     },
     {
@@ -1777,7 +1781,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (2020-election step 47)",
         "fetched_at": "2026-12-24T07:27:09.000Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/971583bf9a99db425d4601a8ef997d50c63a83917f51c3a1b321f3067f6eb28a",
+          "sha256": "971583bf9a99db425d4601a8ef997d50c63a83917f51c3a1b321f3067f6eb28a"
+        }
       }
     },
     {
@@ -1797,7 +1805,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (2020-election step 47)",
         "fetched_at": "2026-12-24T07:27:09.000Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/971583bf9a99db425d4601a8ef997d50c63a83917f51c3a1b321f3067f6eb28a",
+          "sha256": "971583bf9a99db425d4601a8ef997d50c63a83917f51c3a1b321f3067f6eb28a"
+        }
       }
     }
   ],

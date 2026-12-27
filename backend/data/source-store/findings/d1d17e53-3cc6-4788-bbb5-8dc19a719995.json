@@ -431,7 +431,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (abortion step 17)",
         "fetched_at": "2026-12-24T07:27:35Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/238d45269b7cce427e255cd21b85ad2d4e26c68ae6835ce983599ec7198f9143",
+          "sha256": "238d45269b7cce427e255cd21b85ad2d4e26c68ae6835ce983599ec7198f9143"
+        }
       }
     },
     {
@@ -472,7 +476,11 @@
       "provenance": {
         "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
         "fetched_at": "2026-12-27T10:14:17.722Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d8509b2baaec96ebfc15743e536618a287737298e026a5e975f3554b72405715",
+          "sha256": "d8509b2baaec96ebfc15743e536618a287737298e026a5e975f3554b72405715"
+        }
       }
     }
   ],

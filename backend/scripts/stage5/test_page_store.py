@@ -82,6 +82,13 @@ class T(unittest.TestCase):
         L[2]['people'] = f'{A},{B}'; self.lists(*L); self.assertIn('1 list lines', self.run_('sync', '--lists').stdout)   # more people later
         self.assertIn(B, next(p for p in self.pages() if '411' in p['address'])['people'])
 
+    def test_two_syncs_take_turns(self):
+        import fcntl
+        self.file('p1.txt', 'the lamp'); self.lists(self.line('https://a.org/1', 'p1.txt')); g = open(os.path.join(self.d, 'person-pages/.sync-lists'), 'w'); fcntl.flock(g, fcntl.LOCK_EX)
+        p = subprocess.Popen([sys.executable, '-I', os.path.join(HERE, 'saved_pages.py'), 'sync', '--lists', '--research', self.d], stdout=subprocess.PIPE, text=True, env=dict(os.environ, SAVED_PAGES_STORE=self.store))
+        self.assertIn('another session', p.stdout.readline()); time.sleep(0.3); self.assertIsNone(p.poll()); self.assertEqual(self.pages(), [])
+        g.close(); self.assertIn('1 new', p.communicate(timeout=30)[0]); self.assertEqual(len(self.pages()), 1)
+
     def test_another_computer_reads_from_the_store(self):
         self.file('p1.txt', 'the lamp is mine'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
         os.remove(os.path.join(self.d, 'p1.txt')); os.remove(os.path.join(self.d, 'person-pages/pages.tsv'))
@@ -122,6 +129,10 @@ class T(unittest.TestCase):
         left = open(os.path.join(self.d, 'left.tsv')).read(); self.assertIn('https://b.org/1\tpage not in the store', left); self.assertIn('the words are not on our copy', left)
         after = open(p).read(); self.run_(*go, '--write'); self.assertEqual(open(p).read(), after)
 
+    def test_link_reads_past_tags_and_apostrophes_but_not_past_a_changed_word(self):
+        import link_copies as lc; t = lc.letters(lc.flat('It\u2019s the <'.replace('<', '') + "\n people\n ' s lamp, not the king ' s"))
+        self.assertTrue(lc.stands(lc.pieces("It's the people\u2019s lamp"), t)); self.assertFalse(lc.stands(lc.pieces("It is the people's lamp"), t)); self.assertFalse(lc.stands(lc.pieces('the people'), t))
+
     def test_link_never_reformats_a_file(self):
         self.file('p1.txt', 'the lamp is mine and I will carry it'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
         p, got = self.findings(('https://a.org/1', 'the lamp is mine and')); J = json.load(open(p)); open(p, 'w').write(json.dumps(J)); raw = open(p).read()
@@ -133,6 +144,25 @@ class T(unittest.TestCase):
         r = subprocess.run([sys.executable, '-c', code], capture_output=True, text=True, env=dict(os.environ, EV_RESEARCH=self.d)); self.assertEqual(r.stdout.strip(), '2', r.stderr)
         self.assertEqual(self.run_('check', '--topic', 'lamps').returncode, 1); self.assertEqual(self.run_('sync').returncode, 0)
         self.assertEqual({p['address'][len(self.u):]: p['usable'] for p in self.pages()}, {'/a': True, '/shut': False}); self.assertEqual(self.run_('check', '--topic', 'lamps').returncode, 0)
+
+    def test_check_asks_for_its_own_topic_first(self):
+        import page_scan, saved_pages; asked = []
+        class S(ps.FolderStore):
+            def held(self, topic=None): asked.append(topic); return super().held(topic)
+        self.file('p1.txt', 'the lamp'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists'); go = lambda t: page_scan.check(os.path.join(self.d, 'person-pages'), self.d, t, [], saved_pages.missing_lines, S(self.store), '2026-12-28')
+        self.assertEqual(go('lamps'), 0); self.assertEqual(asked, ['lamps'])
+
+    def test_a_lost_connection_is_asked_again_once_and_a_refusal_is_not(self):
+        import unittest.mock as m; s = ps.LiveStore()
+        for said, n in (('SSL connection has been closed unexpectedly', 2), ('violates check constraint', 1)):
+            with m.patch.object(ps.time, 'sleep'), m.patch.object(s, '_sql', side_effect=(ps.StoreDown if n == 2 else ps.Refused)(said)) as q:
+                with self.assertRaises((ps.StoreDown, ps.Refused)): s.sql('x')
+                self.assertEqual(q.call_count, n)
+
+    def test_a_text_with_odd_line_breaks_comes_back_whole(self):
+        import unittest.mock as m; t = 'one\u2028two\x85three\x0cfour'   # str.splitlines() breaks a line at each of these; the database does not
+        with m.patch.object(ps.subprocess, 'run', return_value=subprocess.CompletedProcess([], 0, json.dumps({'s': 'k', 't': t}, ensure_ascii=False) + '\n', '')), m.patch.object(ps.lc, '_pg_env', return_value={}):
+            self.assertEqual(ps.LiveStore().texts(['k']), {'k': t})
 
     def test_robots_longest_rule_and_both_groups(self):
         g = lambda t: ps.robots_groups('200', t); a = ps.robots_answer

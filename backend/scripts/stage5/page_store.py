@@ -190,6 +190,13 @@ class LiveStore:
     def __init__(self, jobs=16): self.jobs, self.local = jobs, threading.local()
 
     def sql(self, statement, rows=None, timeout=120):
+        """_sql, asked once more when the connection was lost: each call is one transaction and safe to repeat."""
+        try: return self._sql(statement, rows, timeout)
+        except StoreDown as e:
+            if not re.search(r'connection|SSL|closed|lost', str(e)): raise
+            time.sleep(3); return self._sql(statement, rows, timeout)
+
+    def _sql(self, statement, rows=None, timeout=120):
         """One transaction. `rows` (dicts) arrive as temp table j(d jsonb), through stdin: no value is pasted into the SQL."""
         a = ['psql', '-X', '-A', '-t', '-q', '-1', '-v', 'ON_ERROR_STOP=1']
         if rows is not None:
@@ -201,7 +208,7 @@ class LiveStore:
         if r.returncode:
             said = r.stderr.strip()[:400]
             raise (Refused if re.search(r'violates|invalid input|syntax error|does not exist|permission denied', said) else StoreDown)(said)
-        return [json.loads(x) for x in r.stdout.splitlines() if x.strip()]
+        return [json.loads(x) for x in r.stdout.split('\n') if x.strip()]   # not splitlines(): a page's text can hold U+2028
 
     def http(self, method, path, body=None, ctype=None):
         """(status, bytes). Three tries for a lost connection, 429 or 5xx."""
