@@ -1,6 +1,49 @@
 {
   "politician_id": "7dc7e4a1-9e52-4287-a100-6e1d715b5085",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1a9827a4d248e4b75395f4dacfafa33912e77ade96dd60ca0cc0d9e7d8809b06",
+      "kind": "record",
+      "url": "https://bloomington.in.gov/onboard/meetingFiles/10739/download",
+      "date": "2022-08-17",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "adoption of Resolution 22-15",
+      "note": "As a city council member, voted Yes on Bloomington Common Council Resolution 22-15 of 2022, which supports the protection of reproductive rights and makes that support the policy of the city. All nine members were present and all nine voted Yes. It names no point in pregnancy and no ban of its own. The text (https://bloomington.in.gov/onboard/legislationFiles/5709): \"the City of Bloomington Common Council seeks to express its support for the protection of reproductive rights and concern about the Dobbs decision, Indiana's recent passage of SB 1 [...] The Council hereby establishes as the legislative policy of the City the support of legislative efforts consistent with the principles set forth above.\" The minutes: \"Councilmembers absent: none [...] The motion to adopt Resolution 22-15 received a roll call vote of [...] Ayes: 9, Nays: 0, Abstain: 0. [8:31pm]\"",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 40 (local council votes)",
+        "fetched_at": "2026-12-27T20:07:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ad975b0c834b0d811806b03a22a9442445de8b27d65cdb93303e3eb9346495d1",
+      "kind": "record",
+      "url": "https://bloomington.in.gov/onboard/meetingFiles/10955/download",
+      "date": "2022-10-19",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "adoption of Appropriation Ordinance 22-04",
+      "note": "As a city council member, voted Yes on Bloomington Appropriation Ordinance 22-04 of 2022, which gives $100,000 for emergency reproductive health care grants because of Indiana's near-total abortion ban (S.B. 1). All nine members were present and all nine voted Yes. It names no point in pregnancy. The text (https://bloomington.in.gov/onboard/legislationFiles/5720): \"for the purpose of making emergency reproductive health care grants in 2022 to community organizations offering lawful assistance to residents of Bloomington experiencing negative impacts from S.B. 1\" The minutes: \"Councilmembers absent: none [...] The motion to adopt Appropriation Ordinance 22-04 received a roll [...] call vote of Ayes: 9, Nays: 0, Abstain: 0.\"",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 40 (local council votes)",
+        "fetched_at": "2026-12-27T20:07:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
