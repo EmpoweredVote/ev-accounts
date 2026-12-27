@@ -887,6 +887,28 @@
         "fetched_at": "2026-12-27T14:07:12Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "07f57e16f9548b304e921ca3e7dcef8be78f7f35c2b8fc750da40a56bff61cfb",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Downloads/MeasureDocument/SB1532/Enrolled",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "Is an asylum seeker, a refugee or any other immigrant, regardless of status […] shall develop and implement a statewide education plan for plan students",
+      "act": "sponsor",
+      "motion": "Oregon Senate Bill 1532 (2024), a bill to create a statewide education plan for students who are asylum seekers, refugees or other immigrants",
+      "note": "ACT: sponsor of Oregon Senate Bill 1532 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1031,6 +1053,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

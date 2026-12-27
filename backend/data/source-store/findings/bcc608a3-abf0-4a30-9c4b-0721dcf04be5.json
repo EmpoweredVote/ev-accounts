@@ -84,6 +84,28 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a6684f19248bdae880e6abd57be8ff3f8f4df442879652e3aa352e8cc6f59771",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB2586/Enrolled",
+      "date": "2025-01-13",
+      "date_precision": "day",
+      "passage": "A student who is a refugee, asylum seeker or special immigrant visa holder and who has not previously established residence in any state or territory of the United States or the District of Columbia other than Oregon shall qualify for exemption from nonresident tuition",
+      "act": "sponsor",
+      "motion": "Oregon House Bill 2586 (2025), a bill to let asylum seekers who have not lived in another state avoid the higher tuition that public universities charge nonresidents",
+      "note": "ACT: sponsor of Oregon House Bill 2586 (2025), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -240,6 +262,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

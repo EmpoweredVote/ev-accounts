@@ -701,6 +701,28 @@
         "fetched_at": "2026-12-27T07:10:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0bda25f3b81e5594da917f826136e827814f939ad8b2f0d2bd7b0a4ed8829416",
+      "kind": "record",
+      "url": "https://governor.iowa.gov/press-release/2024-01-25/gov-reynolds-24-republican-governors-joint-statement-supporting-state-texas-constitutional-right",
+      "date": "2024-01-25",
+      "date_precision": "day",
+      "passage": "We stand in solidarity with our fellow Governor, Greg Abbott, and the State of Texas in utilizing every tool and strategy, including razor wire fences, to secure the border. […] the Biden Administration is refusing to enforce immigration laws already on the books and is illegally allowing mass parole across America of migrants who entered our country illegally",
+      "act": "signed",
+      "motion": "Joint statement of 25 governors on the border and Texas",
+      "note": "ACT: signed. Printed among the signers as \"Governor Tate Reeves (MS)\". A paper with many signers is an act, not the person's own words.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -856,6 +878,20 @@
       "found": 1,
       "at": "2026-12-24T23:15:52.100Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "shared statements and letters of governors, mayors and county officials on the border"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

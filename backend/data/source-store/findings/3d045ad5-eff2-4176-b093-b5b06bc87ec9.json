@@ -265,6 +265,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e0f73e9634a36ed39e478e9319c9b5c6439866952b300177f869698f1c78ae04",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1338.pdf",
+      "date": "2025-12-01",
+      "date_precision": "day",
+      "passage": "A person commits the offense of improper entry by an alien if the person enters this state at any time when the person is in violation of 8 U.S.C. Section 1325 […] punishable by a fine of one hundred thousand dollars and shall be subject to an order of removal",
+      "act": "sponsor",
+      "motion": "Missouri Senate Bill 1338 (2026), a bill to make \"improper entry by an alien\" a state offense with a $100,000 fine and an order of removal",
+      "note": "ACT: sponsor of Missouri Senate Bill 1338 (2026), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -337,6 +359,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

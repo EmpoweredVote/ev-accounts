@@ -5155,6 +5155,27 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b1ad3d72b26de67196557b72c20c6a0fbcb38f8fb3e6613e18a8e010e9cb71db",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201920200SB296",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "California Senate Bill 296 (2019), a bill to let people who have applied for asylum and may work in the country get state college grants",
+      "note": "ACT: voted Yes in the Assembly on California Senate Bill 296 (2019), passed 65 to 9. The text (https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=201920200SB296): \"also provide eligibility to a noncitizen who has filed a designated application for asylum and has a valid employment authorization document and social security number\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -5353,6 +5374,20 @@
       "found": 6,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

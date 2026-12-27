@@ -1341,6 +1341,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "508513d042c3948edd414a8a4dc0ec14e9d90571bb5fefcd86bdd5de18895f04",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2100-2199/SB2114SG.pdf",
+      "date": "2026-01-09",
+      "date_precision": "day",
+      "passage": "directly from a foreign nation at any location other than a lawful port of entry […] The federal government has granted the defendant […] Asylum under 8 USC § 1158",
+      "act": "sponsor",
+      "motion": "Mississippi Senate Bill 2114 (2026), a bill to make illegal entry into Mississippi a crime",
+      "note": "ACT: sponsor of Mississippi Senate Bill 2114 (2026), as printed in the text. Title as introduced: \"Immigration; criminalize illegal entry and require cooperation with federal authorities.\" The passage is from the final version. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1426,6 +1448,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

@@ -199,6 +199,27 @@
           "sha256": "0fea1ac19bd1535316e3469238ad471ad26f3ba8fe2e46bf56bf9ed31e900535"
         }
       }
+    },
+    {
+      "id": "65a58f1755843cdb8f9fa83f637d845ee830bcf76f52721df19652b3c494ed82",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280086993&chamber=Senate&serialnumber=97",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Maine Legislative Document 1050 (2023), a bill to ask the federal government \"to allow asylum seekers to work in the State\" while they wait for a decision",
+      "note": "ACT: voted Yes in the Senate on Maine Legislative Document 1050 (2023), 30 to 0. The text (https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0419&item=1&snum=131): \"to allow asylum seekers to work in the State […] is awaiting a decision on a pending asylum application\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -304,6 +325,20 @@
       "found": 1,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

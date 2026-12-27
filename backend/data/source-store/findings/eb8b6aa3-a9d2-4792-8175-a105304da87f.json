@@ -1463,6 +1463,28 @@
         "fetched_at": "2026-12-27T14:07:12Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3ec4fc3abba04e1d44eba1efdfa0c1a2f9cd5a007076ca0fd9b9ec5a2975fdda",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB1368",
+      "date": "2021-02-19",
+      "date_precision": "day",
+      "passage": "culturally specific and responsive case management services, as specified, for persons newly granted asylum for up to 90 days",
+      "act": "sponsor",
+      "motion": "California Assembly Bill 1368 (2021), a bill to give people \"newly granted asylum\" up to 90 days of help with settling in",
+      "note": "ACT: sponsor of California Assembly Bill 1368 (2021), as printed in the text.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -1628,6 +1650,20 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }
