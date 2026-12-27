@@ -781,6 +781,26 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "81fa5ac91945c3e0f8fad2fcc61d3a500dc0293dabd8e002975457ab90937096",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/miami/news/ron-desantis-reconsider-law-enforcement-border-plan/",
+      "date": "2021-06-17",
+      "date_precision": "day",
+      "passage": "The Federal government has already deployed additional resources to the areas in question and there is no need for him to divert and sacrifice our safety.",
+      "note": "Said as a Florida state senator on the governor's plan to send Florida law enforcement officers to border states, as quoted in a news story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -959,6 +979,20 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

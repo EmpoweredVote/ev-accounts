@@ -48,6 +48,26 @@
           "sha256": "424821abcd5676f6ccf5ea84346efa31983fe33632f4985e033836ba6a3e52bd"
         }
       }
+    },
+    {
+      "id": "a8b041339900d84563cf1bc1d7af28a5cf26d1c6b0fd755830eda4b8edde2044",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/state-house/cortez-emilia/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I support safe, orderly border management, but lasting solutions must focus on federal reform, due process, and treating border communities with dignity and respect.",
+      "note": "Own answer to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not. The page shows no date. Question: \"Expanding state-level enforcement efforts to deter illegal border crossings.\" Mark: S*. The passage is the comment.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -149,6 +169,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

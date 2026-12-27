@@ -1143,6 +1143,30 @@
         "fetched_at": "2026-12-23T16:45:25.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1765a4091723effe43280fdadc719335643d5ca81886312b93d525d2ad23acc1",
+      "kind": "own-words",
+      "url": "https://m.washingtontimes.com/news/2021/jun/18/raphael-warnock-says-he-never-opposed-voter-id-law/",
+      "date": "2021-06-17",
+      "date_precision": "day",
+      "passage": "I have never been opposed to voter ID",
+      "note": "To NBC News. Names no kind of ID.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5, from a page opened and saved in a visible browser with Chris Andrews present (T56)",
+        "fetched_at": "2026-12-27T18:10:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open28/vr28-07.txt",
+          "sha256": "89ece88321d54e4c0a53b7e6cb2654b83b31114dde8157f7a0150f8ad41cb854"
+        }
+      }
     }
   ],
   "searches": [

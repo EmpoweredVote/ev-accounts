@@ -500,6 +500,26 @@
           "sha256": "c67933bd9cef00a5a3f639b30da89db787e237557af680a609327717974894eb"
         }
       }
+    },
+    {
+      "id": "52c5b303efbceb38d28984c23b3bba1d8a063a685b9e72882551947525ebd19e",
+      "kind": "own-words",
+      "url": "https://mattkrause.org/about",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "During his tenure as a state representative, Matt has fought to protect the unborn, restore trust in our electoral system, defend our Second Amendment rights, secure the border,",
+      "note": "Own campaign site, as a candidate for county commissioner, on the years in the state House. The page has no date; the year is the year it was read.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -559,6 +579,22 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages saved for other topics",
+        "press releases of the Indiana House caucus",
+        "the page of each quote"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:16:00Z",
+      "by": "border-security closing step, unread leads in saved pages (step 38)"
     }
   ]
 }

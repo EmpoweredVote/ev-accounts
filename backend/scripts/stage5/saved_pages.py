@@ -7,12 +7,20 @@
 file and <root>/pages.tsv (the scan of every topic's folder; its README says how to make it again). A scanned page is read
 only when its robots answer starts with "allowed"; a hand-added page always. A hit shows that a page saved for this person
 has the words. It never shows who said them: read the page, and check the name, the office and the place.
+The scan names nobody on thousands of pages (a guide prints "Doe, Jane"). With --out, those that have the words go to
+<out>.nobody.tsv: match them by the name in the address or on the page.
 Pages stay where they are and out of the repo; both files hold addresses, hashes and paths under the research folder.
 """
 import argparse, csv, hashlib, html, multiprocessing, os, re, sys
 
 csv.field_size_limit(sys.maxsize)
 COLS = ['address', 'file', 'hash', 'topic', 'people', 'how', 'date_saved']
+
+
+def ids_of(cell):
+    """pages.tsv parts people with commas, a manifest with spaces. Splitting on spaces alone hid every page listed for more
+    than one person: 107,048 of 158,957 person-and-page pairs, until 2026-12-27."""
+    return re.findall(r'[^\s,]+', cell)
 
 
 def text_of(path):
@@ -41,7 +49,7 @@ def add(root, research, manifest):
         p = os.path.realpath(r['file'])
         if not p.startswith(os.path.realpath(research) + os.sep):
             sys.exit(f'outside the research folder: {p}')
-        if not r['people'].split() or not r['url'].startswith('http') or not r['how'].strip():
+        if not ids_of(r['people']) or not r['url'].startswith('http') or not r['how'].strip():
             sys.exit(f'people, url and how are needed: {r["file"]}')
         body = open(p, 'rb').read()
         if not text_of(p).strip():
@@ -69,23 +77,29 @@ def scan(job):
 
 
 def find(root, research, words, people, ctx, out):
-    todo = []
+    todo, nobody = [], []
     for r in rows(os.path.join(root, 'hand-pages.tsv')):
-        todo += [(p, r['address'], r['file'], r['how']) for p in r['people'].split() if p in people]
+        todo += [(p, r['address'], r['file'], r['how']) for p in ids_of(r['people']) if p in people]
     for r in rows(os.path.join(root, 'pages.tsv')):
         if r['best'] == 'yes' and r['state'] == 'text' and r['robots'].startswith('allowed'):
-            todo += [(p, r['address'], r['file'], r['topic']) for p in r['people'].split() if p in people]
-    files = sorted({t[2] for t in todo})
+            todo += [(p, r['address'], r['file'], r['topic']) for p in ids_of(r['people']) if p in people]
+            if not ids_of(r['people']):
+                nobody.append(('', r['address'], r['file'], r['topic']))
+    files = sorted({t[2] for t in todo + nobody})
     with multiprocessing.Pool() as pool:
         got = dict(zip(files, pool.map(scan, [(os.path.join(research, f), words, ctx) for f in files], 50)))
     gone = [f for f in files if got[f] is None]
-    lines = [(p, a, f, s, h) for p, a, f, s in todo for h in (got[f] or [])]
-    dest = open(out, 'w', encoding='utf-8') if out else sys.stdout
-    print('politician_id\taddress\tfile\tsaved_for\twords', file=dest)
-    for x in lines:
-        print('\t'.join(y.replace('\t', ' ') for y in x), file=dest)
-    print(f'{len(people)} people asked, {len({t[0] for t in todo})} have saved pages, {len(files)} pages read, '
-          f'{len({x[0] for x in lines})} people with the words, {len(gone)} files gone', file=sys.stderr)
+    lines, apart = ([(p, a, f, s, h) for p, a, f, s in t for h in (got[f] or [])] for t in (todo, nobody))
+    for name, found in ((out, lines), (out and out + '.nobody.tsv', apart)):
+        if found is apart and not out:
+            continue
+        with (open(name, 'w', encoding='utf-8') if name else os.fdopen(os.dup(1), 'w', encoding='utf-8')) as dest:
+            print('politician_id\taddress\tfile\tsaved_for\twords', file=dest)
+            for x in found:
+                print('\t'.join(y.replace('\t', ' ') for y in x), file=dest)
+    print(f'{len(people)} people asked, {len({t[0] for t in todo})} have saved pages, {len({t[2] for t in todo})} pages read, '
+          f'{len({x[0] for x in lines})} people with the words, {len(gone)} files gone; '
+          f'{len({x[1] for x in apart})} pages with the words name nobody' + (f', see {out}.nobody.tsv' if out else ''), file=sys.stderr)
 
 
 def main():

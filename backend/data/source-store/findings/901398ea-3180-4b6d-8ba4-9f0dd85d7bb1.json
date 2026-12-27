@@ -859,6 +859,26 @@
           "sha256": "d41401c54dc867e434faac2ee71505e54cb87952e5174b50b97413c38e67ae2c"
         }
       }
+    },
+    {
+      "id": "8b38b3c9de294505f9b652e249294ab536f96ec26ee5b74034a692a20a834cdd",
+      "kind": "own-words",
+      "url": "https://www.arizonasenatedemocrats.com/post/bravo-diaz-and-gabald%C3%B3n-walk-out-of-senate-military-affairs-public-safety-and-border-security-comm",
+      "date": "2024-03-20",
+      "date_precision": "day",
+      "passage": "These bills treat every single person who comes across the border, including asylum seekers, as a criminal and would lead to Arizonans of color being scared to go about their daily life just because of their skin tone of the language that they speak.",
+      "note": "Statement as a state senator on Arizona House Bills 2748 and 2821, state bills on entering Arizona outside official crossings, in a press release of state senators.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1066,6 +1086,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

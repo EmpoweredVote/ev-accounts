@@ -111,6 +111,26 @@
           "sha256": "5264899f36a21d4fb57350342bda7645d3e0a2868bdf46267ae7e979b91ea169"
         }
       }
+    },
+    {
+      "id": "f53921ef75bff7aa11695e28e4fd36fddac1f25e684b8f46e6ec22a1b1d88645",
+      "kind": "own-words",
+      "url": "https://mymotherlode.com/news/local/2404053/candidate-interview-nathan-magsig-is-running-for-californias-5th-congressional-district.html",
+      "date": "2022-03-11",
+      "date_precision": "day",
+      "passage": "So, I do believe that we need to secure our borders. Right now we have individuals that are crossing into the United States that do not have the best interest of the United States at heart. So really, any country needs to secure its borders.",
+      "note": "Said in an interview with a news site, as a candidate for the U.S. House in California.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -275,6 +295,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

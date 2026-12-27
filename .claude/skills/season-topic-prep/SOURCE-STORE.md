@@ -168,6 +168,7 @@ a voter guide questionnaire asks about ten topics at once.
   ```
 
   A hit only shows that the words stand on a page saved for this person. Read the page: who says it, and is it this person?
+  Pages that have the words and name nobody go to `<out>.nobody.tsv`: match them by the name on the page or in the address.
 - **Save each page as two files with one name:** `.html`, the whole page as it came (the proof), and `.txt`, its text with
   `Address:` and `Opened:` lines (for reading). For a PDF keep the PDF and the `.txt`. No screenshots: they cannot be
   searched and cost tokens at every look. Files stay in the topic's research folder, never in the repo: the repo is public,

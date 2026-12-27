@@ -1,6 +1,27 @@
 {
   "politician_id": "433844aa-c80f-4168-a908-66244419feff",
-  "findings": [],
+  "findings": [
+    {
+      "id": "39febc8179cac2f170f229f027478bfe5e73c623dc431f0c6322fa388ad7f6da",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/state-house/arescurenaga-lisbeth/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Enforcement alone is not a solution. We need humane, effective approaches that address root causes, protect families, and respect human dignity while ensuring community safety.",
+      "note": "Own answer to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not. The page shows no date. Question: \"Expanding state-level enforcement efforts to deter illegal border crossings.\" Mark: O*. The passage is the comment.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -104,6 +125,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

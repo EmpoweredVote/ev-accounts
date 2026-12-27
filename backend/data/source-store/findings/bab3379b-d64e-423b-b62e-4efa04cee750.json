@@ -47,6 +47,26 @@
         "fetched_at": "2026-12-27T14:07:12Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e70e38dcfc3457d5bd2fc0dfe57d43261c9a3962dc10ae9187e40d1fb47b2eb9",
+      "kind": "own-words",
+      "url": "https://www.gaysonoma.com/2019/04/25/eqca-leads-delegation-of-lgbtq-elected-officials-activists-to-tijuana-to-meet-with-lgbtq-asylum-seekers/",
+      "date": "2019-04-25",
+      "date_precision": "day",
+      "passage": "I am inspired by the brave humanitarian leaders on both sides of the border who are helping to reunite families and protect the rights of asylum seekers fleeing homophobia, transphobia and racism.",
+      "note": "Said as California insurance commissioner, on a visit of a delegation to Tijuana to meet asylum seekers, as quoted in a news story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -186,6 +206,20 @@
       "found": 0,
       "at": "2026-12-27T06:55:00Z",
       "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

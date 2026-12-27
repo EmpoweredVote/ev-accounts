@@ -110,6 +110,46 @@
         "fetched_at": "2026-12-27T15:57:11.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fda6c8fe6ae4ed7d85ec537d3798b4f2c6aed42e10c4eccaebc2a1fa4868bc23",
+      "kind": "own-words",
+      "url": "https://www.nmstatelands.org/2020/06/26/commissioner-garcia-richard-declines-signature-of-programmatic-agreement-with-u-s-customs-and-border-protection-the-land-office-wont-give-cover-to-border-abuses/",
+      "date": "2020-06-26",
+      "date_precision": "day",
+      "passage": "we refuse to support CBP’s operations on the southern border or construction of the border wall.",
+      "note": "Statement as New Mexico commissioner of public lands on refusing to sign an agreement with U.S. Customs and Border Protection (CBP), on the site of the office.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d0ccee61952d1611306a4cbf938a21185e893fc7806ad0b9102fb9fa7e30b863",
+      "kind": "own-words",
+      "url": "https://www.nmstatelands.org/wp-content/uploads/2026/04/2021-1-17-Ltr-CPL-re-Trespass-on-State-Trust-Lands.pdf",
+      "date": "2021-01-17",
+      "date_precision": "day",
+      "passage": "hurt untold numbers of families coming to this country to escape persecution and violence",
+      "note": "From a letter as New Mexico commissioner of public lands to federal agencies on building the border wall on state land. The sentence is about the harms of the wall-building program.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -261,6 +301,20 @@
       "found": 0,
       "at": "2026-12-27T06:55:00Z",
       "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 2,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

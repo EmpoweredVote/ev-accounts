@@ -104,6 +104,46 @@
         "fetched_at": "2026-12-27T08:14:20.053Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c47a7f983bb1a8c0f3f08d29ea7e0d140a1cf9d287b95e7a363a3a755e0f9fb4",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20240718080011/https://www.azvoterguide.com/candidate/corporation-commissioner/lopez-rene/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Securing the border by preventing all illegal crossings. S",
+      "note": "Own answer, as a candidate for the Arizona Corporation Commission in 2024, to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not. The page is read in its archive copy of July 2024.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:55:47.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e0a636e92d78cefce3a8d661cfc742a1e2ebb9ad992a7479caacdfc7ebf087bf",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220703012131/https://www.azvoterguide.com/candidate/us-house/rene-lopez-rene/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Securing the border by blocking crossings from undocumented migrants. S* BORDER SECURITY & IMMIGRATION. Secure the border against illegal trafficking of people, drugs and weapon by completing the wall, properly funding Border patrol, and ALLOW federal (ICE), state and county agencies to execute their duties including enforcing immigration laws.",
+      "note": "Own answer, as a candidate for the U.S. House in 2022, to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not. The page is read in its archive copy of July 2022.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:55:47.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -265,6 +305,34 @@
       "found": 4,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites, pages saved for other topics"
+      ],
+      "found": 2,
+      "at": "2026-12-27T17:55:47.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

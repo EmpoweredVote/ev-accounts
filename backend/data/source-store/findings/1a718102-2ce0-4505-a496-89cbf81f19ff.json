@@ -1,6 +1,27 @@
 {
   "politician_id": "1a718102-2ce0-4505-a496-89cbf81f19ff",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ebcba320496a5bdb2f9793d9a0d56a0a83de38da604cff54e45b896d9e49b550",
+      "kind": "own-words",
+      "url": "https://www.claytontuckertx.com/big_bend_supreme_court_ruling_statement",
+      "date": "2026-11-10",
+      "date_precision": "day",
+      "passage": "Protecting our border and protecting our Texas heritage should go hand in hand. We should never have to sacrifice one for the other.",
+      "note": "Statement on a court ruling that allows a border wall in Big Bend, on the person's own site. It objects to \"spending billions of taxpayer dollars to scar Big Bend\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -100,6 +121,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

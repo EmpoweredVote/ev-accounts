@@ -230,6 +230,46 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e2dc181b8009ca09f41b5a0257f17114ae634e069afcdfea8831a6217db76622",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/yee-kimberly/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Expanding state-level enforcement efforts to deter illegal border crossings. S",
+      "note": "Own answer to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not. The page shows no date.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "96a76e20afa46077eadd3be0c81c455e29f3df02863d939517ff74f251d50f1b",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/stories/arizona-treasurer-kimberly-yee-throws-hat-into-2022-governors-race,234431",
+      "date": "2021-05-17",
+      "date_precision": "day",
+      "passage": "I'll continue President Trump's fight to secure our southern border,",
+      "note": "Said in a video announcing a run for governor of Arizona, as quoted in a news story. The date is the day of the story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -374,6 +414,20 @@
       "found": 0,
       "at": "2026-12-27T06:55:00Z",
       "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 2,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

@@ -39,6 +39,28 @@ describe('saved_pages.py', () => {
     expect(out).not.toContain('https://shut.org');
   });
 
+  it('finds a scanned page for everybody it was listed for: pages.tsv parts people with commas', () => {
+    page('e.txt', 'guns');
+    const head = ['address', 'file', 'topic', 'people', 'robots', 'state', 'best'];
+    writeFileSync(join(dir, 'person-pages/pages.tsv'), [head.join('\t'), ['https://two.org', 'e.txt', 'abortion', 'p1,p2', 'allowed', 'text', 'yes'].join('\t')].join('\n') + '\n');
+    for (const p of ['p1', 'p2']) expect(run('find', '--words', 'guns', '--person', p).stdout, p).toContain('https://two.org');
+    expect(run('find', '--words', 'guns', '--person', 'p').stdout).not.toContain('https://two.org');
+  });
+
+  it('lists apart the scanned pages that have the words and name nobody, unless robots.txt bars them', () => {
+    page('d.txt', 'Doe, Jane\nSecuring the border');
+    const head = ['address', 'file', 'topic', 'people', 'robots', 'state', 'best'];
+    const line = (u: string, people: string, robots = 'allowed') => [u, 'd.txt', 'abortion', people, robots, 'text', 'yes'].join('\t');
+    writeFileSync(join(dir, 'person-pages/pages.tsv'), [head.join('\t'), line('https://nobody.org', ''), line('https://other.org', 'p9'), line('https://shut.org', '', 'bars Claude by name')].join('\n') + '\n');
+    const out = join(dir, 'hits.tsv');
+    const r = run('find', '--words', 'border', '--person', 'p1', '--out', out);
+    expect(readFileSync(out, 'utf8').trim().split('\n')).toHaveLength(1);
+    const apart = readFileSync(`${out}.nobody.tsv`, 'utf8').trim().split('\n');
+    expect(apart).toHaveLength(2);
+    expect(apart[1]).toContain('https://nobody.org');
+    expect(r.stderr).toContain('1 pages with the words name nobody');
+  });
+
   it('refuses a page without a person, without text or outside the research folder, and writes nothing', () => {
     const ok = page('c.txt', 'guns');
     for (const [file, people] of [[ok, ' '], [page('empty.txt', ''), 'p1'], [TOOL, 'p1']]) {

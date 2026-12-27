@@ -236,6 +236,14 @@ roll call whole with the Clerk's XML, then file the acts. Also:
 [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). It takes no model call.
 On a hit, first settle who is speaking. On fossil-fuels (2026-12-26) 43 people had a hit and 6 had words of their own; the
 rest were a rival's or a colleague's words, page menus, or a voter guide's summary of the person's site (a lead: open the site).
+🔴 **Before 2026-12-27 `find` missed every scanned page listed for more than one person** (it split the list on spaces, the file
+has commas): 107,048 of 158,957 person-and-page pairs, 11,249 people, 1,976 of them with no page at all. A look done before
+then does not count. Run it again for the people you are about to hold, and before a topic closes for everyone in "nothing found".
+Read `<out>.nobody.tsv` too: about 4,700 saved pages name nobody in the list, so the search by person cannot reach them
+(border-security step 40, 2026-12-27: a senator's own questionnaire answers were in one). Do this before the web searches:
+three of that step's 30 people were found only here, after four searches each. Then look a state's voter guide up by the
+address pattern (Arizona: `azvoterguide.com/candidate/<office>/<last>-<first>/`) and in the web archive for earlier years: a
+person who declined this year may have answered before.
 
 🔴 **Keep each web search short, and let a script choose the links** (border-security step 36, 2026-12-27). Long queries padded with
 "interview debate op-ed" returned general pages: 14 of 20 missed people were missed because the page never came up. On 16 of those
@@ -252,6 +260,11 @@ New federal people are the exception: 28 of 47 had evidence that counts (step 37
 - **Someone returning to Congress has old votes.** Read the roll calls of their first terms at clerk.house.gov; `bill-text` does not hold those old bills.
 - **Read the robots file before the first request to any host, a legislature's too.** Oklahoma's bars our tools; files were taken before
   it was read, then deleted unused.
+  It happened again in step 38: an open page linked a PDF in a folder that the robots file closes to everyone, and `curl` ran in
+  the same command as the check. For a page or file you found by hand use `fallback-fetch.ts`, which asks the robots file first and
+  stops; never put a bare `curl` after a check.
+- **One statement on a caucus site is often one of a set.** When a caucus answers one event, it issues a page per member or pair of
+  members, each with its own quote. Search the event's title once on that site and match every member. In step 38 one lead became 19 people.
 - **A reprint is not the source.** If the person's own site bars us, list the page for the runner; do not cite the copy on a voter guide.
 
 🔴 **A bill scan reads titles, and a tax bill's title may not name the subject.** Virginia HB 1579 (2025), a gas extraction tax,
@@ -438,6 +451,10 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   signed reason beside the vote. education-library-books, Texas, 2026-12-23: one House member was "shown voting yes. I
   intended to vote no", and three senators voted Yes on a content ban beside a signed statement that they oppose book
   bans. LegiScan and Open States carry neither. Hold the person (`one_person.py add`), do not seat on the bare vote.
+  A signed statement can also place a person whose only stored vote is a No (voting-rights, South Carolina, 2026-12-27): a
+  House member voted No on the House bill, then wrote in the journal that they back the Senate version. Look for
+  "Statement for the Journal" on every day the bill was debated, and read the version the statement names. When the row
+  needs `--hand-checked` it may cite one page only: cite the statement there, and the bill text in the explanation.
 - **A committee redraft has no signers of its own.** The "sponsors" LegiScan and Open States print on it signed the
   earlier petitions it replaces, which can say something else (Massachusetts S 2839 of 2024 replaced five; three of them
   change public library law only). File each person against the text they signed; the petition prints its own list.
@@ -516,6 +533,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - **Searches by name: read `robots.txt` before a script opens pages.** Read it at the bare and the `www` address; the
   stricter one counts. A site that names ClaudeBot, Claude-User, Claude-Web or anthropic-ai is a refusal (iVoterGuide is
   one). On a page about one person keep every passage: a questionnaire prints the name once, at the top.
+  Newspapers count too: Yahoo News, latimes.com, lamag.com and spectrumnews1.com name Claude's agents (2026-12-27), and a rule
+  read for our own agent name alone lets them through. A link can also forward to another host: read that host's file as well.
   Of a voter guide only the person's own questionnaire answers count (ruling `stage5.guide-questionnaires`), and the store
   refuses a new finding on a barred site unless a person, or a session with the runner present (section 9), saved the page.
   **BallotReady** prints lines taken from elsewhere: open the page its "Learn more" link names (robots.txt first) and cite
@@ -1159,10 +1178,16 @@ seat (one full name per line) while the topic's blind check (section 8) has not 
 labels it `record`. List those levels in topic-profile.json `own_words_levels` (e.g. `["federal"]`) before the first
 write, or the check does not see them.
 A row it leaves pending (skipped, sent back, refused, no verified source) is a `row-held` item.
+A row skipped for a blind check stays pending after a later batch answers the person, and somebody could approve its old value.
+After the write that ends such a hold, run `close-answered-reviews.ts --topic <key> --stage5 <abs>/stage5` (a dry run; `--apply`
+closes): it closes a row only when the draft holds a newer approved answer equal to the code file, and prints why it keeps the
+others. Each person it keeps, and each `MISSING ... seated: no answer row` of step 16, needs a result or a reason on file: one
+person had been left off the hand-made list of those who waited (fossil-fuels step 44, 35 rows closed).
 A **blank** left pending `below-threshold` because its older sources are only Wikipedia, OnTheIssues or a page that refuses us needs
 a second run without `--auto`: `--topic <key> --unverifiable-blank "<name>"`, on the runner's yes for blanks. Log it in the TRAIL and close its `row-held` items.
 
-**16. Check that everyone is explained.** `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`.
+**16. Check that everyone is explained.** `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`. It also
+names a placed person with no stored quote. Run it again after any repair that removes stored passages.
 Exit 1 lists who lacks an answer, an explanation or a source, or whose placement text still uses our working words (a rung number, "counted act"). (`auto_yes.py` refuses such a text before the write, condition `plain-words`; for one already in the draft, copy its batch to a new batch folder holding only the reworded people, reword `research.csv` and the code file, and write that: a `refresh`.) A `doesnt-fit` person with a quoted passage and no reason
 fails too: the page would not say why it fits no rung. One with neither shows **nothing** on the profile. 🔴 **So section 7b is a required step for every `doesnt-fit` person**, not an
 extra: a topic is not finished before this exits 0. Nothing in the run order started 7b, so by 2026-12-22 only 144 of
@@ -1490,6 +1515,11 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    refusal can still be read from disk: check the quote there and approve with `--hand-checked`, and say so in the TRAIL.
    A batch rebuilt after a text changed can bring an old text back: the federal step restores `research-pre-federal.csv`.
    Move the `research-pre-*` copies aside first, and compare the final texts with the code files before the write.
+   A batch built before a text was corrected holds the old text, and the read-back does not see it: it compares the draft with
+   the batch, not with the code file. Three people got an old text that way. `desk.py write` now stops on such a batch
+   (`stale_text.py`); build it again from step 0. After the write, compare each text in the draft with its code file too.
+   A signed pledge whose own page prints no names needs a second page: the list of signers. Save both on the day you find
+   them. Nine people wait because the pledge page has moved and the web archive refuses our tools.
    A bare home page is refused as a source even when the quote is on it: look for the inner page (`/issues`) that prints it.
    Have the script refuse to start a pack that would pass the token stop, and plan who is read in which run: after four runs only 3 of
    79 waiting own-words seats were new to the readers.
@@ -1552,6 +1582,10 @@ cannot confirm (`below-threshold`), in this order:
 - **Quote seen, and still not confirmable:** `approve-batch.ts --hand-checked "Name" --hand-quote "Name" "exact words"`. Always
   give the words: the profile prints them. For a roll call give "House roll call N (year), <bill>, <motion>: <Name> (<ST>) voted <X>."; for a bill, its deciding sentence. Without them it stores and prints "Quote checked". Either way
   write in the TRAIL that Claude opened the page, when, and under which yes.
+- 🔴 **VOTE411 guides** (`onyourballot.vote411.org`) answer "Forbidden" to everyone, and the terms of the site forbid automated
+  queries and copying without the League's written permission. Do not open them one by one: ask archive.org once, then list the
+  people. The way in is a request to the League of Women Voters for a data export, one request for all topics
+  (`.planning/research/s3-prep-2020-presidential-election/stage5/e64/LEAGUE-REQUEST.md`; not sent as of 2026-12-27).
 - 🔴 **Barred by robots, refused, or a sign-in or human check:** do not try another way. Put it on the list below, hold only
   what rests on that page, and go on. Never ask Chris page by page: the list goes out once, when the topic is done.
 
@@ -1578,6 +1612,13 @@ cannot confirm (`below-threshold`), in this order:
    - **Pages that cannot hold an answer** are plain misses too: dated before the event the topic asks about, or a group's own
      write-up of the candidates. On 2020-election, 80 people waited as "held" only for such pages, until someone sorted the
      list (2026-12-26). Sort by date and by who wrote the page before you ask the runner for time.
+   - 🔴 **Before you list a voter guide, read what it asks.** Its pages for other topics are often saved already (`saved_pages.py`, `hand-pages.tsv`).
+     On fossil fuels (2026-12-27) 212 people waited only for one guide, and 115 saved pages showed that its energy questions ask about climate, the grid
+     and "support fracking", which place nobody on that ladder; three newsroom guides asked nothing near the topic. Rank such pages last, as `later`:
+     the people stay "not written", never "nothing found".
+   - **Before you list a council's old roll call, check who sat then.** A 2017 county resolution was on the list for ten commissioners; none of them was in office in 2017.
+   - **Look also at the unread pages of people who fit no answer.** Their pages come after those of people without any result, but on fossil fuels
+     a senator's and a governor's own words on drilling stood among them.
    - 🔴 **`--words` must catch a paper's own phrases for the question.** The first list for 2020-election missed titles such as
      "questioned 2020 election", "claimed fraud in 2020 election" and "election integrity". Six useful pages sat at priority 3,
      and ten people were filed as "nothing found" beside them (2026-12-26). Read 100 titles of priority 3 before you trust it.

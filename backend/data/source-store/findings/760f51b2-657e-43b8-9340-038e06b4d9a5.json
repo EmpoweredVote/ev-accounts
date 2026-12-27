@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-23T13:48:20.036Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ae046b60d838497362680b789423ff954b2fc3e6c9eac464a8baa768578b1f92",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/thompson-kevin/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I believe the current Administration is doing a great job of enforcing and deterring illegal crossings, but in the absence of the federal government enforcing immigration laws, then the state should have the right to use all resources at its disposal to protect its citizens.",
+      "note": "Own answer to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not. The page shows no date. Question: \"Expanding state-level enforcement efforts to deter illegal border crossings.\" Mark: S*. The passage is the comment.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -123,6 +143,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

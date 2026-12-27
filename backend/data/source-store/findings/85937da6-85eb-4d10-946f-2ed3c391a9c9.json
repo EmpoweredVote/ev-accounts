@@ -291,6 +291,46 @@
         "fetched_at": "2026-12-27T16:57:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "aac95e7175c22aad5744a3e815e24a1664d6ebf0f532e5c904e5f8bab2b8dd61",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/reim-cody/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Expanding state-level enforcement efforts to deter illegal border crossings. S",
+      "note": "Own answer to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not. The page shows no date.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b546d68a8b75ab3df5eaff6968d52ce34f4b0d3163c51a65628525300fc93291",
+      "kind": "own-words",
+      "url": "https://reimforaz.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Help President Trump and law enforcement to secure our border, effectively stopping the flow of illegal immigrants and lethal drugs into our state.",
+      "note": "Issues page of the campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -489,6 +529,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 2,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

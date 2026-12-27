@@ -354,6 +354,66 @@
         "fetched_at": "2026-12-27T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "422941af9782b5c43223219090a6b263284ece3dd2f2db75c08c3d5162616e14",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/Media/newsDetails?id=1608",
+      "date": "2024-12-04",
+      "date_precision": "day",
+      "passage": "During my recent visit with law enforcement at the United States - Mexico border, I witnessed firsthand the immense challenges they face in combating cartel operations and international crime syndicates that dominate illegal border crossings,",
+      "note": "Own quoted words, as a state senator, in a Senate release on filing Senate Bill 58 (2025), which would let Missouri join a compact of states to secure the border and would make illegal entry into Missouri a crime.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7ee1899247035dcc5ea4591802e539beb0268a0ccd3032fb3b340539caed454c",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/Media/newsDetails?id=1317",
+      "date": "2024-01-26",
+      "date_precision": "day",
+      "passage": "I believe we need to stand with Texas to defend and secure our southern border,",
+      "note": "Own quoted words, as a state senator, in a Senate release on filing Senate Concurrent Resolution 29 (2024). ACT: filed the resolution, which urges the governor to send the Missouri National Guard to help Texas guard the border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "adb7fac9d35e4678e2b69ab2802b45cd6a93b473c66f61b7e02d888888d66500",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/Media/newsDetails?id=1578",
+      "date": "2024-09-24",
+      "date_precision": "day",
+      "passage": "The federal government has failed to secure our borders, and now our citizens are paying the price. We cannot sit back and wait for federal action. We must act now to keep Missourians safe.",
+      "note": "Own quoted words, as a state senator, in a Senate release after violent crimes in the district.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -564,6 +624,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages saved for other topics",
+        "press releases of the Indiana House caucus",
+        "the page of each quote"
+      ],
+      "found": 3,
+      "at": "2026-12-27T18:16:00Z",
+      "by": "border-security closing step, unread leads in saved pages (step 38)"
     }
   ]
 }

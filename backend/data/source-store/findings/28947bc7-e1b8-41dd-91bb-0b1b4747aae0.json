@@ -250,6 +250,26 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bcd2dc3fcc6fc37512540b08d1847d5cc6c3dde9d22736bed3004be2fb88b055",
+      "kind": "own-words",
+      "url": "https://thebeaconnews.org/stories/2022/10/21/sedgwick-county-commissioner-district-5-candidates/",
+      "date": "2022-10-21",
+      "date_precision": "day",
+      "passage": "we need to be all about stopping the flow of dangerous drugs into this country from the southern border and into this community.",
+      "note": "Own answer to a question on fentanyl in a questionnaire for candidates for county commissioner.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -366,6 +386,22 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages saved for other topics",
+        "press releases of the Indiana House caucus",
+        "the page of each quote"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:16:00Z",
+      "by": "border-security closing step, unread leads in saved pages (step 38)"
     }
   ]
 }

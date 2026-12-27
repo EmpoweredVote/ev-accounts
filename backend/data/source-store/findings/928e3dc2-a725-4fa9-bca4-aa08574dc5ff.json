@@ -330,6 +330,26 @@
         "fetched_at": "2026-12-27T10:56:30Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ff6e02211d48fb6f8880d0d24fb8b1ad016d5c276dac40976d2e16d3c5b31c49",
+      "kind": "own-words",
+      "url": "https://bos5.oc.gov/pr-foley-levin-migrants-dph",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "passage": "Public safety remains our top priority while Congress works to fix a foundationally broken immigration system. This brazen and coordinated effort to bring migrants onto our shores is unsafe for our community, as getaway drivers frantically sped away from the Harbor, and dangerous for the migrants who were transported in nefarious conditions.",
+      "note": "Own quoted words, as a county supervisor, after a boat with migrants landed in Dana Point Harbor.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -417,6 +437,22 @@
       "found": 6,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages saved for other topics",
+        "press releases of the Indiana House caucus",
+        "the page of each quote"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:16:00Z",
+      "by": "border-security closing step, unread leads in saved pages (step 38)"
     }
   ]
 }

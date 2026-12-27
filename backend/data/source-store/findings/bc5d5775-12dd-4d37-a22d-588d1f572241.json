@@ -1,6 +1,27 @@
 {
   "politician_id": "bc5d5775-12dd-4d37-a22d-588d1f572241",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2f233bb6a0a2f31fdabb49308755908cf67e8a65a1bf66e4dae4a2fbf2b59e79",
+      "kind": "own-words",
+      "url": "https://ocsheriff.gov/news/statement-sheriff-barnes-regarding-federal-immigration-enforcement",
+      "date": "2025-01-27",
+      "date_precision": "day",
+      "passage": "The crisis at our southern border has put our nation at risk. I have been a strong advocate for changes in policy and increased federal resources to address this threat.",
+      "note": "Own statement, as sheriff of Orange County, on the part of the sheriff in federal immigration enforcement.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -87,6 +108,22 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages saved for other topics",
+        "press releases of the Indiana House caucus",
+        "the page of each quote"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:16:00Z",
+      "by": "border-security closing step, unread leads in saved pages (step 38)"
     }
   ]
 }
