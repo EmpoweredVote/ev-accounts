@@ -1105,6 +1105,8 @@ the first real state still stopped four times):
 - **Rehearse the approval too.** The verifier accepting a line does not mean `approve-batch.ts` will: it has its own
   test, `validStoredSpan` (`src/lib/researchEvidenceService.ts`). A new kind of evidence line is added to the verifier,
   to `validStoredSpan` and to the gates in one PR, with a test in each. This was missed for Utah in 2026-11 and again here.
+- **Read the bill's history for a change of sponsor before a seat rests on a sponsorship.** A committee can replace the prime
+  sponsor, and a member can take their name off. An Alaska senator stood as prime sponsor of a 2025 tax bill for a month.
 - **Before holding a sponsor because a page does not print the name**, save the state's own sponsor list and add it to
   `official-records.json` (`act: sponsor`, with `instrument`). It cleared 20 of 20 such people in five states. Taking a held
   person back in needs steps 0 to 12, then dry run 2 (it remakes `pids-write.txt`), then a new preview.
@@ -1510,6 +1512,9 @@ cannot confirm (`below-threshold`), in this order:
      `local_record`: that is a city's own ordinance, resolution or vote. The letter's demand must match the rung by itself. When
      it names no bill number, the row's `evidence_type` is `statement`, and evidence.csv needs one more snippet per person: the
      signature line as the verifier reads the PDF, so that the tool can tie the name to the page.
+     Two-column signature pages: our saved text runs across the columns and the verifier's does not, so cut the line from the
+     verifier's own fetch. A RE-RESEARCH row in the step 12 dry run is a stop: fix it or hold the person before the write.
+     (fossil-fuels step 32, 2026-12-27: five seats were written, sent back, undone and written again)
    - Copy a list on a page **one item a passage**. Text copied over two items ("...programs.• I do NOT...") passes our own page check and
      is then "not on the page when re-fetched", so the words stay off the page. In guns step 64 that hid the words of two people.
    - Read what the draft already holds for each person first. The page may already be cited, and a full statement may hold a
