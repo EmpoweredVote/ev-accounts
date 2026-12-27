@@ -447,8 +447,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   the roster that have no bill table and look for the topic's main bills there, back through each person's earlier offices
   (abortion step 31, 2026-12-26: Oklahoma had no table; two corporation commissioners stood as "nothing found" with two
   Yes votes each, as senators, for a ban with only a life exception). When the bill text is closed to our tools, the
-  chamber's own journal, its session summary, or a veto message that quotes the bill can carry the deciding words. Say so in
-  `version`.
+  chamber's own journal, its session summary, or a veto message that quotes the bill can carry the deciding words. Set
+  `version` to `other` and say in the title where the words come from.
 
 ### 4b. One-person cases (spec 2026-12-11 §6.4)
 
