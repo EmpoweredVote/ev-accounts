@@ -44,6 +44,28 @@
         "fetched_at": "2026-12-24T11:52:53Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c7171d30674047605e3c09c0ab159050bfa8080afcf6047de18ff3fcec463b6c",
+      "kind": "record",
+      "url": "https://www.utah.gov/pmn/files/627781.pdf",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "as Utah County Sheriff, met with a county commissioner on a resolution declaring Utah County a Second Amendment sanctuary, which the commission passed 3 to 0.",
+      "local_record": true,
+      "note": "as Utah County Sheriff, met with a county commissioner on a resolution declaring Utah County a Second Amendment sanctuary, which the commission passed 3 to 0. The official record says: ADOPT A RESOLUTION DECLARING UTAH COUNTY A SECOND AMENDMENT SANCTUARY, AND FOR THE SUPPORT OF THE CONSTITUTIONAL RIGHT TO BEAR ARMS … MET WITH SHERIFF SMITH",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -131,6 +153,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }

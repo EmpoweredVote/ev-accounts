@@ -109,6 +109,28 @@
         "fetched_at": "2026-12-22T23:40:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "62a0b3d44cdcc24d6ae33409b2a0b55ec86d118e4314410c4ea94fc2b85e4b05",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/huntingtonbeach/eventitems/147458/votes",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "as mayor of Huntington Beach, voted for a city council statement that Huntington Beach is a First and Second Amendment friendly city (4 Ayes, 3 absent; the votes are in the city's own meeting system, event item 147458).",
+      "local_record": true,
+      "note": "as mayor of Huntington Beach, voted for a city council statement that Huntington Beach is a First and Second Amendment friendly city (4 Ayes, 3 absent; the votes are in the city's own meeting system, event item 147458). The official record says: \"VotePersonName\":\"Gracey Van Der Mark\"",
+      "subjects": [
+        "Second Amendment rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -219,6 +241,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }

@@ -125,6 +125,28 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c2cef3bd78123a9cd480cb241aaf1678ea036e4a744476e21bf506b1323e985c",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/dekalbcountyga/matters/9735/histories",
+      "date": "2023-02-28",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "as a DeKalb County commissioner, moved to withdraw item 2021-3499, \"DeKalb County’s adoption of a safe gun storage ordinance to impact and prevent accidental injuries and deaths\" (introduced December 2021 and put off many times); the motion carried.",
+      "local_record": true,
+      "note": "as a DeKalb County commissioner, moved to withdraw item 2021-3499, \"DeKalb County’s adoption of a safe gun storage ordinance to impact and prevent accidental injuries and deaths\" (introduced December 2021 and put off many times); the motion carried. The official record says: MOTION was made by Ted Terry, seconded by Steve Bradshaw, that this agenda item be withdrawn.",
+      "subjects": [
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -212,6 +234,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }

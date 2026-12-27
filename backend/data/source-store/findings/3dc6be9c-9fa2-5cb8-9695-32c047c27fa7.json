@@ -1,30 +1,6 @@
 {
   "politician_id": "3dc6be9c-9fa2-5cb8-9695-32c047c27fa7",
-  "findings": [
-    {
-      "id": "48046dd2a845bcb7e94840f1cfa36d0fa1a04c912f079c6a2d486d8b9665ef28",
-      "kind": "record",
-      "url": "https://duboiscountyfreepress.com/dont-make-ordinances-just-to-make-ordinances-dubois-county-sheriff/",
-      "date": "2013-04-16",
-      "date_precision": "day",
-      "act": "other",
-      "motion": "as Dubois County Commissioner, invited a speaker on a Second Amendment ordinance; reporter's wording in Dubois County Free Press, and the passage shows no vote",
-      "local_record": true,
-      "note": "as Dubois County Commissioner, invited a speaker on a Second Amendment ordinance; reporter's wording in Dubois County Free Press, and the passage shows no vote The page says: To this end, Commissioner Doug Uebelhor invited Franklin County Indiana Commissioner Scott McDonough to speak to the Dubois County Commissioners about passing an ordinance in support of the sheriff upholding rights guaranteed under the Second Amendment.",
-      "subjects": [
-        "Second Amendment ordinance",
-        "sheriff enforcement of gun laws"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
-        "fetched_at": "2026-12-24T13:39:55Z",
-        "method": "curl"
-      }
-    }
-  ],
+  "findings": [],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -125,6 +101,48 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page: none found, or the site refused; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 0,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "48046dd2a845bcb7e94840f1cfa36d0fa1a04c912f079c6a2d486d8b9665ef28",
+        "kind": "record",
+        "url": "https://duboiscountyfreepress.com/dont-make-ordinances-just-to-make-ordinances-dubois-county-sheriff/",
+        "date": "2013-04-16",
+        "date_precision": "day",
+        "act": "other",
+        "motion": "as Dubois County Commissioner, invited a speaker on a Second Amendment ordinance; reporter's wording in Dubois County Free Press, and the passage shows no vote",
+        "local_record": true,
+        "note": "as Dubois County Commissioner, invited a speaker on a Second Amendment ordinance; reporter's wording in Dubois County Free Press, and the passage shows no vote The page says: To this end, Commissioner Doug Uebelhor invited Franklin County Indiana Commissioner Scott McDonough to speak to the Dubois County Commissioners about passing an ordinance in support of the sheriff upholding rights guaranteed under the Second Amendment.",
+        "subjects": [
+          "Second Amendment ordinance",
+          "sheriff enforcement of gun laws"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+          "fetched_at": "2026-12-24T13:39:55Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Never evidence: a reporter's account of a local act, not the person's own words or an official record. The county's own minutes of 2013-04-15 name no act of this person.",
+      "at": "2026-12-27T15:01:04Z"
     }
   ]
 }

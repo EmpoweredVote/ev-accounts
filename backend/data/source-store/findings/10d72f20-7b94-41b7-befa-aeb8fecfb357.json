@@ -1,29 +1,6 @@
 {
   "politician_id": "10d72f20-7b94-41b7-befa-aeb8fecfb357",
-  "findings": [
-    {
-      "id": "c4732d5601ed9e0626e675f898ffb0c5087f50a15940c15e840114c78c8f201e",
-      "kind": "record",
-      "url": "https://www.bendsource.com/news/localnews/city-of-bend-to-prohibit-concealed-carry-in-some-city-buildings/",
-      "date": "2026-01-07",
-      "date_precision": "day",
-      "act": "sponsor",
-      "motion": "proposed, at a Bend City Council meeting, a city ordinance to end the license holders' exception for guns in three city buildings (first reading passed without a No vote on 2026-02-18).",
-      "local_record": true,
-      "note": "proposed, at a Bend City Council meeting, a city ordinance to end the license holders' exception for guns in three city buildings (first reading passed without a No vote on 2026-02-18). The page says: the idea for the ordinance came from Councilor Mike Riley, with Councilor Megan Perkins signing on with an “enthusiastic yes,” she said.",
-      "subjects": [
-        "guns in public buildings"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
-        "fetched_at": "2026-12-27T03:43:34Z",
-        "method": "curl"
-      }
-    }
-  ],
+  "findings": [],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -124,6 +101,47 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page: none found, or the site refused; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 0,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "c4732d5601ed9e0626e675f898ffb0c5087f50a15940c15e840114c78c8f201e",
+        "kind": "record",
+        "url": "https://www.bendsource.com/news/localnews/city-of-bend-to-prohibit-concealed-carry-in-some-city-buildings/",
+        "date": "2026-01-07",
+        "date_precision": "day",
+        "act": "sponsor",
+        "motion": "proposed, at a Bend City Council meeting, a city ordinance to end the license holders' exception for guns in three city buildings (first reading passed without a No vote on 2026-02-18).",
+        "local_record": true,
+        "note": "proposed, at a Bend City Council meeting, a city ordinance to end the license holders' exception for guns in three city buildings (first reading passed without a No vote on 2026-02-18). The page says: the idea for the ordinance came from Councilor Mike Riley, with Councilor Megan Perkins signing on with an “enthusiastic yes,” she said.",
+        "subjects": [
+          "guns in public buildings"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+          "fetched_at": "2026-12-27T03:43:34Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Never evidence: a reporter's account of a local act, not the person's own words or an official record. The city's own site refuses us.",
+      "at": "2026-12-27T15:01:04Z"
     }
   ]
 }

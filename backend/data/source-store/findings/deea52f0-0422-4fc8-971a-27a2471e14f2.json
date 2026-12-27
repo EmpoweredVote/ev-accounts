@@ -148,6 +148,48 @@
         "fetched_at": "2026-12-22T23:40:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fb9403f29b83f3b8346fa82dad7b3c626782475da021ab6ed3de7bd93c5b5e72",
+      "kind": "record",
+      "url": "https://huntingtonbeach.legistar.com/View.ashx?GUID=979FF2E1-4936-414E-80B6-6070DF5E24B7&ID=12991969&M=F",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as mayor pro tem of Huntington Beach, wrote and brought the council item recognizing the city as First and Second Amendment friendly.",
+      "local_record": true,
+      "note": "as mayor pro tem of Huntington Beach, wrote and brought the council item recognizing the city as First and Second Amendment friendly. The official record says: From: Pat Burns, Mayor Pro Tem … Subject: AFFIRMATION OF THE HUNTINGTON BEACH CITY COUNCIL’S COMMITMENT TO THE UNITED STATES CONSTITUTION AND SPECIAL RECOGNITION THAT HUNTINGTON BEACH IS A 1ST AND 2ND AMENDMENT FRIENDLY CITY",
+      "subjects": [
+        "Second Amendment rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e4d52823e315cd8db218ee2d939940728d29c1309c09d8e8d5a23eb38ff23f55",
+      "kind": "own-words",
+      "url": "https://huntingtonbeach.legistar.com/View.ashx?GUID=979FF2E1-4936-414E-80B6-6070DF5E24B7&ID=12991969&M=F",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "Then there is the constant attack on our 2nd Amendment by our state that ignores our federal laws and claims to be a “sanctuary state”.",
+      "note": "In Burns's own written report to the Huntington Beach City Council, as mayor pro tem",
+      "subjects": [
+        "Second Amendment rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -241,6 +283,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 2,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
     }
   ]
 }
