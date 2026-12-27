@@ -51,6 +51,8 @@ ap.add_argument("--override-routes", default=None, metavar="FILE",
                      "folder and no id registry is written")
 a = ap.parse_args()
 X = os.path.abspath(a.extract)
+if not os.path.exists(os.path.join(X, "extract.json")):
+    sys.exit(f"no extract.json in {X}. Our private copy may hold this state; bring it back (from backend/): python3 scripts/legiscan/cache_copies.py restore extracts-<YYYY-MM>-<st>")
 # <work>/extracts/<YYYY-MM>/<st>: the work folder is three levels up from the extract
 WORK = os.path.abspath(a.work) if a.work else os.path.dirname(os.path.dirname(os.path.dirname(X)))
 if not os.path.exists(os.path.join(WORK, "id_registry.json")) and not os.environ.get("OPENSTATES_NEW_REGISTRY"):

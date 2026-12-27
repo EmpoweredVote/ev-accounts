@@ -39,6 +39,20 @@ class T(unittest.TestCase):
         self.assertIn('lamp', self.run_('find', '--words', 'carry the lamp', '--person', A).stdout)
         self.assertEqual(self.run_('verify').returncode, 0)
 
+    def test_a_page_on_file_is_not_opened_again(self):
+        go = lambda *x, **k: self.run_('save', '--url', self.u + '/a', '--topic', *x, **k)
+        go('lamps', '--people', A); Site.seen = []; r = go('oil', '--people', B)
+        self.assertEqual((r.returncode, Site.seen), (0, []), r.stderr); self.assertIn('ON FILE', r.stdout); p, = self.pages()
+        self.assertEqual((p['people'], p['topics']), (sorted([A, B]), ['lamps', 'oil'])); self.assertIn('I will carry the lamp.', open(r.stdout.strip().split('\t')[-1]).read())
+        os.remove(os.path.join(self.d, p['local_file'])); self.assertIn('I will carry the lamp.', open(go('oil', '--nobody').stdout.strip().split('\t')[-1]).read())   # another computer
+        self.assertEqual(Site.seen, []); go('oil', '--people', B, '--again'); self.assertIn('/a', Site.seen)
+        Site.seen = []; r = go('oil', '--people', B, store='down'); self.assertIn('not known whether', r.stderr); self.assertIn('/a', Site.seen)
+
+    def test_a_copy_we_may_not_use_is_never_offered(self):
+        f = self.file('s3-prep-lamps/pages/v.txt', 'voter guide words ' * 60); S = ps.FolderStore(self.store); sys.path.insert(0, HERE); import saved_pages as sp
+        r, files, blobs = sp.page_row(os.path.join(self.d, 'person-pages'), self.d, f, 'https://x.org/v', [A], ['lamps'], 'scan', '2026-12-01', 'scan', 'bars us', False); ps.send(S, [(r, files, blobs)])
+        self.assertEqual(S.on_file([r['address_key']]), {})
+
     def test_a_shut_page_is_never_asked_for(self):
         r = self.run_('save', '--url', self.u + '/shut/x', '--topic', 'lamps', '--people', A)
         self.assertIn('NOT OPENED', r.stdout); self.assertEqual(Site.seen, ['/robots.txt']); self.assertEqual(self.pages(), [])

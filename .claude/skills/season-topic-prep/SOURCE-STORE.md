@@ -177,7 +177,11 @@ a voter guide questionnaire asks about ten topics at once.
   list, one `address<TAB>ids` a line). It asks the robots file, waits between pages of one site, keeps the page on this computer
   with its address and date, and sends it to the store. If the store does not answer, the page waits and goes with the next `save`
   or `npm run page -- sync`. A script of your own calls `saved_pages.keep(...)` for what it saved.
-  `pagesOneDoor.test.ts` fails when a script in the repo saves pages another way.
+  `pagesOneDoor.test.ts` fails when a script in the repo saves pages another way, and when a skill sends a session to the web
+  without naming one of our stores.
+- **`save` looks in the store before it opens a page.** `ON FILE` = we had it: nothing was opened, your people and topic were added to
+  our copy, and the line names the text to read and the day it was saved. Use `--again` when the page may have changed since (a
+  campaign's issues page, a running list). A step that proves a quote is still on its page always reads the live page.
 - **A page without an address is refused,** and one from a site that bars us is never opened by the command.
 - 🔴 **Cite the original address, always.** Our copy is private, for research and proof: never link it, never show it to a voter.
   `npm run page -- link --write` adds the pointer `provenance.saved_copy` to each finding whose words stand on our copy; the

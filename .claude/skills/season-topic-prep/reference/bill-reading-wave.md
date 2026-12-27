@@ -15,7 +15,7 @@ A **clean session** is the `claude -p` command in [ladder-wording-test.md](ladde
 3. **Read the version they voted on.** Get every text with `bill-text -- get` ([SOURCE-STORE.md](../SOURCE-STORE.md) "Bill texts"), never your own fetch. List each version's date beside each floor vote and fetch the one voted on, for every bill with a
    floor vote. For a sponsor, read the text as introduced: that is what they signed. If a text was already read, compare it word by word and read again only what changed. (3 of 30 bills changed their rung.)
    Not sure which text was voted on? Read the bill's history in the Open States extract
-   (`research/legiscan-cache/openstates/extracts/<month>/<xx>/billaction.tsv`): it lists adopted amendments with dates. No adopted
+   (`research/legiscan-cache/openstates/extracts/<month>/<xx>/billaction.tsv`; not on this computer? From `backend/`: `python3 scripts/legiscan/cache_copies.py restore extracts-<YYYY-MM>-<st>`): it lists adopted amendments with dates. No adopted
    amendment before the vote means the filed text is the voted text. One adopted amendment means the vote waits for it, even
    when the filed text seems to match a rung. (Tennessee, 2022: of its contested bills only SB 2407 passed as filed.)
 4. **Show the changes before anyone reads.** Run `pdf-change-marks.ts` on PDFs and `html_marked` (`bill_readers.py`) on web pages.

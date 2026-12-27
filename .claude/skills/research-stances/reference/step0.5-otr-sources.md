@@ -73,8 +73,8 @@ finds debate turns and silently misses every interview.
 `/api/meetings/{id}/transcript?page=N` (segments carry `speakerName` + `politicianSlug`). It prints
 `OTR_SOURCES=<n> OTR_CANDIDATES=<n>` at the end.
 
-- If `OTR_SOURCES=0`, the race isn't on the platform yet — fall back to web research (STEP 1 tiers).
+- If `OTR_SOURCES=0`, the race isn't on the platform yet — go to STEP 1: the pages already saved, then its web tiers.
 - Put each candidate's transcript file path into that candidate's research contract (STEP 1) as the
   **tier-1 source**. Draw verbatim quotes from it first, and use WebFetch only for topics the
   transcripts don't cover.
-- Not a race (e.g. a single official)? Skip this step and go straight to web research.
+- Not a race (e.g. a single official)? Skip this step. Look in the pages already saved (`npm run page --prefix backend -- find --words "<regex>" --person <id>`), then research on the web.

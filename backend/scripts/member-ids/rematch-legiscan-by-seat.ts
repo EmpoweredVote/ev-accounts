@@ -28,6 +28,7 @@
  * Output: one TSV row per LegiScan map row examined. Exit 0 done; 1 error.
  */
 import { existsSync, globSync, readFileSync, writeFileSync } from 'node:fs';
+import { missingExtract } from '../lib/openStatesExtract.js';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import pg from 'pg';
@@ -253,6 +254,8 @@ async function main(): Promise<number> {
       let method = '-';
       let note = '';
       const osPath = join(osDir, st.toLowerCase());
+      const away = st === '??' ? null : missingExtract(osPath);
+      if (away) throw new Error(away); // never fall back to a weaker method because a folder is in storage
       const haveOs = st !== '??' && existsSync(join(osPath, 'billsponsorship.tsv'));
       if (sessions.length) {
         method = 'seat'; note = `LegiScan sessions ${sessions.sort().join(' ')}`;

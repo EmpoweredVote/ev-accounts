@@ -282,6 +282,19 @@ class LiveStore:
 
     def copies(self, key): return self.sql(self.HELD + " where address_key in (select d #>> '{}' from j)", [key])
 
+    def on_file(self, keys):
+        """{address_key: [address, saved_on, file_sha256, local_file]}: the newest copy we may read, asked before any page is opened."""
+        return {x[0]: x[1:] for x in self.sql("""select jsonb_build_array(k, address, saved_on, file_sha256, local_file) from (
+          select distinct on (address_key) address_key k, address, saved_on, file_sha256, local_file from essentials.saved_pages
+          where usable and state = 'text' and address_key in (select d #>> '{}' from j) order by address_key, saved_on desc, id) x""", list(keys))} if keys else {}
+
+    def also_for(self, rows):
+        """rows: one {address, saved_on, file_sha256, people, topics} a page. A page on file gains the new people and topics."""
+        self.sql("""update essentials.saved_pages t set
+            people = (select coalesce(array_agg(distinct x), '{}') from unnest(t.people || array(select jsonb_array_elements_text(d->'people'))::uuid[]) x),
+            topics = (select coalesce(array_agg(distinct x), '{}') from unnest(t.topics || array(select jsonb_array_elements_text(d->'topics'))) x)
+          from j where t.address = d->>'address' and t.saved_on = (d->>'saved_on')::date and t.file_sha256 = d->>'file_sha256'""", rows)
+
     def unverified(self): return self.sql("select jsonb_build_array(sha256, file_type) from essentials.saved_page_files where verified_at is null and byte_size > 0")
     def verified(self, shas): self.sql("update essentials.saved_page_files f set verified_at = now() from j where f.sha256 = j.d #>> '{}'", list(shas))
     def read(self, s, k):
@@ -326,6 +339,10 @@ class FolderStore:
         return [[r['address_key'], r['text_key'], r['file_sha256'], r['original_sha256'], r['local_file'], r['address'], r['saved_on'], r['people'], r['usable']]
                 for r in self._t('pages').values() if not topic or topic in r['topics']]
     def copies(self, key): return [h for h in self.held() if h[0] == key]
+    def on_file(self, keys):
+        P = sorted((r for r in self._t('pages').values() if r['usable'] and r['state'] == 'text' and r['address_key'] in keys), key=lambda r: r['saved_on'])
+        return {r['address_key']: [r['address'], r['saved_on'], r['file_sha256'], r['local_file']] for r in P}
+    def also_for(self, rows): P = self._t('pages'); self.add([dict(P['|'.join((r['address'], r['file_sha256'], r['saved_on']))], people=r['people'], topics=r['topics']) for r in rows], [])
     def unverified(self): return [[s, f['file_type']] for s, f in self._t('files').items() if not f.get('verified_at') and f['byte_size']]
     def verified(self, shas): F = self._t('files'); [F[s].update(verified_at='x') for s in shas]; self._t('files', F)
     def read(self, s, k): return open(os.path.join(self.root, 'files', f'{s}.{EXT[k]}'), 'rb').read()
