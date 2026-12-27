@@ -23,6 +23,7 @@ const MAY_FETCH: Record<string, string> = {
   "backend/scripts/federal-bills/federal_votes_house_clerk.py": "House roll calls",
   "backend/scripts/federal-bills/federal_votes_voteview_senate.py": "Senate roll calls",
   "backend/scripts/legiscan/fetch.py": "LegiScan datasets, claimed first (CA_0753)",
+  "backend/scripts/legiscan/mac_copies.py": "our own bucket: session folders of one Mac, never LegiScan",
   "backend/scripts/lib/fecScheduleAWindow.ts": "campaign finance",
   "backend/scripts/lib/github-rest.mjs": "GitHub",
   "backend/scripts/lib/headshot_image.py": "photos",
