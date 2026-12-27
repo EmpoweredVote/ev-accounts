@@ -41,6 +41,26 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2c4305f2bffacdaf6ef44bbcbeed5fa5a2dbd887758654091228ae53461ed380",
+      "kind": "own-words",
+      "url": "https://granitepostnews.com/2026/03/09/thats-un-american-stefany-shaheen-slams-immigration-tactics-on-campaign-trail/",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "Nobody wants people coming into this country illegally and committing crime. Criminals need to be deported, but the vast majority of people being detained are not.",
+      "note": "Quoted in interview during campaign, about illegal entry and ICE detention. Said as a candidate for Congress.",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -71,6 +91,20 @@
       "found": 1,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 11 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

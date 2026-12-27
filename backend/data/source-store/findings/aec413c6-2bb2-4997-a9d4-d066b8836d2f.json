@@ -184,6 +184,67 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "608bab04f9b318bc8527c62f38f472b25b45bc9a0d773cfcfe9e7953928b5a5e",
+      "kind": "own-words",
+      "url": "https://micahlasher.com/?p=1394",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Every day, people here legally, making claims for asylum, are accosted by masked ICE agents, removed from their homes and workplaces or cuffed outside our courts.",
+      "note": "Campaign platform page, on immigrants making asylum claims.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7e6f7ac2592abfbd704e0b3296f927c28af2dc728f4c6438f758e1791aad06fe",
+      "kind": "own-words",
+      "url": "https://www.vitalcitynyc.org/micah-lasher-on-housing-immigration/",
+      "date": "2026-06",
+      "date_precision": "month",
+      "passage": "I do think there’s no question that the Biden administration made a hash of the border policy and that voters — That was part of what voters were responding to sending Trump to the White House a second time.",
+      "note": "Interview answer on the previous administration's border policy.",
+      "subjects": [
+        "border policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "391f6b20dc07225793f8d27979a83eeebc9908b4f4db62cead9019845e30bfeb",
+      "kind": "own-words",
+      "url": "https://www.vitalcitynyc.org/micah-lasher-on-housing-immigration/",
+      "date": "2026-06",
+      "date_precision": "month",
+      "passage": "I think as a general matter, we should have an immigration policy that is focused on pathways to citizenship. If you are here and you’re living in — you are playing by the rules, it has long been the ethos of this country to make it possible for you to live a safe and productive life.",
+      "note": "Interview answer on people who crossed and may not qualify for asylum.",
+      "subjects": [
+        "asylum",
+        "pathway to citizenship"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -214,6 +275,20 @@
       "found": 4,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 27 pages listed, 18 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

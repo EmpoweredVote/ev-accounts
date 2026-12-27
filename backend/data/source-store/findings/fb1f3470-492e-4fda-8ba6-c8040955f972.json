@@ -45,6 +45,27 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "94d67085817e706c058dead624b21b9ac354def66ef40f7af84d400f61174fa7",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/iowa-press-debates-2nd-congressional-district-st6rnw/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "When it comes to the border, I think we need we need to make sure that we have security at the border, secure our border, and work on a comprehensive immigration reform. I believe that both Democrats and Republicans have gotten this wrong. They've used it as political footballs, and we need to be serious about creating meaningful reform so that we can keep communities safe, and that people who want to come here legally and pay their taxes and contribute to their communities can do so.",
+      "note": "Spoken answer in a televised debate about border security and immigration reform. A televised debate of Iowa PBS.",
+      "subjects": [
+        "border security",
+        "immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -75,6 +96,20 @@
       "found": 1,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 14 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

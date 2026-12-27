@@ -81,6 +81,47 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7dde785d61e8c6c55ad7df909772f2d3341d0057a967fa4eed542e669432fd25",
+      "kind": "own-words",
+      "url": "https://brooksforcongress.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need an immigration system that deters illegal entry and secures our border, while treating people humanely and give law-abiding folks a shot at earning citizenship.",
+      "note": "Campaign issues page, on border security and immigration.",
+      "subjects": [
+        "securing the border",
+        "illegal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f3e9ecb86f04ebce3ff54dd4efff6c96f8bc98b821299133c68974d9aca4f895",
+      "kind": "own-words",
+      "url": "https://brooksforcongress.com/#:~:text=Secure%20the%20border%20and%20build%20a",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Secure the border and build a working immigration system",
+      "note": "Platform heading on campaign site.",
+      "subjects": [
+        "securing the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -163,6 +204,20 @@
       "found": 2,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 20 pages listed, 13 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

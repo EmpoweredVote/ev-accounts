@@ -163,6 +163,88 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "90fa33fbcbc943dac43f8d9c2162d7a19e3de6a48d47aad9c61d84da747fbb85",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/algop-chair-surprised-laken-riley-act-hasnt-been-taken-up",
+      "date": "2024-05-03",
+      "date_precision": "day",
+      "passage": "A butterfly farmer can go to jail, just for moving a butterfly across state lines. And yet there’s no consequences on the U.S. southern border right now.",
+      "note": "Radio interview on the federal government and the southern border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6202e9d89032def95815d43d11e0f8b25b34a263217c1ee103d9f78786231ddb",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/algop-chair-surprised-laken-riley-act-hasnt-been-taken-up",
+      "date": "2024-05-03",
+      "date_precision": "day",
+      "passage": "I was actually a little surprised that it didn’t move forward faster because one of the biggest issues, when I’m out talking to Republican voters, and swing voters, independents, and even Democrats, one issue we can usually all agree on is that we need to secure the border,",
+      "note": "Radio interview on a state immigration enforcement bill and securing the border.",
+      "subjects": [
+        "border security",
+        "state enforcement bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3663f36c214a280f52c6fba34262f635451689c42e83356d9d10599c465736ce",
+      "kind": "own-words",
+      "url": "https://votejohnwahl.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A nation without borders is not a nation. Illegal immigration strains our communities, endangers public safety, and undermines the rule of law. John Wahl strongly supports President Trump’s plan to secure the southern border, finish the wall, and stop illegal immigration once and for all.",
+      "note": "Text of his campaign site, issues page, on securing the border.",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "32dcab68dcc4d147086f3ea7fb1bb378fda44ec3903cd0b13227ada25c20940d",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/John_Wahl",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I stand with Donald Trump in the fight to secure our elections and protect our borders.",
+      "note": "His candidate survey answer on protecting the borders.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -208,6 +290,20 @@
       "found": 2,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 25 pages listed, 18 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 4 passages kept"
+      ],
+      "found": 4,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

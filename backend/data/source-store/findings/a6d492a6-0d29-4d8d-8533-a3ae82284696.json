@@ -102,6 +102,27 @@
           "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
         }
       }
+    },
+    {
+      "id": "1f2d75bbac7aed317d682268dbe34e1a358689963efe4b5067c73a4001d02104",
+      "kind": "own-words",
+      "url": "https://www.jpost.com/american-politics/article-690140",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Arizona desperately needs a comprehensive immigration program that includes a guest worker visa program. I can’t do that as the governor, as the governor, I want a secure border. I want to know who comes across it safely and securely. But the big work needs to be done in Washington, D.C.",
+      "note": "Interview quoted in a news article, on immigration and border security during a governor run.",
+      "subjects": [
+        "secure border",
+        "who may cross"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -156,6 +177,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 9 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

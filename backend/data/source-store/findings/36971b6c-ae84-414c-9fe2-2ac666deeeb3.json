@@ -80,6 +80,46 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "353842e6ded9dd7f0535447af7733fd18c700c48358677af328e0d27245e3d12",
+      "kind": "own-words",
+      "url": "https://www.alfonsoforwisconsin.com/media/",
+      "date": "2026-10-22",
+      "date_precision": "day",
+      "passage": "After Joe Biden threw open the border and allowed murderers, rapists, and drug dealers into our country, Fred Clark referred to brave federal law enforcement officers tasked with removing illegal aliens as an “occupying army.”",
+      "note": "Campaign site press release about the border under the prior president and an opponent's remark",
+      "subjects": [
+        "closing or opening the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d439ccf5c197e25d773c1cfc11b7dedb2385de244a6f960db880be6dfe85ade",
+      "kind": "own-words",
+      "url": "https://www.alfonsoforwisconsin.com/media/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "“I look at immigration as the grandson of Cuban immigrants. They came here, they went through the process the right way,” he said. “What happened to this country under Joe Biden’s presidency? Twenty million illegals into this country. How many are criminals? We don’t know.",
+      "note": "Quoted in a news story on the campaign media page, on illegal entries and immigration",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -125,6 +165,20 @@
       "found": 3,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 33 pages listed, 18 opened and read, 15 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

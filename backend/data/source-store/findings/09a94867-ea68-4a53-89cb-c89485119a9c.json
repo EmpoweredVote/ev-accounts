@@ -20,6 +20,48 @@
         "fetched_at": "2026-12-26T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "74368cf4d798932fae5cfd80b7cbb94d12d6417d1091d80a3887383190888b1d",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2026/10/13/lauren-boebert-eileen-laubacher-congressional-district-4/",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "Securing our border and removing dangerous criminals who are here illegally is necessary. But the administration has gone too far when enforcement becomes indiscriminate and inhumane.",
+      "note": "Her questionnaire answer on immigration enforcement and the border. Colorado Politics is a newspaper.",
+      "subjects": [
+        "secure border",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "256bf2748c2848bba87a34bfe6ca5d398e8dba6055518040ea6d3e01383a06ff",
+      "kind": "own-words",
+      "url": "https://www.eileenforcolorado.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Americans deserve a stable, functioning, and reliable immigration system – and we must have a secure border.",
+      "note": "Campaign site platform, 'Border & immigration' section.",
+      "subjects": [
+        "secure border",
+        "immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -65,6 +107,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 31 pages listed, 19 opened and read, 12 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

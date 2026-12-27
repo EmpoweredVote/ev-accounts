@@ -1,6 +1,27 @@
 {
   "politician_id": "c831bb88-7c5e-4d4b-961e-0d43792d44a6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "68088b43105f908fdc4b98ee3f9e023e601c7fec494f170c86f43d6a7bba7433",
+      "kind": "own-words",
+      "url": "https://www.jessicasteinmann.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will fight to finish President Trump’s wall, end catch-and-release, and restore law and order at our southern border.",
+      "note": "Issues page of the own campaign site. Catch and release means letting people into the country while they wait for a court date.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -44,6 +65,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 12 pages listed, 7 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

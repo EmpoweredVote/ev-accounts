@@ -420,6 +420,107 @@
         "fetched_at": "2026-12-24T23:55:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dd05292f2ae41b96ac645a6a32a90aecd78f3b362de043f655ccb33d709bab73",
+      "kind": "own-words",
+      "url": "https://elaineforcongress.com/priorities/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I also know that a strong border is essential to strengthening our nation’s security, and I was proud to support comprehensive efforts in Congress to deter illegal immigration and strengthen border security, while also providing a pathway to citizenship for those who follow our nation’s laws.",
+      "note": "Campaign site priorities page, on border security and illegal immigration",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
+    },
+    {
+      "id": "57cd24944cb46fb011e559a71928a54273a3119f8ea1079a218326cd7a10a8dd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7458",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7458-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-05-06",
+      "note": "co sponsor of US-HR-7458-2022 (cosponsor 2022-05-06): HR 7458 (117th Congress): Public Health and Border Security Act of 2022.",
+      "subjects": [
+        "Keeps the COVID-19 public health suspension of entries in place until at least 60 days after notice that the emergency has ended"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T19:02:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7458ih.txt",
+          "sha256": "521c58ce208bc786472b28cfd418d11876731553fb810f99d78cdaa1f9f3cf13"
+        }
+      }
+    },
+    {
+      "id": "c82dd5a6220646e54f943e62049473d131e5fa6a6f712ada754309370abb79b7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2839",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2839-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-07-11",
+      "note": "co sponsor of US-HR-2839-2021 (cosponsor 2022-07-11): HR 2839 (117th Congress): Bipartisan Border Solutions Act of 2021.",
+      "subjects": [
+        "sponsor checks and custody fraud for unaccompanied children",
+        "agency hiring",
+        "migrant transport"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr2839ih.xml",
+          "sha256": "3fb0a4c90c362fd8fc65a0944d3ee457585a597cdf9c294a2f4d01be26bf7a43"
+        }
+      }
     }
   ],
   "searches": [
@@ -487,6 +588,20 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 4 pages listed, 2 opened and read, 2 not (refused, barred by robots.txt, gone or no answer); 4 passages kept"
+      ],
+      "found": 4,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

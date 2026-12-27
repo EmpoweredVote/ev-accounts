@@ -22,6 +22,26 @@
         "fetched_at": "2026-10-27T15:09:09.383Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "dd295b3bca3570d6dbace8c87feff24167cd0971d6f43cbab0c26bf59b6bb6c5",
+      "kind": "own-words",
+      "url": "https://jimforcongress.com/#:~:text=I%27ll%20stand%20with%20President%20Trump%20to",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I'll stand with President Trump to secure our border, enforce our immigration laws and deport those who are here illegally.",
+      "note": "Campaign home page, border security priority",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -114,6 +134,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 8 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

@@ -22,6 +22,46 @@
         "fetched_at": "2026-12-27T04:30:54Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "068d2362b62528e43d122bfc89bfdb75699448c87080ab19629d5e1e437fd3b1",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=4694753",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "“The secure border is a very, very important thing,” Cognetti said. “I think that was a huge misstep during the Biden administration that they let happen, what they let happen in the first couple of years. It was really terrible.”",
+      "note": "Quoted from a January interview with the Contrarian, on the southern border under the prior administration",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "995d31f0267b632388ca3a9913647b9355d60c47ef68f719a5095462fadcfc18",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=4694753",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "better control at our borders",
+      "note": "Quoted fragment from 2021 remarks about fentanyl flow into northeastern Pennsylvania",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -80,6 +120,20 @@
       "found": 1,
       "at": "2026-12-27T04:30:54Z",
       "by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 11 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

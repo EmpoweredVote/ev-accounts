@@ -523,6 +523,67 @@
           "sha256": "869c67199da879c9189f71af84ab856cb36cd4bc904a5962dc72937948d706dc"
         }
       }
+    },
+    {
+      "id": "1667c1210bb381ee0fad2cffe58f525b3eaf778ef69e21e47397fc8637f51c4b",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=2915464",
+      "date": "2024-03-12",
+      "date_precision": "day",
+      "passage": "People when coming up through Mexico, there are organizations that coach them on what to say, and the key phrase is “I fear for my safety.” They tell them what to say their final destination is, to ask to go where the biggest backlog is.",
+      "note": "Interview after a southern border trip, on asylum claims",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2579204a009f818f59c3426fd60f61a9a50f596cc1915bc569a734d8ed8bbaf6",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=2915464",
+      "date": "2024-03-12",
+      "date_precision": "day",
+      "passage": "The wall is far larger and longer than you can imagine, its more aggressive than you can imagine. Razor wire over the top and the middle, and it’s seriously tall – 15 feet-20-feet fall. It’s big and it’s effective.",
+      "note": "Interview after a southern border trip, on the border wall",
+      "subjects": [
+        "border wall",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "879f26e42101fd773b6540e2c50daf6b91242af6df0d3deae2fd3c3f8820e971",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=2915464",
+      "date": "2024-03-12",
+      "date_precision": "day",
+      "passage": "Border control is, if not the top issue, then certainly in the top three. Speaking with Border Patrol agents, they would say most of the policies we need are already in place; we just need an administration that will enforce them. We need to put the MPP [Migrant Protection Protocols] back in place; the remain-in-Mexico policy. We need to change out when asylum is granted, and realistically, we need more immigration judges to process faster so we don’t have an eight-year backlog in New York City and other sanctuary cities.",
+      "note": "Interview after a trip to the southern border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -620,6 +681,20 @@
       "found": 1,
       "at": "2026-12-27T00:00:13Z",
       "by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 13 pages listed, 4 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ],
   "set_aside": [

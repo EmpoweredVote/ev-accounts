@@ -217,6 +217,132 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d2492c3b60a518bf825fbda230e8d01c85495b34cd3d498fba63d2727708c457",
+      "kind": "own-words",
+      "url": "https://benmcadams.com/platform/defending-human-rights-and-opportunity-for-every-utahn/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I support permanently protecting Dreamers, expanding access to legal status, defending asylum protections, and ending policies that criminalize families seeking safety.",
+      "note": "Campaign site, immigration section.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "22cae686dc2f775401bc7dc2771e4f06ecd4d6e1f9e78bf7263171ae34abf02e",
+      "kind": "own-words",
+      "url": "https://benmcadams.com/platform/defending-human-rights-and-opportunity-for-every-utahn/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I opposed family separation and efforts to demonize asylum seekers.",
+      "note": "Campaign site, describing his record in Congress.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5d87d383ccb5508e61f2d7a4d94ca3cb464240045476145f754502a706c1cf46",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/news/politics/how-did-members-of-utahs-congressional-delegation-vote-on-emergency-border-funding-bills/46582648",
+      "date": "2019-06",
+      "date_precision": "month",
+      "passage": "Meaningful measures must take place to secure our border but treating people humanely and upholding the rule of law are not incompatible,",
+      "note": "Statement on his vote for an emergency border funding bill.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "36e74923a79c38609be21e6a07de52465b0c6d3c2e182539f227c4198ba9a655",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/news/politics/how-did-members-of-utahs-congressional-delegation-vote-on-emergency-border-funding-bills/46582648",
+      "date": "2019-06",
+      "date_precision": "month",
+      "passage": "Compassion and human decency demand that we place children and families in shelters that meet basic standards for food, sanitation and medical care.",
+      "note": "ACT: voted for the House emergency border funding bill (June 2019); statement on it.",
+      "subjects": [
+        "border funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7de7126df71d269e22187f8e02209a9c37260303d877524923250cd5ab2c65d7",
+      "kind": "own-words",
+      "url": "https://fox13now.com/2019/06/26/utah-representatives-say-similar-things-vote-differently-on-border-aid",
+      "date": "2019-06",
+      "date_precision": "month",
+      "passage": "This is a refugee crisis,",
+      "note": "Interview on the situation at the border.",
+      "subjects": [
+        "border crisis"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
     }
   ],
   "searches": [
@@ -301,6 +427,20 @@
       "found": 4,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 29 pages listed, 9 opened and read, 20 not (refused, barred by robots.txt, gone or no answer); 6 passages kept"
+      ],
+      "found": 6,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

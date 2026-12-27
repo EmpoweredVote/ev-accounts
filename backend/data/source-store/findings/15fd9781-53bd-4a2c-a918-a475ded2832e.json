@@ -82,6 +82,26 @@
         "fetched_at": "2026-12-26T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "15fb80c2e0ad9b5509db7006019ee05c5c2ba91bfb2698595a9b3db6ffc7fd13",
+      "kind": "own-words",
+      "url": "https://cookeforwisconsin.com/priorities/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Fully fund law enforcement to keep our communities safe and protect our borders.",
+      "note": "Campaign site priorities page, under Combat Corruption list; general line on funding law enforcement and protecting borders.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -112,6 +132,20 @@
       "found": 2,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 31 pages listed, 15 opened and read, 16 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

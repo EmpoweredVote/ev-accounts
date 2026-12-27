@@ -1,6 +1,47 @@
 {
   "politician_id": "7b99c301-222a-4ebf-8427-c7290685e245",
-  "findings": [],
+  "findings": [
+    {
+      "id": "11a4c92345b156bb097d21a8ab71b337a9d60836a48a1f97cc942f0082d28b52",
+      "kind": "own-words",
+      "url": "https://www.angela4congress.com/issues/immigration-reform-community-advocacy",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Modernized, humane asylum processes that respect international law",
+      "note": "Campaign issues page, listed under legal aid and community integration.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "31129375d50e878557543dee634e9c219b3913dae932b636af220dad9ac5821f",
+      "kind": "own-words",
+      "url": "https://www.angela4congress.com/issues/immigration-reform-community-advocacy",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Legal representation in immigration court, especially for asylum seekers and unaccompanied minors",
+      "note": "Campaign issues page, on legal aid for asylum seekers.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -44,6 +85,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 23 pages listed, 16 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

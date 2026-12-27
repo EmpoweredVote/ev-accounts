@@ -61,6 +61,67 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "366a13513b9b3a32b081362a8de9884b11259f1a4f80869a04c1ab4472eebab1",
+      "kind": "own-words",
+      "url": "https://yourislandnews.com/primary-2026-1st-district-candidates-share-competing-visions-for-lowcountry/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need comprehensive immigration reform that secures our borders while treating people with dignity and respect. I support investments in modern border security technology, improved staffing and more efficient processing systems. We must also address the legal immigration backlog and create a system that is fair, orderly and reflective of America’s values. Border security and immigration reform are not mutually exclusive. We can strengthen our borders while also ensuring that families, workers and asylum seekers are treated humanely throughout the process.",
+      "note": "Candidate questionnaire answer in a local paper on federal immigration policy and border enforcement, mentions asylum seekers.",
+      "subjects": [
+        "asylum seekers",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d3f5b5a64f49e9892e9ae084d32b101009db7a84aad0ca9d4aa7847638f62029",
+      "kind": "own-words",
+      "url": "https://nancylacore.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A strong and secure border is critical to national security and public safety. At the same time, we need an immigration system that is effective, accountable, and consistent with our values as a country.",
+      "note": "Campaign site issues page, on border security and the immigration system.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "840070117ff49b657af7d3a4b55cda2e97e64e3153482490417674e012a85b0d",
+      "kind": "own-words",
+      "url": "https://nancylacore.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We can secure the border, enforce the law, and uphold our values at the same time.",
+      "note": "Campaign site issues page, on border security and immigration.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -91,6 +152,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 23 pages listed, 9 opened and read, 14 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

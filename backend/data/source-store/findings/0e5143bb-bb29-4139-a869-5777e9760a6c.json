@@ -22,6 +22,27 @@
         "fetched_at": "2026-11-14T17:51:13.261Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f1c09568ef68c6f3a2b62f4c47f36a35c433326533f32309e274f913342a44a4",
+      "kind": "own-words",
+      "url": "https://www.fitsnews.com/?p=1627219",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Fentanyl has been a major problem in all of our communities, and one of the reasons is that the border was so porous for four years under the Biden administration,",
+      "note": "Spoken remarks to law enforcement on the border and fentanyl, as quoted in a news article.",
+      "subjects": [
+        "border security",
+        "fentanyl"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -64,6 +85,20 @@
       "found": 0,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 13 pages listed, 4 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

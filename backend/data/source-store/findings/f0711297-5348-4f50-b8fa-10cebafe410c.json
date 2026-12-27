@@ -1,0 +1,83 @@
+{
+  "politician_id": "f0711297-5348-4f50-b8fa-10cebafe410c",
+  "findings": [
+    {
+      "id": "ec59a5c6370e6d7dbcec84e939ea8f79bf874f662dffa0044f2dcf413a9ab6c9",
+      "kind": "own-words",
+      "url": "https://www.fox5dc.com/weather/bowser-on-bidens-handling-of-border-crisis-everybody-has-to-work-harder",
+      "date": "2023-01-18",
+      "date_precision": "day",
+      "passage": "I think that everybody has to work harder to make sure that people have opportunities where they live and that we have legal pathways for people to come,",
+      "note": "Interview with a news channel on the federal handling of the border and migrant arrivals.",
+      "subjects": [
+        "legal pathways",
+        "border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f21798865a2c69ad3ecf0fc86ad20ef2a4d985b99e1fb458af65613bce6fd61b",
+      "kind": "own-words",
+      "url": "https://www.fox5dc.com/weather/bowser-on-bidens-handling-of-border-crisis-everybody-has-to-work-harder",
+      "date": "2023-01-18",
+      "date_precision": "day",
+      "passage": "Well, you've heard me say many, many times that we need a national immigration policy that works, and we need the Congress to deal with that so that we have legal immigration, legal ways for people to come to our country, and that we have legal ways for people to work when they get here,",
+      "note": "Interview answer on the immigration crisis at the border and migrants sent to the city.",
+      "subjects": [
+        "immigration policy",
+        "border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "031a575bc3ad9584a24c49f703f53cb7228a3639d2432c9b8e8efd8abf2d76bd",
+      "kind": "own-words",
+      "url": "https://mayor.dc.gov/release/statement-mayor-bowser-migrant-services-and-supports-emergency-act-2022",
+      "date": "2022-09-20",
+      "date_precision": "day",
+      "passage": "As I have said before, what our country needs is for Congress to fix the immigration system.",
+      "note": "Mayor's office statement on the city's migrant services act.",
+      "subjects": [
+        "immigration policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 8 pages listed, 3 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    }
+  ]
+}

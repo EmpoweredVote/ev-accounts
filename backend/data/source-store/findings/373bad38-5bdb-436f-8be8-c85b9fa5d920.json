@@ -1,6 +1,50 @@
 {
   "politician_id": "373bad38-5bdb-436f-8be8-c85b9fa5d920",
-  "findings": [],
+  "findings": [
+    {
+      "id": "bbf3af98047939a3a02247c27829f3a45e2be9459d740a5ef24b06f4c098c56a",
+      "kind": "own-words",
+      "url": "https://sanantonioreport.org/profile/johnny-garcia-2026-candidate-for-texas-35th-congressional-district/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Comprehensive immigration reform includes border security and knowing who enters our country, orderly pathways to citizenship, work visas and meeting our economic needs, funding our immigration courts and removing backlogs, and a foreign policy that reestablishes trust and cooperation with our Southern neighbors especially, while ensuring safety and economic opportunities to reduce the number of asylum seekers and economic hardship refugees.",
+      "note": "Answer to a questionnaire on what Congress should do to reform immigration laws, including asylum seekers. The San Antonio Report is a news site.",
+      "subjects": [
+        "asylum",
+        "immigration reform",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9f617bfd3608780d3d7cc33be0b13db6d1d8047fe9ea88a8d741695aa3c2d9a9",
+      "kind": "own-words",
+      "url": "https://www.votejohnnygarcia.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a Sheriff’s Deputy, I know how important having a secure border is. I saw firsthand how Biden failed us on the border, and I’m not afraid to stand up to leaders of either party when they get immigration wrong. We should make sure that Border Patrol has what they need to keep our border secure and ICE should be focused on criminals and held to the same standard as police.",
+      "note": "Campaign site issues page, on a secure border and Border Patrol resources.",
+      "subjects": [
+        "border security",
+        "Border Patrol"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -44,6 +88,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 28 pages listed, 18 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

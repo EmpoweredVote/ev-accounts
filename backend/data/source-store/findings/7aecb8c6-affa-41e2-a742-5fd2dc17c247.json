@@ -103,6 +103,66 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1a1b18295bb1149eda5beeee133589299656667893380718e6652467b45ed3d4",
+      "kind": "own-words",
+      "url": "https://caitconley.com/policy/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Modernizing our immigration system by investing in technology and staffing at U.S. Citizenship and Immigration Services to cut backlogs, expedite asylum claims, and reunite families faster.",
+      "note": "Campaign policy page, plan on asylum claims processing.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "47a4aef4ee0eb2213f8d822d44c3c26b078ae65fb3ff5e8d2e33a1d3f78f13d9",
+      "kind": "own-words",
+      "url": "https://caitconley.com/policy/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need to secure the border, fix our broken immigration system so it can function effectively and in an orderly manner, and ensure enforcement is focused on violent criminals.",
+      "note": "Campaign policy page, on securing the border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "93ad46f94328389c719bede374e1e66bdf5169c61e24281ee5ea87163c22dcea",
+      "kind": "own-words",
+      "url": "https://www.wamc.org/news/2026-11-02/election-2026-ny-17-cait-conley-conversation",
+      "date": "2026-11-02",
+      "date_precision": "day",
+      "passage": "And I do believe that we need border security. That is part of national security, and that we need to have immigration enforcement to make sure that, you know, violent criminals and drug cartels and human traffickers and terrorist organizations aren't here in our communities.",
+      "note": "Radio interview answer on border security.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -144,6 +204,20 @@
       "found": 3,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 24 pages listed, 21 opened and read, 3 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

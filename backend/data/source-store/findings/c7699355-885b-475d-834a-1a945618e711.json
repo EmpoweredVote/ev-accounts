@@ -20,6 +20,67 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "15ebf287ee84cdbba6d049b0410c3b1be640a201a9ef0838f0211a11aa5c38a8",
+      "kind": "own-words",
+      "url": "https://sanantonioreport.org/profile/mark-teixeira-2026-candidate-for-texas-21st-congressional-district/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We don’t need major immigration reform, we need major immigration enforcement. The Biden administration’s open border policy created chaos in the system, and simply following the laws on the books would solve so many of our immigration problems.",
+      "note": "Candidate questionnaire answer on immigration law and enforcement. The San Antonio Report is a news site.",
+      "subjects": [
+        "immigration enforcement",
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7dcf60c54dc9d2b0ed880c1bacfd627ffb044878f4be24379f9a73d23799d692",
+      "kind": "own-words",
+      "url": "https://sanantonioreport.org/profile/mark-teixeira-2026-candidate-for-texas-21st-congressional-district/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Advancing President Trump’s America-First Agenda, including securing our elections, securing our southern border, and crushing the drug cartels that sow crime and violence in our communities.",
+      "note": "Candidate questionnaire answer on top priorities, includes securing the southern border. The San Antonio Report is a news site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c871ebc5a7dd5bfa8d9fae81206fe77ce6782d73ee413eb37f7bc94893e2bcb6",
+      "kind": "own-words",
+      "url": "https://teixeiraforcongress.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Fully secure the southern border, deport illegal aliens, and crush the cartels to keep Texans safe.",
+      "note": "Campaign website issues page, border security item",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -65,6 +126,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 11 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

@@ -746,6 +746,27 @@
           "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
         }
       }
+    },
+    {
+      "id": "ff9727a023756a5a89272bad542bb386391693b9b2704df309c3381acdc1e9d1",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/news/2024-07-02/this-republican-lawmaker-is-concerned-gop-border-ballot-question-violates-az-constitution",
+      "date": "2024-07-02",
+      "date_precision": "day",
+      "passage": "I hope it does make it to the ballot box, but I have serious concerns on the legality of it based on our Constitution.",
+      "note": "On the state ballot measure HCR 2060 letting state police arrest people who cross the border illegally; he wanted it split into three bills.",
+      "subjects": [
+        "state arrest of border crossers",
+        "HCR 2060"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -788,6 +809,20 @@
       "found": 3,
       "at": "2026-11-11T04:04:31.555Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 7 opened and read, 12 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

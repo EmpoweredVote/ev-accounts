@@ -62,6 +62,46 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b98cc5c2b6fde1ab1e12075b0762b1e0e55af3068c7a5d6ea1843b53c4942b96",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/politics/new-jersey/jeff-van-drew-zack-mullock-debate-south-jersey-20261023.html",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "He also said he thought Democrats “did a bad job on the border.”",
+      "note": "Quoted in a news report of a debate at Stockton University.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c63a484bed54df3d5c9c4ea04ec61511ca1805416bd588bfe0abe2eed5d9bfc8",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/politics/new-jersey/jeff-van-drew-zack-mullock-debate-south-jersey-20261023.html",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "He said he supports having “a strong border” and getting “rid of violent criminals”",
+      "note": "Quoted in a news report of a debate at Stockton University.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -157,6 +197,20 @@
       "found": 1,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 11 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

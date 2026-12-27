@@ -321,6 +321,26 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "aa603bf0c511416067758dc087c8fa4f78b6ac94f59f33e9d60cc1acc3d33dd4",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/elections/2026-10-20/arizona-cd1-voters-to-decide-maga-republican-or-democrat",
+      "date": "2026-10-20",
+      "date_precision": "day",
+      "passage": "Feely also said in the debate that Biden failed on the border, but claimed Shah will refuse to say that. “The Biden administration failed at the border,” Shah responded.",
+      "note": "KJZZ, a public radio station, on a debate between the two candidates for the U.S. House seat. The date is that of the news report.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:48:23.526Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -365,6 +385,20 @@
       "found": 2,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 29 pages listed, 16 opened and read, 13 not (refused, barred by robots.txt, gone or no answer); 1 passage kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:48:23.526Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

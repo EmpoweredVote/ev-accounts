@@ -20,6 +20,48 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a1dafaed887024627a9c93fb8e519063b552e7cef9677e1b9796e5cce74adcec",
+      "kind": "own-words",
+      "url": "https://www.kirosforco.com/priorities-2",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The agency is operating as a terror apparatus targeting immigrant families, asylum seekers, and long-rooted community members. We need to replace it with a humane, accountable immigration system focused on genuine public safety — not political theater.",
+      "note": "Campaign priorities page, on replacing ICE with a different immigration system; mentions asylum seekers.",
+      "subjects": [
+        "asylum seekers",
+        "ICE"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "adf74a59c6e52e66822d74f3c4eb67d2de731e0a6a9a72fb6b41167d83387173",
+      "kind": "own-words",
+      "url": "https://www.kirosforco.com/fact-sheets.pdf",
+      "date": "2026-06",
+      "date_precision": "month",
+      "passage": "Abolish ICE Replace it with legal pathways, asylum judges, and community safety",
+      "note": "Campaign fact sheet, list of what she will fight for; names asylum judges.",
+      "subjects": [
+        "asylum judges",
+        "legal pathways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -65,6 +107,20 @@
       "found": 1,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 32 pages listed, 21 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

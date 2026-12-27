@@ -41,6 +41,66 @@
         "fetched_at": "2026-11-11T04:17:07.176Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cc62d1c568fe087bfc4986922db1e94958f1e6fe0b068dd4bc50f43af0bed5b8",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/mesa-independent/stories/ld-10-candidates-talk-issues-heading-into-primary,694426",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "attack the problem of illegal immigration to get illegal immigrants to leave the state, thus driving down demand for housing, which will reduce housing costs.",
+      "note": "Candidate's written answer in a primary candidate Q&A on illegal immigration. Your Valley is a local newspaper; the answers are those of a candidate.",
+      "subjects": [
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3ee962f43b2df4f57217ad3d5c7c07577d983988046fdde7e02b1897a13fc18e",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/mesa-independent/stories/ld-10-candidates-talk-issues-heading-into-primary,694426",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Fighting illegal immigration: There are too many bills that I plan to introduce to list all of them here, but two of them are 1) strengthen our state's requirement that employers use e-verify to make sure that illegal aliens cannot work in our state; and 2) legislation to prevent aliens from using public services and to ensure that they and their sponsors are held financially accountable when they do.",
+      "note": "Candidate's written answer in a primary candidate Q&A on state bills about illegal immigration. Your Valley is a local newspaper; the answers are those of a candidate.",
+      "subjects": [
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e613e2196f870a3beae6218fe6c02b5ce66f406cf2c0fff522e411c67e19bedf",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/mesa-independent/stories/ld-10-candidates-talk-issues-heading-into-primary,694426",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "suing Mesa Public Schools for hiding gender transitions from parents, securing our elections, and fighting the Biden Administration’s open-border policies.",
+      "note": "Candidate's written answer in a primary candidate Q&A listing past work, including on open-border policies. Your Valley is a local newspaper; the answers are those of a candidate.",
+      "subjects": [
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -82,6 +142,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 6 pages listed, 2 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

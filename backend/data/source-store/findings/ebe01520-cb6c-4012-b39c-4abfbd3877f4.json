@@ -1,6 +1,48 @@
 {
   "politician_id": "ebe01520-cb6c-4012-b39c-4abfbd3877f4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "02ad9be7825880d8461dd440190e76fafbc297fc9761346344ef20fc903ab50f",
+      "kind": "own-words",
+      "url": "https://communityimpact.com/central-austin/election/q-a-get-to-know-the-candidates-running-for-texas-land-commissioner/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Texas can protect its border without surrendering control of state lands or sacrificing parks, resources and private property rights. I will demand transparent agreements, lawful coordination and review of every proposal. Security decisions must be effective, accountable and respectful of the lands Texans expect the GLO to protect.",
+      "note": "Candidate questionnaire answer on balancing state land sovereignty with border security efforts. Community Impact is a local newspaper.",
+      "subjects": [
+        "border security",
+        "state lands"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "eb1994de2900e442922f40f8f767f70787bc7a3bce8fdb07b721630157b4c285",
+      "kind": "own-words",
+      "url": "https://sanantonioreport.org/texas-land-commissioner-benjamin-flores-alamo-qa/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Another important thing is the Big Bend border wall. I’m already seeking legal opinions on that.",
+      "note": "Interview answer, as land commissioner-elect, on his early priorities. The San Antonio Report is a news site.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -44,6 +86,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 13 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

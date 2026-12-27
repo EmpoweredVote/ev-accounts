@@ -20,6 +20,90 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "af897faa22d899f3c2ca203c5e780652fe8a9909a01d8463630fe28b7254befa",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/interview-with-joanna-mendoza-congressional-district-6-democratic-candidate-snmru2/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "There are places where a wall makes sense and there's places where it doesn't. We need to modernize our ports of entry, ensure that we are working with Mexico, which now we have not a great working relationship with them.",
+      "note": "Spoken in a televised candidate interview, on border security and a border wall.",
+      "subjects": [
+        "border wall",
+        "border security",
+        "ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3fa84515f8b9b89b6f221ce4ccf38aa8f6c9fea7f00396938bf7df45b3c07fc6",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/interview-with-joanna-mendoza-congressional-district-6-democratic-candidate-snmru2/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I mean, both parties have kicked the can down the road. It wasn't it wasn't any bette under the Biden administration. And it's not better now.",
+      "note": "Spoken in a televised candidate interview, comparing border security under two administrations.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8074250c016e5551ed99ba0854bba6f2359a5183c7f0c4fe3fe608e164fbaf1a",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/elections/2026-11-06/mendozas-win-in-arizona-cd6-secures-another-seat-for-democrats-along-the-u-s-mexico-border",
+      "date": "2026-11",
+      "date_precision": "month",
+      "passage": "So this is not just a Republican policy, but I think now, it’s just, it’s really not working, to be honest,",
+      "note": "Said to reporters on election night, about the border wall.",
+      "subjects": [
+        "border wall",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a99b4f73077cef9c3a94306faf834671fe20a109ea5cdd5264641cd00cec0a22",
+      "kind": "own-words",
+      "url": "https://www.joannamendoza.com/issues/police-border-immigration/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In Congress, JoAnna will work with both parties to strengthen border security at ports of entry, deporting violent criminals, holding cartels accountable, and ensuring that immigration enforcement is professional, properly trained, and consistent with the law.",
+      "note": "Campaign site issues page, on border security at ports of entry.",
+      "subjects": [
+        "border security",
+        "ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -65,6 +149,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 29 pages listed, 18 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 4 passages kept"
+      ],
+      "found": 4,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

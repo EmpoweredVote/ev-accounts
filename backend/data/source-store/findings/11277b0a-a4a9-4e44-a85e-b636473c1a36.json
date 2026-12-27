@@ -40,6 +40,48 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "36cecc560d571b5e267bded51c92b2cd77b93a893602191051aaf255fab46d60",
+      "kind": "own-words",
+      "url": "https://keystonenewsroom.com/2024/06/10/janelle-stelson-keystone-interview",
+      "date": "2024-06",
+      "date_precision": "month",
+      "passage": "“We need to secure our southern border … we must send asylum seekers who don’t belong here home in an expeditious, humanitarian fashion, and the people who are deemed legal to come over, we need to assimilate them properly and that takes some funding.”",
+      "note": "Interview, on the southern border and asylum seekers. Said as a candidate for Congress.",
+      "subjects": [
+        "asylum",
+        "securing the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e9b1a1cf9ae351c26d95ff9a90b8ab174f8e8c7d9c8b493c2781e1367af45282",
+      "kind": "own-words",
+      "url": "https://www.witf.org/2025/07/14/janelle-stelson-renews-campaign-to-oust-scott-perry-from-congress/",
+      "date": "2025-07",
+      "date_precision": "month",
+      "passage": "“ Unlike some Democrats in Washington, I have always opposed open borders,” Stelson said. “I’ve always said that we need tougher border security, and I’ve always said we should legally and speedily get violent criminals who are here illegally out of the country.”",
+      "note": "Campaign launch remarks, on open borders and border security.",
+      "subjects": [
+        "open border",
+        "securing the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -85,6 +127,20 @@
       "found": 2,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 22 pages listed, 17 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

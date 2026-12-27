@@ -62,6 +62,69 @@
         "fetched_at": "2026-12-24T12:56:53Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "456598f840d5a53ea3e3c90a8a9e4f8073ec08d58fc9069e5d675169412f1f2f",
+      "kind": "own-words",
+      "url": "https://www.cnhi.com/?p=38970",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Border security doesn’t just protect the United States of America. It’s protecting the immigrants as well. What Democrats are doing with regards to open borders, it’s cruel all around. It’s hurting America, because on the Northern border, we have people coming to bring terrorism and drugs and crime,",
+      "note": "Quoted in a news profile on border security at the Northern border.",
+      "subjects": [
+        "border security",
+        "open borders"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "656d609abdd7545d8518e74e3693b7b9cde19e00820f4b00bfe17d168c7c2060",
+      "kind": "own-words",
+      "url": "https://www.cnhi.com/?p=38970",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "It’s hurting America, but it’s also hurting these immigrants that they buy these plane tickets, they save up all their money, and they buy these plane tickets and they cross and some of them freeze to death, and they end up dead in people’s backyards, and that’s very cruel. It needs to stop.",
+      "note": "Quoted in a news profile on people crossing the Northern border.",
+      "subjects": [
+        "illegal crossings",
+        "Northern border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2f4383f829317eac506e32489e0bc8225c5fd272364f7abdf9a13dd7500f087f",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Anthony_Constantino",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Illegal immigration as I'm fluent in Spanish and know how much pain and suffering open borders caused the United States of America and the world.",
+      "note": "Own answer in a candidate survey on policy passions.",
+      "subjects": [
+        "open borders",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -107,6 +170,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 30 pages listed, 19 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

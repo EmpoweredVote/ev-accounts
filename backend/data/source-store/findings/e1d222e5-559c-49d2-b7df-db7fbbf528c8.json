@@ -1,6 +1,28 @@
 {
   "politician_id": "e1d222e5-559c-49d2-b7df-db7fbbf528c8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "72cd239f80f4f1698c764fc9a410010082c567748dd28ed774c1de27a6620bc7",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Trever_Nehls",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "America First: Secure the Border & Enforce Immigration Laws I stand firmly with President Donald J. Trump and will work to pass President Trump’s executive actions into permanent law. Congress must help President Trump fully secure the southern border, finish the wall, end catch-and-release permanently, and deport illegal aliens who violate our laws.",
+      "note": "His 2026 Ballotpedia survey answer on securing the southern border and ending catch-and-release. Catch and release means letting people into the country while they wait for a court date.",
+      "subjects": [
+        "secure border",
+        "catch-and-release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -44,6 +66,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 10 pages listed, 9 opened and read, 1 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

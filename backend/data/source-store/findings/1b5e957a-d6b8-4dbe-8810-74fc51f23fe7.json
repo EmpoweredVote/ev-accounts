@@ -1,6 +1,48 @@
 {
   "politician_id": "1b5e957a-d6b8-4dbe-8810-74fc51f23fe7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f1fe32deab6784c8f14f8bc7eae42f0f2043d899371af1f76695dc32ac3c8049",
+      "kind": "own-words",
+      "url": "https://cardinalpine.com/2026/03/16/western-nc-farmer-jamie-ager-congress",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "Obviously, we need a stronger border. Having an open border is unacceptable. I was frustrated about that in the previous administration.",
+      "note": "Interview answer on immigration enforcement and the border.",
+      "subjects": [
+        "open border",
+        "secure border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a1e34c813653e075b1f559ff6cc16ede1b4f5792dd7c80de5e6ed30fae9d8515",
+      "kind": "own-words",
+      "url": "https://townhall.com/news/amy-curtis/2026/07/22/democrat-jamie-ager-promises-mass-amnesty-if-his-party-regains-power-n2679937",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "I'm an advocate for immigration reform that creates an organized way for people to be able to come to this country in a way that's legal, that everybody's clear on what legal is.",
+      "note": "Remark quoted in a news column, on immigration reform and legal entry.",
+      "subjects": [
+        "who may cross"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -44,6 +86,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 26 pages listed, 12 opened and read, 14 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

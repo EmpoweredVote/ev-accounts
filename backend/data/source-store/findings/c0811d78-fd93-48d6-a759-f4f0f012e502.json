@@ -164,6 +164,47 @@
         "fetched_at": "2026-12-26T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "caef29fd2dbca02779a25e75ec1e966551bbf93e3ad7005f2d09b804d0b6b17a",
+      "kind": "own-words",
+      "url": "https://www.wvik.org/wvik-top-stories/2024-10-31/ia-1st-district-candidate-christina-bohannan-talks-healthcare-immigration-and-climate-with-wvik-news",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "We need to elect people to Congress who will put our border security over playing political games. Representative Miller-Meeks refused to even vote on a bill that would have been the strictest border security measure ou r country has ever seen. You know, that bill was negotiated by very conservative Republicans in the Senate. Everyone said it was the best chance we would have to secure our border.",
+      "note": "Radio interview answer on fixing immigration, about the 2024 Senate border bill. Said as a candidate.",
+      "subjects": [
+        "2024 Senate border bill",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "747c43230e846713f87ae8d5991f95966b1baa892fcb37ecb95b2be7cf5915ab",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/iowa-press-debates-1st-congressional-district-qh1myt",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "And so we need both parties to acknowledge the issue and to come to the table and act in good faith to actually do comprehensive bipartisan immigration reform. We keep saying those words but it's not happening. And so we need that to happen. And that means a secure border, it does mean a secure border. It also means a pathway to citizenship.",
+      "note": "Debate answer on immigration policy and the border. A televised debate of Iowa PBS.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -209,6 +250,20 @@
       "found": 2,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 43 pages listed, 21 opened and read, 22 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

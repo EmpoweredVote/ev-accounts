@@ -122,6 +122,48 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bf0b066215238763b2e9876830c035f70e715e400ea66289c3571485932a4e0d",
+      "kind": "own-words",
+      "url": "https://www.broninforcongress.com/issues/immigration",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need a common-sense system that is orderly, humane, and fair: secure borders, fair and timely asylum processing, legal pathways that encourage more legal immigration, and enforcement that respects the due process of law.",
+      "note": "Campaign issues page, on immigration system and asylum processing",
+      "subjects": [
+        "asylum processing",
+        "secure borders"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "52dda9b6460c4dbba587d042d5ab1e4bf259bafd9a467b720a8a6c70db8644ab",
+      "kind": "own-words",
+      "url": "https://www.broninforcongress.com/issues/immigration",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Go back on offense to push for the comprehensive immigration reform that Americans know we need: secure borders, fair and timely asylum processing, citizenship for DACA recipients, legal pathways that encourage more legal immigration, and enforcement that respects the due process of law and basic human dignity.",
+      "note": "Campaign issues page, plan for comprehensive immigration reform",
+      "subjects": [
+        "asylum processing",
+        "secure borders"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -152,6 +194,20 @@
       "found": 4,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 25 pages listed, 19 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

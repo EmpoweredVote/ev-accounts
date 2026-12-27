@@ -187,6 +187,68 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "392a48a792d4693c88efcf784265703e576de3e726cfc1b4fc85afab6e1e8284",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2018_CD03_Dan-Koh.pdf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A border wall, as proposed by Trump, would be an economic, environmental, and humanitarian disaster. Would you categorically oppose any legislation that includes funding for such a border wall? a. Yes.",
+      "note": "Answer in a 2018 endorsement questionnaire (as candidate for MA-3) on a border wall.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4ff3b9fa4a63124e1c7409a987404938741eb2ab2fe315c3a82e4b3d03f0795b",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2018_CD03_Dan-Koh.pdf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need to stand up against President Trump’s 12 inhumane immigration policies, and that means radically reforming ICE, including stripping it and the Border Patrol of the authority to indiscriminately separate parents from their children.",
+      "note": "Answer in a 2018 endorsement questionnaire on ICE and Border Patrol family separation.",
+      "subjects": [
+        "Border Patrol",
+        "family separation"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "44ad4a4df0db3d8f0898e4a6d52997995547f71e8e4a6934c02d00df7bb7f0c0",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2018_CD03_Dan-Koh.pdf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Would you support legislation to end both of these practices? a. Yes.",
+      "note": "Answer in a 2018 questionnaire on ending family detention and separation of families who cross the border.",
+      "subjects": [
+        "family detention",
+        "border crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -280,6 +342,20 @@
       "found": 3,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 11 pages listed, 4 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

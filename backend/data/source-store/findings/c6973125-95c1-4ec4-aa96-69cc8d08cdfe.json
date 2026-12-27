@@ -20,6 +20,47 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c926687b1b199a5143e68d7d52f31de6e0b3643090d40937fe0bd4537882e7e5",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/paul-barringer-democratic-candidate-for-ncs-13th-congressional-district-h8kikv/",
+      "date": "2026-08",
+      "date_precision": "month",
+      "passage": "Well, I think we need to secure the border and then",
+      "note": "Spoken in a PBS interview, asked what to do about immigration.",
+      "subjects": [
+        "secure border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "56cf83267583578538b15037ef4f6feb41eae50bff0d543e25bb7a998f930e5b",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/paul-barringer-democratic-candidate-for-ncs-13th-congressional-district-h8kikv/",
+      "date": "2026-08",
+      "date_precision": "month",
+      "passage": "Exactly but I mean I do think that's the right thing to do But also we need to find pathways for people to come here and work and also we need to find pathways for citizenship",
+      "note": "Spoken in a PBS interview, replying that the border is closed now and on legal pathways.",
+      "subjects": [
+        "closed border",
+        "legal pathways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -65,6 +106,20 @@
       "found": 1,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 8 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }

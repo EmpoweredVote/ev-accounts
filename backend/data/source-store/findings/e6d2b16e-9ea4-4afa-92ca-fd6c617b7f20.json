@@ -20,6 +20,46 @@
         "fetched_at": "2026-12-26T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fa4244c1e808de310c87b257189873e5e04e3f662eee417fc1e5e20723b5d8d0",
+      "kind": "own-words",
+      "url": "https://wellmanformo.com/policy",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "It is reasonable to expect a secure border, but our current system is broken, costly, and keeps hardworking people from contributing to our communities and economy.",
+      "note": "Policy page on his campaign site, immigration section",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "63f88278456fb7f0058cb98b9ea693c90a82b8fe9839e903375988a1968eaa09",
+      "kind": "own-words",
+      "url": "https://wellmanformo.com/policy",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need a fair and commonsense immigration system that reflects our values and fixes what is broken while keeping our borders secure.",
+      "note": "Policy page on his campaign site, immigration",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -79,6 +119,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 32 pages listed, 25 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
     }
   ]
 }
