@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { STATE_CODES, actRows, billKey, sameBill, voteAct, type DbAct, type DbBill } from './database-acts.js';
+import { STATE_CODES, actRows, billKey, sameBill, voteAct, wantedOutcomes, type DbAct, type DbBill } from './database-acts.js';
 
 const bill = (id: string, jurisdiction: string, number: string): DbBill => ({ id, jurisdiction, number, title: 't' });
 const vote = (politician_id: string, bill_id: string, date: string): DbAct => ({ politician_id, bill_id, act: 'vote yea', date });
@@ -26,6 +26,12 @@ describe('database-acts', () => {
     expect(sameBill('SC-HB-481-2019', '2019-03-29', b, '2019-03-07', 'GA')).toBe(false);
     expect(sameBill('GA-HB-481-2023', '2023-03-29', b, '2019-03-07', 'GA')).toBe(false);
     expect(sameBill('GA-HB-48-2019', '2019-03-29', b, '2019-03-07', 'GA')).toBe(false);
+  });
+  it('reads "nothing found" unless asked for people with a result, and refuses an outcome that does not exist', () => {
+    expect([...wantedOutcomes(undefined)!]).toEqual(['no-stance']);
+    expect([...wantedOutcomes('seated,doesnt-fit')!]).toEqual(['seated', 'doesnt-fit']);
+    expect(wantedOutcomes('all')!.size).toBe(3);
+    expect(wantedOutcomes('placed')).toBeNull();
   });
   it('lists an act that no finding holds first, one row per person and bill', () => {
     const bills = [bill('1', 'georgia', 'HB481'), bill('2', 'idaho', 'S1059')];
