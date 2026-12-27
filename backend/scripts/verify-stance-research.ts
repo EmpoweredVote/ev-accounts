@@ -590,7 +590,8 @@ if (duplicatePairs.length) {
 
 // ---------------------------------------------------------------- verify
 // Tiered fetch ladder (HTTP → Wayback). No LLM in the loop.
-const fetchSession = createVerificationFetchSession();
+// A cited web.archive.org copy waits out the archive's request limit instead of reading as a broken link.
+const fetchSession = createVerificationFetchSession({ archiveRetryWaitsMs: [30_000, 60_000, 120_000] });
 const pages = pageRequests(NO_PAGE_REQUESTS);
 // On the Record meeting pages are a JS SPA with no transcript in the HTML: resolve them through
 // the OTR transcript API instead (src/lib/otrTranscript.ts). Everything else takes the tiered ladder.
