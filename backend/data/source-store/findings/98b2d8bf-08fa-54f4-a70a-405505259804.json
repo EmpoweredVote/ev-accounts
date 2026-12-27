@@ -1,6 +1,27 @@
 {
   "politician_id": "98b2d8bf-08fa-54f4-a70a-405505259804",
-  "findings": [],
+  "findings": [
+    {
+      "id": "691b51177639882ad1aa1fb568bb73dacf930796aa5e8d4f236fbf3f9d711fe3",
+      "kind": "own-words",
+      "url": "https://realimpact.us/voter-guide/california-assembly-district-34",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I believe that abortion is a state issue.",
+      "note": "Own answer as a candidate for the California Assembly in 2026 to the questionnaire of a voter guide. The question: \"After the Supreme Court returned abortion policymaking to the states, do you believe that is the correct level of government to decide this issue, or should Congress or the Constitution establish a national standard?\"",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 38 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T17:38:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -179,6 +200,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Charles Hughes California assembly member campaign website issues abortion; Charles Hughes California candidate questionnaire forum abortion Roe v. Wade; What has assembly member Charles Hughes of California said about abortion?); 14 pages listed or crawled, 7 opened, 5 barred by the site's robots file, 2 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
     }
   ]
 }
