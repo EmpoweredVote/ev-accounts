@@ -14067,6 +14067,20 @@ def check_unread_pages_lists_what_could_not_be_read_and_keeps_what_is_done(t):
 
 
 @check
+def check_unread_pages_writes_an_address_with_a_space_so_that_it_opens(t):
+    """2026-12-27: sixteen addresses held a space. curl refuses such an address, so the pages stood as unread for weeks; one was a letter signed by 18 attorneys general."""
+    os.makedirs(f'{t}/saved'); tsv = f'{t}/u.tsv'; U = ['https://ag.gov/PR Docs/Bike Lane Letter 3.31.25.pdf', 'https://ag.gov/PR%20Docs/other%20bike%20lane.pdf', 'https://ag.gov/read bike lane.pdf']
+    json.dump([dict(politician_id='a' * 36, pages=[dict(url=u, why='Letter') for u in U])], open(f'{t}/p1.json', 'w'))
+    open(f'{t}/saved/' + hashlib.sha256(U[2].encode()).hexdigest()[:24], 'w').write('x' * 900)   # saved under the address as the searcher wrote it: still counts as read
+    old = dict(n='1', priority='1', url=U[0], result='words', note='copied', ids='a' * 36)
+    def go():
+        run('unread_pages.py', 'list', '--topic', 'bikes', '--words', 'bike lanes?', '--out', tsv, '--store', f'{t}/none', '--pages', f'{t}/p*.json', '--saved', f'{t}/saved'); return {r['url']: r for r in csv.DictReader(open(tsv), delimiter='\t')}
+    R = go(); assert sorted(R) == ['https://ag.gov/PR%20Docs/Bike%20Lane%20Letter%203.31.25.pdf', U[1]], sorted(R)
+    with open(tsv, 'w', newline='') as h: w = csv.DictWriter(h, 'n priority state who title date why_not_read url result note ids'.split(), delimiter='\t', restval=''); w.writeheader(); w.writerow(old)
+    R = go(); assert len(R) == 2 and [r['note'] for r in R.values() if r['result']] == ['copied'], R   # a row finished under the old spelling keeps its result, once
+
+
+@check
 def check_unread_pages_check_finds_nothing_found_beside_an_unread_page(t):
     """2026-12-26: four people were filed as "nothing found" while a page about them was set aside "to keep the list short"."""
     os.makedirs(f'{t}/codes'); tsv = f'{t}/u.tsv'; H = 'n priority state who title date why_not_read url result note ids'.split()
