@@ -308,6 +308,52 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "05d9f318c313acb35cf28fee2005f9b0e700ddb481a7c29a49b75e39644a5952",
+      "kind": "own-words",
+      "url": "https://www.juneauindependent.com/post/andi-story-says-talk-about-alaska-s-resource-development-needs-to-include-workers-students",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "to get a climate resistance fund, kind of like disaster assistance, so we can have some state money to help out with things like that. I would love to do that.",
+      "note": "Same 2026 campaign interview, as representative, about a bill Story co-sponsored that puts a surcharge of 20 cents on each barrel of oil (HB 247).",
+      "subjects": [
+        "oil production tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 40, whole page read again",
+        "fetched_at": "2026-12-27T15:57:11.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b11edef54eb92ff3583d772ba5147e1392ccf5d0b4808529b275bb64dd05ad6c",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB247",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-247-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co sponsor of AK-HB-247-2025, named on the official bill page as \"Story\": a new surcharge of 20 cents on each barrel of oil produced in the state.",
+      "subjects": [
+        "adds a surcharge on oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 40: official Alaska bill page and text",
+        "fetched_at": "2026-12-27T15:57:11.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step40/pages/hb247t.raw",
+          "sha256": "d136920614ba6e08552e02a0dff949472590fd8bf0036d7c9c9863889c4d3b93"
+        }
+      }
     }
   ],
   "searches": [
