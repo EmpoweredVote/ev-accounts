@@ -1993,6 +1993,31 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "acbc874b5daa5e485326efc58e5d7fd04874cf50f93cd493fe943e6c811f0278",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/journal/h0045.pdf",
+      "date": "2023-03-03",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-467-2023",
+      "act": "yea",
+      "motion": "concurrence in the Senate amendments, final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, concurrence in the Senate amendments, final passage, 2023-03-03: yea (tally 56–14); census gate: none. What the bill does: It bans abortion except in listed cases: danger to the life of the woman or of serious lasting harm to her, some severe conditions of the fetus, and, until 18 weeks, rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 40 (database bills matched to people who have a result)",
+        "fetched_at": "2026-12-27T19:35:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
