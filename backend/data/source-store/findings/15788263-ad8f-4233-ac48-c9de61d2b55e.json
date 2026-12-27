@@ -348,6 +348,56 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "d42eec430889a15927927843483d0f992d74defcf3498784fc727f2718548080",
+      "kind": "record",
+      "url": "https://www.mnsenate.gov/journals/2011-2012/20110516057.pdf",
+      "date": "2011-05-16",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-936-2011",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN Senate, third reading, passed, 2011-05-16: yea (tally 42–24); census gate: none. What the bill does: It bans abortion from 20 weeks after fertilization, with an exception for the life or serious health risks of the woman.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ae27de1509ad9582782104be6f5219874673d6b45a1d36ac4ab7f9e53d8a8941",
+      "kind": "record",
+      "url": "https://www.mnsenate.gov/journals/2011-2012/20110520061.pdf",
+      "date": "2011-05-20",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-936-2011",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN Senate, final passage, 2011-05-20: yea (tally 41–20); census gate: none. What the bill does: It bans abortion from 20 weeks after fertilization, with an exception for the life or serious health risks of the woman.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -267,6 +267,56 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "e7aa7d19a3fc9849d8cb640beff648e1aca689bb12412d13b0eed9c0c2d0aed6",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/votes/Details?BillNumber=HF0936&SessionKey=235",
+      "date": "2011-05-06",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-936-2011",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, third reading, passed, 2011-05-06: yea (tally 82–46); census gate: none. What the bill does: It bans abortion from 20 weeks after fertilization, with an exception for the life or serious health risks of the woman.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "574fce290b0bdd1aeb7a59de6182b413fbb77e2343b40624caeb1faaaa568087",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/votes/Details?BillNumber=HF0936&SessionKey=235",
+      "date": "2011-05-19",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-936-2011",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, final passage, 2011-05-19: yea (tally 84–48); census gate: none. What the bill does: It bans abortion from 20 weeks after fertilization, with an exception for the life or serious health risks of the woman.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
