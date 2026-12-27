@@ -11026,6 +11026,11 @@ def standing_yes_holds_only_when_every_condition_does(t):
     more = 'REVIEW: 2  RE-RESEARCH: 1\nSUMMARY: pushed=0 reviewed=3 errors=0\n'
     held_case(lambda: wrote_less(4, 3, 3, more, 3)); p = sy('approve'); assert p.returncode == 0 and '1 row(s) need more research' in p.stdout, p.stdout + p.stderr
     held_case(lambda: wrote_less(4, 3, 3, more, 2)); p = sy('approve', ok=False); assert p.returncode == 1 and 'back for more research' in p.stdout, p.stdout
+    # fossil-fuels r47l 2026-12-27: a row held for its rung page is never queued. The message names the person; the count is not the fault.
+    line = lambda why: f'REVIEW: 2  RE-RESEARCH: 1\n  RE-RESEARCH Ann A\ttp\tvalue=1\tverified=1\t[{why}]\texclude-urls=x\nSUMMARY: pushed=0 reviewed=2 errors=0\n'
+    held_case(lambda: wrote_less(4, 3, 3, line('rung-page-unverified'), 2)); p = sy('approve', ok=False)
+    assert p.returncode == 1 and 'not sent to review: Ann A' in p.stdout and 'review row(s) pending' not in p.stdout, p.stdout
+    held_case(lambda: wrote_less(4, 3, 3, line('below-threshold'), 3)); p = sy('approve'); assert p.returncode == 0, p.stdout + p.stderr
 
 
 # --- auto_yes.py (stance-skills project 2, Task 2): one check tool, a check set per kind of draft write, a log per run.

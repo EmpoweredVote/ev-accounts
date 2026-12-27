@@ -328,6 +328,11 @@ def _approve(b):
     if set(states) - {'pending'}: bad.append(f'review rows are not all pending: {states}')
     # a row sent back for more research also sits at pending; approve-batch.ts leaves it there
     more = re.search(r'\bRE-RESEARCH: (\d+)', v); more = int(more.group(1)) if more else 0
+    # The verifier queues a below-threshold row only: one held for its rung page or a high gate finding gets no review row
+    # (fossil-fuels r47l, 2026-12-27: 3 to review, 2 back, 4 pending).
+    unqueued = [m.group(1).strip() for m in re.finditer(r'^  RE-RESEARCH ([^\t\n]+)\t[^\n]*?\[([^\]\n]*)\]', v, re.M) if 'below-threshold' not in m.group(2)]
+    more -= len(unqueued)
+    if unqueued: bad.append(f'written, but not sent to review: {"; ".join(unqueued)}. Read the page the rung rests on, run the verifier\'s --apply again with --rung-page-checked "<name>" (a gate finding goes back to the coder), then the read-back')
     if sent and states.get('pending', 0) != int(sent.group(1)) + more:
         bad.append(f'{states.get("pending", 0)} review row(s) pending, but the verifier sent {sent.group(1)} to review and {more} back for more research')
     if more: print(f'  ({more} row(s) need more research: they stay pending after the approval. Tell the runner who.)')
