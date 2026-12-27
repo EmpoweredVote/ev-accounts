@@ -1,6 +1,27 @@
 {
   "politician_id": "23d205ae-9a2c-4ff9-a669-8e9e96818ec2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "637a74e7188ed10d499dc22629d147780dfe74bb899692d03dca3e4802221bba",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/daniel-andrews",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We must promote solar energy and alternative energies to lessen the negative impact on our environment by fossil fuels.",
+      "note": "Candidate position on BallotReady, as candidate for the state Assembly. Says nothing about drilling or mining for fossil fuels.",
+      "subjects": [
+        "clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 31",
+        "fetched_at": "2026-12-27T20:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

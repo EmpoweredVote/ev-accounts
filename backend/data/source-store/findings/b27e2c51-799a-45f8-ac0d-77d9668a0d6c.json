@@ -86,6 +86,72 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "be2f0af4097a0d97de5d91d1a76e12fd6534738f1f02e3215281ff33bd501fd8",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=16901",
+      "date": "2023-03-15",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted against Bill 57 (2022) on third and final reading in the Honolulu City Council (6 to 3), which bans carrying guns in listed sensitive places, such as schools, hospitals and parks.",
+      "local_record": true,
+      "note": "voted against Bill 57 (2022) on third and final reading in the Honolulu City Council (6 to 3), which bans carrying guns in listed sensitive places, such as schools, hospitals and parks. The official record says: Committee Report 50 was adopted and Bill 57 (2022), CD2, FD1 passed third reading. AYES: CORDERO, DOS SANTOS-TAM, KIAʻĀINA, SAY*, WEYER, WATERS – 6. NOES: OKIMOTO, TULBA, TUPOLA – 3.",
+      "subjects": [
+        "guns banned in sensitive places (Honolulu Bill 57)"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 69)",
+        "fetched_at": "2026-12-27T14:27:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d24724ba0c48a77f9f96c7a78d3eb9fb1db0bd24eae2a2c0545dc5332b9cc2f4",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=16988",
+      "date": "2022-11-29",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted against Bill 57 (2022), on guns in sensitive places, on first reading in the Honolulu City Council.",
+      "local_record": true,
+      "note": "voted against Bill 57 (2022), on guns in sensitive places, on first reading in the Honolulu City Council. The official record says: 2 NOES: TULBA, TUPOLA",
+      "subjects": [
+        "guns banned in sensitive places (Honolulu Bill 57)"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 69)",
+        "fetched_at": "2026-12-27T14:27:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94e044cd2b45bb5e64f1b0bd606f1c32b7eafc046c5b2356a17a0e21355c054d",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=16901",
+      "date": "2023-03-15",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "moved an amendment to Bill 57 (2022), which failed 3 to 6; a city official said it would remove more areas from the sensitive places.",
+      "local_record": true,
+      "note": "moved an amendment to Bill 57 (2022), which failed 3 to 6; a city official said it would remove more areas from the sensitive places. The official record says: Councilmember Tupola moved that the Bill be further amended to the handcarried FD1 (OCS2023-0210/3/9/2023 3:13 PM). Seconded by Councilmember Tulba.",
+      "subjects": [
+        "guns banned in sensitive places (Honolulu Bill 57)"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 69)",
+        "fetched_at": "2026-12-27T14:27:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -173,6 +239,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page"
+      ],
+      "found": 3,
+      "at": "2026-12-27T14:27:20Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 69)"
     }
   ]
 }
