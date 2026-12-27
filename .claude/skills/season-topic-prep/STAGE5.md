@@ -987,6 +987,12 @@ nobody writes leaves the old rung in the draft and nothing else notices: 16 gun-
 and a hand check that day missed 7 of the 16 that way. A mismatch is not proof that the code file is right: read why
 it changed before you write it.
 
+It also names the people who are coded but not in the draft. 🔴 **Before a topic closes, each of them needs a reason on
+file**: on the left-out list, or waiting for one named page. On abortion (2026-12-26), 14 people held for a former name,
+a bare surname or a closed old page had waited two days behind a count nobody opened. Six of them had also never been
+searched, because the search lists left out everyone with a code file. **Build a search list from the results in the
+draft, never from the code files.**
+
 **A topic's first write, and any hand-made write package** (ranked-choice-voting, 2026-12-22: the rehearsal passed and
 the first real state still stopped four times):
 

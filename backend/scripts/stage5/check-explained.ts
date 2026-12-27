@@ -14,8 +14,9 @@
  * Every outcome is also refused while it cites a page, or shows a passage, whose finding was taken out of use in the source
  * store (`set_aside`) and no finding in use has that page: 38 draft rows quoted removed voter-guide answers (2026-12-24).
  * --codes also compares the draft with the newest code files, because a recode can sit unsaved for days (9 gun-policy
- * people, 2026-12-22). It names a different outcome or rung, and a draft row with no code file; it counts the people
- * coded but not in the draft, which is normal before a unit's write.
+ * people, 2026-12-22). It names a different outcome or rung, and a draft row with no code file; it also
+ * names the people coded but not in the draft (over 40: with --list), which is normal before a unit's write and needs a
+ * reason for each person when a topic closes.
  * Exit 0: all fine. Exit 1: someone lacks it (--list prints the ids). Exit 2: bad arguments, or nobody to check.
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
@@ -69,6 +70,12 @@ export function codeMismatch(r: { outcome: string; value: number | null }, saved
   return draft === file ? null : `draft ${draft}, code file ${file}`;
 }
 
+/** People with a code file and no row in the draft. Normal before a unit's write; at the end of a topic each one needs a reason. */
+export function codedNotInDraft(coded: string[], inDraft: string[]): string[] {
+  const have = new Set(inDraft);
+  return coded.filter((i) => !have.has(i)).sort();
+}
+
 // @draft-reads: ADMIN-ONLY — a runner's check of the draft season; never shown to a voter.
 // @zero-scope: counts-blanks — a blank answer row (value 0) is what this check looks for.
 const SQL = `SELECT res.politician_id::text, res.outcome, (a.politician_id IS NOT NULL AND a.value <> 0) AS has_answer, a.value::float8 AS value,
@@ -117,8 +124,11 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       const m = codeMismatch(r, codes.get(r.politician_id) ?? null);
       if (m) { unsaved++; bad.set(m, [...(bad.get(m) ?? []), r.politician_id]); }
     }
-    const inDraft = new Set(rows.map((r) => r.politician_id));
-    console.log(`compared with ${files.length} code files: ${unsaved} differ; ${files.filter((f) => !inDraft.has(f.slice(0, -5))).length} coded but not in the draft`);
+    const waiting = codedNotInDraft([...codes.keys()], rows.map((r) => r.politician_id));
+    console.log(`compared with ${files.length} code files: ${unsaved} differ; ${waiting.length} coded but not in the draft`);
+    // Named, not only counted: 14 people waited two days behind a number nobody opened (abortion, 2026-12-26).
+    if (waiting.length <= 40 || process.argv.includes('--list')) for (const i of waiting) console.log(`  NOT IN THE DRAFT  ${i}`);
+    else console.log('  add --list to print them');
   }
   const n = (o: string) => rows.filter((r) => r.outcome === o).length;
   console.log(`${topic}: ${rows.length} researched (seated ${n('seated')}, doesnt-fit ${n('doesnt-fit')}, no-stance ${n('no-stance')})`);
