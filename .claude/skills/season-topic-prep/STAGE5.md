@@ -1417,6 +1417,12 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    sponsor and voter of the bill, not only those without a rung. Write the new text from the draft's live row, not from the older code
    file: the row may have been reworded since. Fossil-fuels step 42: eight people kept their rung, but their texts did not name the new
    tax bill, and one said that no limit appears in the record.
+   (i) **After a pass, the write of everyone who waited has its own traps** (fossil-fuels step 41, 339 people). Before the paid text
+   check, search the waiting texts for a rung number, "they" for one person and "places nobody": about 60 texts had them. Check one
+   text per wording, not one per person (166 for 339). A signer of a letter that prints no number or docket comes out of the dry
+   run as `record-no-instrument`: set that row's `evidence_type` to `statement` in `research.csv` before step 9. Run batches that
+   cite web.archive.org pages one at a time: several side by side got "too many requests" (429), and the verifier then says
+   `verified=0` for a page that is fine. Look at the archive's status code before you change a link or the tool.
    Have the script refuse to start a pack that would pass the token stop, and plan who is read in which run: after four runs only 3 of
    79 waiting own-words seats were new to the readers.
    Count one token per 2.5 characters of a pack in the estimate, not one per 4.
