@@ -223,6 +223,13 @@ describe('NAMES_INSTRUMENT — what it must keep refusing', () => {
     expect(NAMES_INSTRUMENT.test('Voted Yes')).toBe(true);
     expect(NAMES_INSTRUMENT.test('a Roll Call was taken')).toBe(true);
   });
+
+  it('sees an Assembly joint resolution (nineteenth widening, 2026-12-27, abortion step 40)', () => {
+    expect(NAMES_INSTRUMENT.test('as a Wisconsin state senator, Pfaff sponsored AJR 10, which would ask voters')).toBe(true);
+    expect(NAMES_INSTRUMENT.test('AJR10')).toBe(true); // LegiScan's spelling
+    expect(NAMES_INSTRUMENT.test('the AJR passed')).toBe(false);
+    expect(NAMES_INSTRUMENT.test('ajr 10')).toBe(false);
+  });
 });
 
 describe('INSTRUMENT_SRC', () => {

@@ -488,6 +488,28 @@
           "sha256": "d5e51f512e73793fc3fdb63b02fc862c7ece146469486a8ff6b194d2d236fd79"
         }
       }
+    },
+    {
+      "id": "dd84d5823de6089696292f4d12bda9b1efa160640b8028769a2433fa1c5c0b3b",
+      "kind": "record",
+      "url": "https://legiscan.com/SC/bill/S1327/2021",
+      "date": "2022-05-10",
+      "date_precision": "day",
+      "instrument_id": "SC-S-1327-2021",
+      "act": "sponsor",
+      "motion": "co-sponsor",
+      "note": "LegiScan sponsor list: \"David Climer\", the first name of Wes Climer. What the bill does: It bans abortion entirely, with exceptions only for medical emergency and fetal anomaly, not rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 40 (database bills matched to people who have a result)",
+        "fetched_at": "2026-12-27T19:35:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

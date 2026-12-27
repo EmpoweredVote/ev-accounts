@@ -689,6 +689,28 @@
           "sha256": "e20678762c68251814cee4afa9e303b69a4d637e42f1b76db4a1da751c984615"
         }
       }
+    },
+    {
+      "id": "7cb6ee18c808985046febb02934d40e79b86213fb60c57ebb1d632c53dd0b0aa",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1809&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1809-2023",
+      "act": "sponsor",
+      "motion": "co-sponsor (House bill page)",
+      "note": "Printed as \"Murphy\" among the House authors. The House had one member named Murphy, Tom Murphy; the other Murphy sat in the Senate. What the bill does: It bans abortion in the third trimester, and adds clinic and notice rules.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 40 (database bills matched to people who have a result)",
+        "fetched_at": "2026-12-27T19:35:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

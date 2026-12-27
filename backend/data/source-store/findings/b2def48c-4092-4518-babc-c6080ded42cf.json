@@ -614,7 +614,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:04:31.555Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9d928f8b6ec5ce0b7b434c5dbebdda7b134bfa9468b030cc2b363df67765e05e",
+          "sha256": "9d928f8b6ec5ce0b7b434c5dbebdda7b134bfa9468b030cc2b363df67765e05e"
+        }
       }
     },
     {
@@ -773,7 +777,11 @@
       "provenance": {
         "fetched_by": "border-security, people who were missing from the list (step 31)",
         "fetched_at": "2026-12-27T06:37:19.000Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7f6ab8eadedb1e254a27865fc3db1aae6a5726165249990273772bd6547fdcc6",
+          "sha256": "7f6ab8eadedb1e254a27865fc3db1aae6a5726165249990273772bd6547fdcc6"
+        }
       }
     }
   ],
