@@ -937,6 +937,50 @@
         "fetched_at": "2026-12-27T13:37:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8605a4b2e9cb374503496e6110c8ccb86ad0b79f80b06a3a656f6f047b28e918",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/hjrnl/85r/html/85RDAY79FINAL.HTM",
+      "date": "2017-05-23",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-5-AMDT-3-2017",
+      "act": "yea",
+      "motion": "House Amendment No. 3 to SB 5, Record 1649",
+      "note": "Voted Yes (52-93, not adopted); printed as \"Muñoz\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 36",
+        "fetched_at": "2026-12-27T17:45:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8173d576e8572ca2aa446caf5bf08c47459dda3213feb1153028fc5bd410ea43",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/tlodocs/85R/billtext/pdf/SB00005H.pdf",
+      "date": "2017-05-23",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-5-AMDT-3-2017",
+      "act": "yea",
+      "motion": "bill text",
+      "note": "Voted Yes (52-93, not adopted); printed as \"Muñoz\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 36",
+        "fetched_at": "2026-12-27T17:45:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
