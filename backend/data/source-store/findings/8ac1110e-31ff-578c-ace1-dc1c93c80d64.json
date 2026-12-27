@@ -1,6 +1,27 @@
 {
   "politician_id": "8ac1110e-31ff-578c-ace1-dc1c93c80d64",
-  "findings": [],
+  "findings": [
+    {
+      "id": "57f23e7bf2c2c75b9601f9bf88aebc9debbd68f5d374c1e8d7e63c14b05d43f0",
+      "kind": "own-words",
+      "url": "https://oviedocommunitynews.org/profile/john-lowndes/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We need secure borders and enforcement of our immigration laws, but we also need practical, effective policies that focus resources on public safety and serious criminal activity.",
+      "note": "Own answer in the 2026 voter guide of a local news site, to a question on immigration enforcement.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -174,6 +195,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

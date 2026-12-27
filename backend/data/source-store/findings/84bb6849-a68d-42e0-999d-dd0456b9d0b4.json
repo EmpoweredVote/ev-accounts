@@ -670,6 +670,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2c94fc58d51b09d626f59850f58be1e53578fd417ed867c382df6f6bdf5e4dc0",
+      "kind": "own-words",
+      "url": "https://blogforarizona.net/as-a-state-representative-from-ld-2-stephanie-simacek-promises-to-represent-the-interests-and-values-of-the-district/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I believe in comprehensive immigration reform that includes a pathway to citizenship for undocumented immigrants already living in the United States, border security measures, and improvements to the legal immigration system.",
+      "note": "Own answer to the written questions of a blog on Arizona politics, as a candidate for the state House in 2024.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -891,6 +911,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

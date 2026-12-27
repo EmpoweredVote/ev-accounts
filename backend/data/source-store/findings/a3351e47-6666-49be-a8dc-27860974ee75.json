@@ -40,6 +40,26 @@
         "fetched_at": "2026-12-24T12:41:14Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "051ab075ed40ed96d6f3b5c5c832241e17d1cbb5a15d8fcf3ceb9a1554e35196",
+      "kind": "own-words",
+      "url": "https://shalemag.com/for-jim-wright-looking-out-for-texas-is-a-way-of-life-2/",
+      "date": "2021-02-03",
+      "date_precision": "day",
+      "passage": "I’m going to do everything that this office allows to make sure we have a secure border in Texas.",
+      "note": "Said in an interview with an energy magazine. The date is the day of the story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -116,6 +136,20 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

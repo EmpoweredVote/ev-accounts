@@ -1,6 +1,27 @@
 {
   "politician_id": "b578dccc-0f72-59ca-8754-c6d31c062643",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ed88658e72f2568aaabd2b0eba6962da14a82b3c152d44e3e024774f84b76216",
+      "kind": "own-words",
+      "url": "https://www.cnbc.com/2026/03/23/trump-mar-a-lago-florida-democrat-emily-gregory-election.html",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "passage": "to securing the Southern Border after 4 years of open border policies",
+      "note": "Own social media post on President Trump, as quoted in a news story. It lists good results of the presidency. The date is the day of the story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -174,6 +195,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

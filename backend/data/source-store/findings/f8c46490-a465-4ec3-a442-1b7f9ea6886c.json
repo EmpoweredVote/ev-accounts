@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-27T07:10:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0a50b0890d406b9b4440741c9dd578798bfd33d75d6a75826dfdb3d860db823f",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/politics/2014/06/12/arizona-ag-threatens-to-sue-obama-administration-over-illegal-immigrant-dumping/",
+      "date": "2014-06-12",
+      "date_precision": "day",
+      "passage": "Not only were these inadvisable and irresponsible actions done without notifying Arizona officials, but DHS has yet to explain why it is apprehending aliens in Texas, moving them some 1200 miles and simply releasing them in our state,",
+      "note": "From a letter as attorney general of Arizona to the U.S. Department of Homeland Security (DHS), as quoted in a news story. The date is the day of the story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -119,6 +139,20 @@
       "found": 1,
       "at": "2026-12-27T06:55:00Z",
       "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

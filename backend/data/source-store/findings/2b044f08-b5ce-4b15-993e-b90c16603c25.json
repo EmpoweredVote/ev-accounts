@@ -768,6 +768,26 @@
         "fetched_at": "2026-12-24T15:56:57.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e9aabbca6d2ca7543b651567e91abe37fb323b4321024b9449fb1b1e695ce2e6",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/state-house/cavero-junelle/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Expanding state-level enforcement efforts to deter illegal border crossings. O",
+      "note": "Own answer to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not. The page shows no date.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -996,6 +1016,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

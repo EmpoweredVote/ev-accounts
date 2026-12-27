@@ -71,6 +71,26 @@
           "sha256": "15bc373cc0d5fb772ab1f4c67f0373bbb4b4a1beb1a2b61f709328b8123f9df9"
         }
       }
+    },
+    {
+      "id": "a172eb636f2b2fc453fbfafdde55436b31dd3341046015b273343ee13457e381",
+      "kind": "own-words",
+      "url": "https://blogforarizona.net/marine-and-educator-edgar-soto-wants-to-continue-to-serve-the-people-of-arizona-ld-17-in-the-state-senate/",
+      "date": "2026-09-23",
+      "date_precision": "day",
+      "passage": "And, we’ve got to secure our borders because we don’t want bad people coming in, but we should do it in a humane way where people are treated with dignity and respect. And the process is a lot more efficient than it is now.",
+      "note": "Said in an interview with a blog on Arizona politics, as a candidate for the state Senate.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -167,6 +187,20 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

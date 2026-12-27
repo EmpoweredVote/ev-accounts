@@ -110,6 +110,26 @@
           "sha256": "98136cd214eb9eb55b287c01e87d6d0438f1aea88a67a27775232858b77d62d3"
         }
       }
+    },
+    {
+      "id": "454d0ae2459961daee8d4154cc50e86df767d1b19b89623e6756cf76ae17f3d3",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20240706025424/https://www.azvoterguide.com/candidate/corporation-commissioner/walden-rachel/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Securing the border by preventing all illegal crossings. S",
+      "note": "Own answer, as a candidate for the Arizona Corporation Commission in 2024, to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not. The page is read in its archive copy of July 2024.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:55:47.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -277,6 +297,34 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites, pages saved for other topics"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:55:47.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }

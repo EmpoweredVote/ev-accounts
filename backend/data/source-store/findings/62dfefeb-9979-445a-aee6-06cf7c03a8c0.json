@@ -2018,6 +2018,26 @@
           "sha256": "2391cb042bd8ae3fb51720373973407a263e57a57365fc77d3a116cd2e34f61e"
         }
       }
+    },
+    {
+      "id": "654044040fa1a0f8c6cfd5ec2a644c44e3fe75dc5cd7f143e07f72f7bde8fdb7",
+      "kind": "own-words",
+      "url": "https://contracosta.news/2025/01/27/bill-would-end-sanctuary-state-protections-for-sex-traffickers/",
+      "date": "2025-01-27",
+      "date_precision": "day",
+      "passage": "Sacramento cannot ignore the fact that the human trafficking crisis is directly related to the security of our southern border,",
+      "note": "Statement as a member of the California Assembly on a bill about sex trafficking, printed in a local news site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2236,6 +2256,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
     }
   ]
 }
