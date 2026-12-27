@@ -292,7 +292,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (abortion step 17)",
         "fetched_at": "2026-12-24T04:43:55Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8dd888ec213a93c126d2d941d0b24e32ced74156332fe07c4306e1b3403cc32c",
+          "sha256": "8dd888ec213a93c126d2d941d0b24e32ced74156332fe07c4306e1b3403cc32c"
+        }
       }
     }
   ],

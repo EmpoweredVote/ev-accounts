@@ -41,8 +41,10 @@ def topic_files(research, topic):
 
 
 def check(root, research, topic, wait, missing_lines, store, since, words=lambda c: re.findall(r'[^\s,]+', c)):
-    held = store.held()
-    lines = [(k, r) for k, r in missing_lines(root, held) if topic in words(r['topic'])]
+    held = store.held(topic)   # this topic's rows only: the whole index is 115,000 rows, and nine checks at once lost their connections (2026-12-27)
+    of_topic = lambda h: [(k, r) for k, r in missing_lines(root, h) if topic in words(r['topic'])]
+    lines = of_topic(held)
+    if lines: held = store.held(); lines = of_topic(held)   # a page may be stored under another topic's name only
     waits = [r for r in wait if topic in r['topics']]
     start = datetime.datetime.fromisoformat(since).timestamp()
     known = {h[4] for h in held if h[4]} | {r['local_file'] for r in wait}; stems = {os.path.splitext(k)[0] for k in known}
@@ -66,6 +68,6 @@ def check(root, research, topic, wait, missing_lines, store, since, words=lambda
     for r in new[:10]: print('  NO ADDRESS', r)
     if waits or lines: print('  run: npm run page -- sync --lists')
     if new: print('  give each file its address with `npm run page -- save --manifest <tsv>`; a page without an address is not saved')
-    if not n and not any(topic in words(','.join(r['topics'])) for r in wait) and not store.held(topic):
+    if not n and not any(topic in words(','.join(r['topics'])) for r in wait) and not held:
         print(f'  no folder and no page of a topic named {topic!r}: is the name right?', file=sys.stderr); return 2
     return 1 if waits or lines or new else 0

@@ -2,7 +2,7 @@
 
 `url` stays the original address and is all a voter ever sees. The pointer is provenance.saved_copy = {path: "saved-pages/<sha256>",
 sha256}: the file in the private store (CA_0799) that proves the words when the site changes. It is written only when the
-finding's own passage stands on that copy, word for word apart from punctuation and spacing; an ellipsis parts it into pieces
+finding's own passage stands on that copy, letter for letter apart from punctuation, case and spacing; an ellipsis parts it into pieces
 that must all be there, in order. A finding without a passage gets none: nothing would show that the copy holds what it says.
 Runs again at any time: a finding that has a pointer is left alone. It opens no web page."""
 import collections, json, os, re, sys, unicodedata
@@ -16,14 +16,18 @@ def flat(t): return ' '.join(re.sub(r'[^\w]+', ' ', unicodedata.normalize('NFKC'
 def pieces(passage): return [p for p in (flat(x) for x in re.split(r'\u2026|\.\s?\.\s?\.|\[[^\]]*\]|\s/\s', passage)) if p]
 
 
+def letters(t): return re.sub(r'[\W_]+', '', t)
+
+
 def stands(want, text):
-    """Every piece, in order, on word borders; and enough words to prove anything."""
-    at, t = 0, f' {text} '
+    """Every piece, in order, letter for letter; and enough words to prove anything. Spaces do not count: a tag or an
+    apostrophe parts a word on one side only ("that ' s"). `text` holds letters only."""
+    at = 0
     if sum(len(p.split()) for p in want) < 4: return False
-    for p in want:
-        i = t.find(f' {p} ', at)
+    for p in map(letters, want):
+        i = text.find(p, at)
         if i < 0: return False
-        at = i + len(p) + 1
+        at = i + len(p)
     return True
 
 
@@ -36,7 +40,7 @@ def look(job):
         except OSError: return sha, None
         if ps.sha(b) != sha: return sha, None
         text = ps.page_text(b)
-    t = flat(text)
+    t = letters(flat(text))
     return sha, [k for k, w in wants if stands(w, t)]
 
 
@@ -45,8 +49,7 @@ def dump(d): return json.dumps(d, ensure_ascii=False, indent=2) + '\n'
 
 def link(research, folder, store, people=None, write=False, report=None):
     copies = collections.defaultdict(list)
-    for h in store.held():
-        if h[8]: copies[h[0]].append((h[6], h[2], h[4]))
+    for h in store.held(): copies[h[0]].append((h[6], h[2], h[4]))   # a page marked not usable too: it is proof of what is already cited, never a new source
     n, todo, where, lost = collections.Counter(), collections.defaultdict(list), {}, []
     for name in sorted(os.listdir(folder)):
         if not name.endswith('.json') or people and name[:-5] not in people: continue

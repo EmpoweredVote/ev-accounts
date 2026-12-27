@@ -128,7 +128,11 @@
       "provenance": {
         "fetched_by": "voting-rights Stage 5 step 6",
         "fetched_at": "2026-12-23T15:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8d70fdb377ed294b1aa017fb34e9053be36cd4c57260636b163a74911ebd686a",
+          "sha256": "8d70fdb377ed294b1aa017fb34e9053be36cd4c57260636b163a74911ebd686a"
+        }
       }
     },
     {
@@ -372,7 +376,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-24T04:20:28.012Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1d303a3d3a4b324a6723733c217cd05260d1efaecd97a95fac2280fa10010ebc",
+          "sha256": "1d303a3d3a4b324a6723733c217cd05260d1efaecd97a95fac2280fa10010ebc"
+        }
       }
     }
   ],

@@ -246,7 +246,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T01:42:01.956Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/09d41cf2838bed48543bed0c95b37633bfcaf42aed26ecd3de72b0446a03292b",
+          "sha256": "09d41cf2838bed48543bed0c95b37633bfcaf42aed26ecd3de72b0446a03292b"
+        }
       }
     },
     {
@@ -385,7 +389,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-23T22:39:12.295Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5775ef83b277a5b2a958bb825bfd65d9299fb35d57377a180a018fecaadec8da",
+          "sha256": "5775ef83b277a5b2a958bb825bfd65d9299fb35d57377a180a018fecaadec8da"
+        }
       }
     },
     {
@@ -435,7 +443,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (abortion step 17)",
         "fetched_at": "2026-11-12T15:30:37Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/09d41cf2838bed48543bed0c95b37633bfcaf42aed26ecd3de72b0446a03292b",
+          "sha256": "09d41cf2838bed48543bed0c95b37633bfcaf42aed26ecd3de72b0446a03292b"
+        }
       }
     }
   ],

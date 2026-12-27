@@ -2865,7 +2865,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-23T21:25:15.921Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f0c135555a23de07cbeb3fbc6c5005a66bdb865662cbefcc8eb0fb491bb6f750",
+          "sha256": "f0c135555a23de07cbeb3fbc6c5005a66bdb865662cbefcc8eb0fb491bb6f750"
+        }
       }
     },
     {
@@ -3128,7 +3132,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
         "fetched_at": "2026-12-24T15:36:41Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/27bc539d7a96090bfbceced942494ae7a53e661b06870c0993eb848fa247f496",
+          "sha256": "27bc539d7a96090bfbceced942494ae7a53e661b06870c0993eb848fa247f496"
+        }
       }
     }
   ],

@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-13T01:27:26.531Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1ac561b0f8799210e266ee40548bfbc9c9b4b76de3a63a4e6adf6c5a098b70d8",
+          "sha256": "1ac561b0f8799210e266ee40548bfbc9c9b4b76de3a63a4e6adf6c5a098b70d8"
+        }
       }
     },
     {
@@ -40,7 +44,11 @@
       "provenance": {
         "fetched_by": "gun-policy Stage 5 step 14 (2026-12-23)",
         "fetched_at": "2026-12-23T17:33:35.917Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1ac561b0f8799210e266ee40548bfbc9c9b4b76de3a63a4e6adf6c5a098b70d8",
+          "sha256": "1ac561b0f8799210e266ee40548bfbc9c9b4b76de3a63a4e6adf6c5a098b70d8"
+        }
       }
     },
     {
@@ -60,7 +68,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (abortion step 17)",
         "fetched_at": "2026-12-24T10:29:57Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/52ee4a411fa58cae1a6efd49c9cc592ab46739dcc01248e2ac97634a7b56952f",
+          "sha256": "52ee4a411fa58cae1a6efd49c9cc592ab46739dcc01248e2ac97634a7b56952f"
+        }
       }
     }
   ],
