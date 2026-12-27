@@ -955,6 +955,9 @@ A court ruling often lists only the states ("the Plaintiff States"), so the veri
 its first page prints "by and through its Attorney General, <name>". For votes of a former House member the store has no instrument for, cite the Clerk's XML
 with the line `houseRollCallLineFor` (`src/lib/rollCallEvidence.ts`) builds by bioguide id. A Federal Register page can load as a 1,000-character stub: cite the
 govinfo copy (`govinfo.gov/content/pkg/FR-<date>/html/<doc>.htm`), which prints the signature. (fossil-fuels step 17, 2026-12-27)
+The gate also reads a presidential order (`Executive Order 14008`), an offshore leasing docket (`BOEM-2025-0483`) and `89 Fed. Reg. 38712`: name
+the one the paper prints. A letter that prints no number, law or docket is written as `statement` and waits with the own-words seats, even when the
+code counts it as an act. Do not name another act only to pass. (fossil-fuels step 30, 2026-12-27)
 
 **List every office a person held before you call a record complete.** Votes and sponsorships are found by script; the acts of a cabinet secretary, an agency
 head or a mayor are not. A former Interior Secretary was first coded on House votes alone, and a public land order they signed was found only because a
@@ -1310,7 +1313,13 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    while coding and wrote in the trail is also in `coder-notes.md`, and the coder sheet is built again: a blind reader
    cannot follow a rule that is only in the trail. (b) List every act on file that is not a bill (signed order, lawsuit,
    many-signer letter) by kind, with who has it counted and who does not; the same kind must count the same way for
-   everyone. Fix the codes that differ first, then draw.
+   everyone. Fix the codes that differ first, then draw. When one signer's letter is filed as an act, file it for every signer on the
+   roster at the same time, and leave out those leaving office. Read the whole letter, also what it complains about: one asked only for
+   more leasing, but criticized a ban on a named place, and the text shown to voters had left that out (fossil-fuels step 30).
+   In a reader's pack, mark each sponsorship or vote on a near-unanimous bill as one that does not count: a pack that did not say so
+   got a rung from both readers for a bill our script never counts.
+   A batch whose people have no vote on file cannot pass the automatic write check (it needs two roll calls compared). Leave them
+   waiting and say so; do not add a person with votes only to pass it.
 1. **Draw the sample.** List the topic's own-words-only seats: codes with outcome `seated` and
    `evidence_basis: own-words`, and every seat at a level in the profile's `own_words_levels`. Hash a seed and record it in `stage5/blind-check/seed.txt` before you draw, as in
    Stage 1. Then draw at least 30, or every one if there are fewer. Record the drawn ids in the same file.

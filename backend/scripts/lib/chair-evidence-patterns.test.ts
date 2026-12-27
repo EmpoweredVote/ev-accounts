@@ -62,6 +62,11 @@ describe('NAMES_INSTRUMENT — what each widening admits', () => {
     for (const x of ['No. 26-239', 'signed a brief to the Supreme Court', 'the Federal Register', 'aged 26-239']) expect(NAMES_INSTRUMENT.test(x), x).toBe(false);
   });
 
+  it('sees a federal order, docket or rule by the number it prints (fossil-fuels step 30)', () => {
+    for (const x of ['asked the President to withdraw Executive Order 14008', 'Executive Order No. 14153', 'a letter on docket BOEM-2025-0483', 'the rule at 89 Fed. Reg. 38712']) expect(NAMES_INSTRUMENT.test(x), x).toBe(true);
+    for (const x of ['signed an executive order', 'Executive Order 14', 'docket 2025-0483', 'a letter of 20 governors to BOEM', 'Fed. Reg. 38712']) expect(NAMES_INSTRUMENT.test(x), x).toBe(false);
+  });
+
   it('sees a county commissioners court (Travis wave)', () => {
     expect(NAMES_INSTRUMENT.test('Travis County Proposition A carried in Nov 2024')).toBe(true);
     expect(NAMES_INSTRUMENT.test('the Commissioners Court approved the budget')).toBe(true);
