@@ -30,6 +30,11 @@ State a token estimate before each chunk and the measured use after.
 - **Would two rungs differ only by a word officials use loosely?** "Build the wall" and "finish the wall" were read as
   two rungs, and the spread mark then passed by accident (56%). With clearer wording, 17 of 18 people sat on one rung.
 
+- **Can each level that is asked act on it?** For every level, name an act that states a rung. Asylum is set by federal law:
+  after a full search 328 of 672 federal officials had a rung, but 104 of about 5,400 state officials and no local ones
+  (border-security, 2026-12-27). State bills and votes explained over 1,000 people and placed 17. If a level has no such act, say before the
+  owner approves how few of that level will be placed. The question can still be right; the number should not surprise.
+
 ## The count
 - Count **distinct people, each once**, not records. A set of records picked by hand to show every act says nothing
   about spread.

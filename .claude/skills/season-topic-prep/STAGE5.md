@@ -610,6 +610,18 @@ It fills the ladder (the question and five rungs the season serves) and exits 1,
 slot stays unfilled. The Mississippi theme pass (2026-11-05) ran on a hand-filled copy with `{{LADDER_TEXT}}` left
 in, and grouped the notes without the ladder.
 
+🔴 **The theme pass reads our notes, so it cannot question our own reading.** On border-security (2026-12-27) every note
+already said "opposing one rule is direction only", so the early pass could not ask whether that was right. When
+"doesn't fit" stays over the bar after the topic is coded, run a second pass: two blind readers on the evidence itself,
+not the notes; and matched pairs, the same kind of act for and against, counted among placed people too.
+
+🔴 **Before you propose a reading that would place more people, test it against the rung's words.** Unequal results on two
+sides are not by themselves a reason. Ask: (1) does the act state what the rung says; (2) could a person on another rung
+do the same act; (3) how many of the people it would place also have evidence for another rung? If (1) is no or (2) is
+yes, it stays direction only. On border-security the head proposed "opposing Remain in Mexico is rung 2" for balance, and
+withdrew it: the act fits rungs 1, 2 and 4, and for 17 of the 38 people it would place a reader saw support for something
+stricter. Backing that policy does place, because rung 3 names waiting outside the country.
+
 **The bar (ruled 2026-10-22):** stop when "doesn't fit" is **more than 1 in 5** of the people with any on-topic
 evidence, or when **any one theme holds more than 1 in 10** of them (exit 4). Doesn't-fit cases whose only record
 is a No vote (`nay-only`) or a gated vote (`gate`) are reported apart and left out of both sides of both bars: no
