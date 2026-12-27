@@ -312,6 +312,21 @@ describe('summary-write', () => {
     expect(db.ctx.get('p2')).toEqual({ reasoning: 'old p2', sources: ['https://old/p2'] });
   });
 
+  it('keeps a survey link over the plain Ballotpedia page, and never leaves a seat on plain Ballotpedia alone (2026-12-27)', async () => {
+    const { dir } = setup({ outcome: { p3: 'doesnt-fit' } });
+    const b = loadBatch(dir);
+    const rows = evaluate(b.summaries, b.checks, REQUIRED);
+    for (const e of rows) e.summary.sources = [`https://ballotpedia.org/${e.summary.politician_id}`];
+    const db = fakeDb();
+    db.ctx.get('p1')!.sources = ['https://ballotpedia.org/p1#Campaign_themes'];
+    const r = await applyWrite(db.q, { rows, topicKey: 'gun-policy', seasonId: 'S3', dir });
+    expect(db.ctx.get('p1')!.sources).toEqual(['https://ballotpedia.org/p1#Campaign_themes']);
+    expect(r.refused).toEqual([{ politician_id: 'p2', reason: expect.stringMatching(/plain Ballotpedia page.*ballotpedia\.org\/p2.*#Campaign_themes/) }]);
+    expect(db.ctx.get('p2')).toEqual({ reasoning: 'old p2', sources: ['https://old/p2'] });
+    // A blank carries no position, and CI's check skips it.
+    expect(r.written).toEqual(['p1', 'p3']);
+  });
+
   it('refuses a source address with a note stuck to it, for that person only (voting-rights, 2026-12-23: 241 rows)', async () => {
     const { dir } = setup();
     const b = loadBatch(dir);
