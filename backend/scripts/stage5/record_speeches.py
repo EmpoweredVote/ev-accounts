@@ -10,6 +10,10 @@
 Writes <dir>/turns.json: per person the date, page address, speaker label and the words around each match. Pages are kept in
 <dir>/pages, so a second run fetches only what is new. Needs CONGRESS_API_KEY. Exit 1 if a search or a page failed.
 
+Put about 15 placed people whose Record pages are on file in people.tsv as a control. On asylum (2026-12-26) the first word
+list found 10 of 15: the misses named the bill or said "caught and released", never "asylum". Add such words to both files,
+then run again. "not a Record page" is a page the government has withdrawn or renumbered; a second run does not bring it.
+
 A lead list, never a result: read the whole turn, then use blind readers. Two traps it reports and does not decide:
   - CHECK SPEAKER: the government's own member id is sometimes wrong. On 2021-01-19 a speech of Tim Ryan (OH) carries the id of
     Patrick Ryan (NY), who took office in 2022. The page heading "HON. TIM RYAN" shows it.

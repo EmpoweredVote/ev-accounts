@@ -1,6 +1,110 @@
 {
   "politician_id": "03341ab9-3ab5-4380-ba62-bf2129c59356",
-  "findings": [],
+  "findings": [
+    {
+      "id": "764fc1caa5a10dd5bb9da94c1ccd4e15382b90d1a73cdc1f8434e060588aa8a5",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2025R1/Downloads/PublicTestimonyDocument/157127",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am writing in support of House Bill 3075. Oregonians passed this law over two years ago because we know it will save lives. The research is clear, over a 10 year period, Measure 114 is projected to save more than 1000 lives in Oregon. This is one of the strongest and most effective gun tragedy prevention measures in the country, and it's critical that it goes into effect without further delay",
+      "note": "Written testimony as Bend Mayor Pro Tem to Oregon House Judiciary Committee (2025 session) supporting HB3075 and Measure 114",
+      "subjects": [
+        "permit to buy",
+        "large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "22d8ab3035c9720b903507660bb7a6610b523fe165a38036d9648bd8120e7762",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2025R1/Downloads/PublicTestimonyDocument/157127",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "While Measure 114 and requiring more stringent rules for permit-to-purchase may not have stopped any of these incidents from occurring, we know that gun prevent makes a different in the future safety of our community and it is essential to implement any tool we have as quickly as possible.",
+      "note": "Same testimony as Bend Mayor Pro Tem: on permit-to-purchase rules under Measure 114",
+      "subjects": [
+        "permit to buy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d65f9cafa339382215387e1b00381d9a20ff5c68d4ab03460a0a87e3954a032f",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2025R1/Downloads/PublicTestimonyDocument/157127",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Measure 114 is a critical tool to reverse these disturbing trends. Oregonians voted for this law because we know it will save lives. Now it's up to you to ensure the state has the resources and infrastructure to support a smooth implementation. I urge you to vote yes.",
+      "note": "Same testimony as Bend Mayor Pro Tem: urging a yes vote on HB3075",
+      "subjects": [
+        "permit to buy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f63a1bbec13263cbe3c659f0bf14a6979f904e37fddd76f1bc7b82ca29139584",
+      "kind": "own-words",
+      "url": "https://meganforbend.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Additionally, I have served on the leadership team of Moms Demand Action and as a Be Smart presenter advocating for secure storage of firearms, among other community groups.",
+      "note": "Campaign site for Bend City Council: past gun safety advocacy role",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7ccfd9d96b8b868a29c0380fc48edb84b424b235aa7aa0b39406e9100457670c",
+      "kind": "record",
+      "url": "https://www.bendsource.com/news/localnews/city-of-bend-to-prohibit-concealed-carry-in-some-city-buildings/",
+      "date": "2026-01-07",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "backed, at a Bend City Council meeting, the motion for a city ordinance to end the license holders' exception for guns in three city buildings (first reading passed without a No vote on 2026-02-18).",
+      "local_record": true,
+      "note": "backed, at a Bend City Council meeting, the motion for a city ordinance to end the license holders' exception for guns in three city buildings (first reading passed without a No vote on 2026-02-18). The page says: the idea for the ordinance came from Councilor Mike Riley, with Councilor Megan Perkins signing on with an “enthusiastic yes,” she said.",
+      "subjects": [
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +176,21 @@
       "found": 0,
       "at": "2026-12-24T11:54:41.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 13 pages listed, 8 opened and read, 5 not (refused, robots.txt, gone or skipped); 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-27T03:43:34Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)"
     }
   ]
 }

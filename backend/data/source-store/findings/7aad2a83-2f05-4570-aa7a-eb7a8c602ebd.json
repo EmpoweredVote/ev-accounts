@@ -821,6 +821,26 @@
           "sha256": "09791614c787e6dfa197fd86e1362a5362fd6fdeca16c40cb55f0c040227c2f8"
         }
       }
+    },
+    {
+      "id": "d74e2b0a908deb8017479c66e64e15f63a5f81db427cd1197cff17749faadb0d",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-13/html/CREC-2025-02-13-pt1-PgH682-7.htm",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "passage": "We need to start focusing on real solutions for the border.",
+      "note": "On the House floor (Congressional Record). Against H.R. 35 (2025).",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (border-security step 24)",
+        "fetched_at": "2026-12-27T02:25:44Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -443,6 +443,21 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - **Reasoning text is voter-facing.** When a store fix changes a fact that seated reasoning repeats, search the
   codes for the phrase and fix each row with a guarded text-only migration (CA_0355, CA_0357), not a batch
   re-write, which would send the rows back to review.
+- 🔴 **A state with no `bill-table-<xx>.json` has not been searched for votes.** Before "nothing found" stands, list the states of
+  the roster that have no bill table and look for the topic's main bills there, back through each person's earlier offices
+  (abortion step 31, 2026-12-26: Oklahoma had no table; two corporation commissioners stood as "nothing found" with two
+  Yes votes each, as senators, for a ban with only a life exception). When the bill text is closed to our tools, the
+  chamber's own journal, its session summary, or a veto message that quotes the bill can carry the deciding words. Set
+  `version` to `other` and say in the title where the words come from.
+
+- **A vote stored outside the census needs its tally.** Write the tally in the note and work out the gate from it; never
+  write gate `none` by default. (gun-policy step 65, 2026-12-26: 8 votes of former legislators, such as 68-0 and 92-7,
+  stood as ordinary votes. No placement cited them. One explanation gave the wrong reason and was rewritten.)
+- **When a bill's deciding clause points to another section of law, put that section in front of the readers.** Two readers
+  called a permit repeal two-way over a new no-gun place, "a nuisance as defined in s. 289.55". That section is about tire
+  dumps, and the law the bill replaced barred more places. With both sections shown, two of three new readers placed the
+  bill (WI-AB-609-2025). Fix what each outcome will mean before they run, and settle the row (`settled_at`, with the
+  reason in `why`).
 
 ### 4b. One-person cases (spec 2026-12-11 §6.4)
 
@@ -1018,6 +1033,15 @@ nobody writes leaves the old rung in the draft and nothing else notices: 16 gun-
 and a hand check that day missed 7 of the 16 that way. A mismatch is not proof that the code file is right: read why
 it changed before you write it.
 
+It prints `READ AGAIN` for people **with** a result whose own words were filed after their code was made. That is not a
+fault by itself. On abortion (2026-12-26), 41 of 47 had been read by a later step; 6 had not, and 4 of those moved. Read
+them, then code the person again or add the words to `seen_finding_ids`.
+
+🔴 **Before a topic closes, ask the database for the winners of the last election without a result**
+(`race_candidates.result = 'won'`, exactly: a pattern like `w%` also matches `withdrew`). On abortion, 4 of them had
+none: two were dropped as "lead only", one waited for an older page, one was on no list. Look first for a second record of
+the same person: one of the four was already in the draft under the name with a first initial.
+
 It also names the people who are coded but not in the draft. 🔴 **Before a topic closes, each of them needs a reason on
 file**: on the left-out list, or waiting for one named page. On abortion (2026-12-26), 14 people held for a former name,
 a bare surname or a closed old page had waited two days behind a count nobody opened. Six of them had also never been
@@ -1337,6 +1361,11 @@ cannot confirm (`below-threshold`), in this order:
    - **Pages that cannot hold an answer** are plain misses too: dated before the event the topic asks about, or a group's own
      write-up of the candidates. On 2020-election, 80 people waited as "held" only for such pages, until someone sorted the
      list (2026-12-26). Sort by date and by who wrote the page before you ask the runner for time.
+   - 🔴 **`--words` must catch a paper's own phrases for the question.** The first list for 2020-election missed titles such as
+     "questioned 2020 election", "claimed fraud in 2020 election" and "election integrity". Six useful pages sat at priority 3,
+     and ten people were filed as "nothing found" beside them (2026-12-26). Read 100 titles of priority 3 before you trust it.
+   - **"Connection failed" is not "read".** Ask once more, and for a newspaper that closed, try its archive.org copy and the
+     paper that took it over.
    - A page that **may** hold words but is left out to keep the list short is `--result later`, never `skip`: it is still unread.
    - 🔴 **Before you file anyone as "nothing found", run `unread_pages.py check <stage5>/unread-pages.tsv --codes <stage5>/codes`.**
      It exits 1 and names the people whom an unread page still names. On 2020-election four were filed wrongly (2026-12-26).
@@ -1382,6 +1411,9 @@ cannot confirm (`below-threshold`), in this order:
    and **look**, scroll and look again, and only then read the text by script, when no box asks to sign in, register or
    pay. A page often shows its box only after scrolling. 🔴 A script reads text hidden under such a box: text read that way
    is not saved and not used.
+   - 🔴 **Run `locked_text.py <saved HTML>` on every page a script opened, before the blind readers.** LOOK means: open it in
+     the browser first. Archive.org copies carry the lock too. On 2026-12-26 three people were read and sorted from an
+     archived questionnaire whose answers a reader sees blurred; the browser look for the approval found it, not the script.
    - **The picture is only for this look.** Keep it in the scratch folder and throw it away. **The proof is the saved page**:
      the HTML and the text, with `Address:` and `Opened:` lines (who was present), in `<stage5>/pages-opened-<date>/`. A saved
      page can be searched, a script can compare every quote with it, and it shows who says what. It costs no tokens until it
@@ -1412,6 +1444,15 @@ cannot confirm (`below-threshold`), in this order:
    - Read what **everyone** on the page says, not only the listed person, and match names against the roster. A survey, a
      signed letter or a joint statement speaks for many people at a time: one letter had 71 signers, and 25 of them had no
      position. For an old letter match on name and on the district of that year.
+   - 🔴 **For mayors and council members, look for the letters of their groups first** (U.S. Conference of Mayors, National League
+     of Cities, a state's mayors' alliance), before searching person by person. `letter_signers.py <letter.txt> --roster <roster.tsv>
+     --codes <codes>` lists who on our roster signed; check the city and the office of each. In guns step 63 two letters placed 11
+     of the 14 people placed. Store the letter as a `record` with act "signed" and the demand as its passage (codebook Q8), never as
+     `local_record`: that is a city's own ordinance, resolution or vote. The letter's demand must match the rung by itself. When
+     it names no bill number, the row's `evidence_type` is `statement`, and evidence.csv needs one more snippet per person: the
+     signature line as the verifier reads the PDF, so that the tool can tie the name to the page.
+   - Copy a list on a page **one item a passage**. Text copied over two items ("...programs.• I do NOT...") passes our own page check and
+     is then "not on the page when re-fetched", so the words stay off the page. In guns step 64 that hid the words of two people.
    - Read what the draft already holds for each person first. The page may already be cited, and a full statement may hold a
      sentence the cited article left out.
    - Page gone or site expired: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that

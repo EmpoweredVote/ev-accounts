@@ -1,6 +1,67 @@
 {
   "politician_id": "f933bd87-d397-4ef1-873b-57559b629000",
-  "findings": [],
+  "findings": [
+    {
+      "id": "838efeb3b2b9bdde0177be541381affcb76d173399777686b067bf875957a6a0",
+      "kind": "own-words",
+      "url": "https://myburbank.com/?p=116058",
+      "date": "2022-10-19",
+      "date_precision": "day",
+      "passage": "Considering the establishment of buffer zones that would prohibit firearm retailers in close proximity to sensitive-uses.",
+      "note": "From the list of steps in an own answer to a myBurbank 2022 City Council candidate question; the answer opens \"I am in support of council action and staff’s recommendation to do the following\": where gun stores may open.",
+      "subjects": [
+        "gun stores"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ef2ae93477f45cc5211b0226e3652a1d430eaf44a93d94e6cf27d54ef16621cb",
+      "kind": "own-words",
+      "url": "https://myburbank.com/?p=116058",
+      "date": "2022-10-19",
+      "date_precision": "day",
+      "passage": "Limiting the number of firearms retailers in the City by suspending the issuance of new licenses",
+      "note": "From the list of steps in an own answer to a myBurbank 2022 City Council candidate question; the answer opens \"I am in support of council action and staff’s recommendation to do the following\": new gun store licenses.",
+      "subjects": [
+        "gun stores"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cf78c4800f5f15a85aeed7055472e74812005bf2e50f17fc2a654a891df2f11c",
+      "kind": "own-words",
+      "url": "https://myburbank.com/?p=116058",
+      "date": "2022-10-19",
+      "date_precision": "day",
+      "passage": "Amending the business license process governed by BMC Section 3-4-111 to establish additional requirements for firearms retailers",
+      "note": "From the list of steps in an own answer to a myBurbank 2022 City Council candidate question; the answer opens \"I am in support of council action and staff’s recommendation to do the following\": license rules for gun stores.",
+      "subjects": [
+        "gun stores"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +133,21 @@
       "found": 0,
       "at": "2026-12-24T12:46:03.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 10 pages listed, 6 opened and read, 4 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T03:43:34Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)"
     }
   ]
 }

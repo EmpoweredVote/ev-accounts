@@ -1,6 +1,29 @@
 {
   "politician_id": "c7d2c652-52ce-42c9-9e51-3ede995bcbee",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e45dc9991f0cccd34c33a8d2b40403caae4be784334602863ec81410f7313df2",
+      "kind": "record",
+      "url": "https://ohiomayorsalliance.org/wp-content/uploads/2024/07/Letter_OMA-DeWine_PublicSafety_July24_FINAL.pdf",
+      "date": "2024-07-16",
+      "date_precision": "day",
+      "passage": "Re-engage legislative leaders on necessary state law changes that will help reduce gun violence and improve public safety in Ohio, with a specific focus on youth violence and reducing access to firearms among teens and adolescents.",
+      "act": "signed",
+      "motion": "Signed, as Mayor of Akron, a letter from the Ohio Mayors Alliance to the governor (July 2024): the last of five recommendations on gun violence. The third asks to enforce the existing law on reporting guns, \"to ensure th",
+      "note": "Signed, as Mayor of Akron, a letter from the Ohio Mayors Alliance to the governor (July 2024): the last of five recommendations on gun violence. The third asks to enforce the existing law on reporting guns, \"to ensure that lawful gun owners know the consequences for not reporting a lost or stolen firearm.\"",
+      "subjects": [
+        "youth access to guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)",
+        "fetched_at": "2026-12-27T02:55:51Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +95,21 @@
       "found": 0,
       "at": "2026-12-24T11:26:35.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 17 pages listed, 10 opened and read, 7 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T02:55:51Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)"
     }
   ]
 }

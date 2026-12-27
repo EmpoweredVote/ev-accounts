@@ -507,6 +507,26 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "0494e2b93e35c2bcf7bd4751ec40b6a0fbe1e7e9f3382303d5e82d69840ce024",
+      "kind": "own-words",
+      "url": "https://danielalders.com/priorities/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A nation without borders is not a nation. Texas is uniquely suffering from open border policies – we must continue to fight back. We must enforce immigration laws and demand any person entering our country does so legally.",
+      "note": "Priorities page of the own campaign site; state representative.",
+      "subjects": [
+        "border policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, trial of 150 (step 25)",
+        "fetched_at": "2026-12-27T03:04:42Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -630,6 +650,20 @@
       "found": 0,
       "at": "2026-12-24T06:41:49.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 6 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T03:04:42Z",
+      "by": "border-security more searches, trial of 150 (step 25)"
     }
   ]
 }

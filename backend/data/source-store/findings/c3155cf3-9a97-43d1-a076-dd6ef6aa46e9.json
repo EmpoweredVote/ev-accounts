@@ -1,6 +1,29 @@
 {
   "politician_id": "c3155cf3-9a97-43d1-a076-dd6ef6aa46e9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4128c06755018d68b1954e8fb28d42cc331d82493fe6067bc933dd0b19e27f08",
+      "kind": "record",
+      "url": "https://lms.lacity.gov/files/22-0002-S73?tab=votes",
+      "date": "2022-05-20",
+      "date_precision": "day",
+      "passage": "SUPPORT for any proposed legislation that would codify the right to safe abortion into law",
+      "act": "yea",
+      "motion": "Los Angeles City Council File 22-0002-S73, resolution (Rodriguez – Harris-Dawson), adopted",
+      "note": "Voted Yes as a council member (11-0, 4 absent). A Los Angeles City Council resolution of May 2022. It adds to the city program support for any proposed legislation that would codify the right to safe abortion into law. It names no week and no viability.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

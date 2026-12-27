@@ -1,6 +1,98 @@
 {
   "politician_id": "29cfc867-174a-460f-b40c-7cefe07471f5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "746439b8ff17c2db10b94960c976c857c6b5d859e259be482ec3ddbf29ff29ef",
+      "kind": "record",
+      "url": "https://www.usmayors.org/wp-content/uploads/2023/04/USCM-FINAL-FINAL-Mayors-Letter-on-Gun-Safety-Legislation-to-Congress-041923.pdf",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "passage": "to ban assault weapons and large capacity magazines and to strengthen the background check system, bills that could have prevented what happened in Louisville and Nashville",
+      "act": "signed",
+      "motion": "Signed an open letter from mayors to Congress (U.S. Conference of Mayors, 2023-04-19) as Mayor of Bend, OR: it urges Congress to immediately pass legislation to do this.",
+      "note": "Signed an open letter from mayors to Congress (U.S. Conference of Mayors, 2023-04-19) as Mayor of Bend, OR: it urges Congress to immediately pass legislation to do this.",
+      "subjects": [
+        "assault weapons ban",
+        "magazine limits",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "677ac233efe01198f0e76c49424b96d0bb1e004aecd3d5dcb3941f2220f301f2",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Downloads/PublicTestimonyDocument/79975",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "passage": "We support the passage of HB2005, HB2006, HB2007 because these bills will promote safety in our communities",
+      "act": "signed",
+      "motion": "Signed, as Mayor of Bend, a letter to the Oregon House Judiciary Committee on behalf of the city council. The letter says the bills ban 3D-printed guns, raise the minimum age to buy a gun and let local governments keep g",
+      "note": "Signed, as Mayor of Bend, a letter to the Oregon House Judiciary Committee on behalf of the city council. The letter says the bills ban 3D-printed guns, raise the minimum age to buy a gun and let local governments keep guns out of public buildings.",
+      "subjects": [
+        "minimum age",
+        "guns without serial numbers",
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1ebdf44eac731815c65f07a77557853b4a155092cc4e6419ac5e61f331634be6",
+      "kind": "record",
+      "url": "https://apps.oregonlegislature.gov/liz/2025R1/Downloads/PublicTestimonyDocument/172848",
+      "date": "2025-03-28",
+      "date_precision": "day",
+      "passage": "we support allowing local governments to regulate concealed carry in public buildings and closing background check loopholes",
+      "act": "signed",
+      "motion": "Signed, as Mayor of Bend, a letter to the Oregon Senate Judiciary Committee in support of the -1 amendment to SB 243.",
+      "note": "Signed, as Mayor of Bend, a letter to the Oregon Senate Judiciary Committee in support of the -1 amendment to SB 243.",
+      "subjects": [
+        "guns in public buildings",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ba0f329cef2dbbabe4e5e003d0258580c1c531e9ee7828c3183870469722512e",
+      "kind": "own-words",
+      "url": "https://www.bendsource.com/news/localnews/city-of-bend-to-prohibit-concealed-carry-in-some-city-buildings/",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "passage": "This is the same ability the legislature previously granted school districts in order to keep guns off their school campuses. The places where we hold our public meetings should be safe for everyone to gather, provide input and watch their government work.",
+      "note": "As Mayor of Bend, quoted on a proposed city ordinance to end the license holders' exception for guns in three city buildings.",
+      "subjects": [
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)",
+        "fetched_at": "2026-12-27T03:43:34Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -74,6 +166,21 @@
       "found": 0,
       "at": "2026-12-24T11:54:41.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 9 pages listed, 4 opened and read, 5 not (refused, robots.txt, gone or skipped); 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-27T03:43:34Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)"
     }
   ]
 }

@@ -1970,6 +1970,47 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "fb50922ea27477910f474b3c7b9810157114847ab9ab669dd7eb45da341c47dd",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-05-10/html/CREC-2023-05-10-pt1-PgH2195-2.htm",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "passage": "This bill guts the fundamental right to seek asylum. It strips protections for unaccompanied children, and it wastes more money on Donald Trump's pointless border wall, a monument to hate which does nothing to protect us.",
+      "note": "On the House floor (Congressional Record). On H.R. 2 (2023).",
+      "subjects": [
+        "right to seek asylum",
+        "H.R. 2 (2023)"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (border-security step 24)",
+        "fetched_at": "2026-12-27T02:24:27Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cbb11f5f1f8d93344dbc4cf3389107ed16994ef7ee1f9f04a18e41194f2061ab",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-06-26/html/CREC-2024-06-26-pt1-PgH4167-3.htm",
+      "date": "2024-06-26",
+      "date_precision": "day",
+      "passage": "If you come here to the U.S. and make a legitimate asylum claim, you have a right to stay here while your claim is being heard. My colleagues in the majority may not like this, but it is actually the law of the United States.",
+      "note": "On the House floor (Congressional Record).",
+      "subjects": [
+        "right to stay during an asylum case"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (border-security step 24)",
+        "fetched_at": "2026-12-27T02:25:33Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

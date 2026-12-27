@@ -20,6 +20,27 @@
         "fetched_at": "2026-12-23T13:48:20.037Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8dd0411a4546d2b8d2120f361b3af3085e02151f4555ead8e8dfcd1ed358d6ba",
+      "kind": "own-words",
+      "url": "https://www.kgun9.com/news/political/elections-local/profile-congressional-district-2-candidate-lea-marquez-peterson",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I think building a wall makes sense, in many cases along the border. We need physical barriers as well as surveillance technology and night vision, and increased border patrol. It's one of the tools we need to stop drug smugglers and human trafficking from crossing the border",
+      "note": "Quoted in a profile from her congressional campaign, on a border wall and border patrol",
+      "subjects": [
+        "border wall",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -113,6 +134,20 @@
       "found": 0,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 21 pages listed, 15 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

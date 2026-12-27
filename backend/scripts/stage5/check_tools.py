@@ -14129,6 +14129,36 @@ def check_record_speeches_gives_each_turn_to_its_speaker(t):
 
 
 @check
+def check_letter_signers_needs_the_full_name_and_the_same_state(t):
+    """2026-12-26, guns step 63: a letter's signer list was matched to the roster; a namesake in another state is not our person."""
+    os.makedirs(f'{t}/codes')
+    open(f'{t}/r.tsv', 'w').write('politician_id\tfull_name\tlevel\tstate\toffice\n'
+        'a1\tAnn Q. Able\tlocal\tWI\tAlder\nb1\tBob Baker\tlocal\tOH\tMayor\nc1\tCy Cole\tlocal\tWI\tMayor\nd1\tJosé Díaz\tlocal\tTX\tMayor\ne1\tEd Dorn\tlocal\tWI\tMayor\n')
+    open(f'{t}/l.txt', 'w').write('Sincerely, Ann Able Alderperson, District 13 Madison, WI Bob Baker Mayor Akron, IN Cy Coleman Mayor Racine, WI\nJose Diaz\nMayor Waco, TX Ed Dorn Mayor Gary, IN Al Fox Mayor Racine, WI')
+    json.dump({'outcome': 'no-stance'}, open(f'{t}/codes/a1.json', 'w'))
+    out = run('letter_signers.py', f'{t}/l.txt', '--roster', f'{t}/r.tsv', '--codes', f'{t}/codes').stdout.strip().split('\n')[1:]
+    assert [l.split('\t')[0] for l in out] == ['a1', 'd1'], out   # not Bob (other state), Cy (longer name), Ed (the first state after the name is another)
+    assert out[0].endswith('Madison, WI\tno-stance') and out[1].endswith('no code file'), out
+    open(f'{t}/none.txt', 'w').write('Ann Able     Bob Baker\nAlder        Mayor')
+    p = run('letter_signers.py', f'{t}/none.txt', '--roster', f'{t}/r.tsv', ok=False); assert p.returncode and 'nobody matched' in p.stderr, p.stderr
+
+
+@check
+def check_locked_text_flags_words_a_reader_cannot_see(t):
+    """2026-12-26: a script read a subscriber's text out of an archived page; readers saw it blurred."""
+    os.makedirs(t); pad = '<p>' + 'free words ' * 40 + '</p>'
+    pages = {'lock': '<div class="wk-non-paywall">' + pad + '</div><div class="wk-paywall not-logged-in" aria-hidden="true"><p>I say it was fair.</p></div>',
+             'json': pad + '<script type="application/ld+json">{"@type":"Article","isAccessibleForFree": false}</script>',
+             'open': '<div class="wk-non-paywall">' + pad + '</div><p>The paywall debate goes on.</p>'}
+    got = {}
+    for k, h in pages.items():
+        f = f'{t}/{k}.html'; open(f, 'w').write(h)
+        p = subprocess.run([sys.executable, '-I', f'{TOOLS}/locked_text.py', f], capture_output=True, text=True); got[k] = (p.returncode, p.stdout[:5].strip())
+    assert got == {'lock': (1, 'LOOK'), 'json': (1, 'LOOK'), 'open': (0, 'CLEAR')}, got
+    p = subprocess.run([sys.executable, '-I', f'{TOOLS}/locked_text.py', f'{t}/none.html'], capture_output=True, text=True); assert p.returncode == 2, p.stdout
+
+
+@check
 def check_run_left_the_default_scorecard_alone(t):
     """Final review I6: no check may create or change the real scorecard (scorecard.py's default --out). Runs last."""
     from_ = SCORECARD_BEFORE; now = file_state(SCORECARD_DEFAULT)

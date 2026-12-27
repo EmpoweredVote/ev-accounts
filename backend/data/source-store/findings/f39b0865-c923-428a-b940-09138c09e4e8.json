@@ -855,6 +855,27 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2a08c66708137ca5c8a84385d0577d2842a85775e8ef8dca0f35290bb6c9b47b",
+      "kind": "own-words",
+      "url": "https://vikkigoodwin.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I support comprehensive immigration reform that addresses both border security and economic realities. Our outdated federal immigration system and recent federal changes to decades-old system has created chaos for people moving through the immigration system, uncertainty for DACA students and refugees, and unpredictability for our economy.",
+      "note": "Campaign site issues page, Immigration and Border Security section: immigration reform and border security",
+      "subjects": [
+        "border security",
+        "immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -981,6 +1002,20 @@
       "found": 1,
       "at": "2026-12-24T05:37:09.616Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 26 pages listed, 17 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

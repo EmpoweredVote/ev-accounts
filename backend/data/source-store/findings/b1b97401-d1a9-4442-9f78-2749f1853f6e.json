@@ -1602,6 +1602,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "625f96b133b329d745216a9ccd3d22d3c485430bb26d3f8c0db38501b959a098",
+      "kind": "own-words",
+      "url": "https://azcleanelections.gov/arizona-elections/voter-education-guide/general-text-legislative30",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I'm Pro-Veterans, Pro-Law Enforcement, Pro-Border Wall, Pro-Life, Pro-2nd Amendment, and I will always defend the Constitution!",
+      "note": "His own candidate statement in the Clean Elections voter education guide, listing his positions including the border wall",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1713,6 +1733,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 22 pages listed, 6 opened and read, 16 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

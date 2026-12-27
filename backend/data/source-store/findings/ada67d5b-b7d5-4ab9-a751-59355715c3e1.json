@@ -1105,6 +1105,26 @@
           "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
         }
       }
+    },
+    {
+      "id": "37018675998dd68caab02e5c99a1d49886b7e21f12a5507d34f377724e70c070",
+      "kind": "own-words",
+      "url": "https://senate.texas.gov/pressroom.php?d=26",
+      "date": "2019-03-18",
+      "date_precision": "day",
+      "passage": "Senator José Menéndez Introduces Resolution to Block Funding of Border Wall and Protect Critical Military Projects",
+      "note": "ACT: office press room title on his resolution against border wall funding",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1210,6 +1230,20 @@
       "found": 0,
       "at": "2026-12-24T06:42:45.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 5 opened and read, 13 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }
