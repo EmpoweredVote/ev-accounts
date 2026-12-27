@@ -436,6 +436,26 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8c406d7fc83e4e330e48b5fa40522d28851c20348cda2ce4d88329a7ffa5550c",
+      "kind": "own-words",
+      "url": "https://texasscorecard.com/state/in-their-own-words-runoff-candidates-on-solutions-for-border-crisis/",
+      "date": "2024-03-25",
+      "date_precision": "day",
+      "passage": "A truly secure border is the ultimate goal. We should not entertain any conversation about reforming our system until the border is 100% closed.”",
+      "note": "Own written answer to a news site that asked candidates what more the state should do at the border. Read on the page opened with Chris on 2026-12-27.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security pages opened with Chris Andrews (steps 30 and 33)",
+        "fetched_at": "2026-12-27T14:52:26.000Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -550,6 +570,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages opened together with Chris Andrews in a visible browser, 2026-12-27"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:52:26.000Z",
+      "by": "border-security pages opened with Chris Andrews (steps 30 and 33)"
     }
   ]
 }
