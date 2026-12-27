@@ -14096,6 +14096,23 @@ def check_unread_pages_check_finds_nothing_found_beside_an_unread_page(t):
 
 
 @check
+def check_unread_pages_asks_for_the_sister_pages_of_a_voter_guide(t):
+    """2026-12-26: the guide page of one race held an answer; its pages for other races held the answers of 8 more people, 6 of them filed as "nothing found"."""
+    os.makedirs(t, exist_ok=True); tsv = f'{t}/u.tsv'; H = 'n priority state who title date why_not_read url result note ids'.split()
+    U = ['https://tv.com/voters-guide/2022/house-17', 'https://paper.com/story-on-ann', 'https://paper.com/races/9']
+    with open(tsv, 'w', newline='') as h:
+        w = csv.DictWriter(h, H, delimiter='\t', restval=''); w.writeheader(); w.writerows(dict(n=n, priority='1', url=u, title='Q&A with Bob' if n == 3 else '') for n, u in enumerate(U, 1))
+    result = lambda n: list(csv.DictReader(open(tsv), delimiter='\t'))[n - 1]['result']
+    go = lambda n, r, *more: run('unread_pages.py', 'done', tsv, '--n', str(n), '--result', r, *more, ok=False)
+    for n in (1, 3): p = go(n, 'words', '--note', 'copied'); assert p.returncode == 2 and 'other races' in p.stderr and result(n) == '', (n, p)
+    p = go(1, 'words', '--sisters', ' '); assert p.returncode == 2 and result(1) == '', p
+    p = go(1, 'words', '--note', 'copied', '--sisters', '12 opened, 8 people'); assert p.returncode == 0 and result(1) == 'words', p
+    assert 'copied; sister pages: 12 opened, 8 people' in open(tsv).read(), open(tsv).read()
+    p = go(2, 'words', '--note', 'copied'); assert p.returncode == 0 and result(2) == 'words', p   # a news story has no sister pages
+    p = go(3, 'nothing'); assert p.returncode == 0 and result(3) == 'nothing', p   # asked for only when the guide holds an answer
+
+
+@check
 def check_tracker_originals_gives_the_address_behind_each_statement(t):
     """2026-12-26: a candidate's signed form was one click behind a tracker page, and seven searches had dropped it as "only on a tracker"."""
     item = lambda text, link: f'<div class="feed-item x1 "><div class="feed-item-description-and-context-box"><p>{text}</p></div><div class="feed-item-details">\n<p>Mar 22, 2022</p>{link}</div></div>'
