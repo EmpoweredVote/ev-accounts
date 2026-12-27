@@ -164,6 +164,14 @@ class T(unittest.TestCase):
         with m.patch.object(ps.subprocess, 'run', return_value=subprocess.CompletedProcess([], 0, json.dumps({'s': 'k', 't': t}, ensure_ascii=False) + '\n', '')), m.patch.object(ps.lc, '_pg_env', return_value={}):
             self.assertEqual(ps.LiveStore().texts(['k']), {'k': t})
 
+    def test_a_file_over_the_limit_is_kept_as_text_and_does_not_hold_the_topic(self):
+        import unittest.mock as m, saved_pages as sp
+        f = self.file('s3-prep-lamps/pages/big.html', '<p>the lamp is big</p>' * 20); self.run_('add', '--manifest', self.manifest((f, 'https://x.org/big', A, 'lamps', 'by hand', '2026-12-27')), store='down')
+        root = os.path.join(self.d, 'person-pages')
+        with m.patch.object(ps, 'MAX_FILE', 100): r, files, blobs = sp.hand_row(root, self.d, sp.rows(root + '/hand-pages.tsv')[0])
+        self.assertTrue(files[0]['body_text'].startswith('Text only: the file itself')); self.assertIn('the lamp is big', files[0]['body_text']); S = ps.FolderStore(self.store); ps.send(S, [(r, files, blobs)])
+        self.assertEqual(sp.missing_lines(root, S.held()), [])
+
     def test_robots_longest_rule_and_both_groups(self):
         g = lambda t: ps.robots_groups('200', t); a = ps.robots_answer
         self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/b/c'), 'allowed'); self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/c'), 'bars every robot')

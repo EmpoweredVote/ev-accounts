@@ -19,6 +19,7 @@ CLAUDE = ('claudebot', 'anthropic-ai', 'claude-web', 'claude-user', 'claude-sear
 EXT = {'html': 'html', 'text': 'txt', 'json': 'json', 'pdf': 'pdf', 'xml': 'xml', 'other': 'bin'}
 MIME = {'html': 'text/html', 'text': 'text/plain', 'json': 'application/json', 'pdf': 'application/pdf', 'xml': 'application/xml', 'other': 'application/octet-stream'}
 MAX_FILE = 50 * 2**20
+TOO_BIG = 'Text only: the file itself ({:.0f} MB, sha256 {}) is over the limit of the store and stays on the computer that saved it.\n\n'
 
 
 class StoreDown(Exception):
@@ -348,7 +349,7 @@ def load(path, original=None):
     rows, blobs = [], {}
     for p in filter(None, (path, original)):
         with open(p, 'rb') as f: b = f.read()
-        if len(b) > MAX_FILE: raise Refused(f'over 50 MB: {p}')
+        if len(b) > MAX_FILE: b = TOO_BIG.format(len(b) / 1e6, sha(b)).encode() + page_text(b).encode('utf-8', 'replace')   # Storage takes 50 MB a file: keep the text
         s, k = sha(b), file_type(b)
         if s in blobs: continue
         blobs[s] = (k, b)
