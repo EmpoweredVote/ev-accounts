@@ -890,6 +890,11 @@ Medium `statement-needs-review` findings are expected for own-words seats: they 
 words alone is `statement` evidence, so it keeps the `statement-evidence` hold until the topic's blind check passes
 (section 8 below).
 
+**A seat placed on own words cites own words only.** In its code, put only the own-words findings in `finding_ids` and only
+what they say in `reasoning`. One vote among them turns the row into `record`, and the gate then refuses it with
+`record-no-instrument` (abortion step 28: 28 of 37 rows). The votes belong in the explanation, whose `people.json`
+lists them, with the reason they weigh less.
+
 **10. Party check on the research text.** `party-sweep.ts --research <batch>/research.csv` sweeps the reasoning of
 every row. Also `grep -ciE 'republican|democrat|\bGOP\b' research.csv`. Both must be 0, except party words inside
 web addresses.
