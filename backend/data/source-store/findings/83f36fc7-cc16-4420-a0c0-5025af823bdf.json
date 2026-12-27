@@ -172,6 +172,30 @@
         "fetched_at": "2026-12-27T03:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6fd1c354289153cf3912f490adde6728329154d1debd32cbcf199fe1a527315b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/79994/race/20102/election/1226",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for GA State Rep., Dist. 131 candidate - Rob Clifton. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/56-clifton.txt",
+          "sha256": "b9ecbe01459504953de2fe6dc1cfec50d09d40ef733d96ad1e9e7cce3acb05ef"
+        }
+      }
     }
   ],
   "searches": [

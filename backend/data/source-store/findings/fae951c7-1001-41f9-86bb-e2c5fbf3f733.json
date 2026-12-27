@@ -760,6 +760,30 @@
         "fetched_at": "2026-12-27T03:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "986b401d7b616e827adfe569db3c248e874f2a4372f7de3e62a1bf520a1cf857",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/47030/race/11915/election/884",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for GA State Rep., Dist. 2 candidate - Steve Tarvin. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/68-tarvin.txt",
+          "sha256": "bb4794316ebefc29e0fead8e4688f0d53d0d156ae26b3373dfb24c2d2b97e13c"
+        }
+      }
     }
   ],
   "searches": [

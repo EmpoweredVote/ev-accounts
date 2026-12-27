@@ -83,6 +83,30 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4618f476ee3c4100f433d27001c7771c9446c99efcd29d49ea0f87414cc30c55",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52484/race/20343/election/1107",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for UT Auditor candidate - Tina Cannon. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/59-cannon.txt",
+          "sha256": "9b2b31b5def5060e5e510555eb9bbdfc8c3e65cddc3b89fee5c83b6c0d3e72bd"
+        }
+      }
     }
   ],
   "searches": [

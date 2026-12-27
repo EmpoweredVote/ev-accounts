@@ -480,6 +480,30 @@
         "fetched_at": "2026-12-27T03:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e9c052a39ad3f5f17575e7bc80c353f8f036ffd87559b7dbd483e740c65ea725",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/53139/race/11902/election/796",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for GA State Rep., Dist. 131 candidate - Beth Camp. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/34-camp.txt",
+          "sha256": "03494a204116ba3b64ab034ec0e7c833a92b2731580291adc2f478d57fd8bdae"
+        }
+      }
     }
   ],
   "searches": [
