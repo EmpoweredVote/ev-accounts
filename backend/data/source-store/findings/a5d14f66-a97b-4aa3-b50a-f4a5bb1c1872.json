@@ -1,6 +1,51 @@
 {
   "politician_id": "a5d14f66-a97b-4aa3-b50a-f4a5bb1c1872",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7c2df4233e8fafbff2aa3470bd5d040ee6e3baac9e2d483779d24b6a8ef00393",
+      "kind": "record",
+      "url": "https://bend.granicus.com/MinutesViewer.php?view_id=9&clip_id=866&doc_id=eff3ab57-248d-11f1-bb28-005056a89546",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "as a Bend city councilor, voted for the first reading of a city ordinance, Firearms Prohibited in City Buildings, the legal basis for Bend to prohibit firearms in certain city buildings, including by people licensed to carry concealed handguns (passed 7-0).",
+      "local_record": true,
+      "note": "as a Bend city councilor, voted for the first reading of a city ordinance, Firearms Prohibited in City Buildings, the legal basis for Bend to prohibit firearms in certain city buildings, including by people licensed to carry concealed handguns (passed 7-0). The official record says: First reading of an ordinance creating Bend Municipal Code Chapter 3.120 – Firearms Prohibited in City Buildings … Oregon law has generally prohibited firearms in public buildings, with exceptions, one of which is individuals licensed to carry concealed handguns. … Senate Bill 243 gave local governments the ability to eliminate that exemption in certain public buildings … This ordinance would establish the legal basis for Bend to prohibit firearms in certain City buildings. … Councilor Méndez moved for the first reading of an ordinance adopting Bend Municipal Code Chapter 3.120 – Firearms Prohibited in City Buildings. Councilor Riley seconded the motion. … The voice vote passed 7-0: Yes: Kebler, Franzosa, Méndez, Riley, Perkins, Norris, Platt No: none",
+      "subjects": [
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official local votes from pages opened with Chris (step 71)",
+        "fetched_at": "2026-12-27T22:23:40Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "091ea075155dc11cc7045c79686f568312eca4a5af163df0a483477093871cb2",
+      "kind": "record",
+      "url": "https://bend.granicus.com/MinutesViewer.php?view_id=9&clip_id=869&doc_id=6355d5f6-39c7-11f1-bb28-005056a89546",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "as a Bend city councilor, voted for the adoption of the city ordinance Firearms Prohibited in City Buildings, Bend Municipal Code Chapter 3.120 (passed 7-0).",
+      "local_record": true,
+      "note": "as a Bend city councilor, voted for the adoption of the city ordinance Firearms Prohibited in City Buildings, Bend Municipal Code Chapter 3.120 (passed 7-0). The official record says: Second reading of an ordinance creating Bend Municipal Code Chapter 3.120 – Firearms Prohibited in City Buildings … Councilor Riley moved for the second reading and adoption by roll call vote of an ordinance adopting Bend Municipal Code Chapter 3.120 – Firearms Prohibited in City Buildings. Councilor Norris seconded the motion. … The roll call vote passed 7-0: Yes: Kebler, Franzosa, Méndez, Norris, Perkins, Platt, Riley No: none",
+      "subjects": [
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official local votes from pages opened with Chris (step 71)",
+        "fetched_at": "2026-12-27T22:23:40Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -87,6 +132,19 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official minutes and gazettes of a local vote, opened in a browser with Chris on 2026-12-27"
+      ],
+      "found": 2,
+      "at": "2026-12-27T22:23:40Z",
+      "by": "gun-policy Stage 5, official local votes from pages opened with Chris (step 71)"
     }
   ]
 }
