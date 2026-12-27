@@ -561,6 +561,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "316204327059d7f0223ba1068c086bdfe76b84e9f4a87535e919d1d99defbd45",
+      "kind": "own-words",
+      "url": "https://flsenate.gov/PublishedContent/Senators/2024-2026/5515/Documents/SenatorIleanaGarciaonImmigrationPolicyChangesandTheirImpactonMiami-DadeEconomyandCommunity.pdf",
+      "date": "2025-06-18",
+      "date_precision": "day",
+      "passage": "For many individuals under humanitarian parole, returning to their countries of origin is akin to a prison sentence, often due to oppressive and totalitarian regimes that forced them to seek refuge here. We have proactive options available that allow for a more humane approach, such as permitting these individuals to pursue asylum without the immediate termination of their work permits. As a committed member of the Republican Party, I urge President Trump and the administration to seek a more constructive solution. Let us prioritize the immediate deportation of criminal aliens while establishing a fair process for those who have complied with the humanitarian parole requirements.",
+      "note": "Statement as state senator on the end of humanitarian parole.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, trial of 150 (step 25)",
+        "fetched_at": "2026-12-27T03:04:42Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a725ddd0fe4d578e168f9d0f0ecc4620abc4efe789c13903ae8dc83dee97890c",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=3435599",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "passage": "I understand the importance of deporting criminal aliens, but what we are witnessing are arbitrary measures to hunt down people who are complying with their immigration hearings—in many cases, with credible fear of persecution claims—all driven by a Miller-like desire to satisfy a self-fabricated deportation goal,",
+      "note": "Post on X quoted in a news story; state senator. On arrests of people at immigration hearings.",
+      "subjects": [
+        "credible fear"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, trial of 150 (step 25)",
+        "fetched_at": "2026-12-27T03:04:42Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -701,6 +741,20 @@
       "found": 0,
       "at": "2026-12-24T07:21:36.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 22 pages listed, 10 opened and read, 12 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T03:04:42Z",
+      "by": "border-security more searches, trial of 150 (step 25)"
     }
   ]
 }

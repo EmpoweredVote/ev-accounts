@@ -1304,6 +1304,26 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "857cbb79f516d001f3facc694e2efe02d5c7f9098b450b881c9942bee240715e",
+      "kind": "own-words",
+      "url": "https://www.bellfortexas.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "President Joe Biden has fostered a disaster at our border! This has created a record flow of illegal immigration. Human Traffickers and Cartels are the only winners in the border catastrophe. This is why Keith worked to pass $6.6 billion for Border Security, new powers for State Troopers to search and arrest, and longer prison sentences for Human Traffickers.",
+      "note": "Issues page of the own campaign site; state representative.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, trial of 150 (step 25)",
+        "fetched_at": "2026-12-27T03:04:42Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1362,6 +1382,20 @@
       "found": 3,
       "at": "2026-12-24T04:20:28.007Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 7 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T03:04:42Z",
+      "by": "border-security more searches, trial of 150 (step 25)"
     }
   ]
 }

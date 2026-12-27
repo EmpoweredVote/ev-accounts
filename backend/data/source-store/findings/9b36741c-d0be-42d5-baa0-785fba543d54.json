@@ -1070,6 +1070,46 @@
           "sha256": "11b621d31a35b7f768cd38fcc521502b95dc6a61ecf04af21fd4a52f01dc03f2"
         }
       }
+    },
+    {
+      "id": "a8c827d94b42de3b889b1a70e97b8d90c67a9a517234e4106d409a80dc075b71",
+      "kind": "own-words",
+      "url": "https://www.wusf.org/politics-issues/2022-02-03/the-florida-house-moves-forward-on-a-bill-that-would-boost-immigration-enforcement",
+      "date": "2022-02-03",
+      "date_precision": "day",
+      "passage": "We know, through a complete dereliction of duty, the federal government has allowed the Southern border to be an open stream,",
+      "note": "Said to a House committee on a state immigration bill; state representative.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, trial of 150 (step 25)",
+        "fetched_at": "2026-12-27T03:04:42Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "666621652cdefd838c666e298a9d9869f032b032b5dd7308c2e3ccce925e2770",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/587086-migrant-flights-bill-cleared-for-house-vote",
+      "date": "2023-02-09",
+      "date_precision": "day",
+      "passage": "Unfortunately, things at the border have further deteriorated under President (Joe) Biden and (Homeland Security) Secretary (Alejandro) Mayorkas,” Snyder said. “We are truly at emergency levels.",
+      "note": "Said in the House on a bill to move migrants; state representative.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, trial of 150 (step 25)",
+        "fetched_at": "2026-12-27T03:04:42Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1203,6 +1243,20 @@
       "found": 0,
       "at": "2026-12-24T07:22:40.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 5 opened and read, 14 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T03:04:42Z",
+      "by": "border-security more searches, trial of 150 (step 25)"
     }
   ]
 }
