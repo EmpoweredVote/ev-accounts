@@ -4,7 +4,7 @@
  *
  *   npm run topic:stage5-report --prefix backend -- --topic <key> --research <abs topic folder> --out <abs report.md>
  *        [--units federal,state:in,…] [--themes <abs themes.json>] [--notes-out <abs notes.jsonl>]
- *        [--store <abs store root>] [--early]
+ *        [--store <abs store root>] [--early] [--random-sample "<how they were drawn>"]
  *
  * Reads `<research>/stage5/roster.tsv` and every `<research>/stage5/codes/<politician_id>.json`, and checks each
  * code against the person's saved findings (stage5Code.checkCode). A code that fails is listed and not counted.
@@ -12,7 +12,13 @@
  * open note, with its level, state, tags and blank class but no name, for the theme pass
  * (templates/stage5-theme-prompt.md). `--themes` adds that pass's result. `--early` titles it as the early check.
  *
- * Exit 0 = continue; 3 = some codes failed their check; 4 = the early-check bar says stop (4 wins over 3).
+ * When more than a third of the people left to the readers have evidence on file but no code, the coded ones are a sample
+ * beside everyone the record script coded, and a share over both is wrong (2026-12-24: 9.0% was really 14.2%). The
+ * report then gives no share, only an estimate at full size. `--random-sample` says the coded people were drawn from
+ * everyone in the units, and how; the report prints it.
+ *
+ * Exit 0 = continue; 3 = some codes failed their check; 4 = the early-check bar says stop (4 wins over 3); 5 = not
+ * measured (wins over both).
  */
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, isAbsolute, join, resolve } from 'node:path';
@@ -52,8 +58,10 @@ function main(): number {
 
   const dir = join(research, 'stage5', 'codes');
   const codes: Stage5Code[] = [];
+  const tried = new Set<string>();   // a code that failed its check is reported as such, never as waiting for a code
   const failed: string[] = [];
   for (const name of existsSync(dir) ? readdirSync(dir).filter((n) => n.endsWith('.json')).sort() : []) {
+    tried.add(name.slice(0, -'.json'.length));
     const raw = JSON.parse(readFileSync(join(dir, name), 'utf8'));
     const parsed = Stage5CodeSchema.safeParse(raw);
     if (!parsed.success) { failed.push(`${name}: ${parsed.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`).join('; ')}`); continue; }
@@ -78,15 +86,21 @@ function main(): number {
   }
 
   const themes = themesFile ? ThemesSchema.parse(JSON.parse(readFileSync(themesFile, 'utf8'))) : undefined;
-  const s = summarise(roster, codes, themes);
-  const check = earlyCheck(s);
+  const waiting = roster.map((r) => r.politician_id).filter((pid) => {
+    const f = storePaths(store).findings(pid);
+    return !tried.has(pid) && existsSync(f) && PersonFindingsSchema.parse(JSON.parse(readFileSync(f, 'utf8'))).findings.some((x) => x.topic_keys.includes(topic));
+  });
+  const s = summarise(roster, codes, themes, waiting);
+  const drawn = flag('--random-sample');
+  const check = earlyCheck(s, drawn);
   const title = `Stage 5 ${early ? 'early check' : 'report'} — ${topic}${unitsFlag ? ` (${unitsFlag})` : ''}`;
   let text = formatReport(s, check, title);
+  if (drawn) text += `\nThe coded people are a sample of everyone in these units: ${drawn}\n`;
   if (failed.length) text += `\n## Codes that failed their check (${failed.length}, not counted)\n\n${failed.map((f) => `- ${f}`).join('\n')}\n`;
   writeFileSync(out, text);
   console.log(text.split('\n').slice(0, 6).join('\n'));
   console.log(`\nwrote ${out}${failed.length ? `; ${failed.length} code(s) failed their check` : ''}`);
-  return exitCode(check.stop, failed.length);
+  return exitCode(check.stop, failed.length, !!check.unmeasured);
 }
 
 try {

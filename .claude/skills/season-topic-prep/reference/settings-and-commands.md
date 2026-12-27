@@ -38,7 +38,7 @@
 | Rung lint (read-only) | `npm run topic:ladder-lint --prefix backend -- --topic <key> [--season open\|draft\|<uuid>]` |
 | Blindness check | `npm run topic:blindness-check --prefix backend -- --transcript <abs jsonl> --forbid <abs path> [--forbid …] --out <abs file> [--cwd <abs dir>]` |
 | Store check | `npm run source-store --prefix backend -- validate [--root <abs dir>]` |
-| Store merge (staging copy into the repo store) | `npm run source-store --prefix backend -- merge --from <abs dir>` |
+| Store merge (staging copy into the repo store) | `npm run source-store --prefix backend -- merge --from <abs dir> [--people <abs ids file>]` |
 | Topic list hash for a single-subject verdict | `npm run source-store --prefix backend -- topic-list-hash --season open\|draft\|<uuid>` |
 | Read-only query (one SQL file, inside `BEGIN READ ONLY … ROLLBACK`) | `npm run db:ro --prefix backend -- --file <abs .sql> [--json]` |
 | Identity check (roll-call names to roster people) | `npm run census:identity --prefix backend -- --rollcalls <abs json> --sessions <abs json> --roster <abs tsv> --out <abs json>` |

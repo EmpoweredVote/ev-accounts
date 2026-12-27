@@ -2,7 +2,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { importFindFile, nextBatch, noteOnlyQuotes, parseUnit } from './stage5Find.js';
+import { importFindFile, nextBatch, noteOnlyQuotes, parseUnit, reporterWords } from './stage5Find.js';
 import { findingId, upsertFindings } from './sourceStore.js';
 import type { RosterRow } from './stage5Roster.js';
 
@@ -180,5 +180,22 @@ describe('noteOnlyQuotes', () => {
     expect(noteOnlyQuotes([f('p', 'Called it "a done deal".')])).toEqual([]);
     expect(noteOnlyQuotes([f(undefined, 'Titled "An act about the counting of ballots".', 'record')])).toEqual([]);
     expect(noteOnlyQuotes([f('p', '"the vote was honest and over"'), f('q', '"the vote was honest and over"')])).toHaveLength(1);
+  });
+});
+
+describe('reporterWords', () => {
+  const f = (passage: string | undefined, kind: 'own-words' | 'record' = 'own-words') => ({ kind, passage, note: 'n' });
+  const long = 'The senator, who has represented the coastal district for a decade, said the plan had drawn wide anger. "We must act now."';
+
+  it('lists a passage with a dozen words outside its quotation marks beside a said', () => {
+    expect(reporterWords([f(long)])).toHaveLength(1);
+    expect(reporterWords([f(long.replace(/"([^"]*)"/, '\u201c$1\u201d'))])).toHaveLength(1);
+  });
+
+  it('is silent on a short tag, on words with no quotation marks, on a first-person said, and on a record', () => {
+    expect(reporterWords([f('"We must act now," the senator said. "It is late."')])).toEqual([]);
+    expect(reporterWords([f('I said last year that this plan would fail the people of our coastal district, and it did.')])).toEqual([]);
+    expect(reporterWords([f('As I said at the hearing last week in front of all of you, the "gun show loophole" is real and must close.')])).toEqual([]);
+    expect(reporterWords([f(long, 'record')])).toEqual([]);
   });
 });

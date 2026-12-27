@@ -136,3 +136,42 @@ describe('codeFileProblem and exitCode', () => {
     expect(exitCode(false, 0)).toBe(0);
   });
 });
+
+describe('sampling: a partly coded group is not measured against a fully coded one', () => {
+  // Fossil fuels, 2026-12-24: everyone with a rung was coded, only some of the rest; 9.0% was really 14.2%.
+  const mixed = () => {
+    const { roster, codes } = fixture(100, 9);
+    const waiting = Array.from({ length: 60 }, (_, i) => id(500 + i));
+    for (let i = 0; i < 60; i++) roster.push(row(500 + i));
+    const byScript = codes.map((c, i) => (i >= 50 ? { ...c, coded_by: 'stage5-record-script' } : c));
+    return { roster, codes: byScript, waiting };
+  };
+
+  it('gives no share, and an estimate at full size, when many people with evidence have no code', () => {
+    const { roster, codes, waiting } = mixed();
+    const s = summarise(roster, codes, undefined, waiting);
+    const c = earlyCheck(s);
+    expect(c.unmeasured).toMatch(/60 of 110/);
+    // 50 read of 110: each read code stands for 2.2 people. 9 x 2.2 = 19.8 of 50 x 2.2 + 50 = 160.
+    expect(c.unmeasured).toMatch(/12\.4%/);
+    const text = formatReport(s, c);
+    expect(text).toContain('**NOT MEASURED');
+    expect(text).not.toContain('**Continue');
+    expect(text).not.toContain('**STOP');
+    expect(exitCode(c.stop, 0, !!c.unmeasured)).toBe(5);
+  });
+
+  it('measures as before when few wait, and says how many', () => {
+    const { roster, codes, waiting } = mixed();
+    const s = summarise(roster, codes, undefined, waiting.slice(0, 10));
+    const c = earlyCheck(s);
+    expect(c.unmeasured).toBeUndefined();
+    expect(formatReport(s, c)).toMatch(/\*\*Continue[\s\S]*10 people with evidence on file have no code/);
+  });
+
+  it('takes a sample drawn from everyone, when that is stated', () => {
+    const { roster, codes, waiting } = mixed();
+    const c = earlyCheck(summarise(roster, codes, undefined, waiting), 'every third person of the unit');
+    expect(c.unmeasured).toBeUndefined();
+  });
+});

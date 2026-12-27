@@ -1,7 +1,7 @@
 """Run one wave of Stage 5 agents headless (`claude -p`), at most 8 at a time, and wait for all of them.
 
 usage: python3 -I scripts/stage5/wave.py <jobs.tsv> --out <dir> [--max 8] [--full] [--profile <config dir>]
-                                         [--add-dir <dir>]... [--print]
+                                         [--add-dir <dir>]... [--max-prompts 300] [--print]
 
 <jobs.tsv> has a header and one row per agent:
   name    prompt_file    model    tools
@@ -28,7 +28,9 @@ the prompts and --out; none named = the default). When the exam names them, a ro
 
 Each agent's JSON result goes to <out>/<name>.result.json (with its session id, turns and token use, which
 stage5_usage.py reads), its stderr to <name>.err. A row whose result file already shows success is skipped, so a
-wave can be run again after a failure. Exit 0 when every agent succeeded, 1 otherwise, with the failed names.
+wave can be run again after a failure. A list with no row, or with more than --max-prompts agents still to start, is
+refused before a call (2026-12-23: an empty list was read as everyone, and 2.2 million tokens were spent). Raise the
+maximum only after reading the list. Exit 0 when every agent succeeded, 1 otherwise, with the failed names.
 """
 import concurrent.futures as cf, csv, json, os, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
@@ -36,8 +38,9 @@ from _args import opt, opts, positional
 from _login import claude_env
 import _claude_jobs, _models
 
-USAGE = 'wave.py <jobs.tsv> --out <dir> [--max 8] [--full] [--profile <config dir>] [--add-dir <dir>]... [--print]'
+USAGE = 'wave.py <jobs.tsv> --out <dir> [--max 8] [--full] [--profile <config dir>] [--add-dir <dir>]... [--max-prompts 300] [--print]'
 LIMIT = 8
+MAX_PROMPTS = 300   # the largest Stage 5 wave so far had 296
 
 
 def done(path):
@@ -85,6 +88,9 @@ def main():
             if not (r.get(k) or '').strip(): raise SystemExit(f'{jobs}: row {r} has no {k}')
         if not os.path.exists(r['prompt_file']): raise SystemExit(f"no prompt file {r['prompt_file']}")
     if len({r['name'] for r in rows}) != len(rows): raise SystemExit('job names must be unique')
+    if not rows: raise SystemExit(f'{jobs}: no agent to start (the list is empty). Nothing run.')
+    most = int(opt('--max-prompts', str(MAX_PROMPTS))); todo = sum(not done(os.path.join(out, f"{r['name']}.result.json")) for r in rows)
+    if todo > most: raise SystemExit(f'{jobs}: {todo} agent(s) to start, over the maximum of {most}. Nothing run. Read the list; when it is right, pass --max-prompts {todo}.')
     _models.use(jobs, out, *sorted({os.path.dirname(os.path.abspath(r['prompt_file'])) for r in rows}))
     if _models.named():
         ids = _models.current()

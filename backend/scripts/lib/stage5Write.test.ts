@@ -70,6 +70,17 @@ describe('planBatch', () => {
     expect(run(code({ finding_ids: [home.id] }), [home]).outcomes).toHaveLength(1);
   });
 
+  it('refuses a seat whose rung no cited bill holds, and names what carries the rung of the others (2026-12-23)', () => {
+    const act = mk({ kind: 'record', url: 'https://x.example/s210', date: '2023-03-02', instrument_id: 'NC-S-210-2023', act: 'sponsor', note: 'n', subjects: ['s'] });
+    const seat = (value: number) => code({ outcome: 'seated', value, blank_class: undefined, tags: [], open_note: undefined, evidence_basis: 'record', finding_ids: [act.id] } as Partial<Stage5Code>);
+    const rungs = { table: new Map([['NC-S-210-2023', { rung: 2 }]]), readings: new Map(), ok: new Map(), sides: null };
+    const run = (v: number) => planBatch([seat(v)], new Map([[PID, person(PID, [act])]]), [], { seasonId: SEASON, names, rungs });
+    expect(run(3).refused).toEqual([{ politician_id: PID, kind: 'code', reason: expect.stringMatching(/no cited bill stands there/) }]);
+    expect(applyBlocker(run(3))).not.toBeNull();
+    expect(run(2).refused).toEqual([]);
+    expect(run(2).rungCarriers).toEqual([{ full_name: names.get(PID), topic_key: 'voting-rights', value: 2, bills: ['NC-S-210-2023'], pages: ['https://x.example/s210'] }]);
+  });
+
   it('a failed check keeps the outcome and refuses the passage', () => {
     const r = plan([code({})], [person(PID, [words])], [check(words, { verdict: 'failed', on_page: false, reason: 'Not on the page.' })]);
     expect(r.outcomes).toHaveLength(1);

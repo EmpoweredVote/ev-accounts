@@ -53,6 +53,7 @@
     "The dump's 2018 bill address /Archives/measure_indiv_Archives8-12.aspx is a not-found page on the data host; convert.py rewrites every bill address to the current form on www, and the reader reads the current form on the data host (a past year redirects to /session/archives/measure_indiv_Archives.aspx).",
     "Status lines name members as on the floor: \"Lee, C.\" when two members share a family name, \"S. Chang\", \"J.Keohokalole\" (no space). The reader matches each to exactly one seated member, by family name and the initial when one is printed.",
     "The member list prints a party letter after each name; the reader drops it.",
-    "Members appointed to a seat show \"Appointed MM/DD/YYYY\" only sometimes, and a member who left shows \"Term of Office Ended\"; both members of one district can carry only an end date (2024 Senate district 22). See votes.gaps."
+    "Members appointed to a seat show \"Appointed MM/DD/YYYY\" only sometimes, and a member who left shows \"Term of Office Ended\"; both members of one district can carry only an end date (2024 Senate district 22). See votes.gaps.",
+    "Refused pages, 2026-12-25: www.capitol.hawaii.gov answered the verifier 403. data.capitol.hawaii.gov, the legislature's own data host, serves the same bill pages (read its robots.txt first): save them from there and build official-records.json from the introducer list (act: sponsor, cited address on www)."
   ]
 }

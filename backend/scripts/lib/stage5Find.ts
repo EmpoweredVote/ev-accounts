@@ -105,6 +105,23 @@ export function noteOnlyQuotes(findings: Pick<Finding, 'kind' | 'passage' | 'not
   return [...out];
 }
 
+/** Words outside a passage's quotation marks that make it more than a short "the senator said" tag. */
+export const REPORTER_WORDS = 12;
+
+/**
+ * Own-words passages that hold a reporter's sentence: quotation marks, a "said" that is not the person's own ("I said"),
+ * and REPORTER_WORDS or more words outside the marks. The word-for-word check passes these, because the page does print
+ * them (homelessness-response, 2026-12-23). A warning only: the words outside may still be the person's.
+ */
+export function reporterWords(findings: Pick<Finding, 'kind' | 'passage'>[]): string[] {
+  return findings.filter((f) => {
+    if (f.kind !== 'own-words' || !f.passage) return false;
+    const outside = f.passage.replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, ' | ');
+    return outside !== f.passage && /(?<!\b(?:i|we|i've|we've|have) )\b(?:said|says)\b/i.test(outside)
+      && letters(outside).split(' ').filter(Boolean).length >= REPORTER_WORDS;
+  }).map((f) => f.passage!);
+}
+
 export function importFindFile(
   json: unknown, topicKey: string, season: number, by: { by: string; at: string },
   expect?: { fileId: string; onRoster: Set<string> },
