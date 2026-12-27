@@ -877,6 +877,60 @@
           "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
         }
       }
+    },
+    {
+      "id": "46d247729f7462a10db82e0c8ca867fe9c515c1f5eb1ca81be9894f43e9a0475",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2005/H/1789",
+      "date": "2006-07-26",
+      "date_precision": "day",
+      "instrument_id": "NC-H-1024-2005",
+      "act": "nay",
+      "motion": "Concur in the Senate version of House Bill 1024, final vote",
+      "gate_by_topic": {
+        "ranked-choice-voting": "multi-subject"
+      },
+      "note": "NC House, 2006-07-26, roll call 1789, as a state representative: No (59 to 52, passed). Also No on 2006-07-24 (roll call 1751) and in the first vote of 2006-07-26 (1782). The bill also changes campaign money rules, second primary dates and absentee voting, so the vote alone shows no position.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy step 66 (S124)",
+        "fetched_at": "2026-12-27T04:19:28.172Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-ranked-choice-voting/stage5/one-reason-s124/pages/v1789.html",
+          "sha256": "d6fe6d234214195f8a44b6d4f8779730453422025d9dc46638030df821016ab1"
+        }
+      }
+    },
+    {
+      "id": "0c5cda132c46bdc0714a0117bf1ce5105bd682198257b561c24f4d7d723a71f0",
+      "kind": "own-words",
+      "url": "https://www.theassemblync.com/news/politics/elections/ranked-choice-votingnorth-carolina-elections/",
+      "date": "2006",
+      "date_precision": "year",
+      "passage": "This thing’s like a vampire, it just won’t die,",
+      "instrument_id": "NC-H-1024-2005",
+      "note": "Said to the Associated Press as a state representative, about House Bill 1024 (instant runoff voting) when the Senate version was back in the North Carolina House; quoted in an article of 2024-05-13. The page gives no date for the remark: the year is that of the House votes.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy step 66 (S124)",
+        "fetched_at": "2026-12-27T04:19:28.172Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-ranked-choice-voting/stage5/one-reason-s124/pages/asm.html",
+          "sha256": "3da68226a85ea228796e25e76e9dff3c9c50318b2067c4b2b06cbf44863c0870"
+        }
+      }
     }
   ],
   "searches": [
