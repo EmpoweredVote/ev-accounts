@@ -1423,6 +1423,13 @@ cannot confirm (`below-threshold`), in this order:
    - Read what **everyone** on the page says, not only the listed person, and match names against the roster. A survey, a
      signed letter or a joint statement speaks for many people at a time: one letter had 71 signers, and 25 of them had no
      position. For an old letter match on name and on the district of that year.
+   - 🔴 **For mayors and council members, look for the letters of their groups first** (U.S. Conference of Mayors, National League
+     of Cities, a state's mayors' alliance), before searching person by person. `letter_signers.py <letter.txt> --roster <roster.tsv>
+     --codes <codes>` lists who on our roster signed; check the city and the office of each. In guns step 63 two letters placed 11
+     of the 14 people placed. Store the letter as a `record` with act "signed" and the demand as its passage (codebook Q8), never as
+     `local_record`: that is a city's own ordinance, resolution or vote. The letter's demand must match the rung by itself. When
+     it names no bill number, the row's `evidence_type` is `statement`, and evidence.csv needs one more snippet per person: the
+     signature line as the verifier reads the PDF, so that the tool can tie the name to the page.
    - Read what the draft already holds for each person first. The page may already be cited, and a full statement may hold a
      sentence the cited article left out.
    - Page gone or site expired: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that
