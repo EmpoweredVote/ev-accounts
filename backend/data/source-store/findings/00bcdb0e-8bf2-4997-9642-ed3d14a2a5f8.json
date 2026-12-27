@@ -1,6 +1,28 @@
 {
   "politician_id": "00bcdb0e-8bf2-4997-9642-ed3d14a2a5f8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "163f3a154d43a013b4f7c81d3d78812479ccbae817070e3a396c68887f242c00",
+      "kind": "own-words",
+      "url": "https://www.ag.nv.gov/siteassets/news/pr/pr-docs/2025/SAVE_Act_Oppo_Letter_to_Congress_3.31.25.pdf",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "passage": "an oppressive solution in search of a problem",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Letter of attorneys general to Congress, March 31, 2025, in opposition to H.R. 22. Signed by name: Brian L. Schwalb, Attorney General of District of Columbia.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 24",
+        "fetched_at": "2026-12-27T07:10:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "border-security",
@@ -15,6 +37,35 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Brian Schwalb\" District of Columbia Attorney General official campaign website issues priorities",
+        "search: \"Brian Schwalb\" District of Columbia Attorney General candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Brian Schwalb\" District of Columbia Attorney General \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://oag.dc.gov/node/3",
+        "https://oag.dc.gov/about-oag/our-structure-divisions/about-attorney-general",
+        "https://oag.dc.gov/release/attorney-general-schwalb-testifies-office-attorney-0",
+        "https://oag.dc.gov/release/attorney-general-schwalb-announces-initiative",
+        "https://oag.dc.gov/release/ag-schwalb-testimony-office-attorney-general",
+        "https://oag.dc.gov/release/attorney-general-schwalb-commends-dc-council",
+        "https://oag.dc.gov/release/brian-l-schwalb-sworn-attorney-general-district",
+        "https://medium.com/@dcattorneygeneral/attorney-general-schwalbs-four-pillars-prioritizing-public-safety-and-hopeful-kids-65d80af1d43d",
+        "https://wtop.com/dc-election/2026/06/get-to-know-dc-attorney-general-candidate-brian-schwalb/",
+        "https://ggwash.org/files/Brian_Schwalb_GGWash_AG_Questionnaire.pdf",
+        "https://wtop.com/dc/2022/06/meet-the-candidates-for-dc-attorney-general-brian-schwalb",
+        "https://ballotpedia.org/Brian_Schwalb"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
     }
   ]
 }

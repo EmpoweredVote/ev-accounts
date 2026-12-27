@@ -101,6 +101,26 @@
         "fetched_at": "2026-12-24T23:43:01Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1412d99fa61fa1969c092dcaa787a5a3a99e2848ace51b5e3ca3687575601c37",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/melanie-levesque/running/2026-primary-nh-exec-council",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Voter fraud is not currently an issue demanding state attention",
+      "note": "Citizens Count issue survey, 2026: \"Proof of citizenship for newly registered voters: Against\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -160,6 +180,32 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Melanie Levesque\" New Hampshire Executive Council official campaign website issues priorities",
+        "search: \"Melanie Levesque\" New Hampshire Executive Council candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Melanie Levesque\" New Hampshire Executive Council \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://secure.actblue.com/donate/melanielevesqueforexecutive-council-1",
+        "https://www.citizenscount.org/candidate/melanie-levesque/running/2026-primary-nh-exec-council",
+        "https://citizenscount.org/candidate/melanie-levesque/running",
+        "https://nhjournal.com/?p=55211",
+        "https://www.vnews.com/In-secretary-of-state-election-a-contest-between-experience-and-reform-49093560",
+        "https://ballotpedia.org/Melanie_Levesque",
+        "https://votesmart.org/candidate/political-courage-test/66255/melanie-ann-levesque",
+        "https://www.concordmonitor.com/Longtime-incumbent-former-state-senator-square-off-for-Executive-Council-District-5-57617312",
+        "https://bluevoterguide.org/fr/NH/candidate_Melanie_Levesque/38839"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

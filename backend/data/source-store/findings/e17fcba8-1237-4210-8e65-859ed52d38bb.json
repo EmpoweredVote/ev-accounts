@@ -135,6 +135,71 @@
         "fetched_at": "2026-12-27T02:39:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fe9ef53c9378a04d848e0dfa00db629b843b90bd2af0950c261674c0ea903a7f",
+      "kind": "record",
+      "url": "https://legiscan.com/OH/rollcall/HCR18/id/1470935",
+      "date": "2024-12-18",
+      "date_precision": "day",
+      "instrument_id": "OH-HCR-18-2024",
+      "act": "yea",
+      "motion": "House Adopted",
+      "note": "Voted Yes (73-20), as an Ohio House member.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3a0f24fcb57ae40e1f328ff773385d875af7cc9bf1f035ac4c10222c8a58b9ef",
+      "kind": "record",
+      "url": "https://legiscan.com/OH/bill/HB458/2021",
+      "date": "2022-12-14",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-458-2022",
+      "act": "nay",
+      "motion": "House vote on Senate changes",
+      "note": "Voted No (55-34), as an Ohio House member.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c12f5b3cdb5663dd07097aa6e7bdf494a6fa07f4d75a6b31c0a66d6fb99aae71",
+      "kind": "own-words",
+      "url": "https://www.weirtondailytimes.com/news/local-news/2026/08/russo-says-voters-come-first/",
+      "date": "2026-08",
+      "date_precision": "month",
+      "passage": "I think this current effort now is a mistake, because what it does is tie the hands of the Legislature",
+      "instrument_id": "OH-SJR-10-2026",
+      "note": "Said to a newspaper in August 2026, as a candidate for secretary of state, about Issue 3 (Senate Joint Resolution 10), the amendment on photo ID.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -177,6 +242,38 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Allison Russo\" Ohio Secretary of State official campaign website issues priorities",
+        "search: \"Allison Russo\" Ohio Secretary of State candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Allison Russo\" Ohio Secretary of State \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.dailysignal.com/2026/08/03/ohio-secretary-of-state-priorities/",
+        "https://www.dailysignal.com/2026/09/01/voter-registration-ohio-midterms",
+        "https://www.cleveland19.com/2026/11/14/ohios-newly-elected-secretary-state-outlines-election-priorities/",
+        "https://www.weirtondailytimes.com/news/local-news/2026/08/russo-says-voters-come-first/",
+        "https://bgindependentmedia.org/?p=115316",
+        "https://www.hometownstations.com/news/allen_county/allison-russo-addresses-ohio-farmers-union-outlines-pro-voter-agenda/article_baa149b6-3d02-486e-b355-9ddee19a2cc1.html",
+        "https://www.dailysignal.com/?p=218579",
+        "https://www.newsfromthestates.com/node/437394",
+        "https://ohiohouse.gov/members/c-allison-russo/news/rep-russo-raises-concerns-after-ohio-voter-data-shared-with-federal-government-142449",
+        "https://ohiohouse.gov/members/c-allison-russo/news/rep-russo-files-records-request-with-ohio-secretary-of-state-to-uncover-scope-of-state-data-shared-with-federal-agencies-143284",
+        "https://komonews.com/news/nation-world/ohio-secretary-of-state-elect-voices-concerns-after-voter-id-measure-passes-allison-russo-abc-investigates-constitution-issue-3-representative-ohio-supreme-court-legal-action-questions",
+        "https://abc6onyourside.com/news/election/ohio-secretary-of-state-elect-voices-concerns-after-voter-id-measure-passes-allison-russo-abc-investigates-constitution-issue-3-representative-ohio-supreme-court-legal-action-questions",
+        "https://ohiohouse.gov/assets/press-releases/143284/files/39815.pdf",
+        "https://kutv.com/news/nation-world/ohio-secretary-of-state-elect-voices-concerns-after-voter-id-measure-passes-allison-russo-abc-investigates-constitution-issue-3-representative-ohio-supreme-court-legal-action-questions",
+        "https://www.ohiohouse.gov/members/david-thomas/news/rep-russo-raises-concerns-after-ohio-voter-data-shared-with-federal-government-142449"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

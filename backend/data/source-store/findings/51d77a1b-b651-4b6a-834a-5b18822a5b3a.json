@@ -1366,6 +1366,28 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c306add46a4982f8550c1f03f414645c02e40bcbe9caa87bf1a13056abbe138c",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2013/hb1675",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1675-2013",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The bill page lists SCHLOSSBERG among the sponsors of House Bill 1675 of 2013, a bill of the Pennsylvania House. The bill was introduced on 2013-09-09. It strikes the rule that every voter show proof of identification, which the struck definition says is a document that \"shows a photograph of the individual\", and asks for ID only from people who vote in a district for the first time: photo ID or, without one, a paper such as a utility bill or bank statement.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1577,6 +1599,36 @@
       "found": 1,
       "at": "2026-12-27T07:22:22.000Z",
       "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Michael Schlossberg\" Pennsylvania house of representatives official campaign website issues priorities",
+        "search: \"Michael Schlossberg\" Pennsylvania house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Michael Schlossberg\" Pennsylvania house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ballotpedia.org/Michael_Schlossberg",
+        "https://inquirer.com/politics/election/inq2/pennsylvania-philadelphia-2024-general-election-voter-guide-candidates-ballot-20241003.html",
+        "https://www.branch.vote/races/2026-pennsylvania-general-election--pa-state-state-representative-pa-state-house-132/candidates/michael-harry-schlossberg",
+        "https://votesmart.org/candidate/biography/133414/",
+        "https://www.pavoterservices.pa.gov/ElectionInfo/CandidateInfo.aspx?ID=21381",
+        "https://picso101.sci.pitt.edu/CivicWatch/who/19409660?topic=2",
+        "https://bluevoterguide.org/es/PA/candidate_Michael_Schlossberg/39972",
+        "https://app.legiplex.com/profile/michael-schlossberg-15645/legislation?page=18",
+        "https://www.billtrack50.com/public/scorecard/legislator/_d73C72Hl0mX7rbfipHCsQ/17611/embed",
+        "https://pahouse.com/Schlossberg/NewsCenter",
+        "https://www.pahouse.com/Schlossberg/NewsCenter/?pg=2",
+        "https://archives.house.state.pa.us/people/member-biography?ID=2458",
+        "https://lehighdemocrats.org/wp-content/uploads/2024/01/Mike-Schlossberg-Bio.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
     }
   ]
 }

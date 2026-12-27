@@ -3339,6 +3339,50 @@
           "sha256": "eac6992c8968c3fc27503d4a1523a35ed6469b647570341ed01f10c1b0a53379"
         }
       }
+    },
+    {
+      "id": "c92e5ad8fea5e2039e6f1183d299a17519885be5f84fb7bde3d4e909831485ba",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3003&session=119&summary=B",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3003-2011",
+      "act": "sponsor",
+      "motion": "co sponsor, 2010-12-07_Introduced",
+      "note": "Printed as 'Ralph Norman'. Older act found in step 15 from the session files on this Mac; changes no rung.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1f21037047a027b61b34ece6f5a44fb2b02190dfd34b268c4631d17bae1c4937",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/sess119_2011-2012/bills/3003.htm",
+      "date": "2011-01-26",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3003-2011",
+      "act": "yea",
+      "motion": "Passage of Bill [version voted: 2011-01-26_Introduced]",
+      "note": "Printed as 'Ralph Norman', tally 74-45. Older act found in step 15 from the session files on this Mac; changes no rung.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

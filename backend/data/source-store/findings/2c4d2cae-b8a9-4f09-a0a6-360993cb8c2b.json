@@ -130,6 +130,28 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "98cec8bfe6275ebbefa11b8e7d6c111b12a4f284ef0607308cf8635c20144713",
+      "kind": "record",
+      "url": "https://legiscan.com/NC/rollcall/S250/id/894850",
+      "date": "2019-10-02",
+      "date_precision": "day",
+      "instrument_id": "NC-S-250-2019",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (55-49).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -176,6 +198,37 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Raymond Smith\" North Carolina Congress official campaign website issues priorities",
+        "search: \"Raymond Smith\" North Carolina Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Raymond Smith\" North Carolina Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.localcandidates.org/politicians/raymond-smith-jr/about",
+        "https://www.pbs.org/video/raymond-smith-jr-democratic-candidate-for-ncs-3rd-congressional-district-fwbnvx/",
+        "https://www.carolinajournal.com/wp-content/uploads/2026/10/PRESS-RELEASE_-ICYMI-10.19.26.pdf",
+        "https://www.yahoo.com/news/articles/smith-secures-district-3-primary-124514808.html",
+        "https://rollcall.com/2026/10/27/north-carolina-raymond-smith-greg-murphy/",
+        "https://www.notus.org/2026-election/congressional-black-caucus-pac-endorses-raymond-smith-north-carolina",
+        "https://secure.actblue.com/donate/rsnc-calltime",
+        "https://www.dailykos.com/stories/2026/4/9/2376142/-CBC-Roundup-Raymond-Smith-for-NC-3-the-most-important-person-is-the-voter",
+        "https://ballotpedia.org/Raymond_Smith_Jr.",
+        "https://www.localcandidates.org/politicians/raymond-smith-jr",
+        "https://branch.vote/races/2026-north-carolina-general-election-nc-state-us-representative-nc-congressional-3/candidates/raymond-smith",
+        "https://www.ballotready.org/people/raymond-e-smith-jr",
+        "https://votevets.org/candidates/ray-smith",
+        "https://www.predictionedge.com/elections/profile/raymond-smith-jr/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

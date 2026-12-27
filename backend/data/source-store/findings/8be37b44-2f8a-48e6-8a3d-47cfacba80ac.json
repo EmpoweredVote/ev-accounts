@@ -1,6 +1,29 @@
 {
   "politician_id": "8be37b44-2f8a-48e6-8a3d-47cfacba80ac",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b59dbf866a1eec7b14651955d83dfbbe61e0b0375324c4b6325caf679280a4cd",
+      "kind": "record",
+      "url": "https://legiscan.com/LA/rollcall/SB436/id/1447880",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "instrument_id": "LA-SB-436-2024",
+      "act": "yea",
+      "motion": "House final passage",
+      "note": "Voted Yes (68-26), as a Louisiana House member.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -58,6 +81,34 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Stephanie Hilferty\" Louisiana Public Service Commission official campaign website issues priorities",
+        "search: \"Stephanie Hilferty\" Louisiana Public Service Commission candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Stephanie Hilferty\" Louisiana Public Service Commission \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://pelicanpolicy.org/xumv",
+        "https://guides.vote/wp-content/uploads/2026/08/Louisiana-PSC-District-1-Guide-2026.pdf",
+        "https://ballotpedia.org/Stephanie_Hilferty",
+        "https://www.ballotready.org/people/stephanie-hilferty",
+        "https://lailluminator.com/2026/02/09/hilferty-enters-public-service-commission-race/",
+        "https://www.wwno.org/politics/2026-10-23/public-service-commission-candidate-has-received-more-than-100k-from-state-regulated-utilities",
+        "https://www.wwno.org/politics/2026-06-27/louisiana-election-results-hilferty-wins-psc-runoff-cao-edges-schroder-in-bese-republican-race",
+        "https://www.wbrz.com/news/state-representative-stephanie-hilferty-announces-candidacy-for-louisiana-public-service-commission-district-1",
+        "https://www.votervoice.net/iframes/LACAG/Scorecard/Pdf/61323",
+        "https://news.ballotpedia.org/2026/07/14/louisiana-enacts-20-election-bills-during-2026-session-including-new-congressional-maps-and-voter-id-changes/",
+        "https://www.sos.la.gov/OurOffice/PublishedDocuments/06.08.26BillSigning.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

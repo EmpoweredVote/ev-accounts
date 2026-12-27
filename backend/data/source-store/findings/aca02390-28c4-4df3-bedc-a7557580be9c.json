@@ -332,6 +332,28 @@
           "sha256": "9a4c78444f2f9b0efd6fed004007529765f597410c4f62db47e51cd77303efb0"
         }
       }
+    },
+    {
+      "id": "9d57fd6028069b269836ff3c0bd3c4395968d46fb5c349601b23ba3e1700b1fa",
+      "kind": "record",
+      "url": "https://legiscan.com/MO/bill/SB983/2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-983-2026",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The only sponsor, as a Missouri state senator.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 22",
+        "fetched_at": "2026-12-27T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

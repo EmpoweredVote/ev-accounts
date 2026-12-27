@@ -2289,6 +2289,28 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "06d10f072715e6c803c23ff31dc019150b9f1de2a30f9dee378d36d148eee859",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_129/legislation/hb159/actions/",
+      "date": "2011-03-23",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-159-2011",
+      "act": "yea",
+      "motion": "Passed [version voted: 01_RH]",
+      "note": "Printed as 'Troy Balderson', tally 57-38. Older act found in step 15 from the session files on this Mac; changes no rung.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

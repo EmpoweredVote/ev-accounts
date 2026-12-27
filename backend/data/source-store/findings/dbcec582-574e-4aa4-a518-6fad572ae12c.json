@@ -188,6 +188,26 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "da074391c18a45a47f8b9f2363d2f816e7b941972c42fa73e365752e52225efe",
+      "kind": "own-words",
+      "url": "https://www.keishaforgovernor.com/news/keisha-lance-bottoms-announces-democracy-first-agenda-to-protect-georgians-voting-rights",
+      "date": "2026-05-13",
+      "date_precision": "day",
+      "passage": "expanding acceptable voter ID",
+      "note": "Own campaign press release.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -259,6 +279,45 @@
       "found": 1,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Keisha Bottoms\" Georgia Governor official campaign website issues priorities",
+        "search: \"Keisha Bottoms\" Georgia Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Keisha Bottoms\" Georgia Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.dailysignal.com/?p=225019",
+        "https://dailysignal.com/2026/08/26/georgia-gubernatorial-candidates-election-security",
+        "https://www.keishaforgovernor.com/news/keisha-lance-bottoms-announces-democracy-first-agenda-to-protect-georgians-voting-rights",
+        "https://www.ajc.com/politics/2026/09/bottoms-warns-against-potential-gop-post-election-power-grab/",
+        "https://www.ajc.com/politics/2026/05/did-republicans-just-hand-keisha-lance-bottoms-a-ticket-to-november/",
+        "https://ajc.com/news/atlanta-news/former-mayor-bottoms-concerned-about-voting-rights-ahead-of-midterms/NENH6SACKFG7DBGYRXRPTTFEKE",
+        "https://www.axios.com/2021/04/06/atlanta-mayor-bottoms-executive-order-georgia-voting",
+        "https://www.atlantaga.gov/Home/Components/News/News/13671/672",
+        "https://www.theroot.com/atlanta-mayor-keisha-lance-bottoms-moves-to-counter-geo-1846634467",
+        "https://pbs.org/newshour/politics/keisha-lance-bottoms-wins-democratic-nomination-for-georgia-governor",
+        "https://www.fox5atlanta.com/news/keisha-lance-bottoms-georgia-governor-candidate-profile",
+        "https://www.keishaforgovernor.com/",
+        "https://www.keishaforgovernor.com/bio",
+        "https://www.keishaforgovernor.com/issues",
+        "https://www.keishaforgovernor.com/record",
+        "https://www.keishaforgovernor.com/news",
+        "https://www.keishaforgovernor.com/news/keisha-lance-bottoms-joins-latino-leaders-to-emphasize-the-stakes-of-the-election",
+        "https://www.keishaforgovernor.com/news/jon-ossoff-urges-georgians-to-vote-for-bottoms-for-governor-highlighting-democratic-unity",
+        "https://www.keishaforgovernor.com/news/on-friday-keisha-campaigns-in-albany-tifton-and-perry-ahead-of-the-first-weekend-of-early-voting",
+        "https://www.keishaforgovernor.com/news/video-president-barack-obama-encourages-georgians-to-vote-for-keisha-lance-bottoms-for-governor",
+        "https://www.keishaforgovernor.com/news/bottoms-on-jacksons-threats-to-militarize-the-election",
+        "https://www.keishaforgovernor.com/news/icymi-bottoms-leads-the-fight-for-voting-rights-during-our-rights-our-future-tour"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

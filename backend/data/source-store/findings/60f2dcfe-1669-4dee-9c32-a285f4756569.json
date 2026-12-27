@@ -40,6 +40,28 @@
         "fetched_at": "2026-12-27T02:39:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2390084d3620cc6d8e61cefcb324ccd6c575c7942a45ccd4200110df91849e03",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2006/roll459.xml",
+      "date": "2006-09-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4844-2005",
+      "act": "yea",
+      "motion": "On Passage",
+      "note": "Voted Yes (228-196), as a member of the U.S. House from Illinois.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -99,6 +121,34 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Melissa Bean\" Illinois Congress official campaign website issues priorities",
+        "search: \"Melissa Bean\" Illinois Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Melissa Bean\" Illinois Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.dailyherald.com/20260228/us-congress-politics/melissa-l-bean-2026-candidate-for-the-8th-congressional-district/",
+        "https://news.wttw.com/node/55084",
+        "https://ballotpedia.org/Melissa_Bean",
+        "https://www.accessliving.org/?p=27539",
+        "https://www.jacpac.org/candidates/melissa-bean",
+        "https://www.webharvest.gov/congress112th/20121211214342/http://womenincongress.house.gov/member-profiles/profile.html?intID=9",
+        "https://webarchive.library.unt.edu/web/20090831045854/http:/www.house.gov/bean/bean_news_pressreleasearchive.shtml",
+        "https://webarchive.library.unt.edu/web/20090131080554/http:/www.house.gov/bean/bean_contact.shtml",
+        "https://www.webharvest.gov/congress110th/20081125181123/http:/www.house.gov/bean/bean_contact.shtml",
+        "https://legilist.com/legislator/b001253",
+        "https://grokipedia.com/page/Melissa_Bean"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

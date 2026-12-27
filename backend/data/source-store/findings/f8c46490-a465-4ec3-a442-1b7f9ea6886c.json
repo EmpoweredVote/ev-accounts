@@ -1,6 +1,27 @@
 {
   "politician_id": "f8c46490-a465-4ec3-a442-1b7f9ea6886c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2e3643f04a92c7a547dd24587e3890fde139df53d05cca30c2156d4538302fae",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2013-03-18/content-3340-us-supreme-court-hear-prop-200-case",
+      "date": "2013-03-18",
+      "date_precision": "day",
+      "passage": "It’s really no protection to have an honor system where you have to rely on someone’s signature",
+      "note": "Said at a rally, days before arguing for Arizona at the U.S. Supreme Court (the page: \"Horne will argue Arizona's case in front of the Supreme Court\") for the rule that asks for proof of citizenship with the federal registration form. The words go on: \"If someone's willing to vote fraudulently, he's going to be willing to sign falsely.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 24",
+        "fetched_at": "2026-12-27T07:10:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -64,6 +85,40 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Tom Horne\" Arizona Superintendent of Public Instruction official campaign website issues priorities",
+        "search: \"Tom Horne\" Arizona Superintendent of Public Instruction candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Tom Horne\" Arizona Superintendent of Public Instruction \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://electtomhorne.com",
+        "https://www.azed.gov/office-communications",
+        "https://azed.gov/sites/default/files/HORNE%202025%20STATE%20OF%20EDUCATION%20SPEECH.pdf",
+        "https://www.azed.gov/communications/azed-news-horne-state-education-speech-calls-expanded-school-safety-program-after",
+        "https://azed.gov/node/27963",
+        "https://www.abc15.com/news/political/elections/tom-horne-lays-out-priorities-if-elected-state-superintendent-of-public-instruction",
+        "https://www.azfamily.com/2026/01/21/arizona-schools-chief-eyes-more-campus-police-eliminating-dei-annual-address/?outputType=amp",
+        "https://news.yahoo.com/tom-horne-heres-plan-raise-130059122.html",
+        "https://www.ballotready.org/people/tom-horne",
+        "https://azpbs.org/horizon/2013/10/voter-registration-2/",
+        "https://www.azcleanelections.gov/arizona-elections/voter-education-guide/general-text-intro",
+        "https://guides.vote/wp-content/uploads/2026/08/Arizona-Secretary-of-State-Guide_2026.pdf",
+        "https://ballotpedia.org/Arizona_Attorney_General_election,_2018_(August_28_Republican_primary)",
+        "https://kjzz.org/content/4515/ag-asks-federal-commission-let-arizona-check-voter-citizenship",
+        "https://electtomhorne.com/",
+        "https://electtomhorne.com/blog",
+        "https://electtomhorne.com/media-tool-box"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
     }
   ]
 }

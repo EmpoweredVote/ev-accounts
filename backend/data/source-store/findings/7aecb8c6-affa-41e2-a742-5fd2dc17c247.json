@@ -163,6 +163,27 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "480772b88db592ae3f92052108ee616b215f4a1058249f7732cf7cac96d44cd1",
+      "kind": "own-words",
+      "url": "https://www.cityandstateny.com/sponsors/sponsor-content/2026/09/congressional-candidate-cait-conley-pledges-rein-monopoly-utility-companies/416206/",
+      "date": "2026-09-24",
+      "date_precision": "day",
+      "passage": "the SAVE Act is just another voter suppression tool",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Interview as a candidate for the U.S. House.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -218,6 +239,39 @@
       "found": 3,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Cait Conley\" New York Congress official campaign website issues priorities",
+        "search: \"Cait Conley\" New York Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Cait Conley\" New York Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://caitconley.com/policy/",
+        "https://caitconley.com/",
+        "https://www.wamc.org/news/2026-11-02/election-2026-ny-17-cait-conley-conversation",
+        "https://www.cityandstateny.com/sponsors/sponsor-content/2026/09/congressional-candidate-cait-conley-pledges-rein-monopoly-utility-companies/416206/",
+        "https://www.fox5ny.com/news/ny-cait-conley-mike-lawler-profile-midterms-election-politics",
+        "https://www.nextgov.com/people/2025/03/former-election-security-official-announces-run-congress-new-york/403980",
+        "https://www.localcandidates.org/politicians/cait-conley/positions",
+        "https://emilyslist.org/candidate/cait-conley/",
+        "https://www.branch.vote/races/2026-new-york-general-election-ny-state-us-representative-ny-congressional-17/candidates/cait-conley",
+        "https://caitconley.com/wp-content/uploads/2026/04/Get-The-Facts.pdf",
+        "https://caitconley.com/wp-content/uploads/2026/06/Conley-Get-The-Facts.pdf",
+        "https://riverjournalonline.com/around-town/politics/meet-the-ny-17-democratic-candidates-cait-conley/303786/",
+        "https://votevets.org/candidates/cait-conley",
+        "https://caitconley.com/news/",
+        "https://caitconley.com/media/",
+        "https://caitconley.com/ny-democratic-nominee-cait-conley-voters-reject-dysfunction/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

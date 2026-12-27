@@ -423,6 +423,28 @@
         "fetched_at": "2026-12-24T13:59:52Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c3d333712128e841eaa0203480040b0fd55d91efccebf6d6a708ceebdb229e84",
+      "kind": "record",
+      "url": "https://www.gov.ca.gov/2024/09/29/governor-newsom-issues-legislative-update-9-29-24/",
+      "date": "2024-09-29",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1174-2024",
+      "act": "signed",
+      "motion": "Signed",
+      "note": "The governor's own list of bills signed, September 29, 2024: \"SB 1174 by Senator Dave Min – Elections: voter identification\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 25",
+        "fetched_at": "2026-12-27T10:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

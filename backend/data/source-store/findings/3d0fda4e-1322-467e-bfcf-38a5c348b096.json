@@ -979,6 +979,28 @@
           "sha256": "304cc1e83384fff1a62010f6e8f309b61266e535df5f9dc31e1c642a306597b5"
         }
       }
+    },
+    {
+      "id": "d278ec23899cfdf4fa09ef78c92c40170f5fe3055196955f2e5922ed6e722415",
+      "kind": "record",
+      "url": "https://legiscan.com/MO/bill/SB780/2022",
+      "date": "2021-12-01",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-780-2022",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan MO 2022 Regular Session SB780: Mike Moon is listed as a primary sponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

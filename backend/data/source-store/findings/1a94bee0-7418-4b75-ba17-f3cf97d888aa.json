@@ -691,6 +691,28 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e3723253789d7bd95c19a69f4502217bdd39a1ec9f469f86bea5d223db152a22",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=HB1005",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1005-2017",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The history page lists the authors: Israel, Hernandez, Thompson (Senfronia), Anchía; and the co-authors: Allen, Arévalo, Bernal, Blanco, Davis (Yvonne), Gervin-Hawkins, Lucio III, Ortega, Perez, Raymond, Reynolds, Rodriguez (Eddie), Rose, Wu. All were Texas House members. Filed on 2017-01-12. The bill strikes the photo ID rule. A voter shows the voter registration certificate; a voter without it signs a statement and shows other proof, such as a utility bill or bank statement.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

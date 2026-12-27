@@ -595,10 +595,21 @@ def by_print(texts):
     return [L[0]] + [dict(t, type='Amended') if t.get('type') == 'Introduced' and t['state_link'] != L[0]['state_link'] else t for t in L[1:]]
 
 
+ME_ITEM = re.compile(r'(?i)(?:mainelegislature\.org|legislature\.maine\.gov)/.*[?&]item=(\d+)')
+
+
+def maine_items(texts):
+    """Maine lists the bill as filed as item 1 and each amendment or later paper as item 2 and up, and Open States calls all of them Introduced."""
+    n = [ME_ITEM.search(t['state_link']) for t in texts]
+    if not texts or not all(n): return texts
+    L = sorted(zip((int(m[1]) for m in n), texts), key=lambda x: x[0])
+    return [dict(t, type=f'Item {i}, not as filed') if i > 1 and t.get('type') == 'Introduced' else t for i, t in L]
+
+
 def wanted(texts, version):
     """The listed text to read: the version asked for, else the enrolled or chaptered one, else the latest."""
     texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky, Colorado and Pennsylvania list them beside the bill's versions, last
-    texts = by_print(texts)
+    texts = maine_items(by_print(texts))
     if texts and all(HI_NAME.search(t['state_link']) for t in texts):
         texts = [dict(t, type=f'{m[2].upper()}D{m[3]}') if (m := HI_NAME.search(t['state_link']))[2] else t for t in sorted(texts, key=hawaii_order)]
         if (version or '').lower() == 'introduced':

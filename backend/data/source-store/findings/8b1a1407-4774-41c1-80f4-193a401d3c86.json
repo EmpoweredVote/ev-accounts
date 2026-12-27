@@ -632,6 +632,28 @@
         "fetched_at": "2026-12-24T05:07:46Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3788a3d507357223aae51ff3f8cfce5f48f95daf992ef346188e310b7a7e0870",
+      "kind": "record",
+      "url": "http://journals.senate.texas.gov/sjrnl/85r/pdf/85RSJ05-29-F.PDF",
+      "date": "2017-06-01",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-5-2017",
+      "act": "signed",
+      "motion": "Signed by Governor",
+      "note": "Texas Senate Journal, regular session of 2017, page 4244: \"SIGNED BY GOVERNOR June 1, 2017\", and SB 5 is the first bill of that list. Greg Abbott was governor of Texas on that day. The law: a voter without photo ID may vote after signing a declaration of what kept the voter from getting one and showing another paper, such as a utility bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 25",
+        "fetched_at": "2026-12-27T10:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

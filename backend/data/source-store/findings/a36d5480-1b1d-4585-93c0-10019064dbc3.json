@@ -105,6 +105,28 @@
         "fetched_at": "2026-12-27T03:29:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "9e2deee97cb1e040972fdd5f348857d9f4832777ce9face8d01daa31049441d6",
+      "kind": "record",
+      "url": "https://legiscan.com/OK/rollcall/SB692/id/134682",
+      "date": "2009-04-08",
+      "date_precision": "day",
+      "instrument_id": "OK-SB-692-2009",
+      "act": "yea",
+      "motion": "House Third Reading",
+      "note": "Voted Yes (69-30), as an Oklahoma House member. LegiScan lists T. W. Shannon as Tahrohon Shannon.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -149,6 +171,34 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"T. Shannon\" Oklahoma Lieutenant Governor official campaign website issues priorities",
+        "search: \"T. Shannon\" Oklahoma Lieutenant Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"T. Shannon\" Oklahoma Lieutenant Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.news9.com/politics/former-house-speaker-t-w-shannon-announces-run-for-oklahoma-lieutenant-governor",
+        "https://www.kgou.org/2026-01-19/former-house-speaker-jumps-into-lieutenant-governors-race",
+        "https://www.kgou.org/politics-and-government/2026-06-03/who-is-running-to-be-oklahomas-next-lieutenant-governor",
+        "https://www.news9.com/oklahoma-elections/oklahoma-lieutenant-governor-race-guide-shannon-forbes",
+        "https://m.bartlesvilleradio.com/pages/news/493722026/t-wshannon-highlights-trump-endorsement-and-policy-priorities-on-community-connection",
+        "https://mccarvillereport.com/?p=63235",
+        "https://okcfox.com/news/local/tw-shannon-focused-on-jobs-economic-growth-after-elected-as-lieutenant-governor",
+        "https://www.ballotready.org/people/t-w-shannon-ada642a3-87d0-4186-b960-4cddfe253f5f",
+        "https://ballotpedia.org/T.W._Shannon",
+        "https://wtop.com/news/2026/06/t-shannon-wins-republican-nomination-for-lieutenant-governor-in-oklahoma",
+        "https://www.news9.com/oklahoma-elections/tw-shannon-school-choice-oklahoma-lieutenant-governor-race"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

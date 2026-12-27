@@ -66,6 +66,56 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9c064e334223e35e7b53b9af3aec0971dec44b6250cb1a1bb7616fd5f77f856d",
+      "kind": "record",
+      "url": "https://legiscan.com/IA/rollcall/HF2501/id/1678374",
+      "date": "2026-04-07",
+      "date_precision": "day",
+      "instrument_id": "IA-HF-2501-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (63-29).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cc7f5f37cd66c0682dbb88d7e55f4b69a1cc4dec27afd243a3ca41c9aa422f4d",
+      "kind": "record",
+      "url": "https://legiscan.com/IA/rollcall/HF954/id/1528879",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "IA-HF-954-2025",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (65-31).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -110,6 +160,31 @@
       "found": 1,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Lindsay James\" Iowa Congress official campaign website issues priorities",
+        "search: \"Lindsay James\" Iowa Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Lindsay James\" Iowa Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.pbs.org/video/iowa-press-debates-2nd-congressional-district-st6rnw/",
+        "https://justfacts.votesmart.org/candidate/biography/180303/lindsay-james",
+        "https://ballotpedia.org/Lindsay_James",
+        "https://emilyslist.org/candidate/lindsay-james/",
+        "https://www.givegreen.com/candidates/lindsay-james",
+        "https://www.ballotready.org/people/lindsay-james",
+        "https://ground.news/article/state-representative-lindsay-james-announces-run-for-iowas-2nd-congressional-district",
+        "https://www.iowapublicradio.org/political-news/2025-08-19/democrat-lindsay-james-congress-iowa-2nd-district"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

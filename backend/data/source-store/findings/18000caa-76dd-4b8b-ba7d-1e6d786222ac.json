@@ -1210,6 +1210,50 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "17eed398a4a249735bd365545b8cbeafba5a79c111183f758178eda6ba96cabf",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/bill/SB442/2025",
+      "date": "2025-03-14",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-442-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan PA 2025-2026 Regular Session SB442: Jay Costa is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e125721e6a0b3763fcb333b5ab90cc48450592f721a631d076ed1676d9770dd7",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/bill/SB953/2023",
+      "date": "2023-10-13",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-953-2023",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan PA 2023-2024 Regular Session SB953: Jay Costa is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

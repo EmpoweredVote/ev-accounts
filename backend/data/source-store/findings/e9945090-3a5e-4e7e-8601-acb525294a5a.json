@@ -453,6 +453,26 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "94c6771e0c1770d58edfab9699925e969b001f5f156c9ac5eaefb3b28bd3325c",
+      "kind": "own-words",
+      "url": "https://www.votebeat.org/wisconsin/2026/10/29/david-crowley-tom-tiffany-differ-on-election-platform/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "Crowley called voter ID an “extreme barrier” in low-income communities and communities of color",
+      "note": "The report reads: Crowley called voter ID an \"extreme barrier\" in low-income communities and communities of color. Quoted by the reporter of an article on both candidates for governor (2026-10-29); the words themselves are of 2020.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -536,6 +556,41 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"David Crowley\" Wisconsin Governor official campaign website issues priorities",
+        "search: \"David Crowley\" Wisconsin Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"David Crowley\" Wisconsin Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://crowleyforwi.com/plan",
+        "https://www.crowleyforwi.com/Plan",
+        "https://urbanmilwaukee.com/pressrelease/crowley-releases-badger-basics-a-governing-framework-built-on-affordability-care-and-opportunity/",
+        "https://www.wpr.org/news/governor-candidate-david-crowley-data-centers-budget-surplus-elections",
+        "https://spectrumnews1.com/wi/milwaukee/news/2026/10/20/david-crowley-wisconsin-governor-race",
+        "https://fox6now.com/news/david-crowley-joins-race-wisconsin-governor",
+        "https://fox11online.com/news/state/david-crowley-plans-wisconsin-governor-first-term-priorities-day-after-election",
+        "https://www.yahoo.com/news/articles/david-crowley-latest-democrat-jumping-152639667.html",
+        "https://www.aarp.org/states/wisconsin/crowley-tiffany-governor-2026-q-and-a/",
+        "https://wisconsinwatch.org/es/2026/10/El-candidato-a-gobernador-de-Wisconsin--Crowley-Tiffany--responde-a-las-preguntas-de-los-lectores.-Elecciones/",
+        "https://urbanmilwaukee.com/2026/10/07/your-right-to-know-where-candidates-for-governor-stand-on-open-government/",
+        "https://wisconsinwatch.org/?p=1321266",
+        "https://wisconsinwatch.org/2026/10/wisconsin-governor-candidates-crowley-tiffany-election-administration-differences/",
+        "https://www.votebeat.org/wisconsin/2026/10/29/david-crowley-tom-tiffany-differ-on-election-platform/",
+        "https://www.wuwm.com/2026-august-primary-wisconsin-governor-race-candidates",
+        "https://www.wpr.org/politics/wisconsin-democrats-push-automatic-voter-registration",
+        "https://www.dailywire.com/news/wisconsin-blocks-election-clerks-from-checking-voters-immigration-status",
+        "https://www.crowleyforwi.com/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

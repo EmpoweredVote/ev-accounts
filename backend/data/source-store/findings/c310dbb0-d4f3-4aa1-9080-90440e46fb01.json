@@ -1485,6 +1485,32 @@
           "sha256": "72dc33db7a57ec880d4801a0558d6888368e2a8251f1c13ba8f1e4d3e6afaf8c"
         }
       }
+    },
+    {
+      "id": "0afba07d7fb0632883fa775dddfd8373a645e85e558c3fa2721298509b53c76d",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/991/Vote/SenateVote_h00991e1008.PDF",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "FL-H-991-AMDT-305574-2026",
+      "act": "yea",
+      "motion": "Senate, amendment 305574 to amendment 903278, second reading: failed",
+      "against_bill": true,
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "Florida Senate vote sheet, sequence 8, 2026-03-11, yeas 12, nays 24, not voting 3: \"Smith-17\" Y. A No was a vote to keep the shorter list of photo IDs in the pending text of HB 991; a Yes was a vote to keep student and retirement center cards on the list.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 23",
+        "fetched_at": "2026-12-27T14:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

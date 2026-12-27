@@ -81,6 +81,26 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1511d5b75fe20bdf017b625a47f320d659f883e660fb9895ba7648d08f8c7198",
+      "kind": "own-words",
+      "url": "https://teixeiraforcongress.com/issues/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Make sure only U.S. citizens vote in elections and make it impossible to cheat.",
+      "note": "Own campaign page. The page has no date; it is the page of the 2026 race, so it is read as words of 2026.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -140,6 +160,30 @@
       "found": 3,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mark Teixeira\" Texas Congress official campaign website issues priorities",
+        "search: \"Mark Teixeira\" Texas Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Mark Teixeira\" Texas Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ballotpedia.org/Mark_Teixeira",
+        "https://www.ballotready.org/people/mark-teixeira",
+        "https://sanantonioreport.org/profile/mark-teixeira-2026-candidate-for-texas-21st-congressional-district/",
+        "https://www.kut.org/politics/2026-10-21/austin-tx-21-congressional-district-election-teixeira-hook-2026",
+        "https://branch.vote/races/2026-texas-general-election-tx-state-us-representative-tx-congressional-21/candidates/mark-teixeira",
+        "https://www.localcandidates.org/politicians/mark-teixeira/about",
+        "https://teixeiraforcongress.com/issues/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

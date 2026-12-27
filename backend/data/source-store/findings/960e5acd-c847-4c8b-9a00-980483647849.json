@@ -5649,6 +5649,28 @@
           "sha256": "20843de8b311d233774285e1fb6f9ef96a2695d04f127d50d8adca5074922a21"
         }
       }
+    },
+    {
+      "id": "1da6fda2d3b537474ed3942d1f1bbbcf3284bd426fd41c71c788d3556b522c5c",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB1748/2013",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1748-2013",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "Joined as a sponsor of U.S. House Bill 1748 (2013). In any state that asks for ID, voters could sign a sworn statement of who they are instead of showing a document, and would get a regular ballot. So photo ID would not be required. The bill says: \"the State shall permit the individual to meet the requirement ... by presenting the appropriate State or local election official with a sworn written statement, signed by the individual under penalty of perjury\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

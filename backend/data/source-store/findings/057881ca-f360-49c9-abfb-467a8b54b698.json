@@ -177,6 +177,28 @@
         "fetched_at": "2026-12-27T04:10:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7e8b886366aba599818386209377de7c2132f9617c85e14f7ec58089a9c450a8",
+      "kind": "record",
+      "url": "https://legiscan.com/WY/rollcall/HB0156/id/1502410",
+      "date": "2025-02-28",
+      "date_precision": "day",
+      "instrument_id": "WY-HB-156-2025",
+      "act": "yea",
+      "motion": "Senate 3rd Reading",
+      "note": "Voted Yes (26-4), as a Wyoming state senator.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -221,6 +243,34 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Eric Barlow\" Wyoming Governor official campaign website issues priorities",
+        "search: \"Eric Barlow\" Wyoming Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Eric Barlow\" Wyoming Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.barlowforwyo.com/positions",
+        "https://projects.wyofile.com/election-guide-2026/candidates/barlow-eric/",
+        "https://ballotpedia.org/Eric_Barlow",
+        "https://www.ballotready.org/people/eric-barlow",
+        "https://wyofile.com/sen-eric-barlow-will-run-for-wyoming-governor/",
+        "https://www.yahoo.com/news/articles/sen-eric-barlow-announces-run-015100458.html",
+        "https://www.newslj.com/barlow-says-voters-not-state-gop-should-decide-primary",
+        "https://cowboystatedaily.com/2026/08/20/no-closet-democrats-didnt-nominate-republican-barlow-for-gov-politicos-say/",
+        "https://www.pbs.org/video/vote-2026-wyoming-governor-debate-lqmzmb/",
+        "https://www.barlowforwyo.com/",
+        "https://www.barlowforwyo.com/setting-the-record-straight"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

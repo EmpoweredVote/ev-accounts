@@ -1002,6 +1002,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fdbbf69c25dd400faa58a7b11cc68ed403d3e414a28af83af730e6c897ef068e",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb0462f.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-462-2026",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "Joined as a sponsor of Maryland House Bill 462 (2026). Every in-person voter must show photo ID. A voter without it gets a provisional ballot, but the bill does not say that ballot goes uncounted if ID is never shown. The bill says: \"A VALID GOVERNMENT–ISSUED PHOTO IDENTIFICATION; OR ... A VALID NON–GOVERNMENT–ISSUED PHOTO IDENTIFICATION; AND\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

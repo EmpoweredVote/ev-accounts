@@ -694,6 +694,28 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9e498dc328bdf946898f6b166721c8bb78e632ff24c38ac44f9d508e82fddc33",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10471/Overview",
+      "date": "2023-05-31",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-443-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (13-8).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -723,6 +745,37 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Nicole Cannizzaro\" Nevada Attorney General of Nevada official campaign website issues priorities",
+        "search: \"Nicole Cannizzaro\" Nevada Attorney General of Nevada candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Nicole Cannizzaro\" Nevada Attorney General of Nevada \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ballotpedia.org/Nicole_Cannizzaro",
+        "https://thenevadaindependent.com/article/2026-nevada-election-guide",
+        "https://thenevadaindependent.com/article/where-do-nevada-attorney-general-candidates-stand-on-the-issues",
+        "https://www.fox5vegas.com/2026/10/13/got-minute-nicole-cannizzaro-talks-public-safety-voting-rights-affordability-attorney-general-race/",
+        "https://emilyslist.org/candidate/nicole-cannizzaro/",
+        "https://news.ballotpedia.org/2026/09/14/nevada-attorney-generals-role-in-suing-the-federal-government-a-major-theme-in-election-between-nicole-cannizzaro-d-and-adriana-guzman-fralick-r/",
+        "https://ballotpedia.org/Nevada_Attorney_General_election,_2026",
+        "https://thenevadaindependent.com/article/democratic-attorney-general-primary-is-a-battle-over-rich-donors-and-resumes",
+        "https://lasvegassun.com/news/2026/jun/25/nevada-abortion-rights-advocates-say-question-6-is/",
+        "https://thenevadaindependent.com/article/to-sue-or-not-to-sue-legal-fights-against-feds-a-major-theme-in-attorney-general-race",
+        "https://dems.ag/?p=7756",
+        "https://lasvegassun.com/news/2025/jul/15/cannizzaro-announces-bid-for-nevada-attorney-gener/",
+        "https://www.2news.com/news/looking-at-the-two-democratic-candidates-for-nevada-attorney-general/article_afcaeb72-2909-47d0-b231-56081e1f6d8c.html",
+        "https://giffords.org/candidates/nicole-cannizzaro/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

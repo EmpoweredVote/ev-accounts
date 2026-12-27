@@ -934,6 +934,50 @@
         "fetched_at": "2026-12-22T19:23:19.939Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "63cf03205bd0f646891a2c6ad672eea0edeefc1fdd609f465d39307b925f3b33",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB1059/2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1059-2021",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a co-sponsor, as a U.S. House member from Texas.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2255831764a2dbe447b8355d28775cf9325b82896524dbfef87d36742e6e063e",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2024/roll345.xml",
+      "date": "2024-07-10",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8281-2024",
+      "act": "nay",
+      "motion": "On Passage",
+      "note": "Voted No (221-198), as a member of the U.S. House from Texas.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -950,6 +994,32 @@
       "found": 11,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Colin Allred\" Texas Congress official campaign website issues priorities",
+        "search: \"Colin Allred\" Texas Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Colin Allred\" Texas Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://colinallred.com/?p=1222",
+        "https://colinallred.com",
+        "https://voterguide.dallasnews.com/2018-primary/candidates/207",
+        "https://voterguide.dallasnews.com/2020-general/candidates/1353",
+        "https://voterguide.dallasnews.com/2024-primary/candidates/3845",
+        "https://voterguide.dallasnews.com/2024-general/candidates/4251",
+        "https://dallasnews.com/voter-guide/2024-primary/candidate/144/colin-allred",
+        "https://dallasnews.com/voter-guide/2024-general/candidate/144/colin-allred",
+        "https://colinallred.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

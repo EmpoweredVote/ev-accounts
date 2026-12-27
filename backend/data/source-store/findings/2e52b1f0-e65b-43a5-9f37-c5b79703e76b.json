@@ -41,6 +41,27 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1736e32954c17db41279a6f36bfa7a858898225023b3be4eb5204c607c2a07b1",
+      "kind": "own-words",
+      "url": "https://stigallforcongress.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I also support the SAVE Act to ensure only American citizens can vote in federal elections.",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Own campaign page. The page has no date; it is the page of the 2026 race, so it is read as words of 2026.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -100,6 +121,37 @@
       "found": 1,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Chris Stigall\" Missouri Congress official campaign website issues priorities",
+        "search: \"Chris Stigall\" Missouri Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Chris Stigall\" Missouri Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.kcur.org/politics-elections-and-government/2026-11-24/chris-stigall-is-missouris-new-6th-district-representative-this-is-what-he-wants-to-focus-on",
+        "https://www.kcur.org/politics-elections-and-government/2026-10-06/missouri-6th-congressional-district-candidates-voter-guide-stigall-smead-maidment",
+        "https://www.kcur.org/podcast/kansas-city-today/2026-07-21/conservative-radio-host-chris-stigall-missouris-6th-district",
+        "https://www.ballotready.org/people/chris-stigall",
+        "https://www.uschamber.com/improving-government/u-s-chamber-endorses-chris-stigall-for-missouris-sixth-congressional-district",
+        "https://www.stlpr.org/show/st-louis-on-the-air/2026-11-23/stigall-wants-republicans-to-focus-on-what-theyll-do-not-why-democrats-are-bad",
+        "https://www.kctv5.com/2026/03/27/former-kansas-city-talk-show-host-chris-stigall-announces-run-congress/?outputType=amp",
+        "https://spectrumlocalnews.com/mo/kansas-city/news/2026/08/20/chris-stigall-sits-down-for-a-q-a-ahead-of-2026-midterm-election",
+        "https://www.kctv5.com/2026/11/04/stigall-wins-us-house-district-6-race-missouri/",
+        "https://www.stlpr.org/podcast/politically-speaking/2026-06-30/stigall-hoping-to-follow-graves-in-north-missouri-based-6th-congressional-district",
+        "https://missouriindependent.com/?p=32204",
+        "https://missouriindependent.com/?p=31763",
+        "https://form.jotform.com/253556733927064",
+        "https://stigallforcongress.com/issues"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

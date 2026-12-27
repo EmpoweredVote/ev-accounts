@@ -1673,6 +1673,28 @@
           "sha256": "57f1f50dee81a644f95e0ae86dc775097c126661bd56878eb64ec0d586b1e90b"
         }
       }
+    },
+    {
+      "id": "d26fe3db859ad9dc5ac65484d15012713f4e7d2e2103b1f3540b7ee8bf467490",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/bill/HB284/2025",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-284-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan PA 2025-2026 Regular Session HB284: David Zimmerman is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

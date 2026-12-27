@@ -1,6 +1,28 @@
 {
   "politician_id": "7951eb5b-32b7-4f50-b3d3-b8defd82b829",
-  "findings": [],
+  "findings": [
+    {
+      "id": "89bebf79c0e1e62e63d9a57c3270ddf36f87a273a265a8bcd486ab669d199630",
+      "kind": "own-words",
+      "url": "https://101gold.com/?p=3657",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "passage": "Policies like that could disenfranchise a lot of eligible voters here.",
+      "instrument_id": "US-HR-22-2025",
+      "note": "On the SAVE Act, as county clerk of Dona Ana County and a candidate: the article says Lopez Askin \"has officially entered the 2026 race for New Mexico Secretary of State\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -58,6 +80,38 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Amanda López Askin\" New Mexico Secretary of State official campaign website issues priorities",
+        "search: \"Amanda López Askin\" New Mexico Secretary of State candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Amanda López Askin\" New Mexico Secretary of State \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://AmandaforNM.com",
+        "https://101gold.com/?p=3657",
+        "https://www.abqjournal.com/election/secretary-of-state-amanda-lopez-askin/3031766",
+        "https://www.abqjournal.com/election/secretary-of-state-amanda-lopez-askin-d/3129093",
+        "https://sourcenm.com/voter-guides/contests/secretary-of-state/",
+        "https://sourcenm.com/2026/09/29/new-mexico-election-2026-secretary-of-state/",
+        "https://www.ballotready.org/people/amanda-lopez-askin",
+        "https://www.newsfromthestates.com/article/new-mexico-primary-2026-secretary-state",
+        "https://www.newsfromthestates.com/node/404793",
+        "https://capitolreleases.com/releases/b066b9ec-fd2f-4691-a997-2f3d250b0c26",
+        "https://amandafornm.com/",
+        "https://amandafornm.com/about/",
+        "https://amandafornm.com/media/",
+        "https://amandafornm.com/./news/",
+        "https://amandafornm.com/./press/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

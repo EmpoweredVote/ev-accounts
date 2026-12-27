@@ -205,6 +205,46 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1dc16b064fb7d1d0e2b98275d3c36c4df46de8041f0147d65d8bd23d0c2bddc2",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20210728204311/https:/www.bohannanforiowa.com/policy",
+      "date": "2021-07-28",
+      "date_precision": "day",
+      "passage": "Voter ID laws could result in fewer people voting",
+      "note": "Own campaign policy page, saved on July 28, 2021.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8ed5296020ee2fb1978e9398f0933961ff22c892263af217dc4a5fe5abe46692",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20210728204311/https:/www.bohannanforiowa.com/policy",
+      "date": "2021-07-28",
+      "date_precision": "day",
+      "passage": "Until it can be repealed, we must focus on raising public awareness about the law",
+      "note": "Same page, on the Iowa voter ID law.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -264,6 +304,37 @@
       "found": 2,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Christina Bohannan\" Iowa Congress official campaign website issues priorities",
+        "search: \"Christina Bohannan\" Iowa Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Christina Bohannan\" Iowa Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.wvik.org/wvik-top-stories/2024-10-31/ia-1st-district-candidate-christina-bohannan-talks-healthcare-immigration-and-climate-with-wvik-news",
+        "https://www.localcandidates.org/politicians/christina-bohannan",
+        "https://goodparty.org/candidate/christina-bohannan/us-house-of-representatives-iowa-1st-congressional-district",
+        "https://www.iowapublicradio.org/ipr-news/2024-08-12/democrat-bohannan-miller-meeks-immigration-abortion-state-fair-iowa-first-district-congress",
+        "https://www.aol.com/news/where-miller-meeks-bohannan-stand-103621500.html",
+        "https://emilyslist.org/?p=5637",
+        "https://pbs.org/newshour/politics/third-time-the-charm-democrat-christina-bohannan-tries-again-in-pivotal-house-race-in-iowa",
+        "https://emilyslist.org/?p=9437",
+        "https://guides.vote/guide/2026-iowa-ia-01-us-house-voters-guide/",
+        "https://guides.vote/wp-content/uploads/2026/08/Iowa-IA-01-Guide-2026-1.pdf",
+        "https://guides.vote/?p=5497",
+        "https://bohannanforcongress.com",
+        "https://freebeacon.com/elections/iowa-dem-scrubs-left-wing-views-from-campaign-site-to-kick-off-moderate-congressional-campaign/",
+        "https://www.politifact.com/article/2022/oct/01/facts-behind-iowas-1st-district-congressional-deba"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

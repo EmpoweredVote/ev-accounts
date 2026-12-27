@@ -927,6 +927,28 @@
           "sha256": "2b9b370167ff6c027372835cb579257d99086d43e149594d4f0a637309990ca5"
         }
       }
+    },
+    {
+      "id": "981c08b22cd64f1589bfe270dd2adedb3b2b54bc4c287dbc36e49642dddbbf68",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2025RS/bills/hb/hb0091f.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-91-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "Joined as a sponsor of Maryland House Bill 91 (2025). Voters at the polls must show photo ID. A voter without it gets a provisional ballot, but the bill does not say that ballot goes uncounted if ID is never shown. The bill says: \"THE ELECTION JUDGE SHALL REFER THE INDIVIDUAL FOR A PROVISIONAL BALLOT\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

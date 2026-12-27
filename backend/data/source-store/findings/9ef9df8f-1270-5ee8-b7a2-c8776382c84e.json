@@ -758,6 +758,50 @@
           "sha256": "df9b4c38a5dc122dd072a483000f7fb9909eb9a7c9a23b504e015ce729bd9ae9"
         }
       }
+    },
+    {
+      "id": "6af6b1e4bff2e8d0b0c360b7a0522ce25c31711e1e4d1134054fba317d4b602b",
+      "kind": "record",
+      "url": "https://legiscan.com/TN/rollcall/SB0016/id/68421",
+      "date": "2011-04-14",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-16-2011",
+      "act": "yea",
+      "motion": "House floor, third consideration, passed as amended 57-35 (2 not voting) [version voted: Draft + HA0157 + HA0158 (neither saved)]",
+      "note": "Printed as 'Jimmy Matlock', tally 57-35. Older act found in step 15 from the session files on this Mac; changes no rung.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f63a8fe3ff86f8cf3118faf3d6a7ace18bddb1cb35591d658afd26d059aac812",
+      "kind": "record",
+      "url": "https://legiscan.com/TN/rollcall/SB0125/id/253215",
+      "date": "2013-03-25",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-125-2013",
+      "act": "yea",
+      "motion": "House floor, passage on third consideration as amended, 65-30 [version voted: Draft + HA0155 + HA0156 (not saved)]",
+      "note": "Printed as 'Jimmy Matlock', tally 65-30. Older act found in step 15 from the session files on this Mac; changes no rung.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 19",
+        "fetched_at": "2026-12-27T02:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

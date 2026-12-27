@@ -975,6 +975,72 @@
         "fetched_at": "2026-12-27T03:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cba711a80167496d9a78bc6cb89517dc3d5d5a85d0d0b4ec7f5ad44f8c643548",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/bill/SB67/2021",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-67-2021",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan GA 2021-2022 Regular Session SB67: Chuck Payne is listed as a primary sponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d529568e95c5242b63ce085a6e1ab6c50be6b4e0fbb499de78c31752ee9e0ef8",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/rollcall/SR838/id/1656826",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-SR-838-2026",
+      "act": "yea",
+      "motion": "Adoption Of Constitutional Amendment: Senate Vote #653",
+      "note": "GA Senate, LegiScan GA 2025-2026 Regular Session SR838, roll call 1656826 (Senate, 2026-03-06, \"Adoption Of Constitutional Amendment: Senate Vote #653\"): Chuck Payne voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7215411088aff937633b7a010a889c222400397dd61eb03842f658f1ecf377c1",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/bill/SR838/2025",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "GA-SR-838-2026",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan GA 2025-2026 Regular Session SR838: Chuck Payne is listed as a primary sponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

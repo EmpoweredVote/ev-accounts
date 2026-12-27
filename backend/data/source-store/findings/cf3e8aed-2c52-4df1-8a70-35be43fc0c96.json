@@ -627,6 +627,28 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bd162e1e326a4268edf9745befecd3755d7a1f2482bd092ea11e32f0d0269a50",
+      "kind": "record",
+      "url": "https://legiscan.com/NC/rollcall/S824/id/779111",
+      "date": "2018-11-29",
+      "date_precision": "day",
+      "instrument_id": "NC-S-824-2018",
+      "act": "yea",
+      "motion": "Third Reading",
+      "note": "NC Senate, LegiScan NC 2017-2018 Session S824, roll call 779111 (Senate, 2018-11-29, \"Third Reading\"): Philip Berger voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

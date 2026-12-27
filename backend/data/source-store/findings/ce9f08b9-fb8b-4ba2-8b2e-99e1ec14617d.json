@@ -205,6 +205,27 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "23dea8f07bae42ee2211070e650b3f4a1bcf923a3353528d963affde68b6f62a",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/2025/10/21/opinion/opinion-contributor/requiring-voter-id-is-common-sense-joam40zk0w",
+      "date": "2025-10-21",
+      "date_precision": "day",
+      "passage": "Vote “yes” on Question 1 to require voter ID.",
+      "instrument_id": "ME-LD-1149-2025",
+      "note": "Newspaper column by LePage on Question 1 (LD 1149).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -249,6 +270,29 @@
       "found": 4,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Paul LePage\" Maine Congress official campaign website issues priorities",
+        "search: \"Paul LePage\" Maine Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Paul LePage\" Maine Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.bangordailynews.com/2025/10/21/opinion/opinion-contributor/requiring-voter-id-is-common-sense-joam40zk0w",
+        "https://www.bangordailynews.com/2025/01/07/politics/maine-congressional-delegation-voter-id-joam40zk0w/",
+        "https://bluevoterguide.org/district/ME/Maine_District_2/50382/816",
+        "https://www.aclu.org/press-releases/gov-lepage-wrong-about-voter-fraud-says-aclu-maine",
+        "https://wp.api.aclu.org/press-releases/gov-lepage-introduces-voter-id-bill-identical-one-already-rejected",
+        "https://bangordailynews.com/2018/01/05/politics/lepage-again-calls-for-stricter-voter-id-law-in-maine/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

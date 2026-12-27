@@ -898,6 +898,28 @@
           "sha256": "069fb6b602bd35b31aaf75b44aaedd8d8d0b1d7c5937eef2832bec13bee0e75d"
         }
       }
+    },
+    {
+      "id": "93b9775960d296ca38d7c657c0b88b23682bcd6260e597af8483e0d724a0d711",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1298526",
+      "date": "2023-04-11",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted for Indiana House Bill 1334 on April 11, 2023, as a member of the Indiana House. People asking for a mail ballot must give an identification number that matches the one on file. If no number matches, the application goes back, and the voter gets no mail ballot unless it is corrected. The bill says: \"a statement informing the voter that the voter is not entitled to vote before election day by absentee ballot unless the application complies with all legal requirements\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -61,6 +61,26 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c1337fb7f588b7d2af0c1efd8847b09d502cba73090742f184fee5ba20cf5450",
+      "kind": "own-words",
+      "url": "https://www.wsoctv.com/news/local/political-beat-candidate-guide-house-representatives-district-6/WEWHKVS75RC37ELWIFPUKYJQEY/?outputType=amp",
+      "date": "2026-10-15",
+      "date_precision": "day",
+      "passage": "I also oppose expanding constitutional voter ID requirements in ways that create unnecessary barriers for eligible voters.",
+      "note": "Answer to a news station on the measures on the 2026 North Carolina ballot.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -120,6 +140,42 @@
       "found": 1,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Cyril Jefferson\" North Carolina Congress official campaign website issues priorities",
+        "search: \"Cyril Jefferson\" North Carolina Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Cyril Jefferson\" North Carolina Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://cyrilforcongress.com/issues",
+        "https://www.cyrilforcongress.com/issues/healthcare-hunger-relief",
+        "https://www.cyrilforcongress.com/81f732eb-5348-4ef9-ba3e-0c9895f5148b",
+        "https://www.cyrilforcongress.com/news/cyril-jefferson-calls-for-bold-action-on-soaring-cost-of-living",
+        "https://cyrilforcongress.com/",
+        "https://www.cyrilforcongress.com/news/cyril-jefferson-officially-files-to-run-for-congress-in-north-carolinas-6th-district",
+        "https://www.cyrilforcongress.com/news/news-1",
+        "https://ballotpedia.org/Cyril_Jefferson",
+        "https://branch.vote/races/2026-north-carolina-general-election-nc-state-us-representative-nc-congressional-6/candidates/cyril-jefferson",
+        "https://www.cyrilforcongress.com/endorsements",
+        "https://www.cyrilforcongress.com/news/cyril-jefferson-slams-addison-mcdowells-anti-community-votes",
+        "https://bluevoterguide.org/NC/candidate_Cyril_Jefferson/317411",
+        "https://www.wsoctv.com/news/local/political-beat-candidate-guide-house-representatives-district-6/WEWHKVS75RC37ELWIFPUKYJQEY/?outputType=amp",
+        "https://www.cyrilforcongress.com/",
+        "https://www.cyrilforcongress.com/about",
+        "https://www.cyrilforcongress.com/issues",
+        "https://www.cyrilforcongress.com/news",
+        "https://www.cyrilforcongress.com/news/national-political-publication-highlights-cyril-jefferson-as-a-democrat-who-can-win-in-red-america",
+        "https://www.cyrilforcongress.com/news/uncf-to-honor-mayor-cyril-jefferson-at-2nd-annual-triad-a-mind-is"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

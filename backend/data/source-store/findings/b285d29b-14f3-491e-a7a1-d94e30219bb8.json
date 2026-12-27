@@ -182,6 +182,28 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "622484697f15d799292f814ef7f9ff2dc1265859c9eb389e54a18e301b595dc9",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/bill/SB1337/2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1337-2018",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a co-sponsor, as an Arizona state senator.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -252,6 +274,32 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Jamescita Peshlakai\" Arizona state senate official campaign website issues priorities",
+        "search: \"Jamescita Peshlakai\" Arizona state senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Jamescita Peshlakai\" Arizona state senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://peshlakai4az.com",
+        "https://navajotimes.com/reznews/ld6-candidates-cite-costs-roads-and-voting-access/",
+        "https://branch.vote/races/2026-arizona-general-election-az-state-state-senator-az-state-legislative-6/candidates/jamescita-peshlakai",
+        "https://ballotpedia.org/Jamescita_Peshlakai",
+        "https://bluevoterguide.org/AZ/candidate_Jamescita_Peshlakai/23368",
+        "https://www.ballotready.org/people/jamescita-peshlakai-85a5c150-c207-4d0d-9770-5b11d46387b1",
+        "https://goodparty.org/candidate/jamescita-peshlakai/arizona-state-senate-district-6",
+        "https://azcapitoltimes.com/elections-2014/2014/peshlakai-jamescita",
+        "https://peshlakai4az.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

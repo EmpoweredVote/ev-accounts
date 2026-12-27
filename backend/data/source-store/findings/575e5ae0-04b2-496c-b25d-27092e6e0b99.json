@@ -1,6 +1,29 @@
 {
   "politician_id": "575e5ae0-04b2-496c-b25d-27092e6e0b99",
-  "findings": [],
+  "findings": [
+    {
+      "id": "266b2353a610054a9fe94240e78e24b573e0fa6af48fdf0fc925db15439aacc7",
+      "kind": "record",
+      "url": "https://legiscan.com/OK/bill/HR1047/2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OK-HR-1047-2024",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a co-author, as an Oklahoma House member.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -58,6 +81,34 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Brad Boles\" Oklahoma Corporation Commissioner official campaign website issues priorities",
+        "search: \"Brad Boles\" Oklahoma Corporation Commissioner candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Brad Boles\" Oklahoma Corporation Commissioner \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://goodparty.org/candidate/brad-boles/oklahoma-corporation-commission",
+        "https://bartlesvilleradio.com/pages/news/478372026/brad-boles-for-corporation-commissioner",
+        "https://www.newcastlepacer.com/article/3163,boles-announces-campaign-for-oklahoma-corporation-commissioner",
+        "https://www.okenergytoday.com/2025/06/legislator-active-in-energy-efforts-announces-candidacy-for-corporation-commission",
+        "https://www.eenews.net/articles/sponsor-of-oklahoma-data-center-law-wins-gop-regulator-primary/",
+        "https://www.southwestledger.news/node/20626",
+        "https://www.thewatongarepublican.com/node/9139",
+        "https://ballotpedia.org/Brad_Boles",
+        "https://www.newsfromthestates.com/node/436404",
+        "https://ground.news/article/boles-to-face-eastman-in-oklahoma-corporation-commission-general-election",
+        "https://ballotpedia.org/Oklahoma_Corporation_Commission_election,_2026"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
     }
   ]
 }

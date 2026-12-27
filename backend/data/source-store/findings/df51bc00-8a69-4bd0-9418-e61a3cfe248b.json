@@ -1792,6 +1792,94 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3956187aa4b4a19498d2fae3affbc67989a38e5df31f01aaa7a1206fcfd54708",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/SB872/id/583781",
+      "date": "2017-02-14",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-872-2017",
+      "act": "yea",
+      "motion": "House: VOTE: PASSAGE (60-Y 38-N)",
+      "note": "VA House, LegiScan VA 2017 Regular Session SB872, roll call 583781 (House, 2017-02-14, \"House: VOTE: PASSAGE (60-Y 38-N)\"): James Morefield voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b0107ccc0d6e2fe967e61853e74aac0ba529c2476a1ab7efbc754db5f5102b16",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/SB65/id/936485",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-65-2020",
+      "act": "nay",
+      "motion": "House: VOTE: Passage (56-Y 44-N)",
+      "note": "VA House, LegiScan VA 2020 Regular Session SB65, roll call 936485 (House, 2020-02-26, \"House: VOTE: Passage (56-Y 44-N)\"): James Morefield voted Nay.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6b86baa4a8c39b63ec1822423d5197c91f5fe1046fa3dafefffc18381680b7f6",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/SB65/id/945208",
+      "date": "2020-03-05",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-65-2020",
+      "act": "nay",
+      "motion": "House: VOTE: Adoption (54-Y 44-N)",
+      "note": "VA House, LegiScan VA 2020 Regular Session SB65, roll call 945208 (House, 2020-03-05, \"House: VOTE: Adoption (54-Y 44-N)\"): James Morefield voted Nay.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6130429a2f8993aae48fb02f5252cfed4f7ffe284b02f4a3cb61e78eb5589c2c",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/HB19/id/920036",
+      "date": "2020-02-11",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-19-2020",
+      "act": "nay",
+      "motion": "House: VOTE: Passage (57-Y 43-N)",
+      "note": "VA House, LegiScan VA 2020 Regular Session HB19, roll call 920036 (House, 2020-02-11, \"House: VOTE: Passage (57-Y 43-N)\"): James Morefield voted Nay.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

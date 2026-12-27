@@ -773,6 +773,28 @@
         "fetched_at": "2026-12-24T04:56:42.218Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8149b93fc56cf390c4c76e55c89dea25b8fb29005cad6e1dc43aaefe6b9a693a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2017/S822",
+      "date": "2018-11-27",
+      "date_precision": "day",
+      "instrument_id": "NC-S-822-2018",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "The bill page and the bill both list the sponsors: Clark, Woodard (primary); Fitch, Van Duyn, Waddell. Joyce Waddell was a North Carolina state senator. Referred to committee on 2018-11-27. The bill also offers a free voter photo ID card. It does not say what happens in the end to the ballot of a voter without photo ID.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 27",
+        "fetched_at": "2026-12-27T13:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

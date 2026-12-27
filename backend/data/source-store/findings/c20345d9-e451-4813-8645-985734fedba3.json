@@ -1511,6 +1511,28 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "a27daaa5a3f1d46fa58157d901ac50a5acedb617565f59be8f16059a2f3c2cb7",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB861/2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-861-2023",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "Joined as a sponsor of U.S. House Bill 861 (2023). In any state that asks for ID, voters could sign a sworn statement of who they are instead, and get a regular ballot, in person or by mail. So photo ID would not be required. The bill says: \"the State shall permit the individual to meet the requirement ... by presenting the appropriate State or local election official with a sworn written statement, signed by the individual under penalty of perjury\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
