@@ -241,7 +241,11 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // "No. 26-239 In the Supreme Court" and a coder writes "No. 26-239, U.S. Supreme Court": the lookahead leaves the number.
   /\bNo\. \d{2}-\d{1,5}(?=,? (?:In the Supreme Court|U\.S\. Supreme Court)\b)/i,
   /\b\d:\d{2}-cv-\d{5}\b/i,
-  /\b\d{2,3} Fed\. Reg\. \d{1,3}(?:,\d{3})?\b/,
+  /\b\d{2,3} Fed\. Reg\. \d{1,3}(?:,?\d{3})?\b/,
+  // Federal papers officials signed (fossil-fuels step 30, 2026-12-27): the President's orders, "Executive Order 14008"
+  // (the number alone is taken, as for a city's order below), and the offshore leasing docket, "BOEM-2025-0483".
+  /(?<=\bExecutive Order (?:No\.\s?)?)1\d{4}\b/i,
+  /\bBOEM-20\d{2}-\d{4}\b/,
   /\bR-\d{1,4}-\d{2}\b/,
   // Philadelphia (2026-10-28). Matched by LOOKBEHIND so only the six digits are extracted: the city
   // prints the same bill as "Bill #250568" (phlcouncil.com) and "Bill No. 250568" (Legistar), and
