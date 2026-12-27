@@ -1,6 +1,27 @@
 {
   "politician_id": "9b8f5675-3c6a-43c8-8d2a-abdc773ebcf0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "47f552c971f76ddc58954b7809e2dbf8e53cbde3379ff5cfe166352f9ccb3347",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/proyecto-de-la-camara-1644-sera-debidamente-abortado-sentencia-el-portavoz-angel-matos/",
+      "date": "2023-03-09",
+      "date_precision": "day",
+      "passage": "Yo no creo en el aborto, pero respeto las decisiones de las mujeres. Este es un asunto bien personal. Solamente son ellas las que lo viven y son ellas las que tienen que tomar su mejor decisión.",
+      "note": "As a member of the House of Representatives of Puerto Rico, on House Bill 1644 (2023), which set prison terms for abortion. The words are Spanish: \"I was brought the bill, I looked at it and said I would not sign it and recommended not filing it. I do not believe in abortion, but I respect the decisions of women. This is a very personal matter. ... the state of the law allows abortion within a time, under the decision of the federal Supreme Court\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 33 (open copies for the last page list)",
+        "fetched_at": "2026-12-27T04:58:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

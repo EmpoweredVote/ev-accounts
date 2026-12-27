@@ -3174,6 +3174,31 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "46883cb988732ce3a563a1b17d4bf25a96abe62163acef27e39c167b97009657",
+      "kind": "record",
+      "url": "https://legiscan.com/TN/rollcall/HB2263/id/967612",
+      "date": "2020-06-19",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2263-2019",
+      "act": "yea",
+      "motion": "agreed to the changes of the Senate, final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, agreed to the changes of the Senate, final passage, 2020-06-19: yea (tally 69–20); census gate: none. What the bill does: It bans abortion once a fetal heartbeat can be detected, at around six weeks of pregnancy, and again at each later step from six weeks on. The only exception is a medical emergency, meaning a danger to the woman's life or of serious lasting harm to her body. It has no exception for rape or incest. It became Public Chapter 764 of 2020.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 33 (open copies for the last page list)",
+        "fetched_at": "2026-12-27T04:58:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
