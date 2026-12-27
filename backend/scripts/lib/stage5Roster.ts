@@ -2,7 +2,9 @@
  * stage5Roster.ts — who Stage 5 researches for one topic (season-topic-prep, design §4 and §5 step 1).
  *
  * Everyone in scope, one row per person: sitting officials at the levels the topic is asked at
- * (`inform.compass_topic_roles`), plus active candidates in upcoming races at those levels. A person who
+ * (`inform.compass_topic_roles`), plus active candidates in upcoming races at those levels, plus the winners of
+ * the last general election who do not sit yet: after election day they are no longer live candidates, and until they
+ * take office they hold no seat, so both lists missed them (333 people on border-security, 2026-12-27). A person who
  * holds two offices, or who sits and also runs, is ONE row (office_current_holder is politician-rooted
  * here and fans out, so the highest-level office is chosen in code). Nothing is dropped silently: an
  * active candidate with no politician record, an office whose level is unknown, and a level the topic is
@@ -33,7 +35,7 @@ export type RosterRow = {
   office?: string;
 };
 
-export type RosterGap = { kind: 'candidate-no-politician' | 'no-level' | 'level-out-of-scope'; id: string; note: string };
+export type RosterGap = { kind: 'candidate-no-politician' | 'winner-no-politician' | 'winner-inactive' | 'no-level' | 'level-out-of-scope'; id: string; note: string };
 
 const LEVEL_RANK: Record<Level, number> = { federal: 5, state: 4, judicial: 3, local: 2, school: 1 };
 const LEVELS: Level[] = ['federal', 'state', 'judicial', 'local', 'school'];
@@ -92,6 +94,22 @@ export async function loadRoster(
         AND e.election_date >= $1::date AND e.election_date < $2::date`,
     [asOf, before],
   );
+  // Winners not seated yet. 120 days covers a November election until the last January and February oaths; a primary
+  // win is not a seat.
+  const winners = await q(
+    `-- stage5:winners
+     SELECT rc.id::text AS candidate_id, rc.politician_id::text AS politician_id, coalesce(p.full_name, rc.full_name) AS full_name,
+            p.is_active AS active, r.id::text AS race_id, ${officeCols}
+       FROM essentials.race_candidates rc
+       JOIN essentials.races r ON r.id = rc.race_id
+       JOIN essentials.elections e ON e.id = r.election_id
+       LEFT JOIN essentials.politicians p ON p.id = rc.politician_id
+       LEFT JOIN essentials.offices o ON o.id = r.office_id
+       ${officeJoins}
+      WHERE rc.result = 'won' AND e.election_type <> 'primary'
+        AND e.election_date < $1::date AND e.election_date >= $1::date - 120`,
+    [asOf],
+  );
   const upcoming = await q(
     `-- stage5:upcoming
      SELECT r.office_id::text AS office_id,
@@ -146,10 +164,31 @@ export async function loadRoster(
     });
   }
 
+  const won = new Map<string, Set<string>>();
+  for (const r of winners.rows) {
+    if (!r.politician_id) {
+      onGap({ kind: 'winner-no-politician', id: r.candidate_id, note: `${r.full_name}: won race ${r.race_id}, no politician record (a re-elected official may be here under the same name)` });
+      continue;
+    }
+    if (won.has(r.politician_id)) { won.get(r.politician_id)!.add(r.race_id); continue; }
+    if (byPerson.has(r.politician_id)) continue;
+    if (r.active === false) {
+      onGap({ kind: 'winner-inactive', id: r.politician_id, note: `${r.full_name}: won race ${r.race_id}, but the record is inactive; look for a second record of the same person` });
+      continue;
+    }
+    const level = place(r.politician_id, r.full_name, r);
+    if (!level) continue;
+    won.set(r.politician_id, new Set([r.race_id]));
+    byPerson.set(r.politician_id, {
+      politician_id: r.politician_id, full_name: r.full_name, office_id: r.office_id, level, state: r.state || null,
+      scope: 'candidate', leaving: 'no', race_ids: [], office: titleOf(r), _rank: LEVEL_RANK[level],
+    });
+  }
+
   const out: RosterRow[] = [];
   for (const row of byPerson.values()) {
     const runs = candidacies.get(row.politician_id) ?? [];
-    row.race_ids = [...new Set(runs.map((c) => c.race_id))].sort();
+    row.race_ids = [...new Set([...runs.map((c) => c.race_id), ...(won.get(row.politician_id) ?? [])])].sort();
     if (row.scope === 'sitting') {
       if (runs.length) row.scope = 'both';
       if (runs.length) row.leaving = 'no';

@@ -118,7 +118,10 @@ npm run topic:stage5-roster --prefix backend -- --topic <key> --out <abs>/stage5
 ```
 
 It prints the counts per level, scope, leaving and state, and writes `roster.gaps.tsv` (active candidates with no
-politician record, offices with no known level, levels the topic is not asked at). **Show the runner the counts
+politician record, winners with no or an inactive record, offices with no known level, levels the topic is not asked at).
+Since 2026-12-27 the roster also holds the winners of the last general election who have not taken office yet. A roster
+made between election day and that date lacks them: 333 people on border-security, which had been called complete.
+**Show the runner the counts
 and the gaps before anything runs.**
 
 ### 2. Pre-fill from roll calls on file
@@ -1046,7 +1049,7 @@ fault by itself. On abortion (2026-12-26), 41 of 47 had been read by a later ste
 them, then code the person again or add the words to `seen_finding_ids`.
 
 🔴 **Before a topic closes, ask the database for the winners of the last election without a result**
-(`race_candidates.result = 'won'`, exactly: a pattern like `w%` also matches `withdrew`). On abortion, 4 of them had
+(run step 1 again to a new file and compare the ids; by hand, `race_candidates.result = 'won'`, exactly: a pattern like `w%` also matches `withdrew`). On abortion, 4 of them had
 none: two were dropped as "lead only", one waited for an older page, one was on no list. Look first for a second record of
 the same person: one of the four was already in the draft under the name with a first initial.
 
