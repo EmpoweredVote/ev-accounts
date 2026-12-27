@@ -906,6 +906,11 @@ exact pieces). When several of them feed one `overrides.json`, apply it with `ap
 --skip-changed`: a trim whose words an earlier trim already changed is skipped and listed instead of stopping the
 run. Read that list.
 
+**A suit, a signed letter or a signed law must be named by its number** (`record-no-instrument`), and the number must stand in a stored
+passage. A federal suit: `No. 2:21-cv-00778`, from the first page of the ruling, plus the passage that lists the states. A signed
+law: the bill page that says "Signed by Governor" (New York: `S. 8357`). An attorney general's own notice often names the Act they sued under. Never cite a
+number you only saw in a search result. A quote that ends with your own full stop is not on the page: put the full stop outside the quote marks.
+
 Medium `statement-needs-review` findings are expected for own-words seats: they go to review. A seat placed on own
 words alone is `statement` evidence, so it keeps the `statement-evidence` hold until the topic's blind check passes
 (section 8 below).
@@ -981,6 +986,8 @@ seat (one full name per line) while the topic's blind check (section 8) has not 
 labels it `record`. List those levels in topic-profile.json `own_words_levels` (e.g. `["federal"]`) before the first
 write, or the check does not see them.
 A row it leaves pending (skipped, sent back, refused, no verified source) is a `row-held` item.
+A **blank** left pending `below-threshold` because its older sources are only Wikipedia, OnTheIssues or a page that refuses us needs
+a second run without `--auto`: `--topic <key> --unverifiable-blank "<name>"`, on the runner's yes for blanks. Log it in the TRAIL and close its `row-held` items.
 
 **16. Check that everyone is explained.** `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`.
 Exit 1 lists who lacks an answer, an explanation or a source, or whose placement text still uses our working words (a rung number, "counted act"). (`auto_yes.py` refuses such a text before the write, condition `plain-words`; for one already in the draft, copy its batch to a new batch folder holding only the reworded people, reword `research.csv` and the code file, and write that: a `refresh`.) A `doesnt-fit` person with a quoted passage and no reason
@@ -1272,6 +1279,8 @@ cannot confirm (`below-threshold`), in this order:
   a home page turns master red (`check:stance-sources`), so `topic-stage5-write` refuses it. A site with one page and no
   section links gets one row in `backend/data/stance-source-baseline.json`, merged before the write.
 - **Page empty to our fetcher:** check the site's robots file, then open the page in Playwright, one page at a time.
+  A page of about 60 characters that is only a title is drawn by a script: it is not empty, and "nothing on topic" would be false. When robots
+  allow it, its words also stand in the script file the page loads (`/assets/index-….js`); this is not for a page that refuses us.
 - **A 200 is not the page.** Look at the title and the final address: an old link can land on the paper's front page, and a
   "not found" page or an expired site can answer normally.
 - 🔴 **Read everything the page says about the person, not only the quote.** On 2026-12-26 the page of a confirmed quote also
