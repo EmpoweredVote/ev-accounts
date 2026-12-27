@@ -1,0 +1,144 @@
+"""Tests of the page store and its command: a folder store and a local web server, no database, no outside site."""
+import http.server, json, os, shutil, subprocess, sys, tempfile, threading, unittest, time
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import page_store as ps  # noqa: E402
+A, B = '7e09d11d-b6cf-5d7d-b90b-8a84838cc9d9', '11111111-1111-4111-8111-111111111111'
+
+
+class Site(http.server.BaseHTTPRequestHandler):
+    robots, seen = 'User-agent: *\nDisallow: /shut\n', []
+    def do_GET(self):
+        Site.seen.append(self.path)
+        code, body = (200, Site.robots) if self.path == '/robots.txt' else (404, 'page not found') if self.path == '/gone' else (200, '<html><body><p>I will carry the lamp.</p>' + '<p>word</p>' * 100 + '</body></html>')
+        self.send_response(code); self.end_headers(); self.wfile.write(body.encode())
+    def log_message(self, *a): pass
+
+
+class T(unittest.TestCase):
+    def setUp(self):
+        self.d = tempfile.mkdtemp(); os.makedirs(os.path.join(self.d, 'person-pages')); Site.seen = []; self.store = os.path.join(self.d, 'store')
+        self.srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), Site); threading.Thread(target=self.srv.serve_forever, daemon=True).start()
+        self.u = f'http://127.0.0.1:{self.srv.server_port}'
+    def tearDown(self): self.srv.shutdown(); self.srv.server_close(); shutil.rmtree(self.d)
+    def run_(self, *a, store=None):
+        return subprocess.run([sys.executable, '-I', os.path.join(HERE, 'saved_pages.py'), *a, '--research', self.d], capture_output=True, text=True,
+                              env=dict(os.environ, SAVED_PAGES_STORE=store or self.store, SAVED_PAGES_CACHE=os.path.join(self.d, 'cache')))
+    def file(self, name, body):
+        p = os.path.join(self.d, name); os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, 'w') as f: f.write(body)
+        return p
+    def manifest(self, *rows): return self.file('m.tsv', '\n'.join('\t'.join(r) for r in [('file', 'url', 'people', 'topic', 'how', 'date'), *rows]) + '\n')
+    def pages(self): return list(ps.FolderStore(self.store)._t('pages').values())
+
+    def test_save_keeps_the_page_here_and_in_the_store(self):
+        r = self.run_('save', '--url', self.u + '/a', '--topic', 'lamps', '--people', A)
+        self.assertEqual(r.returncode, 0, r.stderr); p, = self.pages()
+        self.assertEqual((p['address'], p['people'], p['topics'], p['list'], p['usable'], p['state']), (self.u + '/a', [A], ['lamps'], 'command', True, 'text'))
+        self.assertTrue(p['original_sha256']); txt = open(os.path.join(self.d, p['local_file'])).read()
+        self.assertIn('Address: ' + self.u + '/a', txt); self.assertIn('I will carry the lamp.', txt)
+        self.assertIn('lamp', self.run_('find', '--words', 'carry the lamp', '--person', A).stdout)
+        self.assertEqual(self.run_('verify').returncode, 0)
+
+    def test_a_shut_page_is_never_asked_for(self):
+        r = self.run_('save', '--url', self.u + '/shut/x', '--topic', 'lamps', '--people', A)
+        self.assertIn('NOT OPENED', r.stdout); self.assertEqual(Site.seen, ['/robots.txt']); self.assertEqual(self.pages(), [])
+
+    def test_a_closed_site_is_not_even_asked_for_robots(self):
+        f = ps.Fetcher(); f.get = lambda u: self.fail('asked ' + u)
+        for u in ('https://ivoterguide.com/x', 'https://web.archive.org/web/2024/https://ivoterguide.com/x', 'https://onyourballot.vote411.org/x'): self.assertIsNone(f.page(u)[2], u)
+
+    def test_store_down_waits_then_goes(self):
+        r = self.run_('save', '--url', self.u + '/a', '--topic', 'lamps', '--people', A, store='down')
+        self.assertEqual(r.returncode, 0); self.assertIn('1 waiting', r.stderr); self.assertEqual(self.pages(), [])
+        self.assertEqual(self.run_('check', '--topic', 'lamps').returncode, 1)
+        self.assertEqual(self.run_('sync').returncode, 0); self.assertEqual(len(self.pages()), 1)
+        c = self.run_('check', '--topic', 'lamps'); self.assertEqual(c.returncode, 0, c.stdout + c.stderr)
+
+    def test_one_refused_page_does_not_hold_the_others(self):
+        good, bad = self.file('s3-prep-lamps/pages/g.txt', 'good words ' * 60), self.file('s3-prep-lamps/pages/b.txt', 'bad words ' * 60)
+        self.run_('add', '--manifest', self.manifest((bad, 'https://x.org/b', A, 'lamps', 'by hand', '2026-12-27'), (good, 'https://x.org/g', A, 'lamps', 'by hand', '2026-12-27')), store='down')
+        open(bad, 'a').write('changed'); r = self.run_('sync')
+        self.assertEqual(r.returncode, 1); self.assertIn('changed since it was saved', r.stderr); self.assertEqual([p['address'] for p in self.pages()], ['https://x.org/g'])
+
+    def test_no_address_or_date_is_refused(self):
+        f = self.file('p.txt', 'words')
+        for url, date in (('', '2026-12-27'), ('x.org/a', '2026-12-27'), ('https://x.org', ''), ('https://x.org', 'today')):
+            self.assertNotEqual(self.run_('add', '--manifest', self.manifest((f, url, A, 'lamps', 'by hand', date))).returncode, 0, (url, date))
+        self.assertEqual(self.pages(), []); self.assertFalse(os.path.exists(os.path.join(self.d, 'person-pages/hand-pages.tsv')))
+
+    def lists(self, *rows):
+        cols = 'address file hash topic run date_saved people robots state chars best copies address_from'.split()
+        self.file('person-pages/pages.tsv', '\n'.join('\t'.join(x) for x in [cols, *([r.get(c, '') for c in cols] for r in rows)]) + '\n')
+    def line(self, u, f, robots='allowed', people=A): return dict(address=u, file=f, hash='0' * 15 + f[-5], topic='lamps', run='r', date_saved='2026-12-24', people=people, robots=robots, state='text', best='yes')
+
+    def test_lists_go_in_closed_pages_are_kept_and_never_found(self):
+        for n in '123': self.file(f'p{n}.txt', f'lamp page {n} ' * 50)
+        L = [self.line('https://a.org/1', 'p1.txt', people=f'{A},{B}'), self.line('https://ivoterguide.com/2', 'p2.txt', 'bars Claude by name'), self.line('https://x.vote411.org/3', 'p3.txt')]
+        self.lists(*L); r = self.run_('sync', '--lists'); self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertEqual({p['address']: p['usable'] for p in self.pages()}, {'https://a.org/1': True, 'https://ivoterguide.com/2': False, 'https://x.vote411.org/3': False})
+        out = self.run_('find', '--words', 'lamp', '--person', B).stdout; self.assertIn('a.org/1', out)
+        out = self.run_('find', '--words', 'lamp', '--person', A).stdout; self.assertNotIn('ivoterguide', out); self.assertNotIn('vote411', out)
+        self.assertIn('0 list lines', self.run_('sync', '--lists').stdout)
+        L[2]['people'] = f'{A},{B}'; self.lists(*L); self.assertIn('1 list lines', self.run_('sync', '--lists').stdout)   # more people later
+        self.assertIn(B, next(p for p in self.pages() if '411' in p['address'])['people'])
+
+    def test_another_computer_reads_from_the_store(self):
+        self.file('p1.txt', 'the lamp is mine'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
+        os.remove(os.path.join(self.d, 'p1.txt')); os.remove(os.path.join(self.d, 'person-pages/pages.tsv'))
+        self.assertIn('the lamp is mine', self.run_('find', '--words', 'lamp', '--person', A).stdout)
+        r = self.run_('find', '--words', 'lamp', '--person', A, store='down'); self.assertIn('did not answer', r.stderr)
+
+    def test_check_names_a_file_nobody_gave_an_address(self):
+        old = self.file('s3-prep-lamps/stage5/pages/old.html', '<p>old</p>'); os.utime(old, (1.7e9, 1.7e9))
+        r = self.run_('check', '--topic', 'lamps'); self.assertEqual(r.returncode, 0, r.stdout); self.assertIn('1 older', r.stdout)
+        p = self.file('s3-prep-lamps/stage5/pages/new.html', '<p>new</p>'); t = time.time() + 5 * 86400
+        import page_scan, saved_pages; n = page_scan.check(os.path.join(self.d, 'person-pages'), self.d, 'lamps', [], saved_pages.missing_lines, ps.FolderStore(self.store), '2026-01-01')
+        self.assertEqual(n, 1); self.assertEqual(self.run_('check', '--topic', 'lampz').returncode, 2)
+
+    def test_verify_sees_a_changed_file(self):
+        self.file('p1.txt', 'the lamp'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
+        d = os.path.join(self.store, 'files'); open(os.path.join(d, os.listdir(d)[0]), 'a').write('x')
+        r = self.run_('verify'); self.assertEqual(r.returncode, 1); self.assertIn('DOES NOT MATCH', r.stdout)
+
+    def test_copy_of_needs_the_words_on_the_page(self):
+        self.file('p1.txt', 'the lamp is mine'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
+        self.assertEqual(json.loads(self.run_('copy-of', '--url', 'http://www.a.org/1/', '--quote', 'The lamp, is mine').stdout)['sha256'], self.pages()[0]['file_sha256'])
+        self.assertEqual(self.run_('copy-of', '--url', 'https://a.org/1', '--quote', 'the lamp is yours').returncode, 1)
+
+    def findings(self, *f):
+        d = os.path.join(self.d, 'findings'); os.makedirs(d, exist_ok=True); p = os.path.join(d, A + '.json')
+        J = {'politician_id': A, 'findings': [{'id': str(i), 'kind': 'own-words', 'url': u, **({'passage': w} if w else {}), 'topic_keys': ['lamps'], 'provenance': {'fetched_at': 'x'}} for i, (u, w) in enumerate(f)]}
+        with open(p, 'w') as h: h.write(json.dumps(J, indent=2, ensure_ascii=False) + '\n')
+        return p, lambda: [x['provenance'].get('saved_copy', {}).get('sha256') for x in json.load(open(p))['findings']]
+
+    def test_link_points_only_where_the_words_stand(self):
+        self.file('p1.txt', 'She said: \u201cthe lamp is mine and I will carry it,\u201d on the first day of the long session.'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
+        sha = self.pages()[0]['file_sha256']
+        p, got = self.findings(('http://www.a.org/1/', 'The lamp is mine \u2026 I will carry it'), ('https://a.org/1', 'the lamp is yours and I will not'), ('https://a.org/1', 'I will carry it \u2026 the lamp is mine'), ('https://a.org/1', None), ('https://b.org/1', 'the lamp is mine and I will carry it'))
+        before = open(p).read(); go = ('link', '--findings', os.path.dirname(p), '--out', os.path.join(self.d, 'left.tsv'))
+        self.assertEqual(self.run_(*go).returncode, 0); self.assertEqual(open(p).read(), before)   # nothing without --write
+        r = self.run_(*go, '--write'); self.assertEqual(r.returncode, 0, r.stderr); self.assertEqual(got(), [sha, None, None, None, None])
+        self.assertEqual([x['url'] for x in json.load(open(p))['findings']][0], 'http://www.a.org/1/')
+        left = open(os.path.join(self.d, 'left.tsv')).read(); self.assertIn('https://b.org/1\tpage not in the store', left); self.assertIn('the words are not on our copy', left)
+        after = open(p).read(); self.run_(*go, '--write'); self.assertEqual(open(p).read(), after)
+
+    def test_link_never_reformats_a_file(self):
+        self.file('p1.txt', 'the lamp is mine and I will carry it'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
+        p, got = self.findings(('https://a.org/1', 'the lamp is mine and')); J = json.load(open(p)); open(p, 'w').write(json.dumps(J)); raw = open(p).read()
+        self.assertEqual(self.run_('link', '--findings', os.path.dirname(p), '--write').returncode, 1); self.assertEqual(open(p).read(), raw)
+
+    def test_a_script_hands_its_pages_over(self):
+        f, g = self.file('s3-prep-lamps/b/pages/1.txt', 'the lamp ' * 60), self.file('s3-prep-lamps/b/pages/2.txt', 'a shut lamp ' * 60)
+        code = f"import sys; sys.path.insert(0, {HERE!r}); import saved_pages as s; print(s.keep([({f!r}, {self.u + '/a'!r}, ['{A}']), ({g!r}, {self.u + '/shut'!r}, ['{A}']), ('/etc/hosts', 'https://x.org', [])], ['lamps'], 'a test'))"
+        r = subprocess.run([sys.executable, '-c', code], capture_output=True, text=True, env=dict(os.environ, EV_RESEARCH=self.d)); self.assertEqual(r.stdout.strip(), '2', r.stderr)
+        self.assertEqual(self.run_('check', '--topic', 'lamps').returncode, 1); self.assertEqual(self.run_('sync').returncode, 0)
+        self.assertEqual({p['address'][len(self.u):]: p['usable'] for p in self.pages()}, {'/a': True, '/shut': False}); self.assertEqual(self.run_('check', '--topic', 'lamps').returncode, 0)
+
+    def test_robots_longest_rule_and_both_groups(self):
+        g = lambda t: ps.robots_groups('200', t); a = ps.robots_answer
+        self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/b/c'), 'allowed'); self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/c'), 'bars every robot')
+        self.assertEqual(a(g('User-agent: ClaudeBot\nDisallow: /\n\nUser-agent: *\nAllow: /'), 'https://x.org/'), 'bars Claude by name')
+        self.assertEqual(a(ps.robots_groups('503', ''), 'https://x.org/'), 'not readable'); self.assertEqual(a(ps.robots_groups('404', ''), 'https://x.org/'), 'allowed (no robots.txt)')
+
+
+if __name__ == '__main__': unittest.main()

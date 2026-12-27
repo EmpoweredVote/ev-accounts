@@ -76,8 +76,10 @@ Write "the House caucus site", not its party name, and "lost the primary", not w
 Do not paste a sentence from Ballotpedia or a news page into `places`; say what it shows in your own words.
 
 Search to find, fetch to cite: every URL you save was fetched by you, and the passage is on that page.
-🔴 **The fetch tool may summarise a page.** Copy a passage only from the page's own text: when in doubt, one
-`curl -sL <url>` of that page and copy from the HTML text. Never copy a passage from a summary. A search
+🔴 **Save every page you take something from, with this one command, and copy the passage from the text file it prints:**
+`npm run page --prefix {{WORKTREE}}/backend -- save --url "<address>" --topic {{TOPIC_KEY}} --people {{POLITICIAN_ID}} --dir <your output folder>/pages`.
+It keeps the page with its address and date for every topic. The fetch tool may summarise a page, so never copy a passage from a
+summary, and never save a page with a `curl` or a script of your own. `NOT OPENED` means the site closes it to us: list it as `blocked`. A search
 result snippet is a lead, never a source. **A bill's own text** comes from `npm run bill-text --prefix {{WORKTREE}}/backend --
 get <STATE-KIND-NUMBER-YEAR> --out <your output folder>` (our saved copy first), never a fetch or a `curl`. Fetching manners: one page at a time; no loops, no scripts, no wget. A
 blocked page is a gap, never "nothing": list it in `places` as `blocked: <url> <the page's title as the search showed it> (<why>)`. A person

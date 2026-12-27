@@ -31,8 +31,9 @@ anyone on any scale, and do NOT skip an item because it looks unimportant or off
 - 🔴 **Meeting and bill portals (Legistar, Granicus, OnBase, BoardDocs, Municode, CivicPlus and the like): NO
   scripted bulk requests.** No loops, no scripts, no wget. Fetch one meeting or one item at a time. An **open
   data API** that the city publishes for bulk use (Socrata, an official JSON feed) may be read in bulk.
-- When a page reader returns a binary PDF or an iframe, one `curl` of that one document URL, then
-  `pdftotext -layout`, is allowed. Read a table by rows, not by the order the text comes out.
+- When a page reader returns a binary PDF or an iframe, save that one document with
+  `npm run page -- save --url "<address>" --topic local-inventory --nobody` (in the `backend` folder of `ev-accounts`) and read the
+  text file it prints. Read a table by rows, not by the order the text comes out.
 - If a portal returns 403 or a challenge page: send a full browser header set once (Accept, Accept-Language,
   `sec-ch-ua`, `sec-ch-ua-mobile`, `sec-ch-ua-platform`, the four `Sec-Fetch-*` headers,
   Upgrade-Insecure-Requests). If it is still blocked, stop using it, set its portal `status` to `blocked` or

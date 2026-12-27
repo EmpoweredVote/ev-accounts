@@ -12,7 +12,7 @@ Offline research, free sources only, no logins.
 Several sessions listed: pick with `--session` and `--special`. `NOT FOUND`: report the gap. Struck words show as `[-...-]`,
 added words as `{+...+}`; when the first line says `marks: NOT KNOWN`, add `--original` and look at the page itself.
 🔴 For everything else, fetch pages **one at a time**. No scripted bulk downloads and no loops against meeting or bill portals. When
-WebFetch returns a binary PDF or an iframe, one `curl` of that one document URL, then `pdftotext`, is allowed.
+WebFetch returns a binary PDF or an iframe, save that one document with `npm run page --prefix {{REPO}}/backend -- save --url "<address>" --topic {{TOPIC_KEY}} --nobody` and read the text file it prints.
 🔴 **Struck-through text:** many bills print deleted words as strike-through, and text extraction keeps the struck
 words. When a section shows markup, render the page (`pdftoppm -png`) and read the image; say so in `access_note`. If a
 portal blocks you (403, challenge page), stop using it, try the Wayback Machine once, then report it as blocked. **A

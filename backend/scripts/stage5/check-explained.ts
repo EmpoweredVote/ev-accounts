@@ -23,8 +23,10 @@
  * Read the words and code the person again; words that say nothing on the topic go in `seen_finding_ids`.
  * A person with a result whose own words were filed after the code was made is printed as READ AGAIN, not as a fault: the
  * words may have been read since, or may move the person (6 people on abortion, 4 moved, 2026-12-26).
+ * Last it runs `saved_pages.py check`: a topic does not close while a page it saved is missing from the shared store (PAGES).
  * Exit 0: all fine. Exit 1: someone lacks it (--list prints the ids). Exit 2: bad arguments, or nobody to check.
  */
+import { spawnSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -51,6 +53,13 @@ export function missing(r: ExplainedRow): string | null {
     return r.sources > 0 || r.passages > 0 ? null : 'doesnt-fit: an explanation with no source';
   }
   return r.outcome === 'no-stance' ? null : `unknown outcome ${r.outcome}`;
+}
+
+/** What the page check's answer means here: null when nothing holds the topic open. `code` null: it could not run. */
+export function pagesProblem(code: number | null): string | null {
+  if (code === 0) return null;
+  if (code === 1) return 'PAGES  a page of this topic is not in the shared store, or has no address (SOURCE-STORE.md "Web pages")';
+  return `PAGES  the page check gave no answer (exit ${code ?? 'none'}), so nothing shows that this topic's pages are saved`;
 }
 
 type AsideFinding = { id: string; url: string };
@@ -173,6 +182,10 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const n = (o: string) => rows.filter((r) => r.outcome === o).length;
   console.log(`${topic}: ${rows.length} researched (seated ${n('seated')}, doesnt-fit ${n('doesnt-fit')}, no-stance ${n('no-stance')})`);
   for (const [m, ids] of bad) { console.log(`${m.startsWith('draft ') || m.startsWith('in the draft') ? 'DIFFERS' : 'MISSING'} ${ids.length}  ${m}`); if (process.argv.includes('--list')) for (const i of ids) console.log(`  ${i}`); }
-  console.log(bad.size ? (unsaved ? 'NOT DONE: the draft and the code files differ' : 'NOT EXPLAINED') : 'OK: everyone is explained');
-  process.exit(bad.size ? 1 : 0);
+  const pages = spawnSync('python3', ['-I', fileURLToPath(new URL('./saved_pages.py', import.meta.url)), 'check', '--topic', topic], { encoding: 'utf8' });
+  console.log(`${pages.stdout ?? ''}${pages.stderr ?? ''}`.trim());
+  const lost = pagesProblem(pages.status);
+  if (lost) console.log(lost);
+  console.log(bad.size ? (unsaved ? 'NOT DONE: the draft and the code files differ' : 'NOT EXPLAINED') : lost ? 'NOT DONE: everyone is explained, but pages are missing from the store' : 'OK: everyone is explained');
+  process.exit(bad.size || lost ? 1 : 0);
 }

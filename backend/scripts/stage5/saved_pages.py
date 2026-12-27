@@ -7,6 +7,7 @@
   sync   [--lists]             send what is waiting; --lists also compares both lists with the store
   check  --topic <key>         exit 1 while a saved page of this topic is not in the store (part of closing a topic)
   verify                       read every file back from the store that was not read back yet, and compare its sha256
+  link   [--people <file of ids>] [--write] [--out <tsv>]     point findings at our copy of their page, where their words stand on it
   copy-of --url <address> [--quote "<words>"]     the sha256 of our copy, for a finding's provenance.saved_copy
 
 `save` keeps the page on this computer first (.html as it came, .txt to read), then sends it to the private store. If the store
@@ -91,27 +92,47 @@ def set_waiting(root, L):
     os.replace(p + '.tmp', p)
 
 
+def keep(items, topics, how, lst='command'):
+    """For scripts that keep pages: [(file, address, people)]. Writes them down; the next `save` or `sync` asks each site's
+    robots file and sends them. Files outside the research folder (tests, scratch copies) are left alone."""
+    research = os.path.realpath(os.environ.get('EV_RESEARCH') or os.path.expanduser('~/Documents/GitHub/.planning/research'))
+    root, out = os.path.join(research, 'person-pages'), []
+    for f, u, people in items:
+        if os.path.realpath(f).startswith(research + os.sep) and re.match(r'https?://\S', u):
+            day = datetime.date.fromtimestamp(os.path.getmtime(f)).isoformat()
+            out.append(page_row(root, research, f, u, people, topics, how, day, lst, 'to ask', False)[0])
+    if out:
+        os.makedirs(root, exist_ok=True)
+        with Lock(root): set_waiting(root, waiting(root) + out)
+    return len(out)
+
+
 def deliver(root, research, new):
     """Send `new` (rows) and whatever waits. A store that does not answer: all of it waits. Returns 1 only for a refusal."""
     with Lock(root):
         old = waiting(root); todo = old + new; seen, keep, sent, refused = set(), [], 0, 0
         todo = [r for r in todo if not ((k := (r['address'], r['file_sha256'], r['saved_on'])) in seen or seen.add(k))]
+        def item(r):
+            p = os.path.join(research, r['local_file']); f, b = ps.load(p, original_of(p))
+            if f[0]['sha256'] != r['file_sha256']: raise ps.Refused(f"{r['local_file']} changed since it was saved")
+            return r, f, b
+        i = 0; ask = [r for r in todo if r['robots'] == 'to ask']
+        if ask:
+            F = ps.Fetcher()
+            with ThreadPoolExecutor(8) as ex:
+                for r, a in zip(ask, ex.map(lambda r: F.allowed(r['address']), ask)): r.update(robots=a, usable=a.startswith('allowed'))
         try:
             store = ps.open_store()
             for i in range(0, len(todo), 100):
                 part = todo[i:i + 100]
-                keep = todo[i:]
-                items = []
-                for r in part:
-                    p = os.path.join(research, r['local_file'])
-                    f, b = ps.load(p, original_of(p))
-                    if f[0]['sha256'] != r['file_sha256']: raise ps.Refused(f"{r['local_file']} changed since it was saved")
-                    items.append((r, f, b))
-                sent += ps.send(store, items); keep = todo[i + 100:]
+                try: sent += ps.send(store, [item(r) for r in part])
+                except (ps.Refused, OSError):   # one bad page must not hold the others: send this part page by page
+                    for r in part:
+                        try: sent += ps.send(store, [item(r)])
+                        except (ps.Refused, OSError) as e: refused = 1; keep.append(r); print(f"REFUSED, still waiting: {r['address']}: {str(e)[:300]}", file=sys.stderr)
         except ps.StoreDown as e:
+            keep += [r for r in todo[i:] if r not in keep]
             print(f'the store did not answer ({str(e)[:160]}): {len(keep)} page(s) wait on this computer and go with the next save or sync', file=sys.stderr)
-        except (ps.Refused, OSError) as e:
-            refused = 1; print(f'REFUSED, not sent: {str(e)[:300]}. {len(keep)} page(s) still wait', file=sys.stderr)
         if keep or old: set_waiting(root, keep)
     print(f'store: {len(todo) - len(keep)} sent ({sent} new there), {len(keep)} waiting', file=sys.stderr)
     return refused
@@ -204,10 +225,13 @@ def list_job(j):
 
 
 def missing_lines(root, held):
-    """Lines of the two lists that the store does not have: [('hand' or 'scan', line)]."""
-    keys, files = {(h[0], h[1]) for h in held}, {(h[5], h[2]) for h in held}
-    return ([('hand', r) for r in rows(os.path.join(root, 'hand-pages.tsv')) if (ps.clean_address(r['address']), r['hash']) not in files]
-            + [('scan', r) for r in rows(os.path.join(root, 'pages.tsv')) if (ps.address_key(r['address']), r['hash']) not in keys])
+    """Lines of the two lists that the store does not have, or has without some of their people: [('hand' or 'scan', line)]."""
+    have = {}
+    for h in held:
+        for k in ((h[0], h[1]), (h[5], h[2])): have.setdefault(k, set()).update(h[7])
+    lacks = lambda k, r: k not in have or {p for p in ids_of(r['people']) if UUID.fullmatch(p)} - have[k]
+    return ([('hand', r) for r in rows(os.path.join(root, 'hand-pages.tsv')) if lacks((ps.clean_address(r['address']), r['hash']), r)]
+            + [('scan', r) for r in rows(os.path.join(root, 'pages.tsv')) if lacks((ps.address_key(r['address']), r['hash']), r)])
 
 
 def sync(root, research, a):
@@ -246,7 +270,7 @@ def verify(a):
 def copy_of(a):
     """The newest usable copy of an address, on which --quote stands. Prints path and sha256, or exits 1."""
     store = ps.open_store(); key = ps.address_key(a.url[0]); flat = lambda t: re.sub(r'\W+', ' ', t.lower()).strip()
-    hits = sorted((h for h in store.held() if h[0] == key), key=lambda h: h[6], reverse=True)
+    hits = sorted((h for h in store.copies(key) if h[8]), key=lambda h: h[6], reverse=True)
     for h in hits:
         if not a.quote or flat(a.quote) in flat(store.texts([h[2]])[h[2]] or ''): print(json.dumps({'path': f'saved-pages/{h[2]}', 'sha256': h[2]})); return 0
     print('no copy' if not hits else 'the words are on none of our copies', file=sys.stderr); return 1
@@ -319,7 +343,7 @@ def check(root, research, a):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=['add', 'find', 'save', 'sync', 'check', 'verify', 'copy-of'])
+    ap.add_argument('cmd', choices=['add', 'find', 'save', 'sync', 'check', 'verify', 'copy-of', 'link'])
     ap.add_argument('--research', default=os.environ.get('EV_RESEARCH') or os.path.expanduser('~/Documents/GitHub/.planning/research'))
     ap.add_argument('--root', help='default: <research>/person-pages')
     for o in ('--manifest', '--words', '--people', '--person', '--out', '--urls', '--topic', '--dir', '--quote'):
@@ -327,6 +351,8 @@ def main():
     ap.add_argument('--url', action='append')
     ap.add_argument('--nobody', action='store_true')
     ap.add_argument('--lists', action='store_true')
+    ap.add_argument('--write', action='store_true')
+    ap.add_argument('--findings', default=os.path.join(HERE, '..', '..', 'data', 'source-store', 'findings'))
     ap.add_argument('--limit', type=int)
     ap.add_argument('--context', type=int, default=1)
     a = ap.parse_args()
@@ -345,6 +371,10 @@ def main():
         if a.cmd == 'check':
             if not a.topic: ap.error('check needs --topic')
             return check(root, a.research, a)
+        if a.cmd == 'link':
+            import link_copies
+            ids = {x.split('\t')[0].strip() for x in open(a.people, encoding='utf-8')} if a.people else None
+            return link_copies.link(a.research, a.findings, ps.open_store(), ids, a.write, a.out)
         if a.cmd == 'copy-of':
             if not a.url: ap.error('copy-of needs --url')
             return copy_of(a)

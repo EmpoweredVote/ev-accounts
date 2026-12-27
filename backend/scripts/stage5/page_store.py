@@ -19,8 +19,6 @@ CLAUDE = ('claudebot', 'anthropic-ai', 'claude-web', 'claude-user', 'claude-sear
 EXT = {'html': 'html', 'text': 'txt', 'json': 'json', 'pdf': 'pdf', 'xml': 'xml', 'other': 'bin'}
 MIME = {'html': 'text/html', 'text': 'text/plain', 'json': 'application/json', 'pdf': 'application/pdf', 'xml': 'application/xml', 'other': 'application/octet-stream'}
 MAX_FILE = 50 * 2**20
-PAGE = ('address', 'address_key', 'final_address', 'saved_on', 'file_sha256', 'original_sha256', 'text_key', 'state', 'robots', 'usable',
-        'list', 'how', 'topics', 'people', 'local_file')
 
 
 class StoreDown(Exception):
@@ -160,10 +158,12 @@ class Fetcher:
             finally: self.last[host] = time.time()
 
     def allowed(self, url):
-        out = []
-        for u in filter(None, (url, original_site(url))):
+        out, sites = [], [u for u in (url, original_site(url)) if u]
+        for u in sites:   # a closed site is refused before any request, its archive copies too
+            if closed_site(u): return robots_answer(None, u)
+        for u in sites:
             p = urllib.parse.urlsplit(u); root = f'{p.scheme}://{p.netloc}'
-            if not closed_site(u) and root not in self.robots:
+            if root not in self.robots:
                 code, body, _ = self._polite(root + '/robots.txt')
                 self.robots[root] = robots_groups(code, body.decode('utf-8', 'replace'))
             out.append(robots_answer(self.robots.get(root), u))
@@ -266,9 +266,13 @@ class LiveStore:
     def texts(self, shas):
         return {x['s']: x['t'] for x in self.sql("select jsonb_build_object('s', f.sha256, 't', f.body_text) from essentials.saved_page_files f join j on f.sha256 = j.d #>> '{}'", list(shas), timeout=300)}
 
-    def held(self):
-        """What the store has, without texts or people: for comparing with this computer's lists."""
-        return self.sql("select jsonb_build_array(address_key, text_key, file_sha256, original_sha256, local_file, address, saved_on) from essentials.saved_pages", timeout=300)
+    HELD = "select jsonb_build_array(address_key, text_key, file_sha256, original_sha256, local_file, address, saved_on, people, usable) from essentials.saved_pages"
+
+    def held(self, topic=None):
+        """What the store has, without the texts: for comparing with this computer's lists."""
+        return self.sql(self.HELD + (" where topics && (select array_agg(d #>> '{}') from j)" if topic else ''), [topic] if topic else None, timeout=300)
+
+    def copies(self, key): return self.sql(self.HELD + " where address_key in (select d #>> '{}' from j)", [key])
 
     def unverified(self): return self.sql("select jsonb_build_array(sha256, file_type) from essentials.saved_page_files where verified_at is null and byte_size > 0")
     def verified(self, shas): self.sql("update essentials.saved_page_files f set verified_at = now() from j where f.sha256 = j.d #>> '{}'", list(shas))
@@ -310,7 +314,10 @@ class FolderStore:
     def pages_for(self, people): return [r for r in self._t('pages').values() if r['usable'] and r['state'] == 'text' and set(r['people']) & set(people)]
     def nobody(self): return [r for r in self._t('pages').values() if r['usable'] and r['state'] == 'text' and not r['people']]
     def texts(self, shas): F = self._t('files'); return {s: F[s]['body_text'] for s in shas if s in F}
-    def held(self): return [[r['address_key'], r['text_key'], r['file_sha256'], r['original_sha256'], r['local_file'], r['address'], r['saved_on']] for r in self._t('pages').values()]
+    def held(self, topic=None):
+        return [[r['address_key'], r['text_key'], r['file_sha256'], r['original_sha256'], r['local_file'], r['address'], r['saved_on'], r['people'], r['usable']]
+                for r in self._t('pages').values() if not topic or topic in r['topics']]
+    def copies(self, key): return [h for h in self.held() if h[0] == key]
     def unverified(self): return [[s, f['file_type']] for s, f in self._t('files').items() if not f.get('verified_at') and f['byte_size']]
     def verified(self, shas): F = self._t('files'); [F[s].update(verified_at='x') for s in shas]; self._t('files', F)
     def read(self, s, k): return open(os.path.join(self.root, 'files', f'{s}.{EXT[k]}'), 'rb').read()

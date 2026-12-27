@@ -42,6 +42,7 @@ const MAY_FETCH: Record<string, string> = {
   "backend/scripts/stage5/official_text.py": "closed as a fetcher (use bill-text); its content checks are shared",
   "backend/scripts/stage5/openstates/extract.py": "names the monthly dump in its help text",
   "backend/scripts/stage5/openstates/me-member-lists.ts": "Maine member lists",
+  "backend/scripts/stage5/page_store.py": "web pages read for research (npm run page), never a bill text",
   "backend/scripts/stage5/pdf_pages.py": "the cited PDF itself, to show a reader can open it",
   "backend/scripts/stage5/record_speeches.py": "speeches in the Congressional Record (govinfo.gov), no bill texts",
   "backend/scripts/stage5/state_legiscan.py": "the cited vote page, for its tally",
@@ -51,7 +52,6 @@ const MAY_FETCH: Record<string, string> = {
 const MAY_CURL: Record<string, string> = {
   ".claude/skills/scout-jurisdiction/SKILL.md": "local bodies",
   ".claude/skills/season-topic-prep/templates/BRIEF-census-local.md": "local minutes and ordinances (not in the store yet)",
-  ".claude/skills/season-topic-prep/templates/BRIEF-inventory-local.md": "local items (not in the store yet)",
 };
 
 const files = (...globs: string[]): string[] =>

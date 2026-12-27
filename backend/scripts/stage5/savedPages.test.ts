@@ -7,7 +7,8 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
 const TOOL = fileURLToPath(new URL('./saved_pages.py', import.meta.url));
 let dir: string;
-const run = (...a: string[]) => spawnSync('python3', ['-I', TOOL, ...a, '--research', dir], { encoding: 'utf8' });
+// A folder stands in for the store: these tests never reach production.
+const run = (...a: string[]) => spawnSync('python3', ['-I', TOOL, ...a, '--research', dir], { encoding: 'utf8', env: { ...process.env, SAVED_PAGES_STORE: join(dir, 'store'), SAVED_PAGES_CACHE: join(dir, 'cache') } });
 const page = (name: string, body: string) => { writeFileSync(join(dir, name), body); return join(dir, name); };
 const manifest = (...r: string[][]) => page('m.tsv', [['file', 'url', 'people', 'topic', 'how', 'date'], ...r].map((x) => x.join('\t')).join('\n') + '\n');
 
