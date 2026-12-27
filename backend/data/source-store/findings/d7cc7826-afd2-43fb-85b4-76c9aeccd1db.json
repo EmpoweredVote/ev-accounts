@@ -1303,7 +1303,11 @@
       "provenance": {
         "fetched_by": "statewide search 2026-12-23",
         "fetched_at": "2026-12-23T13:48:20.048Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/68a03da0cc28d08337fac6a011ffae6f7770746b7be70ce22ecc5caaf9e6b35f",
+          "sha256": "68a03da0cc28d08337fac6a011ffae6f7770746b7be70ce22ecc5caaf9e6b35f"
+        }
       }
     },
     {
@@ -1323,7 +1327,11 @@
       "provenance": {
         "fetched_by": "voting-rights Stage 5 revision 7",
         "fetched_at": "2026-12-23T13:30:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c1e70f3cfdd462adf7f6fa12f4d7950a8cf3fb5fcc9328a2495d8d4de7ff4bc3",
+          "sha256": "c1e70f3cfdd462adf7f6fa12f4d7950a8cf3fb5fcc9328a2495d8d4de7ff4bc3"
+        }
       }
     },
     {
@@ -1402,7 +1410,11 @@
       "provenance": {
         "fetched_by": "person-pages, re-read of saved pages (step 9)",
         "fetched_at": "2026-12-22T15:55:55Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3f50793812dc57703cb758ca51816881efb9ba24c27999474ca6de2fc4cdcc07",
+          "sha256": "3f50793812dc57703cb758ca51816881efb9ba24c27999474ca6de2fc4cdcc07"
+        }
       }
     }
   ],

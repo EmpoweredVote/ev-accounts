@@ -493,7 +493,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-06T00:02:28.829Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f9b8bd8e1c1d5aaa88c1a26cc9f8ae20454ef20c6992d9a90874999652fcef16",
+          "sha256": "f9b8bd8e1c1d5aaa88c1a26cc9f8ae20454ef20c6992d9a90874999652fcef16"
+        }
       }
     },
     {
@@ -689,7 +693,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-24T23:15:52.099Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/98957d6ee24f8cb68167c7c40e8a6ced2bab956066e4b2d4575944831e2826ba",
+          "sha256": "98957d6ee24f8cb68167c7c40e8a6ced2bab956066e4b2d4575944831e2826ba"
+        }
       }
     },
     {
@@ -709,7 +717,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
         "fetched_at": "2026-12-24T06:51:22Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3161237bd832dba624d63991e3ef7a27c2aecb4099f6fd49c7840524021febf6",
+          "sha256": "3161237bd832dba624d63991e3ef7a27c2aecb4099f6fd49c7840524021febf6"
+        }
       }
     },
     {
@@ -729,7 +741,11 @@
       "provenance": {
         "fetched_by": "voting-rights Stage 5 step 22",
         "fetched_at": "2026-12-27T08:30:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3161237bd832dba624d63991e3ef7a27c2aecb4099f6fd49c7840524021febf6",
+          "sha256": "3161237bd832dba624d63991e3ef7a27c2aecb4099f6fd49c7840524021febf6"
+        }
       }
     }
   ],

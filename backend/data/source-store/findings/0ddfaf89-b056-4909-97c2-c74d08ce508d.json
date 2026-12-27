@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:46:17.175Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b843b7b6cbfa255154ce5715e2d2204b6ec7fd4da3fd7e950385f79ac16d70cd",
+          "sha256": "b843b7b6cbfa255154ce5715e2d2204b6ec7fd4da3fd7e950385f79ac16d70cd"
+        }
       }
     },
     {
@@ -904,7 +908,11 @@
       "provenance": {
         "fetched_by": "person-pages, re-read of saved pages (step 12)",
         "fetched_at": "2026-12-24T03:24:23Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8cd81e1c8f78a5804a725e51cd4a0975168647b90bf0652fc48f074c34ba3519",
+          "sha256": "8cd81e1c8f78a5804a725e51cd4a0975168647b90bf0652fc48f074c34ba3519"
+        }
       }
     },
     {
@@ -947,7 +955,11 @@
       "provenance": {
         "fetched_by": "border-security pages opened with Chris Andrews (steps 30 and 33)",
         "fetched_at": "2026-12-27T14:52:26.000Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/eb736c930c13b1f4c87ddf4ec515727104ac6d83f4bfe0d8d1c6c0800fd7b7c8",
+          "sha256": "eb736c930c13b1f4c87ddf4ec515727104ac6d83f4bfe0d8d1c6c0800fd7b7c8"
+        }
       }
     }
   ],

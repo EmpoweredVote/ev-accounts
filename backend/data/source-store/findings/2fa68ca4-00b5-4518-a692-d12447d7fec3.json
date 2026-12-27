@@ -1910,7 +1910,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-24T04:20:28.000Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/25a5615b259d85e95e5719a1803fa353a7b5a32f7068fbd48516257089c1137f",
+          "sha256": "25a5615b259d85e95e5719a1803fa353a7b5a32f7068fbd48516257089c1137f"
+        }
       }
     },
     {
@@ -1930,7 +1934,11 @@
       "provenance": {
         "fetched_by": "border-security Stage 5 step 23",
         "fetched_at": "2026-12-25T02:17:57Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/190cf85f06f6a76f316e84372ce294d684aa5bff10c78457f57ddac15af79f8c",
+          "sha256": "190cf85f06f6a76f316e84372ce294d684aa5bff10c78457f57ddac15af79f8c"
+        }
       }
     }
   ],
