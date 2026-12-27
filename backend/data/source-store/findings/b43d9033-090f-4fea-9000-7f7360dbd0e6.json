@@ -1211,6 +1211,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d45510d3c91993311ddc18a0ae6703d2a9d5d0dd5a0f1c3d4db5647eb85f4f1c",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0283&item=1&snum=132",
+      "date": "2025-02-04",
+      "date_precision": "day",
+      "passage": "the aggregate cost of medical care provided to patients who are asylum seekers",
+      "act": "sponsor",
+      "motion": "Maine Legislative Document 429 (2025), a bill to have hospitals ask about immigration status and report \"the aggregate cost of medical care provided to patients who are asylum seekers\"",
+      "note": "ACT: sponsor of Maine Legislative Document 429 (2025), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1365,6 +1387,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

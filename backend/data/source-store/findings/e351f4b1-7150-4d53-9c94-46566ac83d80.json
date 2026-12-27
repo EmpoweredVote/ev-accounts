@@ -673,6 +673,27 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "710de05be74d220eaa4b071899b8bb8822a1b2b4dc75b2d31fc3b66fa76cdcce",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0083/",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Idaho House Bill 83 (2025), a bill to make it a state crime to enter Idaho illegally, \"at any location other than a lawful port of entry or through another manner of lawful entry\"",
+      "note": "ACT: voted No in the House on Idaho House Bill 83 (2025), passed 61 to 9. The text (https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/legislation/H0083E1.pdf): \"at any location other than a lawful port of entry or through another manner of lawful entry […] The federal government has granted the defendant […] Asylum under 8 U.S.C. 1158\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -812,6 +833,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

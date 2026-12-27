@@ -1209,6 +1209,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a1f31daaf7254b9759cf118703a7eb62181fc4e76c814a3d72ef1e03ad2d5292",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280097862&chamber=House&serialnumber=532",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Accept the \"ought not to pass\" report (reject the bill): Maine Legislative Document 1318 (2025), a bill to have a state office collect data on immigration status and on \"the outcomes for individuals seeking asylum\"",
+      "note": "ACT: voted Yes in the House on the motion to accept the \"ought not to pass\" report on Maine Legislative Document 1318 (2025), 78 to 70. The motion carried, so the bill was rejected: a Yes vote was a vote to reject the bill. The text (https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0548&item=1&snum=132): \"analyzing data on the outcomes for individuals seeking asylum, including the status and resolution of asylum claims\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -1326,6 +1347,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

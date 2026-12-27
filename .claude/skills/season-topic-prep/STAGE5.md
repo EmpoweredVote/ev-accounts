@@ -500,6 +500,12 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - 🔴 **An old source page that is only a photo now** gets the exact note "opened, only a photo now" as its passage, and only for the
   addresses a ruling names (`PHOTO_PAGES` in `stanceGate.ts`; Chris, 2026-12-27: two addresses). The blank still needs
   `--unverifiable-blank` when nothing else on its row verifies.
+- **On an own-words topic, state records still explain people.** A state bill that names the subject places nobody there, but
+  one roll call explains a whole chamber. Scan the Open States bills on disk by title and summary, let two blind readers read
+  each text once, look up every name in the official roll call or sponsor list, then write one act per person. On
+  border-security 46 bill records and 2 signed papers explained 516 people with no search per person (2026-12-27). Two traps: a chamber can
+  vote on a version without the part you quote (Mississippi SB 2114, March 10), and a Yes on "ought not to pass" is a vote
+  to reject the bill (Maine). Write what the vote did, not the word Yes.
 - 🔴 **A state with no `bill-table-<xx>.json` has not been searched for votes.** Before "nothing found" stands, list the states of
   the roster that have no bill table and look for the topic's main bills there, back through each person's earlier offices
   (abortion step 31, 2026-12-26: Oklahoma had no table; two corporation commissioners stood as "nothing found" with two
@@ -1342,6 +1348,10 @@ When a person's findings are exactly a colleague's, use the colleague's checked 
   counts as a fail, and so does a check that skips a sentence (every check must give a verdict on every sentence;
   "claude check skipped sentence k"). Held and failed summaries are not shown, and `held.md` names every failing
   sentence and each checker's reason.
+- **A corrected finding needs new checks even when the summary's words stay the same.** A check is tied to the text only.
+  When you fix a finding a check complained about, move the old check files out of `claude-checks/` for everyone in that
+  group and check again; otherwise the old verdict stays, and `summary-same-text.ts copy` copies it to the whole group
+  (border-security step 35, 2026-12-27).
 - **Codes made before their evidence was complete** (`stale-codes.ts --profile … [--records-only]`, 2026-12-01). Each
   code now records `seen_finding_ids`: every on-topic finding in the store when it was made (`finalizeCode`). The
   script lists codes whose person has gained findings since, in `<stage5>/stale-codes.md`; re-code those people

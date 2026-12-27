@@ -1101,6 +1101,28 @@
         "fetched_at": "2026-12-24T05:07:46Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d46f6ff376d17fd480e84275f80e64aa342eb714ca44a78e6479fdd2005dc4c7",
+      "kind": "record",
+      "url": "http://capitol.texas.gov/tlodocs/884/billtext/pdf/HB00004I.PDF",
+      "date": "2023-11-07",
+      "date_precision": "day",
+      "passage": "at any location other than a lawful port of entry […] the federal government has granted the defendant […] asylum under 8 U.S.C. Section 1158",
+      "act": "sponsor",
+      "motion": "Texas House Bill 4 (fourth special session, 2023), a bill to make it a state crime to enter Texas from a foreign nation \"at any location other than a lawful port of entry\"",
+      "note": "ACT: sponsor of Texas House Bill 4 (fourth special session, 2023), as listed on https://capitol.texas.gov/BillLookup/Authors.aspx?LegSess=884&Bill=HB4. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1213,6 +1235,20 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

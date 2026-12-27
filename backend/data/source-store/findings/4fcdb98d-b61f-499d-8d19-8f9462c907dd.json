@@ -634,6 +634,28 @@
           "sha256": "dbb5835e47d654e17824e7bb793a61fdfcce7dbb7ebd76a23705ab40f995c98f"
         }
       }
+    },
+    {
+      "id": "665f98acd30a4d00c9615727f567921dd49703997066b7ee889a6424dc659b81",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0548&item=1&snum=132",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "passage": "analyzing data on the outcomes for individuals seeking asylum, including the status and resolution of asylum claims",
+      "act": "sponsor",
+      "motion": "Maine Legislative Document 1318 (2025), a bill to have a state office collect data on immigration status and on \"the outcomes for individuals seeking asylum\"",
+      "note": "ACT: sponsor of Maine Legislative Document 1318 (2025), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -763,6 +785,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

@@ -1763,6 +1763,28 @@
         "fetched_at": "2026-12-27T14:07:12Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4452d3e2daf6a60d98835687b2e05e4baeda9db06df163d4791dec0ff059be46",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb1458f.pdf",
+      "date": "2026-02-13",
+      "date_precision": "day",
+      "passage": "establishing the State Supplemental Nutrition Assistance Program for Refugees and Asylees",
+      "act": "sponsor",
+      "motion": "Maryland House Bill 1458 (2026), a bill to set up a state food aid program for refugees and people with asylum",
+      "note": "ACT: sponsor of Maryland House Bill 1458 (2026), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1886,6 +1908,20 @@
       "found": 1,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

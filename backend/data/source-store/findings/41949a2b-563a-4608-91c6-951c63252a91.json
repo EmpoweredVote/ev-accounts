@@ -102,6 +102,28 @@
         "fetched_at": "2026-12-27T14:07:12Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d3c343cee35df1e74fe47436b70df4176aa2ef76c0eaf5d36ff7e1bd6a8217a2",
+      "kind": "record",
+      "url": "https://assets.nationbuilder.com/citiesforaction/pages/529/attachments/original/1716473367/C4A_ABIC_Here_to_Work_Letter_FINAL.pdf",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "passage": "request that the Department of Homeland Security leverage its authority to grant parole for long-term undocumented immigrants and our most recent arrivals to create a process for streamlined work authorization […] Since this busing operation municipalities have welcomed thousands of asylum seekers arriving from the US-Mexico border",
+      "act": "signed",
+      "motion": "Letter of 41 mayors and county officials to the President on work permits",
+      "note": "ACT: signed. Printed among the signers as \"Mayor Matt Mahan, San Jose, CA\". A paper with many signers is an act, not the person's own words. The letter is linked from the New York City release of 2024-05-24 (https://www.nyc.gov/mayors-office/news/2024/05/mayor-adams-bipartisan-coalition-40-other-mayors-renew-call-work-authorization-for).",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -217,6 +239,20 @@
       "found": 0,
       "at": "2026-12-27T14:56:04Z",
       "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "shared statements and letters of governors, mayors and county officials on the border"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ],
   "set_aside": [
