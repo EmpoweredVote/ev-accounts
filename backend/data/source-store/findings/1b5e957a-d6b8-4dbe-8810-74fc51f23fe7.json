@@ -41,6 +41,27 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a897289989090d34a2e8b7d6cc0c9dc6bb796dd73f7e18c39ae30eb639aa4a38",
+      "kind": "own-words",
+      "url": "https://cleanenergy.org/news/jamie-ager-on-climate-energy-where-the-candidates-stand/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Letting oil and gas companies off the hook for tracking and reducing pollution doesn’t help anybody in the long run. We need clean air and water for our kids.",
+      "note": "Mountain Xpress interview, quoted by SACE, on repeal of federal methane rules for oil and gas facilities, as candidate.",
+      "subjects": [
+        "methane rules",
+        "oil and gas regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -100,6 +121,20 @@
       "found": 2,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jamie Ager\" North Carolina Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     },
     {
       "topic_key": "voting-rights",

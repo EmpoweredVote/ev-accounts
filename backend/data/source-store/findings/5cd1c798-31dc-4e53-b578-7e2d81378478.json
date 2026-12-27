@@ -265,6 +265,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0ace2ac13a9237f153fe92ae8861b8a4bbcb9b41e9fcdcff5453d61c071e71b9",
+      "kind": "own-words",
+      "url": "https://senatorjohnkeenan.com/energy-and-the-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "With this in mind, I have resisted calls for the expanded use of natural gas, which would only continue our dependence on carbon-emitting fuels.",
+      "note": "His Senate office site, energy and climate page, about natural gas, as state senator.",
+      "subjects": [
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ca0d96a49a4fda11617665abb02b29cf629d32daff4014950e9c388fb50d6849",
+      "kind": "own-words",
+      "url": "https://senatorjohnkeenan.com/energy-and-the-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The State Senate has taken votes to ban natural gas “fracking,” to prohibit the so-called “pipeline tax” that lets companies finance new pipeline projects by charging higher rates to existing customers, and to prohibit the construction of new gas compressor stations on protected public waterfront.",
+      "note": "His Senate office site, energy and climate page, about fracking, pipelines and compressor stations, as state senator.",
+      "subjects": [
+        "fracking ban",
+        "gas pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -434,6 +475,20 @@
       "found": 0,
       "at": "2026-12-24T09:29:44.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Keenan\" Massachusetts state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

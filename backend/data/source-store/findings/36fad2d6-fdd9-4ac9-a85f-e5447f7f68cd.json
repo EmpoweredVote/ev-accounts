@@ -1,6 +1,28 @@
 {
   "politician_id": "36fad2d6-fdd9-4ac9-a85f-e5447f7f68cd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b6c829e4bbb20ccedd56b47d94a2532c059ab82f26ab9f12aa49d006258d2e4f",
+      "kind": "own-words",
+      "url": "https://villegasforcongress.com/issues/jobs-the-economy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Oil and gas workers have kept our lights on for over a century. Any transition to clean and affordable renewable energy must guarantee that all energy workers have well-paid, secure jobs and better wages , so they can keep their own lights on too.",
+      "note": "Campaign site, Jobs & The Economy page, on oil and gas workers and an energy transition, as candidate.",
+      "subjects": [
+        "oil and gas workers",
+        "energy transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -70,6 +92,20 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Randy Villegas\" California Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     },
     {
       "topic_key": "voting-rights",

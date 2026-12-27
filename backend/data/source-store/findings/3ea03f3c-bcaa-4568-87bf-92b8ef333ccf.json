@@ -707,6 +707,26 @@
           "sha256": "071e0dc9fbd31662e8138410220fd02edbf7ab1ebeea332b29e0a4b6d2408a56"
         }
       }
+    },
+    {
+      "id": "cd2caaaf062aef6c6ee0a20588300e654796d202e5ce861683594c54b97a8690",
+      "kind": "own-words",
+      "url": "https://www.pahouse.com/InTheNews/NewsRelease/?id=141354",
+      "date": "2025-12-09",
+      "date_precision": "day",
+      "passage": "The Marcellus Shale is our natural resource.",
+      "note": "PA House Democratic news release on a natural gas severance tax bill, as state representative.",
+      "subjects": [
+        "natural gas severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -902,6 +922,20 @@
       "found": 0,
       "at": "2026-12-23T22:52:58.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chris Pielli\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

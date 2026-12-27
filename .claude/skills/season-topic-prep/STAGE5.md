@@ -80,6 +80,10 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   people a vote on file already places: a vote saves the record search, not the own-words search.
   Before leaving someone out because another person won the seat, match winners whose race row has no politician id by
   name within the same government: gun-policy had left out 12 re-elected officials as "seat won by ?" (2026-12-24).
+  **Local officials: before anyone is called "nothing found", hold every member of a council or board that voted on the
+  question.** The search finds one member's words; the vote belongs to all of them. Fossil-fuels step 23 (2026-12-27):
+  4 pages about Los Angeles, San Diego, Arlington and Boulder County would have left about 200 colleagues "nothing found".
+  Read that vote first, then code the members. Six search jobs at once at most: at eight the search service refused 1 in 60.
 - **Searching and coding are separate passes.** The searcher saves what it finds and decides nothing; the coder
   reads only the saved findings.
 - **Subagents.** Stage 5 runs searchers and coders as subagents, unlike research-stances STEP 1, because no one can

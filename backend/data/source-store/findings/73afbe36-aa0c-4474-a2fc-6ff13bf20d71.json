@@ -299,6 +299,26 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "921cf0f0e66d8819d7e6fbfba583f3ff1c3874d6bc3623109b165ff7057f3659",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2017-Questionnaires_Bristol-Norfolk.pdf",
+      "date": "2017-07",
+      "date_precision": "month",
+      "passage": "5. Gas pipelines. Would you support or oppose the expansion of gas pipelines in the state? FEENEY: Oppose. PHILIPS: Oppose. Strongly opposed. The Attorney General's report made it clear that we don't need it and won't see any benefits from expansion.",
+      "note": "ProgressiveMass 2017 endorsement questionnaire, own answer as candidate for state senate, on gas pipeline expansion.",
+      "subjects": [
+        "gas pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -482,6 +502,20 @@
       "found": 0,
       "at": "2026-12-24T09:17:08.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Edward Philips\" Massachusetts state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

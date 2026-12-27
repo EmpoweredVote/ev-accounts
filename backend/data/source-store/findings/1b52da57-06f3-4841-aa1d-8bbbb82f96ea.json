@@ -475,6 +475,48 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "335b7ad5262550a797feeffe46b42869f92f692800f6466f33bf40576ab3cfb2",
+      "kind": "own-words",
+      "url": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-bird-challenges-bidens-fight-against-fossil-fuels",
+      "date": "2024-05-09",
+      "date_precision": "day",
+      "passage": "Biden’s attack on fossil fuels threatens the mass shut down of electricity industries, such as coal and natural gas, kills jobs, and compromises our power grids to cause power outages.",
+      "note": "Iowa Attorney General news release on a 25-state suit over a federal rule on coal, gas and oil power plants.",
+      "subjects": [
+        "coal",
+        "natural gas",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c87d22605c366bae5c96a178954c8c7ec874b0a647da5107d27370c634f6fbdb",
+      "kind": "own-words",
+      "url": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-joins-coalition-to-help-restore-americas-energy-independence-and-lower",
+      "date": "2025-08-12",
+      "date_precision": "day",
+      "passage": "I’m thankful the Trump Administration is taking bold action to restore America’s energy independence, and lower energy prices for Iowans.",
+      "note": "Iowa Attorney General news release on a 28-state comment letter to EPA, about energy independence.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -559,6 +601,20 @@
       "found": 5,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brenna Bird\" Iowa Attorney General oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     },
     {
       "topic_key": "voting-rights",

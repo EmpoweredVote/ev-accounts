@@ -148,6 +148,48 @@
         "fetched_at": "2026-11-01T01:52:20.369Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "51f3f812903a0d963f3dbd21d47f89dee79f4cfd8bd78366bcddf492d0819223",
+      "kind": "own-words",
+      "url": "https://www.mass.gov/news/goldberg-calls-on-sec-to-urge-greater-disclosure-from-oil-and-gas-companies",
+      "date": "2015-04-17",
+      "date_precision": "day",
+      "passage": "This is a critical economic issue, and fossil fuel companies owe shareholders an honest and complete set of answers as to how they will mitigate these risks.",
+      "note": "Mass.gov press release, as State Treasurer, on disclosure by oil and gas companies.",
+      "subjects": [
+        "fossil fuel companies",
+        "disclosure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "10cede69b74542f4d127e6f2721c10ee85dc326d9f915f6328f57ec73d319c26",
+      "kind": "own-words",
+      "url": "https://www.mass.gov/news/goldberg-calls-on-sec-to-urge-greater-disclosure-from-oil-and-gas-companies",
+      "date": "2015-04-17",
+      "date_precision": "day",
+      "passage": "We are concerned that some carbon assets—current and future hydrocarbon reserves and resources of oil and gas companies—may become stranded assets.",
+      "note": "Mass.gov press release quoting investor letter to the SEC that the Treasurer signed, about oil and gas reserves. Signed paper.",
+      "subjects": [
+        "oil and gas reserves",
+        "stranded assets"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -290,6 +332,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Deborah Goldberg\" Massachusetts Treasurer and Receiver-General oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     },
     {
       "topic_key": "voting-rights",

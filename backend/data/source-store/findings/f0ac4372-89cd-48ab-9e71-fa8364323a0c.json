@@ -24,6 +24,46 @@
         "fetched_at": "2026-12-27T04:30:54Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8780573644e2e9f0deee87c6148449c30b147fcd0e02777a6feb393ff1c5a2d7",
+      "kind": "own-words",
+      "url": "https://www.mygovtools.org/newsletters/hermosa-beach/councilmember-ray-jackson-newsletter-march-22-2026",
+      "date": "2026-03-22",
+      "date_precision": "day",
+      "passage": "I will say it plainly: performative politics in service of oil industry interests is not coastal protection. California's coast deserves better.",
+      "note": "His council newsletter of March 22, 2026, on the federal order to restart offshore oil production off Santa Barbara.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9faa1c4fc4d238d1fa775f37fdd0de319a5f768eb2f29cd47d06b622ac28d2a2",
+      "kind": "own-words",
+      "url": "https://www.mygovtools.org/newsletters/hermosa-beach/councilmember-ray-jackson-newsletter-march-22-2026",
+      "date": "2026-03-22",
+      "date_precision": "day",
+      "passage": "On March 13, the federal government invoked the Defense Production Act to order the restart of offshore oil production off the Santa Barbara coast, directing Sable Offshore Corp. to resume operations at facilities shut down since a major crude oil spill in 2015.",
+      "note": "His council newsletter of March 22, 2026, describing the federal offshore drilling order.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -110,6 +150,20 @@
       "found": 1,
       "at": "2026-12-27T04:30:54Z",
       "by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Raymond Jackson\" Hermosa Beach California oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

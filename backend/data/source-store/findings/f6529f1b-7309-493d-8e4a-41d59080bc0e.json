@@ -43,6 +43,47 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c92b353527057192d05fe989846e8eddb4fd38e3e3f75ae88b92415905b18816",
+      "kind": "own-words",
+      "url": "https://whyy.org/articles/panel-backs-city-plan-to-avoid-buying-marcellus-shale-gas/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "None of this stops Marcellus Shale drilling, but if you look at this attention being drawn to it along with us working with cities like Pittsburgh and cities like New York this may send a signal to the drilling industry,",
+      "note": "WHYY, on city plan to avoid buying Marcellus Shale gas, as councilman.",
+      "subjects": [
+        "Marcellus Shale",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cba5593e1a062f535652ee8b01844c1da82f97d03135cfdb045c3eb4579bfde3",
+      "kind": "own-words",
+      "url": "https://www.phillymag.com/2015/10/29/curtis-jones-fracking-industry-marcellus-shale/",
+      "date": "2015-10-30",
+      "date_precision": "day",
+      "passage": "In 2011 when I introduced and passed my resolution to ban fracking in the Delaware River basin, industry proponents asked me if I had ever been to a fracking site, four years later I am finally on that fact finding mission.",
+      "note": "Philadelphia Magazine, email on touring a drilling rig, as councilman.",
+      "subjects": [
+        "fracking ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -118,6 +159,20 @@
       "found": 0,
       "at": "2026-12-23T22:56:27.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Curtis Jones\" Philadelphia Pennsylvania oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

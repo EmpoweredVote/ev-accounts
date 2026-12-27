@@ -342,6 +342,69 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f904cd00a009441217743361ee0b78058380267709048d76aac1744684064f6e",
+      "kind": "own-words",
+      "url": "https://www.mass.gov/news/ag-campbell-sues-trump-administration-over-unwarranted-energy-emergency",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "Science has shown us that the biggest threat to our energy system is not underproduction of fossil fuels, but extreme weather heightened by the very industries the President is attempting to prop up with his alleged energy emergency",
+      "note": "Mass.gov statement on the lawsuit over the federal energy emergency order, as attorney general.",
+      "subjects": [
+        "fossil fuel production",
+        "energy emergency"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0ff3c2167e5e47b36588aa711721dba3f45b3a48fcdb6fad8bce2fcc472fccc9",
+      "kind": "own-words",
+      "url": "https://www.mass.gov/news/ag-campbell-urges-congress-to-end-unwarranted-national-energy-emergency",
+      "date": "2025-02",
+      "date_precision": "month",
+      "passage": "the evidence shows that we already have an abundant and reliable energy system, and are well-equipped to maintain, diversify, and expand this reliable energy supply in the future, even as energy needs increase.",
+      "note": "Mass.gov, letter from attorneys general to Congress on the national energy emergency. Signed paper.",
+      "subjects": [
+        "energy emergency",
+        "energy supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "95b72ebfe43e8c0500ed35a2725d26dd18b93b10047b5fd2e165b0361d5af59b",
+      "kind": "own-words",
+      "url": "https://massinsider.net/press-releases/40989",
+      "date": "2025-02",
+      "date_precision": "month",
+      "passage": "the evidence shows that we already have an abundant and reliable energy system, and are well-equipped to maintain, diversify, and expand this reliable energy supply in the future, even as energy needs increase.",
+      "note": "MassInsider press release quoting multistate attorneys general letter to Congress on the national energy emergency. Signed paper.",
+      "subjects": [
+        "energy emergency",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -487,6 +550,20 @@
       "found": 0,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Andrea Joy Campbell\" Massachusetts Attorney General oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

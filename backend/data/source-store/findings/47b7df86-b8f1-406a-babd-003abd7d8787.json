@@ -127,6 +127,26 @@
         "fetched_at": "2026-11-13T01:27:26.538Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "407e3ad42207d63fbd4fb4a716cdedf6d487e1efc589b96b1ab3f773ae8be2d3",
+      "kind": "own-words",
+      "url": "https://www.briangoldsmith.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Protect our coastal waters and use every tool to stop the Trump administration from drilling off our coast and in all protected areas.",
+      "note": "Campaign site issues page (briangoldsmith.com), on offshore drilling, as candidate.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -277,6 +297,20 @@
       "found": 0,
       "at": "2026-12-27T05:06:02Z",
       "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brian Goldsmith\" California state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

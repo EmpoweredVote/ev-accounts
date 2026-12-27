@@ -20,6 +20,89 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "01f4c7c8b5d1bfcb2a472ea17a39437146046f844e19efdf4b5da244aba8ec3e",
+      "kind": "own-words",
+      "url": "https://www.sandiego.gov/sites/default/files/2026-01/2025.01.13-press-release-city-council-unanimously-opposes-the-federal-administration-s-offshore-drilling-proposal.pdf",
+      "date": "2026-01-13",
+      "date_precision": "day",
+      "passage": "“Offshore drilling would be devastating for San Diego’s communities,”",
+      "note": "San Diego City Council press release on the council's resolution opposing the federal offshore leasing proposal, as council member.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "90d83376f4d845c9dda207bc74204c51873a38e9f282efe061063a409ed804bf",
+      "kind": "own-words",
+      "url": "https://www.sandiego.gov/sites/default/files/2026-01/2025.01.13-press-release-city-council-unanimously-opposes-the-federal-administration-s-offshore-drilling-proposal.pdf",
+      "date": "2026-01-13",
+      "date_precision": "day",
+      "passage": "It puts our coastline, local jobs, public health, and climate at risk—all so oil companies can squeeze a little more profit out of our waters.",
+      "note": "San Diego City Council press release on opposing offshore oil and gas leasing, as council member.",
+      "subjects": [
+        "offshore drilling",
+        "oil companies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "052617821d11f76d0e578b966f4ac9746b4fd4eb7c0cb5b7c8cc93f627ad8fa4",
+      "kind": "own-words",
+      "url": "https://www.sandiego.gov/sites/default/files/2026-01/2025.01.13-press-release-city-council-unanimously-opposes-the-federal-administration-s-offshore-drilling-proposal.pdf",
+      "date": "2026-01-13",
+      "date_precision": "day",
+      "passage": "We must not sacrifice them for the benefit of fossil fuel corporations that don’t care about and won’t bear the consequences.",
+      "note": "San Diego City Council press release on opposing offshore oil and gas leasing, as council member.",
+      "subjects": [
+        "offshore drilling",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2c6d487c3f3296418bff17a5b45ea64a02538376036ca821709ba583818ac29c",
+      "kind": "own-words",
+      "url": "https://www.kpbs.org/news/environment/2026/01/13/san-diego-joins-a-plethora-of-cities-counties-against-new-federal-offshore-drilling-plan",
+      "date": "2026-01-13",
+      "date_precision": "day",
+      "passage": "These leases would allow fossil fuel companies to explore and drill in our waters, locking in pollution and climate harm for decades,",
+      "note": "KPBS report of news conference on the federal offshore leasing plan, as council member.",
+      "subjects": [
+        "offshore leasing",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -138,6 +221,20 @@
       "found": 0,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sean Elo-Rivera\" San Diego California oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

@@ -8,18 +8,20 @@
       "date": "",
       "date_precision": "unknown",
       "passage": "His priorities include supporting local jobs, workers and small businesses; backing efforts to secure the border and protect Pennsylvanians; boosting American energy independence to stop price hikes; upholding election integrity by supporting commonsense voter ID; and giving parents more control over their children’s education.",
-      "note": "From the About page of his official site, written in the third person. Lists support for what it calls commonsense voter ID among his priorities. No details of what the ID rule would be. Page date not shown.",
+      "note": "Office site repbashline.com, About page, state representative's priorities.",
       "subjects": [
         "voter ID at the polls",
-        "election integrity"
+        "election integrity",
+        "energy independence"
       ],
       "topic_keys": [
-        "voting-rights"
+        "voting-rights",
+        "fossil-fuels"
       ],
       "provenance": {
-        "fetched_by": "source-collector-wave3",
-        "fetched_at": "2026-10-28T23:18:25.413Z",
-        "method": "webfetch"
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
       }
     },
     {
@@ -217,6 +219,47 @@
           "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1957-2025/PA-HB-1957-2025.introduced.txt",
           "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
         }
+      }
+    },
+    {
+      "id": "4b581787d007a20cd63e6acfd6c30b1cfec54f5dafd4f48c87d9053cac463698",
+      "kind": "own-words",
+      "url": "https://www.repbashline.com/News/38136/Press-Releases/More-Than--2-33-Million-in-Natural-Gas-Impact-Fees-to-Benefit-63rd-District--Says-Bashline",
+      "date": "2026-06-16",
+      "date_precision": "day",
+      "passage": "Tapping into the resources beneath our feet strengthens our energy independence and reduces our reliance on foreign energy sources,” said Bashline.",
+      "note": "Press release on his office site about Marcellus Shale impact fees, as state representative.",
+      "subjects": [
+        "natural gas",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6e83b5fbb51946e99d1c3e84cfde683f8164e96e7eeb8300138bd05eee8753b7",
+      "kind": "own-words",
+      "url": "https://www.repbashline.com/News/38136/Press-Releases/More-Than--2-33-Million-in-Natural-Gas-Impact-Fees-to-Benefit-63rd-District--Says-Bashline",
+      "date": "2026-06-16",
+      "date_precision": "day",
+      "passage": "From the creation of family-sustaining jobs to providing opportunities in our region, the natural gas industry is an extraordinary pillar to help us thrive.",
+      "note": "Press release on his office site about natural gas impact fees, as state representative.",
+      "subjects": [
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
       }
     }
   ],
@@ -546,6 +589,21 @@
       "found": 0,
       "at": "2026-12-23T22:53:46.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Josh Bashline\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/79350/race/1827/election/1228"
+      ],
+      "found": 3,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

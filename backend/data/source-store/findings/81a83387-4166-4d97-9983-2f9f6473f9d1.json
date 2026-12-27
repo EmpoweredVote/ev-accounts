@@ -1,6 +1,27 @@
 {
   "politician_id": "81a83387-4166-4d97-9983-2f9f6473f9d1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7983d3bbbef517018eb75b77d96c2477419127bf22108c2b91bd2dc87164fc9b",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/matt-leming-2025-questionnaire",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Third, Council’s going to pass a values-aligned ordinance that would divest our city’s investments from fossil fuels, which is the one way we have of affecting things outside the city.",
+      "note": "His answer in the Progressive Massachusetts 2025 municipal questionnaire, as Medford City Council candidate, on divesting from fossil fuels.",
+      "subjects": [
+        "fossil fuel divestment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -58,6 +79,20 @@
       "found": 0,
       "at": "2026-12-26T21:00:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Matt Leming\" Medford Massachusetts oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

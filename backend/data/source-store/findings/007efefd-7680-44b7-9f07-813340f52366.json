@@ -746,6 +746,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "35dc9376ee56b1a9db22cf7073ea886b9f245076e40b2c15807f9ca0e048956e",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/12282/39676",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "The DNR was authorized to lease state lands for purposes of prospecting for and extracting gas and oil.",
+      "note": "His legislative update on the Minnesota House site about oil, gas and helium provisions passed, as state representative.",
+      "subjects": [
+        "oil and gas leases",
+        "helium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d2849479d218acf19098323d4239773fe624bc034b84694b666ff4007dd119a6",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/12282/39676",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "A provision prohibiting the production of gas or oil without a permit was passed along with certain requirements for the permits.",
+      "note": "His legislative update on the Minnesota House site about oil and gas permits, as state representative.",
+      "subjects": [
+        "oil and gas permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -880,6 +921,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rick Hansen\" Minnesota state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

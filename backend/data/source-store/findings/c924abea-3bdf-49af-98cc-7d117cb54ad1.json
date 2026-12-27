@@ -164,6 +164,27 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2821964b67fc9fafff693200093fc1bbef169e550143efaf8892e51ab61e9590",
+      "kind": "own-words",
+      "url": "https://www.broninforcongress.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The Trump Administration is doubling down on dirty and inefficient fossil fuels, data centers threaten to suck up more and more energy, and our planet is on track to hit dangerous tipping points.",
+      "note": "Campaign site issues page (broninforcongress.com), on climate and fossil fuels, as candidate.",
+      "subjects": [
+        "fossil fuels",
+        "climate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -208,6 +229,20 @@
       "found": 2,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Luke Bronin\" Connecticut Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     },
     {
       "topic_key": "voting-rights",

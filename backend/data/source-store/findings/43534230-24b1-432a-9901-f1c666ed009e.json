@@ -41,6 +41,27 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "89efcbcd6a78fe6b9c8e2ea0373cd14d23972eda91b967da0181bd6b66148741",
+      "kind": "own-words",
+      "url": "https://lbpost.com/news/getting-to-know-seventh-district-long-beach-city-council-candidates",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "In addition, I will support further incentives to renewable energy adoption for homes and businesses, thus reducing the city’s overall dependence on fossil fuel energy and providing access to potential backup capacity during power outages.",
+      "note": "Long Beach Post candidate Q&A, answer on environment, as council candidate.",
+      "subjects": [
+        "fossil fuel dependence",
+        "renewable energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -158,6 +179,20 @@
       "found": 0,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Roberto Uranga\" Long Beach California oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

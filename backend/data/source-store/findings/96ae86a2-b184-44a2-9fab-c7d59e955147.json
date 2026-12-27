@@ -1,6 +1,48 @@
 {
   "politician_id": "96ae86a2-b184-44a2-9fab-c7d59e955147",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3e0e9b722fc7ce53b1dbc90ed21244068a9f63cd7e28cb82a04c89fc9994c8e0",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/public-service-commission-district-5-i-atlanta-press-club-debate-9swviv/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We have to figure out how we get away from fossil fuels and turn towards renewables.",
+      "note": "Atlanta Press Club debate (PBS), as candidate for Public Service Commission, answering a question on nuclear power.",
+      "subjects": [
+        "fossil fuels",
+        "renewables"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2c4433f7fa2a4667adb113ff9afd28025b33a9ad0d771c1d2c9ecd45164b32ee",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/public-service-commission-district-5-i-atlanta-press-club-debate-9swviv/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "It is not to design another nuclear power plant or to increase our dependency on coal.",
+      "note": "Atlanta Press Club debate (PBS), as candidate for Public Service Commission, on the commissioner's job.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -68,6 +110,20 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Shelia Edwards\" Georgia Public Service Commissioner oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     },
     {
       "topic_key": "voting-rights",

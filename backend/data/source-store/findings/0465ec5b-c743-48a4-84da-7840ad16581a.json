@@ -219,6 +219,87 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a31db6b99b92b40838e33e55c1669b87323a9a72ee4bd5592989121c4e4a473f",
+      "kind": "own-words",
+      "url": "https://www.bellforus.com/platform",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I will support legislation protecting Georgians against new projects in regards to fracking, oil, and natural gas pipelines.",
+      "note": "His campaign site platform page, as candidate for Georgia House, on fracking and pipelines.",
+      "subjects": [
+        "fracking",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4516b5323281942dd14dd011ee86ab9ece435f51ed073d254e08a1127d9fdcd5",
+      "kind": "own-words",
+      "url": "https://www.bellforus.com/platform",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I will work against any new expenditures on dirty energy infrastructure (fossil fuels/nuclear).",
+      "note": "His campaign site platform page, as candidate for Georgia House, on fossil fuel spending.",
+      "subjects": [
+        "fossil fuel infrastructure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8201fd49ed1f1cbce8ac77e00583cfb467f29702f03c4ce9300b53cecedcf36f",
+      "kind": "own-words",
+      "url": "https://www.bellforus.com/platform",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I will work so that Georgia’s grid is 100% coal free by 2030 and 100% renewable by 2050.",
+      "note": "His campaign site platform page, as candidate for Georgia House, on coal.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "76afeb2b1b10bfbda0721a786a409fbdddbf7316d18bccf1aad0e6dce9b4f855",
+      "kind": "own-words",
+      "url": "https://www.bellforus.com/platform",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I will work to replace coal dependency with Energy Efficiency & Renewable Energy, equivalent to 20% of Georgia Power capacity by 2020.",
+      "note": "His campaign site platform page, as candidate for Georgia House, on moving off coal.",
+      "subjects": [
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -396,6 +477,21 @@
       "found": 0,
       "at": "2026-12-23T22:18:29.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Eric Bell\" Georgia state representative oil gas drilling energy production: finished",
+        "6 pages listed, 5 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/75266/race/18587/election/1022"
+      ],
+      "found": 4,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

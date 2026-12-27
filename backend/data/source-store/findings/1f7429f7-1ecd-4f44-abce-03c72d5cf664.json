@@ -406,6 +406,68 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b4a854a5e620a89ad2afe3f288951423696efd65017b6a8e5a41d561a4be16ea",
+      "kind": "own-words",
+      "url": "https://nclcv.org/cib01292018coast/",
+      "date": "2018-01",
+      "date_precision": "month",
+      "passage": "North Carolina has made its opposition to offshore drilling clear. Following the public comment period, if our state is not granted the same exemption that Florida received, we will take legal action to protect our coastal communities and prevent drilling off the North Carolina coast.",
+      "note": "Quoted by NCLCV Coast Watch from a public forum in Wrightsville Beach, as governor, on offshore drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e0b9b52e64cf676fd0c90999921ac33b4718d1a67714bfdf7353c3ea3ba88aea",
+      "kind": "own-words",
+      "url": "https://nclcv.org/cib09212020-moratorium/",
+      "date": "2020-09",
+      "date_precision": "month",
+      "passage": "Offshore drilling threatens North Carolina’s coastal economy and environment and offers our state minimal economic benefit. Accepted science tells us that there is little, if any, oil worth drilling for off North Carolina’s coast, and the risks of offshore drilling far outweigh the benefits.",
+      "note": "His letter to the President quoted by NCLCV, as governor, on offshore drilling and the moratorium. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "moratorium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2160f0474de69b65bbd53a8f6e795ba7293c863829da93b4b094151314a7879f",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/energy-environment/2018-06-14/cooper-joins-four-other-governors-in-opposing-offshore-drilling",
+      "date": "2018-06",
+      "date_precision": "month",
+      "passage": "North Carolina should not have to pay a ransom to protect our beaches from the dangers of offshore drilling,” Cooper said. “Our coastal communities generate more than 30,000 jobs and the risk posed by offshore drilling simply isn’t worth it.",
+      "note": "WFAE report on federal offshore oil and gas legislation, as governor.",
+      "subjects": [
+        "offshore drilling",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -530,6 +592,21 @@
       "found": 0,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Roy Cooper\" North Carolina U.S. Senate oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://m.washingtontimes.com/news/2018/jan/4/cooper-to-pursue-every-option-against-offshore-dri"
+      ],
+      "found": 3,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

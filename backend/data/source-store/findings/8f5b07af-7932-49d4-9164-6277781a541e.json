@@ -101,6 +101,69 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ac3b5fbb234d34ebb0740f09df1fd27c06402c79b4414222ed12a040724fa5fa",
+      "kind": "own-words",
+      "url": "https://www.osc.ny.gov/files/reports/special-topics/pdf/progress-report-climate-action-plan-2024.pdf",
+      "date": "2024-07",
+      "date_precision": "month",
+      "passage": "In the last year, the Fund reassessed coal, oil sands, and shale oil and gas companies, which resulted in continued investment restrictions for forty companies, and new restrictions on six additional coal companies and four additional shale oil and gas companies.",
+      "note": "Comptroller's message in the July 2024 Common Retirement Fund Climate Action Plan Progress Report, on pension fund investment in coal, oil and gas companies.",
+      "subjects": [
+        "coal, oil and gas investments",
+        "divestment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4aea559ddeeb22ae130c39949250ffca7a212513f50e4ba02c489b3e10b65dc7",
+      "kind": "own-words",
+      "url": "https://www.osc.ny.gov/files/reports/special-topics/pdf/progress-report-climate-action-plan-2024.pdf",
+      "date": "2024-07",
+      "date_precision": "month",
+      "passage": "In February 2024, the Fund completed its first review of integrated oil and gas companies and announced the Fund would divest its corporate bonds and actively managed public equity holdings in eight integrated oil and gas companies that it determined are not transition-ready.",
+      "note": "Comptroller's message in the July 2024 Common Retirement Fund Climate Action Plan Progress Report, on pension fund holdings in oil and gas companies.",
+      "subjects": [
+        "oil and gas investments",
+        "divestment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4908378c3e0f4a4ba602d912eac5d263fa4f2abbe3112dca238288a45cc5070d",
+      "kind": "own-words",
+      "url": "https://stateimpact.npr.org/pennsylvania/2011/08/09/new-york-comptroller-calls-for-drilling-impact-fund",
+      "date": "2011-08-09",
+      "date_precision": "day",
+      "passage": "industry-supported fund to pay for potential environmental damage caused by [fracking].",
+      "note": "StateImpact Pennsylvania (NPR), words quoted from the State Comptroller calling for a drilling impact fund.",
+      "subjects": [
+        "fracking",
+        "drilling impact fund"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -177,6 +240,20 @@
       "found": 1,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Thomas DiNapoli\" New York Comptroller oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     },
     {
       "topic_key": "voting-rights",

@@ -40,6 +40,26 @@
         "fetched_at": "2026-12-24T07:32:55Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "026eed08a0456f756bd9b9958d5d04247214017ae11894708a7f653ca6c1726f",
+      "kind": "own-words",
+      "url": "https://kristenstrezo.com/issues/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I signed on to resolutions calling for divestment from fossil fuels in the municipal pension plan.",
+      "note": "Her campaign site issues page, environment section, as city councilor.",
+      "subjects": [
+        "fossil fuel divestment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -99,6 +119,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kristen Strezo\" Somerville Massachusetts oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

@@ -20,6 +20,28 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a192f4e490b24e54ea708f7a2db45702d50a8a241118720b020c60761b3449ac",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Jessica_Steinmann#Campaign_themes",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Reliable, abundant, and affordable energy is the lifeblood of our economy. Growing up in Houston, where my father worked in the oil and gas industry, I know how critical energy independence is for our state and nation. Under President Trump, the U.S. became the world’s leading producer of oil and natural gas. Now, we must end crippling restrictions and unleash American energy to make America the dominant energy producer in the world and protect our national security.",
+      "note": "Campaign site text quoted on Ballotpedia, Unleash American Energy section, as candidate.",
+      "subjects": [
+        "oil and gas production",
+        "energy independence",
+        "regulations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -79,6 +101,20 @@
       "found": 1,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jessica Steinmann\" Texas Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     },
     {
       "topic_key": "voting-rights",

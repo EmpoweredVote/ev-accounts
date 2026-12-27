@@ -883,6 +883,47 @@
         "fetched_at": "2026-12-24T04:20:28.006Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e7501e9ca257ba5753dd5df0508cb86d3dc30b856b50ee159c345a668ee0b857",
+      "kind": "own-words",
+      "url": "https://www.sydneyjordan.org/vision",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Climate change is the existential threat of our time and we must take immediate action across all sectors to both dramatically reduce our carbon output and achieve 100% renewable energy by 2030.",
+      "note": "Candidate site sydneyjordan.org, Vision page, environment.",
+      "subjects": [
+        "renewable energy",
+        "carbon output"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aa3c02848791d99c4319e786c6f048f703820e5ec23e9d54bded79e2219bfdfe",
+      "kind": "own-words",
+      "url": "https://www.sydneyjordan.org/vision",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We have made progress, such as retrofitting Xcel’s Riverside coal plant along the river, but Northeast and Como still contain multiple superfund sites that impact our health and quality of life.",
+      "note": "Candidate site sydneyjordan.org, Vision page, on a coal plant and heavy industry.",
+      "subjects": [
+        "coal plant"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1015,6 +1056,21 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sydney Jordan\" Minnesota state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/54823/race/12346/election/981"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

@@ -247,6 +247,47 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bb40cd970956f5c742555b0dbfb4ec146703e777508bf421f5aeadea91e43ce9",
+      "kind": "own-words",
+      "url": "https://www.vitalcitynyc.org/brad-lander-on-immigration-reform/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We need to invest in renewable and clean energy and have a transition away from fossil fuels to renewables, as far as we can.",
+      "note": "Vital City interview as congressional candidate, on energy policy.",
+      "subjects": [
+        "fossil fuels",
+        "renewables"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "639d40f30a1df5774ebbee5098cffb66046f8365a5c14e8985ea829e794ddde5",
+      "kind": "own-words",
+      "url": "https://www.vitalcitynyc.org/brad-lander-on-immigration-reform/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "But I do think there is a role for nuclear energy within our transition away from fossil fuels.",
+      "note": "Vital City interview as congressional candidate, on energy policy.",
+      "subjects": [
+        "transition from fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -303,6 +344,20 @@
       "found": 7,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brad Lander\" New York Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     },
     {
       "topic_key": "voting-rights",

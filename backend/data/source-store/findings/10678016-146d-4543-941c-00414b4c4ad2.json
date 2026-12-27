@@ -64,6 +64,110 @@
         "fetched_at": "2026-12-27T02:02:44Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e3b63c6ff1b588cfeb38d882d380cdf3a8efbd16798c821af917a801b0e0bbb5",
+      "kind": "own-words",
+      "url": "https://councildistrict5.lacity.gov/councilmember-katy-yaroslavsky-announces-closure-west-pico-drill-site",
+      "date": "2025-01-03",
+      "date_precision": "day",
+      "passage": "This closure agreement is a major victory for the Pico-Robertson community and a turning point in our efforts to phase out harmful oil drilling citywide,",
+      "note": "Council District 5 office news release on the West Pico Drill Site closure agreement, as Los Angeles council member.",
+      "subjects": [
+        "oil drilling phaseout",
+        "urban drill site closure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c8a8682727427bd80cadb8be10d24b34a4a00ee22a4fa25344f05c7953b9ef74",
+      "kind": "own-words",
+      "url": "https://councildistrict5.lacity.gov/councilmember-katy-yaroslavsky-announces-closure-west-pico-drill-site",
+      "date": "2025-01-03",
+      "date_precision": "day",
+      "passage": "For too long, oil drilling sites like this one have jeopardized the health of residents and exposed families to unacceptable health and safety risks. This agreement shows that we can prioritize public health and safety while charting a path toward a healthier, more sustainable future for all Angelenos.",
+      "note": "Council District 5 office news release on the West Pico Drill Site closure agreement, as Los Angeles council member.",
+      "subjects": [
+        "oil drilling",
+        "drill site closure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "08048417417ae27028daa06dc0f1eec0f6cc7f52f5059660e1912a66fbd7a13f",
+      "kind": "own-words",
+      "url": "https://laist.com/news/climate-environment/la-officials-vote-to-phase-out-oil-drilling-within-city-limits-again",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "In my district, we have hundreds of active wells, and our neighbors are ready to move into the next chapter,",
+      "note": "Quoted by LAist at the Los Angeles City Council meeting on reintroducing the oil well ban and phaseout ordinance, as council member.",
+      "subjects": [
+        "oil well phaseout",
+        "drilling ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5b9d1ee19f8cf3446f402fc90f058c91e42c60606a13531c248809f98f6e4367",
+      "kind": "own-words",
+      "url": "https://lamag.com/news/l-a-city-council-approves-ban-on-oil-production/",
+      "date": "2026-10-29",
+      "date_precision": "day",
+      "passage": "I’m grateful to Mayor Bass, the STAND-LA coalition, and our dedicated City staff for helping us get here. Now we need to finish the job by making sure these wells are properly plugged, these sites are cleaned up, and the companies responsible are held accountable,",
+      "note": "Quoted by LAmag after the Los Angeles City Council 13-0 vote to ban new oil wells and phase out existing ones, as council member.",
+      "subjects": [
+        "oil well ban",
+        "well plugging"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3925fe10ecafbabf67aa7e4854e948a6b4999b6900c1703b434b4b31d76ebbf4",
+      "kind": "own-words",
+      "url": "https://laist.com/news/climate-environment/la-city-council-votes-to-ban-oil-drilling-citywide",
+      "date": "2026-10-28",
+      "date_precision": "day",
+      "passage": "We need to make sure the companies responsible for this pollution are held accountable.",
+      "note": "Quoted by LAist before the Los Angeles City Council vote to ban oil drilling citywide, as council member.",
+      "subjects": [
+        "oil drilling ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -182,6 +286,20 @@
       "found": 3,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Katy Yaroslavsky\" Los Angeles California oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }

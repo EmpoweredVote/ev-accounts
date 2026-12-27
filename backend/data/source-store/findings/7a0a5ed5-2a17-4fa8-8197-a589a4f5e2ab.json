@@ -1,6 +1,28 @@
 {
   "politician_id": "7a0a5ed5-2a17-4fa8-8197-a589a4f5e2ab",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7934f44ff55e1f0e2bd72cf9f1113b9866ccc3e2029a4268ad3b80f96c6321eb",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Young_Boozer#Campaign_themes",
+      "date": "2021-11-22",
+      "date_precision": "day",
+      "passage": "to notify you that we will be taking collective action in response to the ongoing and growing economic boycott of traditional energy production industries by U.S. financial institutions.",
+      "note": "November 2021 letter from state financial officers to U.S. banks, as Alabama treasurer, on financing of energy production. Signed paper.",
+      "subjects": [
+        "energy production financing",
+        "fossil fuel industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -91,6 +113,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Young Boozer\" Alabama Treasurer oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     },
     {
       "topic_key": "voting-rights",

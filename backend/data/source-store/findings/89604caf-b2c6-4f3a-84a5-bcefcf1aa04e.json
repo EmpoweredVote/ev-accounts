@@ -143,6 +143,27 @@
         "fetched_at": "2026-12-27T06:37:19.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0c41e2826a4b621d459bcccbeb77d64a6603d98d202870683537e8573d383f66",
+      "kind": "own-words",
+      "url": "https://www.michiganpublic.org/politics-government/2026-11-16/will-lawrence-michigan-7th-district",
+      "date": "2026-11-16",
+      "date_precision": "day",
+      "passage": "So with global oil markets being as volatile as they are right now, it's just a no-brainer to make it easier to access the cheapest form of electricity that exists, which is solar energy.",
+      "note": "Michigan Public interview on first 100 days, about oil markets and solar, as congressional winner.",
+      "subjects": [
+        "oil markets",
+        "solar"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -202,6 +223,20 @@
       "found": 5,
       "at": "2026-12-27T06:37:19.000Z",
       "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"William Lawrence\" Michigan Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     },
     {
       "topic_key": "voting-rights",

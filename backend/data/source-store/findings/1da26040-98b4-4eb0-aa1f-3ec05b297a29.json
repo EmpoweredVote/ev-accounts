@@ -977,6 +977,47 @@
         "fetched_at": "2026-12-24T15:04:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2878de0187cc6871fd86d47f051b6dba1415c4f270560a3649635c293c24ea06",
+      "kind": "own-words",
+      "url": "https://www.adrianboafo.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Sponsor legislation to create a Climate Superfund, requiring major fossil fuel polluters to pay into a fund that helps communities address climate damage and resilience costs.",
+      "note": "His campaign site issues page, as Maryland delegate running for Congress, on payments by fossil fuel polluters.",
+      "subjects": [
+        "fossil fuel polluters",
+        "climate superfund"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4af22aff254d0409e08deba32b60a9142eb8c10e2a0ea523b23bc539743dc030",
+      "kind": "own-words",
+      "url": "https://www.adrianboafo.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Introduced legislation to reduce energy costs and accelerate the transition to clean energy in buildings, including: The Better Buildings Act, to cut fossil fuel dependence in new construction.",
+      "note": "His campaign site issues page, as Maryland delegate running for Congress, on fossil fuel use in buildings.",
+      "subjects": [
+        "fossil fuel dependence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1102,6 +1143,20 @@
       "found": 0,
       "at": "2026-12-24T09:12:00.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Adrian Boafo\" Maryland state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
     }
   ]
 }
