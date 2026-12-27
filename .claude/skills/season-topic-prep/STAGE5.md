@@ -181,6 +181,14 @@ debated (senators: `floor-statement-sweep.mjs --days`; House: the day's list at 
 Send collectors only for people still without words. On library books this gave the clearest quotes at almost no cost,
 while three collectors spent 245,000 tokens on 10 quotes. One person per search query; test campaign addresses by
 script, never by guess.
+Then search the whole Record by the words of the topic: `record_speeches.py` (2026-12-26). On 2020-election it read 2,582
+pages in minutes and gave usable words for 27 of 205 members still without a position; 11 were placed. Read each turn whole
+before you cite it:
+- 🔴 The government's member id can name the wrong person. A 2021 speech of Tim Ryan (OH) carries the id of Patrick Ryan (NY).
+  The tool prints CHECK SPEAKER; compare the name, state and date in office by eye.
+- 🔴 Set-in text (a letter, an article, a bill) is not the member's speech. The tool prints INSERTED.
+- 🔴 Cite words that stand in that member's own turn. The import reads the speaker labels (`src/lib/recordSpeaker.ts`). Three
+  border-security findings were another member's words before it did (DE-259).
 School board members: follow [reference/school-board-search.md](reference/school-board-search.md).
 
 ```bash
@@ -1300,6 +1308,7 @@ cannot confirm (`below-threshold`), in this order:
      For each one, search open sites again first: two of the four had said it plainly in an official record.
    - **Look in the Congressional Record** for members of Congress: `govinfo.gov` lets our tools read it, `congress.gov` does not.
      One hour of speeches on 2026-01-06 gave words of four members.
+     Use `record_speeches.py` (see "Federal own words" above).
    - **A page that is gone (404)** needs no runner: try its archive.org copy by script first (item 8, "Page gone").
 4. **Open them together.** This part needs the runner present. An unattended run finishes everything else first, then ends
    with the list and one `NEEDS CHRIS` line for it; no other step waits for it.
