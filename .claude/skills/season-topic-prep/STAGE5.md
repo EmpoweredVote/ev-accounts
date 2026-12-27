@@ -1653,6 +1653,12 @@ cannot confirm (`below-threshold`), in this order:
      For each one, search open sites again first: two of the four had said it plainly in an official record.
      🔴 Run it a second time with `--words "<the topic's plain name and its near words>"`. The list for abortion was made with narrow words (weeks,
      viability, heartbeat), so 433 pages with "abortion" or "pro-life" in the title stood at priority 2 or 3, where `next` and `check` never look (2026-12-27).
+   - 🔴 **A saved page with under 400 characters is UNREAD, never read.** Another topic had saved the questionnaires of a newspaper as
+     21 characters ("refused"); the pages stood in the shared list as saved, no check named them, and people with a written answer
+     there were filed as "nothing found" (abortion, 2026-12-27). `list` and `check` now read the shared lists of every topic: `list` adds
+     such pages, `check --words` exits 1 for one that stands on no row, and it counts the questionnaires nobody read. `saved_pages.py
+     save` says `UNREAD (short)`, and `find` prints how many pages of these people were never read (`<out>.unread.tsv`). Run `list`
+     again before the last `check`. A page that is gone (404) is not on the list.
    - 🔴 **A short reason in a list ("words near the subject", "a campaign money pledge") does not clear anyone.** Before "nothing found",
      run `saved_pages.py find` with wide topic words for every person on the list and read each hit in full. On fossil fuels
      (2026-12-27) 256 people had such reasons; 60 came off the list again. Seven had words on or close to drilling on a page already saved

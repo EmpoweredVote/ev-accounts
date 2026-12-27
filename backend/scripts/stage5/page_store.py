@@ -84,13 +84,16 @@ def text_key(t): return sha(re.sub(r'\W+', '', t.lower()).encode('utf-8', 'repla
 WALL = re.compile(r'just a moment|are you a robot|captcha|access denied|enable javascript and cookies|verify you are human|request unsuccessful|attention required', re.I)
 
 
+SHORT = 400   # a page with less text than this was not read: 21 characters ("refused") stood as a saved page until 2026-12-27
+
+
 def state_of(code, t):
     """text, thin, empty, refused or gone: the same marks as page_scan/build.py."""
     n = len(t.strip())
     if len(re.sub(r'\W+', '', t)) < 40: return 'refused' if code in ('401', '403', '429', '451', '202', '503') else 'gone' if code in ('404', '410') else 'empty'
     if (code in ('401', '403', '429', '451', '202', '503') and n < 3000) or (n < 3000 and WALL.search(t)): return 'refused'
     if (code and code != '200' and n < 3000) or (n < 6000 and re.search(r'page not found|404 not found|error 404', t[:1500], re.I)): return 'gone'
-    return 'thin' if n < 400 else 'text'
+    return 'thin' if n < SHORT else 'text'
 
 
 # ---------------------------------------------------------------- robots.txt (the strict reading of page_scan/robots.py)
