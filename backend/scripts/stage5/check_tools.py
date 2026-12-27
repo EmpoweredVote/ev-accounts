@@ -14128,6 +14128,21 @@ def check_letter_signers_needs_the_full_name_and_the_same_state(t):
 
 
 @check
+def check_locked_text_flags_words_a_reader_cannot_see(t):
+    """2026-12-26: a script read a subscriber's text out of an archived page; readers saw it blurred."""
+    os.makedirs(t); pad = '<p>' + 'free words ' * 40 + '</p>'
+    pages = {'lock': '<div class="wk-non-paywall">' + pad + '</div><div class="wk-paywall not-logged-in" aria-hidden="true"><p>I say it was fair.</p></div>',
+             'json': pad + '<script type="application/ld+json">{"@type":"Article","isAccessibleForFree": false}</script>',
+             'open': '<div class="wk-non-paywall">' + pad + '</div><p>The paywall debate goes on.</p>'}
+    got = {}
+    for k, h in pages.items():
+        f = f'{t}/{k}.html'; open(f, 'w').write(h)
+        p = subprocess.run([sys.executable, '-I', f'{TOOLS}/locked_text.py', f], capture_output=True, text=True); got[k] = (p.returncode, p.stdout[:5].strip())
+    assert got == {'lock': (1, 'LOOK'), 'json': (1, 'LOOK'), 'open': (0, 'CLEAR')}, got
+    p = subprocess.run([sys.executable, '-I', f'{TOOLS}/locked_text.py', f'{t}/none.html'], capture_output=True, text=True); assert p.returncode == 2, p.stdout
+
+
+@check
 def check_run_left_the_default_scorecard_alone(t):
     """Final review I6: no check may create or change the real scorecard (scorecard.py's default --out). Runs last."""
     from_ = SCORECARD_BEFORE; now = file_state(SCORECARD_DEFAULT)
