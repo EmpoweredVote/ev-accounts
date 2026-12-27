@@ -5,7 +5,7 @@ const COPY = 'https://web.archive.org/web/20260321025842/https://www.example.org
 const PAGE = 'We ask that no new leases be sold. '.repeat(30);
 
 /** A session whose live tier gives `answers` in turn; counts every request and wait. */
-function session(answers: (string | Error)[], waits?: number[]) {
+function session(answers: (string | Error)[], waits?: number[], archiveClosed = false) {
   const seen = { live: 0, wayback: 0, slept: [] as number[] };
   const none = async () => null;
   const s = createVerificationFetchSession({
@@ -13,6 +13,7 @@ function session(answers: (string | Error)[], waits?: number[]) {
     httpFetch: async () => { const a = answers[Math.min(seen.live++, answers.length - 1)]; if (a instanceof Error) throw a; return a; },
     wayback: async () => { seen.wayback++; return null; },
     sleep: async (ms) => { seen.slept.push(ms); },
+    archiveClosed,
     ...(waits ? { archiveRetryWaitsMs: waits } : {}),
   });
   return { s, seen };
@@ -29,6 +30,20 @@ describe('a cited web.archive.org copy', () => {
     const { s, seen } = session([new Error('HTTP 429')], [10]);
     await expect(s.fetch(COPY)).rejects.toThrow('HTTP 429');
     expect(seen).toEqual({ live: 2, wayback: 0, slept: [10] });
+  });
+
+  it('asks the archive for nothing more after it refused, for a second copy or for a dead page', async () => {
+    const { s, seen } = session([new Error('HTTP 429')], [10]);
+    await expect(s.fetch(COPY)).rejects.toThrow('HTTP 429');
+    await expect(s.fetch(COPY + '?b')).rejects.toThrow('not asked again');
+    await expect(s.fetch('https://www.example.org/gone')).rejects.toThrow('all fetch tiers failed');
+    expect(seen).toEqual({ live: 3, wayback: 0, slept: [10] });
+  });
+
+  it('asks for nothing at all when the session starts closed', async () => {
+    const { s, seen } = session([PAGE], [10], true);
+    await expect(s.fetch(COPY)).rejects.toThrow('not asked again');
+    expect(seen).toEqual({ live: 0, wayback: 0, slept: [] });
   });
 
   it('does not wait by default, and does not retry a 404', async () => {

@@ -1436,7 +1436,10 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    cite web.archive.org pages one at a time: several side by side got "too many requests" (429), and the verifier then says
    `verified=0` for a page that is fine. Look at the archive's status code before you change a link or the tool.
    Since 2026-12-27 the verifier asks the archive once per page and, on 429, waits 30, 60 and 120 seconds before it says
-   "archived copy not read: HTTP 429". That line means unread, never "the quote is not there": run the batch again later.
+   "archived copy not read: HTTP 429". That line means unread, never "the quote is not there".
+   A 429 that stays is a refusal (its page says "suspected abusive bot traffic"): the checker then asks the archive for nothing
+   more in that run, and `ARCHIVE_CLOSED=1` starts a run that way. Do not ask with another program. A copy saved before the
+   refusal can still be read from disk: check the quote there and approve with `--hand-checked`, and say so in the TRAIL.
    A batch rebuilt after a text changed can bring an old text back: the federal step restores `research-pre-federal.csv`.
    Move the `research-pre-*` copies aside first, and compare the final texts with the code files before the write.
    A bare home page is refused as a source even when the quote is on it: look for the inner page (`/issues`) that prints it.
