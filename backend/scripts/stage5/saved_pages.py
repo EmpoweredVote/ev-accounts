@@ -337,7 +337,9 @@ def find(root, research, words, people, ctx, out):
                 nobody.append(('', r['address'], r['file'], r['topic']))
     try:
         store = ps.open_store(); got_ = store.pages_for({p for p in people if UUID.fullmatch(p) or not isinstance(store, ps.LiveStore)}); none = store.nobody()
-        seen = {(t[0], ps.address_key(t[1])) for t in todo}; seen0 = {ps.address_key(t[1]) for t in nobody}; missing = []
+        # A list line whose file is gone from this computer must not hide the copy in the store.
+        away = {f for f in {t[2] for t in todo + nobody} if not os.path.exists(os.path.join(research, f))}
+        seen = {(t[0], ps.address_key(t[1])) for t in todo if t[2] not in away}; seen0 = {ps.address_key(t[1]) for t in nobody if t[2] not in away}; missing = []
         for r in got_ + none:
             f = r['local_file'] if r['local_file'] and os.path.exists(os.path.join(research, r['local_file'])) else 'store:' + r['file_sha256']
             new = [(p, r['address'], f, r['how'] if r['list'] == 'hand' else ','.join(r['topics'])) for p in r['people'] if p in people and (p, ps.address_key(r['address'])) not in seen]
@@ -345,6 +347,9 @@ def find(root, research, words, people, ctx, out):
             if not r['people'] and ps.address_key(r['address']) not in seen0: new = [('', r['address'], f, ','.join(r['topics']))]; nobody += new
             if new and f.startswith('store:'): missing.append(r['file_sha256'])
         from_store(sorted(set(missing)))
+        came = {(t[0], ps.address_key(t[1])) for t in todo if t[2] not in away}; came0 = {ps.address_key(t[1]) for t in nobody if t[2] not in away}
+        todo = [t for t in todo if t[2] not in away or (t[0], ps.address_key(t[1])) not in came]
+        nobody = [t for t in nobody if t[2] not in away or ps.address_key(t[1]) not in came0]
     except ps.StoreDown as e:
         print(f'🔴 the store did not answer ({str(e)[:120]}): only the pages listed on this computer were searched', file=sys.stderr)
     place = lambda f: os.path.join(CACHE, f[6:]) if f.startswith('store:') else os.path.join(research, f)
