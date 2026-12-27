@@ -536,69 +536,6 @@
       }
     },
     {
-      "id": "d4ea44a6683b18fdc756e482a8110beb52fa26cd9c6d273c086adba9ed70798c",
-      "kind": "own-words",
-      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-06/html/CREC-2025-02-06-pt1-PgH538-5.htm",
-      "date": "2025-02-06",
-      "date_precision": "day",
-      "passage": "More and more illegal aliens are presenting themselves to immigration authorities and claiming asylum. Most of these asylum cases are bogus. The Biden administration has not detained these aliens but, rather, released them into the country with some far-off asylum hearing date to which they never show.",
-      "note": "House floor special-order speech on illegal immigration. He says most asylum claims made by people presenting themselves to authorities are bogus and objects to release with a later hearing date instead of detention.",
-      "subjects": [
-        "detention instead of release for asylum seekers",
-        "bogus asylum claims"
-      ],
-      "topic_keys": [
-        "border-security"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T23:30:19.846Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "d1d88c7d51b68a9b3de5842c35825ab0fa017e96b6c751850ea5545369aa2d49",
-      "kind": "own-words",
-      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-06/html/CREC-2025-02-06-pt1-PgH538-5.htm",
-      "date": "2025-02-06",
-      "date_precision": "day",
-      "passage": "In Congress, we will assist with legislation like the Laken Riley Act, and we will provide funding for the border wall, border guards, and the legal resources to clean out the many bogus asylum claims.",
-      "note": "Same floor speech. He says Congress will fund the border wall, border guards and legal resources to clear out asylum claims he calls bogus.",
-      "subjects": [
-        "bogus asylum claims",
-        "border wall, agents or troops",
-        "faster asylum decisions"
-      ],
-      "topic_keys": [
-        "border-security"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T23:30:19.846Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "e95c884ba3da8e9ec86e80baf3e509e62dfe57f2bceca1f854af6bc6d9716b7d",
-      "kind": "own-words",
-      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-06/html/CREC-2025-02-06-pt1-PgH538-5.htm",
-      "date": "2025-02-06",
-      "date_precision": "day",
-      "passage": "Under this law, overstayers who overstay would be unable to obtain lawful immigration status for at least 4 years, and they would be unable to submit an asylum claim or withholding of removal claim after their scheduled departure date.",
-      "note": "Same floor speech. He describes the Timely Departure Act's terms: people who overstay a visa could not file an asylum or withholding claim after their scheduled departure date.",
-      "subjects": [
-        "asylum bar for visa overstays"
-      ],
-      "topic_keys": [
-        "border-security"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T23:30:19.846Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "3c73fd33ad792b20d4876f6d6cf7cc589aa2b8f039bb580fd6d3af1f71463c56",
       "kind": "own-words",
       "url": "https://thecapitolist.com/mike-haridopolos-looks-to-leverage-state-level-success-during-his-congressional-run/",
@@ -781,6 +718,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "634f3fbd7f39a396dc255487104c27e0849f7c9d0b2c14f2cf5bbf7096152830",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-05-06/html/CREC-2025-05-06-pt1-PgH1872-2.htm",
+      "date": "2025-05-06",
+      "date_precision": "day",
+      "passage": "Migrants cross the border and surrender to authorities. They repeat carefully rehearsed lines, provided by NGOs, to meet the bare minimum threshold for asylum. They are released into the country and set a court date years in the future.",
+      "note": "On the House floor (Congressional Record). In a speech on Medicaid.",
+      "subjects": [
+        "asylum claims",
+        "release until a hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (border-security step 24)",
+        "fetched_at": "2026-12-27T02:25:48Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d385cb0bbfe2cd1d77cad8ae7fc2f2b6b18bcc6a402b295ce7d7bd7ef6324f60",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-05-06/html/CREC-2025-05-06-pt1-PgH1872-2.htm",
+      "date": "2025-05-06",
+      "date_precision": "day",
+      "passage": "if we don't have that jail space or the detention centers as they are looking at asylum, then they go into the country. That means they might not have a court case for a few years.",
+      "note": "On the House floor (Congressional Record). On money for detention centers.",
+      "subjects": [
+        "detention of asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (border-security step 24)",
+        "fetched_at": "2026-12-27T02:25:48Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -874,6 +852,83 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "d4ea44a6683b18fdc756e482a8110beb52fa26cd9c6d273c086adba9ed70798c",
+        "kind": "own-words",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-06/html/CREC-2025-02-06-pt1-PgH538-5.htm",
+        "date": "2025-02-06",
+        "date_precision": "day",
+        "passage": "More and more illegal aliens are presenting themselves to immigration authorities and claiming asylum. Most of these asylum cases are bogus. The Biden administration has not detained these aliens but, rather, released them into the country with some far-off asylum hearing date to which they never show.",
+        "note": "House floor special-order speech on illegal immigration. He says most asylum claims made by people presenting themselves to authorities are bogus and objects to release with a later hearing date instead of detention.",
+        "subjects": [
+          "detention instead of release for asylum seekers",
+          "bogus asylum claims"
+        ],
+        "topic_keys": [
+          "border-security"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-22T23:30:19.846Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "The words are Robert F. Onder, Jr.'s (MO), in time that Mike Haridopolos yielded; the Record prints them under Mr. ONDER (DE-259).",
+      "at": "2026-12-26T00:00:00Z"
+    },
+    {
+      "finding": {
+        "id": "d1d88c7d51b68a9b3de5842c35825ab0fa017e96b6c751850ea5545369aa2d49",
+        "kind": "own-words",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-06/html/CREC-2025-02-06-pt1-PgH538-5.htm",
+        "date": "2025-02-06",
+        "date_precision": "day",
+        "passage": "In Congress, we will assist with legislation like the Laken Riley Act, and we will provide funding for the border wall, border guards, and the legal resources to clean out the many bogus asylum claims.",
+        "note": "Same floor speech. He says Congress will fund the border wall, border guards and legal resources to clear out asylum claims he calls bogus.",
+        "subjects": [
+          "bogus asylum claims",
+          "border wall, agents or troops",
+          "faster asylum decisions"
+        ],
+        "topic_keys": [
+          "border-security"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-22T23:30:19.846Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "The words are Robert F. Onder, Jr.'s (MO), in time that Mike Haridopolos yielded; the Record prints them under Mr. ONDER (DE-259).",
+      "at": "2026-12-26T00:00:00Z"
+    },
+    {
+      "finding": {
+        "id": "e95c884ba3da8e9ec86e80baf3e509e62dfe57f2bceca1f854af6bc6d9716b7d",
+        "kind": "own-words",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-06/html/CREC-2025-02-06-pt1-PgH538-5.htm",
+        "date": "2025-02-06",
+        "date_precision": "day",
+        "passage": "Under this law, overstayers who overstay would be unable to obtain lawful immigration status for at least 4 years, and they would be unable to submit an asylum claim or withholding of removal claim after their scheduled departure date.",
+        "note": "Same floor speech. He describes the Timely Departure Act's terms: people who overstay a visa could not file an asylum or withholding claim after their scheduled departure date.",
+        "subjects": [
+          "asylum bar for visa overstays"
+        ],
+        "topic_keys": [
+          "border-security"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-22T23:30:19.846Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "The words are Robert F. Onder, Jr.'s (MO), in time that Mike Haridopolos yielded; the Record prints them under Mr. ONDER (DE-259).",
+      "at": "2026-12-26T00:00:00Z"
     }
   ]
 }
