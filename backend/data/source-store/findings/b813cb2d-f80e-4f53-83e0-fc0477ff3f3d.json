@@ -965,6 +965,26 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "60fc4dcf0b292c4627740e7bcc7935cb68d76a749b264233d653fd466ebd24c9",
+      "kind": "own-words",
+      "url": "https://jeffweninger.com/issue",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "From fully funding police and providing resources for border enforcement, Jeff has been central to ensuring our police officers get more than just necessary equipment.",
+      "note": "Chandler mayor campaign site issues page, public safety section mentioning border enforcement resources",
+      "subjects": [
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1023,6 +1043,20 @@
       "found": 0,
       "at": "2026-12-23T21:47:50.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 10 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

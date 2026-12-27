@@ -1,6 +1,27 @@
 {
   "politician_id": "c07df2de-139c-50b1-bd05-b1c091eaa2f2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1d7fa49ad72a34362a0d1ed69538434f40d54a2bf32829442e66a7f70505b3ac",
+      "kind": "own-words",
+      "url": "https://www.votesusanfrantz.com/#:~:text=WHERE%20SUSAN%20STANDS%20Fix%20Florida%27s%20Insurance",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "WHERE SUSAN STANDS Fix Florida's Insurance Crisis Lower Costs and Champion Affordability Secure the Border and End Illegal Immigration",
+      "note": "Positions on the own campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -149,6 +170,20 @@
       "found": 0,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 4 pages listed, 2 opened and read, 2 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

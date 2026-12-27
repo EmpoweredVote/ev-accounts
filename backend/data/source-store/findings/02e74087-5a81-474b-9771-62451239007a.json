@@ -1404,6 +1404,109 @@
           "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
         }
       }
+    },
+    {
+      "id": "d254aed5544ef9884d2dc7c80c1a3d4512711c753339527a18bb39b5ad7bdcb8",
+      "kind": "own-words",
+      "url": "https://www.senate.texas.gov/members/d25/press/en/p20190417a.pdf",
+      "date": "2019-04",
+      "date_precision": "month",
+      "passage": "As we have heard, more than 100,000 migrants illegally crossed the southern border in March. This is dire - it is a crisis. The biggest threat that Texas faces is an unsecure border. Our law enforcement is stretched thin, and criminals are exploiting the situation for their own gain. This is inhumane.",
+      "note": "Prepared remarks at border security press conference supporting Senate Resolution 535, on illegal crossings",
+      "subjects": [
+        "illegal crossings",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "11e5e8cad42758f0d9f40ef4ad796196cfdb2194ba05418dd885658c3367b7e2",
+      "kind": "own-words",
+      "url": "https://www.senate.texas.gov/members/d25/press/en/p20190417a.pdf",
+      "date": "2019-04",
+      "date_precision": "month",
+      "passage": "We cannot adequately address the existing humanitarian crisis and stop those who wish to do our country harm without a functioning border and immigration system. We need more border security officers, stronger barriers to stop illegal crossings, and the removal of Carrizo cane where criminals and smugglers hide from law enforcement. The resolution this body passed makes clear that we support our President's efforts to fix this broken system. This is not a crisis to be resolved in the future. We must resolve this crisis now.",
+      "note": "Prepared remarks at border security press conference, on barriers, officers and SR 535",
+      "subjects": [
+        "border security",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c33a11d3655a8f79e6497b8a994bb33ebd7de1f0ba30e0f6037ac5a30113c4c0",
+      "kind": "own-words",
+      "url": "https://www.senate.texas.gov/pressroom.php?d=25",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "passage": "Sen. Donna Campbell Supports Senate Declaration of Border Crisis",
+      "note": "Press release title on her Senate office press room page",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d63e2f8e808f2062c4d8525267f9a79f61d7224534508a73ca6191a9dc942336",
+      "kind": "own-words",
+      "url": "https://www.senate.texas.gov/pressroom.php?d=25",
+      "date": "2014-06-18",
+      "date_precision": "day",
+      "passage": "Sen. Campbell Calls for Boost in Emergency Border Security, Special Session if Immigration Crisis Persists",
+      "note": "Press release title on her Senate office press room page",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4e186939dd48922211ff482e24e08dbbff11cbc41c0f4a20437dfdfabb92cae8",
+      "kind": "own-words",
+      "url": "https://www.senate.texas.gov/pressroom.php?d=25",
+      "date": "2015-06-09",
+      "date_precision": "day",
+      "passage": "Sen. Campbell Joins Governor Abbott for Signing of Border Security Bill",
+      "note": "ACT: press release title on her office page about attending signing of a state border security bill",
+      "subjects": [
+        "border security",
+        "state law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1495,6 +1598,20 @@
       "found": 0,
       "at": "2026-12-24T06:41:56.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 7 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 5 passages kept"
+      ],
+      "found": 5,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

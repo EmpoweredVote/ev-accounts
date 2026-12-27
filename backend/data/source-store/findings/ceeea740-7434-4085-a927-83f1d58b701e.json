@@ -897,6 +897,26 @@
           "sha256": "11b621d31a35b7f768cd38fcc521502b95dc6a61ecf04af21fd4a52f01dc03f2"
         }
       }
+    },
+    {
+      "id": "3e2ae376804893ed65ad2749da5b99ff62c7a218416fbfa093a58bd2cdd0c539",
+      "kind": "own-words",
+      "url": "https://www.voteshaneabbott.com/#:~:text=He%20stands%20firm%20in%20his%20commitment",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "He stands firm in his commitment to protect our borders and ensure that state resources are used to serve legal citizens rather than subsidize illegal immigration.",
+      "note": "Issues on the own campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -980,6 +1000,20 @@
       "found": 0,
       "at": "2026-12-24T07:23:15.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 10 pages listed, 6 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

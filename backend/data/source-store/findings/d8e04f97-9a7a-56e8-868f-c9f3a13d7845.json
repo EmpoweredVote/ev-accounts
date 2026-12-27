@@ -21,6 +21,47 @@
         "fetched_at": "2026-12-24T22:56:38.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c2b5033090492820f74827fdacc72b9a11f25634caf66c04b17a622ed5e98956",
+      "kind": "own-words",
+      "url": "https://floridadaily.com/port-st-lucie-councilman-anthony-bonna-launches-bid-for-state-house",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Together, we can put Floridians first by addressing the insurance crisis, making Florida safer and more affordable for families and seniors, securing our border to combat illegal immigration, and lowering taxes to strengthen our economy,",
+      "note": "Quote in launch article for State House bid, listing border security among goals",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "821f6facd7cd547079586aac777a3f7f8ccbe6ac4151c04b45cd8a322f7e012e",
+      "kind": "own-words",
+      "url": "https://www.anthonybonna.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A secure border is essential to public safety and national sovereignty. Anthony Bonna supports strong immigration enforcement, securing the border, ending incentives for illegal immigration, and ensuring that criminal illegal aliens are removed from our communities.",
+      "note": "Issues page of the own campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -168,6 +209,20 @@
       "found": 0,
       "at": "2026-12-24T07:20:45.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 6 pages listed, 5 opened and read, 1 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

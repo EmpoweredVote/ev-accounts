@@ -43,6 +43,26 @@
         "fetched_at": "2026-12-24T09:39:15Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a40849b81f5384e73ea10a156892a701d09aff13409cc5febcaea70177fed331",
+      "kind": "own-words",
+      "url": "https://www.placercountyelections.gov/Uploads/documents/06022026/CSQ/06022026_SD4.pdf",
+      "date": "2026-06",
+      "date_precision": "month",
+      "passage": "I will shut the border.",
+      "note": "Own candidate statement for State Senate District 4, 2026 ballot; on closing the border",
+      "subjects": [
+        "closing the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -183,6 +203,20 @@
       "found": 0,
       "at": "2026-12-24T09:38:23.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 10 pages listed, 8 opened and read, 2 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

@@ -943,6 +943,26 @@
           "sha256": "8a1f714da39116473a35407c5baaa2046f0ddb0b242e826e782d3ffc3bdd3809"
         }
       }
+    },
+    {
+      "id": "8102b360833d96a55c9d38db95b6788a2d22e2401dabd591a0d351897e92030d",
+      "kind": "own-words",
+      "url": "https://www.kingfortexas.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Ken recently passed legislation to put 250 more state troopers on the border—and to use new, high-tech methods to stop illegal immigration and terrorists. He also passed a bill that would stop so-called “sanctuary cities” from harboring illegal immigrant criminals, and allow Texas law enforcement officials to stop those who break our immigration laws. He will always support border security measures that make our families safer.",
+      "note": "Issues page of the own campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1022,6 +1042,20 @@
       "found": 0,
       "at": "2026-12-24T06:42:47.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 5 opened and read, 14 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

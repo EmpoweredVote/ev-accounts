@@ -431,6 +431,67 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "fe936b7fd7d1dbe5e8ac08af807424423590640e51b1f9da2b4f0d8c0c6ab6ee",
+      "kind": "own-words",
+      "url": "https://whartonfortexas.com/#:~:text=Regain%20the%20sovereignty%20of%20Texas%20by",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Regain the sovereignty of Texas by controlling our borders.",
+      "note": "Own campaign site list of priorities",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "618994f6bbaf22fb0a0b46f24433ea9cd46c42b6af7055bf1003c0095bd42fc6",
+      "kind": "own-words",
+      "url": "https://whartonfortexas.com/release-state-representative-trey-wharton-announces-reelection-campaign-for-texas-house/",
+      "date": "2025-07-01",
+      "date_precision": "day",
+      "passage": "Over $3 billion for border security, along with legislation empowering law enforcement to crack down on illegal immigration and human trafficking.",
+      "note": "ACT: own campaign site release listing measures he supported in the 89th session",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "25293fa24b3ce7d18f2bd8be64857695f099056bd841edf00856a29445e1f523",
+      "kind": "own-words",
+      "url": "https://whartonfortexas.com/release-state-representative-trey-wharton-announces-reelection-campaign-for-texas-house/",
+      "date": "2025-07-01",
+      "date_precision": "day",
+      "passage": "From historic property tax relief to major investments in our schools, water infrastructure, and border security, we advanced a conservative agenda that puts Texans first.",
+      "note": "Own reelection announcement quoting him on session results incl. border security",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -538,6 +599,20 @@
       "found": 0,
       "at": "2026-12-24T06:44:22.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 9 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

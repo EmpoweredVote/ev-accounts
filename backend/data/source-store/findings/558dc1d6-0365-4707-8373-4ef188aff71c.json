@@ -690,6 +690,46 @@
           "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
         }
       }
+    },
+    {
+      "id": "492caa07e478c6b7ac7d8bd2dce21d43087f460a22270e78447fa858b4eeb6fc",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Lisa_Fink",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "End illegal immigration and fully fund law enforcement",
+      "note": "Ballotpedia candidate survey answer, key campaign messages",
+      "subjects": [
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f8bf33b3a528108af6ad9bf512d473444697d77eadf3c74bad919c049b651e32",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Lisa_Fink",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Dealing with problems and security concerns related to illegal immigration, energy needs for growing economy, inflation, affordable housing, water, education concerns.",
+      "note": "Ballotpedia candidate survey answer on the state's greatest challenges",
+      "subjects": [
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -877,6 +917,20 @@
       "found": 0,
       "at": "2026-12-23T21:47:52.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 12 pages listed, 3 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

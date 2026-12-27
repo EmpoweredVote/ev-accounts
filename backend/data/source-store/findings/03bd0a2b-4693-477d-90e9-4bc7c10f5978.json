@@ -753,6 +753,46 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "904341db35780456d9d6a1f1ffe932d36282d87ac1b2d950cc593a0b0766f7a4",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Brent_Money",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Border Security - A nation without borders cannot survive.",
+      "note": "Ballotpedia candidate survey answer on policy areas",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "548a737d7268d73a486615bb729cbbacb59adaf2958e78dc166a88111094329c",
+      "kind": "own-words",
+      "url": "https://www.brentmoney.com/about/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Protecting borders from invasion was obvious.",
+      "note": "Campaign site about page",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -844,6 +884,20 @@
       "found": 0,
       "at": "2026-12-24T06:36:51.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 6 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

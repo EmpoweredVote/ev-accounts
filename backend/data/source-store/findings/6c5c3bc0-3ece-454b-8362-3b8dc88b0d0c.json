@@ -1311,6 +1311,46 @@
           "sha256": "11b621d31a35b7f768cd38fcc521502b95dc6a61ecf04af21fd4a52f01dc03f2"
         }
       }
+    },
+    {
+      "id": "92f7a5ee64b0a94faf9540586507f87f84115d8282296b6784c77c787c27b347",
+      "kind": "own-words",
+      "url": "https://michellesalzmanforhouse.com/#:~:text=As%20a%20state%20legislator%2C%20Michelle%20has",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a state legislator, Michelle has worked tirelessly to support veterans, secure our borders, fight the fentanyl crisis, advance mental health, improve education, and promote policies that empower small businesses and working families.",
+      "note": "Campaign site biography; mentions securing borders",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3b5857fda8d29ff627f17f3592c1779f32ef814f0dbac26e949c99eed10a2643",
+      "kind": "own-words",
+      "url": "https://michellesalzmanforhouse.com/#:~:text=Michelle%20is%20continuing%20her%20mission%20to",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Michelle is continuing her mission to bring bold leadership — fighting for a secure border, a strong economy, and a brighter future for all.",
+      "note": "Campaign site; states aim of a secure border",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1441,6 +1481,20 @@
       "found": 0,
       "at": "2026-12-24T07:23:24.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 11 pages listed, 4 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

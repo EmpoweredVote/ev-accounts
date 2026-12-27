@@ -493,6 +493,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a3fe3af3c1f81cd134696c80482fa1f020e70d1b64acfe4c5eb1365b51a6ed18",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/amp/miami/news/florida-agriculture-chief-wilton-simpson-immigration-law-challenges",
+      "date": "2023-05-19",
+      "date_precision": "day",
+      "passage": "I think that we get it as farmers and as Americans and Floridians that you cannot keep having an influx of illegal folks coming across that border, realizing the tragedies that are happening on both sides of that border when they get here,",
+      "note": "told a news service after a Tiger Bay Club talk, on crossings at the southern border",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dbf60fea80914f944ff51bc9a147981005b75843aea3cf3dcf2073fe69ea7286",
+      "kind": "own-words",
+      "url": "https://www.wusf.org/politics-issues/2025-10-18/florida-agricultural-commissioner-wilton-simpson-talks-immigration-school-meals-more",
+      "date": "2025-10-18",
+      "date_precision": "day",
+      "passage": "Joe Biden let, minimally, 10 million people across — terrorists and rapists and murderers and drug gangs. Once President Trump was elected, he shut down the border, and we had a lot of work to do.",
+      "note": "radio interview transcript answer on immigration enforcement",
+      "subjects": [
+        "closing the border",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -571,6 +612,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 11 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

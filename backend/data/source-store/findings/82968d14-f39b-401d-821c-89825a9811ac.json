@@ -662,6 +662,46 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "c1196135525704888d3497b0f6799367169bf9aa383e0ebdef8509b59c259a60",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Hillary_Hickland",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Increased Border Security: I will increase our border security resources, including adding more law enforcement, to protect our community from human traffickers and drug cartels.",
+      "note": "Ballotpedia candidate survey answer on key campaign messages (2026 survey)",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2148205f3daeb3ac7db6816822f5f0b90f886304ac571481336abc18e9b4f7a0",
+      "kind": "own-words",
+      "url": "https://hillaryhickland.com/#:~:text=prioritizing%20issues%20that%20affect%20all%20Texans%3A",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "prioritizing issues that affect all Texans: border security, education, and cost of living.",
+      "note": "Campaign site biography listing her priorities",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -767,6 +807,20 @@
       "found": 0,
       "at": "2026-12-24T06:41:43.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 8 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

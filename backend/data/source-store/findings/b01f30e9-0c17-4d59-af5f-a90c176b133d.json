@@ -1213,6 +1213,47 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "2bf1ce9c2e7863b62f680e54d31bca53ac50b9f8a14709a7531df72b9584ae4d",
+      "kind": "own-words",
+      "url": "https://drewdarby.com/?p=235",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Texas must have a secure southern border. The federal government has continually failed to protect our southern border. Drew Darby has stepped up and passed substantial increases in the state’s commitment to border security, investing billions of dollars in infrastructure, equipment, and the deployment of more Texas Department of Public Safety officers to assist with apprehensions. Drew supports any efforts that halt illegal immigration and secure our border.",
+      "note": "Campaign site issues page on securing the southern border and state border funding",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f5e784470820e95f6cd500a3bdc992c9af055bd360413dcf6a6aff5a30d5f8fd",
+      "kind": "own-words",
+      "url": "https://kfyo.com/representative-drew-darby-supports-representative-john-frullo-in-re-election-bid-interview/",
+      "date": "2016-02",
+      "date_precision": "month",
+      "passage": "I think we did a great job of doing that, and everyone acknowledges our commitment to protect the border.",
+      "note": "Radio interview on KFYO, on state funding of the border security mission",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1305,6 +1346,20 @@
       "found": 1,
       "at": "2026-12-24T04:20:28.008Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 22 pages listed, 12 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

@@ -952,6 +952,27 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "71e38ea96956526ec02e3fb2fd21e9a53460f524e3f40c15d52336f4a1b6e7a3",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Arizona_House_of_Representatives_District_30_candidate_surveys,_2022",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Election Integrity and Border Security are linked issues, we must have both to ensure we have fair and just elections for the people of our state. The growing number of illegals will fraudulently obtain a social security number to work, then use the work documents to obtain an AZ ID, then they vote. we must clean up our border, with or without help from the federal government and continue to keep our elections free of fraud.",
+      "note": "Ballotpedia 2022 candidate survey answer on border security and state action",
+      "subjects": [
+        "border security",
+        "state border action"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1107,6 +1128,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 10 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

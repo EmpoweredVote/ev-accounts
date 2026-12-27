@@ -914,6 +914,26 @@
           "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
         }
       }
+    },
+    {
+      "id": "f744b43b6a649ec0535d8c2cdd802b9f698ccad4f1d01c00389cda468b55d89c",
+      "kind": "own-words",
+      "url": "https://placercountyelections.gov/Uploads/documents/11052024/CSQs/AD1b.pdf",
+      "date": "2024-11",
+      "date_precision": "month",
+      "passage": "Hold criminals accountable for their actions, demand the federal government secure the border, and end California’s Sanctuary City laws that protect illegal immigrant criminals from deportation.",
+      "note": "Her county candidate statement for Assembly, list of priorities",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1083,6 +1103,20 @@
       "found": 0,
       "at": "2026-12-24T10:27:26.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 10 pages listed, 3 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }

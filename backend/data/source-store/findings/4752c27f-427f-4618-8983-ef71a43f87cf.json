@@ -480,6 +480,47 @@
         "fetched_at": "2026-12-24T07:27:41Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "88ee4d8cd9c6466fc27dd942eeae31c0b1974a23208a933a2e403c42e9c6a10b",
+      "kind": "own-words",
+      "url": "https://www.votejjgrow.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "JJ Grow voted to secure Florida’s borders, join the fight with our federal partners to stop illegal immigration, and strengthened our laws against violent predators.",
+      "note": "ACT: campaign site says he voted to secure borders and stop illegal immigration",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dac05b2ce17d60fc4158fa1eb1fce8cd6ffdff925d479a0203452fddd8d73de3",
+      "kind": "own-words",
+      "url": "https://www.votejjgrow.com/platform/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Our borders must be secure, and our communities protected from illegal activity.",
+      "note": "Campaign platform page on preventing illegal immigration",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -627,6 +668,20 @@
       "found": 0,
       "at": "2026-12-24T07:21:36.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 10 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
     }
   ]
 }
