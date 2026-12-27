@@ -77,6 +77,10 @@ describe('lintSummary', () => {
     // a first name written short is not a sentence end (Wm. Weston J. Newton, South Carolina)
     expect(lintSummary(led('Wm. Weston J. Newton voted for it.'), ctx(fs)).join()).not.toMatch(/more than one sentence/);
   });
+  it('reads "Roe v. Wade" as one name, not a sentence end (abortion, 2026-12-26)', () => {
+    expect(lintSummary(led('Smith backs the Roe v. Wade standard.'), ctx(fs)).join()).not.toMatch(/more than one sentence/);
+    expect(lintSummary(led('Smith backs Roe v. Wade. Jones does not.'), ctx(fs)).join()).toMatch(/more than one sentence/);
+  });
   it('refuses the word rung and a rung number', () => {
     expect(lintSummary(led('Holds rung 3.'), ctx(fs)).join(' ')).toMatch(/rung/i);
     expect(lintSummary(led('Sits on the ladder.'), ctx(fs)).join(' ')).toMatch(/ladder/i);

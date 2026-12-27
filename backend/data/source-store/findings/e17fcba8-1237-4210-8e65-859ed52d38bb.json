@@ -113,6 +113,28 @@
         "fetched_at": "2026-11-16T03:45:31.689Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c5c58d026f7f479a94f9fdcb71142a6015d8241e8b527bed5733d291623c8b6c",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/hjr5",
+      "date": "2022-05-31",
+      "date_precision": "day",
+      "instrument_id": "OH-HJR-5-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co sponsor of OH-HJR-5-2021, listed as \"C. Allison Russo\" on the official bill page; introduced 2022-05-31.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 15 (closing check)",
+        "fetched_at": "2026-12-27T02:39:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

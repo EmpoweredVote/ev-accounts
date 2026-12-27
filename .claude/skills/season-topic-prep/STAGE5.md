@@ -1005,6 +1005,15 @@ nobody writes leaves the old rung in the draft and nothing else notices: 16 gun-
 and a hand check that day missed 7 of the 16 that way. A mismatch is not proof that the code file is right: read why
 it changed before you write it.
 
+It prints `READ AGAIN` for people **with** a result whose own words were filed after their code was made. That is not a
+fault by itself. On abortion (2026-12-26), 41 of 47 had been read by a later step; 6 had not, and 4 of those moved. Read
+them, then code the person again or add the words to `seen_finding_ids`.
+
+🔴 **Before a topic closes, ask the database for the winners of the last election without a result**
+(`race_candidates.result = 'won'`, exactly: a pattern like `w%` also matches `withdrew`). On abortion, 4 of them had
+none: two were dropped as "lead only", one waited for an older page, one was on no list. Look first for a second record of
+the same person: one of the four was already in the draft under the name with a first initial.
+
 It also names the people who are coded but not in the draft. 🔴 **Before a topic closes, each of them needs a reason on
 file**: on the left-out list, or waiting for one named page. On abortion (2026-12-26), 14 people held for a former name,
 a bare surname or a closed old page had waited two days behind a count nobody opened. Six of them had also never been
