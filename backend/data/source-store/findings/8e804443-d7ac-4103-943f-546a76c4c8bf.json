@@ -747,6 +747,28 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "11dfa98e9db154ed5282d5a7621dfa5e427f53df801d186f39bf9b15f1c3a306",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/document/proposaltext/2023/REG/AJR10.pdf",
+      "date": "2023-02-10",
+      "date_precision": "day",
+      "instrument_id": "WI-AJR-10-2023",
+      "act": "sponsor",
+      "motion": "sponsor, as printed on the resolution",
+      "note": "Printed among the representatives who introduced the resolution on 2023-02-10. The question it would put to the voters: \"Shall Wisconsin's 1849 abortion law be repealed and the constitutional rights guaranteed under Roe v. Wade be restored?\" Background: Roe v. Wade protected a right to abortion until a fetus could survive outside the womb.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 40 (database bills matched to people who have a result)",
+        "fetched_at": "2026-12-27T19:35:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

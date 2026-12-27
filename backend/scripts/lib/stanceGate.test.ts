@@ -493,6 +493,8 @@ describe('federal bills written without dots (2026-12-02)', () => {
     expect(extractInstrumentIdentifiers('signed LB 574 (2023)')).toEqual(['LB 574']);
     expect(canonicalizeInstrumentId('LB574')).toBe(canonicalizeInstrumentId('LB 574'));
     expect(extractInstrumentIdentifiers('150 lb 5 of them, and the LB passed')).toEqual([]);
+    expect(extractInstrumentIdentifiers('sponsored AJR 10 (2023)')).toEqual(['AJR 10']);
+    expect(canonicalizeInstrumentId('AJR10')).toBe(canonicalizeInstrumentId('AJR 10'));
   });
   it('reads a memorial\'s number (Washington)', () => expect(extractInstrumentIdentifiers('co-sponsored HJM 4003 (2025)')).toEqual(['HJM 4003']));
   it('still reads Michigan\'s letter-named HJR B', () => expect(extractInstrumentIdentifiers('MI HJR B (2025)')).toEqual(['HJR B']));

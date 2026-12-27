@@ -905,6 +905,56 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d47959ba127bcb493b9f1027326b8029ea90426dca48d775f93543fc6bed0899",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/2019/pdf/votes/house/0370021.pdf#HB732",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-732-2019",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Passage as Amended, 2019-02-13: yea (tally 81–36); census gate: none. The legislature's own member page gives \"House 2016-2019\" before the Senate. What the bill does: It bans abortion once a fetal heartbeat is detected, except to prevent the death of the pregnant woman or a serious risk of lasting harm to a major bodily function. It has no exception for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 40 (database bills matched to people who have a result)",
+        "fetched_at": "2026-12-27T19:35:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9c059a1ac9a2628781f01ba35534c1268eed8457cf31554e1ecf991a895996a2",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/2019/pdf/votes/house/0630005.pdf#SB2116",
+      "date": "2019-03-11",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2116-2019",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Passage as Amended, 2019-03-11: yea (tally 78–37); census gate: none. The legislature's own member page gives \"House 2016-2019\" before the Senate. What the bill does: It bans abortion once a fetal heartbeat is detected, except to prevent the death of the pregnant woman or a serious risk of lasting harm to a major bodily function. It has no exception for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 40 (database bills matched to people who have a result)",
+        "fetched_at": "2026-12-27T19:35:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
