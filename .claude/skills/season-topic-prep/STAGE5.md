@@ -220,6 +220,13 @@ roll call whole with the Clerk's XML, then file the acts. Also:
 - 🔴 **Before "nothing found" stands, run `database-acts.ts --codes <stage5>/codes --words "<wide regex>" --out <tsv>`** (tools README). It lists the votes and
   sponsorships of those people on every bill in our database whose title holds the words, also bills the store never had. On abortion (2026-12-27) people stood as
   "nothing found" beside such acts, among them sponsors of a state's ban without exceptions. It reads titles: read the bill before it places anybody.
+- 🔴 **Read what was voted on, not only the bill.** The tool prints the motion in brackets. On abortion (2026-12-27) some votes on a bill's page were on a motion:
+  "Challenge the Chair", "Table remaining legislation", "Withdraw from Committee", or somebody's amendment. Such a vote says nothing about the bill's text by itself.
+  The reverse happens too: Idaho prints its final passage as "Rules Suspended … read in full as required". Look at the tally and the bill's history when the words are unclear.
+- 🔴 **"Has votes, but they name no limit" is a result only after the text of each bill was read.** A label taken from a title hid two bills that change a ban itself. Look
+  the bill up in the topic's own ruling table first: one bill had an answer there, marked "no counted act", because the votes were loaded later. Run the match again for
+  every ruled bill with no counted act whenever votes are loaded.
+- **These people need reading, not searching.** Do not send them to the web search again: open the stored votes, sponsorships and saved pages, then place or explain them.
 - **An official sponsor list can stand beside the bill, not on it.** One state prints late co-sponsors in a separate PDF on the bill's page. Match its names by district.
 - **Read what the older seasons cite before you write "only No votes".** The first dry run lists it under "OLDER SEASON PLACED THEM": one candidate with 12 No votes had spoken about drilling in 2026 interviews.
 
@@ -515,6 +522,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   that page, only when the same words stand there. No such page: a lead, not evidence.
   **A recording** (radio, podcast, video) with no transcript on its page is a lead for a person to hear, in `leads-not-coded.tsv`:
   never "nothing found". A machine transcript is never cited as it comes: first separate the voices (section 9, point 8).
+  A video is not a reason to hold a person: read its captions first (`yt-dlp --skip-download --write-auto-subs`, or the
+  caption track of the page's own player). Whole captions read and nothing on the topic: mark the row `nothing` and say so in
+  the search record. Captions that touch the topic have gaps and name no speaker: run On the Record on the sound (section 9).
   On a one-page site, store the address of the section or a link that opens at the words
   (`https://site/#:~:text=First%20words`): the save tool refuses a person whose only source is a front page.
   A stored finding that turns out not to be evidence, or cannot be proven, moves to the person's `set_aside` list in the
@@ -1540,7 +1550,7 @@ cannot confirm (`below-threshold`), in this order:
 - 🔴 **Read everything the page says about the person, not only the quote.** On 2026-12-26 the page of a confirmed quote also
   reported an older, stricter signed form that three searches had missed. Give both acts to the blind readers.
 - **Quote seen, and still not confirmable:** `approve-batch.ts --hand-checked "Name" --hand-quote "Name" "exact words"`. Always
-  give the words: the profile prints them. Without them it stores and prints "Quote checked". Either way
+  give the words: the profile prints them. For a roll call give "House roll call N (year), <bill>, <motion>: <Name> (<ST>) voted <X>."; for a bill, its deciding sentence. Without them it stores and prints "Quote checked". Either way
   write in the TRAIL that Claude opened the page, when, and under which yes.
 - 🔴 **Barred by robots, refused, or a sign-in or human check:** do not try another way. Put it on the list below, hold only
   what rests on that page, and go on. Never ask Chris page by page: the list goes out once, when the topic is done.
@@ -1675,7 +1685,9 @@ cannot confirm (`below-threshold`), in this order:
    - **A recording with several speakers:** separate the voices with On the Record's own step (`src/diarize.py` in the
      `on-the-record` repo, run locally from its `.venv`). Publish nothing and enroll no voice. Name each voice from places
      where the host calls a guest by name and the same voice answers, check it at a second place, and run once with the number
-     of speakers and once without: both must agree. Only that person's lines count, never a line where two voices overlap. The
+     of speakers and once without: both must agree. (`run_local.py --compute modal` ignores `--num-speakers` without a word,
+     so a second Modal run always agrees: give the number in a local run. Set `CS_DATA_DIR` to a folder of your own and pass
+     `--no-publish`, so that no voice is enrolled.) Only that person's lines count, never a line where two voices overlap. The
      words come from a machine transcript, so have a person listen before a quote is shown to voters.
    - Read what **everyone** on the page says, not only the listed person, and match names against the roster. A survey, a
      signed letter or a joint statement speaks for many people at a time: one letter had 71 signers, and 25 of them had no

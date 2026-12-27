@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { STATE_CODES, actRows, billKey, sameBill, type DbAct, type DbBill } from './database-acts.js';
+import { STATE_CODES, actRows, billKey, sameBill, voteAct, type DbAct, type DbBill } from './database-acts.js';
 
 const bill = (id: string, jurisdiction: string, number: string): DbBill => ({ id, jurisdiction, number, title: 't' });
 const vote = (politician_id: string, bill_id: string, date: string): DbAct => ({ politician_id, bill_id, act: 'vote yea', date });
@@ -8,6 +8,12 @@ describe('database-acts', () => {
   it('writes a bill number one way', () => {
     expect(['H.B. 0481', 'HB-481', 'hb481'].map(billKey)).toEqual(['HB481', 'HB481', 'HB481']);
     expect(billKey('HB 100')).toBe('HB100');
+  });
+  it('prints what was voted on, so that a motion is not read as a vote on the bill', () => {
+    expect(voteAct('nay', 'Senate: Challenge the  Chair RSN# 3269')).toBe('vote nay [Senate: Challenge the Chair RSN# 3269]');
+    expect(voteAct('yea', null)).toBe('vote yea [motion not stated]');
+    const acts = ['Senate: Challenge the Chair', 'Senate Third Reading'].map((q) => ({ ...vote('ann', '1', '2024-04-15'), act: voteAct('yea', q) }));
+    expect(actRows(acts, [bill('1', 'kentucky', 'SB99')], STATE_CODES, () => [])[0].acts).toEqual(['vote yea [Senate: Challenge the Chair]', 'vote yea [Senate Third Reading]']);
   });
   it('knows every state by the name the database uses', () => {
     expect(STATE_CODES.size).toBe(53);
