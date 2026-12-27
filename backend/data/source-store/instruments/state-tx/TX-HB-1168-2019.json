@@ -1,0 +1,170 @@
+{
+  "id": "TX-HB-1168-2019",
+  "scope": "state:tx",
+  "title": "HB 1168 (86th Legislature): Relating to the offense of possessing a weapon in a secured area of an airport.",
+  "urls": [
+    "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB1168",
+    "https://capitol.texas.gov/tlodocs/86R/billtext/html/HB01168F.htm",
+    "https://journals.senate.texas.gov/sjrnl/86r/html/86RSJ05-16-F.htm"
+  ],
+  "version": "enrolled",
+  "operative_text": "H.B. No. 1168\nAN ACT\nrelating to the offense of possessing a weapon in a secured area of\nan airport.\nBE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS:\nSECTION 1. Section 46.03(c)(3), Penal Code, is amended to\nread as follows:\n(3) \"Secured area\" means an area{+:+}\n{+(A)+} of an airport terminal building {+or of an +}\n{+adjacent aircraft parking area used by common carriers in air +}\n{+transportation but not used by general aviation; and+}\n{+(B)+} to which access is controlled [[-by the -]\n[-inspection of persons and property-]] under federal law.\nSECTION 2. Section 46.03(e), Penal Code, is amended to read\nas follows:\n(e) It is a defense to prosecution under Subsection (a)(5)\nthat the actor{+:+}\n{+(1)+} checked all firearms as baggage in accordance with\nfederal or state law or regulations before entering a secured area{+; +}\n{+or+}\n{+(2)+}{+was authorized by a federal agency or the airport +}\n{+operator to possess a firearm in a secured area+}.\nSECTION 3. The change in law made by this Act applies only\nto an offense committed on or after the effective date of this Act.\nAn offense committed before the effective date of this Act is\ngoverned by the law in effect on the date the offense was committed,\nand the former law is continued in effect for that purpose. For\npurposes of this section, an offense was committed before the\neffective date of this Act if any element of the offense occurred\nbefore that date.\nSECTION 4. This Act takes effect September 1, 2019.",
+  "sponsors": [],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.7",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [
+    {
+      "date": "2019-05-16",
+      "body": "TX Senate",
+      "motion": "Senate, read third time and passed",
+      "kind": "roll-call",
+      "yes": 17,
+      "no": 14,
+      "absent": 0,
+      "note": "Texas Senate Journal, 2019-05-16",
+      "members": [
+        {
+          "name": "Alvarado",
+          "vote": "yea"
+        },
+        {
+          "name": "Birdwell",
+          "vote": "yea"
+        },
+        {
+          "name": "Flores",
+          "vote": "yea"
+        },
+        {
+          "name": "Hinojosa",
+          "vote": "yea"
+        },
+        {
+          "name": "Huffman",
+          "vote": "yea"
+        },
+        {
+          "name": "Johnson",
+          "vote": "yea"
+        },
+        {
+          "name": "Lucio",
+          "vote": "yea"
+        },
+        {
+          "name": "Men&#xE9;ndez",
+          "vote": "yea"
+        },
+        {
+          "name": "Miles",
+          "vote": "yea"
+        },
+        {
+          "name": "Nelson",
+          "vote": "yea"
+        },
+        {
+          "name": "Powell",
+          "vote": "yea"
+        },
+        {
+          "name": "Rodr&#xED;guez",
+          "vote": "yea"
+        },
+        {
+          "name": "Seliger",
+          "vote": "yea"
+        },
+        {
+          "name": "Watson",
+          "politician_id": "d3e165d2-27df-4c27-a2b7-807013c20bba",
+          "vote": "yea"
+        },
+        {
+          "name": "West",
+          "vote": "yea"
+        },
+        {
+          "name": "Whitmire",
+          "vote": "yea"
+        },
+        {
+          "name": "Zaffirini",
+          "vote": "yea"
+        },
+        {
+          "name": "Bettencourt",
+          "vote": "nay"
+        },
+        {
+          "name": "Buckingham",
+          "vote": "nay"
+        },
+        {
+          "name": "Campbell",
+          "vote": "nay"
+        },
+        {
+          "name": "Creighton",
+          "vote": "nay"
+        },
+        {
+          "name": "Fallon",
+          "vote": "nay"
+        },
+        {
+          "name": "Hall",
+          "vote": "nay"
+        },
+        {
+          "name": "Hancock",
+          "vote": "nay"
+        },
+        {
+          "name": "Hughes",
+          "vote": "nay"
+        },
+        {
+          "name": "Kolkhorst",
+          "vote": "nay"
+        },
+        {
+          "name": "Nichols",
+          "vote": "nay"
+        },
+        {
+          "name": "Paxton",
+          "vote": "nay"
+        },
+        {
+          "name": "Perry",
+          "vote": "nay"
+        },
+        {
+          "name": "Schwertner",
+          "vote": "nay"
+        },
+        {
+          "name": "Taylor",
+          "vote": "nay"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "fetched_by": "gun-policy Stage 5 step 62 (official text and Senate Journal)",
+    "fetched_at": "2026-12-27T01:38:59Z",
+    "method": "curl",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/more-local-rest/p62/bills/TX-HB-1168-2019.enrolled.txt",
+      "sha256": "8ab97da83940ae288b943284e87794636cf1f0d1c15b2e3aab72892eacf6a994"
+    }
+  }
+}

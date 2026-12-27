@@ -1,6 +1,27 @@
 {
   "politician_id": "a01e2f29-3d0f-4bc5-af5d-7e55c75d5567",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d1afaf15b5189551b32cfc8c1d021ff7bf4b061cf4f77fd61a87b12c83d38cd7",
+      "kind": "own-words",
+      "url": "https://www.wwno.org/2024-10-24/this-state-race-could-impact-your-future-energy-bills-heres-whos-running",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "driving out oil and gas jobs",
+      "note": "As a state senator and candidate for the Louisiana Public Service Commission. The page says Coussan believes the increase in renewables is doing this; only these words are quoted.",
+      "subjects": [
+        "renewable electricity and oil and gas jobs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "page saved by all topics, read again (fossil-fuels step 29)",
+        "fetched_at": "2026-12-24T05:07:31Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

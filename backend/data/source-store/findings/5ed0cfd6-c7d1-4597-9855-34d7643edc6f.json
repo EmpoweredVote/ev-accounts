@@ -105,6 +105,50 @@
         "fetched_at": "2026-12-27T01:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "820533238edaa63be08d9407f475995579b9145a77ea8b4b3783613ea70420a0",
+      "kind": "record",
+      "url": "https://kingcounty.gov/en/legacy/council/news/2012/May/RD_juvenileguns.aspx",
+      "date": "2012-05-31",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as King County Councilmember, motion urging the Legislature to pass SB 5313 on penalties for illegal juvenile gun possession",
+      "local_record": true,
+      "note": "as King County Councilmember, motion urging the Legislature to pass SB 5313 on penalties for illegal juvenile gun possession The page says: Dunn introduced a motion calling on the Washington state Legislature to adopt legislation that intervenes with youth convicted of weapons possession earlier than currently allowed by state law.",
+      "subjects": [
+        "who may have a gun",
+        "minimum age"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b7b3c6a80ab7a6641bca47948d1d3518635fa4456510680866a7d0c1ff2fa0fc",
+      "kind": "own-words",
+      "url": "https://kingcounty.gov/en/legacy/council/news/2012/May/RD_juvenileguns.aspx",
+      "date": "2012-05-31",
+      "date_precision": "day",
+      "passage": "Not only will this law place stricter penalties on dangerous juveniles, but it also gets them the help and counseling they need.",
+      "note": "King County Council news release quote supporting state bill SB 5313 on illegal juvenile gun possession",
+      "subjects": [
+        "who may have a gun",
+        "minimum age"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -178,6 +222,51 @@
       "found": 1,
       "at": "2026-12-26T21:00:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 23 pages listed, 20 opened and read, 3 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 23 pages listed, 20 opened and read, 3 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 23 pages listed, 20 opened and read, 3 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
     }
   ]
 }

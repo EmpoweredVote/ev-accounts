@@ -1,6 +1,48 @@
 {
   "politician_id": "83292881-92b3-4257-b291-4b02509a167c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "676054cea0cb3c4e1d5f791c05d9e482660bbb575a07978fa1f391e396d68bd1",
+      "kind": "own-words",
+      "url": "https://sanjosespotlight.com/san-jose-leaders-push-for-gun-control-after-vta-shooting/",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "passage": "We can no longer wait for others to solve this problem for us,",
+      "note": "San Jose council member at event proposing local gun measures such as owner liability insurance",
+      "subjects": [
+        "gun owner insurance",
+        "local gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ac5e1b5c658ea15382808ae29d59a8380b65ee6a142cf642859397d2504bc769",
+      "kind": "own-words",
+      "url": "https://sanjosespotlight.com/san-jose-leaders-push-for-gun-control-after-vta-shooting/",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "passage": "Our city can be a model for others to follow.",
+      "note": "San Jose council member on the proposed local gun measures",
+      "subjects": [
+        "local gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +114,51 @@
       "found": 0,
       "at": "2026-12-24T12:54:54.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 12 pages listed, 9 opened and read, 3 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 12 pages listed, 9 opened and read, 3 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 12 pages listed, 9 opened and read, 3 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
     }
   ]
 }

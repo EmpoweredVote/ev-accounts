@@ -48,6 +48,9 @@ Check **every** place on this list, and name each in `places` (with `nothing on 
 1. **On the Record first.** `node {{WORKTREE}}/.claude/skills/research-stances/scripts/extract-otr.mjs --politician {{POLITICIAN_ID}}
    --names "{{FULL_NAME}}"` (add `--city` for a local official). Each meeting file is an own-words source; its
    OTR page is the URL.
+   **For a local or school-board official, next the documents we hold:** `npm run local-record:documents --prefix {{WORKTREE}}/backend -- --scopes`
+   lists the places; for theirs, add `--scope <scope> --search "<phrase>"` with subject words and with their surname. It prints the
+   passage and the official address to cite. A packet is written before the meeting: it proves no vote. Not shown there is a gap, not a "no".
 2. **Their official site** (and campaign site): search the site for the subject words ({{SEARCH_WORDS}}),
    not only page 1 of the news list.
 3. **Their record, in every office they held:** for a legislator or a former one, that legislature's own bill pages for sponsorships and co-sponsorships on the

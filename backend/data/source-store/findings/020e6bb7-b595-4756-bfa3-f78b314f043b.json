@@ -1,6 +1,27 @@
 {
   "politician_id": "020e6bb7-b595-4756-bfa3-f78b314f043b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "581b5b4732af10dd7cda0dd473c85f8985c80f9eadd6a2213f83dc1400df31ed",
+      "kind": "own-words",
+      "url": "https://oklahoma.gov/occ/news/news-feed/2025/oklahoma-corporation-commission-affirms-its-statutory-authority-.html",
+      "date": "2025-07-15",
+      "date_precision": "day",
+      "passage": "Oklahoma oil and gas operators should know we are reviewing this matter closely and they should be assured the agency is moving forward with business as usual,",
+      "note": "Statement as a member of the Oklahoma Corporation Commission, after two tribes said they have authority over some environmental rules.",
+      "subjects": [
+        "who regulates oil and gas operators"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "page saved by all topics, read again (fossil-fuels step 29)",
+        "fetched_at": "2026-12-24T05:07:34Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",

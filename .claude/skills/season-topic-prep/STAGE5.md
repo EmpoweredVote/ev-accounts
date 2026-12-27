@@ -173,6 +173,17 @@ abortion, more placements than 130 searches did (18 of the 24 new placements). F
 
 🔴 **Look in the pages already saved for every topic before the first search** (`saved_pages.py find`,
 [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). It takes no model call.
+On a hit, first settle who is speaking. On fossil-fuels (2026-12-26) 43 people had a hit and 6 had words of their own; the
+rest were a rival's or a colleague's words, page menus, or a voter guide's summary of the person's site (a lead: open the site).
+
+🔴 **A bill scan reads titles, and a tax bill's title may not name the subject.** Virginia HB 1579 (2025), a gas extraction tax,
+is titled "License taxes; local gas road improvement". Put the tax's own names in the topic's `scan_bills.py` list.
+🔴 **To find who voted on one bill, use the datasets on disk.** `legislative_votes` filtered on `bill_id` walks the whole index;
+filter it on `politician_id` or `session_id`, and read the cost in EXPLAIN, not only the scan type.
+
+🔴 **Local and school-board officials: look in the votes and documents we hold first** (`npm run local-record:documents
+--prefix backend -- --scopes`, then [SOURCE-STORE.md](SOURCE-STORE.md) "Local votes and documents"). The pre-fill in step 2
+does not read local votes. Search the web only for places we do not hold and for what those documents do not show.
 
 Order: **federal** as one batch; then **states one at a time**, the first two or three chosen to differ on the topic
 (they are the early check); then the rest; then **local**; then candidates' remaining gaps.
@@ -1329,10 +1340,19 @@ cannot confirm (`below-threshold`), in this order:
    - **Pages that cannot hold an answer** are plain misses too: dated before the event the topic asks about, or a group's own
      write-up of the candidates. On 2020-election, 80 people waited as "held" only for such pages, until someone sorted the
      list (2026-12-26). Sort by date and by who wrote the page before you ask the runner for time.
+   - 🔴 **`--words` must catch a paper's own phrases for the question.** The first list for 2020-election missed titles such as
+     "questioned 2020 election", "claimed fraud in 2020 election" and "election integrity". Six useful pages sat at priority 3,
+     and ten people were filed as "nothing found" beside them (2026-12-26). Read 100 titles of priority 3 before you trust it.
+   - **"Connection failed" is not "read".** Ask once more, and for a newspaper that closed, try its archive.org copy and the
+     paper that took it over.
    - A page that **may** hold words but is left out to keep the list short is `--result later`, never `skip`: it is still unread.
    - 🔴 **Before you file anyone as "nothing found", run `unread_pages.py check <stage5>/unread-pages.tsv --codes <stage5>/codes`.**
      It exits 1 and names the people whom an unread page still names. On 2020-election four were filed wrongly (2026-12-26).
      For each one, search open sites again first: two of the four had said it plainly in an official record.
+   - 🔴 **Read the page an older season cites before you write a blank.** The write tool's dry run lists each such person under
+     `OLDER SEASON PLACED THEM`. In guns step 62 three searches never brought the council release that carried a Season 2
+     placement, and two blind readers said "fits no rung"; with the release both said rung 3. Look this up before the searches,
+     give the page to the readers, and never change the older season.
    - **Look in the Congressional Record** for members of Congress: `govinfo.gov` lets our tools read it, `congress.gov` does not.
      One hour of speeches on 2026-01-06 gave words of four members.
      Use `record_speeches.py` (see "Federal own words" above).
@@ -1370,6 +1390,9 @@ cannot confirm (`below-threshold`), in this order:
    and **look**, scroll and look again, and only then read the text by script, when no box asks to sign in, register or
    pay. A page often shows its box only after scrolling. 🔴 A script reads text hidden under such a box: text read that way
    is not saved and not used.
+   - 🔴 **Run `locked_text.py <saved HTML>` on every page a script opened, before the blind readers.** LOOK means: open it in
+     the browser first. Archive.org copies carry the lock too. On 2026-12-26 three people were read and sorted from an
+     archived questionnaire whose answers a reader sees blurred; the browser look for the approval found it, not the script.
    - **The picture is only for this look.** Keep it in the scratch folder and throw it away. **The proof is the saved page**:
      the HTML and the text, with `Address:` and `Opened:` lines (who was present), in `<stage5>/pages-opened-<date>/`. A saved
      page can be searched, a script can compare every quote with it, and it shows who says what. It costs no tokens until it

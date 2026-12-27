@@ -3,7 +3,11 @@
 > Reference file for `/research-stances` (the run card is `../SKILL.md`). Read it only if you run STEP 0.6.
 > Text moved here verbatim from the old single-file SKILL.md (2026-12-03); rules unchanged.
 
-## STEP 0.6 — Record leads from tagged items (optional; once subject tags exist)
+## STEP 0.6 — Record leads from tagged items (required for local and school officials; optional for the rest)
+
+🔴 **Local and school officials (2026-12-26):** do this step, and look in the minutes, memoranda and packets we already
+hold, before any web search. The commands and their traps are in
+`../../season-topic-prep/SOURCE-STORE.md` § "Local votes and documents". Note in the run which places we hold.
 
 Once `essentials.bill_subject_tags` exists (design §9b of `docs/superpowers/specs/2026-11-29-record-topic-tags-design.md`),
 list the person's voted and sponsored items that carry a subject the topic points at:

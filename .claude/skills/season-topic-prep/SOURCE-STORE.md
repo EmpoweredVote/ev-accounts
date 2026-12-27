@@ -56,7 +56,35 @@ npm run bill-text --prefix backend -- put <bill> --file <abs file> --url <offici
   official document in a browser, save it with `put`, which checks that it is this bill.
 - It answers "what does this version say", not "which version was voted on": match the version to the vote's date yourself.
 - In the instrument record, cite the state's address and the sha256 from the `#` line. Voters never see our copy.
-- City, county and school board texts are not in it yet: save those as below.
+- City, county and school board texts are not in it: look in the local documents (next section), then save as below.
+
+## Local votes and documents: look here before the web
+
+For some places we already hold the council's or board's votes, sponsorships, minutes, memoranda and packet text.
+🔴 **For every local or school-board official, run steps 1 to 3 before any web search.** No model call, no request to
+the place's site. From the repo root:
+
+```bash
+# 1. Do we hold the place?
+npm run local-record:documents --prefix backend -- --scopes
+# 2. Votes and sponsorships of one person on one topic (seconds; reads through indexes)
+(cd backend && npx tsx scripts/record-topics/candidate-record-items.ts --politician <uuid> --topic <key> --season <open|draft> --level local --out <abs file>)
+# 3. The documents of that meeting, or every document that prints a phrase
+npm run local-record:documents --prefix backend -- --scope <scope> --date <vote date> --out <abs dir>
+npm run local-record:documents --prefix backend -- --scope <scope> [--from D] [--to D] [--kind minutes] --search "<phrase>"
+```
+
+- Step 2 gives leads, never evidence. Read the item and its vote in the step 3 document, and take the final-passage vote:
+  one item often holds several votes on one day (amendments, a motion to postpone).
+- 🔴 **"subjects the topic points at: (none)" means step 2 cannot see the topic, not that the person has no votes**
+  (`surveillance-technology`, 2026-12-26). Then, and whenever step 2 finds nothing, search the documents for two or
+  three plain phrases of the topic and for the person's surname with them.
+- "Our copies do not show it" is a gap, never "it did not happen". Open what it could not read or date: `NOT READ` (a scan),
+  `PARTLY READ` (pages without text) and `NOT PLACED` (a meeting document with no date we know).
+- The words around a hit may be another speaker's, or a packet's draft. Read who says it before you credit anyone.
+- Cite the official address on the file's `#` line, never our copy. Votes come from minutes or a memorandum; a packet
+  or a passage marked `[agenda …]` is written before the meeting and proves no vote.
+- A place that is not in `--scopes`: search its official site as before.
 
 ## The topic-list hash
 
