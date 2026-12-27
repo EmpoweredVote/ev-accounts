@@ -81,6 +81,58 @@
         "fetched_at": "2026-12-27T08:14:20.053Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b768a8046f387649c676aeb450b2915398416266ce784efd095833e9be5b2d0b",
+      "kind": "record",
+      "url": "https://ilga.gov/Legislation/BillStatus?DocNum=3424&GAID=12&DocTypeID=SB&LegId=80736&SessionID=85&GA=98",
+      "date": "2014-02-14",
+      "date_precision": "day",
+      "passage": "no new permits shall be issued for surface extraction activities on lands owned by the Department of Natural Resources or the federal government.",
+      "act": "sponsor",
+      "motion": "Illinois SB 3424 (2014): lead sponsor",
+      "note": "Filed the bill as state senator and was its lead sponsor. It would end new permits, leases and drilling under state and federal land in Illinois for oil and gas from 2015, by its own text: \"No permits shall be issued for surface extraction activities on lands owned by the United States government.\" Permits already in force go on, and the bill does not touch private land. It got no floor vote.",
+      "subjects": [
+        "no new oil and gas permits on public land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/22-sb3424.txt",
+          "sha256": "eed97cbfcb244ede11c49bddd8d5e26e2b3d84d13c793285c9c6fe53f2f76904"
+        }
+      }
+    },
+    {
+      "id": "e291c37939c7e98f25064b43c75b018398ef8ab9886f789710945033445aa190",
+      "kind": "record",
+      "url": "https://ilga.gov/Legislation/BillStatus?DocNum=3280&GAID=11&DocTypeID=SB&LegId=64455&SessionID=84&GA=97",
+      "date": "2012-04-26",
+      "date_precision": "day",
+      "passage": "complete specified forms that includes the total volume of water used and each chemical ingredient",
+      "act": "sponsor",
+      "motion": "Illinois SB 3280 (2012): lead sponsor; Senate 54 to 0",
+      "note": "Lead sponsor as state senator. In the Senate the bill made companies name the chemicals and water used in fracking. The House then changed it to a stop on high volume fracking until June 1, 2013, with a task force to study the rules, and never passed it. The only floor vote was 54 to 0 in the Senate, so the bill places nobody.",
+      "subjects": [
+        "fracking chemicals made public"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/23-sb3280.txt",
+          "sha256": "e291d4ad231803d64df01de8fa2cfe0cb49c49be566ca590c7b6c11369a07a9e"
+        }
+      }
     }
   ],
   "searches": [

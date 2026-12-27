@@ -64,6 +64,84 @@
         "fetched_at": "2026-12-27T06:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ecc4541f0d5bfabfae407757019f80a50f24b3151f62aedb82691e5a7d8911a9",
+      "kind": "record",
+      "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB3039&session=2200",
+      "date": "2022-02-07",
+      "date_precision": "day",
+      "passage": "allowing Corporation Commission to issue permit",
+      "act": "sponsor",
+      "motion": "Oklahoma HB 3039 (2022): author; no votes against",
+      "note": "Wrote the bill as state representative. It lets the state issue a drilling permit before the written order on the drilling unit is out. Every floor vote was without a No (84, 41 and 91 to 0), so the bill places nobody.",
+      "subjects": [
+        "faster drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/20-hb3039.txt",
+          "sha256": "751c065dc60ff573b0e6318afe1bab15be892bc1dc7ae67be11454a53ea8e09b"
+        }
+      }
+    },
+    {
+      "id": "418020a3a9072ed3fa05a3b6f6b3ff1a30e255b235b0393837bbdff61cda3e48",
+      "kind": "record",
+      "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB1372&session=2500",
+      "date": "2025-02-03",
+      "date_precision": "day",
+      "passage": "limited exemption for production from certain wells",
+      "act": "sponsor",
+      "motion": "Oklahoma HB 1372 (2025): author; 90 to 0 and 43 to 1",
+      "note": "Wrote the bill as state representative. It halves the state tax on oil and gas for three years for wells taken from the state's list of orphaned wells, against a deposit of 25,000 dollars per well. The floor votes were 90 to 0 and 43 to 1, so the bill places nobody.",
+      "subjects": [
+        "lower tax on orphaned wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/21-hb1372.txt",
+          "sha256": "52d1f7b7eb026ce42a20530186981f54ed36df397040e9756313717e1784f34a"
+        }
+      }
+    },
+    {
+      "id": "afee2e1308cef044a2d8fe8ca0af0c91ebd46a7fa600e44d947ff0ba6665243f",
+      "kind": "record",
+      "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB3054&Session=2400",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "flowlines and gathering lines going from the wellhead to the point of custody transfer",
+      "act": "sponsor",
+      "motion": "Oklahoma HB 3054 (2024): author",
+      "note": "Wrote the bill as state representative. It adds the pipes that carry oil and gas away from a well to the well equipment that pays no local property tax, as long as the state tax on production is paid. Committees approved it on 2024-02-19 (9 to 0) and 2024-02-28 (36 to 0); it got no floor vote. The act is from the Open States copy of the record and the bill's first text; the official page was not opened.",
+      "subjects": [
+        "no property tax on well pipes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46 (Open States dump of 2026-11, step 17)",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/recode-17/os/texts.json",
+          "sha256": "f31b2110efdbf3720ba0371620a4c83d42ca1b77e2bf0f1d39cefd5fb63406ed"
+        }
+      }
     }
   ],
   "searches": [

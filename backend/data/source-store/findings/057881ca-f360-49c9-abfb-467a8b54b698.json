@@ -300,6 +300,136 @@
         "fetched_at": "2026-12-27T06:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "df93e53974c7b8b04b61f20810ad00b37e211693dfa381c835674618f0b01457",
+      "kind": "record",
+      "url": "https://wyoleg.gov/2025/Digest/HB0075.pdf",
+      "date": "2025-02-18",
+      "date_precision": "day",
+      "passage": "decreasing the severance tax rate for surface coal",
+      "act": "sponsor",
+      "motion": "Wyoming HB 75 (2025): co-sponsor, and Yes at final passage in the Senate",
+      "note": "Sponsored with others, and voted yea at final passage in the Wyoming Senate on 2025-02-18 (23 to 8), as state senator. A severance tax is the state tax on coal taken out of the ground. The act lowers it for surface coal from 6.5 to 6 percent.",
+      "subjects": [
+        "lower tax on coal mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/16d-wy.txt",
+          "sha256": "87ef7cb8e870c9b0cecac15f389050244f98477d9782c1a85cd5ae56bb471232"
+        }
+      }
+    },
+    {
+      "id": "749d610d2a8f1033166daa6b72d745c65eb5d46cc1dfc7d9a11204cb323a12a1",
+      "kind": "record",
+      "url": "https://wyoleg.gov/2022/Digest/HB0105.pdf",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "passage": "reducing the severance tax rate for surface coal",
+      "act": "yea",
+      "motion": "Wyoming HB 105 (2022), final passage in the House",
+      "note": "Wyoming House, final passage, 2022-03-01: yea (40 to 19), as state representative; yea again on the final version, 2022-03-11 (46 to 12). A severance tax is the state tax on coal taken out of the ground. The act lowers it for surface coal from 7 to 6.5 percent.",
+      "subjects": [
+        "lower tax on coal mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/17d-wy.txt",
+          "sha256": "37e92f0620b044c08e002aedfe1b03bd6ad2b1c74a02e45565b15b83d67cbf79"
+        }
+      }
+    },
+    {
+      "id": "e67a1fe727865ec974fc6a9b62c39bfec187804d2f196d9d62cd006ecc66e10a",
+      "kind": "record",
+      "url": "https://www.wyoleg.gov/Legislation/2022/HB0094",
+      "date": "2022-02-14",
+      "date_precision": "day",
+      "passage": "No drilling unit established under this section shall exceed one thousand two hundred eighty (1,280) acres.",
+      "act": "sponsor",
+      "motion": "Wyoming HB 94 (2022): co-sponsor",
+      "note": "Sponsored with others, as state representative. The bill caps the size of a new drilling unit, the area that wells of one operator drain together. The House did not take it up. The act is from the Open States copy of the record and the bill's first text; the official page was not opened.",
+      "subjects": [
+        "cap on the size of drilling units"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46 (Open States dump of 2026-11, step 17)",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/recode-17/os/texts.json",
+          "sha256": "f31b2110efdbf3720ba0371620a4c83d42ca1b77e2bf0f1d39cefd5fb63406ed"
+        }
+      }
+    },
+    {
+      "id": "69e181d806aca0eb08974d5a802c103b81c67938c691d16e00d7281632ef9a9c",
+      "kind": "record",
+      "url": "https://www.wyoleg.gov/Legislation/2023/SF0156",
+      "date": "2023-01-10",
+      "date_precision": "day",
+      "passage": "each oil and gas operator shall negotiate in good faith with each owner of a tract or interest in a drilling",
+      "act": "sponsor",
+      "motion": "Wyoming SF 156 (2023): co-sponsor",
+      "note": "Sponsored with others, as state senator. Oil and gas companies would have to bargain fairly with mineral owners before they ask for a drilling unit. The bill died in committee. The act is from the Open States copy of the record and the bill's first text; the official page was not opened.",
+      "subjects": [
+        "fair bargaining with mineral owners before drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46 (Open States dump of 2026-11, step 17)",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/recode-17/os/texts.json",
+          "sha256": "f31b2110efdbf3720ba0371620a4c83d42ca1b77e2bf0f1d39cefd5fb63406ed"
+        }
+      }
+    },
+    {
+      "id": "ff6887c5db68fabeac15b5fca5151f80a1d1768f89d77ccfadafaee0e7bb984f",
+      "kind": "record",
+      "url": "https://www.wyoleg.gov/Legislation/2020/HB0231",
+      "date": "2020-02-28",
+      "date_precision": "day",
+      "passage": "coal export terminal located in Canada or Mexico is exempt from the severance taxes",
+      "act": "yea",
+      "motion": "Wyoming HB 231 (2020), final passage in the House",
+      "note": "Wyoming House, final passage, 2020-02-28: yea (51 to 8), as state representative; yea again on the final version, 2020-03-12 (49 to 9). A severance tax is the state tax on coal taken out of the ground. Surface coal shipped overseas through a port in Canada or Mexico would pay none until 2030. It became law. The act is from the Open States copy of the record and the bill's first text; the official page was not opened.",
+      "subjects": [
+        "no tax on coal for export"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46 (Open States dump of 2026-11, step 17)",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/recode-17/os/texts.json",
+          "sha256": "f31b2110efdbf3720ba0371620a4c83d42ca1b77e2bf0f1d39cefd5fb63406ed"
+        }
+      }
     }
   ],
   "searches": [
