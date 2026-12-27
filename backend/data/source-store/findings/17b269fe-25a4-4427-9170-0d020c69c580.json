@@ -1,6 +1,33 @@
 {
   "politician_id": "17b269fe-25a4-4427-9170-0d020c69c580",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2ef61767ff5720cd6399e02b80b26087e9d700d153f8bed5e851f3affef65aa6",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/legisladores/undefined-938-152767",
+      "date": "2026-01-20",
+      "date_precision": "day",
+      "passage": "Medida: (PC1067) Radicada: 01/20/2026 Título: Para crear la \"Ley de Protección Parental contra el Tráfico de Abortos de Menores\"; tipificar como delito grave la conducta de reclutar, albergar o transportar a una menor embarazada con el propósito de procurar un aborto sin el consentimiento de los padres o tutores legales; establecer definiciones; fijar penalidades; y para otros fines relacionados.",
+      "act": "sponsor",
+      "motion": "Filed House Bill 1067 (PC 1067) of 2026",
+      "note": "Listed by the legislature as an author of Puerto Rico House Bill 1067 (PC 1067), filed on 2026-01-20. The title says that recruiting, harboring or transporting a pregnant minor for an abortion without the consent of the parents or legal guardians would be a serious crime.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9933026c41fbf9a11962e168d77a7c3c80e69878e63cbaf1dac3fe1bfcd3b283",
+          "sha256": "9933026c41fbf9a11962e168d77a7c3c80e69878e63cbaf1dac3fe1bfcd3b283"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -164,6 +191,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Jorge Navarro Suárez Puerto Rico state representative página oficial propuestas aborto; Jorge Navarro Suárez Puerto Rico cuestionario candidato debate aborto; ¿Qué ha dicho Jorge Navarro Suárez de Puerto Rico sobre el aborto?); 15 pages listed or crawled, 8 opened, 5 barred by the site's robots file, 2 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

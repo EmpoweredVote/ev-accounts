@@ -1,6 +1,57 @@
 {
   "politician_id": "125429a1-751f-5c56-8fd0-51f70ecca001",
-  "findings": [],
+  "findings": [
+    {
+      "id": "372db709ab69e67ce768be1e66c94105e1db21333edab3e36102cf206e63cf5c",
+      "kind": "record",
+      "url": "https://www.palegis.us/house/co-sponsorship/memo?memoId=51098",
+      "date": "2026-12-17",
+      "date_precision": "day",
+      "passage": "We are proposing an amendment to the Pennsylvania Constitution that will reaffirm and protect every Pennsylvanian’s right to privacy and ensure that the state shall not deny or interfere with an individual’s reproductive freedom in their most intimate personal decisions. This amendment would ensure that every individual has a right of privacy with respect to personal, sexual, and reproductive healthcare decisions, including the right to choose or refuse an abortion",
+      "act": "sponsor",
+      "motion": "Co-sponsored the House memo \"Reproductive Rights Amendment\" of December 2026",
+      "note": "Named on the official page as one of the House members behind a memo of 2026-12-17 that asks colleagues to support an amendment to the state constitution. The amendment has not been introduced yet. The memo names no point in pregnancy.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ddf30d159f09d3619be961bd8ce1921ec5e72a58ebd533007a5940faed0e3b28",
+          "sha256": "ddf30d159f09d3619be961bd8ce1921ec5e72a58ebd533007a5940faed0e3b28"
+        }
+      }
+    },
+    {
+      "id": "d68a15be82f20d7ab4afafd8302021af8fbebf0ee83c0242f7ec090fb0df5a68",
+      "kind": "own-words",
+      "url": "https://keystonenewsroom.com/news/reproductive-rights/for-pennsylvania-voters-abortion-rights-are-personal-and-political/",
+      "date": "2026-09-16",
+      "date_precision": "day",
+      "passage": "I don’t believe in banning abortion.",
+      "note": "Quoted by a news site as a candidate for the Pennsylvania House in 2026.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0ec5ba9f45aaa2b24d1e8d4b6e372b6f9de61e59f37d7681219ee6be4ddfa951",
+          "sha256": "0ec5ba9f45aaa2b24d1e8d4b6e372b6f9de61e59f37d7681219ee6be4ddfa951"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -159,6 +210,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Sara Agerton Pennsylvania state representative campaign website issues abortion; Sara Agerton Pennsylvania candidate questionnaire forum abortion Roe v. Wade; What has state representative Sara Agerton of Pennsylvania said about abortion?); 18 pages listed or crawled, 9 opened, 7 barred by the site's robots file, 2 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 2,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

@@ -21,6 +21,30 @@
         "fetched_at": "2026-12-22T22:50:25.517Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "86652d8dbc55a33d245b2720586483d68741d5b45e59883c74e4cc4fb61429d7",
+      "kind": "own-words",
+      "url": "https://www.uvureview.com/with-a-few-days-left-to-vote-candidates-discuss-controversial-topics/",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "I would advocate for repealing that extreme abortion ban and I personally think that the government should not be involved in that decision…We really need to trust women and we need to trust doctors.",
+      "note": "Own answer at a forum of candidates for the Utah House in 2026, printed by a student newspaper.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/48615376ed7c1d9b3efadfc52c163a212e227bd42b7b6fffa41d347e5ba79b11",
+          "sha256": "48615376ed7c1d9b3efadfc52c163a212e227bd42b7b6fffa41d347e5ba79b11"
+        }
+      }
     }
   ],
   "searches": [
@@ -187,6 +211,19 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (David Chappell Utah state representative campaign website issues abortion; David Chappell Utah candidate questionnaire forum abortion Roe v. Wade; What has state representative David Chappell of Utah said about abortion?); 14 pages listed or crawled, 9 opened, 5 barred by the site's robots file, 0 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

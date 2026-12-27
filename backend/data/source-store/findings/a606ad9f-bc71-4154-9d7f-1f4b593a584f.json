@@ -24,6 +24,54 @@
           "sha256": "3d5162d214d0fb7662313e7539b6097bc094e1a14d8d873d5354e7c9f566fa08"
         }
       }
+    },
+    {
+      "id": "63f1ec6fc3cc4466c264d76a88473926ff24dbc9ea51d6ebc5b73286d2f195db",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/state-house/farnsworth-tyler/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Enacting a legislative referral that would ask voters to repeal Arizona Proposition 139, the constitutional right to abortion. S",
+      "note": "Own answer as a candidate for the Arizona House in 2026 to the questionnaire of a voter guide (S = support). Proposition 139 of 2024 put a right to abortion until viability into the state constitution, with later exceptions.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3d5162d214d0fb7662313e7539b6097bc094e1a14d8d873d5354e7c9f566fa08",
+          "sha256": "3d5162d214d0fb7662313e7539b6097bc094e1a14d8d873d5354e7c9f566fa08"
+        }
+      }
+    },
+    {
+      "id": "88d0fffdfe31e5a97d30fcdbc597b11eb53b220afd728f3740d34b099d81c2db",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/state-house/farnsworth-tyler/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Prohibiting taxpayer funds from directly or indirectly funding abortion services, except where required by federal law. S",
+      "note": "Own answer in the same questionnaire (S = support).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3d5162d214d0fb7662313e7539b6097bc094e1a14d8d873d5354e7c9f566fa08",
+          "sha256": "3d5162d214d0fb7662313e7539b6097bc094e1a14d8d873d5354e7c9f566fa08"
+        }
+      }
     }
   ],
   "searches": [
@@ -148,6 +196,19 @@
       "found": 1,
       "at": "2026-12-27T17:51:07.000Z",
       "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Tyler Andrew Farnsworth Arizona state representative campaign website issues abortion; Tyler Andrew Farnsworth Arizona candidate questionnaire forum abortion Roe v. Wade; What has state representative Tyler Andrew Farnsworth of Arizona said about abortion?); 14 pages listed or crawled, 5 opened, 6 barred by the site's robots file, 3 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 2,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

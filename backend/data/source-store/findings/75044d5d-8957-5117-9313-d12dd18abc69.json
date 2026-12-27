@@ -1,6 +1,55 @@
 {
   "politician_id": "75044d5d-8957-5117-9313-d12dd18abc69",
-  "findings": [],
+  "findings": [
+    {
+      "id": "08ccfed237c833f39872b43fd40204af411858c35f5a2fd4d63bf36ce9e7ec2d",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/andy-andrew-swafford/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protecting the right to life of an unborn baby with a beating heart.",
+      "note": "Own answer as a candidate for the state house to the questionnaire of a voter guide; the page is undated (read in December 2026). S = support, O = oppose, NR = no response. Marked: support. The printed statement names no exception and asks about none.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/87ed4166f99e217c87558a6aba6f97a7ebcdd9a9484ad1c25252f65a148488b7",
+          "sha256": "87ed4166f99e217c87558a6aba6f97a7ebcdd9a9484ad1c25252f65a148488b7"
+        }
+      }
+    },
+    {
+      "id": "a97058b969dfcb3d170271d4c6b930afb3b29ad01abd33e0f59868a49e3460ed",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/andy-andrew-swafford/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Allowing taxpayer dollars to fund organizations that provide abortion.",
+      "note": "Own answer as a candidate for the state house to the questionnaire of a voter guide; the page is undated (read in December 2026). S = support, O = oppose, NR = no response. Marked: oppose. ",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/87ed4166f99e217c87558a6aba6f97a7ebcdd9a9484ad1c25252f65a148488b7",
+          "sha256": "87ed4166f99e217c87558a6aba6f97a7ebcdd9a9484ad1c25252f65a148488b7"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -158,6 +207,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Andy Swafford Tennessee state representative campaign website issues abortion; Andy Swafford Tennessee candidate questionnaire forum abortion Roe v. Wade; What has state representative Andy Swafford of Tennessee said about abortion?); 14 pages listed or crawled, 7 opened, 4 barred by the site's robots file, 3 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 2,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

@@ -183,6 +183,30 @@
           "sha256": "de187ef25cd5f47f0d297669b22a0cca53216d84d235bfbe721c8efdd61e379f"
         }
       }
+    },
+    {
+      "id": "394fde22fc054b2efd3e71827cb89c968395d87f66cc8e91980218384f2aaff1",
+      "kind": "own-words",
+      "url": "https://www.votekarris.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protect Choice and reproductive healthcare from MAGA extremists.",
+      "note": "Own campaign website, undated (read in December 2026), as a candidate for the Nevada Assembly.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/96ece5c53f3dd3fbc654ca751b672efdb2cef136f85708494cd1263e41405ce4",
+          "sha256": "96ece5c53f3dd3fbc654ca751b672efdb2cef136f85708494cd1263e41405ce4"
+        }
+      }
     }
   ],
   "searches": [
@@ -311,6 +335,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Venise Karris Nevada Assemblymember campaign website issues abortion; Venise Karris Nevada candidate questionnaire forum abortion Roe v. Wade; What has Assemblymember Venise Karris of Nevada said about abortion?); 15 pages listed or crawled, 9 opened, 2 barred by the site's robots file, 4 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }

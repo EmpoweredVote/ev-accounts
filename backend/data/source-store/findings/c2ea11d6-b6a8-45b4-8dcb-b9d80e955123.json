@@ -24,6 +24,54 @@
           "sha256": "0c817a50d058bef9b7d8549c87b07d04f861ed04fff6031161551a79efa877a7"
         }
       }
+    },
+    {
+      "id": "9c6c16f1b1fb8b8c4742086fb0b6471933360191f5de70a982f9ebdf15cd282a",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/paula-davis/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protecting the right to life of an unborn baby with a beating heart.",
+      "note": "Own answer as a candidate for the state house to the questionnaire of a voter guide; the page is undated (read in December 2026). S = support, O = oppose, NR = no response. Marked: support. The printed statement names no exception and asks about none.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a5c1c23f1a15ede07fa3b93c1f5db54dac57ea06b6dd261a2c76a2a228550399",
+          "sha256": "a5c1c23f1a15ede07fa3b93c1f5db54dac57ea06b6dd261a2c76a2a228550399"
+        }
+      }
+    },
+    {
+      "id": "147ce4090173e59b6ea3b8452fc45ccab5de7e0b4bbb88055872f9dfe42497a0",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/paula-davis/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Allowing taxpayer dollars to fund organizations that provide abortion.",
+      "note": "Own answer as a candidate for the state house to the questionnaire of a voter guide; the page is undated (read in December 2026). S = support, O = oppose, NR = no response. Marked: oppose. ",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a5c1c23f1a15ede07fa3b93c1f5db54dac57ea06b6dd261a2c76a2a228550399",
+          "sha256": "a5c1c23f1a15ede07fa3b93c1f5db54dac57ea06b6dd261a2c76a2a228550399"
+        }
+      }
     }
   ],
   "searches": [
@@ -166,6 +214,19 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Paula Davis Indiana state representative campaign website issues abortion; Paula Davis Indiana candidate questionnaire forum abortion Roe v. Wade; What has state representative Paula Davis of Indiana said about abortion?); 20 pages listed or crawled, 6 opened, 11 barred by the site's robots file, 3 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 2,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     }
   ]
 }
