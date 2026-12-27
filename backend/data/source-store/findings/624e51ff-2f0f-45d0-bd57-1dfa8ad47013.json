@@ -1295,6 +1295,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7693a6ce066bbfe114c8ad1d8196d2c5659ad2d03233d2f9dda8dac7f5f32cd1",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/api/Bills/ActionLog/20667",
+      "date": "2006-03",
+      "date_precision": "month",
+      "instrument_id": "SD-HB-1215-2006",
+      "act": "signed",
+      "note": "Signed SD-HB-1215-2006 into law as governor of South Dakota. The Legislature lists \"Signed by Governor\" in March 2006. What the bill does: It bans abortion at any stage of pregnancy, and the only exception is a procedure to prevent the death of the mother. It has no exception for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fdb6ea4604dd1874b01925901bfbb3e8b29abfa210e45f01115bddb726ae1317",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/api/Bills/ActionLog/20013",
+      "date": "2005-03",
+      "date_precision": "month",
+      "instrument_id": "SD-HB-1249-2005",
+      "act": "signed",
+      "note": "Signed SD-HB-1249-2005 into law as governor of South Dakota. The Legislature lists \"Signed by Governor\" in March 2005. What the bill does: It bans abortion at any stage once the U.S. Supreme Court lets states do so, and the only exception is to preserve the life of the pregnant woman. It has no exception for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

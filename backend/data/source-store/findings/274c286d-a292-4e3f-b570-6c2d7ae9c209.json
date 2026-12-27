@@ -716,6 +716,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3efb6dd3263085c3eb65106963c41d0781d01b339ed5906e8971a215fb274131",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/11info/pdf-jrnl/DAY48.pdf",
+      "date": "2011-04-07",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-65-2011",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO Senate, final passage, 2011-04-07: yea (tally 27–5); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

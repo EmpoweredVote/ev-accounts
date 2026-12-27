@@ -465,6 +465,12 @@ describe('federal bills written without dots (2026-12-02)', () => {
     expect(ids('HOUSE RESOLUTION NO.283')).toEqual(ids('HR 283 (2024)'));
     expect(ids('House Resolution 5')).not.toContain('hr5');
   });
+  it('reads South Dakota\'s enrolled heading "House Bill No. 1215" (abortion step 29)', () => {
+    const ids = (s: string) => extractInstrumentIdentifiers(s).map(canonicalizeInstrumentId);
+    expect(ids('Secretary of the Senate House Bill No. 1215 File No. ____')).toEqual(ids('House Bill 1215'));
+    expect(ids('Senate Bill No. 72 File No. ____')).toEqual(['sb72']);
+    expect(ids('Bill No. 1215')).toEqual([]);
+  });
   it('reads a Nebraska bill, with or without the space', () => {
     expect(extractInstrumentIdentifiers('signed LB 574 (2023)')).toEqual(['LB 574']);
     expect(canonicalizeInstrumentId('LB574')).toBe(canonicalizeInstrumentId('LB 574'));
