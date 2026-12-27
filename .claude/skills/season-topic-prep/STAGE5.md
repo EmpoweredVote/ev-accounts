@@ -105,6 +105,10 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   on import, the coder reads only saved findings, every code passes `checkCode`, and every quote shown to voters is
   fetched again and checked by a separate agent (the quote check) before it can be stored.
 - A local record (ordinance or resolution) may support a local official's own words; it never seats alone.
+- 🔴 **A city or county vote known only from a news page is not a record (codebook H15): do not cite it in a code or a
+  text.** Look for the body's own journal, minutes, ordinance or legislation page first; a signed ordinance often ends with
+  every roll call (Honolulu, `hnldoc.ehawaii.gov`). Store that page as the `local_record`. Not found: leave the vote out and
+  let the person's own words stand alone. Gun policy had 49 people with such votes on 2026-12-27 (step 69).
 - No party names or colours anywhere. Never infer a stance from silence.
 
 ## Who is in scope, and the 2026 election
