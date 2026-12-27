@@ -1052,6 +1052,27 @@
           "sha256": "aec24880eb60a1cd8426dd2df4725f2ab3d34a596d3b9e887d080e4018887f72"
         }
       }
+    },
+    {
+      "id": "7a06d4a11ab9d552226bf121ea1f56c8461b0a34e8ab3fb16511a2f5412dabc1",
+      "kind": "record",
+      "url": "https://journals.senate.texas.gov/sjrnl/88r/pdf/88RSJ04-13-F.PDF",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Texas Senate Bill 2424 (2023), a bill to make it a state crime to enter Texas illegally from Mexico",
+      "note": "ACT: voted No in the Senate on Texas Senate Bill 2424 (2023), passed 18 to 12. The text (http://capitol.texas.gov/tlodocs/88R/billtext/pdf/SB02424E.PDF): \"It is an affirmative defense to prosecution under this section that […] the actor has been granted a federal immigration benefit entitling the actor to […] asylum under 8 U.S.C. Section 1158\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1183,6 +1204,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

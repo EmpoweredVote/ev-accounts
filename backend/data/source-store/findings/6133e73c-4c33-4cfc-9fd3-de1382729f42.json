@@ -4974,6 +4974,27 @@
         "fetched_at": "2026-12-27T04:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8292198ac7c750a5dadfd1c04670a77c95af08d1b0e13d64bd7d27a46fca85f6",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB888",
+      "date": "2023-05-30",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "California Assembly Bill 888 (2023), a bill to let people who have applied for asylum and may work in the country get state college grants",
+      "note": "ACT: voted Yes in the Assembly on California Assembly Bill 888 (2023), passed 77 to 0. The text (https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240AB888): \"also provide eligibility to a noncitizen who has filed a designated application for asylum and has a valid employment authorization document and social security number\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -5054,6 +5075,20 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

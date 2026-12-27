@@ -1405,6 +1405,28 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "30308fe4dd45ab8c5a939e3a7a6eb1de7dcc3fa4a890cc57ec4a5c725fda6797",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/56leg/2r/bills/hb2821p.htm",
+      "date": "2024-02-08",
+      "date_precision": "day",
+      "passage": "directly from a foreign nation at any location other than a lawful port of entry […] The federal government has granted the defendant lawful presence in the United States or asylum",
+      "act": "sponsor",
+      "motion": "Arizona House Bill 2821 (2024), a bill to make it a state crime to enter Arizona \"directly from a foreign nation at any location other than a lawful port of entry\"",
+      "note": "ACT: sponsor of Arizona House Bill 2821 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1562,6 +1584,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

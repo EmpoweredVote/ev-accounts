@@ -1444,6 +1444,28 @@
         "fetched_at": "2026-12-27T14:07:12Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bd3a87a43b2c7208f6fb380564f7fe28c7cf625825ae06b26fb3b9e0cd71052e",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0591&item=1&snum=131",
+      "date": "2023-03-02",
+      "date_precision": "day",
+      "passage": "qualifies for in-state tuition […] In-state tuition for refugees, asylees and asylum seekers",
+      "act": "sponsor",
+      "motion": "Maine Legislative Document 944 (2023), a bill to let refugees, people with asylum and asylum seekers who live in Maine pay in-state tuition",
+      "note": "ACT: sponsor of Maine Legislative Document 944 (2023), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1561,6 +1583,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

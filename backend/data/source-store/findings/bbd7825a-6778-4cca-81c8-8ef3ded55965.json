@@ -2259,6 +2259,28 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "96ce37cc2746f8686d62fda67b24e040a0512722dde2d4b3c31c1d54623b9d1a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240AJR17",
+      "date": "2024-04-23",
+      "date_precision": "day",
+      "passage": "for the purpose of addressing the pressing humanitarian needs of asylum seekers",
+      "act": "sponsor",
+      "motion": "California Assembly Joint Resolution 17 (2024), a resolution to ask Congress for money to meet \"the pressing humanitarian needs of asylum seekers\"",
+      "note": "ACT: sponsor of California Assembly Joint Resolution 17 (2024), as printed in the text.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -2423,6 +2445,20 @@
       "found": 4,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }

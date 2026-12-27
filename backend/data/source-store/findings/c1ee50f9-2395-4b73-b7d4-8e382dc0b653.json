@@ -413,6 +413,27 @@
           "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
         }
       }
+    },
+    {
+      "id": "1e13701f6ed93f1ec9002354011dcc65894833324634f7f63ac4ab10e2b733a3",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025C/4C/Vote/HouseVote_s00004C__012.PDF",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Florida Senate Bill 4-C (2025 special session), a bill to make it a state crime for adults without legal status to enter Florida after coming into the country by \"eluding or avoiding examination or inspection by immigration officers\"",
+      "note": "ACT: voted Yes in the House on Florida Senate Bill 4-C (2025 special session), passed 85 to 29. The text (https://www.flsenate.gov/Session/Bill/2025C/4C/BillText/er/HTML): \"providing criminal penalties for adult unauthorized aliens who knowingly enter or attempt to enter this state after entering the United States by eluding or avoiding examination or inspection by immigration officers\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -586,6 +607,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
     }
   ]
 }
