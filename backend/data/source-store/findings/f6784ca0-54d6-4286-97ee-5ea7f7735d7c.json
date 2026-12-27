@@ -372,6 +372,56 @@
           "sha256": "e17adc6a03c4cc751b602b23b9ca3c4d9a8120a750ab2fd3a6adf4544949e7fb"
         }
       }
+    },
+    {
+      "id": "088c7dd3cbe89f69ec7ddd718fb9043fc95f4dae47ba13ba9a820590b67b3428",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/2007/pdf/votes/senate/0370012.pdf",
+      "date": "2007-02-07",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2391-2007",
+      "act": "yea",
+      "motion": "passage in the Senate",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "MS Senate, passage in the Senate, 2007-02-07: yea (tally 51–0); census gate: near-unanimous.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0a22d8ef5fcffacc943335a30146960af683f4db7bedc2179f198730c3537a5c",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/2007/pdf/votes/senate/0660033.pdf",
+      "date": "2007-03-08",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2391-2007",
+      "act": "nay",
+      "motion": "concurred in the House amendment (final vote)",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "MS Senate, concurred in the House amendment (final vote), 2007-03-08: nay (tally 49–2); census gate: near-unanimous.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

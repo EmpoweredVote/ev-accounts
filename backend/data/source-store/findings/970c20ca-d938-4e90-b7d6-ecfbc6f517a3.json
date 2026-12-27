@@ -2204,6 +2204,52 @@
           "sha256": "b0728ca6e7237cbf006998a2fe438435ce783fc63a4826ce9eaa299aaf6d024d"
         }
       }
+    },
+    {
+      "id": "fe1771badb47757cec1a2a672f06b0600c4bb5deb4c687cf964e09bbdc1c2861",
+      "kind": "record",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=396279",
+      "date": "2006-05-31",
+      "date_precision": "day",
+      "instrument_id": "LA-SB-33-2006",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "LA House, final passage, 2006-05-31: yea (tally 85–17); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b8abda20baaf74641d2d38b5a7e42ec9c3b3994a4c15d598654d0f728739f2bc",
+      "kind": "record",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=405723",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "LA-SB-33-2006",
+      "act": "sponsor",
+      "note": "Named among the authors on the enrolled bill, LA-SB-33-2006. What the bill does: It bans abortion at any stage once the U.S. Supreme Court lets the state do so, with an exception to prevent the woman's death or serious permanent harm to a life-sustaining organ. It strikes the old exceptions for rape and incest from the law.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

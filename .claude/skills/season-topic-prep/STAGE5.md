@@ -181,6 +181,14 @@ debated (senators: `floor-statement-sweep.mjs --days`; House: the day's list at 
 Send collectors only for people still without words. On library books this gave the clearest quotes at almost no cost,
 while three collectors spent 245,000 tokens on 10 quotes. One person per search query; test campaign addresses by
 script, never by guess.
+Then search the whole Record by the words of the topic: `record_speeches.py` (2026-12-26). On 2020-election it read 2,582
+pages in minutes and gave usable words for 27 of 205 members still without a position; 11 were placed. Read each turn whole
+before you cite it:
+- 🔴 The government's member id can name the wrong person. A 2021 speech of Tim Ryan (OH) carries the id of Patrick Ryan (NY).
+  The tool prints CHECK SPEAKER; compare the name, state and date in office by eye.
+- 🔴 Set-in text (a letter, an article, a bill) is not the member's speech. The tool prints INSERTED.
+- 🔴 Cite words that stand in that member's own turn. The import reads the speaker labels (`src/lib/recordSpeaker.ts`). Three
+  border-security findings were another member's words before it did (DE-259).
 School board members: follow [reference/school-board-search.md](reference/school-board-search.md).
 
 ```bash
@@ -618,6 +626,18 @@ held person. They follow in a small batch of their own (`<unit>-NN-<name>`) once
 `setup_batch.py <abs>/stage5 <abs>/stage5/write/<unit>-NN-<name> --level state --state XX <pid>…` (`--level federal`
 for a federal one) writes its `pids.txt` and puts every other coded id in the unit in its `moved.txt`, so only those
 people are written.
+Three facts about such a batch (fossil-fuels, 2026-12-26). `moved.txt` is a photograph: someone coded in the unit after it was
+made walks into the batch, so make it again before a re-run (step 0's count shows the extra person). One batch may hold people of
+several states: `"unit": "state:ca,state:or"`, `"state": "US"`, `"votes": "none"` in `recipe.json`, with every other coded id of
+those states in `moved.txt`. A person with no context row in this season but an answer in an earlier one must go through a batch, blank or not:
+`summary-write.ts --check-db` refuses them until then.
+
+**The desk check is a statement about this batch.** `desk-check.json` says which roll calls were compared **for this batch, this
+time**. Never carry over counts from an earlier batch: compare the whole roll calls again (it takes seconds from saved pages), flip
+one vote in each to see the script catch it, and write in `note` what was compared with what, and what was **not** compared (sponsorships,
+a chamber, a second copy in place of the legislature's own record). Fossil-fuels, 2026-12-24: a sign-off that counted an
+earlier batch's comparison was rightly refused by the session's safety check. Whole-roll sources that worked: the House Clerk's XML (by bioguide id),
+California's bulk file `BILL_DETAIL_VOTE_TBL.dat` (`.planning/research/legiscan-cache/pubinfo/<session>/`), and the state journals the batch saved.
 
 **0. Dry run 0.**
 
@@ -886,6 +906,11 @@ exact pieces). When several of them feed one `overrides.json`, apply it with `ap
 --skip-changed`: a trim whose words an earlier trim already changed is skipped and listed instead of stopping the
 run. Read that list.
 
+**A suit, a signed letter or a signed law must be named by its number** (`record-no-instrument`), and the number must stand in a stored
+passage. A federal suit: `No. 2:21-cv-00778`, from the first page of the ruling, plus the passage that lists the states. A signed
+law: the bill page that says "Signed by Governor" (New York: `S. 8357`). An attorney general's own notice often names the Act they sued under. Never cite a
+number you only saw in a search result. A quote that ends with your own full stop is not on the page: put the full stop outside the quote marks.
+
 Medium `statement-needs-review` findings are expected for own-words seats: they go to review. A seat placed on own
 words alone is `statement` evidence, so it keeps the `statement-evidence` hold until the topic's blind check passes
 (section 8 below).
@@ -961,6 +986,8 @@ seat (one full name per line) while the topic's blind check (section 8) has not 
 labels it `record`. List those levels in topic-profile.json `own_words_levels` (e.g. `["federal"]`) before the first
 write, or the check does not see them.
 A row it leaves pending (skipped, sent back, refused, no verified source) is a `row-held` item.
+A **blank** left pending `below-threshold` because its older sources are only Wikipedia, OnTheIssues or a page that refuses us needs
+a second run without `--auto`: `--topic <key> --unverifiable-blank "<name>"`, on the runner's yes for blanks. Log it in the TRAIL and close its `row-held` items.
 
 **16. Check that everyone is explained.** `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`.
 Exit 1 lists who lacks an answer, an explanation or a source, or whose placement text still uses our working words (a rung number, "counted act"). (`auto_yes.py` refuses such a text before the write, condition `plain-words`; for one already in the draft, copy its batch to a new batch folder holding only the reworded people, reword `research.csv` and the code file, and write that: a `refresh`.) A `doesnt-fit` person with a quoted passage and no reason
@@ -969,7 +996,10 @@ extra: a topic is not finished before this exits 0. Nothing in the run order sta
 898 such people on gun-policy and 90 of 1,659 on voting-rights had been through it, though each had a reason on file.
 
 Add `--codes <stage5>/codes` after every write **and after every recode**. It compares the draft with the newest code
-files and names each person whose outcome or rung differs, or who is in the draft with no code file. 🔴 A recode that
+files and names each person whose outcome or rung differs, or who is in the draft with no code file. It also names each person with
+"nothing found" whose own words another topic's step filed under this topic and no coder has read (8 people on
+border-security, 14 on abortion, 2026-12-26): read the words and code the person again; words that say nothing on the
+topic go in the code file's `seen_finding_ids`. 🔴 A recode that
 nobody writes leaves the old rung in the draft and nothing else notices: 16 gun-policy people were out of step on
 2026-12-22, some for five days. Do not compare by hand through the answer rows: a `doesnt-fit` person can have none,
 and a hand check that day missed 7 of the 16 that way. A mismatch is not proof that the code file is right: read why
@@ -1053,7 +1083,9 @@ tool-less call, with different neighbours in the two passes, and with the rules 
 trusting a call shape, run it on about 20 summaries with planted errors (a flipped side, a wrong year, "let" turned into
 "require", a reach the bill does not have): both checks must fail every one. Store the clause that proves each piece of
 the sentence: a true sentence fails when the stored excerpt leaves its clause out. Show the bill with its change marks,
-so the words it deletes are there too. Three more rules from library books (2026-12-23, 737 people):
+so the words it deletes are there too. The summary printed on a bill's own front page may describe the bill **as introduced**: a checker that
+saw only that page failed a true sentence (Colorado HB 1242, 2023). Give it the operative clause of the version voted on.
+When a person's findings are exactly a colleague's, use the colleague's checked wording, and still run both checks. Three more rules from library books (2026-12-23, 737 people):
 - Group people by the finding itself, never by a note on it. Grouping by note gave one person another person's quote.
   Compare every quote with that person's own source before any check runs.
 - A bill or policy known only by its title gets no description. Say what the record does not show.
@@ -1247,6 +1279,8 @@ cannot confirm (`below-threshold`), in this order:
   a home page turns master red (`check:stance-sources`), so `topic-stage5-write` refuses it. A site with one page and no
   section links gets one row in `backend/data/stance-source-baseline.json`, merged before the write.
 - **Page empty to our fetcher:** check the site's robots file, then open the page in Playwright, one page at a time.
+  A page of about 60 characters that is only a title is drawn by a script: it is not empty, and "nothing on topic" would be false. When robots
+  allow it, its words also stand in the script file the page loads (`/assets/index-….js`); this is not for a page that refuses us.
 - **A 200 is not the page.** Look at the title and the final address: an old link can land on the paper's front page, and a
   "not found" page or an expired site can answer normally.
 - 🔴 **Read everything the page says about the person, not only the quote.** On 2026-12-26 the page of a confirmed quote also
@@ -1290,6 +1324,7 @@ cannot confirm (`below-threshold`), in this order:
      give the page to the readers, and never change the older season.
    - **Look in the Congressional Record** for members of Congress: `govinfo.gov` lets our tools read it, `congress.gov` does not.
      One hour of speeches on 2026-01-06 gave words of four members.
+     Use `record_speeches.py` (see "Federal own words" above).
    - **A page that is gone (404)** needs no runner: try its archive.org copy by script first (item 8, "Page gone").
 4. **Open them together.** This part needs the runner present. An unattended run finishes everything else first, then ends
    with the list and one `NEEDS CHRIS` line for it; no other step waits for it.

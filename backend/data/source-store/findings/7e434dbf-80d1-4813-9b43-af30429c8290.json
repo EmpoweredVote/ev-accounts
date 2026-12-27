@@ -630,6 +630,27 @@
         "fetched_at": "2026-12-25T03:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a40765ed0e958a44a42e85762eb8581a16a094dbc3dc0cc3d886890048052799",
+      "kind": "record",
+      "url": "https://www.wvlegislature.gov/Bill_Status/bills_history.cfm?INPUT=302&year=2022&sessiontype=3X",
+      "date": "2022-09-16",
+      "date_precision": "day",
+      "instrument_id": "WV-HB-302-2022",
+      "act": "signed",
+      "note": "Signed WV-HB-302-2022 into law as governor of West Virginia. The bill history prints \"Approved by Governor 9/16/2022\". What the bill does: It bans abortion at any stage, with exceptions for a medical emergency, a fetus that cannot survive or an ectopic pregnancy, and for reported rape or incest in the first 8 weeks for adults and 14 weeks for minors.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -1668,6 +1668,12 @@ def recipe_keeps_a_local_batch_to_the_states_of_its_unit(t):
     assert got('local:ca,local:or', state='US') == ['p-ca', 'p-or'], 'every state of the unit'
     assert got('local') == ['p-wa', 'p-ca', 'p-or'], 'no state named: the whole level, as before'
     assert got('state:wa', 'state') == ['p-wa-state']
+    # fossil-fuels step 14 (2026-12-26): 31 statewide officers of 21 states in one batch got an empty pids.txt, because a
+    # state batch read only the recipe's own `state` ("US" for a batch of several states).
+    open(f'{t}/r.tsv', 'a').write('p-ca-state\tstate\tCA\np-or-state\tstate\tOR\n')
+    for i in ('p-ca-state', 'p-or-state'): open(f'{t}/codes/{i}.json', 'w').write('{}')
+    assert got('state:ca,state:or', 'state', 'US') == ['p-ca-state', 'p-or-state'], 'every state of a state unit'
+    assert got('state', 'state') == ['p-wa-state'], 'a state unit that names no state keeps the recipe\'s own state'
 
 
 @check
@@ -14067,6 +14073,27 @@ def an_option_a_tool_does_not_have_stops_it(t):
     for tool in ('rule_impact.py', 'desk.py', 'run_recipe.py', 'bill_table.py'):   # some read sys.argv themselves
         p = run(tool, '--no-repairs', ok=False); assert p.returncode == 2 and 'no such option --no-repairs' in p.stderr, (tool, p.stderr[-300:])
     p = run('rule_impact.py', 'check', '--stage5', t, ok=False); assert p.returncode and 'no such option' not in p.stderr and 'missing --changes' in p.stderr, p.stderr
+
+
+@check
+def check_record_speeches_gives_each_turn_to_its_speaker(t):
+    """2026-12-26: "Mr. McCONNELL." was not seen as a label, a club's letter stood in a member's turn, and the metadata named a namesake."""
+    import re as _re
+    sys.path.insert(0, TOOLS); import record_speeches as rs
+    mem = lambda i, n: f'<congMember bioGuideId="{i}" role="SPEAKING"><name type="parsed">{n}</name></congMember>'
+    page = ('<pre>\n                    HON. TIM RYAN\n\n  Mr. RYAN. Madam Speaker, he lost the election.\n  I include the following:\n\n       The club says that he lost the election, and\n     '
+            'that is all.\n\n  Mr. McCONNELL. Mr. President, they lost the election too.\n  The PRESIDING OFFICER. Who lost the election?\n  Mr. SMITH of Texas. Not I.\n</pre>')
+    mods = mem('R1', 'Mr. RYAN') + mem('M1', 'Mr. McCONNELL') + mem('S1', 'Mr. SMITH of Texas'); people = {'R1': ('p1', 'Patrick Ryan'), 'M1': ('p2', 'Mitch McConnell'), 'S1': ('p3', 'Lamar Smith')}
+    got = rs.find('CREC-2021-01-19-pt1-PgE46', '2021-01-19', page, mods, people, [_re.compile('lost the election')], around=12)
+    assert [i for i, _ in got] == ['p1', 'p2'], got
+    ryan, mc = got[0][1], got[1][1]
+    assert ryan['check_speaker'] and [w['inserted'] for w in ryan['words']] == [False, True], ryan
+    assert 'too' in mc['words'][0]['text'] and not any('they lost' in w['text'] for w in ryan['words']), got
+    assert ryan['url'] == 'https://www.govinfo.gov/content/pkg/CREC-2021-01-19/html/CREC-2021-01-19-pt1-PgE46.htm'
+    assert [q for q, _ in rs.turns('<pre>\n  Mrs. McCLAIN DELANEY. Mr. Speaker, no.\n</pre>')] == ['Mrs. McCLAIN DELANEY']   # a prefix in the first of two surnames
+    env = {k: v for k, v in os.environ.items() if k != 'CONGRESS_API_KEY'}
+    p = subprocess.run([sys.executable, '-I', f'{TOOLS}/record_speeches.py', '--queries', 'q', '--axis', 'a', '--people', 'p', '--out', t], capture_output=True, text=True, env=env)
+    assert p.returncode == 1 and 'not a pass' in p.stderr, p.stderr
 
 
 @check

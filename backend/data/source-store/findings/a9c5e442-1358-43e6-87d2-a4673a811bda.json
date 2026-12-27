@@ -251,6 +251,56 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a603f8980c5c2126c7ad88525b5df28554c758528e546ee1600f609f510f4bd4",
+      "kind": "record",
+      "url": "https://www.wvlegislature.gov/legisdocs/2014/RS/votes/house/00481.pdf",
+      "date": "2014-03-08",
+      "date_precision": "day",
+      "instrument_id": "WV-HB-4588-2014",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WV House, final passage, 2014-03-08: yea (tally 83–15); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bdbe8f8004754940b7deb70d11aed5cc89c962e50f42bfb107dabea7b4b871cf",
+      "kind": "record",
+      "url": "https://www.wvlegislature.gov/legisdocs/2015/RS/votes/house/00332.pdf",
+      "date": "2015-03-04",
+      "date_precision": "day",
+      "instrument_id": "WV-HB-2568-2015",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WV House, final passage, 2015-03-04: yea (tally 77–16); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

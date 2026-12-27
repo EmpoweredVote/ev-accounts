@@ -997,6 +997,77 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "dedfa94d860dd33a009c91f13f116409e4cb1eed88ed4e5b05de0cf8d7e54c58",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/20667",
+      "date": "2006-02-22",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1215-2006",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD Senate, final passage, 2006-02-22: yea (tally 23–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "38c354140bd66c8e5b8ac1296fde01100456f100ddd86b44902a398d5aa2c7f6",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/20013",
+      "date": "2005-02-28",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1249-2005",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD Senate, final passage, 2005-02-28: yea (tally 25–9); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0a83417cb9fd4b45080e539343f461aa0f4de9f761524d595eb954fd418d65f5",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/20013",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "SD-HB-1249-2005",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of SD-HB-1249-2005. What the bill does: It bans abortion at any stage once the U.S. Supreme Court lets states do so, and the only exception is to preserve the life of the pregnant woman. It has no exception for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
