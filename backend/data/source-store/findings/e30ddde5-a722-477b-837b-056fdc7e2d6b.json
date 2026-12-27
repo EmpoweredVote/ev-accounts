@@ -3506,6 +3506,57 @@
           "sha256": "f9138583af8f703438cac9b6e374b8a1dd22dc53eb31c2b6820e8399c0da147f"
         }
       }
+    },
+    {
+      "id": "084e7f95978c96226aaf7db609144ea22510b0ae1511ea997dd22a943c1a5eeb",
+      "kind": "record",
+      "url": "https://cityclerk.lacity.org/onlinedocs/2017/17-0447-S2_CA_06-24-26.pdf",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "to prohibit new oil and gas extraction and make existing extraction activities a nonconforming use in all zones.",
+      "act": "yea",
+      "motion": "Los Angeles Council File 17-0447-S2, item 17: ask the City Attorney to draft an ordinance on ending oil and gas drilling in the city",
+      "local_record": true,
+      "note": "Los Angeles City Council, 2026-06-23: yea (14-0, 1 absent). Its own agenda item (17), with a named roll call. The council adopted a committee report that asks the City Attorney \"to prepare and present the draft ordinance\" and approves the environmental findings. It is a direction to draft, not the vote on the ordinance.",
+      "subjects": [
+        "directs drafting of a ban on new oil wells and an end to existing ones in the city"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32, read in step 43",
+        "fetched_at": "2026-12-27T10:29:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step32/local/pages/la-council-2026-06-24-ca.txt",
+          "sha256": "461447e1d1e9b9de03abba5fc3affbe953a18ccbf45c0919fada84b2dbe9e8bd"
+        }
+      }
+    },
+    {
+      "id": "d5667a4a4b7c3eb0975b022d44e18a48922cb988d56e8d86d0386d550fd5faae",
+      "kind": "own-words",
+      "url": "https://laist.com/news/climate-environment/la-city-council-votes-to-ban-oil-drilling-citywide",
+      "date": "2026-10-28",
+      "date_precision": "day",
+      "passage": "Seven hundred fifty-nine of these active wells sit just steps from homes, churches, parks, hospitals and other places that our residents visit and congregate on a daily basis,",
+      "note": "Quoted by LAist at a rally before the Los Angeles City Council vote to ban oil drilling citywide, as council member. The article, not the quote, says Nazarian spoke in favor of the ban.",
+      "subjects": [
+        "active oil wells near homes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32, read in step 43",
+        "fetched_at": "2026-12-27T10:31:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step32/local/pages/la-council-2026-10-28-laist.html",
+          "sha256": "69f81a1e93f3cd9ebfa905657bfbb8c97af6dc68e6d773ad2be1860097f004d7"
+        }
+      }
     }
   ],
   "searches": [
