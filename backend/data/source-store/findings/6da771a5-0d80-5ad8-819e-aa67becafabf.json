@@ -1,6 +1,27 @@
 {
   "politician_id": "6da771a5-0d80-5ad8-819e-aa67becafabf",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a8c892fc60e6441335860f210c3954740d3170e5d23351b5304312c73fc64285",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/ben-carson-e09e3f39-c6c7-4034-a570-8bf26a7b97e4",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "we need to make use of our county funds to reward renewable energy efforts that are increasingly cost-competitive with fossil fuel alternatives",
+      "note": "Candidate position on BallotReady, as candidate for county council. Says nothing about drilling or mining.",
+      "subjects": [
+        "clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 31",
+        "fetched_at": "2026-12-27T20:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
