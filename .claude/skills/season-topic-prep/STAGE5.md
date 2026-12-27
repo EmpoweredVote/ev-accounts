@@ -1612,6 +1612,13 @@ cannot confirm (`below-threshold`), in this order:
    - **Pages that cannot hold an answer** are plain misses too: dated before the event the topic asks about, or a group's own
      write-up of the candidates. On 2020-election, 80 people waited as "held" only for such pages, until someone sorted the
      list (2026-12-26). Sort by date and by who wrote the page before you ask the runner for time.
+   - 🔴 **Before you list a voter guide, read what it asks.** Its pages for other topics are often saved already (`saved_pages.py`, `hand-pages.tsv`).
+     On fossil fuels (2026-12-27) 212 people waited only for one guide, and 115 saved pages showed that its energy questions ask about climate, the grid
+     and "support fracking", which place nobody on that ladder; three newsroom guides asked nothing near the topic. Rank such pages last, as `later`:
+     the people stay "not written", never "nothing found".
+   - **Before you list a council's old roll call, check who sat then.** A 2017 county resolution was on the list for ten commissioners; none of them was in office in 2017.
+   - **Look also at the unread pages of people who fit no answer.** Their pages come after those of people without any result, but on fossil fuels
+     a senator's and a governor's own words on drilling stood among them.
    - 🔴 **`--words` must catch a paper's own phrases for the question.** The first list for 2020-election missed titles such as
      "questioned 2020 election", "claimed fraud in 2020 election" and "election integrity". Six useful pages sat at priority 3,
      and ten people were filed as "nothing found" beside them (2026-12-26). Read 100 titles of priority 3 before you trust it.
