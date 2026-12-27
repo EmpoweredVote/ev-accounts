@@ -217,6 +217,30 @@
           "sha256": "c0cfc7c03268511f13a667b92bbe48c4e9a6bc5d9afee7d437b6428449f147d8"
         }
       }
+    },
+    {
+      "id": "c16542c53f721ed4d09b727882459bbd0f129385b10d422109e8dd9dd2de1c2d",
+      "kind": "record",
+      "url": "https://www.usmayors.org/wp-content/uploads/2023/04/USCM-FINAL-FINAL-Mayors-Letter-on-Gun-Safety-Legislation-to-Congress-041923.pdf",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "passage": "to ban assault weapons and large capacity magazines and to strengthen the background check system, bills that could have prevented what happened in Louisville and Nashville",
+      "act": "signed",
+      "motion": "Signed an open letter from mayors to Congress (U.S. Conference of Mayors, 2023-04-19) as Mayor of Austin, TX: it urges Congress to immediately pass legislation to do this.",
+      "note": "Signed an open letter from mayors to Congress (U.S. Conference of Mayors, 2023-04-19) as Mayor of Austin, TX: it urges Congress to immediately pass legislation to do this.",
+      "subjects": [
+        "assault weapons ban",
+        "magazine limits",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)",
+        "fetched_at": "2026-12-27T04:30:54Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -349,6 +373,19 @@
       "found": 0,
       "at": "2026-12-27T02:02:44Z",
       "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "signature lists of three public letters on gun laws: National League of Cities 2022-06-08, U.S. Conference of Mayors 2022-06-02 and 2023-04-19"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:30:54Z",
+      "by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)"
     }
   ]
 }

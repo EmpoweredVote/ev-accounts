@@ -20,6 +20,29 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "938c6c7bca620b2e2dc75a4cdb4896d068dd5d5059c77947e38746262ac886a1",
+      "kind": "record",
+      "url": "https://www.nlc.org/wp-content/uploads/2022/06/National-League-of-Cities-Open-Letter-to-Congress-PDF-Final-1.pdf",
+      "date": "2022-06-08",
+      "date_precision": "day",
+      "passage": "Requiring a waiting period of up to 30 days for the purchase or transfer of all guns so that local police agencies may check the criminal and mental health status of purchasers; 3. Banning the manufacture, sale, importation, or transfer of all automatic and semi-automatic assault- type weapons",
+      "act": "signed",
+      "motion": "Signed, by name with the city (as Metro Councilmember At-Large Nashville, TN), an open letter from local elected officials to Congress (National League of Cities, 2022-06-08): it calls on Congress to quickly enact strong",
+      "note": "Signed, by name with the city (as Metro Councilmember At-Large Nashville, TN), an open letter from local elected officials to Congress (National League of Cities, 2022-06-08): it calls on Congress to quickly enact stronger laws by nine steps; these are the second and third.",
+      "subjects": [
+        "assault weapons ban",
+        "waiting periods"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)",
+        "fetched_at": "2026-12-27T04:30:54Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -94,6 +117,19 @@
       "found": 0,
       "at": "2026-12-24T12:26:15.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "signature lists of three public letters on gun laws: National League of Cities 2022-06-08, U.S. Conference of Mayors 2022-06-02 and 2023-04-19"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:30:54Z",
+      "by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)"
     }
   ]
 }

@@ -8,7 +8,7 @@
  *   - no cited Yes act stands at the code's rung, and at least one stands at another rung (or none has a rung at all);
  *   - a cited Yes act on the same side goes further than the code (the furthest act decides; needs the profile's `sides`);
  *   - two readers agreed on another rung for a cited bill than its table row holds, and the row was not settled since.
- * A placement that also rests on the person's own words is not compared: the words may place them further than the vote.
+ * A placement that also rests on the person's own words, or on a letter they signed, is not compared: those may place them further than the vote.
  * A bill in no table, and a vote the row reads apart (`per_vote`), prove nothing either way, so they never refuse.
  *
  * A ruling can make a difference right (a floor vote that places nobody). Write it down, one line each, in
@@ -21,7 +21,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Finding } from './sourceStore.js';
-import type { Stage5Code } from './stage5Code.js';
+import { signedLetter, type Stage5Code } from './stage5Code.js';
 import { actForBill, parseSides, sideOf, type Sides } from './stage5LadderHealth.js';
 
 export type RungRow = { rung: number | null; per_vote?: unknown; settled_at?: string };
@@ -82,12 +82,15 @@ function yesBills(code: Stage5Code, cited: Finding[]): { bill: string; url: stri
     && (f.gate_by_topic?.[code.topic_key] ?? 'none') === 'none').map((f) => ({ bill: f.instrument_id!, url: f.url }));
 }
 
+/** The person's own words, or a letter they signed: no bill table can judge them. */
+const said = (f: Finding) => f.kind === 'own-words' || signedLetter(f);
+
 const word = (r: number | null) => (r === null ? 'no rung' : `rung ${r}`);
 
 /** Why this placement must not be written yet, or null. */
 export function rungProblem(code: Stage5Code, cited: Finding[], ctx: RungContext): string | null {
   if (code.outcome !== 'seated' || code.value === undefined || ctx.ok.has(code.politician_id)) return null;
-  if (!cited.length || cited.some((f) => f.kind !== 'record')) return null;
+  if (!cited.length || cited.some((f) => f.kind !== 'record' || said(f))) return null;
   const fix = 'code the person again, or name the ruling that allows it in rung-check-ok.tsv';
   const bills = [...new Set(yesBills(code, cited).map((b) => b.bill))].filter((b) => !ctx.ok.has(b));
   for (const b of bills) {
@@ -120,10 +123,10 @@ export function rungCarrier(code: Stage5Code, cited: Finding[], ctx: RungContext
   const yes = yesBills(code, cited);
   const at = yes.filter((b) => { const r = ctx.table.get(b.bill); return r && !r.per_vote && r.rung === code.value; });
   const bills = [...new Set(at.map((b) => b.bill))];
-  const pages = [...new Set([...at.map((b) => b.url), ...cited.filter((f) => f.kind === 'own-words').map((f) => f.url)])];
+  const pages = [...new Set([...at.map((b) => b.url), ...cited.filter(said).map((f) => f.url)])];
   if (!bills.length && yes.some((b) => { const r = ctx.table.get(b.bill); return !r || !!r.per_vote; })) {
     // The table cannot say which bill holds the rung. When nothing else is cited, one of these acts or words carries it.
-    if (yes.length + cited.filter((f) => f.kind === 'own-words').length < cited.length) return null;
+    if (yes.length + cited.filter(said).length < cited.length) return null;
     return { bills: [...new Set(yes.map((b) => b.bill))], pages: [...new Set(cited.map((f) => f.url))] };
   }
   return bills.length || pages.length ? { bills, pages } : null;
