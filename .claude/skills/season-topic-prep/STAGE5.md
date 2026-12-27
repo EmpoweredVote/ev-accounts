@@ -1293,6 +1293,11 @@ the season is made ready. No write waits for it.
 A seat placed on own words alone keeps the `statement-evidence` hold until a blind check on that topic agrees with
 the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a blind check").
 
+0. **Before the draw, two free checks** (fossil-fuels run 3, 2026-12-27: 45 of 51, mark 49). (a) Every ruling the head made
+   while coding and wrote in the trail is also in `coder-notes.md`, and the coder sheet is built again: a blind reader
+   cannot follow a rule that is only in the trail. (b) List every act on file that is not a bill (signed order, lawsuit,
+   many-signer letter) by kind, with who has it counted and who does not; the same kind must count the same way for
+   everyone. Fix the codes that differ first, then draw.
 1. **Draw the sample.** List the topic's own-words-only seats: codes with outcome `seated` and
    `evidence_basis: own-words`, and every seat at a level in the profile's `own_words_levels`. Hash a seed and record it in `stage5/blind-check/seed.txt` before you draw, as in
    Stage 1. Then draw at least 30, or every one if there are fewer. Record the drawn ids in the same file.

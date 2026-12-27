@@ -41,6 +41,8 @@
 - A statewide ban on one drilling method (fracking) for five years or more: 3, as a named area closed is. _(head, 2026-12-24)_
 - A tax on extraction, or a tax break for it, allowed to run on past its end date counts as kept: the tax 3, the tax break 4. _(head, 2026-12-24)_
 - A bill any reader marks as several subjects takes no rung. _(head, 2026-12-24)_
+- Own words for more "production" count as oil, gas or coal production when the same statement names one of those fuels, or drilling or mining, as what is produced: rung 4. With no fuel named anywhere in the statement ("unleash American energy production"), they are direction only. _(head, 2026-12-27)_
+- What a body controls decides what its bills and votes can show. Own words count for any place, whoever controls it: a governor, a state official or a council member who asks that a coast or area of federal land or water be kept closed, or be closed again, to oil, gas or coal is rung 3. Words for protecting a named place count here when the same statement names drilling or mining as what the protection keeps out. _(head, 2026-12-27)_
 
 **No rung**
 - `direction-only`: a No vote on any of these acts; a bill that only makes a company disclose, report or give notice; a pause that is timed or waits for a review (the review part is `study-directive`); one site's permit decided under existing rules; a rule on how agencies make rules; a bill that states a right and changes no limit, duty or tax.
