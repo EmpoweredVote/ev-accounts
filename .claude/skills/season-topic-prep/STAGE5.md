@@ -511,6 +511,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   that page, only when the same words stand there. No such page: a lead, not evidence.
   **A recording** (radio, podcast, video) with no transcript on its page is a lead for a person to hear, in `leads-not-coded.tsv`:
   never "nothing found". A machine transcript is never cited as it comes: first separate the voices (section 9, point 8).
+  A video is not a reason to hold a person: read its captions first (`yt-dlp --skip-download --write-auto-subs`, or the
+  caption track of the page's own player). Whole captions read and nothing on the topic: mark the row `nothing` and say so in
+  the search record. Captions that touch the topic have gaps and name no speaker: run On the Record on the sound (section 9).
   On a one-page site, store the address of the section or a link that opens at the words
   (`https://site/#:~:text=First%20words`): the save tool refuses a person whose only source is a front page.
   A stored finding that turns out not to be evidence, or cannot be proven, moves to the person's `set_aside` list in the
@@ -1671,7 +1674,9 @@ cannot confirm (`below-threshold`), in this order:
    - **A recording with several speakers:** separate the voices with On the Record's own step (`src/diarize.py` in the
      `on-the-record` repo, run locally from its `.venv`). Publish nothing and enroll no voice. Name each voice from places
      where the host calls a guest by name and the same voice answers, check it at a second place, and run once with the number
-     of speakers and once without: both must agree. Only that person's lines count, never a line where two voices overlap. The
+     of speakers and once without: both must agree. (`run_local.py --compute modal` ignores `--num-speakers` without a word,
+     so a second Modal run always agrees: give the number in a local run. Set `CS_DATA_DIR` to a folder of your own and pass
+     `--no-publish`, so that no voice is enrolled.) Only that person's lines count, never a line where two voices overlap. The
      words come from a machine transcript, so have a person listen before a quote is shown to voters.
    - Read what **everyone** on the page says, not only the listed person, and match names against the roster. A survey, a
      signed letter or a joint statement speaks for many people at a time: one letter had 71 signers, and 25 of them had no
