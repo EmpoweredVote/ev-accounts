@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { codeMismatch, missing, unreadWords, laterWords, type ExplainedRow, unknownOptions, quotesSetAside, codedNotInDraft } from './check-explained.js';
+import { pagesProblem, codeMismatch, missing, unreadWords, laterWords, type ExplainedRow, unknownOptions, quotesSetAside, codedNotInDraft } from './check-explained.js';
 
 const row = (o: Partial<ExplainedRow>): ExplainedRow =>
   ({ politician_id: 'p', outcome: 'seated', has_answer: true, has_explanation: true, sources: 1, passages: 0, quotes: 1, ...o });
@@ -116,5 +116,12 @@ describe('laterWords', () => {
     expect(laterWords({ findings: [f({ kind: 'record' })] }, 'abortion', code)).toBe(false);
     expect(laterWords({ findings: [f()] }, 'abortion', { ...code, outcome: 'no-stance' })).toBe(false);
     expect(laterWords(null, 'abortion', code)).toBe(false);
+  });
+});
+
+describe('pagesProblem', () => {
+  it('a topic closes only when the page check says yes: missing pages, a wrong name and a check that did not run all hold it', () => {
+    expect(pagesProblem(0)).toBeNull();
+    for (const c of [1, 2, null]) expect(pagesProblem(c)).toMatch(/^PAGES/);
   });
 });

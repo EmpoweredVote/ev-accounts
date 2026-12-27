@@ -15,7 +15,7 @@ rate, rank or place anyone on any scale.
 Bulk curl got earlier collectors blocked (BoardDocs CloudFront 403 after about 700 requests; legiscan sits behind
 Cloudflare; Municode refuses curl). No loops, no scripts, no wget. Fetch ONE known item or minutes page at a time
 with WebFetch, only when you have a reason to think it holds a relevant vote, and stop at your fetch cap. When
-WebFetch returns a binary PDF or an iframe, one `curl` of that one document URL, then `pdftotext`, is allowed. If a portal returns 403 or a challenge page, stop using it; try the Wayback Machine
+WebFetch returns a binary PDF or an iframe, save that one document with `npm run page --prefix {{REPO}}/backend -- save --url "<address>" --topic {{TOPIC_KEY}} --nobody` and read the text file it prints; never a `curl` of your own. If a portal returns 403 or a challenge page, stop using it; try the Wayback Machine
 (`https://web.archive.org/web/2024/<url>`) once, then move on and list the portal under `blocked`. **A blocked portal
 is a gap, never "none".** Respect robots and site terms (some sites forbid automated access entirely).
 

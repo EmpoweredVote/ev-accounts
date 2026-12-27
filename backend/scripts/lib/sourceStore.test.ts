@@ -317,6 +317,18 @@ describe('findings', () => {
     expect(saved.findings[0].subjects.sort()).toEqual(['election administration', 'voter ID at the polls']);
     expect(saved.findings[0].gate_by_topic).toEqual({ 'voting-rights': 'none', 'elections-admin': 'multi-subject' });
   });
+  it('keeps the pointer to our saved copy when a newer copy of the finding has none', () => {
+    const f = findings().findings[0];
+    const saved_copy = { path: `saved-pages/${'a'.repeat(64)}`, sha256: 'a'.repeat(64) };
+    const old = { ...f, provenance: { ...f.provenance, fetched_at: '2026-01-01T00:00:00Z', saved_copy } };
+    const newer = { ...f, provenance: { ...f.provenance, fetched_at: '2026-02-01T00:00:00Z' } };
+    for (const pair of [[old, newer], [newer, old]]) {
+      const p = mergeFindings(findings({ findings: [pair[0]] }) as PersonFindings, findings({ findings: [pair[1]] }) as PersonFindings).findings[0].provenance;
+      expect(p.saved_copy).toEqual(saved_copy);
+      expect(p.fetched_at).toBe('2026-02-01T00:00:00Z');
+    }
+  });
+
   it('keeps a known date when a newer copy of the same words has none', () => {
     const f = withId(ownWords({ date: '2024-05', date_precision: 'month' }));
     const g = { ...f, date: '', date_precision: 'unknown', provenance: { ...f.provenance, fetched_at: '2030-01-01T00:00:00.000Z' } };

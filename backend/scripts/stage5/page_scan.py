@@ -1,0 +1,71 @@
+"""page_scan.py: is every page this topic saved in the store? The body of `saved_pages.py check`.
+
+Three things keep a topic open: a page that waits for the store, a line of the two shared lists that the store lacks, and a page
+file in the topic's folders, saved since the store exists, that no saved page explains (a script or a person saved it another
+way, so nobody knows its address). Older files without an address are counted and do not block: they were there before the rule.
+The folder rules are those of the scan that built pages.tsv (person-pages/common.py)."""
+import datetime, os, re, sys
+import page_store as ps
+
+SAME = {'library': 'education-library-books', '2020-presidential-election': '2020-election', 'fossil-fuel-policy': 'fossil-fuels'}
+# Bulk legislature data and bill texts: they have stores of their own.
+BULK = re.compile(r'/congress/|/legiscan|openstates|/os-out|/os-work|/votes?(/|$)|node_modules|__pycache__|/robots(/|$)|/state-get/|/remaining-states/|/bulk|/bill|/ds/|/prior-law|/journal|/rolls')
+HEX = re.compile(r'[0-9a-f]{8,64}(\.\d{4}-\d\d-\d\d)?$')
+PDIR = re.compile(r'(^|/)(pages[\w-]*|saved-pages|raw|src|own|fetched|fetch|official[\w-]*|orig|html|sources|outside|papers|desk[\w-]*)(/|$)')
+
+
+def topic_of(folder):
+    """The topic a research folder belongs to: s3-prep-gun-policy -> gun-policy."""
+    if folder.startswith('bill-readers-voting'): return 'voting-rights'
+    a = re.sub(r'^s3-(prep|pilot|census)-', '', folder); a = re.sub(r'^homelessness.*', 'homelessness-response', a)
+    a = re.sub(r'-(stage\w*|raw|supplement\d*|c|supp|results|v\d\w*)(?=-|$).*', '', a)
+    return SAME.get(a, a)
+
+
+def is_page(rel):
+    d, b = os.path.split(rel); s, e = os.path.splitext(b); e = e.lower()
+    if BULK.search('/' + d + '/') or b.startswith(('robots', '.')): return False
+    if e in ('.html', '.htm', '.raw', '.pdf'): return True
+    return e in ('.txt', '') and bool(HEX.match(s) or PDIR.search(d))
+
+
+def topic_files(research, topic):
+    tops = [d for d in os.listdir(research) if os.path.isdir(os.path.join(research, d)) and not os.path.islink(os.path.join(research, d))
+            and (d.startswith('s3-') or d.startswith('bill-readers-voting')) and topic_of(d) == topic]
+    for top in [*tops, os.path.join('saved-pages', topic)]:
+        for d, ds, fs in os.walk(os.path.join(research, top)):
+            if BULK.search('/' + os.path.relpath(d, research) + '/'): ds[:] = []; continue
+            for f in fs:
+                rel = os.path.relpath(os.path.join(d, f), research)
+                if is_page(rel): yield rel
+
+
+def check(root, research, topic, wait, missing_lines, store, since, words=lambda c: re.findall(r'[^\s,]+', c)):
+    held = store.held()
+    lines = [(k, r) for k, r in missing_lines(root, held) if topic in words(r['topic'])]
+    waits = [r for r in wait if topic in r['topics']]
+    start = datetime.datetime.fromisoformat(since).timestamp()
+    known = {h[4] for h in held if h[4]} | {r['local_file'] for r in wait}; stems = {os.path.splitext(k)[0] for k in known}
+    n, old, new = 0, 0, []
+    for rel in topic_files(research, topic):
+        n += 1
+        if rel in known or os.path.splitext(rel)[0] in stems: continue
+        try: st = os.stat(os.path.join(research, rel))
+        except OSError: continue
+        if min(st.st_mtime, getattr(st, 'st_birthtime', st.st_mtime)) < start: old += 1
+        elif st.st_size: new.append(rel)
+    shas = {}
+    for rel in new:
+        with open(os.path.join(research, rel), 'rb') as f: shas[rel] = ps.sha(f.read())
+    have = store.known_files(sorted(set(shas.values()))) if shas else set()
+    new = [r for r in new if shas[r] not in have]
+    print(f'{topic}: {n} page files in its folders; {len(waits)} wait for the store, {len(lines)} list lines are not in the store, '
+          f'{len(new)} files saved since {since} have no saved page; {old} older files are in no list (kept on this computer only)')
+    for r in waits[:10]: print('  WAITS    ', r['address'])
+    for _, r in lines[:10]: print('  NOT SENT ', r['address'], r['file'])
+    for r in new[:10]: print('  NO ADDRESS', r)
+    if waits or lines: print('  run: npm run page -- sync --lists')
+    if new: print('  give each file its address with `npm run page -- save --manifest <tsv>`; a page without an address is not saved')
+    if not n and not any(topic in words(','.join(r['topics'])) for r in wait) and not store.held(topic):
+        print(f'  no folder and no page of a topic named {topic!r}: is the name right?', file=sys.stderr); return 2
+    return 1 if waits or lines or new else 0

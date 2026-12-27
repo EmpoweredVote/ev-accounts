@@ -177,6 +177,9 @@ HARD RULES (Compass Stance Program; do not violate):
   vote-count parse against the journal's own totals (C28, spec §3.2).
 - A bill's own text comes from `npm run bill-text --prefix backend -- get <STATE-KIND-NUMBER-YEAR> --out <abs dir>`
   (our saved copy first; `../../season-topic-prep/SOURCE-STORE.md` "Bill texts"), never a page fetch or a `curl`.
+- Before a web search, look in the pages already saved: `npm run page --prefix backend -- find --words "<regex>" --person <id>`. Save
+  each page you use with `npm run page --prefix backend -- save --url "<address>" --topic <key> --people <id>`, and cite the
+  original address (`../../season-topic-prep/SOURCE-STORE.md` "Web pages").
 - Sponsorship evidences the bill as filed — not as later amended or enrolled (C37, spec §4.4).
 - A short title is not evidence (C38, spec §4.5).
 - The operative section of an instrument governs, not its recital (C51, spec §5.2).

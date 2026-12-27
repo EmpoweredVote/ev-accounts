@@ -232,7 +232,7 @@ roll call whole with the Clerk's XML, then file the acts. Also:
 
 ### 3. Search, one unit at a time
 
-🔴 **Look in the pages already saved for every topic before the first search** (`saved_pages.py find`,
+🔴 **Look in the pages already saved for every topic before the first search** (`npm run page -- find`,
 [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). It takes no model call.
 On a hit, first settle who is speaking. On fossil-fuels (2026-12-26) 43 people had a hit and 6 had words of their own; the
 rest were a rival's or a colleague's words, page menus, or a voter guide's summary of the person's site (a lead: open the site).
@@ -244,6 +244,9 @@ Read `<out>.nobody.tsv` too: about 4,700 saved pages name nobody in the list, so
 three of that step's 30 people were found only here, after four searches each. Then look a state's voter guide up by the
 address pattern (Arizona: `azvoterguide.com/candidate/<office>/<last>-<first>/`) and in the web archive for earlier years: a
 person who declined this year may have answered before.
+
+🔴 **Every page a script or a session opens is saved with `npm run page -- save`** (or `saved_pages.keep` inside a script), never with
+a fetch script of your own: 10,078 files of earlier steps have no address, so no topic can use them ([SOURCE-STORE.md](SOURCE-STORE.md) "Web pages").
 
 🔴 **Keep each web search short, and let a script choose the links** (border-security step 36, 2026-12-27). Long queries padded with
 "interview debate op-ed" returned general pages: 14 of 20 missed people were missed because the page never came up. On 16 of those
@@ -1188,6 +1191,8 @@ a second run without `--auto`: `--topic <key> --unverifiable-blank "<name>"`, on
 
 **16. Check that everyone is explained.** `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`. It also
 names a placed person with no stored quote. Run it again after any repair that removes stored passages.
+It also runs `npm run page -- check --topic <key>`: `PAGES` means that a page of this topic waits for the store or has no address, and
+the topic stays open until it is sent (`npm run page -- sync`) or handed over with its address (`save --manifest`).
 Exit 1 lists who lacks an answer, an explanation or a source, or whose placement text still uses our working words (a rung number, "counted act"). (`auto_yes.py` refuses such a text before the write, condition `plain-words`; for one already in the draft, copy its batch to a new batch folder holding only the reworded people, reword `research.csv` and the code file, and write that: a `refresh`.) A `doesnt-fit` person with a quoted passage and no reason
 fails too: the page would not say why it fits no rung. One with neither shows **nothing** on the profile. 🔴 **So section 7b is a required step for every `doesnt-fit` person**, not an
 extra: a topic is not finished before this exits 0. Nothing in the run order started 7b, so by 2026-12-22 only 144 of
@@ -1709,7 +1714,7 @@ cannot confirm (`below-threshold`), in this order:
    - Before leaving a page with words, check by script that each copied quote stands in the saved text, next to the speaker's
      name or under the question it answers. A quote that fails this check stays off the voter page. Keep a picture as proof
      only where the words are inside an image.
-   - **Save the whole page, not only this topic's lines,** and add it to the shared list for all topics (`saved_pages.py add`,
+   - **Save the whole page, not only this topic's lines,** and add it to the store for all topics (`npm run page -- save --manifest`,
      [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). A questionnaire answers many topics: store each answer under its own.
    - **Folded sections** are missing from the visible text: read them from the saved HTML. That is allowed for a plain fold,
      never for text under a sign-in or payment box.
