@@ -740,44 +740,42 @@
       }
     },
     {
-      "id": "55cfaa9b9ea5355cf32065f12845df2f593f5b987f2dbe7bef8f72f26a86df07",
+      "id": "ee26c880a3a0deed5adefa270cea4ad5241755c05441d81b2d296043f19e26f7",
       "kind": "own-words",
-      "url": "https://ballotpedia.org/Bob_McDermott#Campaign_themes",
+      "url": "https://votemcdermott.com/cause-of-inflation/",
       "date": "",
       "date_precision": "unknown",
-      "passage": "The Democrats declared a war of fossil fuel and the American people lost I want cheap abundant energy that all Americans can access.",
-      "note": "Campaign themes on Ballotpedia, gas prices section, as candidate; cheap abundant energy.",
+      "passage": "This dire situation has its roots in the Biden administration’s aggressive stance against fossil fuels, which has significantly contributed to the inflated prices of gas and oil.",
+      "note": "Own campaign site, page on the cause of inflation, as candidate for U.S. Senate.",
       "subjects": [
-        "fossil fuels",
-        "energy prices"
+        "fossil fuels"
       ],
       "topic_keys": [
         "fossil-fuels"
       ],
       "provenance": {
-        "fetched_by": "fossil-fuels Stage 5 step 23 search",
-        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "fetched_by": "fossil-fuels Stage 5 step 39, page behind a Ballotpedia reprint",
+        "fetched_at": "2026-12-27T15:16:09.000Z",
         "method": "curl"
       }
     },
     {
-      "id": "e0d2beea6fa33f537765bfb17d3df17a3edc78c9cfda75af4ee476f92307c740",
+      "id": "2aa4fafb6a3288d3f08233d1aeadf1ec83a37d1e9a1c6115dda2c17e70dee343",
       "kind": "own-words",
-      "url": "https://ballotpedia.org/Bob_McDermott#Campaign_themes",
+      "url": "https://votemcdermott.com/cause-of-inflation/",
       "date": "",
       "date_precision": "unknown",
-      "passage": "Biden reentered the United States in the Paris Agreement, revoked the Keystone XL pipeline’s permit and ordering a moratorium on new oil and gas leases on federal land and water areas created a chilling affect on the oil industry directly driving prices through the roof!",
-      "note": "Campaign themes on Ballotpedia, gas prices section, about federal oil and gas leasing moratorium.",
+      "passage": "It’s time we embrace a clear and effective solution: a return to the Trump energy policies.",
+      "note": "Own campaign site, page on the cause of inflation, as candidate for U.S. Senate. The page does not say which policies.",
       "subjects": [
-        "federal leases",
-        "oil and gas"
+        "fossil fuels"
       ],
       "topic_keys": [
         "fossil-fuels"
       ],
       "provenance": {
-        "fetched_by": "fossil-fuels Stage 5 step 23 search",
-        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "fetched_by": "fossil-fuels Stage 5 step 39, page behind a Ballotpedia reprint",
+        "fetched_at": "2026-12-27T15:16:09.000Z",
         "method": "curl"
       }
     }
@@ -935,6 +933,58 @@
       "found": 2,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "55cfaa9b9ea5355cf32065f12845df2f593f5b987f2dbe7bef8f72f26a86df07",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Bob_McDermott#Campaign_themes",
+        "date": "",
+        "date_precision": "unknown",
+        "passage": "The Democrats declared a war of fossil fuel and the American people lost I want cheap abundant energy that all Americans can access.",
+        "note": "Campaign themes on Ballotpedia, gas prices section, as candidate; cheap abundant energy.",
+        "subjects": [
+          "fossil fuels",
+          "energy prices"
+        ],
+        "topic_keys": [
+          "fossil-fuels"
+        ],
+        "provenance": {
+          "fetched_by": "fossil-fuels Stage 5 step 23 search",
+          "fetched_at": "2026-12-27T08:14:20.053Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia only reprints this text; it is not a survey answer. Words from the person's own campaign site are filed from the original page (fossil-fuels Stage 5 step 39).",
+      "at": "2026-12-27T15:16:18Z"
+    },
+    {
+      "finding": {
+        "id": "e0d2beea6fa33f537765bfb17d3df17a3edc78c9cfda75af4ee476f92307c740",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Bob_McDermott#Campaign_themes",
+        "date": "",
+        "date_precision": "unknown",
+        "passage": "Biden reentered the United States in the Paris Agreement, revoked the Keystone XL pipeline’s permit and ordering a moratorium on new oil and gas leases on federal land and water areas created a chilling affect on the oil industry directly driving prices through the roof!",
+        "note": "Campaign themes on Ballotpedia, gas prices section, about federal oil and gas leasing moratorium.",
+        "subjects": [
+          "federal leases",
+          "oil and gas"
+        ],
+        "topic_keys": [
+          "fossil-fuels"
+        ],
+        "provenance": {
+          "fetched_by": "fossil-fuels Stage 5 step 23 search",
+          "fetched_at": "2026-12-27T08:14:20.053Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia only reprints this text; it is not a survey answer. Words from the person's own campaign site are filed from the original page (fossil-fuels Stage 5 step 39).",
+      "at": "2026-12-27T15:16:18Z"
     }
   ]
 }
