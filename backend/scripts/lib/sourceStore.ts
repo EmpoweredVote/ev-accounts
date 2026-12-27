@@ -648,7 +648,7 @@ function barredSiteProblems(root: string): { file: string; error: string }[] {
     let findings: { id?: string; url?: string; provenance?: { fetched_at?: string; method?: string } }[];
     try { findings = JSON.parse(readFileSync(f, 'utf8')).findings ?? []; } catch { return []; }
     return findings.filter((x) => isBarredSite(x.url ?? '') && (x.provenance?.fetched_at ?? '') >= BARRED_FROM && x.provenance?.method !== 'hand-saved')
-      .map((x) => ({ file: relative(root, f), error: `finding ${(x.id ?? '').slice(0, 12)}: ${x.url} is on a site that bars our tools (robots.txt); find the same words elsewhere, or cite a page a person saved (method hand-saved)` }));
+      .map((x) => ({ file: relative(root, f), error: `finding ${(x.id ?? '').slice(0, 12)}: ${x.url} is on a site that bars our tools (robots.txt); find the same words elsewhere, or cite a page a person saved (method hand-saved). Look for that page first: npm run page -- copy-of --url <address> --quote "<words>"` }));
   });
 }
 
