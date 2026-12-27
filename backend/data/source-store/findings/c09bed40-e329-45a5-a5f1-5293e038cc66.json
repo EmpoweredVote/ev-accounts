@@ -52,6 +52,30 @@
         "fetched_at": "2026-12-27T10:56:30Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7e12e8fbee86f3569cd09e64ef60b79acfd34b61f9dfa2d4f48edec7d9b7cac7",
+      "kind": "own-words",
+      "url": "https://m.washingtontimes.com/news/2025/sep/24/california-county-decides-time-remove-pets-voter-rolls/",
+      "date": "2025-09-24",
+      "date_precision": "day",
+      "passage": "The fact that a dog was registered and voted in two elections here in Orange County proves just how vulnerable our system is and why we need Voter ID laws in California.",
+      "note": "Quoted after a county board vote to check the voter list for pets. Backs voter ID; names no kind of ID.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5, from a page opened and saved in a visible browser with Chris Andrews present (T56)",
+        "fetched_at": "2026-12-27T18:10:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open28/vr28-01.txt",
+          "sha256": "2cfc4001f0db85bc289a7d7f0307a01f2ed7df354ebdeafda2d85371043d97c6"
+        }
+      }
     }
   ],
   "searches": [
