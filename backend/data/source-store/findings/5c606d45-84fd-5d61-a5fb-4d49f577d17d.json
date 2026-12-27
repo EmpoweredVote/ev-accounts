@@ -60,6 +60,46 @@
         "fetched_at": "2026-12-24T12:17:21Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2748bb42f45ecb593e8a33f2ca2e588d05d30b494ab070e0abd1c40b0d721fc2",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2022/09/18/1123689544/meet-the-person-helping-newly-arrived-venezuelan-migrants-in-florida",
+      "date": "2022-09-18",
+      "date_precision": "day",
+      "passage": "Well, one, it's important to highlight that seeking asylum is actually their legal right. It's something that exists in our laws. It's something that exists in other countries. It's not new to the United States. So that's really important to understand. They are not getting caught in the border. They are turning themselves in.",
+      "note": "Radio interview, as the director of a community center that helps migrants. Read on the page opened with Chris on 2026-12-27.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security pages opened with Chris Andrews (steps 30 and 33)",
+        "fetched_at": "2026-12-27T14:52:26.000Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "108ee87baae6a10c8ede9a2789e88a44647ba8c4a47aaeb30126f81ab7cba643",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2022/09/18/1123689544/meet-the-person-helping-newly-arrived-venezuelan-migrants-in-florida",
+      "date": "2022-09-18",
+      "date_precision": "day",
+      "passage": "The immigration system is inhumane, and it needs to be changed. And we want Congress to pass comprehensive immigration reform that allows all of us to exist in a humane way in the United States.",
+      "note": "Radio interview, as the director of a community center that helps migrants. Read on the page opened with Chris on 2026-12-27.",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security pages opened with Chris Andrews (steps 30 and 33)",
+        "fetched_at": "2026-12-27T14:52:26.000Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -235,6 +275,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages opened together with Chris Andrews in a visible browser, 2026-12-27"
+      ],
+      "found": 2,
+      "at": "2026-12-27T14:52:26.000Z",
+      "by": "border-security pages opened with Chris Andrews (steps 30 and 33)"
     }
   ]
 }
