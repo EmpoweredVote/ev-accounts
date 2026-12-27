@@ -733,6 +733,30 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0c1200af973047c3492bb1a12c964770e4dfefb2cdbe01f075d7387984ef089b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/64689/race/4482/election/991",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for FL State Rep., Dist 16 candidate - Kiyan Michael. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/48-michael.txt",
+          "sha256": "854c711b72fb901b487240e651e2155e5685bfc44804375d61af2cd7b67bad2d"
+        }
+      }
     }
   ],
   "searches": [

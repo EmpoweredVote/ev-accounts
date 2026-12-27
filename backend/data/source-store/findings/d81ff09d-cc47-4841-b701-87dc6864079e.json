@@ -596,6 +596,81 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9fdae079462af56485492a5531dac0d1fcd0cd444ef593d15ee2fbca3398c2c4",
+      "kind": "own-words",
+      "url": "https://alaskalandmine.com/landmines/alaska-still-has-a-path-to-stronger-election-integrity/",
+      "date": "2026-05-08",
+      "date_precision": "day",
+      "passage": "Signature verification is an added safeguard, but it does not replace the need for ballot tracking and voter notification requirements.",
+      "note": "Own opinion piece on Alaska election bills. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/27-ak-vance-oped.txt",
+          "sha256": "261cbbe7ce222a9bd8932b5a4ed34fd71c9bc1ea01e318d64b09a1395fb0d2af"
+        }
+      }
+    },
+    {
+      "id": "a9d1af6b96802ac1e75cff769c26da291ebf97d5afeead397ed661f03daf4cdc",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20%2064",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-64-2025",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (23-16).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "acc6ed0cc6ad5482a855c6bd3c43ec33a119b024586ab03b04fc8eec1acfcc8a",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=SB%20%2064&Page=01931#1931",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-64-AMDT-11-2026",
+      "act": "nay",
+      "motion": "House amendment 11, roll call",
+      "note": "Voted No (18-21, not adopted).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/21-ak-journal-h2.txt",
+          "sha256": "d00567f3aeb1d32def039730abb61d120a558867b5e640155c61b04b31236ed1"
+        }
+      }
     }
   ],
   "searches": [

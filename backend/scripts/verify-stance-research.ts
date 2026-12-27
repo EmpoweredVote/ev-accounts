@@ -69,6 +69,8 @@
  * --hand-opened <manifest.json> (ruling 2026-12-24; DRAFT season only, else exit 2): a blank's old-rung sources that a
  *   person opened and saved by hand are taken as examined and never requested (scripts/lib/handOpenedPages.ts). A bad
  *   entry, or a listed address that the batch itself cites, exits 2. Rungs are checked as always.
+ * --no-page-requests: ask no web page for anything (scripts/lib/noPageRequests.ts), for a batch whose pages were opened by
+ *   hand and may not be opened again. Give it to the rehearsal and to the write. Nothing on a page verifies then.
  * <dir>/closed-pages.json (ruling 2026-12-24; DRAFT season only, else exit 2): a blank's old-rung pages on a site that
  *   refuses us, whose bill text was read instead, are not looked for (scripts/lib/closedPages.ts). They count as not
  *   examined, so the blank still waits for an approval that names it.
@@ -112,12 +114,13 @@ import {
 } from '../src/lib/researchVerifier.js';
 import { createVerificationFetchSession, fetchRawHtml, htmlToText, isChallengePage, robotsAllows } from '../src/lib/verificationFetch.js';
 import { createHeadingCheck } from '../src/lib/headingAttribution.js';
-import { createRevisorAuthorCheck } from '../src/lib/mnRevisorAuthors.js';
+import { createRevisorAuthorCheck, fetchRawHtml as revisorHtml } from '../src/lib/mnRevisorAuthors.js';
 import { markHumanSaved } from '../src/lib/humanSavedCopy.js';
 import { loadHumanSavedCopies } from './lib/humanSavedCopies.js';
 import { examineOldSources, handOpenedCited, loadHandOpenedPages } from './lib/handOpenedPages.js';
 import { isClosedPage, loadClosedPages } from './lib/closedPages.js';
 import { refusingBarred } from './lib/barredSites.js';
+import { pageRequests } from './lib/noPageRequests.js';
 import { withOtrTranscripts } from '../src/lib/otrTranscript.js';
 import { createLegiscanRecordFetcher, withLegiscanRecords } from '../src/lib/legiscanEvidence.js';
 import { loadGovernorTerms } from '../src/lib/governorTerms.js';
@@ -200,6 +203,9 @@ const RE_RESEARCHED = flag('--re-researched');
 // Reword stored reasoning only: a row whose sources or evidence would change, or that would be queued, is left alone.
 const TEXT_ONLY = flag('--text-only');
 if (TEXT_ONLY && AUTO_PUSH) { console.error('ERROR: --text-only never publishes a seat; drop --auto-push'); process.exit(2); }
+
+// Ask no web page for anything (scripts/lib/noPageRequests.ts): the cited pages were opened by hand and stay closed.
+const NO_PAGE_REQUESTS = flag('--no-page-requests');
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const EDITOR_ID = opt('--editor-id', process.env.EV_EDITOR_ID) ?? null;
@@ -585,13 +591,14 @@ if (duplicatePairs.length) {
 // ---------------------------------------------------------------- verify
 // Tiered fetch ladder (HTTP → Wayback). No LLM in the loop.
 const fetchSession = createVerificationFetchSession();
+const pages = pageRequests(NO_PAGE_REQUESTS);
 // On the Record meeting pages are a JS SPA with no transcript in the HTML: resolve them through
 // the OTR transcript API instead (src/lib/otrTranscript.ts). Everything else takes the tiered ladder.
 // LegiScan bill and roll-call pages sit behind a bot challenge: resolve them through the LegiScan
 // API instead (src/lib/legiscanEvidence.ts), every call counted against the monthly cap.
 const legiscanKey = process.env.LEGISCAN_API_KEY ?? '';
 const fetcher = withLegiscanRecords(
-  withOtrTranscripts(createPageFetcher(refusingBarred(fetchSession.fetch))),
+  withOtrTranscripts(createPageFetcher(refusingBarred(pages.guard(fetchSession.fetch)))),
   createLegiscanRecordFetcher(async (op, params) => {
     if (!legiscanKey) throw new Error('LEGISCAN_API_KEY is not set');
     return legiscanQuery(legiscanKey, op, params);
@@ -619,9 +626,9 @@ const { pushable, needsReResearch } = await verifyEvidence({
   politicianNames,
   ownSiteUrls,
   // Minnesota Revisor author lists: attribution by the member link (ruling 2026-11-19).
-  memberLinkCheck: createRevisorAuthorCheck(),
+  memberLinkCheck: createRevisorAuthorCheck(pages.guard(revisorHtml)),
   // Questionnaires and interviews that name the person once, in a heading or a speaker label.
-  headingCheck: createHeadingCheck(refusingBarred(async (url) => (await fetchRawHtml(url)).html)),
+  headingCheck: createHeadingCheck(refusingBarred(pages.guard(async (url) => (await fetchRawHtml(url)).html))),
   officialRecords,
 });
 
@@ -699,6 +706,8 @@ for (const row of [...pushable, ...needsReResearch].filter((r) => isBlankRow(r.s
       console.log(`  NOT OPENED (the site refuses us; text of ${closedPages.get(u.trim())!.bill} read instead)  ${row.stance.full_name}  ${u}`);
       return false;
     }
+    // Not asked for is not the same as gone: the blank must still name this page, or have it in --hand-opened.
+    if (NO_PAGE_REQUESTS) return true;
     const p = await fetcher(u);
     return p.ok && !isChallengePage(p.text);
   });
@@ -717,6 +726,7 @@ for (const row of [...pushable, ...needsReResearch].filter((r) => isBlankRow(r.s
   }
 }
 await fetchSession.close();
+if (NO_PAGE_REQUESTS) console.log(`NO PAGE REQUESTS: ${pages.refused.size} address(es) not asked for`);
 
 // ---------------------------------------------------------------- refresh: same value, new content (runner 2026-12-01)
 // For a pair whose target-season value already equals the proposed one, read the stored context row, its evidence and

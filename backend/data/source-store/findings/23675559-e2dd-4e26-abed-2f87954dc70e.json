@@ -660,6 +660,30 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9e50389b3611678ed4e79706c01b1bc32f27847f5104826f07c6c279c4de6177",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/79803/race/30479/election/1455",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for AZ State Representative, District 4 candidate - Pamela Carter. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/53-carter.txt",
+          "sha256": "0bf13ccbf2ff83f3baec9628249edec1b3273fca5a435b7ee5c2a48a4c6daa52"
+        }
+      }
     }
   ],
   "searches": [

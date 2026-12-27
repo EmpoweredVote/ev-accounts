@@ -2959,6 +2959,28 @@
         "fetched_at": "2026-12-24T15:36:41Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e99652bc11208c79cd4565204a024fe224bbc28269fda2bc320bd37a64ec0458",
+      "kind": "record",
+      "url": "https://legiscan.com/TN/rollcall/HB0270/id/107240",
+      "date": "2010-05-10",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-270-2009",
+      "act": "yea",
+      "motion": "Senate: passed as amended",
+      "note": "Voted Yes (20-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from the LegiScan dataset on this Mac",
+        "fetched_at": "2026-12-27T16:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
