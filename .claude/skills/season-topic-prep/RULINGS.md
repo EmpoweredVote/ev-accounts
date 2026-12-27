@@ -512,6 +512,14 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   and the bill texts, but no bill table. 13 of the 15 seats had already been agreed by two readers, so the check shows
   repeatability on clear cases, and six local seats rest on the same brief. Record: the local planning folder
   `s3-prep-abortion/stage5/blind-check/`.
+- **Retired for `fossil-fuels`** (2026-12-27, under Chris Andrews' standing yes for this topic: "you have a blanket yes for
+  basically everything except rung wording changes"): blind check run 6 agreed on 65 of 66 seats (mark 63), of which 44 of
+  45 rest on own words (mark 43) and 21 of 21 on signed papers, ordinances or a filed bill (mark 20); 13 of 13 people were in
+  no earlier run (mark 13), and 1 of 30 blanks was given a rung (limit 1). The marks were set before the reading. Two fresh
+  Opus readers, each with part of the list and the bill texts, but no bill table. Runs 1 to 5 failed; their misses led to
+  coder notes and corrected codes, not to a change of rung wording. No own-words seat was new to the checks, so run 6
+  shows repeatability after the corrections; the new people are letter signers. The one seat that missed is held.
+  Record: the local planning folder `s3-prep-fossil-fuel-policy/stage5/blind-check/run6/`.
 ### A vote on the record carries a joint seat
 - **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
   or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does
