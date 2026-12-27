@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { checkStanceRow, checkBatch, toStanceRows, PARTY_NAMES, PARTY_NOUNS_ANY_CASE, GATE_CHECK_IDS,
-  checkBlankExaminedFallback, canonicalUrl, extractInstrumentIdentifiers, canonicalizeInstrumentId, officialBillPageIdentifiers,
+  checkBlankExaminedFallback, canonicalUrl, extractInstrumentIdentifiers, canonicalizeInstrumentId, officialBillPageIdentifiers, PHOTO_PAGE_NOTE,
   type ResearchRow, type BundleTopic, type BundlePolitician } from './stanceGate.js';
 
 const SNIP = 'Representative Jane Doe voted yes on HB 1001 in 2025 because she believes every '
@@ -59,6 +59,15 @@ describe('checkStanceRow — every planted defect is caught (positive controls)'
   });
   it('snippet-too-short', () => {
     expect(ids(good, { evidence: [{ ...ev[0], snippet: 'Jane Doe voted yes on HB 1001.' }] })).toEqual(['snippet-too-short']);
+  });
+  it('a page that is now only a photo: the exact note, on a blank, on the two ruled addresses only', () => {
+    const url = 'https://prochoicecalifornia.org/endorsement/fiona-ma/';
+    const blank: ResearchRow = { ...good, value: 0, evidence_type: 'blank', blank_reason: 'direction-only', reasoning: 'These words name no rung.', source_urls: [url] };
+    const at = (row: ResearchRow, source_url: string, snippet: string) => ids({ ...row, source_urls: [source_url] }, { evidence: [{ ...ev[0], source_url, snippet }] });
+    expect(at(blank, url, PHOTO_PAGE_NOTE)).toEqual([]);
+    expect(at(blank, url, `${PHOTO_PAGE_NOTE}.`)).toContain('snippet-too-short');
+    expect(at(blank, 'https://prochoicecalifornia.org/endorsement/other/', PHOTO_PAGE_NOTE)).toContain('snippet-too-short');
+    expect(at(good, url, PHOTO_PAGE_NOTE)).toContain('snippet-too-short');
   });
   it('snippet-page-code: a snippet of page markup or of unreadable characters is not a passage', () => {
     // Hawaii hi-01 (2026-11-21): a bill text saved from Word was read raw, the placed quote was style code

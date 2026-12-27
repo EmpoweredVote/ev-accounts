@@ -101,6 +101,31 @@
         "fetched_at": "2026-12-27T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5ef9f02763848d1641258883cba1e5ab6d43e299588a71ab2961817889fa9ba4",
+      "kind": "record",
+      "url": "https://www.cga.ct.gov/2022/VOTE/H/PDF/2022HV-00065-R00HB05414-HV.PDF",
+      "date": "2022-04-19",
+      "date_precision": "day",
+      "instrument_id": "CT-HB-5414-2022",
+      "act": "yea",
+      "motion": "passage as amended, Roll Call 65",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CT House, final passage in the House, 2022-04-19: yea (tally 87–60); census gate: none. What the bill does: It lets nurse-midwives, advanced practice nurses and physician assistants provide some abortions, and protects people in Connecticut against other states' lawsuits and orders about abortion care. It keeps the state's existing line: no abortion once a fetus could survive outside the womb, except for the patient's life or health. It became Public Act 22-19.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

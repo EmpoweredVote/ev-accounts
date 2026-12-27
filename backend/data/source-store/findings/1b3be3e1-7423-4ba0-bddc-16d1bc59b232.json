@@ -41,6 +41,31 @@
         "fetched_at": "2026-12-24T12:44:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2d2a9e6be6ea952af500140db3ac6aa533a85686626e12414916c027807037cf",
+      "kind": "record",
+      "url": "https://www.nmlegis.gov/Sessions/15%20Regular/votes/HB0390HVOTE.pdf",
+      "date": "2015-03-06",
+      "date_precision": "day",
+      "instrument_id": "NM-HB-390-2015",
+      "act": "nay",
+      "motion": "final passage, RCS# 4993",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NM House, final passage in the House, 2015-03-06: nay (tally 42–26); census gate: none. What the bill does: It bans abortion of a viable fetus of 20 or more weeks, except to preserve the woman's life or physical health, or when she says the pregnancy resulted from sexual abuse, rape or incest. It did not become law.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

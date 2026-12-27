@@ -473,6 +473,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - **Reasoning text is voter-facing.** When a store fix changes a fact that seated reasoning repeats, search the
   codes for the phrase and fix each row with a guarded text-only migration (CA_0355, CA_0357), not a batch
   re-write, which would send the rows back to review.
+- 🔴 **An old source page that is only a photo now** gets the exact note "opened, only a photo now" as its passage, and only for the
+  addresses a ruling names (`PHOTO_PAGES` in `stanceGate.ts`; Chris, 2026-12-27: two addresses). The blank still needs
+  `--unverifiable-blank` when nothing else on its row verifies.
 - 🔴 **A state with no `bill-table-<xx>.json` has not been searched for votes.** Before "nothing found" stands, list the states of
   the roster that have no bill table and look for the topic's main bills there, back through each person's earlier offices
   (abortion step 31, 2026-12-26: Oklahoma had no table; two corporation commissioners stood as "nothing found" with two
@@ -480,6 +483,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   chamber's own journal, its session summary, or a veto message that quotes the bill can carry the deciding words. Set
   `version` to `other` and say in the title where the words come from.
 
+  A state WITH a table can lack an old session: Texas HB 2 of 2013, passed in a special session, was in no table and gave three
+  people an answer (abortion step 34, 2026-12-27). Look at the first year in the table against each person's first year in office.
 - **A vote stored outside the census needs its tally.** Write the tally in the note and work out the gate from it; never
   write gate `none` by default. (gun-policy step 65, 2026-12-26: 8 votes of former legislators, such as 68-0 and 92-7,
   stood as ordinary votes. No placement cited them. One explanation gave the wrong reason and was rewritten.)
@@ -839,6 +844,9 @@ prints no party by the names. Otherwise cite a LegiScan line instead. The legisl
 | TX | robots-blocked bill pages | LegiScan lane (PR #1218) |
 | UT | roll-call pages barred by robots.txt since 2026-11-23 | LegiScan copies on disk for 2025 and 2026; the official journals for earlier years, through `official-records.json` (`official-lines.ts`, tools README) |
 | OH | the vote pages print a party letter by each name; the legislature's API lists member ids only | LegiScan lines (`state_legiscan.py … --session-start odd` for sponsor pages); HB 458's 2022-12-14 House vote is not in LegiScan |
+| NE | the site's search form refuses tools; the PDFs do not | the session journal (`FloorDocs/<legislature>/PDF/Journal/r<1 or 2>journal.pdf`) for roll calls, the floor debate transcripts (`…/PDF/Transcripts/FloorDebate/r2day54.pdf`) for a senator's own words (2026-12-27). A vote to end debate is no vote on the bill |
+| GU | the passed-bill PDFs on `archives.guamlegislature.gov` hold the signed voting sheet as a scanned page | read the page as an image; the checker cannot, so the approval names the person (2026-12-27). The other Guam hosts bar our tools |
+| MT | the bill pages have a bot check; the House journals on `archive.legmt.gov` are open | the journal, which prints the speaker as "Mr. Speaker": cite the first day's journal, which names who was elected (2026-12-27) |
 | US | House: the Clerk XML prints a party by each name; Senate: senate.gov blocks a fresh fetch | House: Clerk XML lines; Senate: LegiScan lines (`federal-votes.ts`, below) |
 
 Steps:
