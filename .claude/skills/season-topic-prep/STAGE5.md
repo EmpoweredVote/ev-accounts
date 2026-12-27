@@ -216,6 +216,13 @@ roll call whole with the Clerk's XML, then file the acts. Also:
 - 🔴 **Before "nothing found" stands, run `database-acts.ts --codes <stage5>/codes --words "<wide regex>" --out <tsv>`** (tools README). It lists the votes and
   sponsorships of those people on every bill in our database whose title holds the words, also bills the store never had. On abortion (2026-12-27) people stood as
   "nothing found" beside such acts, among them sponsors of a state's ban without exceptions. It reads titles: read the bill before it places anybody.
+- 🔴 **Read what was voted on, not only the bill.** The tool prints the motion in brackets. On abortion (2026-12-27) some votes on a bill's page were on a motion:
+  "Challenge the Chair", "Table remaining legislation", "Withdraw from Committee", or somebody's amendment. Such a vote says nothing about the bill's text by itself.
+  The reverse happens too: Idaho prints its final passage as "Rules Suspended … read in full as required". Look at the tally and the bill's history when the words are unclear.
+- 🔴 **"Has votes, but they name no limit" is a result only after the text of each bill was read.** A label taken from a title hid two bills that change a ban itself. Look
+  the bill up in the topic's own ruling table first: one bill had an answer there, marked "no counted act", because the votes were loaded later. Run the match again for
+  every ruled bill with no counted act whenever votes are loaded.
+- **These people need reading, not searching.** Do not send them to the web search again: open the stored votes, sponsorships and saved pages, then place or explain them.
 - **An official sponsor list can stand beside the bill, not on it.** One state prints late co-sponsors in a separate PDF on the bill's page. Match its names by district.
 - **Read what the older seasons cite before you write "only No votes".** The first dry run lists it under "OLDER SEASON PLACED THEM": one candidate with 12 No votes had spoken about drilling in 2026 interviews.
 
@@ -1539,7 +1546,7 @@ cannot confirm (`below-threshold`), in this order:
 - 🔴 **Read everything the page says about the person, not only the quote.** On 2026-12-26 the page of a confirmed quote also
   reported an older, stricter signed form that three searches had missed. Give both acts to the blind readers.
 - **Quote seen, and still not confirmable:** `approve-batch.ts --hand-checked "Name" --hand-quote "Name" "exact words"`. Always
-  give the words: the profile prints them. Without them it stores and prints "Quote checked". Either way
+  give the words: the profile prints them. For a roll call give "House roll call N (year), <bill>, <motion>: <Name> (<ST>) voted <X>."; for a bill, its deciding sentence. Without them it stores and prints "Quote checked". Either way
   write in the TRAIL that Claude opened the page, when, and under which yes.
 - 🔴 **Barred by robots, refused, or a sign-in or human check:** do not try another way. Put it on the list below, hold only
   what rests on that page, and go on. Never ask Chris page by page: the list goes out once, when the topic is done.

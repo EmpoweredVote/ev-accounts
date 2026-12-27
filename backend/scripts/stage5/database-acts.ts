@@ -6,6 +6,7 @@
  *
  * Why: on abortion (step 37, 2026-12-27) people stood as "nothing found" with votes on abortion bills in our own database:
  * nobody had put those bills in the store. Titles only, so use wide words, and read the bill before it places anybody.
+ * Each vote shows its motion: a vote on a motion about the bill is not a vote on the bill.
  * One row per person and bill. `on_file` names a stored act of that person on a bill of the same state and number, at most two
  * years apart; an act without a date is matched on state and number alone. Reads only; writes the TSV.
  * Exit 0: nothing new; 1: acts not on file; 2: nothing could be examined.
@@ -24,6 +25,9 @@ export interface ActRow { politician_id: string; bill: DbBill; acts: string[]; d
 
 /** 'H.B. 0481' and 'HB-481' are one bill. */
 export const billKey = (n: string): string => n.toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/([A-Z])0+(?=\d)/g, '$1');
+
+/** A vote on a bill's page can be on a motion ("Challenge the Chair"): the row must show what was voted on. */
+export const voteAct = (position: string, question: string | null): string => `vote ${position} [${(question ?? '').replace(/\s+/g, ' ').trim() || 'motion not stated'}]`;
 
 /** The stored instrument ids start with the state's letters; the database holds its name ('idaho', 'federal'). */
 export function sameBill(instrumentId: string, findingDate: string, bill: DbBill, date: string, code: string): boolean {
@@ -70,8 +74,8 @@ async function main(argv: string[]): Promise<number> {
       where p.id = any($1::uuid[]) and exists (select 1 from essentials.legislative_politician_id_map m where m.politician_id = p.id)`, [people])).rows.map((r) => [r.id, r.n]));
     const legislators = [...names.keys()]; const ids = bills.map((b) => b.id); const acts: DbAct[] = [];
     for (let i = 0; i < legislators.length; i += 60) {
-      acts.push(...(await db.query<DbAct>(`select politician_id::text, bill_id::text, 'vote ' || position as act, coalesce(to_char(vote_date, 'YYYY-MM-DD'), '') as date
-        from essentials.legislative_votes where politician_id = any($1::uuid[]) and bill_id = any($2::uuid[])`, [legislators.slice(i, i + 60), ids])).rows);
+      acts.push(...(await db.query<DbAct & { question: string | null }>(`select politician_id::text, bill_id::text, position as act, vote_question as question, coalesce(to_char(vote_date, 'YYYY-MM-DD'), '') as date
+        from essentials.legislative_votes where politician_id = any($1::uuid[]) and bill_id = any($2::uuid[])`, [legislators.slice(i, i + 60), ids])).rows.map(({ question, ...a }) => ({ ...a, act: voteAct(a.act, question) })));
     }
     acts.push(...(await db.query<DbAct>(`select politician_id::text, bill_id::text, 'cosponsor' as act, '' as date from essentials.legislative_bill_cosponsors
       where politician_id = any($1::uuid[]) and bill_id = any($2::uuid[])
