@@ -22,6 +22,15 @@ describe('page_window', () => {
     [['loop', 'list.tsv']],
     [['open', '01', 'https://example.org/a', '--out', '/tmp/x', ...FOR, '--all', 'yes']],
   ])('refuses %j', (args) => { expect(() => parseArgs(args)).toThrow(); });
+  it('reads a search on a council page', () => {
+    expect(parseArgs(['search', 's1', 'https://x.legistar.com/Legislation.aspx', '--words', 'oil drilling', '--year', 'All Years', '--out', '/tmp/x'])).toMatchObject({ cmd: 'search', words: 'oil drilling', year: 'All Years' });
+  });
+  it.each([
+    [['search', 's1', 'https://x.legistar.com/Legislation.aspx', '--out', '/tmp/x']],
+    [['search', 's1', 'https://x.legistar.com/Calendar.aspx', '--words', 'oil', '--out', '/tmp/x']],
+    [['search', 's1', 'https://x.legistar.com/Legislation.aspx', '--words', 'oil', '--out', 'relative']],
+    [['open', '01', 'https://example.org/a', '--out', '/tmp/x', ...FOR, '--words', 'oil']],
+  ])('refuses the search %j', (args) => { expect(() => parseArgs(args)).toThrow(); });
   it('writes the manifest line saved_pages.py takes', () => {
     expect(manifestLine('/tmp/x/01.txt', { people: `${ID}, ${ID}`, topic: 'guns' }, 'https://example.org/a', '2026-12-27')).toBe(`/tmp/x/01.txt\thttps://example.org/a\t${ID} ${ID}\tguns\topened in a visible browser window (page_window.cjs)\t2026-12-27\n`);
   });
