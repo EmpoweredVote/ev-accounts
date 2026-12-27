@@ -1,6 +1,31 @@
 {
   "politician_id": "24df4659-4772-541f-9b5d-4fd45b54956b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0e7e7f9a6dbe650c84cf0d217c46c847eacfa7728c0d4a3e2fb83f8aa0e6d50e",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/91892/race/34636/election/1499",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Under what circumstances should an elective abortion be allowed? possibly for Rape but I would need to consider [...] Human life deserves legal protection from conception until natural death. Strongly Agree",
+      "note": "Own answers as a candidate for the Tennessee House in 2026 to the printed questionnaire of a voter guide. The candidate's own answer stands after each printed question or statement. Page opened with Chris present.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 43 (own words on pages opened with Chris present)",
+        "fetched_at": "2026-12-27T22:29:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/pages-opened-2026-12-27b/14147-tn-ivg-keenan.txt",
+          "sha256": "974682db1c5cef9874b227ba7d37a97c991141cb0c465df7200c1402f51fe4d1"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
