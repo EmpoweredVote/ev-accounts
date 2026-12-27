@@ -1,6 +1,27 @@
 {
   "politician_id": "5bb5d331-0830-5606-8cd2-02d4be75a4ad",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d8ef0f633c465b08119ad626e7fe792f261b229365b6ad0b9427e5b146ae249f",
+      "kind": "own-words",
+      "url": "https://gregvetterfornd.com/#priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Defending pro-life values",
+      "note": "Own campaign website as a candidate for the North Dakota House, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

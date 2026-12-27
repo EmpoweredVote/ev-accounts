@@ -166,7 +166,13 @@ It reads the shared copy (`essentials.bill_text_documents`, CA_0776) and downloa
 `curl` or WebFetch a bill, and never call LegiScan `getBillText`. `marks: NOT KNOWN` never means "no changes". Rules:
 `.claude/skills/season-topic-prep/SOURCE-STORE.md` § "Bill texts".
 
-Need council, county or school-board minutes or packets? Ask `npm run local-record:documents --prefix backend -- --scopes` first (same file, § "Local votes and documents").
+## Web pages read for research: one private store
+
+🔴 Before a web search about a person: `npm run page --prefix backend -- find --words "<regex>" --person <id>`. Save every page with
+`npm run page --prefix backend -- save --url <address> --topic <key> --people <id>`, never with a script of your own. Cite the original
+address, never our copy. Rules: `.claude/skills/season-topic-prep/SOURCE-STORE.md` § "Web pages".
+
+Need council, county or school-board minutes or packets? Ask `npm run local-record:documents --prefix backend -- --scopes` first (`SOURCE-STORE.md`, § "Local votes and documents").
 
 ## Compass chairs are five distinct stances, not a polarity rating
 

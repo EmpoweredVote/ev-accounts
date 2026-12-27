@@ -155,7 +155,7 @@ shows markup, also keep the rendered page images (`pdftoppm -png`) as saved copi
 `stage1/raw/`) and reference them from the store by path and SHA-256 (`shasum -a 256 <file>`), in
 `provenance.saved_copy`. A later reader finds the copy by its hash.
 
-## Web pages: one list for every topic
+## Web pages: one private store for every topic
 
 Chris Andrews, 2026-12-26: "we want this to be available to other topics". A page saved for one topic often answers another:
 a voter guide questionnaire asks about ten topics at once.
@@ -164,21 +164,37 @@ a voter guide questionnaire asks about ten topics at once.
   1,500 people, no model):
 
   ```bash
-  python3 -I scripts/stage5/saved_pages.py find --words "<regex>" --people <file of ids> --out <stage5>/saved-page-hits.tsv
+  npm run page -- find --words "<regex>" --people <file of ids> --out <stage5>/saved-page-hits.tsv
   ```
+
+  It asks the store in Supabase (CA_0799), so it works on any computer. `the store did not answer` in its output means that
+  only this computer's lists were searched: run it again before you write "nothing found".
 
   A hit only shows that the words stand on a page saved for this person. Read the page: who says it, and is it this person?
   Pages that have the words and name nobody go to `<out>.nobody.tsv`: match them by the name on the page or in the address.
-- **Save each page as two files with one name:** `.html`, the whole page as it came (the proof), and `.txt`, its text with
+- 🔴 **Save every page with one command**, script or session:
+  `npm run page -- save --url "<address>" --topic <key> --people "<ids>"` (`--nobody` when it is about no one; `--urls <file>` for a
+  list, one `address<TAB>ids` a line). It asks the robots file, waits between pages of one site, keeps the page on this computer
+  with its address and date, and sends it to the store. If the store does not answer, the page waits and goes with the next `save`
+  or `npm run page -- sync`. A script of your own calls `saved_pages.keep(...)` for what it saved.
+  `pagesOneDoor.test.ts` fails when a script in the repo saves pages another way.
+- **A page without an address is refused,** and one from a site that bars us is never opened by the command.
+- 🔴 **Cite the original address, always.** Our copy is private, for research and proof: never link it, never show it to a voter.
+  `npm run page -- link --write` adds the pointer `provenance.saved_copy` to each finding whose words stand on our copy; the
+  finding's `url` does not change. Run it (with `--people <file>`) before the commit of new findings.
+- **A topic does not close while a page is missing:** `npm run page -- check --topic <key>` exits 1 while a page waits, a list line
+  is not in the store, or a new page file has no address. `check-explained.ts` runs it.
+- **A page you saved in the browser is two files with one name:** `.html`, the whole page as it came (the proof), and `.txt`, its text with
   `Address:` and `Opened:` lines (for reading). For a PDF keep the PDF and the `.txt`. No screenshots: they cannot be
   searched and cost tokens at every look. Files stay in the topic's research folder, never in the repo: the repo is public,
   and the pages belong to others.
-- **Add every page a person saved or a session opened with the runner:** `saved_pages.py add --manifest <tsv>`. Name
+- **Then hand it over:** `npm run page -- save --manifest <tsv>` (columns `file url people topic how date`). Name
   **everybody** the page speaks for, by id: all signers of a letter, all candidates of a questionnaire.
 - **Store what the page answers on every topic**, not only yours: one finding per answer, with that topic's key. Leave the
   coding to that topic.
-- Pages that scripts saved come into the list with the scan in `.planning/research/person-pages` (its README). Run the scan
-  again when a topic's search is done.
+- Pages that older scripts saved came in with the scan in `.planning/research/person-pages` (its README), then
+  `npm run page -- sync --lists`. About 10,000 files had no address in any record and could not go in.
+- Some pages are kept and never found: sites that bar us and VOTE411 (`usable = false`). A copy is not permission to use it.
 
 ## One-time import of the pilots
 

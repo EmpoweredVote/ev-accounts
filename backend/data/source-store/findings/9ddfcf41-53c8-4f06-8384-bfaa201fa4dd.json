@@ -592,6 +592,28 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2e1d0a688a3c7b3a9cf240de78083472f87be9cf49477111632a03a0829a2d34",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb347/02_PH/pdf/",
+      "date": "2026-11-18",
+      "date_precision": "day",
+      "passage": "except when there is a medical emergency, an elective abortion shall be performed or induced only if all of the following conditions are satisfied: (1) At least twenty-four hours prior to the performance or inducement of the abortion, a physician meets with the pregnant woman",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of House Bill 347 in the Senate, 22 to 9",
+      "note": "Voted yes on House Bill 347 in the Senate on 2026-11-18 (22 to 9), which requires a talk with a doctor at least 24 hours before an abortion, except in a medical emergency.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

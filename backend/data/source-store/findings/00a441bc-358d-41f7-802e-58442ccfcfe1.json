@@ -1,6 +1,27 @@
 {
   "politician_id": "00a441bc-358d-41f7-802e-58442ccfcfe1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e0bfe1abaaf9ec2595611cbb930637536a06122fcd57b3ad937be90600c2a398",
+      "kind": "own-words",
+      "url": "https://www.pereaforassembly.com/news/latinas-lead-ca-endorses-annalisa-perea-for-state-assembly",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Their mission to uplift Latina leadership and champion critical issues like equal pay and reproductive rights is a mission I am proud to carry forward",
+      "note": "Own words as a candidate for the California Assembly, on the campaign website, about the support of a women's group.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

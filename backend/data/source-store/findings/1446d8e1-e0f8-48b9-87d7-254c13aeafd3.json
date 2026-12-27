@@ -1,6 +1,27 @@
 {
   "politician_id": "1446d8e1-e0f8-48b9-87d7-254c13aeafd3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "cd4489c7a55f834f0ae49a8fd1647d5263fe8770e262d555ec68b54406b26096",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/1172025-democratic-candidate-for-governor-rob-sand-ljldhd",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I'm, in general a supporter of reproductive freedom. I think that the six-week abortion ban goes too far. [...] I can't unilaterally repeal a six-week ban, but I can stop us from making it worse.",
+      "note": "Said on a public television program as a candidate for governor of Iowa.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

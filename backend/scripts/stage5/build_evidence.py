@@ -349,3 +349,10 @@ if menus:
     print(len(menus), 'page(s) where only a menu names the person: that passage is never published. Check the quote verifies, or approve with --hand-quote:')
     for n, u in menus: print('  ', n, u)
 print('edits', len(edits), 'rows', len(out), 'snippets', len(ev), 'missing', len(miss))
+# The cited pages go to the shared store of saved pages with their address (saved_pages.py); they are sent with its next save or sync.
+import saved_pages  # noqa: E402
+_pid = {v: k for k, v in bname.items()}; _cited = {}
+for x in ev:
+    p = f"{B}/pages/{hashlib.sha1(x['source_url'].encode()).hexdigest()}.txt"
+    if os.path.exists(p): _cited.setdefault((p, x['source_url']), (set(), set())); _cited[p, x['source_url']][0].add(_pid.get(x['full_name'], '')); _cited[p, x['source_url']][1].add(x['topic_key'])
+for (p, u), (who, topics) in _cited.items(): saved_pages.keep([(p, u, who)], topics, 'the text of a cited page (or of its archive.org copy), read by build_evidence.py')

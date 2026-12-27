@@ -1,6 +1,27 @@
 {
   "politician_id": "0f129b47-3ef0-405f-89c4-70b3c697b079",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6c18cd52fbc098d421357c4718040d6798bb55014355d8c23ba8e6248b884f19",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Helena_Foulkes",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "protect a woman’s right to choose",
+      "note": "Own answer as a candidate for governor of Rhode Island in 2022 to a survey of Ballotpedia.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

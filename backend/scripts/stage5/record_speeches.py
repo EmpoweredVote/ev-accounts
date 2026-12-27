@@ -20,12 +20,19 @@ A lead list, never a result: read the whole turn, then use blind readers. Two tr
   - INSERTED: words set in by five spaces or more are a letter, an article or a bill put in the Record, not speech.
 """
 import argparse, collections, concurrent.futures as cf, html, json, os, re, sys, time, unicodedata, urllib.request as U
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # -I drops the script dir
+import page_scan, saved_pages  # noqa: E402
 
 LABEL = re.compile(r"\n {1,4}(?:((?:Mr|Mrs|Ms|Miss|Dr)\.? (?:(?:Manager|Counsel) )?(?:(?:[A-Z]\.|[A-Z][A-Za-z]{0,3}[A-Z'’\-]{2,}|[A-Z'’\-]{2,}) )*"
                    r"(?:[A-Z][A-Za-z]{0,3})?[A-Z'’\-]{2,}(?: (?:of|from) [A-Z][A-Za-z ]+?)?)|The (?:[A-Za-z]+ )?(?:PRESIDING OFFICER|SPEAKER|PRESIDENT|CHAIR|CLERK)"
                    r"(?: pro tempore)?(?: \([^)]*\))?)\. ")
 ascii_ = lambda s: unicodedata.normalize('NFD', s).encode('ascii', 'ignore').decode()
 key = lambda s: re.sub(r'[^A-Z]', '', re.sub(r'^(MR|MRS|MS|MISS|DR)\b\.?', '', ascii_(s).upper()))
+
+def page_topics(out):
+    """The topic of the research folder `out` lies in, or none."""
+    m = re.search(r'/research/([^/]+)/', os.path.realpath(out) + '/')
+    return [page_scan.topic_of(m[1])] if m else []
 
 def url(g): return f'https://www.govinfo.gov/content/pkg/{g[:15]}/html/{g}.htm'
 
@@ -104,6 +111,11 @@ def main():
         if os.path.exists(f + '.htm') and os.path.exists(f + '.xml'):
             for i, r in find(g, d, open(f + '.htm', encoding='utf-8', errors='replace').read(), open(f + '.xml', encoding='utf-8', errors='replace').read(), people, axis): P[i].append(r)
     json.dump(P, open(a.out + '/turns.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False); rows = [r for v in P.values() for r in v]
+    who = collections.defaultdict(set)
+    for pid, v in P.items():
+        for r in v: who[r['url']].add(pid)
+    kept = saved_pages.keep([(f'{a.out}/pages/{g}.htm', url(g), who[url(g)]) for g in hits if who[url(g)]], page_topics(a.out), 'Congressional Record page, fetched by record_speeches.py', 'record')
+    print(f'{kept} pages with words of these people go to the store of saved pages with its next save or sync')
     print(f'pages {len(hits)}, people with words {len(P)} of {len(people)}, turns {len(rows)}, CHECK SPEAKER {sum(r["check_speaker"] for r in rows)}, INSERTED {sum(w["inserted"] for r in rows for w in r["words"])}')
     for b in bad[:10]: print('FAILED', b)
     sys.exit(1 if bad else 0)

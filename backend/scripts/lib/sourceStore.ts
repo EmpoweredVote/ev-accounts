@@ -426,9 +426,13 @@ export function mergeFindings(prev: PersonFindings, next: PersonFindings): Perso
       const win = time(n.provenance.fetched_at) >= time(o.provenance.fetched_at) ? n : o;
       const gates = { ...o.gate_by_topic, ...n.gate_by_topic };
       // A newer copy that found no date does not erase one we know (2026-12-27: a search copy blanked a year).
-      const dated = win.date ? win : win === n ? o : n;
+      const other = win === n ? o : n;
+      const dated = win.date ? win : other;
+      // Same id, same words: the pointer to our saved copy still holds when the newer copy came without one.
+      const saved_copy = win.provenance.saved_copy ?? other.provenance.saved_copy;
       return {
         ...win,
+        provenance: { ...win.provenance, ...(saved_copy ? { saved_copy } : {}) },
         date: dated.date,
         date_precision: dated.date_precision,
         topic_keys: [...new Set([...o.topic_keys, ...n.topic_keys])],

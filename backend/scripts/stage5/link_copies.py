@@ -1,0 +1,92 @@
+"""link_copies.py: give a finding a pointer to our private copy of its page. The body of `saved_pages.py link`.
+
+`url` stays the original address and is all a voter ever sees. The pointer is provenance.saved_copy = {path: "saved-pages/<sha256>",
+sha256}: the file in the private store (CA_0799) that proves the words when the site changes. It is written only when the
+finding's own passage stands on that copy, word for word apart from punctuation and spacing; an ellipsis parts it into pieces
+that must all be there, in order. A finding without a passage gets none: nothing would show that the copy holds what it says.
+Runs again at any time: a finding that has a pointer is left alone. It opens no web page."""
+import collections, json, os, re, sys, unicodedata
+import multiprocessing
+import page_store as ps
+
+
+def flat(t): return ' '.join(re.sub(r'[^\w]+', ' ', unicodedata.normalize('NFKC', t).lower().replace('\u2019', '').replace("'", '')).split())
+
+
+def pieces(passage): return [p for p in (flat(x) for x in re.split(r'\u2026|\.\s?\.\s?\.|\[[^\]]*\]|\s/\s', passage)) if p]
+
+
+def stands(want, text):
+    """Every piece, in order, on word borders; and enough words to prove anything."""
+    at, t = 0, f' {text} '
+    if sum(len(p.split()) for p in want) < 4: return False
+    for p in want:
+        i = t.find(f' {p} ', at)
+        if i < 0: return False
+        at = i + len(p) + 1
+    return True
+
+
+def look(job):
+    """(sha256, [finding keys whose passage stands on this copy])"""
+    sha, path, text, wants = job
+    if text is None:
+        try:
+            with open(path, 'rb') as f: b = f.read()
+        except OSError: return sha, None
+        if ps.sha(b) != sha: return sha, None
+        text = ps.page_text(b)
+    t = flat(text)
+    return sha, [k for k, w in wants if stands(w, t)]
+
+
+def dump(d): return json.dumps(d, ensure_ascii=False, indent=2) + '\n'
+
+
+def link(research, folder, store, people=None, write=False, report=None):
+    copies = collections.defaultdict(list)
+    for h in store.held():
+        if h[8]: copies[h[0]].append((h[6], h[2], h[4]))
+    n, todo, where, lost = collections.Counter(), collections.defaultdict(list), {}, []
+    for name in sorted(os.listdir(folder)):
+        if not name.endswith('.json') or people and name[:-5] not in people: continue
+        with open(os.path.join(folder, name), encoding='utf-8') as f: d = json.load(f)
+        for x in d['findings']:
+            k = (name, x['id']); n['findings'] += 1
+            if x['provenance'].get('saved_copy'): n['had a copy'] += 1; continue
+            c = copies.get(ps.address_key(x['url'])); own = x['kind'] == 'own-words'
+            if not c: n['own words, page not in the store' if own else 'other, page not in the store'] += 1; lost.append((name[:-5], x['kind'], ','.join(x['topic_keys']), x['url'], 'page not in the store')); continue
+            if not x.get('passage'): n['no passage to compare'] += 1; continue
+            n['to compare'] += 1; w = pieces(x['passage'])
+            for day, sha, local in c: todo[sha].append((k, w)); where[sha] = local
+            lost.append((name[:-5], x['kind'], ','.join(x['topic_keys']), x['url'], k))
+    day = {sha: d for c in copies.values() for d, sha, _ in c}; found = {}
+    def take(got):
+        for sha, ks in got:
+            for k in ks or []:
+                if k not in found or (day[sha], sha) > (day[found[k]], found[k]): found[k] = sha
+        return [s for s, ks in got if ks is None]
+    with multiprocessing.get_context('spawn').Pool(6) as pool:
+        away = take(list(pool.imap_unordered(look, [(s, os.path.join(research, where[s] or '-'), None, w) for s, w in todo.items()], 20)))
+        for i in range(0, len(away), 200):   # not on this computer, or changed here since: read from the store
+            t = store.texts(away[i:i + 200]); take(pool.map(look, [(s, None, t.get(s) or '', todo[s]) for s in away[i:i + 200]]))
+    n['pointer'] = len(found); n['words not on our copy'] = n['to compare'] - len(found)
+    odd = []
+    for name in sorted({k[0] for k in found}) if write else []:
+        p = os.path.join(folder, name)
+        with open(p, encoding='utf-8') as f: raw = f.read()
+        d = json.loads(raw)
+        if dump(d) != raw: odd.append(name); continue   # never reformat a file: only the pointers may change
+        for x in d['findings']:
+            s = found.get((name, x['id']))
+            if s and not x['provenance'].get('saved_copy'): x['provenance']['saved_copy'] = {'path': f'saved-pages/{s}', 'sha256': s}
+        with open(p + '.tmp', 'w', encoding='utf-8') as f: f.write(dump(d))
+        os.replace(p + '.tmp', p)
+    if report:
+        with open(report, 'w', encoding='utf-8') as f:
+            print('politician_id\tkind\ttopics\turl\twhy', file=f)
+            for *a, why in lost:
+                if isinstance(why, str) or why not in found: print('\t'.join([*a, why if isinstance(why, str) else 'the words are not on our copy']), file=f)
+    for k, v in n.most_common(): print(f'{v:8} {k}')
+    if odd: print(f'{len(odd)} files are not in our usual layout and were left alone:', odd[:5], file=sys.stderr)
+    return 1 if odd else 0

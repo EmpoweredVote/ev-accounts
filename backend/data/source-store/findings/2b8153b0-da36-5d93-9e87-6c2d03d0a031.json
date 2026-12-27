@@ -1,6 +1,27 @@
 {
   "politician_id": "2b8153b0-da36-5d93-9e87-6c2d03d0a031",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3053a783991d1095fff23d1452a5b191302b9a9d460b4244de908287b1256c3b",
+      "kind": "own-words",
+      "url": "https://votekennycody.com/#:~:text=push%20for%20anti%2Dabortion%20policy%20to%20protect",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "push for anti-abortion policy to protect the unborn",
+      "note": "Own campaign website as a candidate for the Tennessee House, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,27 @@
 {
   "politician_id": "9ca10c26-ee2c-4d57-89b2-6e1032ffa718",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9c2ba3a4cb613688be560f37aab048b8b1feaed6e67711b4f38bb49594b335c3",
+      "kind": "own-words",
+      "url": "https://www.ichooselife.org/Data/FinalVotersGuide-2.pdf?Revision=LPV&Timestamp=Gq6VbJ",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "19. Under what circumstances do you believe abortion should be legal? (Treatment for a mother's life threatening illness that unintentionally results in the death of the baby is not considered an abortion.) Mark all that apply. [...] A. Abortion should never be legal. [...] District 3 Nathan Hartman Y Y Y Y Y Y Y Y Y Y Y Y Y Y Y Y Y Y A Y",
+      "note": "Own answers as a candidate for city council in 2023 to the printed survey of an advocacy group. The table prints one answer for each of 20 questions, in order; the nineteenth answer is A. Question 19: \"Under what circumstances do you believe abortion should be legal? (Treatment for a mother's life threatening illness that unintentionally results in the death of the baby is not considered an abortion.) Mark all that apply. [...] A. Abortion should never be legal. B. Rape and/or incest. C. If the child is determined to have a mental or physical disability or for sex selection. D. Abortion should be legal in all cases.\"",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

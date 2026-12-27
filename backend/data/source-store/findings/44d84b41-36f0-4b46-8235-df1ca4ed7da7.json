@@ -1,6 +1,27 @@
 {
   "politician_id": "44d84b41-36f0-4b46-8235-df1ca4ed7da7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "777473cd72f3ee2bfc7310791deb386a467acf96d38a2bf9d754c203153da3a6",
+      "kind": "own-words",
+      "url": "https://static1.squarespace.com/static/612e5ce9a0a4c6733f4a0c7c/t/6ac94d3058cf2d5e49987623/1791577392080/OFC+VG+2026+GENERAL+STATEWIDE.pdf",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "1. Life. Do you support a law in Oregon restricting abortion with exceptions only for rape, incest, and the life of the mother? [...] Cristian Salgado (503) 746-3952 YES* YES* YES* YES YES* YES YES*",
+      "note": "Own answer as a candidate for the city council of Hillsboro in 2026 to the printed questionnaire of an advocacy group's voter guide. The guide prints one YES or NO for each question. One star means that the candidate added a comment; two stars mean that the candidate did not answer and the group filled in a position. The first answer after the name, printed here without two stars, is to question 1: \"Life. Do you support a law in Oregon restricting abortion with exceptions only for rape, incest, and the life of the mother?\"",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

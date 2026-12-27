@@ -1,6 +1,27 @@
 {
   "politician_id": "9ccb7b09-1345-4fe8-ab3e-f310a01ec5ae",
-  "findings": [],
+  "findings": [
+    {
+      "id": "75babef26faa7f643a33ef0b3c03b0c7315e275581e4f19cb6da236f3cf77920",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Myrna_Munoz",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "protection of reproductive freedom and gender-affirming care (reproductive healthcare saved my life when I had a miscarriage) [...] protect reproductive and gender-affirming care",
+      "note": "Own answer as a candidate for the Oregon Senate in 2026 to a survey of Ballotpedia.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

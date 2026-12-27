@@ -49,8 +49,11 @@ stage starts, never before, and do not work a stage from this card alone.
 - 🔴 **A state or federal bill's text comes from one command, never a page fetch or a `curl`:**
   `npm run bill-text --prefix backend -- get <bill> --out <abs dir>` ([SOURCE-STORE.md](SOURCE-STORE.md) "Bill texts").
   It reads our saved copy first and saves what it downloads, so the next topic makes no request.
-- For any other document (an ordinance, minutes, a policy): one `curl` of one known document URL (then `pdftotext`, or `pdftoppm` to read
-  strike-through) is fine when the fetch tool returns a binary PDF or an iframe. A blocked portal is a gap, never
+- **For any other page or document** (a news story, a campaign page, an ordinance, minutes): `npm run page --prefix backend --
+  save --url "<address>" --topic <key> --people "<ids>"` (or `--nobody`). It asks the robots file, fetches the page once, keeps it
+  with its address and date, sends it to the store every topic reads, and prints the text file to read (`pdftoppm` the kept PDF
+  for strike-through). Never a `curl` of your own: a page saved without its address is lost to everyone else. Rules:
+  [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages". A blocked portal is a gap, never
   "none". Record it in the store's `dead-ends.jsonl`.
 - **Dry mode** (research only, or a test run of this skill) stops at Stage 4 yes #1, before the slot reservation.
   Write the source store as a staging copy (`--root <research folder>/<stage>/store-staging`), merged later with

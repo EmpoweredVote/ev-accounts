@@ -1,6 +1,27 @@
 {
   "politician_id": "49b231aa-1fb6-4b06-a448-f566b50dc7df",
-  "findings": [],
+  "findings": [
+    {
+      "id": "500aafa5bfd9d963e989780bc850ec5f855cd79aaac208c6216942e5d9959319",
+      "kind": "own-words",
+      "url": "https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-3-2026-primary/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We protect the right to an abortion.",
+      "note": "Own answer as a candidate for the Washington House in 2026 to the questionnaire of a news site.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

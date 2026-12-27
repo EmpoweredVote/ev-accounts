@@ -1,6 +1,27 @@
 {
   "politician_id": "e6dd6eae-3c26-589d-a546-983c72048dc7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0853bf694657f216f74c0bcae876b8d59babb4b112eda805302d5ccf0e624fe2",
+      "kind": "own-words",
+      "url": "https://www.votejessicameans.com/copy-of-jessica-s-record",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "She supports: The right to life",
+      "note": "Own campaign website as a candidate for the Tennessee House, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
