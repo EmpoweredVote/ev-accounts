@@ -14096,6 +14096,21 @@ def check_unread_pages_check_finds_nothing_found_beside_an_unread_page(t):
 
 
 @check
+def check_unread_pages_check_with_wide_words_reaches_the_low_priorities(t):
+    """2026-12-27: `list` ran with narrow words, and 433 pages with the topic's own name in the title stood at priority 2 or 3, where `check` did not look."""
+    os.makedirs(f'{t}/codes'); tsv = f'{t}/u.tsv'; H = 'n priority state who title date why_not_read url result note ids'.split(); A = 'a' * 36
+    json.dump(dict(outcome='no-stance'), open(f'{t}/codes/{A}.json', 'w'))
+    R = [('3', 'Ann on bike lanes', 'https://p.com/1', ''), ('2', 'Voter guide', 'https://p.com/bike-lanes/2', ''), ('3', 'A parade', 'https://p.com/3', ''),
+         ('3', 'Bike lanes', 'https://ballotpedia.org/4', ''), ('3', 'Bike lanes', 'https://p.com/5', 'nothing')]
+    with open(tsv, 'w', newline='') as h:
+        w = csv.DictWriter(h, H, delimiter='\t', restval=''); w.writeheader(); w.writerows(dict(n=n, priority=p, title=x, url=u, result=r, ids=A) for n, (p, x, u, r) in enumerate(R, 1))
+    go = lambda *more: run('unread_pages.py', 'check', tsv, '--codes', f'{t}/codes', *more, ok=False)
+    p = go(); assert p.returncode == 0, p
+    p = go('--words', 'bike lanes?'); assert p.returncode == 1 and re.findall(r'row (\d)', p.stdout) == ['1', '2'], p
+    p = go('--words', ' '); assert p.returncode == 2, p
+
+
+@check
 def check_unread_pages_asks_for_the_sister_pages_of_a_voter_guide(t):
     """2026-12-26: the guide page of one race held an answer; its pages for other races held the answers of 8 more people, 6 of them filed as "nothing found"."""
     os.makedirs(t, exist_ok=True); tsv = f'{t}/u.tsv'; H = 'n priority state who title date why_not_read url result note ids'.split()

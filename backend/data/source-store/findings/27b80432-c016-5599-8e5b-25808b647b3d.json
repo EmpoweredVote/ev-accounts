@@ -21,6 +21,56 @@
         "fetched_at": "2026-12-24T09:36:53Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "05c8e8d02772d4aee684d293c2151965a5ead42d23f68017c46392fb6ed1cff4",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Hrollcal/0378.PDF.pdf",
+      "date": "2011-03-30",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1210-2011",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading, 2011-03-30: yea (tally 72–23); census gate: none. What the bill does: It bans abortion from viability or 20 weeks after fertilization, whichever comes first, with an exception for serious health risks. It became law.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 37 (the \"nothing found\" group checked again)",
+        "fetched_at": "2026-12-27T16:57:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a4bed9663423a1f59778c71be7c6e377efa5a45e955f0e080be6479701196d96",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Hrollcal/0684.PDF.pdf",
+      "date": "2011-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1210-2011",
+      "act": "yea",
+      "motion": "House concurred in Senate amendments",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House concurred in Senate amendments, 2011-04-27: yea (tally 66–32); census gate: none. What the bill does: It bans abortion from viability or 20 weeks after fertilization, whichever comes first, with an exception for serious health risks. It became law.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 37 (the \"nothing found\" group checked again)",
+        "fetched_at": "2026-12-27T16:57:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

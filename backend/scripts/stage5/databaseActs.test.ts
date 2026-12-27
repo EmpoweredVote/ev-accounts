@@ -1,0 +1,30 @@
+import { describe, expect, it } from 'vitest';
+import { STATE_CODES, actRows, billKey, sameBill, type DbAct, type DbBill } from './database-acts.js';
+
+const bill = (id: string, jurisdiction: string, number: string): DbBill => ({ id, jurisdiction, number, title: 't' });
+const vote = (politician_id: string, bill_id: string, date: string): DbAct => ({ politician_id, bill_id, act: 'vote yea', date });
+
+describe('database-acts', () => {
+  it('writes a bill number one way', () => {
+    expect(['H.B. 0481', 'HB-481', 'hb481'].map(billKey)).toEqual(['HB481', 'HB481', 'HB481']);
+    expect(billKey('HB 100')).toBe('HB100');
+  });
+  it('knows every state by the name the database uses', () => {
+    expect(STATE_CODES.size).toBe(53);
+    expect(['idaho', 'new york', 'federal'].map((s) => STATE_CODES.get(s))).toEqual(['ID', 'NY', 'US']);
+  });
+  it('takes the same number in another state or another session for another bill', () => {
+    const b = bill('1', 'georgia', 'HB481');
+    expect(sameBill('GA-HB-481-2019', '2019-03-29', b, '2019-03-07', 'GA')).toBe(true);
+    expect(sameBill('GA-HB-481-2019', '2019-03-29', b, '', 'GA')).toBe(true);
+    expect(sameBill('SC-HB-481-2019', '2019-03-29', b, '2019-03-07', 'GA')).toBe(false);
+    expect(sameBill('GA-HB-481-2023', '2023-03-29', b, '2019-03-07', 'GA')).toBe(false);
+    expect(sameBill('GA-HB-48-2019', '2019-03-29', b, '2019-03-07', 'GA')).toBe(false);
+  });
+  it('lists an act that no finding holds first, one row per person and bill', () => {
+    const bills = [bill('1', 'georgia', 'HB481'), bill('2', 'idaho', 'S1059')];
+    const acts = [vote('ann', '1', '2019-03-07'), vote('ann', '1', '2019-03-29'), { ...vote('bob', '2', ''), act: 'cosponsor' }, vote('bob', 'other topic', '2020-01-01')];
+    const rows = actRows(acts, bills, STATE_CODES, (id) => (id === 'ann' ? [{ instrument_id: 'GA-HB-481-2019', date: '2019-03-29' }] : []));
+    expect(rows.map((r) => [r.politician_id, r.acts, r.date, r.on_file])).toEqual([['bob', ['cosponsor'], '', []], ['ann', ['vote yea'], '2019-03-29', ['GA-HB-481-2019']]]);
+  });
+});

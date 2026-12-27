@@ -18,7 +18,7 @@
  *   of some OTHER text is left over from a blank a seat has since replaced (approval rewrites the reasoning and not the
  *   hash): the row is no summary, it is refreshed, and the hash is cleared (24 fossil-fuels seats, 2026-12-24).
  * - Never creates a row: no stored context row = nothing to refresh.
- * - A person's human-verified citation (batch `human-review-…`, written on approval) is kept, and its URL stays in
+ * - A person's human-verified citation (batch `quote-checked-…`, before 2026-12-27 `human-review-…`, written on approval) is kept, and its URL stays in
  *   `sources`.
  * - Undo: before any write, one JSON line goes to the undo file with the old reasoning, sources and every evidence row
  *   removed or rewritten (all columns); a second line with `committed: true` follows the COMMIT. Only a run_id with a
@@ -62,8 +62,9 @@ export interface RefreshPlan {
   keptHuman: StoredEvidence[];
 }
 
-/** A citation a person added on approval (resolveResearchReview): never removed by a refresh. */
-export const isHumanVerified = (e: StoredEvidence): boolean => (e.batch_id ?? '').startsWith('human-review-');
+/** A citation added by hand on approval (resolveResearchReview): never removed by a refresh. `human-review-` is the prefix
+ * used until 2026-12-27; many rows still carry it. */
+export const isHumanVerified = (e: StoredEvidence): boolean => /^(quote-checked|human-review)-/.test(e.batch_id ?? '');
 
 // A blank's context opens "Blank in Season N (reason) — researched on YYYY-MM-DD." (resolveResearchReview). The date
 // is when the row was written, not part of what it says, so it is not a change.
