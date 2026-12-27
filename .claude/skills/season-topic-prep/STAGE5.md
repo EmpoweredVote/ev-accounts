@@ -1266,6 +1266,16 @@ cannot confirm (`below-threshold`), in this order:
    it holds forms of people the search never reached.
 3. **Clear the plain misses first.** Read the titles of priorities 0 and 1 and mark the ones about something else
    `done --result skip`. Aim for 60 pages or fewer. Tell the runner the number, with the best five.
+   - **Pages that cannot hold an answer** are plain misses too: dated before the event the topic asks about, or a group's own
+     write-up of the candidates. On 2020-election, 80 people waited as "held" only for such pages, until someone sorted the
+     list (2026-12-26). Sort by date and by who wrote the page before you ask the runner for time.
+   - A page that **may** hold words but is left out to keep the list short is `--result later`, never `skip`: it is still unread.
+   - 🔴 **Before you file anyone as "nothing found", run `unread_pages.py check <stage5>/unread-pages.tsv --codes <stage5>/codes`.**
+     It exits 1 and names the people whom an unread page still names. On 2020-election four were filed wrongly (2026-12-26).
+     For each one, search open sites again first: two of the four had said it plainly in an official record.
+   - **Look in the Congressional Record** for members of Congress: `govinfo.gov` lets our tools read it, `congress.gov` does not.
+     One hour of speeches on 2026-01-06 gave words of four members.
+   - **A page that is gone (404)** needs no runner: try its archive.org copy by script first (item 8, "Page gone").
 4. **Open them together.** This part needs the runner present. An unattended run finishes everything else first, then ends
    with the list and one `NEEDS CHRIS` line for it; no other step waits for it.
    `unread_pages.py next` gives the page; open it in the visible Playwright browser, one page, then wait. The runner
