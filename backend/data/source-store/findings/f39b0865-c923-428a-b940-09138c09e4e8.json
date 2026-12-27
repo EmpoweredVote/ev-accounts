@@ -876,6 +876,60 @@
         "fetched_at": "2026-12-27T04:05:30.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6bc197dedcc194e23b5c736c7a474e8d7eb07d3c55c33be32a42ddb39e248696",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1494",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1494-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-1494-2021 (LegiScan sponsor list): Relating to the applicability of the gas production tax to flared or vented gas at an increased rate; imposing a tax..",
+      "subjects": [
+        "ends the production tax exemption for flared or vented gas",
+        "taxes flared or vented gas at 25 percent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/TX-HB-1494-2021.introduced.txt",
+          "sha256": "00c03c6ba4faae50d9cce43527211c7c3b771b3f057812a201fb321283a59a0a"
+        }
+      }
+    },
+    {
+      "id": "f55889c1b8e6573282f2e6e33658a7d675f9424a607297e2f06c07b729afb405",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB228",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-228-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-228-2023 (LegiScan sponsor list): Relating to the applicability of the gas production tax to flared or vented gas at an increased rate; imposing a tax..",
+      "subjects": [
+        "ends the production tax exemption for flared or vented gas",
+        "taxes flared or vented gas at 25 percent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/TX-HB-228-2023.introduced.txt",
+          "sha256": "e24ba42f4d6eec9a53a7e6ecf087528ec2114e420b8a5759342d54e9345a34d5"
+        }
+      }
     }
   ],
   "searches": [

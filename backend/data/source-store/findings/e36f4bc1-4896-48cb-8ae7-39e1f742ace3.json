@@ -834,6 +834,58 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "483d5b48d3cb62988a9f8b99c91ba08b2b64d1e121f6204912dcbdf385e840eb",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1377",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1377-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-1377-2021 (LegiScan sponsor list): Relating to the repeal of the exemption from the severance tax for flared or vented gas..",
+      "subjects": [
+        "ends the production tax exemption for flared or vented gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/TX-HB-1377-2021.introduced.txt",
+          "sha256": "21af30dcd5400ea517e0ca94c8e27d9d232c81482a4144bbbe5f99c2419c9a91"
+        }
+      }
+    },
+    {
+      "id": "5933712e49fecb629a7f58e82d0b65dec302fc684436fc413d4bf6b608f79a62",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB3275",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-3275-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-3275-2019 (LegiScan sponsor list): Relating to the repeal of the exemption from the severance tax for flared or vented gas..",
+      "subjects": [
+        "ends the production tax exemption for flared or vented gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/TX-HB-3275-2019.introduced.txt",
+          "sha256": "94637300f9a541dc9ea6c8c67aa3993125c6cf19fa58f7d451cadd8d7683449a"
+        }
+      }
     }
   ],
   "searches": [

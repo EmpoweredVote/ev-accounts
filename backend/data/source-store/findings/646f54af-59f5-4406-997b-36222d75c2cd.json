@@ -400,6 +400,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "290d0a351023e4e3a9cc36d80e4a82f469f21d8fd0687a14d06bbe683c5bcf85",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb819",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-819-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of OH-HB-819-2025 (LegiScan sponsor list): Revise oil and natural gas severance tax; electric bill credit.",
+      "subjects": [
+        "raises the severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/OH-HB-819-2025.introduced.txt",
+          "sha256": "5c9dfb5c1236fbbea7b709b00e61b326c78fffbc129d2bb88fbf053f1b885ca0"
+        }
+      }
     }
   ],
   "searches": [

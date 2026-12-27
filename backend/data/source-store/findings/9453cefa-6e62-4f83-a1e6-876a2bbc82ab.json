@@ -1147,6 +1147,32 @@
           "sha256": "45aa424957d0eaceba8eebc2f2d215675f5d17004455aee9e8aea46a9a40ab94"
         }
       }
+    },
+    {
+      "id": "f30491973e67c853c9c8efa5c9636539b3494560bfba8426347df17aa6b7a65a",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/0800-0899/HB0886IN.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-886-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MS-HB-886-2018 (LegiScan sponsor list): Oil and gas severance taxes; extend repealer on lower rate for production from horizontally drilled wells..",
+      "subjects": [
+        "extends a lower severance tax rate for horizontal wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/MS-HB-886-2018.introduced.txt",
+          "sha256": "627d02a4816e81f0bd4079262262c35d6b3051646af3d95b36ae0a8cec99599e"
+        }
+      }
     }
   ],
   "searches": [
