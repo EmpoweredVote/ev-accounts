@@ -999,6 +999,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "79b3102e6ddd562dee5933bc0b9298e0596a8442b86bd21ce1e8d966848482ca",
+      "kind": "own-words",
+      "url": "https://bolickforarizona.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I have physically toured several sections of our southern border over the last 16 years. I have met with third generation ranchers who have been adversely impacted by illegal immigration and human and drug trafficking. I have also met with law enforcement agencies, sheriffs, and Border Patrol agents who become the first line of defense. Each legislative session I have voted to increase funding for public safety and to fund border strike programs.",
+      "note": "Campaign site Securing Our Nation's Borders section on border visits and votes for border funding",
+      "subjects": [
+        "border security",
+        "border funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "78691836a8e759cd37af1457a09e2753f3c9fa0efcfd090688d8d7f35bc31361",
+      "kind": "own-words",
+      "url": "https://bolickforarizona.com/#:~:text=I%20have%20fought%20to%20repeal%20the",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I have fought to repeal the rental tax, provide funding for border security and law enforcement, and invest new dollars into our classrooms.",
+      "note": "Campaign site home page on funding border security",
+      "subjects": [
+        "border funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1067,6 +1108,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 13 pages listed, 6 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

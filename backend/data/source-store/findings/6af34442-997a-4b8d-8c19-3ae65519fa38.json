@@ -449,6 +449,26 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "07c30debb60085c78402dea811cf0462ea7620c6da966f3309e1b73d028ac541",
+      "kind": "own-words",
+      "url": "https://www.voteluluflores.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "End spending on wasteful partisan priorities such as fake clinics and border walls and prioritize Texans basic needs",
+      "note": "Campaign site issues page, budget plank on spending for border walls",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -590,6 +610,20 @@
       "found": 0,
       "at": "2026-12-24T06:42:49.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 8 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

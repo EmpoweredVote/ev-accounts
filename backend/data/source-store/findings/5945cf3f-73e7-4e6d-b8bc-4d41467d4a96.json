@@ -1007,6 +1007,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c10d3f897a7557aee1a6fa7945ce4c5aa0e6e7c30dc1c121f3a57acf0ea5b0ef",
+      "kind": "own-words",
+      "url": "https://ralphmassullo.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Ralph believes we must enforce the rule of law and that means we won’t tolerate violent protests and lawlessness. It also means, we’ll enforce our borders and take a zero-tolerance approach to illegal immigration. Under the leadership of Governor DeSantis, Florida is standing shoulder-to-shoulder with President Trump in helping keep our country safe and our border protected. We can count on Ralph Massullo to protect the rule of law and secure our borders.",
+      "note": "Campaign site issues page, section on enforcing law and protecting borders",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7306768fb3bedf145e62c3195aca7b9ff23cbfe26b7dd71ca5206ae12160fcca",
+      "kind": "own-words",
+      "url": "https://ralphmassullo.com/about/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "He helped pass legislation to grow Florida’s economy, protect individual freedoms, uphold law and order, and secure our borders—all while putting Floridians first.",
+      "note": "Campaign site about page, on House record",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1135,6 +1176,20 @@
       "found": 0,
       "at": "2026-12-24T07:23:33.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 8 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

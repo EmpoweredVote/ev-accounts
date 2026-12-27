@@ -399,6 +399,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "388df2d58efe1888b6c901bbf698bfd076df40cc6e1d74c2e46439dff38c6fc8",
+      "kind": "own-words",
+      "url": "https://www.electadamhinojosa.com/newsletter",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "From delivering historic property tax relief to investing in public education, infrastructure, and border security, this session brought real and lasting results.",
+      "note": "Campaign site newsletter in first person, on the legislative session's border security spending",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -495,6 +515,20 @@
       "found": 0,
       "at": "2026-12-24T06:38:38.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 21 pages listed, 12 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ],
   "set_aside": [

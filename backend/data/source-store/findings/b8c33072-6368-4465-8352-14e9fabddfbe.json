@@ -1131,6 +1131,67 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "db601ab8b6a49b0dc7777390d2ca657d37f42dc49268cb4f2ae465eede734cab",
+      "kind": "own-words",
+      "url": "https://sites.google.com/view/selinasbliss-com/bio",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Priorities for the Constituents of Legislative District 1 and Arizona include the following: Protect and Defend the Constitution Promote a Strong Border and Election Integrity Reduce the Tax Burden and Government Overregulation Uphold the Right to Bear Arms Stop Illegal Immigration",
+      "note": "Campaign site bio listing priorities, including a strong border and stopping illegal immigration",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e538f5fe5907914fa6c0d4da014bc1c26a67dc9f6f2a01166850cb4d58f7d56f",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220819150917/https://www.azvoterguide.com/candidate/state-house/bliss-selina/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a life-long conservative Republican, my priorities are protecting and defending the Constitution, promoting a strong border and election integrity",
+      "note": "Candidate statement in Arizona Voter Guide (archived 2022); priorities include a strong border",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bf01a5a326f8b27c898e5376aa0fc8ff1f064c30bc3e066ed20d5ec4e21b0564",
+      "kind": "own-words",
+      "url": "https://choicetracker.org/az/people/selina-bliss/114688000",
+      "date": "2022-04-22",
+      "date_precision": "day",
+      "passage": "We discussed important issues such as – *Secure our Borders *Election Integrity *Second Amendment Rights *Economic Opportunity *School Choice *Protecting the Unborn",
+      "note": "Social media post about a Camp Verde meeting; issues included securing the borders",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1333,6 +1394,20 @@
       "found": 0,
       "at": "2026-12-23T21:18:43.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 8 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

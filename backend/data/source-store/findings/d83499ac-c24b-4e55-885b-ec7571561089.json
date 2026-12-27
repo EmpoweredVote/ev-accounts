@@ -792,6 +792,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c8d7f51d7b7ab025d757d7f0192ba6a31ee1a80664a4265d1460464d2efaed85",
+      "kind": "own-words",
+      "url": "https://peggyforfl.com/#:~:text=Fight%20illegal%20immigration%20and%20protect%20our",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Fight illegal immigration and protect our borders and beaches",
+      "note": "Campaign site list of priorities on illegal immigration and borders",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -934,6 +954,20 @@
       "found": 0,
       "at": "2026-12-24T07:23:25.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 11 opened and read, 4 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }
