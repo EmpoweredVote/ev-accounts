@@ -14162,6 +14162,14 @@ def check_letter_signers_needs_the_full_name_and_the_same_state(t):
     assert [l.split('\t')[0] for l in p.stdout.strip().split('\n')[1:]] == ['a1'], p.stdout
     look = [l.split('\t')[1] for l in p.stderr.split('\n') if l.startswith('LOOK\t')]
     assert look == ['f1', 'g1', 'h1', 'j1'], p.stderr   # not Pat Roe (another first name), not the Kim Driver of Texas
+    # fossil-fuels step 33, 2026-12-27: letters that print the state's name before or after the signer, or no state because all are from one
+    open(f'{t}/l3.txt', 'w').write('Wisconsin Representative Ann Able (WI-101) Indiana Representative Bob Baker (IN-4) Wisconsin Senator Cy Cole (WI-7)')
+    ids = lambda q: [l.split('\t')[0] for l in q.stdout.strip().split('\n')[1:]]
+    assert ids(run('letter_signers.py', f'{t}/l3.txt', '--roster', f'{t}/r.tsv', '--state-name', 'before')) == ['a1', 'c1']   # not Bob: the state before the name is another
+    open(f'{t}/l4.txt', 'w').write('Senator Bob Baker West Virginia Representative Ann Able Wisconsin Senator Cy Cole Ohio')
+    assert ids(run('letter_signers.py', f'{t}/l4.txt', '--roster', f'{t}/r.tsv', '--state-name', 'after')) == ['a1']
+    open(f'{t}/l5.txt', 'w').write('Ann Able Mayor City of Racine Bob Baker Councilmember Beloit')
+    assert ids(run('letter_signers.py', f'{t}/l5.txt', '--roster', f'{t}/r.tsv', '--one-state', 'WI')) == ['a1']   # Bob is on the roster in Ohio
     open(f'{t}/none.txt', 'w').write('Ann Able     Bob Baker\nAlder        Mayor')
     p = run('letter_signers.py', f'{t}/none.txt', '--roster', f'{t}/r.tsv', ok=False); assert p.returncode and 'nobody matched' in p.stderr, p.stderr
 

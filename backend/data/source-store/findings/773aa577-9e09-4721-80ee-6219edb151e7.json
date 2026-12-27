@@ -1,6 +1,29 @@
 {
   "politician_id": "773aa577-9e09-4721-80ee-6219edb151e7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7818e8fe1275ed1ea6205944f9cf8f4651c92e9b0bc6445edd2ea4030337f71d",
+      "kind": "record",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/2023/07/07-25-2023-LEO-Letter-to-President-Biden_FINAL.pdf",
+      "date": "2023-07-25",
+      "date_precision": "day",
+      "passage": "Please issue a final 2023–2028 National Outer Continental Shelf Oil and Gas Leasing Program (“Five-Year Plan”) with no new lease sales.",
+      "act": "signed",
+      "motion": "Letter of state and local elected officials to the President on the offshore oil and gas leasing program for 2023-2028",
+      "note": "Signed as an elected official, one of 104 named in the letter. It asks the President for a five-year offshore program with no new oil and gas lease sales.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

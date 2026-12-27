@@ -1,6 +1,53 @@
 {
   "politician_id": "bc838ffd-2a3a-4e16-afa5-e7e0a9d1c1ab",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0ba9d2aea7e603d42a8ab5f11d73e2e2866b0850b507185ae2ed79a773f8294c",
+      "kind": "record",
+      "url": "https://protectingamerica.net/ca/california-oil-and-gas-letter/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Design a swift, managed decline of all fossil fuel production, starting with implementing a 3,200-foot human health and safety buffer zone around all homes, hospitals, schools, playgrounds, and farms",
+      "act": "signed",
+      "motion": "Letter of California elected officials to the Governor on oil and gas production",
+      "note": "Signed as an elected official in California, named with the office held then; the page shows no date for a signature. It asks the Governor to end permits for new oil and gas wells and to plan a swift, managed decline of all fossil fuel production.",
+      "subjects": [
+        "phase out existing fossil fuel production",
+        "no new oil and gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97f78bd73782bbd3db2c6fc7e37e2377956040de72f36a19d4890cca8dbb5778",
+      "kind": "record",
+      "url": "http://www.uselectedofficials.org",
+      "date": "2018-12-14",
+      "date_precision": "day",
+      "passage": "End permitting of new oil, gas, and coal projects and infrastructure, and begin a swift, managed decline of fossil fuel production, starting with phasing out production within a 2,500-foot public health buffer zone of occupied buildings and vulnerable areas",
+      "act": "signed",
+      "motion": "Letter of elected officials from 40 states to governors, Congress and other elected officials on fossil fuels",
+      "note": "Signed as an elected official, one of 365 named with the office held then. The letter was released in December 2018. It asks governments to end permits for new oil, gas and coal projects and to begin a swift, managed decline of fossil fuel production.",
+      "subjects": [
+        "phase out existing fossil fuel production",
+        "no new oil, gas or coal projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
