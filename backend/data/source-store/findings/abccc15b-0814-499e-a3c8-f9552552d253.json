@@ -384,6 +384,29 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8e63c3bf824c2db05f0a5d305d31b9262560c23301f72e57b1a8817cc45b7b14",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20250808075126/https://static1.squarespace.com/static/5b60b2381aef1dbe876cd08f/t/6553b481106b35669cab0f4a/1699984514170/%5BEXTERNAL%5D+PA+Local+Electeds+Letter+on+Need+for+Biden+Action.pdf",
+      "date": "2023-11-10",
+      "date_precision": "day",
+      "passage": "Mr. President, your administration has made enormous strides on immigration. You have reversed most of the cruel measures put in place by the previous administration. You have expanded legal pathways to provide safe options for those from the Americas who are in desperate need of safety and opportunity. You are working to bring more order to the southern border with a combination of strategies. We believe that what is needed now is to address long-term populations living and working in America. Here are three areas that would help settled immigrants currently in legal limbo",
+      "act": "signed",
+      "motion": "Letter of Pennsylvania state lawmakers to President Biden on protections for immigrant families, November 10, 2023",
+      "note": "ACT: signed this letter of state lawmakers to the President; the letter asks for protection for immigrants who already live in the country.",
+      "subjects": [
+        "border security",
+        "legal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security pages opened with Chris Andrews (steps 30 and 33)",
+        "fetched_at": "2026-12-27T14:52:26.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -603,6 +626,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages opened together with Chris Andrews in a visible browser, 2026-12-27"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:52:26.000Z",
+      "by": "border-security pages opened with Chris Andrews (steps 30 and 33)"
     }
   ]
 }
