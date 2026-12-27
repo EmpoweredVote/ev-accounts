@@ -105,6 +105,56 @@
         "fetched_at": "2026-12-27T10:56:30Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ff086d3ea1c46648e890978e0551550f805b8561e41af352264e1ade6a5d1a20",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Text/34?Hsid=SB0092A",
+      "date": "2025-02-10",
+      "date_precision": "day",
+      "passage": "An Act establishing an income tax on certain entities producing or transporting oil or gas in the state; and providing for an effective date.",
+      "act": "sponsor",
+      "motion": "Alaska SB 92 (2025): filed the bill",
+      "note": "First text of Alaska SB 92 (2025), filed 2025-02-10. It adds a tax of 9.4 percent on income over 5,000,000 dollars from producing oil or gas in the state, or piping it, for companies that do not pay the state's corporate income tax. In the hearing of 2025-02-19 Senator Yundt introduced the bill as its sponsor and said that they filed it. The Senate Resources Committee took the bill over as its own on 2025-03-14.",
+      "subjects": [
+        "income tax on oil and gas producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/08b-sb92A.txt",
+          "sha256": "d0c45c831d730a57f4c784991c874a5648567a2d5cc2bf5e97c3f6828b20d7e4"
+        }
+      }
+    },
+    {
+      "id": "f80e349a408817928d5a4866f4cbc11c70f3ac69eff56d2bbfacb990174077a3",
+      "kind": "own-words",
+      "url": "https://www.akleg.gov/basis/Meeting/Detail/?Meeting=SRES%202025-02-19%2015:30:00&Bill=SB%20%2092",
+      "date": "2025-02-19",
+      "date_precision": "day",
+      "passage": "tax would apply only to entities making over $5 million in profits from oil production or pipeline transportation.",
+      "note": "Own sponsor statement for SB 92, read out as state senator at the Senate Resources Committee on 2025-02-19 (official minutes). The bill adds a tax of 9.4 percent for oil companies that do not pay the corporate income tax, so that \"all oil companies\" are \"charged at the same rate\".",
+      "subjects": [
+        "income tax on oil and gas producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/08c-hearing.txt",
+          "sha256": "2af47df4a28ade8c95b2570e2e1aac47abfe0563f892d7e73d802039099077d6"
+        }
+      }
     }
   ],
   "searches": [

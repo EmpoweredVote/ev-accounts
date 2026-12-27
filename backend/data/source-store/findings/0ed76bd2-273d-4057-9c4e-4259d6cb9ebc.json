@@ -121,6 +121,84 @@
           "sha256": "002a1b0fca1fa138d302e86b365a466ef172f860332fad1d99cc9b4011603b9c"
         }
       }
+    },
+    {
+      "id": "3f8078ede99648ac322a1ec8aed56a360e7d32b3ff36cc81591bbcdd5abca939",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=19RS&b=HB188",
+      "date": "2019-04-29",
+      "date_precision": "day",
+      "passage": "Provides with respect to the exemption from severance tax on oil produced from stripper wells",
+      "act": "sponsor",
+      "motion": "Louisiana HB 188 (2019): co-author; House 93 to 0",
+      "note": "Co-author of the bill as state representative (named on the bill itself). A severance tax is the state tax on oil taken out of the ground. Oil from the smallest wells (10 barrels a day or less) would pay none in months when oil costs less than 75 dollars a barrel, from 2020 to 2029. The only floor vote was 93 to 0, so the bill places nobody.",
+      "subjects": [
+        "lower tax on oil from small wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/14-hb188.txt",
+          "sha256": "ad19ada5ced3e57a02ecc05535d16443061771b8445379b021bd80025cbf0df6"
+        }
+      }
+    },
+    {
+      "id": "5be4a5c7f41a4696f60d0369a363bb35fb0feeae62260035e2cac169542e3caf",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=19RS&b=HB256",
+      "date": "2019-04-29",
+      "date_precision": "day",
+      "passage": "Provides with respect to the rate and exemption for the severance tax on oil produced from incapable wells",
+      "act": "sponsor",
+      "motion": "Louisiana HB 256 (2019): co-author; House 93 to 0",
+      "note": "Co-author on the official list of authors, as state representative. A severance tax is the state tax on oil taken out of the ground. Oil from small wells (25 barrels a day or less, with much salt water) would pay none in months when oil costs less than 75 dollars a barrel, from 2020 to 2029. The only floor vote was 93 to 0, so the bill places nobody.",
+      "subjects": [
+        "lower tax on oil from small wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/15-hb256.txt",
+          "sha256": "345f1aaf0cf1c01813c69a012181ac1bc661dc0ae0d14d2637f3181319d5ff39"
+        }
+      }
+    },
+    {
+      "id": "21819ca690b2f4c89c986f48fd7a342184c2bcf03c89a94f222cfb11bd1f053e",
+      "kind": "record",
+      "url": "https://legis.la.gov/legis/BillInfo.aspx?s=19RS&b=HB183",
+      "date": "2019-05-01",
+      "date_precision": "day",
+      "passage": "an annual reclamation fee of six dollars for each acre of land included within the approved mine permit area",
+      "act": "yea",
+      "motion": "Louisiana HB 183 (2019), final passage in the House",
+      "note": "Louisiana House, final passage, 2019-05-01: yea (57 to 34), as state representative; yea again on 2019-05-13 (97 to 0). The bill adds a new yearly fee on coal and lignite mines, on top of the fee of eight cents per ton. The money pays for enforcing the state's surface mining law. It became Act 150 of 2019. The act is from the Open States copy of the record and the bill's first text; the official page was not opened.",
+      "subjects": [
+        "new yearly fee on coal mines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46 (Open States dump of 2026-11, step 17)",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/recode-17/os/texts.json",
+          "sha256": "f31b2110efdbf3720ba0371620a4c83d42ca1b77e2bf0f1d39cefd5fb63406ed"
+        }
+      }
     }
   ],
   "searches": [

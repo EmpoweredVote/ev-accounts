@@ -74,6 +74,58 @@
         "fetched_at": "2026-12-27T16:57:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "87c4e51d515b90c4a64435d55e852775dfe0e5da9959f922433e8f402eeb64e2",
+      "kind": "record",
+      "url": "https://www.oklegislature.gov/cf_pdf/2017-18%20ENR/SB/SB867%20ENR.PDF",
+      "date": "2017-05-24",
+      "date_precision": "day",
+      "passage": "authorizing the Commission to allow multiunit horizontal wells in targeted reservoirs and adjacent common sources of supply upon making certain finding",
+      "act": "yea",
+      "motion": "Oklahoma SB 867 (2017), Oklahoma Energy Jobs Act, third reading",
+      "note": "Oklahoma House, third reading, 2017-05-24: yea (51 to 46), as state representative. The act lets the state approve drilling units of 1,280 acres for horizontal oil and gas wells, up from 640, and wells that cross several units in more kinds of rock. The official vote page of that chamber prints the name (oklegislature.gov, SB867_VOTES).",
+      "subjects": [
+        "larger drilling units and longer wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/19t-ok.txt",
+          "sha256": "ab26539a812119654cf5a4ef3da774d0a522162ffcb7ddf0553b3698208dd93a"
+        }
+      }
+    },
+    {
+      "id": "f491ff8dce15ab61030f1e73d9f66456b101795ab377c51b3056e5608fdc2b33",
+      "kind": "record",
+      "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB1085&Session=171X",
+      "date": "2017-11-01",
+      "date_precision": "day",
+      "passage": "gross production taxes; limiting time period where certain reduced rates apply",
+      "act": "yea",
+      "motion": "Oklahoma HB 1085 (2017, first special session), third reading in the House",
+      "note": "Oklahoma House, third reading, 2017-11-01: yea (64 to 31), as state representative. The gross production tax is the state tax on oil and gas taken out of the ground. By its title, the bill shortens the time in which some wells pay a lower rate. Only the title was read. It became law. The act is from the Open States copy of the record and the bill's first text; the official page was not opened.",
+      "subjects": [
+        "higher tax on some oil and gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46 (Open States dump of 2026-11, step 17)",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/recode-17/os/texts.json",
+          "sha256": "f31b2110efdbf3720ba0371620a4c83d42ca1b77e2bf0f1d39cefd5fb63406ed"
+        }
+      }
     }
   ],
   "searches": [

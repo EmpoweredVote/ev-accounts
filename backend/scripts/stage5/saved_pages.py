@@ -20,6 +20,8 @@ It reads robots.txt first and opens no site that bars us, no VOTE411 page, and n
 falls back to the two local lists (person-pages/hand-pages.tsv and pages.tsv) when the store does not answer. A scanned page is
 read only when its robots answer starts with "allowed"; a hand-added page always. A hit shows that a page saved for this person
 has the words. It never shows who said them: read the page, and check the name, the office and the place.
+`page_starts` is the top of the page. When the person's name stands there, the whole page is about them: never drop such a hit
+because the name is far from the words. A questionnaire prints the name once, at the top.
 Thousands of pages name nobody (a guide prints "Doe, Jane"). With --out, those that have the words go to <out>.nobody.tsv:
 match them by the name in the address or on the page.
 A citation always links the original address. Our copy is private: never cite it, never show it to voters.
@@ -311,7 +313,8 @@ def scan(job):
     except OSError:
         return None
     hits = [i for i, x in enumerate(lines) if re.search(words, x, re.I)]
-    return [' / '.join(lines[max(0, i - ctx):i + ctx + 1])[:600] for i in hits[:5]]
+    top = ' / '.join(x for x in lines[:8] if not x.startswith(('Address:', 'Opened:')))[:200]
+    return [(' / '.join(lines[max(0, i - ctx):i + ctx + 1])[:600], top) for i in hits[:5]]
 
 
 def from_store(shas):
@@ -349,12 +352,12 @@ def find(root, research, words, people, ctx, out):
     with multiprocessing.Pool() as pool:
         got = dict(zip(files, pool.map(scan, [(place(f), words, ctx) for f in files], 50)))
     gone = [f for f in files if got[f] is None]
-    lines, apart = ([(p, a, f, s, h) for p, a, f, s in dict.fromkeys(t) for h in (got[f] or [])] for t in (todo, nobody))
+    lines, apart = ([(p, a, f, s, *h) for p, a, f, s in dict.fromkeys(t) for h in (got[f] or [])] for t in (todo, nobody))
     for name, found in ((out, lines), (out and out + '.nobody.tsv', apart)):
         if found is apart and not out:
             continue
         with (open(name, 'w', encoding='utf-8') if name else os.fdopen(os.dup(1), 'w', encoding='utf-8')) as dest:
-            print('politician_id\taddress\tfile\tsaved_for\twords', file=dest)
+            print('politician_id\taddress\tfile\tsaved_for\twords\tpage_starts', file=dest)
             for x in found:
                 print('\t'.join(y.replace('\t', ' ') for y in x), file=dest)
     print(f'{len(people)} people asked, {len({t[0] for t in todo})} have saved pages, {len({t[2] for t in todo})} pages read, '

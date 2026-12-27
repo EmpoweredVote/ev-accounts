@@ -22,6 +22,110 @@
         "fetched_at": "2026-12-27T06:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "eb07d6a21fdabd8324631cbbf1a00549876dcf092082649cace2a8aec6c777c1",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=23RS&b=HB172",
+      "date": "2023-04-24",
+      "date_precision": "day",
+      "passage": "Reduces the severance tax rate for oil over a certain period of time",
+      "act": "yea",
+      "motion": "Louisiana HB 172 (2023), final passage in the House",
+      "note": "Louisiana House, final passage, 2023-04-24: yea (78 to 21), as state representative. A severance tax is the state tax on oil taken out of the ground. The bill lowers it step by step from 12.5 percent to 8.5 percent. The official vote sheet (legis.la.gov, document 1315187) prints the name among the 78 Yes votes.",
+      "subjects": [
+        "lower tax on oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/12-hb172.txt",
+          "sha256": "5849fd398653ca105d56621fc7b69d7956c837546126021b1d21e0f71239f0f1"
+        }
+      }
+    },
+    {
+      "id": "ede9dad1046671dd97566ceb50d81d9a3eeeaa60d7c7ba797eee2c142d078811",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=24RS&b=HB259",
+      "date": "2024-03-25",
+      "date_precision": "day",
+      "passage": "Reduces the severance tax rate for oil over a certain period of time",
+      "act": "yea",
+      "motion": "Louisiana HB 259 (2024), final passage in the House",
+      "note": "Louisiana House, final passage, 2024-03-25: yea (88 to 12), as state representative. A severance tax is the state tax on oil taken out of the ground. The bill lowers it step by step from 12.5 percent to 8.5 percent. The official vote sheet (legis.la.gov, document 1357730) prints the name among the 88 Yes votes.",
+      "subjects": [
+        "lower tax on oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/13-hb259.txt",
+          "sha256": "8a8babdca9b912a47a217b1c0002d0f02bd1acc844326f7e1520a089308fdde3"
+        }
+      }
+    },
+    {
+      "id": "b6a4b35347226df547b3a0de1b489ca8dc4e0a49a120755ef5c31796c247b6be",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1315187",
+      "date": "2023-04-24",
+      "date_precision": "day",
+      "passage": "HB 172 BY DEVILLIER",
+      "act": "yea",
+      "motion": "Louisiana HB 172 (2023): official vote sheet, final passage in the House",
+      "note": "Official vote sheet of the Louisiana House for the final passage of this bill. It prints Hilferty among the Yes votes.",
+      "subjects": [
+        "lower tax on oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/12v-la.txt",
+          "sha256": "b4a781167940c7134570642168f890ec130f72c562ddcee2c24647444954370d"
+        }
+      }
+    },
+    {
+      "id": "a0c736a34bfd97c5790bb3b7f3b77b53ad696968c06764e2146c70aaceb29431",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1357730",
+      "date": "2024-03-25",
+      "date_precision": "day",
+      "passage": "HB 259 BY BEAULLIEU",
+      "act": "yea",
+      "motion": "Louisiana HB 259 (2024): official vote sheet, final passage in the House",
+      "note": "Official vote sheet of the Louisiana House for the final passage of this bill. It prints Hilferty among the Yes votes.",
+      "subjects": [
+        "lower tax on oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/13v-la.txt",
+          "sha256": "81d1a650be9c420d6eafd2d06980cf7d2924cfb9bbcd5687d8cc36d65a599e19"
+        }
+      }
     }
   ],
   "searches": [

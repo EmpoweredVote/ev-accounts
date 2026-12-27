@@ -1,6 +1,33 @@
 {
   "politician_id": "f089dae3-12d0-4f10-a3af-a461bbc2df83",
-  "findings": [],
+  "findings": [
+    {
+      "id": "70e6464c854db2ca23886eba5cf49d579d9dd8dc44e17d7109f0b7a93a7d4ff0",
+      "kind": "record",
+      "url": "https://alaleg.gov/legislation/SB299-2023RS",
+      "date": "2023-06-06",
+      "date_precision": "day",
+      "passage": "to allow the credits to be earned by all persons that increase their production of coal mined in Alabama from the prior year",
+      "act": "yea",
+      "motion": "Alabama SB 299 (2023), final version in the House; 103 to 0",
+      "note": "Alabama House, final version, 2023-06-06: yea (103 to 0), as state representative. The act widens a tax credit of one dollar for each extra ton of coal mined in Alabama. Nobody voted No, so the vote places nobody.",
+      "subjects": [
+        "tax credit for coal mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/24-al.txt",
+          "sha256": "c4b16f57a3fcfbcfb0b4309ec37c8d3748a545c07a20a28f6e3da9245eda9345"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
