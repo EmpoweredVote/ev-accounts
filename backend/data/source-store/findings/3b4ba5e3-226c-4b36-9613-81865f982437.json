@@ -400,6 +400,56 @@
         "fetched_at": "2026-12-27T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "94d75a8fee84b87259630cc7f6c16dd44a5299767ff6be741ee1ba7c3acf03c5",
+      "kind": "record",
+      "url": "https://archive.legmt.gov/bills/2017/HJrnl//HJ0078.pdf",
+      "date": "2017-04-13",
+      "date_precision": "day",
+      "instrument_id": "MT-SB-329-2017",
+      "act": "yea",
+      "motion": "concurred in, third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MT House, final passage, 2017-04-13: yea (tally 61–39); census gate: none. The journal prints Austin Knudsen, the speaker of the House, as Mr. Speaker. What the bill does: It bans abortion from 20 weeks after fertilization, unless it is needed to prevent a serious health risk to the woman. The governor vetoed it.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "918c9fe4105610d24b06bfeedc8969630d313fbacae1dbad25ad3d270e80c6f3",
+      "kind": "record",
+      "url": "https://archive.legmt.gov/bills/2017/HJrnl//HJ0072.pdf",
+      "date": "2017-04-06",
+      "date_precision": "day",
+      "instrument_id": "MT-SB-282-2017",
+      "act": "yea",
+      "motion": "concurred in, third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MT House, final passage, 2017-04-06: yea (tally 60–40); census gate: none. The journal prints Austin Knudsen, the speaker of the House, as Mr. Speaker. What the bill does: It bans abortion once a fetus could survive outside the womb, which it defines as a chance of survival above 50%, except in a medical emergency. The governor vetoed it.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

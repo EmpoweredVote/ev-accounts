@@ -365,6 +365,31 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "37edb689eed60b331cf85f4c04da36e12770364428e53bfa50418fc2287757d7",
+      "kind": "record",
+      "url": "https://archives.guamlegislature.gov/36th_Guam_Legislature/Voting_Records_36th/ABill%20No.%20291-36%20(LS)%20PASSED.pdf",
+      "date": "2022-12-16",
+      "date_precision": "day",
+      "instrument_id": "GU-B-291-2022",
+      "act": "yea",
+      "motion": "passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "Guam Legislature, final passage, 2022-12-16: yea (tally 8–7); census gate: none. What the bill does: It bans abortion once a fetal heartbeat can be detected, at around six weeks of pregnancy, except in a medical emergency that puts the woman's life at risk or would severely impair her health. It has no exception for rape or incest. The governor vetoed it.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -1185,6 +1185,51 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e1a3800475766b298e14b45df21d1f281d22d20ab8c68b4055d999ca05bbf79f",
+      "kind": "record",
+      "url": "https://nebraskalegislature.gov/FloorDocs/107/PDF/Intro/LB933.pdf",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "NE-LB-933-2022",
+      "act": "sponsor",
+      "motion": "introducer",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "Introducer printed on the bill (\"Introduced by Albrecht, 17; Flood, 19.\"). What the bill does: It bans abortion at any stage of pregnancy, from fertilization. The only defense for a doctor is that the abortion was needed to prevent the woman's death or serious lasting harm to a life-sustaining organ. It has no exception for rape or incest. It did not pass.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a326b02ebbd752dbbe257458bc8faad8ac7562923b7f11fc9899add976496ce6",
+      "kind": "own-words",
+      "url": "https://nebraskalegislature.gov/FloorDocs/107/PDF/Transcripts/FloorDebate/r2day54.pdf",
+      "date": "2022-04-06",
+      "date_precision": "day",
+      "passage": "I'm in favor of LB933.",
+      "note": "In the floor debate on LB 933 (2022), as a Nebraska state senator. It bans abortion at any stage of pregnancy, from fertilization. The only defense for a doctor is that the abortion was needed to prevent the woman's death or serious lasting harm to a life-sustaining organ. It has no exception for rape or incest. It did not pass.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

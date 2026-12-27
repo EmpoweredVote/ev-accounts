@@ -887,6 +887,31 @@
           "sha256": "8a1f714da39116473a35407c5baaa2046f0ddb0b242e826e782d3ffc3bdd3809"
         }
       }
+    },
+    {
+      "id": "8a6d4b5eb30dc9fedad5bc721a06d39fb6684ae7dcce70cf67d8a1435f9d6da7",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/hjrnl/832/pdf/83C2DAY03FINAL.PDF",
+      "date": "2013-07-10",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-2-S2-2013",
+      "act": "yea",
+      "motion": "passage on third reading, Record 29",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, final passage in the House, 2013-07-10: yea (tally 96–49); census gate: none. What the bill does: It bans abortion from 20 weeks after fertilization, except to prevent the woman's death or serious lasting harm to her body, or when the fetus has a severe abnormality. It also sets rules for clinics, doctors and abortion pills.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

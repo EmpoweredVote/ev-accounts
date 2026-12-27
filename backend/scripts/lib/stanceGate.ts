@@ -415,6 +415,7 @@ export function checkStanceRow(
       // A legislature's own roll-call page (le.utah.gov svotes.jsp; stateRollCallEvidence.ts), Open States runs.
       if (isStateRollCallUrl(url) && parseStateRollCallLine(e.snippet)) continue;
       if (isActionAgendaUrl(url) && parseActionAgendaLine(e.snippet)) continue;
+      if (isBlank && e.snippet === PHOTO_PAGE_NOTE && PHOTO_PAGES.has(url)) continue;
       const code = PAGE_CODE.exec(e.snippet);
       if (code) { add('snippet-page-code', 'high', `snippet ${e.snippet_index} for ${url} holds page code or an unreadable character ("${code[0].slice(0, 40)}"): the reader saved markup, not the page's words`); continue; }
       const n = wordCount(e.snippet);
@@ -648,6 +649,18 @@ export function canonicalUrl(url: string): string {
     return `${host}${path}${u.search}`;
   } catch { return url.trim(); }
 }
+
+/**
+ * Old source pages that hold only a photo now, so no passage can be copied from them (ruling 2026-12-27, Chris Andrews:
+ * record these two "as 'opened, only a photo now'"). On a BLANK, that exact note stands in for the passage. The verifier
+ * still finds no passage on the page, so the note counts toward nothing and the blank waits for an approval by name.
+ * Add an address only with a ruling that names it.
+ */
+export const PHOTO_PAGE_NOTE = 'opened, only a photo now';
+const PHOTO_PAGES: ReadonlySet<string> = new Set([
+  'https://www.coloradosun.com/jeff-hurd/',
+  'https://prochoicecalifornia.org/endorsement/fiona-ma/',
+]);
 
 /**
  * blank-unexamined-fallback (spec §3.3; operator ruling 2026-10-07 Q3): a blank may remove a chair

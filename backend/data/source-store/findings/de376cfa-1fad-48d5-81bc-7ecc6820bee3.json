@@ -148,6 +148,31 @@
         "fetched_at": "2026-12-27T10:56:30Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2e7a7196ea2bd61c02f545460826d033ec76a5dc16a1bcf0c2f91e60ca31fda1",
+      "kind": "record",
+      "url": "https://www.ilga.gov/documents/house/journals/101/2019/HJ101059R.pdf",
+      "date": "2019-05-28",
+      "date_precision": "day",
+      "instrument_id": "IL-SB-25-2019",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IL House, final passage in the House, 2019-05-28: yea (tally 64–50); census gate: none. What the bill does: It creates a right to abortion. Once a fetus could survive outside the womb, it allows abortion only when needed to protect the patient's life or health. It became Public Act 101-0013.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
