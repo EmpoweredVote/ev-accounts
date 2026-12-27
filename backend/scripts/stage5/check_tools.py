@@ -13983,6 +13983,21 @@ def check_unread_pages_lists_what_could_not_be_read_and_keeps_what_is_done(t):
 
 
 @check
+def check_unread_pages_check_finds_nothing_found_beside_an_unread_page(t):
+    """2026-12-26: four people were filed as "nothing found" while a page about them was set aside "to keep the list short"."""
+    os.makedirs(f'{t}/codes'); tsv = f'{t}/u.tsv'; H = 'n priority state who title date why_not_read url result note ids'.split()
+    def write(*rows):
+        with open(tsv, 'w', newline='') as h:
+            w = csv.DictWriter(h, H, delimiter='\t', restval=''); w.writeheader(); w.writerows(dict(zip(('n', 'priority', 'result', 'note', 'ids', 'who', 'url'), (n, *r, f'P{n}', f'https://x.org/{n}'))) for n, r in enumerate(rows, 1))
+    for i, o in (('a', 'no-stance'), ('b', 'seated')): json.dump(dict(outcome=o), open(f'{t}/codes/{i * 36}.json', 'w'))
+    A, B = 'a' * 36, 'b' * 36; go = lambda: run('unread_pages.py', 'check', tsv, '--codes', f'{t}/codes', ok=False)
+    write((1, 'nothing', '', A), (1, 'skip', 'a parade', A), (1, 'gone', '', A), (3, '', '', A), (1, '', '', B)); p = go(); assert p.returncode == 0 and ' 0 "nothing found"' in p.stdout, p
+    for r, n in (('', ''), ('later', ''), ('closed', ''), ('skip', 'NOT a plain miss: left out to keep the list short')):
+        write((1, 'nothing', '', A), (1, r, n, f'{A} {B}')); p = go(); assert p.returncode == 1 and 'row 2' in p.stdout and 'row 1 ' not in p.stdout, (r, p)
+    write((1, '', '', 'c' * 36)); p = go(); assert p.returncode == 2 and 'NOTHING EXAMINED' in p.stderr, p
+
+
+@check
 def check_tracker_originals_gives_the_address_behind_each_statement(t):
     """2026-12-26: a candidate's signed form was one click behind a tracker page, and seven searches had dropped it as "only on a tracker"."""
     item = lambda text, link: f'<div class="feed-item x1 "><div class="feed-item-description-and-context-box"><p>{text}</p></div><div class="feed-item-details">\n<p>Mar 22, 2022</p>{link}</div></div>'

@@ -2,7 +2,8 @@
   list --topic <key> --words <regex> --out <tsv> [--store <findings dir>] [--codes <dir>] [--roster <tsv>]
        [--pages <glob of searcher files> --saved <dir of page texts> --closed <json list>] [--leads <glob of tsv: state, who, lead>]
   next <tsv> [--n 1] [--all]                                           the next open rows, in full (--all: priority 2 as well)
-  done <tsv> --n <row> --result words|nothing|not-them|closed|gone|skip [--note <text>]
+  done <tsv> --n <row> --result words|nothing|not-them|closed|gone|skip|later [--note <text>]
+  check <tsv> --codes <dir>                                            people coded "nothing found" whom an unread page still names (exit 1)
 Sources: `blocked: <url>` notes in the store's searches, pages a script listed but could not read, and leads that need a page.
 It opens nothing and uses no model. `list` can run again at any time: rows already done keep their result. People already on a rung are left out.
 Priority 0 = a lead somebody wrote down; 1 = the title, note or address holds the topic's words; 2 = a questionnaire, debate or voter guide;
@@ -10,7 +11,7 @@ Priority 0 = a lead somebody wrote down; 1 = the title, note or address holds th
 import argparse, csv, glob, hashlib, json, os, re, sys, urllib.parse as up
 csv.field_size_limit(10**9)
 COLS = ['n', 'priority', 'state', 'who', 'title', 'date', 'why_not_read', 'url', 'result', 'note', 'ids']
-RESULTS = ('words', 'nothing', 'not-them', 'closed', 'gone', 'skip')   # skip: the title shows it is about something else; not opened
+RESULTS = ('words', 'nothing', 'not-them', 'closed', 'gone', 'skip', 'later')   # skip: the title shows it is about something else; not opened. later: may hold words, set aside for now; still unread
 STORE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'data', 'source-store', 'findings')
 # Directories and trackers: a tracker's label is never evidence, so nothing on them can place anybody.
 JUNK = re.compile(r'ontheissues|wikipedia|wikiwand|ballotpedia|billtrack50|pluralpolicy|multistate\.us|legistorm|trackbill|linkedin|fastdemocracy|legiscan|'
@@ -97,7 +98,7 @@ def write(path, rows):
 
 
 def cmd_next(a):
-    rows = [r for r in csv.DictReader(open(a.tsv), delimiter='\t') if not r['result'] and r['priority'] in ('01' if not a.all else '012')]
+    rows = [r for r in csv.DictReader(open(a.tsv), delimiter='\t') if r['result'] in ('', 'later') and r['priority'] in ('01' if not a.all else '012')]
     print(f'{len(rows)} still to open')
     for r in rows[:a.n]: print('\n'.join(f'  {k}: {r[k]}' for k in COLS if r[k] and k != 'priority') + '\n')
     return 0
@@ -109,6 +110,21 @@ def cmd_done(a):
     hit[0].update(result=a.result, note=re.sub(r'\s+', ' ', a.note)); write(a.tsv, rows); print(f"row {a.n}: {a.result}"); return 0
 
 
+def cmd_check(a):
+    # On 2026-12-26 four people were filed as "nothing found" while a page about them stood here as `skip`, set aside only to keep
+    # the list short. Two of them had said it plainly elsewhere. `closed` counts as unread too: nobody has read it.
+    out = {os.path.basename(f)[:-5]: json.load(open(f)).get('outcome') for f in glob.glob(os.path.join(a.codes, '*.json'))}
+    rows = list(csv.DictReader(open(a.tsv), delimiter='\t')); seen = 0; bad = []
+    for r in rows:
+        unread = r['result'] in ('', 'later', 'closed') or (r['result'] == 'skip' and 'not a plain miss' in r['note'].lower())
+        ids = [i for i in r['ids'].split() if i in out]; seen += len(ids)
+        if unread and r['priority'] in ('0', '1'): bad += [(i, r) for i in ids if out[i] == 'no-stance']
+    print(f'{len(rows)} rows, {seen} people on them with a code: {len({i for i, _ in bad})} "nothing found" with an unread page')
+    for i, r in bad: print(f"  row {r['n']}  {i[:8]}  {r['who'][:60]}  {r['result'] or 'open'}  {r['url'] or r['title'][:120]}")
+    if not rows or not seen: print('NOTHING EXAMINED: check the list and --codes', file=sys.stderr); return 2
+    return 1 if bad else 0
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); s = p.add_subparsers(dest='cmd', required=True)
     l = s.add_parser('list'); l.set_defaults(go=cmd_list)
@@ -117,6 +133,7 @@ def main():
     for k in ('codes', 'roster', 'pages', 'saved', 'closed', 'leads'): l.add_argument('--' + k)
     n = s.add_parser('next'); n.set_defaults(go=cmd_next); n.add_argument('tsv'); n.add_argument('--n', type=int, default=1); n.add_argument('--all', action='store_true')
     d = s.add_parser('done'); d.set_defaults(go=cmd_done); d.add_argument('tsv'); d.add_argument('--n', type=int, required=True); d.add_argument('--result', choices=RESULTS, required=True); d.add_argument('--note', default='')
+    c = s.add_parser('check'); c.set_defaults(go=cmd_check); c.add_argument('tsv'); c.add_argument('--codes', required=True)
     a = p.parse_args(); return a.go(a)
 
 
