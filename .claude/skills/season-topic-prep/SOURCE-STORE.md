@@ -185,7 +185,8 @@ a voter guide questionnaire asks about ten topics at once.
 - **A page without an address is refused,** and one from a site that bars us is never opened by the command.
 - 🔴 **Cite the original address, always.** Our copy is private, for research and proof: never link it, never show it to a voter.
   `npm run page -- link --write` adds the pointer `provenance.saved_copy` to each finding whose words stand on our copy; the
-  finding's `url` does not change. Run it (with `--people <file>`) before the commit of new findings.
+  finding's `url` does not change. It also sets the method to `hand-saved` when a finding on a site that bars us stands on a page a person
+  opened; a finding there with another method fails CI. Run it (with `--people <file>`) before the commit of new findings.
 - **A topic does not close while a page is missing:** `npm run page -- check --topic <key>` exits 1 while a page waits, a list line
   is not in the store, or a new page file has no address. `check-explained.ts` runs it.
 - **A page you saved in the browser is two files with one name:** `.html`, the whole page as it came (the proof), and `.txt`, its text with

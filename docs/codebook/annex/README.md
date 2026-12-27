@@ -163,7 +163,7 @@ is a new revision.
 | Topic | Season 3 revision | Status |
 |---|---|---|
 | [`2020-election`](season3/2020-election.md) | `bab34b04-f7e7-46e2-a462-bcaa361d2eb2` (v2 r2, CA_0781, applied 2026-12-22) | draft 2026-12-22; four rungs, question and evidence rules ruled; other readings proposed |
-| [`homelessness-response`](season3/homelessness-response.md) | `749f4a19-594d-4cfa-9d82-065228f144f9` (v3 r3, CA_0775, applied 2026-12-22) | draft 2026-12-22; question, rungs and rung map ruled; coder readings proposed |
+| [`homelessness-response`](season3/homelessness-response.md) | `058f9ba8-9ca4-45af-8ed9-57533601e321` (v3 r4, CA_0802, applied 2026-12-27) | question, rungs and rung map ruled 2026-12-27; other readings by the head |
 | [`border-security`](season3/border-security.md) | `1324919a-9ce8-4bec-b45f-f5f227826a52` (v2 r2, CA_0778, applied 2026-12-22) | shown as "Asylum at the Border"; question, rungs, name and coder readings ruled 2026-12-22 |
 | [`fossil-fuels`](season3/fossil-fuels.md) | `00f12400-8a6a-45a2-9433-7bf97009211c` (v2 r5, CA_0791, applied 2026-12-24) | question, rungs and taxes ruled 2026-12-24 |
 | [`abortion`](season3/abortion.md) | `a69774ed-0e9d-4f8d-b1a1-99f794147aa3` (v2 r6, CA_0789, applied 2026-12-23) | draft 2026-12-23; question and rungs ruled, blanks for records with no limit ruled; other coder readings decided by the topic head |

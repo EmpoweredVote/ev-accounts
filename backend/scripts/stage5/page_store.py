@@ -274,7 +274,7 @@ class LiveStore:
     def texts(self, shas):
         return {x['s']: x['t'] for x in self.sql("select jsonb_build_object('s', f.sha256, 't', f.body_text) from essentials.saved_page_files f join j on f.sha256 = j.d #>> '{}'", list(shas), timeout=300)}
 
-    HELD = "select jsonb_build_array(address_key, text_key, file_sha256, original_sha256, local_file, address, saved_on, people, usable) from essentials.saved_pages"
+    HELD = "select jsonb_build_array(address_key, text_key, file_sha256, original_sha256, local_file, address, saved_on, people, usable, list) from essentials.saved_pages"
 
     def held(self, topic=None):
         """What the store has, without the texts: for comparing with this computer's lists."""
@@ -336,7 +336,7 @@ class FolderStore:
     def nobody(self): return [r for r in self._t('pages').values() if r['usable'] and r['state'] == 'text' and not r['people']]
     def texts(self, shas): F = self._t('files'); return {s: F[s]['body_text'] for s in shas if s in F}
     def held(self, topic=None):
-        return [[r['address_key'], r['text_key'], r['file_sha256'], r['original_sha256'], r['local_file'], r['address'], r['saved_on'], r['people'], r['usable']]
+        return [[r['address_key'], r['text_key'], r['file_sha256'], r['original_sha256'], r['local_file'], r['address'], r['saved_on'], r['people'], r['usable'], r['list']]
                 for r in self._t('pages').values() if not topic or topic in r['topics']]
     def copies(self, key): return [h for h in self.held() if h[0] == key]
     def on_file(self, keys):

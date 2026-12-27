@@ -143,6 +143,15 @@ class T(unittest.TestCase):
         left = open(os.path.join(self.d, 'left.tsv')).read(); self.assertIn('https://b.org/1\tpage not in the store', left); self.assertIn('the words are not on our copy', left)
         after = open(p).read(); self.run_(*go, '--write'); self.assertEqual(open(p).read(), after)
 
+    def test_link_sets_the_method_when_a_person_opened_the_page(self):
+        u, w = 'https://ivoterguide.com/candidate/1', 'the lamp should stay lit all night'
+        self.run_('save', '--manifest', self.manifest((self.file('s3-prep-lamps/v.txt', w + ' and the door stays open'), u, A, 'lamps', 'opened by a person', '2026-12-27')))
+        p, got = self.findings((u, w), (u, 'the lamp should be put out at once'), (u, w), ('https://ivoterguide.com/candidate/2', w)); J = json.load(open(p))
+        for x, at in zip(J['findings'], ('2026-12-27T18:00:00Z', '2026-12-27T18:00:00Z', '2026-11-01T00:00:00Z', '2026-12-27T18:00:00Z')): x.update(note='n'); x['provenance'] = {'fetched_at': at, 'method': 'curl', 'saved_copy': {'path': 'x', 'sha256': 'x'}}
+        open(p, 'w').write(json.dumps(J, indent=2, ensure_ascii=False) + '\n'); r = self.run_('link', '--findings', os.path.dirname(p), '--write'); self.assertEqual(r.returncode, 0, r.stderr)
+        F = json.load(open(p))['findings']; self.assertEqual([x['provenance']['method'] for x in F], ['hand-saved', 'curl', 'curl', 'curl'])   # other words, an old finding, no such page
+        self.assertEqual(F[0]['provenance']['saved_copy']['sha256'], self.pages()[0]['file_sha256']); self.assertIn('2026-12-27', F[0]['note'])
+
     def test_link_reads_past_tags_and_apostrophes_but_not_past_a_changed_word(self):
         import link_copies as lc; t = lc.letters(lc.flat('It\u2019s the <'.replace('<', '') + "\n people\n ' s lamp, not the king ' s"))
         self.assertTrue(lc.stands(lc.pieces("It's the people\u2019s lamp"), t)); self.assertFalse(lc.stands(lc.pieces("It is the people's lamp"), t)); self.assertFalse(lc.stands(lc.pieces('the people'), t))

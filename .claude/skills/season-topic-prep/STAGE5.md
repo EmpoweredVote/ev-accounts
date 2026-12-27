@@ -361,7 +361,7 @@ not asked: Stage 4 yes #1 approved the triage sentences that sort it. Fill the p
 
 #### 3b. Bill table
 
-Many bills to read? Follow [reference/bill-reading-wave.md](reference/bill-reading-wave.md): title sort, marked texts, hidden checks, two readers, a judge.
+Many bills to read? Follow [reference/bill-reading-wave.md](reference/bill-reading-wave.md): title sort, marked texts, hidden checks, two readers, a judge. New question or new rungs? Sort the saved bills again (its step 1).
 
 After the last bill round and the bill-text fill, one Opus agent reads each core bill once and writes the rung a Yes
 supports, with the deciding words copied from the bill
@@ -1144,7 +1144,8 @@ ADMIN_INGEST_TOKEN=placeholder npx tsx --env-file=.env scripts/verify-stance-res
 Read the counts (review, unchanged, re-research, refresh) and `publish-report.json`. Every seat needs at least one verified
 source, and the page its rung rests on must be verified: another page passing is not enough (`rung-page-unverified`; the
 write leaves `rung-carriers.json` in the batch folder for this). After you read that page yourself, pass
-`--rung-page-checked "<Full Name>"`; the row then says so.
+`--rung-page-checked "<Full Name>"`; the row then says so. A row held for that reason is written but gets **no** review row; `desk.py write`
+then stops and names the person: run the verifier's `--apply` again with the flag, and the read-back again.
 The script asks for every cited page itself, in this rehearsal too. When the pages were opened by hand and may not be
 opened again, add `--no-page-requests` here and to the same command in the write (`desk.py write` does not pass it); the output says how many it left alone.
 
@@ -1670,6 +1671,9 @@ cannot confirm (`below-threshold`), in this order:
    - **A page that is gone (404)** needs no runner: try its archive.org copy by script first (item 8, "Page gone").
 4. **Open them together.** This part needs the runner present. An unattended run finishes everything else first, then ends
    with the list and one `NEEDS CHRIS` line for it; no other step waits for it.
+   🔴 First ask whether another topic already opened it with the runner: `npm run page -- save --url "<address>" --topic <key> --people <ids>`.
+   `ON FILE` = read that copy and do not ask the runner. (2026-12-27: Chris was asked for two iVoterGuide pages that voting-rights
+   had opened with him that morning.) A finding read on such a copy has the method `hand-saved`, never `curl`.
    `unread_pages.py next` gives the page; open it in the visible Playwright browser, one page, then wait. The runner
    says go on, skip or stop. A sign-in, a payment or a "prove you are human" page is the runner's to do or to leave;
    never get round one, and never loop over the list by script.
@@ -1697,6 +1701,13 @@ cannot confirm (`below-threshold`), in this order:
      read the page again before you write `closed` or `nothing` (`page_window.cjs open` waits up to 20 seconds more).
    - **Try an address you guessed last.** Open the listed address and the links on that page first. On fossil-fuels (2026-12-27) a
      guessed vote sheet address gave "access denied", and the bill's own page linked the right one.
+   - 🔴 **On Vote Smart, read the "By:" line before anybody gets the text.** The page stands on one official's list and can still be
+     somebody else's article. On fossil-fuels (2026-12-27) both Vote Smart texts that were read were by another person than our list said.
+   - **A council file you cannot find by address:** ask the public Legistar API first (section 1). If that council has none,
+     use the search box of its own page: `page_window.cjs search <name> <Legislation.aspx address> --words "..." --year "All Years"`.
+     Its default is this year only, so an old vote looks missing. Not on a site whose robots file bars us.
+   - **A council site is closed to us:** ask who else must publish the same act. Long Beach's oil plan stood whole, with the vote, in
+     the State Lands Commission's report (fossil-fuels, 2026-12-27).
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
    speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
    was read with the runner on that date, then `done --result words`. Other results: `nothing`, `not-them`, `closed`, `gone`.
@@ -1707,7 +1718,8 @@ cannot confirm (`below-threshold`), in this order:
    checker cannot fetch the page again, so a placement goes through `approve-batch.ts --hand-checked`. That flag says a
    person saw the words on the page: use it only for rows of this list with result `words`, or for a page a session opened
    itself under "First, try the page yourself", with the TRAIL line.
-     It takes a row that cites **one** page only. Before the import, cut such a row to the page with the deciding words; the other
+     It takes a row that cites **one** page only (a vote and its law on two pages: keep the vote page, quote only that page, and say
+     what the law does in plain words; common surnames such as Hernandez always need this). Before the import, cut such a row to the page with the deciding words; the other
      pages stay in the store. A row with two pages is refused after the import, and must be closed and sent again.
    - **A placed person who now fits no rung** needs two files in the write batch, or the old rung stays in the draft beside the new
      outcome: `blank-replaces-chair.json` (["<Full Name>"]) and `blank-required-urls.json` ({"<Full Name>": [the pages both the old
