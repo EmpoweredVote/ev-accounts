@@ -1124,6 +1124,67 @@
         "fetched_at": "2026-12-24T06:51:17Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "62c69e4123035aacce7e1dc3c1cd77a63c45d9b0c41cdb33d3ed6d9cee3762e2",
+      "kind": "own-words",
+      "url": "https://communityimpact.com/houston/cy-fair/government/2022/10/14/qa-see-whos-running-for-texas-house-of-representatives-district-138",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "Last session, we tripled border security funding to ensure we had more resources, barriers and manpower on our southern border—I will continue these efforts in the next session.",
+      "note": "2022 candidate Q&A answer on district issues and state border security funding",
+      "subjects": [
+        "border security",
+        "state border funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c4a85d558f63607f90efb2125231ee9c5b5aa5aafa1f847c7be6217dc1386f00",
+      "kind": "own-words",
+      "url": "https://communityimpact.com/houston/cy-fair/government/2022/10/14/qa-see-whos-running-for-texas-house-of-representatives-district-138",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "Texans deserve a secure border, lower property taxes, safe communities and schools, and the assurance that our children will not be exposed to inappropriate content in the classroom.",
+      "note": "2022 candidate Q&A answer on why running for reelection",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d06ea6ece52e8399ca2361d4ffb0394bd37a6fe4ae1aed961c29e6190d43129f",
+      "kind": "own-words",
+      "url": "https://communityimpact.com/houston/cy-fair/election/2024/09/24/qa-meet-the-candidates-running-for-texas-house-district-138",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "Texans deserve a secure border, lower property taxes, safe communities and schools, and protecting our children from online predators.",
+      "note": "2024 candidate Q&A answer on why running for reelection",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1212,6 +1273,20 @@
       "found": 1,
       "at": "2026-12-24T04:20:28.009Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 7 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

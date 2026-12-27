@@ -1183,6 +1183,46 @@
           "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
         }
       }
+    },
+    {
+      "id": "22cd1d92ea5772291c7857023bbe0ffbc06873b9bdfac01b6145af1cf2e376bd",
+      "kind": "own-words",
+      "url": "https://angelapaxton.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Senator Angela Paxton supports a strong and secure border to stop the flow of dangerous criminals and drugs into our communities and is fighting to end human trafficking by the cartels. She voted to appropriate $2.9 billion dollars to the Department of Public Safety and Texas Military Department to bolster state border security operations to keep our border secure.",
+      "note": "Campaign site issues page on securing the border",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a41c21960b33f4dc0f012066ed3d4e65c0394b5fc11604d3e3c76ac98ac16f4c",
+      "kind": "own-words",
+      "url": "https://angelapaxton.com/vote",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She voted to appropriate $2.9 billion to the Department of Public Safety and Texas Military Department to bolster state border security operations to keep our border secure.",
+      "note": "ACT: campaign site states her vote for $2.9 billion in state border security funding",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1258,6 +1298,20 @@
       "found": 0,
       "at": "2026-12-24T06:38:38.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 8 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

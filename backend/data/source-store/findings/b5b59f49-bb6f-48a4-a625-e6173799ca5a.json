@@ -1018,6 +1018,26 @@
           "sha256": "1dd9e8908b63a6e5e1c4e81975f859359f5a9dd248e44a7861b09686c5ce1dad"
         }
       }
+    },
+    {
+      "id": "993ad97b5329a6efde4861df48e001161a5fe3dbd7bfab36bf986d76db6f253b",
+      "kind": "own-words",
+      "url": "https://votesamgarrison.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Sam is fighting illegal immigration and the illegal drugs and violence in brings.",
+      "note": "Issues page of the own campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1150,6 +1170,20 @@
       "found": 0,
       "at": "2026-12-24T07:23:15.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 9 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

@@ -1416,6 +1416,29 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "d4ca12a31c6d28b42cc0ec12eb04fbd02f12220a6e92d6c917ffc9c4bbfbaecf",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/reports/report.aspx?ID=coauthor&LegSess=89R&Code=A3525",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "HCR 40 Author : Gerdes | DeAyala | Metcalf | Guillen | Bumgarner Coauthor : Alders | Bell, Cecil | Bell, Keith | Buckley | Cain | et al. Sponsor : Creighton Last Action: 05/27/2025 S Co-sponsor authorized Caption : Urging Congress to reimburse the State of Texas for border security costs incurred under Operation Lone Star.",
+      "act": "sponsor",
+      "motion": "HCR 40 (2025): Urging Congress to reimburse the State of Texas for border security costs incurred under Operation Lone Star.",
+      "note": "ACT: listed on his 89th session coauthored-bills report as coauthor of HCR 40 on border security costs; date is last action",
+      "subjects": [
+        "border security",
+        "resolution"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1513,6 +1536,20 @@
       "found": 3,
       "at": "2026-12-24T04:20:28.007Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 8 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

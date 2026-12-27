@@ -917,6 +917,46 @@
           "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
         }
       }
+    },
+    {
+      "id": "c0bb5532f52519d958115d4fe5b8e27fe248bdf1879c2018fe5ecc39b7759a0f",
+      "kind": "own-words",
+      "url": "https://maggykrellforassembly.com/?p=145",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "When the Trump administration was ripping away immigrant children from their mothers, Maggy rushed to the border to provide free legal representation and reunite families.",
+      "note": "Campaign site issues page, on family separation at the border",
+      "subjects": [
+        "family separation at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "678fa8bf0a51467ee7aa7863103f18201f216f5c302d4b39de29b35d4757d856",
+      "kind": "own-words",
+      "url": "https://krell.asmdc.org/press-releases/20260212-new-lawsuit-demands-transparency-federal-immigration-officers-abuses",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She also served as a pro-bono lawyer for families separated at the border.",
+      "note": "Office site biography, on legal work for families separated at the border",
+      "subjects": [
+        "family separation at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1076,6 +1116,20 @@
       "found": 0,
       "at": "2026-12-24T10:28:25.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 20 pages listed, 15 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }
