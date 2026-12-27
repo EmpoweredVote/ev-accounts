@@ -1,6 +1,71 @@
 {
   "politician_id": "10678016-146d-4543-941c-00414b4c4ad2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "cdfce9ab1d38435948bc9d2abbb9f205f9d127248b6749f4f4b26cad6fd3b59a",
+      "kind": "own-words",
+      "url": "https://councildistrict5.lacity.gov/first-convening-citywide-task-force-domestic-violence-restraining-orders-held-california-endowment",
+      "date": "2025-06-06",
+      "date_precision": "day",
+      "passage": "We need to remove guns more quickly from the hands of abusers, give law enforcement the tools and training they need, and make sure survivors can access help without being retraumatized. This Task Force was created to fix the breakdowns that put people in danger, and I’m proud to see so many leaders coming together to do the work.",
+      "note": "Council office site, on the domestic violence restraining order task force and firearm relinquishment",
+      "subjects": [
+        "who may have a gun",
+        "restraining orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c27d40ac352a60d5feef30ad82dd46f087d9cd33fc010d5f693fe3a1995f7331",
+      "kind": "record",
+      "url": "https://councildistrict5.lacity.gov/first-convening-citywide-task-force-domestic-violence-restraining-orders-held-california-endowment",
+      "date": "2025-02",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "authored motion creating a task force on restraining order enforcement, including gun removal from abusers",
+      "local_record": true,
+      "note": "authored motion creating a task force on restraining order enforcement, including gun removal from abusers The page says: In February, the City Council unanimously passed two motions she authored—one to launch this task force and another to fund the largest expansion of domestic violence services in Los Angeles history.",
+      "subjects": [
+        "who may have a gun",
+        "restraining orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8efef68f2b9406f1fdb7efca5181009f89904f2cf54afec4bad230e44b3f2beb",
+      "kind": "own-words",
+      "url": "https://councildistrict5.lacity.gov/first-convening-citywide-task-force-domestic-violence-restraining-orders-held-california-endowment",
+      "date": "2025-06-06",
+      "date_precision": "day",
+      "passage": "Together, these efforts are focused on improving enforcement, removing firearms from abusers, and ensuring survivors have access to shelter, legal support, and housing assistance.",
+      "note": "Council office site describing her domestic violence initiatives",
+      "subjects": [
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -72,6 +137,51 @@
       "found": 0,
       "at": "2026-12-24T13:15:04.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 16 pages listed, 14 opened and read, 2 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 16 pages listed, 14 opened and read, 2 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 16 pages listed, 14 opened and read, 2 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
     }
   ]
 }

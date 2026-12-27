@@ -22,6 +22,27 @@
         "fetched_at": "2026-12-24T12:08:52.021Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a6fd62a887d2b119cfdb0c8dbadc0b7fcffab416d2da7540b8c77d128592112c",
+      "kind": "own-words",
+      "url": "https://council.seattle.gov/2026/05/21/councilmember-juarez-update-on-aurora-avenue-violence-district-5-office-actions/",
+      "date": "2026-05-21",
+      "date_precision": "day",
+      "passage": "We should not live in fear of being shot by a gun in our homes or community. Sadly, that has become common across Seattle, as we have experienced recently in our neighborhoods along North Aurora Avenue. The level of gun-related violence and death from firearms is unacceptable. We live in a country where people have easy access to guns and sadly this violence, as we have recently experienced, erupted the past week off Aurora Ave N.",
+      "note": "Seattle City Council post in her name on Aurora Avenue shootings, remarks on easy access to guns",
+      "subjects": [
+        "gun access",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -94,6 +115,51 @@
       "found": 0,
       "at": "2026-12-26T21:00:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 14 pages listed, 11 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 14 pages listed, 11 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 14 pages listed, 11 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
     }
   ]
 }

@@ -1324,6 +1324,10 @@ cannot confirm (`below-threshold`), in this order:
    - 🔴 **Before you file anyone as "nothing found", run `unread_pages.py check <stage5>/unread-pages.tsv --codes <stage5>/codes`.**
      It exits 1 and names the people whom an unread page still names. On 2020-election four were filed wrongly (2026-12-26).
      For each one, search open sites again first: two of the four had said it plainly in an official record.
+   - 🔴 **Read the page an older season cites before you write a blank.** The write tool's dry run lists each such person under
+     `OLDER SEASON PLACED THEM`. In guns step 62 three searches never brought the council release that carried a Season 2
+     placement, and two blind readers said "fits no rung"; with the release both said rung 3. Look this up before the searches,
+     give the page to the readers, and never change the older season.
    - **Look in the Congressional Record** for members of Congress: `govinfo.gov` lets our tools read it, `congress.gov` does not.
      One hour of speeches on 2026-01-06 gave words of four members.
      Use `record_speeches.py` (see "Federal own words" above).

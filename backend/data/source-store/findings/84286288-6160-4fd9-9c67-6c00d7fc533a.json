@@ -1,6 +1,29 @@
 {
   "politician_id": "84286288-6160-4fd9-9c67-6c00d7fc533a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ec76726569629297dce401dd5f4cc11a8ea03a2545b63618904efa0bc0a64304",
+      "kind": "record",
+      "url": "https://content.govdelivery.com/accounts/WAKING/bulletins/42eb006",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "signed",
+      "motion": "her council office e-newsletter, as King County Councilmember, on asking for gun violence prevention in the county's state legislative agenda",
+      "local_record": true,
+      "note": "her council office e-newsletter, as King County Councilmember, on asking for gun violence prevention in the county's state legislative agenda The page says: CM Lewis and staff met with the State Lobby Team for King County about the King County State Legislative Agenda. CM Lewis advocated for the inclusion of gun violence prevention, 2-year free college tuition for public high school graduates known as a Promise program and adequate funding for the court system.",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -87,6 +110,51 @@
       "found": 0,
       "at": "2026-12-24T11:58:56.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 9 pages listed, 9 opened and read, 0 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 9 pages listed, 9 opened and read, 0 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 9 pages listed, 9 opened and read, 0 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
     }
   ]
 }
