@@ -1,6 +1,30 @@
 {
   "politician_id": "9f8418f4-e1c3-4b26-86fd-917c63737be7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "cca02cc741dc8ae71459b35ed0ec8bbc0831a787de7a3eaaacb55bfc5ce3fffb",
+      "kind": "record",
+      "url": "https://santacruzcountyca.primegov.com/Public/CompiledDocument?compileOutputType=1&meetingTemplateId=1188",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "pertaining to oil and gas and deep-sea mining onshore support facilities",
+      "act": "yea",
+      "motion": "Santa Cruz County Resolution 127-2026: puts a measure on onshore oil facilities before the voters",
+      "local_record": true,
+      "note": "Santa Cruz County Board of Supervisors, 2026-06-09: yea (5-0). The board sent the measure to the voters. It is about buildings on land that serve offshore drilling, not about drilling itself.",
+      "subjects": [
+        "letting voters decide on onshore support facilities"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

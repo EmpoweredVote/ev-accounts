@@ -1,6 +1,53 @@
 {
   "politician_id": "b044452b-8a0e-4dee-8074-1210b1285ef5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4f404c7c7a82764a63605f1dd3f7cff8cc07b36ea53790901446fd5a53a0e84c",
+      "kind": "record",
+      "url": "https://www.stmaryscountymd.gov/docs/upload/minutes/CommissionersofStMarysCounty_202506100900.pdf",
+      "date": "2025-06-10",
+      "date_precision": "day",
+      "passage": "Opposition to Offshore Oil and Gas Drilling and Exploration Activities",
+      "act": "yea",
+      "motion": "St. Mary's County resolution of 2025-06-10 stating opposition to offshore oil and gas drilling",
+      "local_record": true,
+      "note": "St. Mary's County Commissioners, 2025-06-10: yea (4-1). A resolution that states the county's position; it changes no county rule.",
+      "subjects": [
+        "opposing offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b5eca0b5a39b9569bbca4f4ecd00f7b993691c0cfa895b0151b43078e34ff3ea",
+      "kind": "record",
+      "url": "https://www.stmaryscountymd.gov/docs/012919MinFinal.pdf",
+      "date": "2019-01-29",
+      "date_precision": "day",
+      "passage": "Opposition to Offshore Oil and Gas Drilling and Exploration Activities",
+      "act": "yea",
+      "motion": "St. Mary's County resolution of 2019-01-29 stating opposition to offshore oil and gas drilling",
+      "local_record": true,
+      "note": "St. Mary's County Commissioners, 2019-01-29: yea (5-0). A resolution that states the county's position; it changes no county rule.",
+      "subjects": [
+        "opposing offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

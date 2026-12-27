@@ -1,6 +1,30 @@
 {
   "politician_id": "4c6c35f0-0c85-4dca-b2df-388400fb4f07",
-  "findings": [],
+  "findings": [
+    {
+      "id": "cbffaef8cfe80380b417d189ce7a25931c67e5b4c0a531d3f6835629f3bf0721",
+      "kind": "record",
+      "url": "https://www.cityofsignalhill.org/Archive.aspx?ADID=2675",
+      "date": "2021-08-10",
+      "date_precision": "day",
+      "passage": "approving a two-year extension of CUP 97-03",
+      "act": "yea",
+      "motion": "Signal Hill Resolution 2021-08-6631: two more years for the permit of seven drill sites",
+      "local_record": true,
+      "note": "Signal Hill City Council, 2021-08-10: yea (5-0). One permit for sites already in use.",
+      "subjects": [
+        "one permit for existing drill sites"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

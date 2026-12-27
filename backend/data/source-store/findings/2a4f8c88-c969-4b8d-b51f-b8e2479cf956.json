@@ -100,6 +100,50 @@
         "fetched_at": "2026-12-24T08:33:54.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f27ba2e1333a8ec6a0dc00b51d631a8a546a9ac07fede41ac60cea8aa1117b13",
+      "kind": "record",
+      "url": "http://leg.colorado.gov/bills/sb18-192",
+      "date": "2018-03-29",
+      "date_precision": "day",
+      "passage": "A REQUIREMENT THAT A LOCAL GOVERNMENT THAT INTERFERES WITH OIL AND GAS OPERATIONS COMPENSATE PERSONS DAMAGED BY THE INTERFERENCE",
+      "act": "nay",
+      "motion": "Colorado SB 18-192, third reading, Senate",
+      "note": "Colorado Senate, 2018-03-29: nay (19 yes). The bill would make a local government pay owners when it bans fracking or pauses oil and gas work.",
+      "subjects": [
+        "making local governments pay for drilling bans"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d71a4b63f73351224605460e42faa37ceb415619b8f1eb072d265ec85646daad",
+      "kind": "record",
+      "url": "http://leg.colorado.gov/bills/sb18-230",
+      "date": "2018-05-03",
+      "date_precision": "day",
+      "passage": "MODIFICATION OF THE LAWS GOVERNING THE ESTABLISHMENT OF DRILLING UNITS FOR OIL AND GAS WELLS",
+      "act": "nay",
+      "motion": "Colorado SB 18-230, third reading, Senate",
+      "note": "Colorado Senate, 2018-05-03: nay (19 yes). The bill changes how land is joined into drilling units.",
+      "subjects": [
+        "drilling unit rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

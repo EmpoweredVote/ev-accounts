@@ -281,6 +281,27 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1a593adc462640dbb291ef8eb166ba2f824b81a6c7549b656e16c3f5321b5433",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0120/",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Idaho House Bill 120 (2023), as amended in the Senate, House",
+      "note": "Idaho House, 2023-03-30: yea (68 yes). The bill rewrites many oil and gas rules at once. Nearly every member voted for it.",
+      "subjects": [
+        "oil and gas commission rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -150,6 +150,71 @@
         "fetched_at": "2026-12-27T04:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fcfdda577a68c9a4ba48586e8d91c7ec34e3e8e9c469e629b911e36a8c0e1791",
+      "kind": "record",
+      "url": "https://file.lacounty.gov/SDSInter/bos/sop/1112973_091521.pdf",
+      "date": "2021-09-15",
+      "date_precision": "day",
+      "passage": "Prohibit all new oil and gas extraction wells in all zones",
+      "act": "yea",
+      "motion": "Motion of 2021-09-15 directing staff to change the draft oil well ordinance",
+      "local_record": true,
+      "note": "Los Angeles County Board of Supervisors, 2021-09-15: yea (5-0). A direction to staff on a draft, by motion of two other supervisors. It is not the ordinance itself.",
+      "subjects": [
+        "directing staff to draft a ban on new oil wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "57d3c657f4ec7b5bac297c13d7c5c7674fc884b43ecfc6fc58f15cfd1f4078fe",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/5429",
+      "date": "2006-05-25",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HR 5429, on passage",
+      "note": "HR 5429 (American-Made Energy and Good Jobs Act): nay, 225-201. From our vote records, compared with the House Clerk (roll call 209, 2006). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "opens the Arctic refuge coastal plain to oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32 (head)",
+        "fetched_at": "2026-12-27T10:32:08Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1942cb24f7e0aaa78e61a8f7cd6ad974eb472534b0237fa7dbd53de02d0b928f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/4761",
+      "date": "2006-06-29",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HR 4761, on passage",
+      "note": "HR 4761 (Deep Ocean Energy Resources Act): nay, 232-187. From our vote records, compared with the House Clerk (roll call 356, 2006). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "ends offshore leasing bans unless a state asks to keep them"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32 (head)",
+        "fetched_at": "2026-12-27T10:32:08Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

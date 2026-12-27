@@ -1,6 +1,30 @@
 {
   "politician_id": "153bf71c-d2fe-4d24-8165-756831139950",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ea4f2aaf6979f75790829d5bd8f368be4fddb33ee81d6c867245fe252c5467f7",
+      "kind": "record",
+      "url": "https://marin.granicus.com/MinutesViewer.php?view_id=33&clip_id=12811&doc_id=ddfb7b6f-c637-11f0-a7da-005056a89546",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "passage": "the County of Marin opposes any new or expanded offshore oil and gas drilling",
+      "act": "yea",
+      "motion": "Marin County Resolution 2025-109 against new and existing offshore oil and gas drilling",
+      "local_record": true,
+      "note": "Marin County Board of Supervisors, 2025-11-18: yea (5-0). The resolution was passed in one vote with other routine items (the consent calendar), and it names no supervisor as its author. It states the county's position on federal and state decisions.",
+      "subjects": [
+        "opposing offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

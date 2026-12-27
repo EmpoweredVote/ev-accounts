@@ -1,6 +1,53 @@
 {
   "politician_id": "26a8fea4-cbf8-4fee-8a9d-792c24cae563",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9ea5a931d926069e84d43cefafc6260e0b154f9b6d610f57132de45a9898c505",
+      "kind": "record",
+      "url": "https://arlingtontx.granicus.com/MinutesViewer.php?view_id=9&clip_id=5469",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "designating a drilling zone on certain property known as 4151 Dr. Martin Luther King Jr. Drive",
+      "act": "yea",
+      "motion": "Arlington gas drilling site: SUP08-15R1, 4151 Dr. Martin Luther King Jr. Drive",
+      "local_record": true,
+      "note": "Arlington City Council, 2026-06-09: yea (7-2). The vote was on a motion to approve one site.",
+      "subjects": [
+        "one gas drilling site"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cb14c08bd9ee1f75ca60ac942faeaf3032f5986af7d36102d84c7c3b0b624a92",
+      "kind": "record",
+      "url": "https://arlingtontx.granicus.com/MinutesViewer.php?view_id=9&clip_id=5494",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "authorizing the issuance of one gas well permit on property located at 4151 Dr. Martin Luther King Jr. Drive",
+      "act": "yea",
+      "motion": "Arlington gas drilling site: Resolution 26-238, a gas well permit at 4151 Dr. Martin Luther King Jr. Drive",
+      "local_record": true,
+      "note": "Arlington City Council, 2026-06-23: yea (8-1 (each of the two resolutions)). The vote was on a motion to approve one site.",
+      "subjects": [
+        "one gas drilling site"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
