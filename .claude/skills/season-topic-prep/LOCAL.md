@@ -355,7 +355,10 @@ point.
 
 ### 6. Fetch and read full text (G6)
 
-For every on-topic item, fetch the full text, save it to the staging store and read it. Set `status: "record"`,
+Look in the documents we hold first (`npm run local-record:documents --prefix backend -- --scopes`, SOURCE-STORE.md
+"Local votes and documents"); download only what is not there.
+
+For every on-topic item, get the full text, save it to the staging store and read it. Set `status: "record"`,
 `item_kind` and `deciding_quote`, with `text_store_path` (relative to the store root). The strict check opens that
 file: it must exist under the store root by its real path, must not be empty, and must contain the
 `deciding_quote` (whitespace collapsed). The quote is the operative sentence, never the caption: a quote that is

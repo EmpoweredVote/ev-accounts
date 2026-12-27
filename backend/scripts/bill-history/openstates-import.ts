@@ -73,6 +73,7 @@
  */
 import 'dotenv/config';
 import fs from 'node:fs';
+import { missingExtract } from '../lib/openStatesExtract.js';
 import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
@@ -132,6 +133,8 @@ try {
 } catch (err) {
   await pool.end();
   if (err instanceof RequiredRoutesError) { console.error(err.message); process.exit(1); }
+  const away = missingExtract(extract); // after the routes guard, which speaks first
+  if (away) { console.error(away); process.exit(2); }
   throw err;
 }
 
