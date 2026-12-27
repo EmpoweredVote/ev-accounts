@@ -1381,6 +1381,12 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    (c) No result was set by a script from one letter or act alone when the person has other acts or own words on file: a reader sees the
    whole record, so the coder must too. (d) The quote filed for a letter carries its request by itself; a reader sees only that quote and
    the note. Fossil-fuels run 4 (2026-12-27: 103 of 111, mark 106) failed on both: one weak quote cost both signers drawn, and 28 share it.
+   (e) Every coder note added since the last run was read against **all** waiting codes, the old ones too, not only against the people who
+   prompted it. Fossil-fuels run 5 (2026-12-27: 34 of 36 own-words seats, mark 35) failed on this: the note "praise for a bill or an order
+   places nobody by itself" was written the step before, and two older codes still rested on praise. The readers followed the note; the
+   codes did not. (f) The pack also marks a sponsorship of a bill our table reads as "several subjects".
+   Have the script refuse to start a pack that would pass the token stop, and plan who is read in which run: after four runs only 3 of
+   79 waiting own-words seats were new to the readers.
    Count one token per 2.5 characters of a pack in the estimate, not one per 4.
    A re-read of whole records (not the blind check itself) can print each bill as its agreed reading instead of its text, which
    cuts the pack to a third. Then print the bill's title too, and any place it names: "closes a named offshore area" hid that the
