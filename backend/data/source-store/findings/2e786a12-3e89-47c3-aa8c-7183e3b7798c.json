@@ -599,6 +599,28 @@
           "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
         }
       }
+    },
+    {
+      "id": "086a550383bb55110f7c692309c8fedc131f053f9db2104fa100aa6d1dd21aba",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/24RS/sr116/orig_bill.pdf",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "passage": "The Senate strongly urges Governor Andy Beshear to support Texas Governor Greg Abbott in his valiant efforts to secure the Texas border",
+      "act": "sponsor",
+      "motion": "Kentucky Senate Resolution 116 (2024), which urged the governor of Kentucky to support the governor of Texas in \"efforts to secure the Texas border\"",
+      "note": "ACT: sponsor of Kentucky Senate Resolution 116 (2024), as listed on https://apps.legislature.ky.gov/record/24rs/sr116.html Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -780,6 +802,20 @@
       "found": 0,
       "at": "2026-12-24T08:54:08.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

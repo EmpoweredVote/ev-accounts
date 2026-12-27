@@ -644,6 +644,28 @@
           "sha256": "2ffc3dbc368de2cbec3d9c04b5ebbc19b3a7553618a72e156f65da321d133154"
         }
       }
+    },
+    {
+      "id": "7f03c01e6bdfb394587cd9754fa4c70cba23c292483ac9c10b4ae8f365950041",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/text/PDF/2017/0/HR1000/PN3823",
+      "date": "2018-06-25",
+      "date_precision": "day",
+      "passage": "Commonwealth of Pennsylvania urge the President of the United […] immediately reverse the administration's zero-tolerance, family-separation immigration policy […] actively support policies keeping children with their parents as they come to the United States",
+      "act": "sponsor",
+      "motion": "Pennsylvania House Resolution 1000 (2018), which urged the President to end the \"family-separation immigration policy\" and supported keeping children with their parents",
+      "note": "ACT: sponsor of Pennsylvania House Resolution 1000 (2018), as listed on https://www.palegis.us/legislation/bills/2017/hr1000 Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -825,6 +847,20 @@
       "found": 0,
       "at": "2026-12-23T22:54:50.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

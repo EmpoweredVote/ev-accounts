@@ -1446,6 +1446,28 @@
         "fetched_at": "2026-11-06T17:24:37Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b8f1ad60b5575550280025a2122aac9b38109c9f0534f84c21c970e60f4c2877",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/sr243/03_EN/pdf/",
+      "date": "2022-02-08",
+      "date_precision": "day",
+      "passage": "support the investment of necessary resources by the United States government to ensure secure, strong, and sustainable borders",
+      "act": "sponsor",
+      "motion": "Ohio Senate Resolution 243 (2022), which supported federal spending \"to ensure secure, strong, and sustainable borders\"",
+      "note": "ACT: sponsor of Ohio Senate Resolution 243 (2022), as listed on https://www.legislature.ohio.gov/legislation/134/sr243 Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1591,6 +1613,20 @@
       "found": 0,
       "at": "2026-12-24T08:23:22.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

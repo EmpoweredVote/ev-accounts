@@ -1143,6 +1143,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ea896d8dd3d31758253dc47f5ca57a1ee00a089a2bf8a66ad5eac38fa31beac6",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_135/legislation/hcr12/00_IN/pdf/",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "support the State of Texas's efforts to secure the southern border and prevent unlawful entry to the United States",
+      "act": "sponsor",
+      "motion": "Ohio House Concurrent Resolution 12 (2024), which supported the efforts of Texas \"to secure the southern border and prevent unlawful entry to the United States\"",
+      "note": "ACT: sponsor of Ohio House Concurrent Resolution 12 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1280,6 +1302,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

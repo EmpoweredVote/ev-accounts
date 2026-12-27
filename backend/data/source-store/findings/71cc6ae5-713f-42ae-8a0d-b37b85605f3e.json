@@ -778,6 +778,27 @@
         "fetched_at": "2026-12-24T05:37:09.623Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "86b3d80b8036af768182f606257a8ee9b0c2cf259600bafec9d97d2645846555",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/journals/journal_h_20211711/pdf/",
+      "date": "2021-11-17",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Ohio House Concurrent Resolution 22 (2021), which urged the federal government \"to secure its southern border\"",
+      "note": "ACT: voted No in the House on Ohio House Concurrent Resolution 22 (2021), 59 to 26. Title in the journal: \"To urge the United States government to secure its southern border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -901,6 +922,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

@@ -1405,6 +1405,50 @@
           "sha256": "bd0056668c0018763ca900f903fdc7dbd25bf1161f9b05ee2034ee7abb82863a"
         }
       }
+    },
+    {
+      "id": "b9099fe0c8dc7143326bdb27d75febc29eb2661cb010a31fc04889dca4533d0f",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/documents/2023-2024/resolutionintroduced/Senate/pdf/2024-SIR-0098.pdf",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "passage": "denounce the open-borders policies of the Biden Administration, condemn the resulting national security and public safety crisis, and urge the President to end his Administration’s open-borders policies […] The Biden Administration created the illegal alien crisis at the southwest border by terminating the Migrant Protection Protocols, halting border wall construction for years, abusing parole authority, mass releasing millions of illegal aliens into the country, and implementing policies that incentivize illegal immigration, among other actions",
+      "act": "sponsor",
+      "motion": "Michigan Senate Resolution 98 (2024)",
+      "note": "ACT: sponsor of Michigan Senate Resolution 98 (2024), as listed on https://www.legislature.mi.gov/Bills/Bill?ObjectName=2024-SR-0098 Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "af1a0771262fb30865d0adb6b7a6769c713099b5dd42d7dda37f67c826f953ef",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2024-SR-0098",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "passage": "Senate Resolution 98 of 2024 rss | Printer Friendly Previous Resolution Next Resolution Sponsors Joseph N. Bellino Jr. (District 16) Aric Nesbitt (District 20) Jon C. Bumstead (District 32) Dan Lauwers (District 25) Lana Theis (District 22) John Damoose (District 37) Rick Outman (District 33) Ruth A. Johnson (District 24) Roger Hauck (District 34) Michele Hoitenga (District 36) Mark E. Huizenga (District 30) Edward W. McBroom (District 38) Thomas A. Albert (District 18) Michael Webber (District 9) Kevin Daley (District 26) Jonathan Lindsey (District 17) Roger Victory (District 31) Jim Runestad (District 23) Categories A resolution to denounce the open-borders policies of the Biden Administration, condemn the resulting national security and public safety crisis, and urge the President to end his Administration’s open-borders policies.",
+      "act": "sponsor",
+      "motion": "Michigan Senate Resolution 98 (2024)",
+      "note": "ACT: sponsor, on the official page of the resolution.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1493,6 +1537,20 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 2,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

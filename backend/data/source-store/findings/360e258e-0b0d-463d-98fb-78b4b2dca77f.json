@@ -373,6 +373,28 @@
           "sha256": "81e215730caabb91ab869faf628f55e388d9b7bad76c9b770dddef7d010b7060"
         }
       }
+    },
+    {
+      "id": "34bc35c7b50a7bb3d28518dc8817a68d448eeccc1f0e092c656a4e2d25d6aa20",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/download/?apn=b2023_24/year2/ready_for_publication/hr_6035/hr6035_enrolled.pdf",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "we offer the support of the state of Kansas to the state of Texas in defending its southern border from the invasion of illegal immigrants and from the refusal of the federal government to secure such border",
+      "act": "sponsor",
+      "motion": "Kansas House Resolution 6035 (2024), which offered the support of Kansas to Texas \"in defending its southern border\"",
+      "note": "ACT: sponsor of Kansas House Resolution 6035 (2024), as listed on https://www.kslegislature.gov/li_2024/b2023_24/measures/hr6035/ Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -490,6 +512,20 @@
       "found": 0,
       "at": "2026-12-24T07:56:22.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

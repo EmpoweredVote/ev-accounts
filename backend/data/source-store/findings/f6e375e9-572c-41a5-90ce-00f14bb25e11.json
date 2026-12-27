@@ -718,6 +718,28 @@
           "sha256": "68cfc330a1e39ef76a12b8ed546a8560ec664f0aef90c5e33ec9cb1af2854e71"
         }
       }
+    },
+    {
+      "id": "04901a6515cf9caca0da6d759acbf275dac1e409bfdaa182c1175a95246caf4f",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/text/PDF/2023/0/SR0234/PN1354",
+      "date": "2024-02-02",
+      "date_precision": "day",
+      "passage": "urge the President of the United States to secure our border and provide the needed policies and resources to protect American citizens and communities throughout this country from the effects of illegal immigration […] encourage Governor Josh Shapiro to join with dozens of governors from across the country in support of Texas Governor Greg Abbott's actions to protect our citizens […] suspended new enrollments in Migrant Protection Protocols policy, also known as the \"remain in Mexico\"",
+      "act": "sponsor",
+      "motion": "Pennsylvania Senate Resolution 234 (2024), which urged the President \"to secure our border\" and encouraged the governor to support the actions of the governor of Texas",
+      "note": "ACT: sponsor of Pennsylvania Senate Resolution 234 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -885,6 +907,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

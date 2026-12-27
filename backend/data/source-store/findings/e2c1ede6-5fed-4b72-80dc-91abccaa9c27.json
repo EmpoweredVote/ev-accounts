@@ -1262,6 +1262,28 @@
           "sha256": "f3ea0ad90d030df9f2d2f8988e1e8a3d96f04030f8230ff8e319d2087bd8f609"
         }
       }
+    },
+    {
+      "id": "72786737d061d10850e2a47dde3b70131c735c4b4509beefa08af485e54c9e7c",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/text/PDF/2017/0/SR0405/PN1921",
+      "date": "2018-06-22",
+      "date_precision": "day",
+      "passage": "urge Congress to enact Federal legislation pending in the United […] States Senate to prevent the separation of children from their parents at the border and keep immigrant families together",
+      "act": "sponsor",
+      "motion": "Pennsylvania Senate Resolution 405 (2018), which urged Congress \"to prevent the separation of children from their parents at the border\"",
+      "note": "ACT: sponsor of Pennsylvania Senate Resolution 405 (2018), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1363,6 +1385,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

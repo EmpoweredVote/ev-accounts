@@ -1282,6 +1282,28 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "227794c8cd67a52b53c8b4ae969cabbd91d45b14667a0f1d33b501a9ba65237b",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/264175.pdf",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "passage": "the Legislature recognizes the need to protect our national border and mitigate the impact of the crisis at the United States' southern border",
+      "act": "sponsor",
+      "motion": "South Dakota House Concurrent Resolution 6010 (2024), which recognized \"the need to protect our national border\"",
+      "note": "ACT: sponsor of South Dakota House Concurrent Resolution 6010 (2024), as listed on https://sdlegislature.gov/Session/Bill/25303 Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1419,6 +1441,20 @@
       "found": 0,
       "at": "2026-12-25T03:40:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

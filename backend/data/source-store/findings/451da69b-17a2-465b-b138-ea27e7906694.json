@@ -1102,6 +1102,28 @@
         "fetched_at": "2026-12-27T03:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "99593e020565f69266a8f8ce430a5fa3f3790a5225ab830b796216cbfa40d8cb",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20192020/180750",
+      "date": "2019-02-07",
+      "date_precision": "day",
+      "passage": "urge Congress to pass funding legislation that will make the security of the southern border of the United States a reality",
+      "act": "sponsor",
+      "motion": "Georgia Senate Resolution 114 (2019), which urged Congress \"to pass funding legislation\" to secure the southern border",
+      "note": "ACT: sponsor of Georgia Senate Resolution 114 (2019), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1173,6 +1195,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

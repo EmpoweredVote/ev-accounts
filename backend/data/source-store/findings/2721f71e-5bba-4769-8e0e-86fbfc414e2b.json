@@ -897,6 +897,28 @@
         "fetched_at": "2026-12-24T09:20:05.338Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4c78ebfdbfc0953d2ce4e1f03e969ade7b41a1774f41bccaed958275bae923c6",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/24RS/hr63/orig_bill.pdf",
+      "date": "2024-01-29",
+      "date_precision": "day",
+      "passage": "urging President Joe Biden to repel the invasion at the United States' southern border",
+      "act": "sponsor",
+      "motion": "Kentucky House Resolution 63 (2024), which urged the President \"to repel the invasion at the United States' southern border\"",
+      "note": "ACT: sponsor of Kentucky House Resolution 63 (2024), as listed on https://apps.legislature.ky.gov/record/24rs/hr63.html Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1028,6 +1050,20 @@
       "found": 1,
       "at": "2026-12-24T09:20:05.338Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

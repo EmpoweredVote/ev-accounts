@@ -1211,6 +1211,28 @@
           "sha256": "1d06a7f40be3523b8cbfc0b8b719d8812f8c8c65698675e640bcd5c127c9b3a0"
         }
       }
+    },
+    {
+      "id": "ae94925df92f67e4fd0b722d4551006577430a96589f1e0e5f49e743b680d9bd",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/text/PDF/2019/0/HR0512/PN2536",
+      "date": "2019-09-23",
+      "date_precision": "day",
+      "passage": "condemn the inhumane treatment and detention of migrant children at our country's southern border and urge the Federal Government to end the practice of child detention",
+      "act": "sponsor",
+      "motion": "Pennsylvania House Resolution 512 (2019), which condemned the \"inhumane treatment and detention of migrant children\" at the southern border",
+      "note": "ACT: sponsor of Pennsylvania House Resolution 512 (2019), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1380,6 +1402,20 @@
       "found": 0,
       "at": "2026-12-23T22:53:00.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

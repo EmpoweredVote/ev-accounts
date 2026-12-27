@@ -672,6 +672,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "907b35207a07a5bc9ff6e4c32533b1d751d3b5415b2faa47c6d2ed0aa31b2ea6",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2023-2024/resolutionintroduced/House/pdf/2024-HIR-0237.pdf",
+      "date": "2024-04-30",
+      "date_precision": "day",
+      "passage": "we urge the Governor to send members of the Michigan National Guard to the Texan southern border, where their support is desperately needed",
+      "act": "sponsor",
+      "motion": "Michigan House Resolution 237 (2024), which urged the governor to send members of the Michigan National Guard to the southern border in Texas",
+      "note": "ACT: sponsor of Michigan House Resolution 237 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -781,6 +803,20 @@
       "found": 0,
       "at": "2026-12-24T00:35:53.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

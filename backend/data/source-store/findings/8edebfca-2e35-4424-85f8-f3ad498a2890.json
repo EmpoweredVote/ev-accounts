@@ -714,6 +714,28 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "477222f42846030234a01440d284deca03aa5e44ef7d0056eaad442d0f90d31f",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/56leg/2r/bills/scr1042p.htm",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "supports Texas Governor Greg Abbott in his fight for secure borders",
+      "act": "sponsor",
+      "motion": "Arizona Senate Concurrent Resolution 1042 (2024), which supported the governor of Texas \"in his fight for secure borders\"",
+      "note": "ACT: sponsor of Arizona Senate Concurrent Resolution 1042 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -893,6 +915,20 @@
       "found": 0,
       "at": "2026-12-27T04:05:30.000Z",
       "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }
