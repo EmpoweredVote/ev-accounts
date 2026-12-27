@@ -95,8 +95,6 @@ if (!state || !/^[A-Z]{2}$/.test(state) || !extract) {
   console.error('usage: --state XX --extract <extract dir> [--sessions <list|before-legiscan>] [--dry-run] [--json <file>] [--crosscheck <dir>]');
   process.exit(2);
 }
-const away = missingExtract(extract);
-if (away) { console.error(away); process.exit(2); }
 const apply = argv.includes('--apply');
 const subjectsOnly = argv.includes('--subjects-only');
 const includeHeld = argv.includes('--include-held');
@@ -135,6 +133,8 @@ try {
 } catch (err) {
   await pool.end();
   if (err instanceof RequiredRoutesError) { console.error(err.message); process.exit(1); }
+  const away = missingExtract(extract); // after the routes guard, which speaks first
+  if (away) { console.error(away); process.exit(2); }
   throw err;
 }
 
