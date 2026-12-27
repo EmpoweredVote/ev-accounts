@@ -831,6 +831,60 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e72f14fc072301a0a9197faea09f6861836c8bc11f4b00c276727d175d07889a",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB1293",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-1293-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-1293-2021 (LegiScan sponsor list): Relating to the applicability of the gas production tax to flared or vented gas at an increased rate..",
+      "subjects": [
+        "ends the production tax exemption for flared or vented gas",
+        "taxes flared or vented gas at 25 percent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/TX-SB-1293-2021.introduced.txt",
+          "sha256": "51c544e5baa51d997bd26f04502a419bdffbf28d3a554513f4a0d4f58a5014bb"
+        }
+      }
+    },
+    {
+      "id": "ee95f5d82b4fe3cf59e51726da14956dec6c3a3fa83d523d39c63eb2ae38db75",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=SB256",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-256-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-256-2023 (LegiScan sponsor list): Relating to the applicability of the gas production tax to flared or vented gas at an increased rate..",
+      "subjects": [
+        "ends the production tax exemption for flared or vented gas",
+        "taxes flared or vented gas at 25 percent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/TX-SB-256-2023.introduced.txt",
+          "sha256": "deaab2c18eff53e017103b6b6fc448e85466f9de43e1abd7e65a0934c2c505d7"
+        }
+      }
     }
   ],
   "searches": [

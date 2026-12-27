@@ -1027,6 +1027,58 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "49e01e13c3e6c05d9239ef5656d42d8c467bade7240e8837afe1137c83fff13c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB1999",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-1999-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-1999-2019 (LegiScan sponsor list): Relating to an oil and gas production tax credit for oil and gas producers that provide treated produced water to aquifer storage and recovery project operators..",
+      "subjects": [
+        "tax credit for treated waste water from wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/TX-SB-1999-2019.introduced.txt",
+          "sha256": "05413ebd010dc0c656fd735fb8f53354ac5169891d5ad63a8b45ded1c9ef0eb4"
+        }
+      }
+    },
+    {
+      "id": "e72e9957591a7fe959a6713680ee914fdf633b07acaf4cae62f9a943e0751d3f",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB2545",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-2545-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-2545-2019 (LegiScan sponsor list): Relating to franchise tax, oil production tax, and gas production tax incentives for certain desalination facility operations..",
+      "subjects": [
+        "tax credit for desalination plants"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/TX-HB-2545-2019.introduced.txt",
+          "sha256": "3cec82abe1e04150150ffff9f9996a7a94439395e4d7417e23f365b262caa392"
+        }
+      }
     }
   ],
   "searches": [

@@ -727,6 +727,58 @@
         "fetched_at": "2026-12-27T08:14:20.053Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "15a4cb680103b6510ed4865e2665e1d98a281817f402c43d99f1a5052cc1a456",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2129-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-HB-2129-2025 (LegiScan sponsor list): In unconventional gas well fee, repealing provisions relating to expiration; imposing a natural gas tax; and imposing penalties..",
+      "subjects": [
+        "adds a severance tax on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-HB-2129-2025.introduced.txt",
+          "sha256": "64bde1ca043a6e2b0c7f559db6eea237e3906581740c771a713cf55129e08659"
+        }
+      }
+    },
+    {
+      "id": "5fe49e801f1e9a6c51a8e9d31204969f743b100a9c64871187b85a136d14fdf6",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb1273",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1273-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-HB-1273-2023 (LegiScan sponsor list): In unconventional gas well fee, repealing provisions relating to expiration; imposing a natural gas tax; and imposing penalties..",
+      "subjects": [
+        "adds a severance tax on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-HB-1273-2023.introduced.txt",
+          "sha256": "45251e132eb0debb6487bf722eca0730fcefa582b890c23994e1d77d2c253718"
+        }
+      }
     }
   ],
   "searches": [

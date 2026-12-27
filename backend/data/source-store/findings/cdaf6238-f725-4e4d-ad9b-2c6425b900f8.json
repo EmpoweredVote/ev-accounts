@@ -666,6 +666,33 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "261dede4e9db0b465dbf4c5a629a50f22c195c0e7d0cbd8d4cf9fcee45e63b89",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/hb1624",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1624-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1624-2017 (LegiScan sponsor list): Providing for education reinvestment severance tax, for minimum royalty for unconventional oil or gas well products and for remedy for failure to pay the minimum royalty on unconventional oil or gas wells; and making a related repeal..",
+      "subjects": [
+        "adds a severance tax on natural gas",
+        "sets a minimum royalty for oil and gas leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-HB-1624-2017.introduced.txt",
+          "sha256": "f07009e822df27247da2a1d13959e1017f3293ba5b17563e8d12a5df1214aa10"
+        }
+      }
     }
   ],
   "searches": [

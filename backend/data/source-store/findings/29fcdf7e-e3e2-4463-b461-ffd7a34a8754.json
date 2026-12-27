@@ -760,6 +760,32 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8532c03af7635d4402fd3054127ec5986a90a1a35cf04415862f360deef2a595",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB925",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-925-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-925-2019 (LegiScan sponsor list): Relating to calculation of daily production for purposes of the oil and gas production tax credits for low-producing wells and leases..",
+      "subjects": [
+        "calculation rule for a production tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+        "fetched_at": "2026-12-27T13:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/TX-SB-925-2019.introduced.txt",
+          "sha256": "bcb6d3223bb1fa6a68988505ca356c246ffbb6497d0f9ec26b323d97affe4206"
+        }
+      }
     }
   ],
   "searches": [

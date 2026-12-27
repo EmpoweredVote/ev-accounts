@@ -1278,6 +1278,32 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1cd93ea1049d9e495d377cbb34a7e74c7c26473433dad6166f0c898216c3d2f9",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2129-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-2129-2025 (LegiScan sponsor list): In unconventional gas well fee, repealing provisions relating to expiration; imposing a natural gas tax; and imposing penalties..",
+      "subjects": [
+        "adds a severance tax on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-HB-2129-2025.introduced.txt",
+          "sha256": "64bde1ca043a6e2b0c7f559db6eea237e3906581740c771a713cf55129e08659"
+        }
+      }
     }
   ],
   "searches": [

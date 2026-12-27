@@ -145,7 +145,8 @@ const POINTER_ONLY_SOURCE = /vote411\.org|thevoterguide\.org/i;
 const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   /\bH\.?B\.?\s?\d+\b/,
   /\bS\.?B\.?\s?\d+\b/,
-  /\b(?:House|Senate) Bill \d{1,4}\b/,
+  // Wisconsin pages title a bill "2025 Assembly Bill 325" (gun-policy step 57, 2026-12-27); it folds to "ab325".
+  /\b(?:House|Senate|Assembly) Bill \d{1,4}\b/,
   // Mississippi roll-call PDFs head each vote "On S. B. No. 2548." / "H. B. No. 586 passed" (2026-11-05);
   // canonicalizeInstrumentId drops the "no" run after the chamber prefix, so both fold to "sb2548" / "hb586".
   // Hawaii prints "H.B. NO. 1704" on every page (voting-rights step 27, 2026-12-27).

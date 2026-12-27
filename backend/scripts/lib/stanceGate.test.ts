@@ -885,3 +885,14 @@ describe('state resolutions headed in capitals with "NO." (2020-election, 2026-1
     expect(ids('H. RES. 5')).not.toContain('hr5');
   });
 });
+
+describe('Wisconsin page titles: "2025 Assembly Bill 325"', () => {
+  const ids = (t: string) => extractInstrumentIdentifiers(t).map(canonicalizeInstrumentId);
+  it('reads the spelled-out Assembly bill as the AB number', () => {
+    expect(ids('2025 Assembly Bill 325 Skip navigation Home')).toContain('ab325');
+  });
+  it('keeps a longer number apart, and reads no bill without a number', () => {
+    expect(ids('2025 Assembly Bill 3250')).not.toContain('ab325');
+    expect(ids('the Assembly Bill Drafting Manual')).toEqual([]);
+  });
+});

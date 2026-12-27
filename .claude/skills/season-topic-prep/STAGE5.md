@@ -200,6 +200,11 @@ rest were a rival's or a colleague's words, page menus, or a voter guide's summa
 
 🔴 **A bill scan reads titles, and a tax bill's title may not name the subject.** Virginia HB 1579 (2025), a gas extraction tax,
 is titled "License taxes; local gas road improvement". Put the tax's own names in the topic's `scan_bills.py` list.
+🔴 **When a ruling widens what places people, go back to the titles the first triage cut.** Fossil-fuels cut tax bills on
+2026-12-22 and counted production taxes from 2026-12-24. The bills already in the tables were read again; the cut ones were
+not. In Pennsylvania 40 stayed unread, and four sponsors of one were written as "nothing found" (2026-12-27). A bill's id in
+an old list is no proof that somebody read it: compare with the bill table. To choose what to read, join the sponsors and
+voters to the codes first: 8 of the 40 could change a result.
 🔴 **To find who voted on one bill, use the datasets on disk.** `legislative_votes` filtered on `bill_id` walks the whole index;
 filter it on `politician_id` or `session_id`, and read the cost in EXPLAIN, not only the scan type.
 
@@ -1532,6 +1537,9 @@ cannot confirm (`below-threshold`), in this order:
      Two-column signature pages: our saved text runs across the columns and the verifier's does not, so cut the line from the
      verifier's own fetch. A RE-RESEARCH row in the step 12 dry run is a stop: fix it or hold the person before the write.
      (fossil-fuels step 32, 2026-12-27: five seats were written, sent back, undone and written again)
+     Mississippi's printed bills have the same trouble on page 1, where the sponsor's name is: the two readers put the line numbers in
+     different places. `verifier-pages.ts <batch>` saves the verifier's own reading of those PDFs; its header says how to go on from there
+     (fossil-fuels step 36: 3 of 3 people came back RE-RESEARCH, and all passed after it, with the same threshold).
    - Copy a list on a page **one item a passage**. Text copied over two items ("...programs.• I do NOT...") passes our own page check and
      is then "not on the page when re-fetched", so the words stay off the page. In guns step 64 that hid the words of two people.
    - Read what the draft already holds for each person first. The page may already be cited, and a full statement may hold a
