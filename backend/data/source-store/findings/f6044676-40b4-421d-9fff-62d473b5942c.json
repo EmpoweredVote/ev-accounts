@@ -1,6 +1,27 @@
 {
   "politician_id": "f6044676-40b4-421d-9fff-62d473b5942c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f48bebfd08bc598d3d15274dbfd501b714759df9cfa99e5fa1ff7e5f6f3c2694",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Caroleene_Dobson",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I stand for an all-encompassing energy strategy that upholds affordability, reliability, and security. Embracing Alabama's rich energy resources, from coal to natural gas and beyond, is crucial for our state and nation's prosperity.",
+      "note": "From the energy section of the campaign website, as a candidate for Congress in 2024; the page copies it.",
+      "subjects": [
+        "support for coal and natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "page saved by all topics, read again (fossil-fuels step 17)",
+        "fetched_at": "2026-12-24T04:44:05Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

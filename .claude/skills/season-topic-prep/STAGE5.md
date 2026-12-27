@@ -938,6 +938,14 @@ run. Read that list.
 passage. A federal suit: `No. 2:21-cv-00778`, from the first page of the ruling, plus the passage that lists the states. A signed
 law: the bill page that says "Signed by Governor" (New York: `S. 8357`). An attorney general's own notice often names the Act they sued under. Never cite a
 number you only saw in a search result. A quote that ends with your own full stop is not on the page: put the full stop outside the quote marks.
+A court ruling often lists only the states ("the Plaintiff States"), so the verifier finds no name on it (`verified=0`). Cite the **filed complaint** too:
+its first page prints "by and through its Attorney General, <name>". For votes of a former House member the store has no instrument for, cite the Clerk's XML
+with the line `houseRollCallLineFor` (`src/lib/rollCallEvidence.ts`) builds by bioguide id. A Federal Register page can load as a 1,000-character stub: cite the
+govinfo copy (`govinfo.gov/content/pkg/FR-<date>/html/<doc>.htm`), which prints the signature. (fossil-fuels step 17, 2026-12-27)
+
+**List every office a person held before you call a record complete.** Votes and sponsorships are found by script; the acts of a cabinet secretary, an agency
+head or a mayor are not. A former Interior Secretary was first coded on House votes alone, and a public land order they signed was found only because a
+lawsuit named them. **Print the bill's own words in a reader's pack**: a vote with only a title split two readers (5 and none); with the clauses, both said 5.
 
 Medium `statement-needs-review` findings are expected for own-words seats: they go to review. A seat placed on own
 words alone is `statement` evidence, so it keeps the `statement-evidence` hold until the topic's blind check passes
