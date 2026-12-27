@@ -14,6 +14,7 @@ const table = (bills: Record<string, object>, f = 'bill-table-nc.json') => write
 const code = (value: number | undefined, over: object = {}) => ({ politician_id: PID, topic_key: 't', outcome: 'seated', value, ...over }) as Stage5Code;
 const act = (bill: string, over: object = {}) => ({ kind: 'record', act: 'sponsor', instrument_id: bill, url: `https://x/${bill}`, topic_keys: ['t'], ...over }) as unknown as Finding;
 const words = { kind: 'own-words', url: 'https://x/words' } as unknown as Finding;
+const letter = { kind: 'record', act: 'signed', url: 'https://x/letter.pdf' } as unknown as Finding;
 const problem = (c: Stage5Code, cited: Finding[]) => rungProblem(c, cited, loadRungContext(S));
 const reading = (dir: string, bill: string, answer: string, at: string) => {
   mkdirSync(join(S, dir), { recursive: true });
@@ -50,6 +51,11 @@ describe('rungProblem', () => {
     reading('live-1/canary/run', 'NC-S-210-2023', 'rung 2', '2026-12-17T00:00:00Z');
     expect(problem(code(3), [act('NC-S-210-2023')])).toBeNull();
   });
+  it('treats a letter the person signed like own words, and a signed bill like a vote (guns step 67)', () => {
+    table({ 'NC-B-1-2023': { rung: 3 } });
+    expect(problem(code(2), [act('NC-B-1-2023'), letter])).toBeNull();
+    expect(problem(code(2), [act('NC-B-1-2023', { act: 'signed' })])).toMatch(/no cited bill stands there/);
+  });
   it('does not judge what it cannot tell: own words, no table row, a per-vote row, a No vote, a gated vote', () => {
     table({ 'NC-A-1-2023': { rung: 2 }, 'NC-B-1-2023': { rung: 2, per_vote: {} } });
     expect(problem(code(3), [act('NC-A-1-2023'), words])).toBeNull();
@@ -85,6 +91,10 @@ describe('rungCarrier', () => {
   it('names the own words when no cited bill stands at the rung', () => {
     table({ 'NC-B-1-2023': { rung: 3 } });
     expect(carrier(code(2), [act('NC-B-1-2023'), words])).toEqual({ bills: [], pages: ['https://x/words'] });
+  });
+  it('names the signed letter when no cited bill stands at the rung', () => {
+    table({ 'NC-B-1-2023': { rung: 3 } });
+    expect(carrier(code(2), [act('NC-B-1-2023'), letter])).toEqual({ bills: [], pages: ['https://x/letter.pdf'] });
   });
   it('names every Yes act and own words when the table cannot say which one holds the rung', () => {
     expect(carrier(code(2), [act('NC-Z-1-2023'), words])).toEqual({ bills: ['NC-Z-1-2023'], pages: ['https://x/NC-Z-1-2023', 'https://x/words'] });

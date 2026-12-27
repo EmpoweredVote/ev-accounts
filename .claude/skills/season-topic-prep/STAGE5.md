@@ -1398,6 +1398,10 @@ cannot confirm (`below-threshold`), in this order:
    checker cannot fetch the page again, so a placement goes through `approve-batch.ts --hand-checked`. That flag says a
    person saw the words on the page: use it only for rows of this list with result `words`, or for a page a session opened
    itself under "First, try the page yourself", with the TRAIL line.
+   - **A placed person who now fits no rung** needs two files in the write batch, or the old rung stays in the draft beside the new
+     outcome: `blank-replaces-chair.json` (["<Full Name>"]) and `blank-required-urls.json` ({"<Full Name>": [the pages both the old
+     and the new code rest on]}). Without them the blank row has no source and `approve-batch.ts` refuses it. Read the answer row back
+     (guns step 67).
 7. **A blank over an old rung whose own source is such a page** (ruling 2026-12-24, voting-rights): open that exact address
    by hand, save it with its `Address:` and `Opened:` lines, list it in a manifest, and run the verifier with
    `--hand-opened <manifest>`. The program takes the page as examined, never visits it, and writes the date on the review
@@ -1446,7 +1450,9 @@ cannot confirm (`below-threshold`), in this order:
      position. For an old letter match on name and on the district of that year.
    - 🔴 **For mayors and council members, look for the letters of their groups first** (U.S. Conference of Mayors, National League
      of Cities, a state's mayors' alliance), before searching person by person. `letter_signers.py <letter.txt> --roster <roster.tsv>
-     --codes <codes>` lists who on our roster signed; check the city and the office of each. In guns step 63 two letters placed 11
+     --codes <codes>` lists who on our roster signed; check the city and the office of each. Read its LOOK lines too:
+     nicknames and second given names ("Ray" for Raymond, "Kimberley" for Kim). In guns step 67 they held six real signers that the
+     exact match missed. First leave out people who lost their race or left office. In guns step 63 two letters placed 11
      of the 14 people placed. Store the letter as a `record` with act "signed" and the demand as its passage (codebook Q8), never as
      `local_record`: that is a city's own ordinance, resolution or vote. The letter's demand must match the rung by itself. When
      it names no bill number, the row's `evidence_type` is `statement`, and evidence.csv needs one more snippet per person: the
