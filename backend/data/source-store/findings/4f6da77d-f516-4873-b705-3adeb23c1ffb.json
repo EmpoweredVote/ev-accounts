@@ -1668,6 +1668,26 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "aa19649e0416851fdb3f2e91ee99f98364a8980ed8b35a6f609c89d9b1285cfa",
+      "kind": "own-words",
+      "url": "https://jaredpatterson.net/issues-border-security-public-safety/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Border Security is one of the most pressing issues facing the state. I cast votes each legislative session to increase funding for border security, up from $500 million to over $6.6 billion to be used to pay for increased National Guard, State Guard, State Troopers, Texas military equipment, building a state border wall and installing floating barriers. These measures curtail the flow of illegal immigrants into our state and give law enforcement more resources to effectively, and safely do their jobs.",
+      "note": "Issues page of the own campaign site; state representative.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, trial of 150 (step 25)",
+        "fetched_at": "2026-12-27T03:04:42Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1768,6 +1788,20 @@
       "found": 3,
       "at": "2026-12-24T04:20:28.007Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 30 pages listed, 16 opened and read, 14 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T03:04:42Z",
+      "by": "border-security more searches, trial of 150 (step 25)"
     }
   ]
 }

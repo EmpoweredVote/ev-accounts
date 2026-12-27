@@ -1209,6 +1209,26 @@
         "fetched_at": "2026-12-24T15:56:57.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9651827145b954a167e557b7b366997aa9709eec7b831bce1a2221dea085d420",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-02-21/content-1871968-arizona-republicans-move-controversial-immigration-bills-despite-hobbs-veto-threat",
+      "date": "2024-02-21",
+      "date_precision": "day",
+      "passage": "“Make no mistake, this is SB 1070 2.0 … we saw companies leave the state, we lost national opportunities to host events, and these consequences will also target and criminalize 30% of Arizonans,”",
+      "note": "Said in the House against state bills on illegal border crossing; state representative.",
+      "subjects": [
+        "state border bills"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, trial of 150 (step 25)",
+        "fetched_at": "2026-12-27T03:04:42Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1395,6 +1415,20 @@
       "found": 0,
       "at": "2026-12-23T21:47:52.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 14 opened and read, 3 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T03:04:42Z",
+      "by": "border-security more searches, trial of 150 (step 25)"
     }
   ]
 }

@@ -1594,6 +1594,26 @@
         "fetched_at": "2026-12-27T05:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a22725edb276ad9a8d1ec7ba59320101f268232b1b068246ed89b4dd0fafee10",
+      "kind": "own-words",
+      "url": "https://votefinchem.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will uphold Arizona’s sovereignty and put our people first. The border crisis needs urgent action. We need to secure the Arizona border and finish the Arizona border wall, outlaw Sanctuary Cities, deport criminal aliens, and make sure the only immigration coming here is legal immigration.",
+      "note": "Issues page of the own campaign site, as a candidate for the state senate.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, trial of 150 (step 25)",
+        "fetched_at": "2026-12-27T03:04:42Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1764,6 +1784,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 2 opened and read, 14 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T03:04:42Z",
+      "by": "border-security more searches, trial of 150 (step 25)"
     }
   ],
   "set_aside": [
