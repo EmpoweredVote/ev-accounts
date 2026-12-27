@@ -1235,6 +1235,10 @@ When a person's findings are exactly a colleague's, use the colleague's checked 
   because the bill excerpt it saw lacked the clause, and the clause is then added to the pack, the text does not change,
   so a tool that skips texts by their hash keeps the old fail. Move the old verdict files aside, check those texts
   again with planted errors on the same bills, and count the verdicts by script before the write (three people).
+- **Check the check before you pay for it** (fossil fuels, 2026-12-27). (1) Write the rule line behind each planted
+  answer next to it: one key broke a written exception and spoiled that kind of case for the whole run. (2) A fact you
+  say you added must be counted in the packs by script before the run. (3) The pack must print what a planted error
+  changes: an attorney general given the wrong state passed, because no line named the state.
 - **A bill named only by its subject, and a gated vote called a position, are checked by the lint**
   (`gateAndSubjectProblems` in `stage5Summary.ts`, 2026-12-01). Step 3 refuses a part that cites a vote or sponsorship
   and names the bill only as "a bill relating to firearms", "a gun bill" or the like, where nothing after it says what
