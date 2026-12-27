@@ -55,8 +55,8 @@ export function joinTextRuns(items: RunLike[]): string {
   return out;
 }
 
-/** Extract a PDF's text, pages joined by newlines, whitespace collapsed per page. Throws on a bad PDF. */
-export async function extractPdfText(data: Uint8Array): Promise<string> {
+/** Each page's text in order, whitespace collapsed. A page with no text (a scan, or blank) is an empty string. */
+export async function extractPdfPages(data: Uint8Array): Promise<string[]> {
   const { getDocument } = await import('pdfjs-dist/legacy/build/pdf.mjs');
   // pdfjs may transfer (detach) the buffer it is given; hand it a copy.
   const task = getDocument({ data: new Uint8Array(data), verbosity: 0 });
@@ -67,10 +67,15 @@ export async function extractPdfText(data: Uint8Array): Promise<string> {
       const tc = await (await doc.getPage(p)).getTextContent();
       pages.push(joinTextRuns(tc.items.filter((i) => 'str' in i) as RunLike[]).replace(/\s+/g, ' ').trim());
     }
-    return pages.filter(Boolean).join('\n');
+    return pages;
   } finally {
     await task.destroy();
   }
+}
+
+/** Extract a PDF's text, pages joined by newlines, whitespace collapsed per page. Throws on a bad PDF. */
+export async function extractPdfText(data: Uint8Array): Promise<string> {
+  return (await extractPdfPages(data)).filter(Boolean).join('\n');
 }
 
 /**

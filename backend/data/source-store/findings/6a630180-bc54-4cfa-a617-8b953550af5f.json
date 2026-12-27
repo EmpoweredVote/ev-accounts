@@ -80,6 +80,111 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1e022834d24257fb0e4bd0c500fa45a9b4e7842c757506cd9777d4426e6317a1",
+      "kind": "record",
+      "url": "https://phlcouncil.com/kenyattajohnson/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "City Council office issues page says he outlawed the sale of 3D-printed guns and realistic toy guns as a councilmember",
+      "local_record": true,
+      "note": "City Council office issues page says he outlawed the sale of 3D-printed guns and realistic toy guns as a councilmember The page says: In his short time in Council, Councilman Johnson has outlawed the sale of 3D Printer Guns and realistic toy guns. He has also increased the fine and raised awareness about the dangers of BB Guns being sold to children in our neighborhoods.",
+      "subjects": [
+        "ghost guns",
+        "gun sales"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0016eebe79144c26e93f6ecd94a074e401626101bc76e19c82490f9050a5082e",
+      "kind": "own-words",
+      "url": "https://whyy.org/articles/philly-councilman-wants-to-put-sting-in-pellet-gun-ban",
+      "date": "2014-09-11",
+      "date_precision": "day",
+      "passage": "Currently the fines are from $150 to $300 dollars, and we want to increase it to $2,000 if you are selling illegal BB guns,",
+      "note": "Quoted as councilmember on legislation to raise fines for selling BB and pellet guns, which are banned in the city",
+      "subjects": [
+        "BB gun sales ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "742141133c7a302ee151305b80212970e2bac125f25ba2ce060f1f9a913f8b0d",
+      "kind": "own-words",
+      "url": "https://cbsnews.com/philadelphia/news/councilman-kenyatta-johnson-calls-murders-of-children-women-young-people-totally-unacceptable-as-gun-violence-surges-in-philadelphia",
+      "date": "2020-08-12",
+      "date_precision": "day",
+      "passage": "We have to track down where the illegal guns are coming from and most importantly that those who have lost loved ones to gun violence receive justice for those who have been taken away from them,",
+      "note": "Quoted as councilmember in a TV interview before a Council gun violence hearing, on illegal guns held by youths",
+      "subjects": [
+        "illegal guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9110e0f33682e89ac93e85f5f5778a8f0242b4d61c97d98492fd386cd9f116c8",
+      "kind": "own-words",
+      "url": "https://phlcouncil.com/ghost-guns-are-against-the-law-in-philadelphia-because-of-legislation-sponsored-by-councilmember-kenyatta-johnson/",
+      "date": "2021-03-10",
+      "date_precision": "day",
+      "passage": "Ghost guns are not traceable because the parts lack serial numbers. My ghost gun law not only regulates ghost guns in Philadelphia, it also regulates the kits and equipment used to make them. It does not prohibit the manufacturing of guns, it just requires that it be done by licensed manufacturers in accordance with state and federal law.",
+      "note": "Quoted in a Philadelphia City Council news release on Bill Number 200593, as councilmember and sponsor.",
+      "subjects": [
+        "gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:09:30Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "83c83a9e4d3d623382a9e2a288187ac3ca2c7b3d9189fe78cbeb9c93fa5203d9",
+      "kind": "record",
+      "url": "https://phlcouncil.com/ghost-guns-are-against-the-law-in-philadelphia-because-of-legislation-sponsored-by-councilmember-kenyatta-johnson/",
+      "date": "2021-03-10",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "sponsored Bill Number 200593 on ghost guns, passed by the Philadelphia City Council on December 10, 2020 and signed into law on January 27, 2021",
+      "local_record": true,
+      "note": "sponsored Bill Number 200593 on ghost guns, in the Philadelphia City Council. The page says: Philadelphia City Council approved Bill Number 200593, which regulates the use of ghost guns in Philadelphia, on December 10 of last year. Philadelphia Mayor Jim Kenney signed the bill into law on January 27 and it has been in effect for a few weeks now.",
+      "subjects": [
+        "gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:09:30Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -155,6 +260,64 @@
       "found": 0,
       "at": "2026-12-23T22:56:29.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 20 pages listed, 15 opened and read, 5 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 20 pages listed, 15 opened and read, 5 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 20 pages listed, 15 opened and read, 5 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "the page cited by the person's Season 2 answer: opened and read"
+      ],
+      "found": 2,
+      "at": "2026-12-27T02:09:30Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
     }
   ]
 }

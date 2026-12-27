@@ -103,6 +103,70 @@
         "fetched_at": "2026-12-27T01:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4deff86a7d117b8d8139a5b6a2cfd707245c6aa9e1c1e6ceb23d45ac9ef6a5f3",
+      "kind": "own-words",
+      "url": "https://31stdistrictdemocrats.org/king-county-executive-claudia-balducci/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "7. Do you support laws regulating the purchase, ownership, and carrying of firearms? Yes",
+      "note": "Her answer to a 31st District (party name removed) endorsement questionnaire as a candidate for King County Executive, on regulating gun purchase, ownership and carrying",
+      "subjects": [
+        "gun rights general",
+        "permit to buy",
+        "carrying"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f6a2791a2101a0b0b8b659d22ca00ff4425752bd522a42cf32aa21870bbb448",
+      "kind": "own-words",
+      "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/newsroom/2022/2022-07-26_council-approves-gun-ammo-return-program",
+      "date": "2022-07",
+      "date_precision": "month",
+      "passage": "Households with guns are more likely to experience gun violence, which can include heightened risk for suicide and domestic violence in homes,” Balducci said. \"Providing a means to dispose guns that people don’t want or need, is one way to reduce the dangers of firearms in homes. I’m happy to co-sponsor and vote for this bill.\"",
+      "note": "King County Councilmember statement in council release on a permanent voluntary firearm and ammunition return program within the Sheriff's Office",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "44384a84f051a8e624f005dca35a3adf98dd53c3ce6c738d48e4282613580d85",
+      "kind": "record",
+      "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/newsroom/2022/2022-07-26_council-approves-gun-ammo-return-program",
+      "date": "2022-07",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "as King County Councilmember, co-sponsored the measure creating a permanent voluntary firearm and ammunition return program",
+      "local_record": true,
+      "note": "as King County Councilmember, co-sponsored the measure creating a permanent voluntary firearm and ammunition return program The page says: The measure was sponsored by King County Councilmembers Rod Dembowski, Jeanne Kohl-Welles, Joe McDermott, Girmay Zahilay, Sarah Perry and Claudia Balducci.",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -191,6 +255,51 @@
       "found": 0,
       "at": "2026-12-24T12:00:45.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 26 pages listed, 23 opened and read, 3 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 26 pages listed, 23 opened and read, 3 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 26 pages listed, 23 opened and read, 3 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
     }
   ]
 }

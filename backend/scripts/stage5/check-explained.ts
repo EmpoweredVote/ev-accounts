@@ -14,8 +14,12 @@
  * Every outcome is also refused while it cites a page, or shows a passage, whose finding was taken out of use in the source
  * store (`set_aside`) and no finding in use has that page: 38 draft rows quoted removed voter-guide answers (2026-12-24).
  * --codes also compares the draft with the newest code files, because a recode can sit unsaved for days (9 gun-policy
- * people, 2026-12-22). It names a different outcome or rung, and a draft row with no code file; it counts the people
- * coded but not in the draft, which is normal before a unit's write.
+ * people, 2026-12-22). It names a different outcome or rung, and a draft row with no code file; it also
+ * names the people coded but not in the draft (over 40: with --list), which is normal before a unit's write and needs a
+ * reason for each person when a topic closes.
+ * It also names a person with "nothing found" whose own words are on file under this topic and are not in the code file's
+ * `seen_finding_ids`: a step of another topic filed them, and the row stayed as it was (8 border-security people, 2026-12-26).
+ * Read the words and code the person again; words that say nothing on the topic go in `seen_finding_ids`.
  * Exit 0: all fine. Exit 1: someone lacks it (--list prints the ids). Exit 2: bad arguments, or nobody to check.
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
@@ -60,13 +64,28 @@ export function quotesSetAside(
   return r.passage_findings.some((i) => ids.has(i)) ? 'shows a passage whose finding was set aside' : null;
 }
 
-export interface SavedCode { outcome: string; value?: number | null }
+type FiledFinding = { id: string; kind: string; topic_keys: string[] };
+/** "Nothing found", while the store holds the person's own words on this topic that no coder has seen; or null. */
+export function unreadWords(r: { outcome: string }, store: { findings: FiledFinding[] } | null, topic: string, seen: string[]): string | null {
+  if (r.outcome !== 'no-stance') return null;
+  const known = new Set(seen);
+  return (store?.findings ?? []).some((f) => f.kind === 'own-words' && f.topic_keys.includes(topic) && !known.has(f.id))
+    ? 'nothing found, but own words filed under this topic were never read by its coder' : null;
+}
+
+export interface SavedCode { outcome: string; value?: number | null; seen_finding_ids?: string[] }
 /** How the draft differs from the person's newest code file, or null. `saved` is null when there is no code file. */
 export function codeMismatch(r: { outcome: string; value: number | null }, saved: SavedCode | null): string | null {
   if (!saved) return 'in the draft with no code file';
   const label = (o: string, v: number | null | undefined) => (o === 'seated' ? `seated ${v}` : o);
   const [draft, file] = [label(r.outcome, r.value), label(saved.outcome, saved.value)];
   return draft === file ? null : `draft ${draft}, code file ${file}`;
+}
+
+/** People with a code file and no row in the draft. Normal before a unit's write; at the end of a topic each one needs a reason. */
+export function codedNotInDraft(coded: string[], inDraft: string[]): string[] {
+  const have = new Set(inDraft);
+  return coded.filter((i) => !have.has(i)).sort();
 }
 
 // @draft-reads: ADMIN-ONLY — a runner's check of the draft season; never shown to a voter.
@@ -116,9 +135,16 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     for (const r of rows) {
       const m = codeMismatch(r, codes.get(r.politician_id) ?? null);
       if (m) { unsaved++; bad.set(m, [...(bad.get(m) ?? []), r.politician_id]); }
+      const file = store.findings(r.politician_id);
+      const text = r.outcome === 'no-stance' && existsSync(file) ? readFileSync(file, 'utf8') : '';
+      const u = text.includes(`"${topic}"`) ? unreadWords(r, JSON.parse(text), topic, codes.get(r.politician_id)?.seen_finding_ids ?? []) : null;
+      if (u) bad.set(u, [...(bad.get(u) ?? []), r.politician_id]);
     }
-    const inDraft = new Set(rows.map((r) => r.politician_id));
-    console.log(`compared with ${files.length} code files: ${unsaved} differ; ${files.filter((f) => !inDraft.has(f.slice(0, -5))).length} coded but not in the draft`);
+    const waiting = codedNotInDraft([...codes.keys()], rows.map((r) => r.politician_id));
+    console.log(`compared with ${files.length} code files: ${unsaved} differ; ${waiting.length} coded but not in the draft`);
+    // Named, not only counted: 14 people waited two days behind a number nobody opened (abortion, 2026-12-26).
+    if (waiting.length <= 40 || process.argv.includes('--list')) for (const i of waiting) console.log(`  NOT IN THE DRAFT  ${i}`);
+    else console.log('  add --list to print them');
   }
   const n = (o: string) => rows.filter((r) => r.outcome === o).length;
   console.log(`${topic}: ${rows.length} researched (seated ${n('seated')}, doesnt-fit ${n('doesnt-fit')}, no-stance ${n('no-stance')})`);

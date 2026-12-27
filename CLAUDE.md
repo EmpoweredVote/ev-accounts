@@ -166,6 +166,8 @@ It reads the shared copy (`essentials.bill_text_documents`, CA_0776) and downloa
 `curl` or WebFetch a bill, and never call LegiScan `getBillText`. `marks: NOT KNOWN` never means "no changes". Rules:
 `.claude/skills/season-topic-prep/SOURCE-STORE.md` § "Bill texts".
 
+Need council, county or school-board minutes or packets? Ask `npm run local-record:documents --prefix backend -- --scopes` first (same file, § "Local votes and documents").
+
 ## Compass chairs are five distinct stances, not a polarity rating
 
 **To seat a politician in a chair you need evidence describing THAT chair, with sources.** 🔴 **The

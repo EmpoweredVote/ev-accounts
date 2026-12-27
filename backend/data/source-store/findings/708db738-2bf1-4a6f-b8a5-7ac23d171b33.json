@@ -60,6 +60,48 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8574fe511f2edbd58971b96c7645dda8ee6ce7cb26915b68b7ab22563dd95c4e",
+      "kind": "own-words",
+      "url": "https://www.sf.gov/news-mayor-lurie-launches-new-public-safety-initiative-to-protect-san-franciscos-families-from-gun-violence",
+      "date": "2025-09-08",
+      "date_precision": "day",
+      "passage": "Safe gun storage saves lives, whether it prevents a suicide, an accidental shooting, or the kind of tragedy that Pierce’s family has endured.",
+      "note": "As mayor, quoted in an SF.gov release launching the SFPD firearm storage program",
+      "subjects": [
+        "safe storage",
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4f93229f9c8ecb99868c5a912e300df39a5f774640e8849407f00105ad789ef1",
+      "kind": "own-words",
+      "url": "https://www.sf.gov/news-mayor-lurie-launches-new-public-safety-initiative-to-protect-san-franciscos-families-from-gun-violence",
+      "date": "2025-09-08",
+      "date_precision": "day",
+      "passage": "This program represents a simple idea with a powerful goal: To save lives by helping families remove firearms from the home during volatile circumstances,",
+      "note": "As mayor, quoted on the voluntary program for storing firearms at police stations",
+      "subjects": [
+        "safe storage",
+        "removing firearms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -135,6 +177,51 @@
       "found": 0,
       "at": "2026-12-24T12:30:13.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 22 pages listed, 19 opened and read, 3 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 22 pages listed, 19 opened and read, 3 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 22 pages listed, 19 opened and read, 3 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
     }
   ]
 }

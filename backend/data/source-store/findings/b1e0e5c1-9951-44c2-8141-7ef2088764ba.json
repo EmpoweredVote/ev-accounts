@@ -40,6 +40,48 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cdfdd71cac944ef9272badbab1d4abdf3c0ad9b762ad122afa04c9c7ca4327eb",
+      "kind": "own-words",
+      "url": "https://350action.org/wp-content/uploads/2020/01/350-Action-2019-Mike-Siegel-1_7_20.pdf",
+      "date": "2020-01",
+      "date_precision": "month",
+      "passage": "We need to take action on multiple fronts, including the enactment of common-sense gun regulations and getting NRA money out of politics. I support widely popular efforts to require comprehensive background checks, enact \"red flag\" laws, close gun show loopholes, and ban the sale of assault rifles.",
+      "note": "His answer to the 350 Action 2019 candidate questionnaire, as a congressional candidate, on reducing gun violence",
+      "subjects": [
+        "background checks",
+        "red-flag orders",
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)",
+        "fetched_at": "2026-12-27T02:02:44Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8d08e2780e525ab2ce316f30e4db56c51efaf802e6704c0d0c0c2c99be11a0b4",
+      "kind": "own-words",
+      "url": "https://350action.org/wp-content/uploads/2020/01/350-Action-2019-Mike-Siegel-1_7_20.pdf",
+      "date": "2020-01-07",
+      "date_precision": "day",
+      "passage": "recognizing the rights of refugees and the right to seek asylum. We must dismantle the useless Border Wall, stop the criminalization of migration, and fully fund the infrastructure of our civil immigration system so that we can promptly review the claims of migrants to the United States. At the same time, we must pursue a foreign policy that prioritizes diplomacy and investments in civil society, so that at the same time we are improving our own ability to process new arrivals in a fair and humane fashion, we are also developing the conditions in these folks' home countries so that people do not have to flee their homes to seek safety and opportunity here.",
+      "note": "Own answer in a questionnaire, as a candidate for Congress: plans for refugees and other migrants at the border.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 step 23",
+        "fetched_at": "2026-12-26T21:22:13Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -114,6 +156,51 @@
       "found": 0,
       "at": "2026-12-24T10:54:10.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 18 pages listed, 12 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 18 pages listed, 12 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 18 pages listed, 12 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
     }
   ]
 }
