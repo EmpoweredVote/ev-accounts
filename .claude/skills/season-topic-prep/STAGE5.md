@@ -104,7 +104,9 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   research thousands of people inline. What keeps that safe: the searcher never codes, its files are validated
   on import, the coder reads only saved findings, every code passes `checkCode`, and every quote shown to voters is
   fetched again and checked by a separate agent (the quote check) before it can be stored.
-- A local record (ordinance or resolution) may support a local official's own words; it never seats alone.
+- A local record (ordinance or resolution) may support a local official's own words; it never seats alone. One exception, by ruling
+  `local.lr1`: a Yes on the body's own numbered ordinance, on a topic whose local evidence basis is `record`. `checkCode` allows it
+  only for the topics in `LOCAL_LEVER_TOPICS` (`scripts/lib/stage5Code.ts`); a resolution that states a position never does (`local.lr5`).
 - No party names or colours anywhere. Never infer a stance from silence.
 
 ## Who is in scope, and the 2026 election
@@ -1370,6 +1372,10 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    more leasing, but criticized a ban on a named place, and the text shown to voters had left that out (fossil-fuels step 30).
    In a reader's pack, mark each sponsorship or vote on a near-unanimous bill as one that does not count: a pack that did not say so
    got a rung from both readers for a bill our script never counts.
+   (c) No result was set by a script from one letter or act alone when the person has other acts or own words on file: a reader sees the
+   whole record, so the coder must too. (d) The quote filed for a letter carries its request by itself; a reader sees only that quote and
+   the note. Fossil-fuels run 4 (2026-12-27: 103 of 111, mark 106) failed on both: one weak quote cost both signers drawn, and 28 share it.
+   Count one token per 2.5 characters of a pack in the estimate, not one per 4.
    A batch whose people have no vote on file cannot pass the automatic write check (it needs two roll calls compared). Leave them
    waiting and say so; do not add a person with votes only to pass it.
 1. **Draw the sample.** List the topic's own-words-only seats: codes with outcome `seated` and
