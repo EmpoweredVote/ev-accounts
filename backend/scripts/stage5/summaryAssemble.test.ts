@@ -53,6 +53,12 @@ describe('assemble', () => {
     expect(w.run()).toMatchObject({ toCheck: 2, bareOnly: [pid(1)] });
   });
 
+  it('names a seat whose every source is a plain Ballotpedia page before the checks run (2026-12-27)', () => {
+    const plain = { ...finding(1), url: 'https://ballotpedia.org/Person_One' } as Finding;
+    const w = world({ '1.json': [draft(1, ['Voted for a bill on risk orders.'], [[fid(1)]]), draft(2)] }, [plain, finding(2)]);
+    expect(w.run()).toMatchObject({ toCheck: 2, bareOnly: [], ballotpediaOnly: [pid(1)] });
+  });
+
   it('refuses he, she, his or her in the words we write, and leaves a quotation alone (360 saved summaries, 2026-12-23)', () => {
     for (const text of ['She voted for a bill on risk orders.', 'Voted for a bill on risk orders in his first term.']) {
       const w = world({ '1.json': [draft(1, [text], [[fid(1)]])] });
