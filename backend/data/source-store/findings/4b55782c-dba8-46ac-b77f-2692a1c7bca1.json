@@ -616,6 +616,56 @@
         "fetched_at": "2026-12-27T13:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cff867629c469816a88ddc9163ba8deb8baa9820f76c7c06c2a06ff0d537f6d9",
+      "kind": "record",
+      "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HCR&billnumber=188&year=2024",
+      "date": "2024-04-02",
+      "date_precision": "day",
+      "instrument_id": "HI-HCR-188-2024",
+      "act": "yea",
+      "motion": "House Committee on Finance: recommend that the measure be passed, unamended",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "HI House, House Committee on Finance: recommend that the measure be passed, unamended, 2024-04-02: yea (tally 13–0); census gate: near-unanimous. A committee vote, not a vote of the full chamber.",
+      "subjects": [
+        "school library staff and collection plans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on file (education-library-books step 25)",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5e2511e8b4780ded684abeb88857e7fc080d31e5cf77dbff46fa82fa24edd1d2",
+      "kind": "record",
+      "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HR&billnumber=168&year=2024",
+      "date": "2024-04-02",
+      "date_precision": "day",
+      "instrument_id": "HI-HR-168-2024",
+      "act": "yea",
+      "motion": "House Committee on Finance: recommend that the measure be passed, unamended",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "HI House, House Committee on Finance: recommend that the measure be passed, unamended, 2024-04-02: yea (tally 13–0); census gate: near-unanimous. A committee vote, not a vote of the full chamber.",
+      "subjects": [
+        "school library staff and collection plans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on file (education-library-books step 25)",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1426,6 +1426,56 @@
           "sha256": "70ca5f105898794e90b19b8c958cc5b08a6c74a93e3ec3e53e04f354f55dac1e"
         }
       }
+    },
+    {
+      "id": "6e1497a2f4703ed62784a38ce6fc6c2cc1dd0ea7f58e25d96403df8384623431",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/85017?SessionId=130",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1435-2026",
+      "act": "yea",
+      "motion": "House Government Committee Action (DP)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ House, House Government Committee Action (DP), 2026-03-11: yea (tally 4–3); census gate: none. A committee vote, not a vote of the full chamber.",
+      "subjects": [
+        "sexually explicit material in schools and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on file (education-library-books step 25)",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b9590be02eea68af805c95a66bbb7c103a59457f80828e4da773e6d0c40da997",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/85184?SessionId=130",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1567-2026",
+      "act": "yea",
+      "motion": "House Government Committee Action (DP)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ House, House Government Committee Action (DP), 2026-03-11: yea (tally 4–3); census gate: none. A committee vote, not a vote of the full chamber.",
+      "subjects": [
+        "sexually explicit material and government bodies"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on file (education-library-books step 25)",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
