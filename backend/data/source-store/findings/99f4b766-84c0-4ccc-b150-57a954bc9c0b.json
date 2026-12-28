@@ -1545,6 +1545,69 @@
           "sha256": "9a02da67f96bfb345152f27456a40412340ac45bd13237c6ee7f8bccd36d5cee"
         }
       }
+    },
+    {
+      "id": "73cd61f7465a9c7e655641c676adb1b4763514b9dab985f81c1d553f3ba5baa3",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/%E2%80%9Cfreedom-to-read-act%E2%80%9D-moves-forward",
+      "date": "2025-04-03",
+      "date_precision": "day",
+      "passage": "We’re stepping up to protect our public libraries from D.C. culture wars and political fights by creating a standard process to evaluate a book’s inclusion or removal from a library.",
+      "note": "Colorado House Democrats release on House preliminary vote on SB25-063, as State Representative.",
+      "subjects": [
+        "school library books",
+        "book review process"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:41.029Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ce9f254cd37abd07f58254421b43deca0faef8b4a920ed677db6f90303efc650",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/%E2%80%9Cfreedom-to-read-act%E2%80%9D-signed-into-law",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "Knowledge is power, and our law preserves access to age-appropriate literature in Colorado public schools,",
+      "note": "Colorado House Democrats release on the signing of SB25-063, the Freedom to Read Act, as State Representative.",
+      "subjects": [
+        "school library books",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:43.272Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f500338835b36a9060ea4fd5b511e3aab0350cf5f4bcfd1312a045d00013dc89",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/%E2%80%9Cfreedom-to-read-act%E2%80%9D-signed-into-law",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "This legislation creates a standard process to evaluate a book’s inclusion or removal from a library, further shielding our public school libraries from D.C. culture wars and political fights. Schools are for learning, and our students deserve access to age-appropriate books that encourage them to think broadly and critically about the world.",
+      "note": "Colorado House Democrats release on the signing of SB25-063, as State Representative.",
+      "subjects": [
+        "school library books",
+        "book review process"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:43.272Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1696,6 +1759,22 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jenny Willford\" Colorado state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 5 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/71616/race/9972/election/950 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/71616/race/32830/election/1475 (closed to us)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

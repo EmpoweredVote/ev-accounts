@@ -825,6 +825,27 @@
           "sha256": "0b9f13fc25928ebaf262031acda7ae4382737b9bad70c7a20ce9e1bf18f5060e"
         }
       }
+    },
+    {
+      "id": "4331910cbd4b0606e671e34166412bbfcf29dd424413b18e3c730ecc53a3cb63",
+      "kind": "own-words",
+      "url": "https://grijalva.house.gov/media/press-releases/rep-grijalva-holds-press-conference-on-right-to-read-act-to-wrap-up-love-of-reading-week",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "passage": "“Reading should never be a privilege - it’s a right,” said Rep. Grijalva. Spending time with students at Pueblo Gardens reinforced why we must invest in strong school libraries, support educators, and protect every child’s freedom to learn, explore, and see themselves reflected in the books they read.”",
+      "note": "Press release on grijalva.house.gov about Grijalva's Right to Read Act, as U.S. Representative.",
+      "subjects": [
+        "school libraries",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:57:24.782Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -948,6 +969,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Adelita Grijalva\" Arizona Congress school library books book ban: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

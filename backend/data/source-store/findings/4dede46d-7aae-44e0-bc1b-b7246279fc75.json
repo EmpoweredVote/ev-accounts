@@ -480,6 +480,89 @@
           "sha256": "39b5be38400e63c01a75cb5cba7637b88dd7be0846babadee816d28cbeb18654"
         }
       }
+    },
+    {
+      "id": "8893f22919ede1e8db3dc802420cc71680f60534ef85c2159e06f00c77590bb1",
+      "kind": "own-words",
+      "url": "https://utahstories.com/2024/10/utah-book-bans-ignite-cultural-clash-educator-john-arthur-on-local-control/",
+      "date": "2024-10-29",
+      "date_precision": "day",
+      "passage": "And right now, there’s legislation trying to ban sensitive topics and sensitive materials and controversial topics from our schools. And we’re cheating our kids and ourselves as a community and society of the opportunity of, in a safe place, with structure and adult supervision, teaching kids how to work out their differences.",
+      "note": "Utah Stories interview, as candidate for Utah State School Board, on legislation to ban books and materials in schools.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:43:28.298Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "31701d6d4312d2ae539a23fda50b55aa0d2579647e7ece71deb74fa7e439d4aa",
+      "kind": "own-words",
+      "url": "https://utahstories.com/2024/10/utah-book-bans-ignite-cultural-clash-educator-john-arthur-on-local-control/",
+      "date": "2024-10-29",
+      "date_precision": "day",
+      "passage": "The beautiful thing about the way that we currently determine what books should or should not be in our libraries,” he says, “is that schools and districts form committees of educators and parents, and people can make challenges to books.",
+      "note": "Utah Stories interview, as candidate for Utah State School Board, on committee review of challenged books.",
+      "subjects": [
+        "book challenges",
+        "local control"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:43:28.298Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a36ccc4a363d12870176e40d667ea129a4431179839ec60e4083f600d5dbaba0",
+      "kind": "own-words",
+      "url": "https://utahstories.com/2024/10/utah-book-bans-ignite-cultural-clash-educator-john-arthur-on-local-control/",
+      "date": "2024-10-29",
+      "date_precision": "day",
+      "passage": "I’ve got a lot of other books that are appropriate based on your belief system. I’m going to give you a menu of books that you would like your child to read.",
+      "note": "Utah Stories interview, as candidate for Utah State School Board, on offering alternative books to students.",
+      "subjects": [
+        "alternative books",
+        "parents"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:43:28.298Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2eef75276b2fc6d11cc7d87d8d9650ac5e7d1df8c8baa879e88eaf463d6bb6b7",
+      "kind": "own-words",
+      "url": "https://utahstories.com/2024/10/utah-book-bans-ignite-cultural-clash-educator-john-arthur-on-local-control/",
+      "date": "2024-10-29",
+      "date_precision": "day",
+      "passage": "I think that we’re trying to legislate our way out of healthy conversations,",
+      "note": "Utah Stories interview, as candidate for Utah State School Board, on laws banning books in schools.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:43:28.298Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -667,6 +750,22 @@
       "found": 0,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Arthur\" Utah state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 3 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/86738/race/33773/election/1486 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/86738/race/20352/election/1233 (closed to us)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

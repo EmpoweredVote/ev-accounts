@@ -72,6 +72,27 @@
           "sha256": "0130b22cfae92b6b62dce6e5b98f6ef4335768a22f63d4df0e842105c1b46889"
         }
       }
+    },
+    {
+      "id": "2d8a49568edd1fb3d9f64c448c2e4946a4a6f7de3e2fd466831038a20e796f72",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/HJUD-2307-20250318-42699-F-SHARBONO_DOUG.pdf",
+      "date": "2025-03",
+      "date_precision": "month",
+      "passage": "The opponents have also said, “what about the Bible?” I will attest that the Bible is nowhere near as graphic and vulgar as some of the library porn. In context, the Bible is the highest standard of morality, yet we find the real bookbanning to be the exclusion of the Bible in some library settings. We need remedy to the confounding trend of library porn. Please give SB2307 a Do Pass.",
+      "note": "Written testimony to the North Dakota House Judiciary Committee on SB2307, as a state representative, about library books. Signed paper.",
+      "subjects": [
+        "library books",
+        "book removal bill"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:15:55.390Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -228,6 +249,23 @@
       "found": 3,
       "at": "2026-12-25T00:30:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Doug Sharbono\" North Dakota state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/95259/race/33478/election/1483 (closed to us)",
+        "blocked: https://www.yahoo.com/news/library-content-bill-faces-skepticism-000636981.html (NOT OPENED bars Claude by name)",
+        "blocked: https://www.yahoo.com/news/lawmakers-weigh-library-censorship-again-110049704.html (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

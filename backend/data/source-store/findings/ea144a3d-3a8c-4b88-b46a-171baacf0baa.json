@@ -4084,6 +4084,46 @@
           "sha256": "1e0ef21695d2f8331684f344355b464b9d65bf60b9ade02158fe94d9d1089cdd"
         }
       }
+    },
+    {
+      "id": "dd1d1714ccdb764ff0d6c8ad6f4e61fcff8e1acbf2def39a8ded9c9b0b97b50a",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1348.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "Mr. Chair, Congress should be supporting parents, students, and teachers, not advancing this politics over parents act which would punish teachers for giving history lessons, ban books, and sow hate and divisiveness against trans kids.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and book bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.922Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8dc00c699f1f8062135c82b9d513f39c0167c2b8c209c849cef201a816f8d1d8",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1348.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "Congress has the constitutional authority to write laws. What a mockery and betrayal of that duty it would be to pass this stunt of a bill that doesn't address a single priority of parents, bans books, undermines teachers, and hurts our kids.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and book bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.922Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4187,6 +4227,20 @@
       "found": 3,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Pramila Jayapal\" Washington Congress school library books book ban: finished",
+        "1 pages listed, 0 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -2399,6 +2399,47 @@
           "sha256": "1e0ef21695d2f8331684f344355b464b9d65bf60b9ade02158fe94d9d1089cdd"
         }
       }
+    },
+    {
+      "id": "b3f46074078245dc753a50dd2b34189db6d8fddf4bb750533fe467e7da757547",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1348.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "I can assure you, they have a seat at the table in the school room, and they are not concerned with banning books, censoring our curriculum, or dictating what bathrooms students use.",
+      "note": "House floor remarks in the Congressional Record opposing H.R. 5, about parents and book bans.",
+      "subjects": [
+        "book bans",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.922Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "34c5a2dd4fe43c0b98e106f9789a95f602f1afedc83bce98b6eb3ad05d6349bf",
+      "kind": "own-words",
+      "url": "https://mcclellan.house.gov/?p=2651",
+      "date": "2023-03-24",
+      "date_precision": "day",
+      "passage": "This legislation is a political stunt that would ban books, rewrite our history, and enable a vocal minority to impose their beliefs on all parents and students,",
+      "note": "Statement on mcclellan.house.gov about H.R. 5, as U.S. Representative.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:07.897Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2461,6 +2502,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jennifer McClellan\" Virginia Congress school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

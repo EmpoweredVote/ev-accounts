@@ -1487,6 +1487,111 @@
           "sha256": "ec854983b74b942b87192d20d08011620b97dc78512e0ffafa2e7ae5a3bfba84"
         }
       }
+    },
+    {
+      "id": "d3308875b593553f8a8519d64b41fdbdae991d8c0b6e04d024d4b7d801493eb1",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/chairman-bean-hold-hearing-combating-graphic-explicit-content-school-libraries",
+      "date": "2023-10-17",
+      "date_precision": "day",
+      "passage": "It’s parents, not the Biden administration or the Left, who should have a say in this matter. This hearing is focused on empowering parents to enact the change they want to see at the state and local level.",
+      "note": "Quoted in press release announcing hearing on explicit content in school libraries, as subcommittee chairman (bean.house.gov).",
+      "subjects": [
+        "school library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:57:06.991Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "42da570dfeb2c2e5d42428eafd7a5813dcf09bf6f48643c0cdee7cceefb90e3c",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/congressman-bean-inappropriate-content-real-problem",
+      "date": "2023-10-19",
+      "date_precision": "day",
+      "passage": "Today, the Committee will set the record straight for the American people: inappropriate books are in school libraries, and local communities are within their rights to remove them.",
+      "note": "Opening remarks as prepared, House subcommittee hearing on explicit content in school libraries, as subcommittee chairman (bean.house.gov).",
+      "subjects": [
+        "school library books",
+        "removing books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:57:04.609Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "30c40c06bdf9a617d3bc4f3c0cdba4e314149f37e13061f5b74cb16f23db596c",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/congressman-bean-inappropriate-content-real-problem",
+      "date": "2023-10-19",
+      "date_precision": "day",
+      "passage": "Then, the Committee must ask ourselves today, do communities have the right to remove inappropriate content from library shelves? Of course, they do. School boards, communities, and parents constantly set standards of decency.",
+      "note": "Opening remarks as prepared, House subcommittee hearing on explicit content in school libraries (bean.house.gov).",
+      "subjects": [
+        "school library books",
+        "removing books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:57:04.609Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "72f599cd3dddbf0c15609f5aa46953230ce1e4171099d6b6302d1948b8b81309",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/congressman-bean-inappropriate-content-real-problem",
+      "date": "2023-10-19",
+      "date_precision": "day",
+      "passage": "But removing a book from a library shelf is not akin to pouring gasoline on it and setting it ablaze. It’s not criminalizing the ownership of the book. It’s not even making them less accessible.",
+      "note": "Opening remarks as prepared, House subcommittee hearing on school library content (bean.house.gov).",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:57:04.609Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e17e51fb0f8af2df72492132b5ead77c54ef4dd243988e7e87acba3de4eed9fd",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/congressman-bean-inappropriate-content-real-problem",
+      "date": "2023-10-19",
+      "date_precision": "day",
+      "passage": "Age-appropriate content moderation by local school districts is a right deeply engrained in the principles of localism and federalism. Federalizing the book review process by putting it in the hands of DC bureaucrats, thereby taking parents out of the equation, would be the worst possible solution.",
+      "note": "Opening remarks as prepared, House subcommittee hearing on school library content (bean.house.gov).",
+      "subjects": [
+        "book review",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:57:04.609Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1571,6 +1676,22 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Aaron Bean\" Florida Congress school library books book ban: finished",
+        "8 pages listed, 5 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://floridaphoenix.com/2023/10/20/u-s-house-republicans-target-explicit-books-in-school-libraries/ (NOT OPENED bars Claude by name)",
+        "blocked: https://www.marylandmatters.org/2023/10/21/u-s-house-republicans-target-explicit-books-in-school-libraries/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 5,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

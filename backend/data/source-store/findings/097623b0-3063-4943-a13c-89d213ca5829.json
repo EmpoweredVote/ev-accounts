@@ -3793,6 +3793,26 @@
           "sha256": "d96e11ccba456b250ef980382024bf217850f653808663766939a0aab9542469"
         }
       }
+    },
+    {
+      "id": "0f72466a092a4715e8cffd89cb3b3a55c9d4c70d01a49fcc04ed79d9716cf968",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1348.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "Governor DeSantis and his stooge Florida lawmakers propose prohibiting girls from discussing their menstrual periods with one another while in school. They are already banning books, and they are barring certain elements of African-American history from being taught in school.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and Florida book bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.922Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3912,6 +3932,21 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Debbie Wasserman Schultz\" Florida Congress school library books book ban: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.bizpacreview.com/2023/12/09/florida-dems-letter-to-desantis-demanding-end-to-hoax-book-ban-draws-mockery-1418673/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

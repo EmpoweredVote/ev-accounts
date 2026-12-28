@@ -2260,6 +2260,89 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b6578713115c866139c43cdafd532a462404523881335ea1b9f8a0a506730d5e",
+      "kind": "own-words",
+      "url": "https://www.denver7.com/news/politics/colorado-senate-passes-bill-that-would-make-it-harder-for-certain-books-to-be-banned-from-school-libraries",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I think it's very, very, very, very rare that any kind of material would actually be age-inappropriate. We have to trust educators and librarians who go through a number of different hoops to select books and put them on the shelves for kids,\" she said. \"If [parents] are really concerned about something, there's a process. Because we've mandated that there has to be a process, and they can request it to be removed, and then it'll be evaluated on its merits.",
+      "note": "Quoted in Denver7 on SB25-063, a bill on removing books from school libraries.",
+      "subjects": [
+        "school library books",
+        "book review process"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T05:18:21.482Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ca5d8e36f26bc11768b8ffa2b69f8c8e08ef380aa49e4f613b4e05bc6247d03a",
+      "kind": "own-words",
+      "url": "https://senatedems.co/newsroom/freedom-to-read-legislation-passes-senate",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "This bill will ensure that the next generation of Coloradans has the opportunity to access a broad spectrum of literature, including works that might challenge preconceived notions or present uncomfortable truths. By doing so, we empower Colorado's children to become well-informed, open-minded individuals who can contribute meaningfully to our democracy. As diverse identities are being erased and marginalized throughout the country, it has never been more important to protect the freedom to read.",
+      "note": "Quoted in a Colorado Senate Democrats release on SB25-063, school library book policies.",
+      "subjects": [
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:54:44.706Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fcae28c455afbe04c867890e549e01677d73892c5f36234a144f435621c30ba9",
+      "kind": "own-words",
+      "url": "https://senatedems.co/newsroom/senate-passes-bill-to-protect-colorado-libraries-from-book-bans",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As more states move to ban books and limit citizens’ freedoms, we have to protect free speech and ensure access to information in Colorado. This bill protects librarians and ensures libraries remain welcoming and enriching spaces for all.",
+      "note": "Quoted in a Colorado Senate Democrats release on SB24-216, library material policies.",
+      "subjects": [
+        "book bans",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:54:42.069Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d86e12d67100e8ab29b5b31930b95998fa1f79823248952bd0c6ab6ff0335900",
+      "kind": "own-words",
+      "url": "https://www.denver7.com/news/politics/colorado-senate-passes-bill-that-would-make-it-harder-for-certain-books-to-be-banned-from-school-libraries",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We're trying to make sure that kids throughout the school system in Colorado have access to a wide variety of reading materials and are able to expose themselves to all kinds of different things that can help engender empathy and understanding and make kids feel seen and feel like they belong,\"",
+      "note": "Quoted in Denver7 on SB25-063, a bill on removing books from school libraries.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T05:18:21.482Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2370,6 +2453,22 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lisa Cutter\" Colorado state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 9 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://coloradosun.com/2025/02/11/colorado-book-ban-bill-public-schools/ (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/50410/race/17773/election/950 (closed to us)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

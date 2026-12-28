@@ -2210,6 +2210,47 @@
           "sha256": "6961c734980520e9a27863e23233e8f9810ffcb3141c3942a8eb6440f8bb7520"
         }
       }
+    },
+    {
+      "id": "a352c3750a3c368a3bfd249df4a04470c716176252226410d1e42d68375d8b5c",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-07-17/html/CREC-2023-07-17-pt1-PgH3633.htm",
+      "date": "2023-07-17",
+      "date_precision": "day",
+      "passage": "This is why we should not be banning books. This is why reading is so fundamental.",
+      "note": "Congressional Record, House floor speech, as U.S. Representative.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:01.789Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bafc7cf41826594fc7abcc2ffec9c42723af1f0d0e500394b7e9f685f7af06c6",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-05-19/html/CREC-2025-05-19-pt1-PgH2139-5.htm",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "passage": "Since then, over 1,500 books have been banned in public schools and libraries across this country. More than 40 percent of them feature Black authors or Black characters.",
+      "note": "Congressional Record, House floor speech on Black history and banned books, as U.S. Representative.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:08.404Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2312,6 +2353,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sydney Kamlager-Dove\" California Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

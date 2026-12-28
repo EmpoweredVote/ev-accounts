@@ -3396,6 +3396,48 @@
           "sha256": "f0c118a9aaa85e9a6b654e14a0c497edbe9b59a98cdfea8c6b19e3dd2aa263ff"
         }
       }
+    },
+    {
+      "id": "9255361a8d5ccc8975b608c56eead81da5676fa00413a328db7cd7be2f568bad",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1348.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "One of the most dangerous provisions of this bill is the banning of books. Across our Nation, books that illustrate our rich history and our diversity are being pulled from library shelves.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and book bans.",
+      "subjects": [
+        "book bans",
+        "library shelves"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.922Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0834b105cff361a81df5a8a8e3f435c14e38f29717f50199c3e9e1d2a682b10c",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1348.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "My colleagues across the aisle say that nothing in this legislation will ban books or censor libraries. If this is true, I invite them to support my amendment, which ensures this legislation will not go into effect until the Comptroller General of the United States can confirm that the bill will not lead to censorship or banning books for children or affect learning outcomes for students.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and Hayes's amendment about censorship.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.922Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3500,6 +3542,20 @@
       "found": 4,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jahana Hayes\" Connecticut Congress school library books book ban: finished",
+        "10 pages listed, 5 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

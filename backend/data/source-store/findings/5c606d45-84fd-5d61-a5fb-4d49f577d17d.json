@@ -120,6 +120,26 @@
           "sha256": "5fc0e5ffbfe2c891061c623ca9b8bf6b4da7e1e055a82b47ebedee30886d7dbd"
         }
       }
+    },
+    {
+      "id": "36cd635faa477b72c8c7a10f576837c5fac37678f940f3c79a6956ade67b1e8f",
+      "kind": "own-words",
+      "url": "https://windycitytimes.com/2026/06/21/longtime-lgbtq-activist-and-dreamer-makes-a-play-for-florida-statehouse/",
+      "date": "2026-06-21",
+      "date_precision": "day",
+      "passage": "Book bans. Attacks on LGBTQ+ youth.",
+      "note": "Windy City Times profile, quote on state politicians, as candidate for state House.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-24T12:17:23.382Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -309,6 +329,20 @@
       "found": 2,
       "at": "2026-12-27T14:52:26.000Z",
       "by": "border-security pages opened with Chris Andrews (steps 30 and 33)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Felipe Sousa Lazaballet\" Florida state representative candidate questionnaire library book bans: finished",
+        "2 pages listed, 0 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -760,6 +760,90 @@
           "sha256": "9fcd5f72d879ee81c15ce4cdde796db360334049cd255a06b074f311026dd04c"
         }
       }
+    },
+    {
+      "id": "911564c82d7b7abbd7dd706a6ad343ef819b1f25202f638854bd569297c07238",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/stories/hobbs-signs-budget-vetoes-bill-that-would-have-criminalized-certain-library-materials-for-children,517537",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "This legislation is an attack on public schools and public libraries, and does nothing to protect minors,",
+      "note": "Yourvalley.net (Capitol Media Services) quoting the governor's entire veto message on a bill about sexually explicit material in public schools and libraries, as governor. Signed paper.",
+      "subjects": [
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:53.614Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "23e77a3781d69145187ad5f7fedfe2fe11cda0371a865a585b81e7e2043e293c",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/text/politics/2026-02-26/arizona-gov-katie-hobbs-vetoed-these-bills-in-2026",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "passage": "shameful and misguided attack on public school librarians.",
+      "note": "KJZZ, quoting Hobbs's veto letter on House Bill 2008, as governor, on school library membership dues. Signed paper.",
+      "subjects": [
+        "librarians",
+        "school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T03:28:09.541Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "60967f49fa7eb5e6f56fa83bffdbc98ecf20e1ec26965deea999d3b930747ba7",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/stories/hobbs-calls-queen-creek-senators-bill-attempt-to-ban-books,401851",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The sponsor has stated that this bill was aimed at preventing a specific action from reoccurring, while in reality it is written in such a vague manner than it serves as little more than a thinly veiled effort to ban books,",
+      "note": "Yourvalley.net (Capitol Media Services) quoting the governor's veto message on a 2023 bill on sexually explicit materials and minors, as governor. Signed paper.",
+      "subjects": [
+        "book bans",
+        "veto message"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:50.737Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9d7a23a13b6f9c4d8148dde557ddb4c9f9d581acc3a33e6fe372de44fa12f280",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/stories/hobbs-calls-queen-creek-senators-bill-attempt-to-ban-books,401851",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "While I agree that not all content is appropriate for minors, this bill is a poor way to address those concerns,",
+      "note": "Yourvalley.net (Capitol Media Services) quoting the governor's veto message on a bill on sexually explicit materials and minors, including in libraries, as governor. Signed paper.",
+      "subjects": [
+        "age limits on materials",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:50.737Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -883,6 +967,21 @@
       "found": 3,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Katie Hobbs\" Arizona Governor candidate questionnaire library book bans: finished",
+        "13 pages listed, 7 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/2135/race/30423/election/1455 (closed to us)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

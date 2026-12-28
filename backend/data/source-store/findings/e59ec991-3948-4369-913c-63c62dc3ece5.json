@@ -1864,6 +1864,47 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "40e7c62631232fe86838bd30f17e6620fa214d2b4f0cdc6393abab3ad192af75",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-04-26/html/CREC-2023-04-26-pt1-PgH1956-2.htm",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "passage": "Some of my colleagues insist on choosing the Second Amendment over second graders. They insist on banning books in schools instead of banning assault weapons in schools.",
+      "note": "House floor remarks in the Congressional Record about book bans in schools.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:59.691Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "111ad4ecefe122fe6586055555a8b051ecea9e6ace4af75c31b03332a8782d81",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-05-19/html/CREC-2025-05-19-pt1-PgH2139-5.htm",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "passage": "They reviewed those books, based on the request from the Trump administration, based on the executive order. Ultimately, it resulted in nearly 400 books being selected for removal from the Naval Academy's library.",
+      "note": "House floor remarks in the Congressional Record about removal of books from the Naval Academy library.",
+      "subjects": [
+        "book removal",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:08.404Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2008,6 +2049,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Glenn Ivey\" Maryland Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -5335,6 +5335,68 @@
           "sha256": "fef26f270ba5f0e2380a4778343304f07713374f624eb1789898481e27e3c85a"
         }
       }
+    },
+    {
+      "id": "0bac63eec6fb72b818b3cc5102d07b4dea7ec08c78e02ed63cebb2024971ceb8",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-117hhrg47266/html/CHRG-117hhrg47266.htm",
+      "date": "2022-04-07",
+      "date_precision": "day",
+      "passage": "Every challenge to a book or conversation in a classroom drains valuable resources from schools that are already stretched thin. Reviewing a challenged book imposes hours of additional labor on teachers and librarians and administrators.",
+      "note": "House Oversight subcommittee hearing on book bans, April 7, 2022, transcript line, as delegate.",
+      "subjects": [
+        "book challenges",
+        "school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T05:02:42.569Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8ad5e808e5acdb0c707acef2e2f656d00469a28b8cf09d7a829f84f9e9c9d51d",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-117hhrg47266/html/CHRG-117hhrg47266.htm",
+      "date": "2022-04-07",
+      "date_precision": "day",
+      "passage": "These book bans, along with related bills aimed at censoring school discussions, are taking their tolls on teachers as well.",
+      "note": "House Oversight subcommittee hearing on book bans, April 7, 2022, transcript line, as delegate.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T05:02:42.569Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a0338e205a4def7972874f167c0202ddc0483eac4ae273e2fcb0f304ac3d6909",
+      "kind": "own-words",
+      "url": "https://norton.house.gov/media-center/press-releases/norton-to-highlight-threat-to-dc-public-schools-during-hearing-on",
+      "date": "2022-05-18",
+      "date_precision": "day",
+      "passage": "If Republicans take over the House next Congress, we could see them abusing Congress' undemocratic power over the District of Columbia to try to ban books and regulate curriculum in D.C. public schools,",
+      "note": "Office's press release, May 18, 2022, on D.C. public schools and Congress, as delegate.",
+      "subjects": [
+        "book bans",
+        "D.C. public schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:00.015Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -5429,6 +5491,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Eleanor Holmes Norton\" District of Columbia Congress school library books book ban: finished",
+        "9 pages listed, 6 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

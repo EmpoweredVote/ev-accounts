@@ -1928,6 +1928,47 @@
           "sha256": "d3e7f51daec6e98f8451ebdc2b0b3fa4ea9bc43ffe9677fd0b92c50b87c533a8"
         }
       }
+    },
+    {
+      "id": "0825cbe19db13ab7601735d7b9335959578922a12e35405c44ab382ddad3c159",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-12-04/html/CREC-2024-12-04-pt1-PgH6303-2.htm",
+      "date": "2024-12-04",
+      "date_precision": "day",
+      "passage": "Banning books is not just an attack on personal freedom. It is an attack on American values that we all believe in. People of all ages ought to be able to access the world of knowledge that comes from reading, including from those books that some may find controversial. Reading controversial books is part of how we challenge ourselves and each other to grow and strive and to create. Book banners will claim that their goal is to protect people, but what they really want is to control people. That is not America.",
+      "note": "Congressional Record, House floor speech on book bans and the freedom to read, as U.S. Representative.",
+      "subjects": [
+        "freedom to read",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:07.065Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "af865db4211b21459660432e4c5bff88c265f3c4c20fa0912bcac32f4519e14a",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-12-04/html/CREC-2024-12-04-pt1-PgH6303-2.htm",
+      "date": "2024-12-04",
+      "date_precision": "day",
+      "passage": "We must reclaim the freedom to read from the extreme politicians trying to turn back the clock for our kids, our country, and our future.",
+      "note": "Congressional Record, House floor speech, as U.S. Representative.",
+      "subjects": [
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:07.065Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2012,6 +2053,20 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Seth Magaziner\" Rhode Island Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

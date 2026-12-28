@@ -325,6 +325,27 @@
           "sha256": "39699363adf3c910424e2b0a0e88aba65b6e94fb530a972955874d77fce5329f"
         }
       }
+    },
+    {
+      "id": "5eef7429af0c3942cadba83b65f9a2ac16eb254670822e8a91bcf71be747b2df",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/drew-howells/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Ultimately, I trust parents enough to let them make choices for their own children. I trust teachers enough to teach. I trust librarians enough to maintain libraries. And I trust other parents enough to make different choices for their families than I might make for mine.",
+      "note": "Freedom Voter Guide questionnaire answer, as candidate for state house, on parents, teachers and librarians.",
+      "subjects": [
+        "librarians",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-27T20:26:24.247Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -532,6 +553,21 @@
       "found": 0,
       "at": "2026-12-28T07:26:59.200Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Drew Howells\" Utah state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 1 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/95037/race/33771/election/1486 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

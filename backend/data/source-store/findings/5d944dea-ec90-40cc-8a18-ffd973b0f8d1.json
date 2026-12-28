@@ -1039,6 +1039,47 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1e750f675fe43f0ef8ed55dd61576c0153644c153bd96ccd1db9d8e99dec3ce0",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2024-02-12/idaho-legislature-melissa-wintrow-election-libraries-library-politics",
+      "date": "2024-02-12",
+      "date_precision": "day",
+      "passage": "Now, this bill is supposed to make sure that library boards have processes in place for review and appeals and so forth, and that's just fine. Most libraries already have that. My question to the sponsor and others : When can we put this to rest? There are a lot of myths and misunderstandings about this bill, and many of the books that we see being challenged are books that involved discussions about racism and sexual orientation. And that's just not right.",
+      "note": "Boise State Public Radio interview transcript, as state senator, about Senate Bill 1289 and challenged library books.",
+      "subjects": [
+        "library book challenges",
+        "library review process"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T08:08:06.866Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "66cc3329798bd757ba40991f6861b9fac8003e9af721c2c708900831171bd533",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2024-02-12/idaho-legislature-melissa-wintrow-election-libraries-library-politics",
+      "date": "2024-02-12",
+      "date_precision": "day",
+      "passage": "Our libraries, for decades, have been doing a great job. There is no pornography in libraries. When this first started happening, I went to my own library. Where's the pornography? It's not there.",
+      "note": "Boise State Public Radio interview transcript, as state senator, about library bill SB 1289.",
+      "subjects": [
+        "public library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T08:08:06.866Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1210,6 +1251,21 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Melissa Wintrow\" Idaho state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 5 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/59746/race/32892/election/1476 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

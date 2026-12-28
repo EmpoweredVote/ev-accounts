@@ -2033,6 +2033,28 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "cbb3a2fbf3c4e56eb7d2e4c78a8a1e684685a65767408d4e6b1564d27924ccf4",
+      "kind": "own-words",
+      "url": "https://www.whro.org/2023-09-20/voter-guide-2023",
+      "date": "2023-09-20",
+      "date_precision": "day",
+      "passage": "Should there be limitations on access to certain books and materials in school libraries and classrooms? If so, what are examples of limitations you support? No. Allow librarians to do their jobs. Parents determine what is in the best interest of their children and what is age appropriate for their children, not the government.",
+      "note": "WHRO 2023 voter guide questionnaire answer, as candidate for state senate.",
+      "subjects": [
+        "school library books",
+        "librarians",
+        "parents"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-25T02:17:56.725Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2160,6 +2182,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mamie Locke\" Virginia state senator candidate questionnaire library book bans: finished",
+        "11 pages listed, 3 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

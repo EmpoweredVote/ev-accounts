@@ -1887,6 +1887,69 @@
           "sha256": "036e4b22a61242bcf04f8f23ac473f80e71f42bc9e1b473695260a0a92b63d88"
         }
       }
+    },
+    {
+      "id": "db41de2a6db1e68b76ac39aaf5d696b433db11c7743f8855bd93fd34ef75aad3",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-07-13/html/CREC-2023-07-13-pt1-PgH3524.htm",
+      "date": "2023-07-13",
+      "date_precision": "day",
+      "passage": "How the text is currently written would allow for further draconian and out-of-touch interpretations that could ban books simply like Judy Blume's, one that we have probably all read, those of us of a certain age and gender, ``Are You There God? It's Me, Margaret.'' or other stories that teach young people about puberty, their bodies, or contain information about health and sexual education. America is a country of freedom of speech and freedom of ideas, and yet my colleagues across the aisle want to ban books that enable the next generation to thrive.",
+      "note": "Congressional Record, House floor speech on an amendment about books, as U.S. Representative.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:01.384Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b7e0fa192984eba7d0cc747eb2cf4376a5ac05b4dbf0e48b48745a27a0f4ddc4",
+      "kind": "own-words",
+      "url": "https://raskin.house.gov/2025/9/raskin-houlahan-push-to-restore-banned-books-to-defense-department-schools-protect-students-from-political-interference",
+      "date": "2025-09-19",
+      "date_precision": "day",
+      "passage": "My legislation with Ranking Member Raskin is simple: stop the book bans at military schools, and put the libraries and lesson plans back where they belong—in the hands of teachers and families. It is long past time that the oversight of these schools return to the depoliticized process it was always meant to be.",
+      "note": "Quoted in Raskin press release on the Stop Censoring Military Families Act, about books in Defense Department schools.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T04:54:43.464Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "668db29e5a6f079471398b082534b65e3386ea51570c5b13fe94d235864aa6da",
+      "kind": "own-words",
+      "url": "https://raskin.house.gov/2025/9/raskin-houlahan-push-to-restore-banned-books-to-defense-department-schools-protect-students-from-political-interference",
+      "date": "2025-09-19",
+      "date_precision": "day",
+      "passage": "For too long, the Trump administration has made military families ground zero for their culture wars. It is disturbing that the President and Secretary Hegseth have decided to deprive DoDEA students of books and curricula because they don't meet the Administration's partisan, inaccurate version of American society and history,",
+      "note": "Quoted in Raskin press release on the Stop Censoring Military Families Act, about books removed from DoDEA schools.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T04:54:43.464Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2014,6 +2077,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chrissy Houlahan\" Pennsylvania Congress school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

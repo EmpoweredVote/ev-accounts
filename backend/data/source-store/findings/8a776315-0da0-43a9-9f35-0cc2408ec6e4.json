@@ -3581,6 +3581,48 @@
           "sha256": "d8f2105bd9a4640e03a52f43c867b99e68139303b6b155636592f451e57aa7bb"
         }
       }
+    },
+    {
+      "id": "78af4aeec8d5821627bf020ac779dda26fe4a509a6d9cd1fa2bd3dc1c8672833",
+      "kind": "own-words",
+      "url": "https://cleaver.house.gov/media-center/press-releases/rep-cleaver-sponsors-legislation-preserve-black-history-amid-attacks",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The banning of books and suppression of knowledge is un-American and disturbingly dangerous. Our story deserves to be told in the classroom, and I will do everything in my power to ensure it is,",
+      "note": "Cleaver House press release on a Black history bill, about book bans and classrooms, as representative.",
+      "subjects": [
+        "book bans",
+        "classroom"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:54:38.890Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "740e0d9bd3e1bea8e723f67c088397b05011e8dc8a5d251f6112b08dd6562f49",
+      "kind": "own-words",
+      "url": "https://cleaver.house.gov/media-center/press-releases/rep-cleaver-sponsors-legislation-preserve-black-history-amid-attacks",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As MAGA Republicans in state capitols across the country work to ban books and enact legislation that erases the struggles, achievements, and contributions of Black Americans in textbooks and classrooms, it is incumbent on Congress to ensure the full history of our great nation is being taught to the next generation of leaders,",
+      "note": "Cleaver House press release unveiling Black history legislation, about book bans and school teaching, as representative.",
+      "subjects": [
+        "book bans",
+        "school curriculum"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:54:38.890Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3769,6 +3811,20 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Emanuel Cleaver\" Missouri Congress school library books book ban: finished",
+        "6 pages listed, 6 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

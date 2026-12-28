@@ -2399,6 +2399,27 @@
           "sha256": "0b9f13fc25928ebaf262031acda7ae4382737b9bad70c7a20ce9e1bf18f5060e"
         }
       }
+    },
+    {
+      "id": "449f9451d238ba39de65f0b2e889a9bfcd71ab1d8acc7142ec2ff2a9562f0b13",
+      "kind": "own-words",
+      "url": "https://ramirez.house.gov/media/press-releases/congresswoman-ramirez-statement-bomb-threats-local-libraries",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "These threats of violence mirror the actions of those who declare war on education and our liberties. From banning books to criminalizing librarians and teachers to harassing parents and children who dare to dream and learn, their hateful rhetoric perpetuates violence in our communities and puts thousands of innocent lives in danger.",
+      "note": "Statement on Ramirez's House site about bomb threats at local libraries, mentioning book bans.",
+      "subjects": [
+        "book bans",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:54:45.898Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2507,6 +2528,20 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Delia Ramirez\" Illinois Congress school library books book ban: finished",
+        "9 pages listed, 6 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

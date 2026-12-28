@@ -1505,6 +1505,26 @@
           "sha256": "cc59cdbc18660cdfa489f58fde0c4c81ddb4d3b8a9a04716fac0d91e5255f846"
         }
       }
+    },
+    {
+      "id": "2b0d236bc881d2d6aef222a689cb96e63461fcf9e410c8b37e56958b9d3baffc",
+      "kind": "own-words",
+      "url": "https://www.aspenpublicradio.org/government/2024-04-18/democratic-representative-elizabeth-velasco-has-an-unexpected-republican-challenger-for-house-district-57",
+      "date": "2024-04-18",
+      "date_precision": "day",
+      "passage": "“You know, our freedoms are at stake, our access to reproductive rights, even our access to books, our access to clean air and clean water,” Velasco said.",
+      "note": "Aspen Public Radio interview, as state representative running for re-election, on freedoms including access to books.",
+      "subjects": [
+        "access to books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:59:03.875Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1628,6 +1648,22 @@
       "found": 7,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Elizabeth Velasco\" Colorado state representative candidate questionnaire library book bans: finished",
+        "13 pages listed, 6 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/71723/race/8653/election/1232 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/71723/race/8653/election/950 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

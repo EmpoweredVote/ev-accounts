@@ -221,6 +221,27 @@
           "sha256": "4ecde862925ae8e5fb2d59885cd5ca1052a8c11d2209e55bf6344d18c457e278"
         }
       }
+    },
+    {
+      "id": "56211fa34580dc050f9c29305d01b76a7fb5c2290f9f3be83f937d303cfd18eb",
+      "kind": "own-words",
+      "url": "https://www.stephenforslc.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Book bans are actively harmful because they stigmatize representation of marginalized groups and sensitive subjects. Schools are places where students should be challenged with other views and perspectives. The legislature should not restrict free speech.",
+      "note": "Campaign site platform page, on book bans, as candidate for state House.",
+      "subjects": [
+        "book bans",
+        "schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-26T18:21:21.652Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -430,6 +451,20 @@
       "found": 1,
       "at": "2026-12-28T07:26:59.196Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Stephen Otterstrom\" Utah state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

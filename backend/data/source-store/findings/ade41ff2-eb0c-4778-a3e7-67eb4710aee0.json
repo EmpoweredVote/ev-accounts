@@ -898,6 +898,27 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4ac319533d04731df279b85a6435532fe0ff5d8db3fedc97e242da615ad36506",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/members/william-p-demora/news/demora-condemns-senate-republican-budget",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Attack already marginalized groups by requiring libraries to censor materials related to “gender identity or sexual orientation” and codifying that the state only recognizes two biological sexes;",
+      "note": "Press release on ohiosenate.gov about the Senate budget, one item on library materials, as state senator.",
+      "subjects": [
+        "library materials",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:34:04.164Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1126,6 +1147,21 @@
       "found": 3,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"William DeMora\" Ohio state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 5 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/73909/race/30061/election/1452 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -2097,6 +2097,27 @@
           "sha256": "3ce72e965fd8d2d3f9f3ef7affd5c91aa56140f36efc62a9206d693921bd7f7d"
         }
       }
+    },
+    {
+      "id": "97d798a193fce3d92b16c8fed0c552c9d872496ed6ec7d2daa8372fead20bb80",
+      "kind": "own-words",
+      "url": "https://www.schatz.senate.gov/news/press-releases/as-nationwide-book-bans-top-10000-schatz-raskin-introduce-bicameral-resolution-condemning-book-bans",
+      "date": "2024-09-25",
+      "date_precision": "day",
+      "passage": "Any attempt to ban books because someone has an ideological disagreement or doesn’t believe in capturing the full scope of history is un-American,",
+      "note": "Senator's press release quote on a resolution condemning book bans in schools, libraries and universities.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:10.389Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2187,6 +2208,21 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brian Schatz\" Hawaii U.S. Senate school library books book ban: finished",
+        "11 pages listed, 8 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://spectrumlocalnews.com/hi/hawaii/news/2024/10/02/resolution-pushes-back-against--un-american--book-bans (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

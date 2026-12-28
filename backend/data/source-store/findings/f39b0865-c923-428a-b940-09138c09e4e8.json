@@ -942,6 +942,69 @@
           "sha256": "e24ba42f4d6eec9a53a7e6ecf087528ec2114e420b8a5759342d54e9345a34d5"
         }
       }
+    },
+    {
+      "id": "1c63cd616a937d986b361acdac260bf3f1e045617baf539a3686fa59692e6e18",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2026/10/15/texas-lieutenant-governor-election-vikki-goodwin-dan-patrick/",
+      "date": "2026-10-15",
+      "date_precision": "day",
+      "passage": "Let's go back to that process that we had pre all these book ban bills.",
+      "note": "Texas Tribune, remarks at a panel after a film on book bans, as candidate for lieutenant governor.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T03:27:46.379Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1e7a932ad9fad74accf06484e0509e24934e29712e8a25e5964c1c9d5bf91884",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2026/10/15/texas-lieutenant-governor-election-vikki-goodwin-dan-patrick/",
+      "date": "2026-10-15",
+      "date_precision": "day",
+      "passage": "Let's bring in the books that are going to teach kids about people like themselves,",
+      "note": "Texas Tribune, remarks at a panel after a film on book bans, as candidate for lieutenant governor.",
+      "subjects": [
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T03:27:46.379Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e4385d5b22a8b6fc4fc7f82c7bd81e936ff7d33414a8ac3e63e909991f9426aa",
+      "kind": "own-words",
+      "url": "https://teachthevote.atpe.org/Candidates/Vikki-Goodwin",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I have opposed the book ban bills since there was already a process for schools to review books when there are complaints.",
+      "note": "Answer on the ATPE Teach the Vote candidate questionnaire, on school book bills, as candidate.",
+      "subjects": [
+        "book ban bills",
+        "book review process"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:30.153Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1101,6 +1164,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Vikki Goodwin\" Texas Lieutenant Governor candidate questionnaire library book bans: finished",
+        "11 pages listed, 7 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

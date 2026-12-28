@@ -604,6 +604,27 @@
           "sha256": "02f52d01a565649e040e3764988e0b08f66901829fcc8edad9573116f1a527b8"
         }
       }
+    },
+    {
+      "id": "909322181aa6cd707438409b5da7f3641a91bcec1cdb16cae683a213cc343d52",
+      "kind": "own-words",
+      "url": "https://www.pahouse.com/benham/InTheNews/NewsRelease/?id=129504",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "passage": "LGBTQ+ individuals should never have to hide who they truly are and books should not be censored simply because they contain LGBTQ+ characters.",
+      "note": "Joint statement with another caucus co-chair in Benham's office news release on a county public library's removal of a book display, as state representative.",
+      "subjects": [
+        "censorship",
+        "public library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:30:09.546Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -831,6 +852,23 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jessica Benham\" Pennsylvania state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/55688/race/11730/election/1228 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/55688/race/11730/election/948 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/55688/race/11730/election/778 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

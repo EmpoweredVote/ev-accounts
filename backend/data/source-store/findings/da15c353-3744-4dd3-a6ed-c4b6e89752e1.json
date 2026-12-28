@@ -1357,6 +1357,27 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "81170e817d3b1ab3f383e5325028420f5357acf51328c7fe445b4e0ef64f1b2f",
+      "kind": "own-words",
+      "url": "https://wala.memberclicks.net/2024-state-house-candidate-statements",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Finally, I have spoken out against banning books or disparaging public libraries as in my view they are an essential public good.",
+      "note": "Washington Library Association 2024 state house candidate statements; answer on how the candidate has supported libraries.",
+      "subjects": [
+        "book bans",
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:42:33.147Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1488,6 +1509,23 @@
       "found": 0,
       "at": "2026-12-24T08:50:59.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jamila Taylor\" Washington state representative candidate questionnaire library book bans: finished",
+        "13 pages listed, 8 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/54503/race/4033/election/1247 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54503/race/4033/election/984 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54503/race/4033/election/802 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

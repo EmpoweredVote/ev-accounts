@@ -411,6 +411,69 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e9375a525700cb18be200ee7f0884f3e1ce096fc900a9a7d98f73e22a3a1a24e",
+      "kind": "own-words",
+      "url": "https://votelenney.com/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Cast the deciding vote to kill a bill that would've made it nearly impossible for parents to get obscene content out of libraries.",
+      "note": "Campaign/office site votelenney.com, on Senate bill S1289 about obscene content in libraries, as senator.",
+      "subjects": [
+        "library books",
+        "parents"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-25T02:52:52.165Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e3e063ae7ede3adf392463a2b9d3f4ffe3d97eedcaac48b99260326aa3218c9e",
+      "kind": "own-words",
+      "url": "https://votelenney.com/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Supported a bill shielding kids from obscene materials in libraries.",
+      "note": "Campaign/office site votelenney.com, on HB710 about obscene materials in libraries, as senator.",
+      "subjects": [
+        "library books",
+        "content limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-25T02:52:52.165Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9d2615aa6a461572210241a47b27659b823778c0a3b49d91de33fee947def722",
+      "kind": "own-words",
+      "url": "https://votelenney.com/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Supported getting pornography out of public libraries.",
+      "note": "Campaign/office site votelenney.com, on H314a about public libraries, as senator.",
+      "subjects": [
+        "public library books",
+        "removing books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-25T02:52:52.165Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -497,6 +560,23 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brian Lenney\" Idaho state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 0 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/59573/race/32886/election/1476 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/59573/race/13376/election/1209 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/59573/race/13376/election/1106 (closed to us)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

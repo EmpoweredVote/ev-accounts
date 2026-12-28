@@ -420,6 +420,26 @@
           "sha256": "8e3b215805f4ec84dffd3b7d65e8a9e45ab4b8736e1e669c58483b57452461b6"
         }
       }
+    },
+    {
+      "id": "86c6f9d8a77c89f70535ad722a9c3b7aab86590d817c7343a710de287ed8a7cd",
+      "kind": "own-words",
+      "url": "https://www.theblaze.com/news/book-bans-are-castrating-children-maryland-gov-wes-moore-demands-economic-consequences-for-states-removing-sexually-explicit-books-from-schools",
+      "date": "2023-06-19",
+      "date_precision": "day",
+      "passage": "I continue hearing people making the argument that we're doing it because we want to prevent our students from having discomfort or guilt because we don't want our students to be able to really wrestle with these really difficult things in times when they are maturing as individuals. And difficult historical points.",
+      "note": "Gov. Moore's answer to Jen Psaki on MSNBC about book bans, as reported by Blaze Media.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:50.918Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -543,6 +563,25 @@
       "found": 4,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Wes Moore\" Maryland Governor candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://cbsaustin.com/news/nation-world/book-bans-are-castrating-students-maryland-governor-says-we-need-to-make-bigotry-expensive-wes-moore-jen-psaki-school-library (NOT OPENED bars Claude by name)",
+        "blocked: https://nbcmontana.com/news/nation-world/book-bans-are-castrating-students-maryland-governor-says-we-need-to-make-bigotry-expensive-wes-moore-jen-psaki-school-library (NOT OPENED bars Claude by name)",
+        "blocked: https://www.foxnews.com/media/maryland-gov-moore-claims-book-bans-castrating-children-not-allowed-understand-own-power (NOT OPENED bars Claude by name)",
+        "blocked: https://marylandmatters.org/2023/06/03/moore-joins-democratic-governors-in-call-to-fight-textbook-censorship/ (NOT OPENED bars Claude by name)",
+        "blocked: https://thenationaldesk.com/news/americas-news-now/book-bans-are-castrating-students-maryland-governor-says-we-need-to-make-bigotry-expensive-wes-moore-jen-psaki-school-library (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -4283,6 +4283,48 @@
           "sha256": "d8f2105bd9a4640e03a52f43c867b99e68139303b6b155636592f451e57aa7bb"
         }
       }
+    },
+    {
+      "id": "68a3185e497b38437d70035a4aaced1b631afb5a7c8841749792173e1a2d0eec",
+      "kind": "own-words",
+      "url": "https://raskin.house.gov/2025/3/reps-raskin-houlahan-and-colleagues-demand-secretary-pete-hegseth-dod-reverse-course-on-censorship-in-military-school-system",
+      "date": "2025-03",
+      "date_precision": "month",
+      "passage": "We ask that you immediately restore full access to the books and learning materials that you have restricted in DoDEA school libraries and stop any ongoing “reviews” into any other learning materials or school activities that you believe are “potentially related to gender ideology or discriminatory equity ideology topics,” or any other “politically incorrect” ideology.",
+      "note": "Letter to Defense Secretary Hegseth signed among 26 members of Congress, about books in military school libraries. Signed paper.",
+      "subjects": [
+        "school library books",
+        "book removal"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:07.470Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2defdf03c9d24ab4288a60c5d07deea7480c80e2dc09721dc88e05b4ccf9b09c",
+      "kind": "own-words",
+      "url": "https://raskin.house.gov/2025/3/reps-raskin-houlahan-and-colleagues-demand-secretary-pete-hegseth-dod-reverse-course-on-censorship-in-military-school-system",
+      "date": "2025-03",
+      "date_precision": "month",
+      "passage": "Our nation’s military schools should be defending, not suppressing, our students’ freedom to think, read, analyze and write independently.",
+      "note": "Same signed letter to Defense Secretary Hegseth, about books in military schools. Signed paper.",
+      "subjects": [
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:07.470Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -4370,6 +4412,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Judy Chu\" California Congress school library books book ban: finished",
+        "4 pages listed, 2 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

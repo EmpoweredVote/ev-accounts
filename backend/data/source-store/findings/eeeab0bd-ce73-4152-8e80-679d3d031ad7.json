@@ -2443,6 +2443,89 @@
           "sha256": "d96e11ccba456b250ef980382024bf217850f653808663766939a0aab9542469"
         }
       }
+    },
+    {
+      "id": "ea1eff86cd4deecb8d002a0027c32e02063e7fa47ebdc2ea55d495e10565161b",
+      "kind": "own-words",
+      "url": "https://frost.house.gov/media-center/op-eds/orlando-sentinel-rep-maxwell-frost-for-love-and-freedom-we-must-fight-bad-book-bans_commentary",
+      "date": "2023-12-17",
+      "date_precision": "day",
+      "passage": "Groups like Moms for Censorship (aka Moms for Liberty) ignore the fact that there are already multiple levels of approval in place to make sure that only age-appropriate books are on the shelves.",
+      "note": "Orlando Sentinel commentary by Rep. Frost on Florida school book challenges.",
+      "subjects": [
+        "school library books",
+        "age-appropriate books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:37.592Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e1b2d945db6787382a64e2a57dd17dac97290e82fd41eb79183be6beb922bc49",
+      "kind": "own-words",
+      "url": "https://frost.house.gov/media-center/op-eds/orlando-sentinel-rep-maxwell-frost-for-love-and-freedom-we-must-fight-bad-book-bans_commentary",
+      "date": "2023-12-17",
+      "date_precision": "day",
+      "passage": "I won’t stop until all students get back their freedom to read.",
+      "note": "Orlando Sentinel commentary by Rep. Frost on book bans in Florida schools.",
+      "subjects": [
+        "freedom to read",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:37.592Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97415ccb70d558deea3ef6a896722ce1d8d25dcc360a2b9b42f52782fcc6812e",
+      "kind": "own-words",
+      "url": "https://frost.house.gov/media-center/op-eds/orlando-sentinel-rep-maxwell-frost-for-love-and-freedom-we-must-fight-bad-book-bans_commentary",
+      "date": "2023-12-17",
+      "date_precision": "day",
+      "passage": "Book bans are unpopular, undemocratic, and an outright attack on Black, Hispanic, and LGBTQ+ existence that serves only to harm students.",
+      "note": "Orlando Sentinel commentary by Rep. Frost on book bans in Florida schools.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:37.592Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "79201043930c6d140f87ebf3410528f0aaf3641d22774283a4e99fabac18038d",
+      "kind": "own-words",
+      "url": "https://frost.house.gov/media/press-releases/on-national-day-of-reading-rep-frost-highlights-surging-school-book-bans-and-reintroduces-fight-book-bans-act",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "“Book bans in Florida and in states across the nation are a direct attack on our freedoms and liberties everywhere. As my home state shamefully leads the country in book bans, we cannot let this censorship and dismantling of our education system go unchecked,” said Rep. Maxwell Frost .",
+      "note": "Frost House press release on reintroducing the Fight Book Bans Act, as U.S. Representative, about school book bans.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:44.388Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2547,6 +2630,20 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Maxwell Frost\" Florida Congress school library books book ban: finished",
+        "6 pages listed, 5 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

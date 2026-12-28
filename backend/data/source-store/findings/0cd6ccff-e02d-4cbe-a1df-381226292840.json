@@ -421,6 +421,28 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3a7c559bfc185872be03a46d2748cd887f3d5363e54b0f15e728f83ebf4b7827",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/ORLEG/bulletins/3e4d7bf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I voted against this bill because there were no sideboards on age appropriateness. I do not support banning books, but I do support age appropriateness when choosing instructional materials and what our children access in public, tax payer funded schools and libraries. Movie producers label movies G, PG, PG13, R based on content and who should view that. Why are books in libraries any different? In addition, these issues should be left up to our local school boards, not the state government.",
+      "note": "Legislative newsletter on SB 1098 and school library books, as state representative.",
+      "subjects": [
+        "school library books",
+        "age appropriateness",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:29:53.810Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -581,6 +603,20 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Anna Scharf\" Oregon state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 9 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

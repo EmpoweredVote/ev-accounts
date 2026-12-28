@@ -1122,6 +1122,27 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "80574d5b61e8e04fa10e2270c7b5dec99d591fef84e59ea932891e1ad04bbb81",
+      "kind": "own-words",
+      "url": "https://www.salimforsenate.com/policy",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Senator Salim has opposed book bans and Republican attempts to censor our history in classrooms.",
+      "note": "Policy page of the senator's own campaign site (salimforsenate.com), on book bans and school censorship, as senator.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T03:02:02.433Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1307,6 +1328,21 @@
       "found": 0,
       "at": "2026-12-24T06:46:35.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Saddam Azlan Salim\" Virginia state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 2 opened and read, 11 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/75247/race/18924/election/1054 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

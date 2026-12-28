@@ -2794,6 +2794,90 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "74428d07416d521971a119e218ed38d897e7adb7f1b618b43ff39a589a3aef84",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1332-3.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "Instead, they have found the time to ban and censor books in school libraries.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and school library books.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.250Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "89afb0006073cbb5b053f4b38312947539a409d03104e9ec78f310a0dbb17f87",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1332-3.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "This legislation is part of a harmful and nationwide extreme MAGA Republican crusade toward censorship and book bans.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and book bans.",
+      "subjects": [
+        "censorship",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:57.250Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0d174caf41e2f7f6454c91f9e42bfdbf7f9ed3a6fce963058a489e96d2dd68f6",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-04-28/html/CREC-2023-04-28-pt1-PgH2092-3.htm",
+      "date": "2023-04-28",
+      "date_precision": "day",
+      "passage": "While extreme MAGA Republicans are banning books and bashing librarians, House Democrats are protecting and recognizing their public libraries.",
+      "note": "House floor remarks in the Congressional Record during American Libraries Week about book bans and librarians.",
+      "subjects": [
+        "book bans",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:59.916Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f799927ef2500c4350e5437032e3b59d4eef900033fc4bf10063cbcffcc54c0a",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-07-11/html/CREC-2024-07-11-pt1-PgH4592.htm",
+      "date": "2024-07-11",
+      "date_precision": "day",
+      "passage": "Instead of banning books, we should be building libraries, making them a learning hub for our communities. We must put books over bans.",
+      "note": "House floor remarks in the Congressional Record about libraries and book bans.",
+      "subjects": [
+        "book bans",
+        "libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:05.988Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2909,6 +2993,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sylvia Garcia\" Texas Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -2121,6 +2121,68 @@
           "sha256": "51ace1e1d95998342e7542f45d5a9c8fd9578f64eccfd3a7e4bce7112c034602"
         }
       }
+    },
+    {
+      "id": "0d4b37eef6eee506affcbecc038cf3dd3f85a951646eb9316c8d921fea1c0ba7",
+      "kind": "own-words",
+      "url": "https://summerlee.house.gov/newsroom/press-releases/rep-lee-blasts-republicans-war-on-education-if-they-don-t-like-what-you-re-reading-they-ll-do-everything-in-their-power-to-stop-you",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "If Republicans don't like what you have to say, they'll do everything in their power to prevent you from saying it. If they don't like what you're reading, they'll do everything to stop you from reading it.",
+      "note": "Remarks in a House subcommittee hearing on K-12 education, as published in Lee's press release, about book bans.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:43.340Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "46b38f409fc9c5f18d7768a9e780f6c3b1af6f7952661827eec2bd97d2c361ad",
+      "kind": "own-words",
+      "url": "https://summerlee.house.gov/newsroom/press-releases/rep-lee-blasts-republicans-war-on-education-if-they-don-t-like-what-you-re-reading-they-ll-do-everything-in-their-power-to-stop-you",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Ms. Forte, what do you think is better for students, creating new technology for them to learn with or removing books from classroom libraries unless they've been approved by every parent?",
+      "note": "Question Lee put to a witness in a House subcommittee hearing, as published in Lee's press release, about parent approval of classroom library books.",
+      "subjects": [
+        "classroom library books",
+        "parent approval"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:43.340Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "42d0f13f81a225e8793667cf7edf73dfccf2b846fd7d418077f674c9f502c12d",
+      "kind": "own-words",
+      "url": "https://summerlee.house.gov/newsroom/press-releases/rep-lee-blasts-republicans-war-on-education-if-they-don-t-like-what-you-re-reading-they-ll-do-everything-in-their-power-to-stop-you",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We should be doing everything we can to support our public schools, our teachers, and our kids. Cutting funding, banning books, and censoring curriculum is not the answer.",
+      "note": "Closing remarks in a House subcommittee hearing on K-12 education, as published in Lee's press release.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:43.340Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2238,6 +2300,20 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Summer Lee\" Pennsylvania Congress school library books book ban: finished",
+        "11 pages listed, 8 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

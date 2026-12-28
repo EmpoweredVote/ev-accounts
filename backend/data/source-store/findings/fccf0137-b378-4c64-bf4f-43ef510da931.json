@@ -153,6 +153,26 @@
           "sha256": "29350ac4518ead101d0cfbd7ca88158cace0184b6236f348a6a386c042e6c418"
         }
       }
+    },
+    {
+      "id": "3a85467a051e027a80ff3d44e9673be448a7605abce3886dcdbaebc63646ea4b",
+      "kind": "own-words",
+      "url": "https://www.chsglobe.com/44831/features/44831",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I think it’s just another layer of hate and it is depriving students of access to information.",
+      "note": "Interview answer in the Clayton High School Globe (chsglobe.com), on school districts banning books in Missouri, as state senator.",
+      "subjects": [
+        "school book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:18:12.314Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -276,6 +296,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brian Williams\" Missouri state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 9 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -1158,6 +1158,27 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3fdaea4d6a29cd0b10118379454fc0a3c18ad06cda239dbb142276be03f1dbc5",
+      "kind": "own-words",
+      "url": "https://qnotescarolinas.com/nc-lgbtq-book-ban-elementary-schools-jones/",
+      "date": "2026-04-22",
+      "date_precision": "day",
+      "passage": "It’s inappropriate for young children to be exposed to literature about sexual orientation,",
+      "note": "Quoted in Qnotes Carolinas, from an interview with WRAL, on Jones's plan to remove such books from elementary school libraries, as House Majority Leader.",
+      "subjects": [
+        "school library books",
+        "elementary schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:17:31.245Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1253,6 +1274,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brenden Jones\" North Carolina state representative candidate questionnaire library book bans: finished",
+        "13 pages listed, 10 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/21352/race/8418/election/763 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

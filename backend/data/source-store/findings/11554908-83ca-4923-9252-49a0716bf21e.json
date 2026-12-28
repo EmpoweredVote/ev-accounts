@@ -238,6 +238,27 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e0401df9541eaf8f143aa8c4b515f2d28450a9cbb239c2556adba0c9d8aabbe6",
+      "kind": "own-words",
+      "url": "https://senatorsophiachitlik.substack.com/p/welcome-to-sincerely-sophia",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Book banning in H636 : Not surprising, Durham believes that teachers, parents and librarians – not legislators – should decide what books our kids should have access to. I think H636 reeks of fascism; this bill will have my strong opposition if we see it in committee.",
+      "note": "Newsletter on the senator's Substack, about House Bill 636 on school book challenges, as state senator.",
+      "subjects": [
+        "school library books",
+        "book banning bill"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:17:17.128Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -435,6 +456,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sophia Chitlik\" North Carolina state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 8 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/80440/race/11246/election/1206 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80440/race/30790/election/1457 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

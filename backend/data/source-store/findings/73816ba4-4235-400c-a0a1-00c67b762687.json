@@ -3350,6 +3350,48 @@
           "sha256": "971583bf9a99db425d4601a8ef997d50c63a83917f51c3a1b321f3067f6eb28a"
         }
       }
+    },
+    {
+      "id": "9a3b239be39141119dceef8d6bb6a4ddf977b2cfc1ae11b17d5a469bea2d0d31",
+      "kind": "own-words",
+      "url": "https://marymiller.house.gov/media/press-releases/rep-mary-miller-denounces-gov-pritzkers-new-law-requiring-pornography",
+      "date": "2023-06-12",
+      "date_precision": "day",
+      "passage": "Today is a sad day for parents in Illinois. Governor Pritzker signed a bill forcing libraries to display pornographic books in order to receive state funding, including the book “Gender Queer,” which features explicit images of sexual actions that are inappropriate for children. Parents, you must speak up if you oppose the left’s agenda to force these graphic sexual materials into your child’s library.",
+      "note": "Press release on Miller's House site about an Illinois law on children's library books, as U.S. Representative.",
+      "subjects": [
+        "children's library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T05:04:53.817Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8a0e42cfd999bb0918b05e090c5286c165d81e1c0486c858dafaad4f57683df7",
+      "kind": "own-words",
+      "url": "https://marymiller.house.gov/media/press-releases/rep-miller-introduces-bill-protect-children-sexually-explicit-content-schools",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "passage": "Parents deserve complete confidence that their tax dollars are being used to promote academic excellence — not to expose children to harmful and explicit material that undermines their innocence,",
+      "note": "Statement in Miller's House press release on a bill about sexually explicit material in schools, as U.S. Representative.",
+      "subjects": [
+        "explicit material in schools",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:55:33.445Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3418,6 +3460,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mary Miller\" Illinois Congress school library books book ban: finished",
+        "7 pages listed, 5 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

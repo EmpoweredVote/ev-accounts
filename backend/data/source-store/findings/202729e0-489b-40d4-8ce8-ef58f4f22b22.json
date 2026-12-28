@@ -1973,6 +1973,67 @@
           "sha256": "0b9f13fc25928ebaf262031acda7ae4382737b9bad70c7a20ce9e1bf18f5060e"
         }
       }
+    },
+    {
+      "id": "88333e35075c47b20793fcc9c359dc56f03e1c193c8c146c579f109e0c0c6ffe",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-24/html/CREC-2023-03-24-pt1-PgH1415-2.htm",
+      "date": "2023-03-24",
+      "date_precision": "day",
+      "passage": "It inserts the Federal Government between parents and students and schools. It promotes censorship. It promotes banning books.",
+      "note": "House floor remarks in the Congressional Record on H.R. 5 and book banning.",
+      "subjects": [
+        "censorship",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:58.446Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3cfcb4c72cf238dd9c430e80d4b0f087213e910d8eb1143dd993942b068889df",
+      "kind": "own-words",
+      "url": "https://vermontbiz.com/node/225118",
+      "date": "2023-06-23",
+      "date_precision": "day",
+      "passage": "Students’ right to an education is facing continued efforts to silence the history and stories of women and LGBTQI+ people. In legislatures across the U.S., book and curriculum bans are erasing trailblazing historical figures and events and preventing students from getting a full and well-rounded education",
+      "note": "Vermont Business Magazine, Balint's statement on introducing the LGBTQI+ and Women's History Education Act, about book and curriculum bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:44.161Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ee83a532209e35f25c656e98af9ddafa6a09835ce5af52aeac5ee1b50f1ba4d3",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-07-27/html/CREC-2023-07-27-pt1-PgH4061-5.htm",
+      "date": "2023-07-27",
+      "date_precision": "day",
+      "passage": "I am worried about the news stories about banning books and erasing Black curriculum from schools.",
+      "note": "House floor remarks in the Congressional Record in support of public schools, mentioning book bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:03:02.116Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2099,6 +2160,20 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Becca Balint\" Vermont Congress school library books book ban: finished",
+        "8 pages listed, 6 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

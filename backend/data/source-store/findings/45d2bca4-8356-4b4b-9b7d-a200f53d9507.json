@@ -595,6 +595,27 @@
           "sha256": "54f8344c0bf2de662514853965d608db7c2621716805f47398df440fff42f352"
         }
       }
+    },
+    {
+      "id": "a3320945fda397378359d69c20243bbc0fc764e4a5dff7bb3931f7e165233bdf",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220801220918/https://www.idgop.org/candidate/benjamin-toews/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We now see explicit sexual materials in the classrooms, schools and libraries where we send our children. It is not censorship to make sure that our children aren’t exposed to sexual material – it is common sense. Anyone who would promote putting material within our children’s reach is either naïve or downright evil. I will do whatever is possible to protect the innocence of our children in the formative years of their life.",
+      "note": "Idaho Republican Party candidate page (archived), as candidate for state senate, on sexual materials in schools and libraries.",
+      "subjects": [
+        "school library books",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-27T14:28:46.272Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -681,6 +702,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ben Toews\" Idaho state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 0 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/66662/race/15989/election/1209 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66662/race/32877/election/1476 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

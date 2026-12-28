@@ -1260,6 +1260,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7279184204195c9a044486590da8cf7ed01a79fead57c90c13a0ec3d446c03fb",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/members/paula-hicks-hudson/news/hicks-hudson-condemns-senate-republican-budget",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Attack already marginalized groups by requiring libraries to censor materials related to “gender identity or sexual orientation” and codifying that the state only recognizes two biological sexes;",
+      "note": "Press release on ohiosenate.gov about the Senate budget, one item on library materials, as state senator.",
+      "subjects": [
+        "library materials",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:32:48.615Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1463,6 +1484,21 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Paula Hicks-Hudson\" Ohio state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 6 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/42871/race/2971/election/766 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

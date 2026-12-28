@@ -2640,6 +2640,48 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ebbe698febcebc05bbc364c8797cefc63c217c21c3eca1f8f585602374a393c6",
+      "kind": "own-words",
+      "url": "https://housedemocrats.wa.gov/gregerson/?p=39436",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Libraries must remain places where everyone—regardless of background, identity, or belief—can find information, inspiration, and a sense of belonging. Let’s continue to invest in libraries, fight against censorship, and support the people who make these spaces thrive.",
+      "note": "Rep. Gregerson's newsletter on housedemocrats.wa.gov, about libraries and censorship, as official.",
+      "subjects": [
+        "censorship",
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:42:58.374Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f3d5b0b61f35c3a5cbcc9c4708d3da2f800ae14ae02b8a5381a4947bf4e68c42",
+      "kind": "own-words",
+      "url": "https://housedemocrats.wa.gov/gregerson/?p=39436",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As safe havens for learning, connection, and intellectual freedom, libraries must be protected—especially as other states push legislation restricting access to information.",
+      "note": "Rep. Gregerson's newsletter on housedemocrats.wa.gov, about protecting libraries and access to information, as official.",
+      "subjects": [
+        "freedom to read",
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:42:58.374Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2748,6 +2790,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mia Gregerson\" Washington state representative candidate questionnaire library book bans: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

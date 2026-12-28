@@ -2719,6 +2719,26 @@
           "sha256": "0b9f13fc25928ebaf262031acda7ae4382737b9bad70c7a20ce9e1bf18f5060e"
         }
       }
+    },
+    {
+      "id": "6ea33f3b8ccf8f5009e4a21ef6643a67c82124393a675874154ff2ca6bcc13cd",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-04-19/html/CREC-2023-04-19-pt1-PgH1858.htm",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "passage": "Now, our colleagues are trying to claim that they are out here defending the rights of women as they are waging a campaign to take away our reproductive freedoms, to ban books, and now to bully our kids.",
+      "note": "House floor remarks in the Congressional Record on a school bill, mentioning book bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:02:59.651Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2829,6 +2849,20 @@
       "found": 3,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Melanie Stansbury\" New Mexico Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

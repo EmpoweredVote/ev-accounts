@@ -831,6 +831,69 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1710084e675d0979d40d9d697ed678d62dc3644b9dba7413e93c29c7598b3ce4",
+      "kind": "own-words",
+      "url": "https://indianasenaterepublicans.com/messmer-report-protecting-children-from-harmful-material",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A parent or guardian of a student enrolled in the school or a community member who resides within the district is now able to submit a request to have materials they feel are harmful to children removed from the school's library. The school board would then need to review the request at its next public meeting.",
+      "note": "Column 'Messmer Report' on indianasenaterepublicans.com by State Sen. Mark Messmer, describing House Enrolled Act 1447 on school library materials.",
+      "subjects": [
+        "school library books",
+        "reviewing a book after a complaint"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T08:01:40.509Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "61613cfcec20553dd31d4c75fc79885ac718d9e92d73fb1cf6797dac10be9db3",
+      "kind": "own-words",
+      "url": "https://indianasenaterepublicans.com/messmer-report-protecting-children-from-harmful-material",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "When parents send their children to school, they should not be worried about whether students can access inappropriate material without their permission.",
+      "note": "Column on indianasenaterepublicans.com by State Sen. Mark Messmer about harmful material in school libraries.",
+      "subjects": [
+        "school library books",
+        "parents' permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T08:01:40.509Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d99ac846dbd47a208b6065682d599f3767ac66b990b7ae2733501ab873a63a74",
+      "kind": "own-words",
+      "url": "https://indianasenaterepublicans.com/messmer-report-protecting-children-from-harmful-material",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Parents have a right to know what their children are reading in school, and this new law does that while increasing transparency in our schools.",
+      "note": "Column on indianasenaterepublicans.com by State Sen. Mark Messmer about House Enrolled Act 1447.",
+      "subjects": [
+        "school library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T08:01:40.509Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -906,6 +969,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mark Messmer\" Indiana Congress school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

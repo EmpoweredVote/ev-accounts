@@ -949,6 +949,26 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9f7732162eb56b808a4fb1ba55a08c5b671c648097e73760412f2da291e633dd",
+      "kind": "own-words",
+      "url": "https://www.stellapekarsky.com/meet-stella",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Her legislative achievements include banning predatory hidden junk fees, leading efforts to fully fund public schools, expanding access to healthcare, protecting abortion rights in the last Southern state with reproductive freedom, fighting to expand disability rights, and standing up to MAGA book bans.",
+      "note": "Campaign site's Meet Stella page (third person), on book bans.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:44:14.910Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1118,6 +1138,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Stella Pekarsky\" Virginia state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 3 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/76522/race/18923/election/1054 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -2412,6 +2412,48 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "dbb477f98e79a172f4182159efe425eb8d18badabde08e40941f913591dd881e",
+      "kind": "own-words",
+      "url": "https://johnjoyce.house.gov/media/press-releases/joyce-introduces-grinch-act-safeguard-students-cherished-books-cancel-culture",
+      "date": "2021-03-24",
+      "date_precision": "day",
+      "passage": "Oh, the books they will ban! Cancel culture is rapidly encroaching on American institutions starting in our elementary schools. To push back, I am working to safeguard children's access to historic books and characters,",
+      "note": "Press release on johnjoyce.house.gov introducing the GRINCH Act, as U.S. Representative.",
+      "subjects": [
+        "children's books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:14.787Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9163c6c67f2f526f4f05ff5f64ab64189665ec83ea20cc4794d12679c6fc682f",
+      "kind": "own-words",
+      "url": "https://johnjoyce.house.gov/media/press-releases/joyce-introduces-grinch-act-safeguard-students-cherished-books-cancel-culture",
+      "date": "2021-03-24",
+      "date_precision": "day",
+      "passage": "The GRINCH Act will prohibit taxpayer dollars from funding bureaucrats' attempts to censor children's literature and determine what our kids are permitted to read.",
+      "note": "Press release on johnjoyce.house.gov introducing the GRINCH Act, as U.S. Representative.",
+      "subjects": [
+        "censorship",
+        "children's books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T07:56:14.787Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2541,6 +2583,20 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.214Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Joyce\" Pennsylvania Congress school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }
