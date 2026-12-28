@@ -194,7 +194,7 @@ describe('createVerificationFetchSession — robots gate', () => {
   it('skips the live tiers and returns robots_disallowed when disallowed and no snapshot', async () => {
     let httpCalls = 0;
     const session = createVerificationFetchSession({
-      robotsAllows: async () => false,
+      barsClaude: async () => false, robotsAllows: async () => false,
       httpFetch: async () => {
         httpCalls++;
         return 'x'.repeat(MIN_REAL_PAGE_CHARS + 100);
@@ -213,7 +213,7 @@ describe('createVerificationFetchSession — robots gate', () => {
     let httpCalls = 0;
     const archived = 'The council voted 5-2 to approve the levy. '.repeat(20);
     const session = createVerificationFetchSession({
-      robotsAllows: async () => false,
+      barsClaude: async () => false, robotsAllows: async () => false,
       httpFetch: async () => {
         httpCalls++;
         return 'live';
@@ -229,7 +229,7 @@ describe('createVerificationFetchSession — robots gate', () => {
     let httpCalls = 0;
     const real = 'y'.repeat(MIN_REAL_PAGE_CHARS + 100);
     const session = createVerificationFetchSession({
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => {
         httpCalls++;
         return real;
@@ -249,7 +249,7 @@ describe('ladder is browser-free (tier 1 → Wayback)', () => {
     const archived = 'The council approved the levy on Tuesday. '.repeat(30);
     // Note: no `render`/browser dep is provided — and none exists on the deps type.
     const session = createVerificationFetchSession({
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => {
         httpCalls++;
         return 'too short'; // not a real page → must escalate
@@ -398,7 +398,7 @@ describe('createVerificationFetchSession — congress.gov adapter tier', () => {
     let httpCalled = false;
     const session = createVerificationFetchSession({
       congressAdapter: async () => longPage,
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => { httpCalled = true; return 'tier1'; },
       wayback: async () => null,
     });
@@ -411,7 +411,7 @@ describe('createVerificationFetchSession — congress.gov adapter tier', () => {
     let httpCalled = false;
     const session = createVerificationFetchSession({
       congressAdapter: async () => null,
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => { httpCalled = true; return longPage; },
       wayback: async () => null,
     });
@@ -431,7 +431,7 @@ describe('createVerificationFetchSession — Massachusetts House roll-call tier'
       congressAdapter: async () => null,
       igaAdapter: async () => null,
       maRollCallAdapter: async () => render,
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => { httpCalled = true; return 'tier1'; },
       wayback: async () => null,
     });
@@ -445,7 +445,7 @@ describe('createVerificationFetchSession — Massachusetts House roll-call tier'
       congressAdapter: async () => null,
       igaAdapter: async () => null,
       maRollCallAdapter: async () => { maCalled = true; return render; },
-      robotsAllows: async () => false,
+      barsClaude: async () => false, robotsAllows: async () => false,
       httpFetch: async () => 'tier1',
       wayback: async () => null,
     });
@@ -459,7 +459,7 @@ describe('createVerificationFetchSession — Massachusetts House roll-call tier'
       congressAdapter: async () => null,
       igaAdapter: async () => null,
       maRollCallAdapter: async () => null,
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => page,
       wayback: async () => null,
     });
@@ -476,7 +476,7 @@ describe('createVerificationFetchSession — iga.in.gov adapter tier', () => {
     const session = createVerificationFetchSession({
       congressAdapter: async () => null,
       igaAdapter: async () => shortRender,
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => { httpCalled = true; return 'tier1'; },
       wayback: async () => null,
     });
@@ -489,7 +489,7 @@ describe('createVerificationFetchSession — iga.in.gov adapter tier', () => {
     const session = createVerificationFetchSession({
       congressAdapter: async () => null,
       igaAdapter: async () => null,
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => page,
       wayback: async () => null,
     });
@@ -509,7 +509,7 @@ describe('createVerificationFetchSession — California local PUBINFO tier', () 
       igaAdapter: async () => null,
       maRollCallAdapter: async () => null,
       stateRollCallAdapter: async () => render,
-      robotsAllows: async () => { robotsAsked = true; return false; },
+      barsClaude: async () => false, robotsAllows: async () => { robotsAsked = true; return false; },
       httpFetch: async () => { httpCalled = true; return 'live'; },
       wayback: async () => null,
     });
@@ -524,7 +524,7 @@ describe('createVerificationFetchSession — California local PUBINFO tier', () 
       igaAdapter: async () => null,
       maRollCallAdapter: async () => null,
       stateRollCallAdapter: async () => null,
-      robotsAllows: async () => false,
+      barsClaude: async () => false, robotsAllows: async () => false,
       httpFetch: async () => { httpCalled = true; return 'live'; },
       wayback: async () => null,
     });

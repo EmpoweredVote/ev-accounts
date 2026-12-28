@@ -49,6 +49,7 @@ import { applyBatch, applyBlocker, assertDraftSeason, planBatch, refusePassagesN
 import { olderSeasonUnread } from './lib/stage5OlderSeason.js';
 import { refuseWriteInSlimSession } from './lib/noWriteGuard.js';
 import { refusingBarred } from './lib/barredSites.js';
+import { ClaudeBarredError, robotsBarsClaude } from '../src/lib/verificationFetch.js';
 
 const backendDir = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 loadBackendEnv(backendDir);
@@ -61,6 +62,7 @@ async function fetchPage(url: string): Promise<string> {
     signal: AbortSignal.timeout(20_000),
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  if (new URL(res.url).origin !== new URL(url).origin && (await robotsBarsClaude(res.url))) throw new ClaudeBarredError(res.url);
   const type = res.headers.get('content-type') ?? '';
   if (!/text\/html|text\/plain|xhtml/i.test(type)) throw new Error(`not an HTML page (${type || 'no content type'})`);
   return res.text();
@@ -134,7 +136,7 @@ async function main(): Promise<number> {
     console.log(`rung check: ${rungs.table.size} bill(s) in the tables, ${rungs.readings.size} later reading(s), ${rungs.ok.size} exception(s)${rungs.sides ? '' : '; the profile names no sides, so "a cited bill goes further" is not checked'}`);
     const planned = planBatch(codes, findings, checks, { seasonId: season.id, names, bareAllowed, rungs });
     const verify = !hasFlag(process.argv, '--no-verify-pages');
-    const plan = verify ? await refusePassagesNotOnPage(planned, refusingBarred(fetchPage)) : { ...planned, unchecked: [] };
+    const plan = verify ? await refusePassagesNotOnPage(planned, refusingBarred(fetchPage, robotsBarsClaude)) : { ...planned, unchecked: [] };
     if (csvOut) writeFileSync(csvOut, plan.researchCsv, { flag: 'wx' });
     if (csvOut) writeFileSync(join(dirname(csvOut), 'rung-carriers.json'), `${JSON.stringify(plan.rungCarriers, null, 1)}\n`);
 
