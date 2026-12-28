@@ -1,6 +1,28 @@
 {
   "politician_id": "9cb8a92f-9016-4347-ac0f-03b3c7ee5e63",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c365be9f0f3cc914eb108bc61fa854221efdde4d9151fb704407c04779b5ea8a",
+      "kind": "own-words",
+      "url": "https://news.thewindhameagle.com/2026/04/campbell-seeks-maine-house-district-107.html",
+      "date": "2026-04-24",
+      "date_precision": "day",
+      "passage": "“We expect a lot from teachers, as we should, and they deserve a proportional level of compensation and respect for the work they do. Additionally, academic excellence is only possible when we’re exposed to diverse thoughts and ideas. We need to give kids books and encourage literacy, banning books is never the right way forward.”",
+      "note": "Direct quotation in a newspaper article on the candidate, about schools and teachers.",
+      "subjects": [
+        "book bans",
+        "schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 23, second reading of saved pages",
+        "fetched_at": "2026-12-28T20:00:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

@@ -96,6 +96,31 @@
         "fetched_at": "2026-12-28T15:25:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "15ef660fb2a1d39ac71b627b9b941cf38de0339b9d64851e62cef5f829fc07f4",
+      "kind": "record",
+      "url": "https://web.archive.org/web/2023id_/https://www.senado.pr.gov/document_vault/voting/1139/document/20230306.pdf",
+      "date": "2023-03-06",
+      "date_precision": "day",
+      "instrument_id": "PR-RS-739-2023",
+      "act": "yea",
+      "motion": "Votación Final, R. del S. 739",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Puerto Rico Senate, final vote on Senate Resolution 739, 2023-03-06: yea (14 for, 7 against, 2 abstained, 4 absent). Read on the Senate's own vote sheet (archived copy; the live page is gone) and in the Senate journal of that day.",
+      "subjects": [
+        "book removals in public schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "official vote sheet, compared with the Senate journal (education-library-books step 23)",
+        "fetched_at": "2026-12-28T20:00:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

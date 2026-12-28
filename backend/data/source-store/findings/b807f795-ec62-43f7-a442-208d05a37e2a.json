@@ -278,6 +278,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5262e0113b429bd41c21c0687bcb02ac2cc3181a78841ecda3233f02d7a7e550",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "nay",
+      "motion": "House: Concur In Senate Amendments",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "SC House, House: Concur In Senate Amendments, 2023-05-17: nay (tally 3–111); census gate: near-unanimous. A Nay refuses the Senate's changes to the bill; it is not a vote on the bill itself.",
+      "subjects": [
+        "limits on teaching about race and sex; school library material"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on disk (education-library-books step 23)",
+        "fetched_at": "2026-12-28T18:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

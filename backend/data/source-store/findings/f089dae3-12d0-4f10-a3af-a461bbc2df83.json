@@ -26,6 +26,31 @@
           "sha256": "c4b16f57a3fcfbcfb0b4309ec37c8d3748a545c07a20a28f6e3da9245eda9345"
         }
       }
+    },
+    {
+      "id": "1c757b61cc00cdc5ff26e1a886c211d42831b7130500bcaaef48ae0c8183182b",
+      "kind": "record",
+      "url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB385-eng.pdf",
+      "date": "2024-04-25",
+      "date_precision": "day",
+      "instrument_id": "AL-HB-385-2024",
+      "act": "yea",
+      "motion": "House: Read for the third time and passed as amended",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AL House, third reading and passage as amended, 2024-04-25: yea (tally 72–28; roll call 795). The tally is printed on the engrossed bill; the member's vote is from the legislature data on disk.",
+      "subjects": [
+        "material harmful to minors in schools and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on disk (education-library-books step 23)",
+        "fetched_at": "2026-12-28T20:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
