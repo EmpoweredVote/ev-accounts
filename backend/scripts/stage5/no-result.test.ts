@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { groupOf, ownWordsSearch, parseReasons, seatLost } from './no-result.js';
+import { groupOf, ownWordsSearch, parseReasons, seatLost, trackerIds } from './no-result.js';
 
 const ID = '13d45047-8183-46bd-a04a-5f5420b710cc';
 
@@ -29,5 +29,10 @@ describe('no-result', () => {
     expect(parseReasons(`politician_id\treason\n${ID}\tcourt office\n`).get(ID)).toBe('court office');
     expect(() => parseReasons(`${ID}\t\n`)).toThrow(/line 1/);
     expect(() => parseReasons('Kelly Ayotte\tleaving')).toThrow(/line 1/);
+  });
+  it('the tracker list keeps a person it already names while they have no result (100 of 112 would have gone, 2020-election, 2026-12-28)', () => {
+    const left = [{ politician_id: 'b', searched: true }, { politician_id: 'a', searched: false }, { politician_id: 'c', searched: false }];
+    expect(trackerIds(left, ['a', 'has-a-result-now'])).toEqual(['a', 'b']);
+    expect(trackerIds(left, [])).toEqual(['b']);
   });
 });
