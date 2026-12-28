@@ -5,7 +5,7 @@ Open States puts a surname-only vote on whoever holds that surname today, so a s
 people had votes from before they took office). LegiScan numbers people in the order they first appear. Someone whose first vote is
 more than a year before that of nearly everyone with a neighbouring number is listed. This is a list to look up, not a verdict: a member
 who came back, changed name or has a second LegiScan record is listed too. Check the date the person took office. People with no LegiScan
-id cannot be judged and are counted. Exit 1 when anyone is listed."""
+id cannot be judged and are counted. One file = one person, named <politician id>.json. Exit 1 when anyone is listed, or nobody was judged."""
 import argparse, glob, json, os, re, sys
 
 NOTE = re.compile(r'\s*([A-Z]{2}) (House|Senate|Assembly)\b')
@@ -33,6 +33,7 @@ def main():
         near = sorted(q[1] for q in people[max(0, i - a.near):i] + people[i + 1:i + 1 + a.near])
         if near and year < near[len(near) // 20] - 1:
             listed += 1; print(f'EARLY {u} LegiScan id {n}: first vote {first[0]} {first[1]}; nearly everyone with a neighbouring id starts in {near[len(near) // 20]} or later')
+    if not people: sys.exit(f'nobody could be judged ({no_id} file(s) with no LegiScan id): each file must hold one person and be named <politician id>.json')
     print(f'{len(people)} people judged, {no_id} with no LegiScan id not judged; {listed} listed: look up when each took office')
     sys.exit(1 if listed else 0)
 

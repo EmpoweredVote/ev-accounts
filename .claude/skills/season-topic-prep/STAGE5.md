@@ -1869,7 +1869,9 @@ cannot confirm (`below-threshold`), in this order:
      are harmless. On 2026-12-28 five people held another person's words; two were in the
      draft, both passed by two blind readers. Later that day four of 95 cited homelessness quotes were another candidate's although the
      right full name was on the page. The tool now lists them too: OTHER SECTION (the last candidate heading above the quote is somebody
-     else's) and TWO COLUMNS (the saved text runs two columns together; look at the page as a picture). On a Congressional Record page it
+     else's) and TWO COLUMNS (the saved text runs two columns together; look at the page as a picture). OTHER AUTHOR is a post on the
+     person's own site with somebody else's name on its author line ("Posted October 24, 2025 By ..."): an own site also carries guests,
+     students and reprinted news, and only words in quotation marks beside the person's name are theirs there. On a Congressional Record page it
      finds who has the floor where the words start. 🔴 WRONG SPEAKER there is never harmless, except in a list of signers or a vote list:
      this file called Record pages harmless, and one senator held the words of the next speaker. Before a topic closes, run it on the
      quotes of the older steps too. A clean list is not proof: on

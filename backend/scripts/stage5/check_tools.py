@@ -14057,6 +14057,9 @@ def early_votes_finds_a_predecessors_vote_under_a_new_member(t):
     person('noid', None, '2012-02-01'); c, o = go(); assert c == 0 and '1 with no LegiScan id' in o, o
     person('new10', 25010, '2018-02-01', '2024-02-01'); c, o = go(); assert c == 1 and 'EARLY new10' in o and '1 listed' in o, o
     person('new10', 25010, '2023-02-01'); c, o = go(); assert c == 0, o   # one year early is an ordinary difference
+    # 2026-12-28: every person's votes in one file, named for no person: nobody was judged and the tool said all was well
+    for f in glob.glob(f'{t}/f/*.json'): os.remove(f)
+    person('acts', None, '2018-02-01', '2024-02-01'); c, o = go(); assert c not in (0, None) and 'nobody could be judged' in o, o
 
 
 @check

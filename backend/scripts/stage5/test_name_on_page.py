@@ -98,3 +98,27 @@ def test_a_web_form_or_a_page_saved_on_one_line_is_not_a_second_candidate():
     page = 'Ann Bell for House. We need more shelters. Name: Email: Name: Phone: ' + 'word ' * 60 + '   Skip to main content of page'
     assert n.check('Ann Bell', 'We need more shelters.', page)[0] is None
     assert n.check('Ann Bell', 'We need more shelters.', 'Name: Email Name: Email ' + page)[0] is None
+
+
+POST = ("Leave the Safety On: Implementing Universal Background Checks in Georgia State Representative District 122 Menu About Capitol Corner Donate Leave the Safety On "
+        "Posted October 24, 2025 By Addison Denney Capitol Corner Tagged Civil Rights There is one thing in Georgia. The time for gun control is now. "
+        "Addison Denney is a second-year at the University of Georgia. ©2026 Spencer Frye State House 122.")
+
+
+def test_a_post_by_another_author_on_the_persons_own_site():
+    words, own = 'The time for gun control is now.', 'https://www.spencerfrye.com/?p=3733'
+    assert n.check('Spencer Frye', words, POST, own) == ('OTHER AUTHOR', 'Addison Denney Capitol Corner')
+    assert n.check('Spencer Frye', words, POST.replace('By Addison Denney', 'By Spencer Frye'), own)[0] is None
+    assert n.check('Spencer Frye', words, POST.replace('By Addison Denney', 'By Campaign Staff'), own)[0] is None
+
+
+def test_a_reporters_name_on_a_news_page_is_not_another_author():
+    story = 'Posted May 3, 2025 By Ann Bell. “I love books,” said Spencer Frye.'
+    assert n.check('Spencer Frye', 'I love books', story, 'https://www.example-news.com/frye')[0] is None
+    assert not n.own_site('Spencer Frye', 'https://www.example-news.com/spencer-frye')
+    assert n.own_site('Ravi Simon', 'https://simonforrep.com/issues') and not n.own_site('Jo Lee', 'https://leesburgtoday.com/a')
+
+
+def test_a_date_and_a_small_by_in_running_text_is_no_author_line():
+    letter = 'Dear Chairman: the Complaint filed on March 10, 2021, by Representative Ann Bell makes a claim. My objections were based on the Constitution.'
+    assert n.check('Spencer Frye', 'My objections were based on the Constitution.', letter + ' Spencer Frye', 'https://frye.house.gov/a')[0] is None

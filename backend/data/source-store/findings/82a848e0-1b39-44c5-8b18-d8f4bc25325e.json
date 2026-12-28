@@ -457,55 +457,6 @@
       }
     },
     {
-      "id": "0e9b8faeebb8520c2d709fd91a4846e910036509c6a68395a6285a35facb18b5",
-      "kind": "own-words",
-      "url": "https://www.spencerfrye.com/?p=3733",
-      "date": "2025-10-24",
-      "date_precision": "day",
-      "passage": "Passing HB 3 would be the first significant step towards protecting Georgians from gun violence while maintaining the integrity of the Second Amendment.",
-      "note": "Post on his official site (posted 2025-10-24) backing HB 3, which would require background checks on all gun transfers including private sales.",
-      "subjects": [
-        "check every gun buyer",
-        "background checks on private sales"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-12T01:42:02.242Z",
-        "method": "webfetch",
-        "saved_copy": {
-          "path": "saved-pages/3729e780debe47b7a2835962d99e2a9b4e21f32e009cbfc6e8f6e19d60f1b726",
-          "sha256": "3729e780debe47b7a2835962d99e2a9b4e21f32e009cbfc6e8f6e19d60f1b726"
-        }
-      }
-    },
-    {
-      "id": "aa4a038af984c5486d4fb5c868842ae9a932c790fbe57ea8eebd9d9790be783d",
-      "kind": "own-words",
-      "url": "https://www.spencerfrye.com/?p=3733",
-      "date": "2025-10-24",
-      "date_precision": "day",
-      "passage": "The irreparable consequences of gun violence in Georgia continue to show that the time for gun control is now.",
-      "note": "Opening line of the same post on his official site (posted 2025-10-24); general statement for stronger gun laws.",
-      "subjects": [
-        "gun safety laws"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-12T01:42:02.242Z",
-        "method": "webfetch",
-        "saved_copy": {
-          "path": "saved-pages/3729e780debe47b7a2835962d99e2a9b4e21f32e009cbfc6e8f6e19d60f1b726",
-          "sha256": "3729e780debe47b7a2835962d99e2a9b4e21f32e009cbfc6e8f6e19d60f1b726"
-        }
-      }
-    },
-    {
       "id": "cf22532686d82356fc3021520d73fe17cc6e1296aab3efa8ff000cc2e940718f",
       "kind": "own-words",
       "url": "https://spencerfrye.com/?p=1709",
@@ -1105,6 +1056,65 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "0e9b8faeebb8520c2d709fd91a4846e910036509c6a68395a6285a35facb18b5",
+        "kind": "own-words",
+        "url": "https://www.spencerfrye.com/?p=3733",
+        "date": "2025-10-24",
+        "date_precision": "day",
+        "passage": "Passing HB 3 would be the first significant step towards protecting Georgians from gun violence while maintaining the integrity of the Second Amendment.",
+        "note": "Post on his official site (posted 2025-10-24) backing HB 3, which would require background checks on all gun transfers including private sales.",
+        "subjects": [
+          "check every gun buyer",
+          "background checks on private sales"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-12T01:42:02.242Z",
+          "method": "webfetch",
+          "saved_copy": {
+            "path": "saved-pages/3729e780debe47b7a2835962d99e2a9b4e21f32e009cbfc6e8f6e19d60f1b726",
+            "sha256": "3729e780debe47b7a2835962d99e2a9b4e21f32e009cbfc6e8f6e19d60f1b726"
+          }
+        }
+      },
+      "reason": "The post on this official's own site is headed \"By Addison Denney\" and ends with a line about that author, a university student. The words are the author's, not the official's (DE-327).",
+      "at": "2026-12-28T19:22:41.736Z"
+    },
+    {
+      "finding": {
+        "id": "aa4a038af984c5486d4fb5c868842ae9a932c790fbe57ea8eebd9d9790be783d",
+        "kind": "own-words",
+        "url": "https://www.spencerfrye.com/?p=3733",
+        "date": "2025-10-24",
+        "date_precision": "day",
+        "passage": "The irreparable consequences of gun violence in Georgia continue to show that the time for gun control is now.",
+        "note": "Opening line of the same post on his official site (posted 2025-10-24); general statement for stronger gun laws.",
+        "subjects": [
+          "gun safety laws"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-12T01:42:02.242Z",
+          "method": "webfetch",
+          "saved_copy": {
+            "path": "saved-pages/3729e780debe47b7a2835962d99e2a9b4e21f32e009cbfc6e8f6e19d60f1b726",
+            "sha256": "3729e780debe47b7a2835962d99e2a9b4e21f32e009cbfc6e8f6e19d60f1b726"
+          }
+        }
+      },
+      "reason": "The post on this official's own site is headed \"By Addison Denney\" and ends with a line about that author, a university student. The words are the author's, not the official's (DE-327).",
+      "at": "2026-12-28T19:22:41.736Z"
     }
   ]
 }
