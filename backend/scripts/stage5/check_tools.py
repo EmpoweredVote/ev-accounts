@@ -14157,6 +14157,22 @@ def check_unread_pages_finds_the_pages_every_topic_saved_only_as_a_refusal(t):
 
 
 @check
+def check_unread_pages_does_not_ask_for_a_page_another_topic_opened_by_hand(t):
+    """2026-12-28: three voter guide pages opened with the runner for guns, abortion and voting-rights stood on the next topic's list as never read."""
+    os.makedirs(f'{t}/pp'); tsv = f'{t}/u.tsv'; A = 'a' * 36
+    U = ['https://guide.com/candidate/1', 'https://www.guide.com/candidate/2/', 'https://guide.com/candidate/3', 'https://guide.com/candidate/4']
+    json.dump([dict(politician_id=A, pages=[dict(url=u, why='Ann on bike lanes') for u in U])], open(f'{t}/p1.json', 'w')); json.dump(U, open(f'{t}/closed.json', 'w'))
+    for n, size in ((2, 900), (3, 30), (4, 900)): open(f'{t}/h{n}.txt', 'w').write('x' * size)
+    open(f'{t}/pp/hand-pages.tsv', 'w').write('address\tfile\thash\ttopic\tpeople\thow\tdate_saved\n' + ''.join(f'https://guide.com/candidate/{n}\th{n}.txt\t\tguns\t{A}\topened with the runner\t2026-12-26\n' for n in (2, 3, 4)))
+    open(f'{t}/leads.tsv', 'w').write(f'state\twho\tlead\nUT\tAnn\t{U[3]} look at the layout\n')
+    p = run('unread_pages.py', 'list', '--topic', 'bikes', '--words', 'bike lanes?', '--out', tsv, '--store', f'{t}/none', '--pages', f'{t}/p1.json', '--closed', f'{t}/closed.json', '--lists', f'{t}/pp', '--leads', f'{t}/leads.tsv')
+    R = {r['url']: r for r in csv.DictReader(open(tsv), delimiter='\t')}; assert set(R) == {U[0], U[2], U[3]}, R   # 3 was saved as 30 characters: still unread
+    assert 'a copy is on file' in R[U[3]]['why_not_read'], R[U[3]]   # a lead somebody wrote stays, and says so
+    F = {r['url']: r for r in csv.DictReader(open(tsv + '.on-file.tsv'), delimiter='\t')}; assert set(F) == {U[1], U[3]} and F[U[1]]['file'] == 'h2.txt' and F[U[1]]['ids'] == A, F
+    assert '2 pages are on file' in p.stdout, p.stdout
+
+
+@check
 def check_unread_pages_asks_for_the_sister_pages_of_a_voter_guide(t):
     """2026-12-26: the guide page of one race held an answer; its pages for other races held the answers of 8 more people, 6 of them filed as "nothing found"."""
     os.makedirs(t, exist_ok=True); tsv = f'{t}/u.tsv'; H = 'n priority state who title date why_not_read url result note ids'.split()
