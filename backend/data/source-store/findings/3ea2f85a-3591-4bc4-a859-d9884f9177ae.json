@@ -216,7 +216,7 @@
       "passage": "An Act relating to abortion; relating to who may perform an abortion; relating to civil enforcement of abortion laws; relating to abortion after the detection of a fetal heartbeat; amending Rules 3 and 82, Alaska Rules of Civil Procedure, and Rule 508, Alaska Rules of Appellate Procedure; and providing for an effective date.",
       "act": "sponsor",
       "motion": "Co-sponsored House Bill 357 of 2026",
-      "note": "Sponsor or co-sponsor of Alaska House Bill 357. Only the official title could be read, not the text of the bill: the title does not say which exceptions the bill has.",
+      "note": "Sponsor or co-sponsor of Alaska House Bill 357. Only the official title could be read, not the text of the bill: the title does not say which exceptions the bill has. The bill was read on 2026-12-27 (step 47): see AK-HB-357-2026.",
       "subjects": [
         "access to abortion"
       ],
@@ -226,7 +226,36 @@
       "provenance": {
         "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
         "fetched_at": "2026-12-27T18:22:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/21cc15521846378de6c7a425cdba0d2f5be97bfd0921772d287d989492382646",
+          "sha256": "21cc15521846378de6c7a425cdba0d2f5be97bfd0921772d287d989492382646"
+        }
+      }
+    },
+    {
+      "id": "cee8f45a5810e8e769ae1eaea961f53e178e4f0780a49396479f12e71fb6607a",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB357",
+      "date": "2026-02-23",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-357-2026",
+      "act": "sponsor",
+      "note": "Co-sponsor of AK-HB-357-2026: the official page prints \"Moore\" in its list of sponsors. What the bill does: It bans abortion once a fetal heartbeat is detected, except in a medical emergency. It has no exception for rape or incest. (A separate part says that a man who caused the pregnancy by rape or incest may not sue; that is no exception to the ban.) Page opened with Chris present.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 47 (own words on pages opened with Chris present)",
+        "fetched_at": "2026-12-28T01:00:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/pages-opened-2026-12-27d/ak-hb357-bill.html",
+          "sha256": "318545451d498bb38e54ba06db536536860f7e898c674c627918502d0a322e35"
+        }
       }
     }
   ],

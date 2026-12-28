@@ -575,7 +575,7 @@
       "passage": "An Act prohibiting abortion after detection of fetal cardiac activity or fetal heart contractions.",
       "act": "sponsor",
       "motion": "Co-sponsored House Bill 302 of 2020",
-      "note": "Sponsor or co-sponsor of Alaska House Bill 302. Only the official title could be read, not the text of the bill: the title does not say which exceptions the bill has.",
+      "note": "Sponsor or co-sponsor of Alaska House Bill 302. Only the official title could be read, not the text of the bill: the title does not say which exceptions the bill has. The bill was read on 2026-12-27 (step 47): see AK-HB-302-2020.",
       "subjects": [
         "access to abortion"
       ],
@@ -585,7 +585,11 @@
       "provenance": {
         "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
         "fetched_at": "2026-12-27T18:22:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f9960e50fbee731e14afd838e33209ee7d4057e145617ebd641a047a22ca0eb8",
+          "sha256": "f9960e50fbee731e14afd838e33209ee7d4057e145617ebd641a047a22ca0eb8"
+        }
       }
     },
     {
@@ -597,7 +601,7 @@
       "passage": "An Act relating to abortion; relating to civil enforcement of abortion laws; relating to abortion after the detection of a fetal heartbeat; and amending Rules 3 and 82, Alaska Rules of Civil Procedure, and Rule 508, Alaska Rules of Appellate Procedure.",
       "act": "sponsor",
       "motion": "Co-sponsored Senate Bill 271 of 2026",
-      "note": "Sponsor or co-sponsor of Alaska Senate Bill 271. Only the official title could be read, not the text of the bill: the title does not say which exceptions the bill has.",
+      "note": "Sponsor or co-sponsor of Alaska Senate Bill 271. Only the official title could be read, not the text of the bill: the title does not say which exceptions the bill has. The bill was read on 2026-12-27 (step 47): see AK-SB-271-2026.",
       "subjects": [
         "access to abortion"
       ],
@@ -607,7 +611,61 @@
       "provenance": {
         "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
         "fetched_at": "2026-12-27T18:22:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7aa76c409dab01b722005315b3dcea67330894423e014ba7fef09b928e4cddec",
+          "sha256": "7aa76c409dab01b722005315b3dcea67330894423e014ba7fef09b928e4cddec"
+        }
+      }
+    },
+    {
+      "id": "708504d7a2b045626d61179157a2c291992361319436f68882a6fd1745de7a33",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/31?Root=HB302",
+      "date": "2020-02-24",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-302-2020",
+      "act": "sponsor",
+      "note": "Co-sponsor of AK-HB-302-2020: the official page prints \"Tilton\" in its list of sponsors. What the bill does: It bans abortion once a fetal heartbeat is detected, unless the abortion is medically necessary. It has no exception for rape or incest. It died in committee. Page opened with Chris present.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 47 (own words on pages opened with Chris present)",
+        "fetched_at": "2026-12-28T01:00:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/pages-opened-2026-12-27d/ak-hb302-bill.html",
+          "sha256": "742cecbfef60e2cbabf2a670cc727122ad3d258db665dc7d07d2b4c2cc45d2fb"
+        }
+      }
+    },
+    {
+      "id": "00084290d641f4c4d23be1859c124d7617a0dc3495492899403e569b4bc86f01",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB271",
+      "date": "2026-02-25",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-271-2026",
+      "act": "sponsor",
+      "note": "Co-sponsor of AK-SB-271-2026: the official page prints \"Tilton\" in its list of sponsors. What the bill does: It bans abortion once a fetal heartbeat is detected, except in a medical emergency. It has no exception for rape or incest. (A separate part says that a man who caused the pregnancy by rape or incest may not sue; that is no exception to the ban.) Page opened with Chris present.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 47 (own words on pages opened with Chris present)",
+        "fetched_at": "2026-12-28T01:00:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/pages-opened-2026-12-27d/ak-sb271-bill.html",
+          "sha256": "b952b6dfda407880b1e329dece876e037177924a48ede68710118afee5e1c385"
+        }
       }
     }
   ],
