@@ -101,19 +101,43 @@ describe('legiscanQuery reads our copy first', () => {
   });
 });
 
+describe('a session we hold that is not on this computer', () => {
+  // No storage in a test (vitest.config.ts), so the door must stop. The fault it guards: null here means "ask LegiScan".
+  const held = async (op: string, id: string) => {
+    const { legiscanQuery } = await client();
+    await expect(legiscanQuery('k', op, { id })).rejects.toThrow(/STOP/);
+    expect(fetchMock).not.toHaveBeenCalled();
+    expect(spent()).toBe(false);
+  };
+  it('a roll call, asked by its number alone, stops', async () => { await held('getRollCall', '1729151'); }); // MI-2183, by rollcalls.gz
+  it('a member list stops', async () => { await held('getSessionPeople', '2183'); });
+  it('a bill our database files under it stops', async () => {
+    poolQuery.mockImplementation(async (sql: string) =>
+      sql.includes('legislative_bills') ? { rows: [{ external_id: '2183' }] } : { rows: [{ queries: 5, research_queries: 1 }] });
+    await held('getBill', '9001');
+  });
+  it('a made-up roll call number is never asked of LegiScan', async () => {
+    const { legiscanQuery } = await client();
+    await expect(legiscanQuery('k', 'getRollCall', { id: '99999999' })).rejects.toThrow(/Open States/);
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+});
+
 describe('ourCopyRoot', () => {
-  it('uses LEGISCAN_CACHE, and finds nothing when it does not exist (a server)', async () => {
+  it('uses LEGISCAN_CACHE, none turns it off, and a folder that is not there throws', async () => {
     const { ourCopyRoot } = await import('./datasetQuery.js');
     expect(ourCopyRoot()).toBe(ROOT);
-    process.env.LEGISCAN_CACHE = '/nonexistent-legiscan-cache';
+    process.env.LEGISCAN_CACHE = 'none';
     expect(ourCopyRoot()).toBe(null);
+    process.env.LEGISCAN_CACHE = '/nonexistent-legiscan-cache';
+    expect(() => ourCopyRoot()).toThrow(/No LegiScan call/);
   });
 
   it('without LEGISCAN_CACHE, finds <workspace>/.planning/research/legiscan-cache/datasets above the working folder', async () => {
     delete process.env.LEGISCAN_CACHE;
     const ws = mkdtempSync(join(tmpdir(), 'ws-'));
     const cache = join(ws, '.planning', 'research', 'legiscan-cache', 'datasets');
-    mkdirSync(cache, { recursive: true });
+    mkdirSync(join(cache, '..'), { recursive: true }); // the datasets folder itself is gone
     mkdirSync(join(ws, 'ev-accounts', 'backend'), { recursive: true });
     const { ourCopyRoot } = await import('./datasetQuery.js');
     expect(ourCopyRoot(join(ws, 'ev-accounts', 'backend'))).toBe(cache);

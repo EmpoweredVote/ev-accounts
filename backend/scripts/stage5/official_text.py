@@ -38,6 +38,7 @@ from urllib.parse import urlsplit, parse_qs
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import _door  # noqa: E402
 from _cited_page import BROWSER_HEADERS  # noqa: E402  the one header set (CC_0424)
 
 GH = os.path.expanduser('~/Documents/GitHub')
@@ -144,7 +145,7 @@ def ds_files(ds, b):
     """Dataset bill files for the id's number in sessions holding its year: [(session folder, path)]."""
     st, name = b['state'], b['kind'] + b['num']
     out = []
-    for f in glob.glob(f'{ds}/{st}-*/{st}/*/bill/{name}.json'):
+    for f in _door.files(ds, st, st, '*', 'bill', f'{name}.json'):
         sess = f.split('/')[-3]; m = re.match(r'(\d{4})-(\d{4})', sess)
         if m and int(m[1]) <= b['year'] <= int(m[2]): out.append((sess, f))
     return sorted(out)

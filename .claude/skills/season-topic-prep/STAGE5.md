@@ -758,7 +758,8 @@ the file it leaves in the batch folder, `stage5/write/<unit>-NN/` (for example `
 🔴 **LegiScan is read from the datasets on disk, never from the live API by default** (2026-11-14: Tennessee, Kentucky
 and South Carolina each hit the monthly cap at step 7 with the datasets on disk). `run_recipe.py` and
 `write-batch.sh` set `LEGISCAN_DATASETS` themselves when `stage5/legiscan/ds` holds the state; step 7 prints which
-was read and the newest roll call on disk. The live API (`"legiscan_live": true` in `recipe.json`) is for a vote
+was read and the newest roll call on disk. A session that is not on this Mac comes back from our storage by itself; if it cannot,
+the tool stops ("no stored copy", "not brought back"): that is never "no votes" and never a reason for the live API. The live API (`"legiscan_live": true` in `recipe.json`) is for a vote
 later than the datasets or a bill they do not hold; it runs inside the research share's counted gate (CA_0459), and a
 refusal is a `fault` item. Step 7 also stops on any vote or
 sponsorship that got no LegiScan line (`legiscan/no-line.json`): find the cause before holding the person.

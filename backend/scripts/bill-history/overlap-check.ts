@@ -115,6 +115,8 @@ if (lsEmit) {
 // Then the state's alias (mergeHeld.aliasNumber): CO's Open States numbers carry the year ("HB 25-1031" = "HB1031").
 const billKey = (n: string) => sharedBillKey(aliasNumber(state!, n));
 const lsDataset = arg('--legiscan-dataset');
+// Without this a session that is not on this computer would only lose its chambers (`<datasets>/<ST>-<id>/<ST>/<session folder>`).
+if (lsDataset && !fs.existsSync(lsDataset)) { console.error(`${lsDataset}: not here. Bring the session back first: npm run session -- session <ST>-<id>`); process.exit(2); }
 function lsChamber(externalVoteId: string, question: string): { chamber: Chamber; from: 'dataset' | 'question' | 'none' } {
   const id = externalVoteId.replace(/^legiscan-/, '');
   if (lsDataset) {

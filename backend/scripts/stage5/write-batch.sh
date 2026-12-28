@@ -32,7 +32,11 @@ export ADMIN_INGEST_TOKEN=placeholder
 # only with the runner's yes: LEGISCAN_LIVE=1.
 if [[ -z ${LEGISCAN_DATASETS:-} && ${LEGISCAN_LIVE:-} != 1 && $U == state:* ]]; then
   ST=${(U)U#state:}
-  if [[ -n $(print -l ${S:A}/legiscan/ds/${ST}-*(N)) ]]; then
+  # Through the one door: a session that is not on this computer comes back first. A stop here writes nothing.
+  if ! have=$(python3 -I ${0:A:h}/_onfile.py ${S:A} $ST); then
+    print -u2 "REFUSED: a stored session of $ST could not be brought back (above); nothing written."; exit 7
+  fi
+  if [[ -n $have ]]; then
     export LEGISCAN_DATASETS=${S:A}/legiscan/ds LEGISCAN_DATASET_STATES=$ST
     print "LegiScan: reading the datasets on disk ($LEGISCAN_DATASETS, $ST); no API call"
   fi

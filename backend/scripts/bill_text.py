@@ -27,6 +27,7 @@ import urllib.robotparser, uuid, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__)); BACKEND = os.path.dirname(HERE)
 sys.path[:0] = [os.path.join(HERE, 'stage5'), os.path.join(HERE, 'lib')]
+import _door  # noqa: E402  the one door to the session folders
 import bill_readers as br, marks_reach, official_text as ot  # noqa: E402
 import legiscan_counted as lc  # noqa: E402
 from page_store import robots_answer, robots_groups  # noqa: E402
@@ -121,12 +122,26 @@ def live_url(u):
     return re.sub(r'^https?://(?:www\.)?lrc\.ky\.gov/recorddocuments/', 'https://apps.legislature.ky.gov/recorddocuments/', u or '')
 
 
+def session_dirs(root, b):
+    """The session folders of the bill's state in one folder of sessions. One that is not on this Mac is brought back only when its
+    years can hold the bill: Open States lists Georgia's 2013-2014 session as 2013, so one year more counts."""
+    if not os.path.lexists(root) and not _door.homes(root): return []
+    out = []
+    for r in _door.held(b['state'], root, or_none=True):
+        d = os.path.join(root, r['name'])
+        if not os.path.isdir(d):
+            if r['year_start'] and not int(r['year_start']) <= b['year'] <= max(int(r['year_end']), int(r['year_start']) + 1): continue
+            d = str(_door.session(r['name'], root))
+        out += glob.glob(f"{d}/{b['state']}/*")
+    return out
+
+
 def dataset_candidates(b):
-    """The bill in the datasets on this Mac (no request). 9000xx folders come from Open States: no LegiScan id, but they list
+    """The bill in the sessions we hold (no request to a state or to LegiScan; one that is not on this Mac comes back from our storage). 9000xx folders come from Open States: no LegiScan id, but they list
     the state's own addresses too."""
     out, seen = [], set()
     for root in DATASETS:
-        for d in glob.glob(f"{root}/{b['state']}-*/{b['state']}/*"):
+        for d in session_dirs(root, b):
             sid = os.path.basename(os.path.dirname(os.path.dirname(d))).split('-')[-1]; name = os.path.basename(d)
             m = re.search(r'(?<!\d)(\d{4})(?:-(\d{4}))?(?!\d)', name)
             if not m or not sid.isdigit() or sid in seen: continue

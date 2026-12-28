@@ -5,16 +5,20 @@ stopped, and asked the runner the same question. The datasets were on disk each 
 them when LEGISCAN_DATASETS is set, and nothing set it.
 
 onfile_env(stage5 dir, state): {} when the caller already chose (LEGISCAN_DATASETS is set), when the runner allowed
-the live API for this run (LEGISCAN_LIVE=1), or when <stage5>/legiscan/ds holds no folder for the state; else the two
-variables to set. A dataset is a snapshot: newest_roll_call() gives the date of its last roll call, and a vote after
+the live API for this run (LEGISCAN_LIVE=1), or when <stage5>/legiscan/ds names no session of the state; else the two
+variables to set. A session it names that is not on this computer comes back from our storage first, or the run stops
+(_door.py): a missing folder never leads to the live API. A dataset is a snapshot: newest_roll_call() gives the date of its last roll call, and a vote after
 that date is not in it."""
-import csv, glob, json, os, re
+import csv, glob, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import _door
 
 
 def onfile_env(stage5, state, env=os.environ):
     if env.get('LEGISCAN_DATASETS') or env.get('LEGISCAN_LIVE') == '1' or not state: return {}
     root = os.path.join(stage5, 'legiscan', 'ds')
-    if not glob.glob(os.path.join(root, f'{state.upper()}-*')): return {}
+    if not os.path.lexists(root) and not _door.homes(root): return {}   # a topic that never had a ds folder
+    if not _door.files(root, state): return {}
     return {'LEGISCAN_DATASETS': root, 'LEGISCAN_DATASET_STATES': state.upper()}
 
 
@@ -23,7 +27,7 @@ def newest_roll_call(root, state):
     Read from the newest year whose sessions hold any roll call: a session just opened has bills and no votes yet
     (Florida, 2026-11-15: the 2027 session's first bills made step 7 print "newest roll call none")."""
     sess = []
-    for d in glob.glob(os.path.join(root, f'{state.upper()}-*', '*', '*')):
+    for d in _door.files(root, state, '*', '*'):
         bills = sorted(glob.glob(os.path.join(d, 'bill', '*.json')))
         if bills:
             s = json.load(open(bills[0]))['bill']['session']
@@ -47,7 +51,7 @@ LINE_DAY = re.compile(r'\((?:\w+), (\d{4}-\d{2}-\d{2}),')
 def sessions_on_disk(root, state):
     """[(first year, last year, session folder)] of the state's datasets on disk, oldest first."""
     out = []
-    for d in glob.glob(os.path.join(root, f'{state.upper()}-*', '*', '*')):
+    for d in _door.files(root, state, '*', '*'):
         bills = sorted(glob.glob(os.path.join(d, 'bill', '*.json')))
         if bills:
             s = json.load(open(bills[0]))['bill']['session']
@@ -75,3 +79,8 @@ def dataset_gaps(root, state, evidence_csv):
         seen.add(u); h, day = LINE_HEAD.match(r.get('snippet') or ''), LINE_DAY.search(r.get('snippet') or '')
         gaps.append((u, h.group(1) if h else '', day.group(1) if day else ''))
     return gaps
+
+
+if __name__ == '__main__':   # _onfile.py <stage5 dir> <ST>: prints the datasets folder when it names the state (write-batch.sh)
+    got = onfile_env(sys.argv[1], sys.argv[2], env={})
+    if got: print(got['LEGISCAN_DATASETS'])

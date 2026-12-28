@@ -48,6 +48,7 @@ blind (no legislators matched --offices, no dataset people were read, no member 
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
+import _door
 from _legiscan_people import Matcher, norm, read_roster, SUFFIX
 import csv, datetime, glob, json, re, subprocess
 
@@ -81,7 +82,7 @@ if not legs: blind(f'no roster row has an office matching /{OFFICES.pattern}/ (i
 
 # Dataset people, and the newest session each was seen in (a dataset folder holds one session).
 people, seen, newest = {}, {}, 0
-for d in glob.glob(os.path.join(opt('--ds', required=True, usage=USAGE), f'{ST}-*')):
+for d in _door.files(opt('--ds', required=True, usage=USAGE), ST):
     bills = glob.glob(os.path.join(d, '*', '*', 'bill', '*.json'))
     year = json.load(open(bills[0]))['bill']['session'].get('year_end', 0) if bills else 0
     newest = max(newest, year)

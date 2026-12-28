@@ -30,6 +30,7 @@ import datetime, glob, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import _door  # noqa: E402
 from _cited_page import ProofError, extract, fetch, norm, page_text   # noqa: E402
 
 SECTION_CAP, ACT_CAP = 12_000, 60_000
@@ -507,7 +508,8 @@ def session_coverage(state, start, end, ds_root):
     one still marks its session active, and a bill file there that does not read is None too. A session is named
     `<folder id> <session name>`."""
     XX = state.upper()
-    if not ds_root or not os.path.isdir(ds_root): return None, f'no dataset folder ({ds_root or "no --ds given"})'
+    if not ds_root or not (os.path.lexists(ds_root) or _door.homes(ds_root)): return None, f'no dataset folder ({ds_root or "no --ds given"})'
+    _door.files(ds_root, XX)   # every session the folder names is here from now on: what is missing below we never had
     lf = os.path.join(ds_root, '_lists', f'{XX}.json')
     if not os.path.exists(lf): return None, f'no LegiScan session list for {XX} ({lf}): the datasets do not cover the window'
     try: listed = json.load(open(lf))
@@ -528,7 +530,7 @@ def session_coverage(state, start, end, ds_root):
             if still is not True: problems.append(f'the dataset copy of {label} is dated {d}, before {end}' + (f' ({still})' if still else ''))
     if problems: return None, '; '.join(problems) + ': the datasets do not cover the window'
     active = []
-    for folder in sorted(glob.glob(os.path.join(ds_root, f'{XX}-*'))):
+    for folder in sorted(_door.files(ds_root, XX)):
         sid = os.path.basename(folder)[len(XX) + 1:]
         hit = None
         for sess in sorted(glob.glob(os.path.join(folder, XX, '*'))):
@@ -581,7 +583,7 @@ def laws_enacted(state, start, end, ds_root):
     active, why = session_coverage(state, start, end, ds_root)
     if active is None: return None, why
     XX, laws = state.upper(), []
-    for folder in sorted(glob.glob(os.path.join(ds_root, f'{XX}-*'))):
+    for folder in sorted(_door.files(ds_root, XX)):
         sid = os.path.basename(folder)[len(XX) + 1:]
         for f in sorted(glob.glob(os.path.join(folder, XX, '*', 'bill', '*.json'))):
             try: b = json.load(open(f))['bill']
