@@ -298,6 +298,17 @@ New federal people are the exception: 28 of 47 had evidence that counts (step 37
   members, each with its own quote. Search the event's title once on that site and match every member. In step 38 one lead became 19 people.
 - **A reprint is not the source.** If the person's own site bars us, list the page for the runner; do not cite the copy on a voter guide.
 
+🔴 **Test the search words AND the word filter on people you already placed, before a search of thousands** (library books step 14, 2026-12-27).
+Three faults hid behind one bad control (2 of 10 known people found; after the fixes 9 of 10 gave a passage, 8 of them own words or answers):
+- **Words heavy on the subject push the person out of the results.** `"<name>" <place> <office> school library books book ban` returned a page
+  that names the person for 21 of 70 people; `"<name>" <place> <office> candidate questionnaire library book bans` for 18 of 20.
+  Compare two or three wordings on the same 20 known people, then confirm the best one on people not used before. Officials in
+  the national news were the exception: for 8 federal people the subject wording found more (3 against 1).
+- **The searcher leaves good links out.** Read the saved session of each search job by script and open every link whose title or address
+  has the person's last name, not only the pages the searcher listed.
+- **The passage filter is a filter on wording.** Run it over every quote already stored for the topic and read what it misses: ours saw 114 of
+  207 and had no match for "book-banning efforts", the printed question of one group's questionnaire. An earlier step had dropped people with it.
+
 🔴 **A bill scan reads titles, and a tax bill's title may not name the subject.** Virginia HB 1579 (2025), a gas extraction tax,
 is titled "License taxes; local gas road improvement". Put the tax's own names in the topic's `scan_bills.py` list.
 🔴 **When a ruling widens what places people, go back to the titles the first triage cut.** Fossil-fuels cut tax bills on
