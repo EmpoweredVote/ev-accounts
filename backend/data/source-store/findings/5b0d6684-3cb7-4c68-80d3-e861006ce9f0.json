@@ -93,6 +93,54 @@
           "sha256": "3bc3dbb097ef88c09a7dca8cfc424fa07760459643aeb4d803f2af0be41651c4"
         }
       }
+    },
+    {
+      "id": "5b8663fc500b198ea55a581e9d1732726556a6c13ea58c33a90dc3ca195912bc",
+      "kind": "own-words",
+      "url": "https://davidforutah.com/peoplepower",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will fight to transition all Utah elections from plurality voting to Ranked Choice Voting. RCV means that the winner has support from the majority of people; it increases voter turnout, discourages negative campaigning, incentivizes candidates to appeal to a wide variety of people, and decreases partisanship.",
+      "note": "Campaign website, page on elections, as a candidate for the state house. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.188Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/28c1f8c9d8b9ceedb5a2943d6fd8e30f9ec17f150ef5dad0afa5fe48ee0f9fbb",
+          "sha256": "28c1f8c9d8b9ceedb5a2943d6fd8e30f9ec17f150ef5dad0afa5fe48ee0f9fbb"
+        }
+      }
+    },
+    {
+      "id": "b3a9a45782479d06fe65aa510920124169a24118b8445414e4b0424c370bafe3",
+      "kind": "own-words",
+      "url": "https://davidforutah.com/peoplepower",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "RCV means your vote for a third party doesn’t get wasted.",
+      "note": "Same page. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.188Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/28c1f8c9d8b9ceedb5a2943d6fd8e30f9ec17f150ef5dad0afa5fe48ee0f9fbb",
+          "sha256": "28c1f8c9d8b9ceedb5a2943d6fd8e30f9ec17f150ef5dad0afa5fe48ee0f9fbb"
+        }
+      }
     }
   ],
   "searches": [
@@ -301,6 +349,21 @@
       ],
       "found": 2,
       "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T07:26:59.188Z",
       "by": "source-collector"
     }
   ]

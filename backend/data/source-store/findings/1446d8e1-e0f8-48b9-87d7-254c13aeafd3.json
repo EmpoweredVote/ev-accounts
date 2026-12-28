@@ -24,6 +24,30 @@
           "sha256": "aa7498a9e02c8ceb6e4a5004d67b0857e18903d7fa29e67eaf386c14b20e4ef8"
         }
       }
+    },
+    {
+      "id": "72f8939f0e9d3c1556937aaa64ba26f73cc4a685a47ba6e8b2798df67db7aeb0",
+      "kind": "own-words",
+      "url": "https://www.radioiowa.com/?p=164301",
+      "date": "2022-12-12",
+      "date_precision": "day",
+      "passage": "A Democrat endorsed a Republican and a Republican endorsed a Democrat…That’s the sort of focus that we need,",
+      "note": "Interview as state auditor. The station says the auditor supports open primaries and ranked choice voting, and prints these words about Alaska, which uses both.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.214Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7d192708d5a72f2088c79c6e51bb7439fded46b9adf247c1211cab4b5d0258df",
+          "sha256": "7d192708d5a72f2088c79c6e51bb7439fded46b9adf247c1211cab4b5d0258df"
+        }
+      }
     }
   ],
   "searches": [
@@ -173,6 +197,21 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T07:26:59.214Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -424,6 +424,51 @@
           "sha256": "e291d4ad231803d64df01de8fa2cfe0cb49c49be566ca590c7b6c11369a07a9e"
         }
       }
+    },
+    {
+      "id": "9604b3df1e0b5594252eae3ab9ae5d55514fd21e21d78ab1367b4b0813ab506b",
+      "kind": "own-words",
+      "url": "https://dailynorthwestern.com/2020/02/11/audio/the-ripple-dpoe-members-state-representatives-endorse-presidential-candidates/",
+      "date": "2020-02",
+      "date_precision": "month",
+      "passage": "In the meantime, a ranked choice voting system will give us a different way of expressing our preferences, so you get to experiment voting that way today. And I would urge you to think over whether this would be a better system for an election like this.",
+      "note": "Said as a former state senator to a local political group that was about to vote on its endorsements with ranked ballots; from the transcript of the broadcast.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.213Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bbf26c4cf63757dfc1669214301bcaeddebb830c52c14eb007349f869c324ef5",
+          "sha256": "bbf26c4cf63757dfc1669214301bcaeddebb830c52c14eb007349f869c324ef5"
+        }
+      }
+    },
+    {
+      "id": "762dfd9d7bfa1091d56280c259a5ef4b925ecff58cad7f1ef3b55cbab52146c7",
+      "kind": "record",
+      "url": "https://ilga.gov/ftp/legislation/100/BillStatus/HTML/10000SB0780.html",
+      "date": "2017-02-01",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Senate Bill 780 (2017), Illinois",
+      "note": "Filed the bill as a state senator; the status page now names another senator as sponsor. The bill says that members of the General Assembly, the governor and five other state officers \"shall be elected by ranked-choice voting\".",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.213Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -548,6 +593,24 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://evanstonroundtable.com/2022/10/24/letter-to-editor-daniel-biss-ranked-choice-voting/ Letter to the editor: Ranked choice voting will be boon to Evanston, says Daniel Biss (the site asks our tools to stay out)",
+        "blocked: https://evanstonnow.com/mayor-backs-ranked-choice-voting/ Mayor backs ranked-choice voting (the site asks our tools to stay out)",
+        "blocked: https://news.wttw.com/2022/11/02/will-evanston-become-first-illinois-community-implement-ranked-choice-voting Will Evanston Become the First Illinois Community to Implement Ranked Choice Voting? (the site refused our request)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T07:26:59.213Z",
+      "by": "source-collector"
     }
   ]
 }

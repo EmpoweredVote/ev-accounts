@@ -197,6 +197,30 @@
           "sha256": "3c8ae9905f7b76a1ed3a9ac088ed4e4d7f4e7eefa7168492fab3fe705ad1c8c7"
         }
       }
+    },
+    {
+      "id": "6e667e132a461b343a4ae19ddac48cac467ba5c1589e6ec64cf351fbf297bd84",
+      "kind": "own-words",
+      "url": "https://burrn.org/endorsements/2026/hd21-otterstrom-stephen",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Ranked-choice voting should be expanded to all elections.",
+      "note": "Answer in the 2026 questionnaire of a Utah group, as a candidate for the state house, on how to get more people to vote.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.196Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4ecde862925ae8e5fb2d59885cd5ca1052a8c11d2209e55bf6344d18c457e278",
+          "sha256": "4ecde862925ae8e5fb2d59885cd5ca1052a8c11d2209e55bf6344d18c457e278"
+        }
+      }
     }
   ],
   "searches": [
@@ -390,6 +414,21 @@
       ],
       "found": 0,
       "at": "2026-12-28T05:06:37.840Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T07:26:59.196Z",
       "by": "source-collector"
     }
   ]

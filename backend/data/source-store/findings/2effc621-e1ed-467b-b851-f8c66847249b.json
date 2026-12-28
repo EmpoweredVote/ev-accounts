@@ -121,6 +121,54 @@
           "sha256": "e6e4c4762bbea92869d2a2baf73524c2215663a79f582f8c1af9350286cdd80a"
         }
       }
+    },
+    {
+      "id": "e5ac08f8445766dd300a9cdfbd2ae9fcee682c9f803b6a8aeb84004477f66d1e",
+      "kind": "own-words",
+      "url": "https://www.petersenfornebraska.com/nebraska-citizens-elections-bill-of-rights",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Nebraska should reject ranked-choice voting and efforts to circumvent the Electoral College through the National Popular Vote compact.",
+      "note": "Campaign website, in a list of principles for elections, as a candidate for secretary of state. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.195Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/38e3e7ab5e356b460bc26be80319bd0efd01e0e2f260f4f481a68b09ba08a4e2",
+          "sha256": "38e3e7ab5e356b460bc26be80319bd0efd01e0e2f260f4f481a68b09ba08a4e2"
+        }
+      }
+    },
+    {
+      "id": "581688f99694f8f9509988e4cc608a3b30ebb96df7bf78b3ff94b94d2f298df3",
+      "kind": "own-words",
+      "url": "https://www.petersenfornebraska.com/model-election-laws.html",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Prohibit ranked-choice and similar methods, keep the Electoral College structure, protect party nominations, and keep private and foreign money out of election administration.",
+      "note": "Campaign website, summary of a draft law. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.195Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a683d5fba05b7c2096fd93bf6bd8ea651fb39f16ba5a00269bd11f38b18458f8",
+          "sha256": "a683d5fba05b7c2096fd93bf6bd8ea651fb39f16ba5a00269bd11f38b18458f8"
+        }
+      }
     }
   ],
   "searches": [
@@ -277,6 +325,21 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T07:26:59.195Z",
+      "by": "source-collector"
     }
   ]
 }

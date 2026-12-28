@@ -110,6 +110,27 @@
         "fetched_at": "2026-12-27T06:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5a377a1e7c0d99885c78d8dd587d4f49ab1330ecf5d3e40bd6d92634e86cd20d",
+      "kind": "record",
+      "url": "https://arkleg.state.ar.us/Bills/Votes?id=HB1706&rcs=1248&chamber=Senate&ddBienniumSession=2025%2F2025R",
+      "date": "2025-04-14",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 1706 (2025), Arkansas: Senate passage",
+      "note": "Passed the Senate 28 to 4. The title says: \"to prohibit ranked choice voting\".",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.201Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -247,6 +268,21 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T07:26:59.201Z",
+      "by": "source-collector"
     }
   ]
 }

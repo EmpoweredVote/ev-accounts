@@ -486,7 +486,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-24T21:59:50.236Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b13c1c22bd1e4ba3b2f3977de3f8d368875b2ed6072c2038f52fd0b1137f179d",
+          "sha256": "b13c1c22bd1e4ba3b2f3977de3f8d368875b2ed6072c2038f52fd0b1137f179d"
+        }
       }
     },
     {
@@ -507,7 +511,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-24T21:59:50.236Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b13c1c22bd1e4ba3b2f3977de3f8d368875b2ed6072c2038f52fd0b1137f179d",
+          "sha256": "b13c1c22bd1e4ba3b2f3977de3f8d368875b2ed6072c2038f52fd0b1137f179d"
+        }
       }
     },
     {
@@ -528,7 +536,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:16:05.669Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8c9ac196a831ac44ac5645d50a4223a603fe101a3341c0ab4950be7803e732c1",
+          "sha256": "8c9ac196a831ac44ac5645d50a4223a603fe101a3341c0ab4950be7803e732c1"
+        }
       }
     },
     {
@@ -549,6 +561,31 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:16:05.669Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8c9ac196a831ac44ac5645d50a4223a603fe101a3341c0ab4950be7803e732c1",
+          "sha256": "8c9ac196a831ac44ac5645d50a4223a603fe101a3341c0ab4950be7803e732c1"
+        }
+      }
+    },
+    {
+      "id": "7085b9d8ea6e7b989e50f3e4e4b68b35d0424e848d247fe477ab5def0a6dbbe5",
+      "kind": "record",
+      "url": "https://web.wyoleg.gov/LsoService/api/BillInformation/2025/HB0165",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 165 (2025), Wyoming: Senate passage",
+      "note": "Passed the Senate 28 to 3. Its title says: \"clarifying that elections shall not be conducted by ranked choice voting\".",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.187Z",
         "method": "curl"
       }
     }
@@ -667,6 +704,21 @@
       "found": 4,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T07:26:59.187Z",
+      "by": "source-collector"
     }
   ]
 }

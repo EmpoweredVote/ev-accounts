@@ -40,6 +40,14 @@ class T(unittest.TestCase):
     def manifest(self, *rows): return self.file('m.tsv', '\n'.join('\t'.join(r) for r in [('file', 'url', 'people', 'topic', 'how', 'date'), *rows]) + '\n')
     def pages(self): return list(ps.FolderStore(self.store)._t('pages').values())
 
+    def test_sites_take_turns(self):
+        """A list sorted by address must not put every worker on one site."""
+        import saved_pages as sp
+        want = [(f'https://a.org/{n}', '') for n in range(9)] + [('https://b.org/1', 'x'), ('https://c.org/1', '')]
+        got = sp.mixed_sites(want)
+        self.assertEqual([u for u, _ in got[:4]], ['https://a.org/0', 'https://b.org/1', 'https://c.org/1', 'https://a.org/1'])
+        self.assertEqual(sorted(got), sorted(want)); self.assertEqual(sp.mixed_sites([]), [])
+
     def test_save_keeps_the_page_here_and_in_the_store(self):
         r = self.run_('save', '--url', self.u + '/a', '--topic', 'lamps', '--people', A)
         self.assertEqual(r.returncode, 0, r.stderr); p, = self.pages()

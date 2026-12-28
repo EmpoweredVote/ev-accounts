@@ -1,6 +1,31 @@
 {
   "politician_id": "05a9de08-6aaf-45ec-81f0-7c88226fa7b8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "20e957df19a4989774ed9c03ba742bd622e617208d9d4f10119bcf3b2b876388",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/lara-westdorp",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Furthermore, we need to add rank choice voting, term limits, and limit elections to 8 weeks for the primary and an additional 8 weeks for the general election.",
+      "note": "Position the candidate for the state senate gave to BallotReady, on government reform. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.206Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/11512731771ff367e3051cdc963916ef6b8098f58bfe2c0c7e20aae5e53a9bfb",
+          "sha256": "11512731771ff367e3051cdc963916ef6b8098f58bfe2c0c7e20aae5e53a9bfb"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -137,6 +162,21 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T07:26:59.206Z",
+      "by": "source-collector"
     }
   ]
 }
