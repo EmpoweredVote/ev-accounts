@@ -100,6 +100,25 @@ TOPICS["abortion"] = (re.compile(r"\b(abortions?|abortifacients?|abort(ed|ing)?|
     re.compile(r"(economic|financial|fiscal|commercial|project|long.term) viability|heartbeat (of|detector)|abort(ed|ing)? (a |the )?(launch|landing|takeoff|call)|"
                  r"(livestock|cattle|bovine|animal|plant|crop)\b.{0,40}(abort|fetal)|fetal alcohol|corporat\w+ personhood|animal personhood", re.I),
     r"abortion|unborn|reproductive|planned parenthood|mifepristone|heartbeat bill|fetal heartbeat")
+# healthcare (2026-12-28): what government does about health insurance. The ladder's acts are a public plan, help paying for private insurance,
+# and rules on whom insurers accept and what they charge. Titles often name only the tool ("reinsurance", "1332 waiver", "short-term
+# plans", "small group", "community rating"), so those words are kept. Bills on what a plan must cover, prices, Medicaid and Medicare place
+# nobody; their own words are left out unless the bill also names one of these. Checked against the bills read for the forecast; counts are in the pull request.
+TOPICS["healthcare"] = (re.compile(r"\b(single.payer|medicare.for.all|medicare.x|(healthy|health ?care|health coverage|coverage) for all|universal\W+(\w+\W+){0,3}(health|coverage)\w*|"
+                 r"(publicly|public) (financed|funded) health\w*|(state|public|statewide|\w+)[- ](health (plan|care plan|insurance) )?public option|public (health )?(insurance |health ?care |health )?(plan|option)|"
+                 r"(medicaid|medicare|medi-cal|minnesotacare|badgercare|healthchoices?|basic health)\W+(\w+\W+){0,3}buy.?in|buy.?in\W+(\w+\W+){0,4}(medicaid|medicare|medical assistance|minnesotacare|badgercare|public)|"
+                 r"minnesotacare|basic health (plan|program)|health care (freedom|compact|authority|trust|system) |health (security|care) act|"
+                 r"affordable care act|obamacare|patient protection|federal health ?care (reform|law|act)|health ?care reform|health insurance reform|"
+                 r"pre.?existing|guarante\w+ (issu\w+|availab\w+|renew\w+)|(modified |adjusted )?community rat\w+|high.risk (health )?(insurance )?pool|(rating|underwriting) (factors?|rules?|restrictions?)|"
+                 r"reinsurance|(1332|innovation) waivers?|state innovation|premium (tax credits?|assistance|subsid\w+|support|reduction|relief|stabili[sz]ation)|cost.sharing (reductions?|assistance|subsid\w+)|"
+                 r"(health|insurance|coverage)[^.;]{0,60}(subsid\w+|affordab\w+|assistance program|premiums?|exchanges?|marketplaces?|connector)|(subsid\w+|affordab\w+|premiums?|exchanges?|marketplaces?)[^.;]{0,60}(health|insurance coverage)|"
+                 r"short.term,? limited|limited.duration|short.term (health|medical|insurance|plan)\w*|association health|multiple employer welfare|catastrophic (health |coverage |plan)\w*|(farm bureau|nonprofit agricultural|membership organi[sz]ation)[^.;]{0,60}(health|coverage|benefit|plan)|"
+                 r"health care sharing|sharing ministr\w+|(across|out.of|other) state(s| lines)?[^.;]{0,60}(health|insur\w+)|(health|insur\w+)[^.;]{0,60}(across state lines|out.of.state (insur\w+|carrier|health))|"
+                 r"(individual|small (group|employer)|nongroup)\W+(\w+\W+){0,3}(health|market|insur\w+|coverage|plans?|mandate)|individual (mandate|responsibility)|(minimum essential|essential health) (coverage|benefits?)|"
+                 r"health (insurance|coverage|benefit|benefits) (market|access|eligib\w+|protections?|for|consumer protection)\w*|(access to|availability of|eligibility for|denial of|discriminat\w+ in) (health|insurance) (insurance|coverage|plan)\w*)\b", re.I),
+    re.compile(r"(flood|property|homeowners?|windstorm|hurricane|catastrophe|crop|wildfire|motor vehicle|automobile|title|life|workers.? compensation|unemployment|earthquake|medical malpractice) (re)?insurance|"
+                 r"credit for reinsurance|animal|livestock|pet insurance|long.term care insurance|medicare supplement|medigap", re.I),
+    r"affordable care|obamacare|single.payer|public option|medicare for all|pre.?existing|buy.?in|association health|health (insurance|benefit|coverage|care)")
 RES = re.compile(r"^(H|S|A)?(R|JR|CR|J|C|M|JM|CM|SR|HR)\d|R\d", re.I)
 def resolution(b):
     return b.get('bill_type') not in ('B',)
