@@ -176,15 +176,43 @@ END
 
 Then, and this is the part that matters most:
 
-> **Before writing, check that the office's current title is either `base_title` or the composed
-> title. If it is neither, do not touch the row.** Count it as a conflict and record it.
+> **Before writing, check that the office's current title is one the designation rows for that
+> office can explain** — its `base_title`, or any composed title those rows produce. If it is
+> none of them, do not touch the office. Count it as a conflict and record it.
 
 That single rule is what keeps the sweep from becoming an adversary. If a human renames an office,
 or a future migration changes a seat's identity, the sweep notices that it no longer understands
-the row and leaves it alone — loudly. Without this rule the job would quietly overwrite other
+the office and leaves it alone — loudly. Without this rule the job would quietly overwrite other
 people's correct work every night.
 
 Only titles that differ from `expected` are updated, so a steady-state run writes nothing.
+
+#### ⚠ The sweep runs in TWO PASSES, and the order is not a detail
+
+**Amended 2026-12-27 after the builder check found this would fire a false alarm on the first real
+handover.** The realistic 2027 rotation is McMorrin moving from Vice Mayor to Mayor. Both
+designations sit on **the same `office_id`** — her expiring `Vice Mayor` row ends 2027-12-12 and
+her new `Mayor` row starts 2027-12-13, which the inclusive-`daterange` exclusion permits because
+the ranges abut without overlapping.
+
+A naive per-row loop breaks on exactly that case. If the new `Mayor` row is evaluated first, the
+stored title still reads `Council Member (Vice Mayor)` — which is neither that row's
+`base_title` nor that row's composed title — so the office is refused as a conflict and the
+assert raises. The sweep would alarm on the one night it is most needed, and it would do so for
+**every** seat whose designation changes rather than simply ends.
+
+So the sweep is specified as two passes over the designation rows:
+
+1. **Expire.** For every row whose window has closed, reduce the office to `base_title`.
+2. **Apply.** For every row whose window is open, compose `base_title (designation)`.
+
+The conflict guard is evaluated **per office, against the set of titles all of that office's
+designation rows can explain**, not per row against one. A handover is then an ordinary expire
+followed by an ordinary apply, with no conflict and no alarm, and §8's test 4 is written
+against this wording rather than the per-row wording it replaces.
+
+🔑 This also means the operator never has to stage a handover a day apart to keep the job
+quiet. Requiring a human convention to prevent a false alarm would have defeated the purpose.
 
 Each run appends one row to `essentials.office_designation_sweeps`:
 `run_at`, `applied`, `expired`, `unchanged`, `conflicts`, `details jsonb`.
@@ -279,6 +307,76 @@ be evidenced gets **no row** and keeps today's behaviour rather than an invented
 - Whether the sweep should also *verify* `politician_id` still holds the seat, and treat a seat
   that has changed hands under a live designation as a conflict. Probably yes; it is cheap and it
   catches a real error class.
+
+## 9.1 Measured evidence behind this design (2026-12-27, against production)
+
+Three checks were run read-only before this document was finalised. They are recorded because §8
+test 1 depends on the first two being true.
+
+**Every live designation decomposes cleanly.** All 35 titles round-trip through
+`base_title || ' (' || designation || ')'` with **zero** failures, no nested parentheses and no
+undecomposable rows — 4 distinct base titles and 4 distinct designations:
+
+| base title | designation | n |
+|---|---|---|
+| `Council Member` | `Mayor` | 13 |
+| `Council Member` | `Mayor Pro Tem` | 8 |
+| `Council Member` | `Vice Mayor` | 7 |
+| `Councilmember` | `Mayor` / `Mayor Pro Tem` / `Vice Mayor` | 4 |
+| `Council Member` | `Acting Mayor` | 1 |
+| `Council Member, Ward 1` | `Vice Mayor` | 1 |
+| `School Committee Member` | `Mayor` | 1 |
+
+Cambridge's `School Committee Member (Mayor)` and Tucson's `Council Member, Ward 1 (Vice Mayor)`
+were the two expected to break the rule. Neither does.
+
+**The base title is evidenced, not guessed — answering the builder check's question 7.**
+For **34 of 35**, another office *in the same chamber* carries exactly the base title. The one
+exception is Tucson, whose wards are individually numbered; Wards 2–6 sit plain in the same
+chamber and establish the pattern, and Tucson additionally carries a standalone elected `Mayor`
+office, which is why only its Vice Mayor is a parenthetical.
+
+⚠ **This does not weaken §4's rule.** `base_title` is still **stored** on the row, and the
+sweep still never infers it. Sibling evidence is how the value is *validated when the row is
+written*; it is not a run-time fallback. Phase 2 is therefore 33 rows with a mechanically
+verifiable base title, and the research in §7.6 is about **expiry dates**, not base titles.
+
+## 9.2 Builder check — calls settled by the author
+
+A fresh reviewer read this document on 2026-12-27 and returned seven questions. Three went back to
+the operator (§9.3). These four were settled here:
+
+- **The two-pass sweep (§7.2).** A genuine defect in the first draft, found by the check and
+  fixed above. The per-row conflict guard would have false-alarmed on the first real handover.
+- **`jobHealth.ts` registration is in scope.** The check found that `ASSERT_RESULT_TABLES` maps an
+  assert job to its results table, and that without an entry a hand-fixed conflict keeps alarming
+  until `cron.job_run_details` ages out, and `MISSED_RUN_SLACK_MINUTES` is not applied. The assert
+  pair is the whole safety argument for approach A, so a pair that does not behave like the others
+  is not acceptable. This is a `backend/src/**` change and therefore **its own PR**, landing before
+  the schedule is enabled. Note it will fire an API deploy, unlike the migrations.
+- **Coexistence with `essentials.legislative_leadership_roles`.** The two answer different
+  questions and both stay. That table holds five *undated*, *scraped* municipal rows for the LA
+  County Board of Supervisors and the Bloomington Common Council, pinned at exactly 5 by a
+  plausibility rule in `jobHealth.ts`. **Neither body appears among the 35**, so there is no overlap
+  today. Phase 2 must not write designation rows for those two bodies without first moving that
+  pin. The Record Guide's leadership section is unchanged by this work.
+- **Detecting a lapse with no successor needs no new schema.** The check judged this would require
+  "a notion of a body expected to carry a designation" that the table cannot express. It can: an
+  expired row is retained, so "an office whose most recent designation window has closed and which
+  has no open row" is answerable from this table alone. Whether we *want* that alarm is §9.3's
+  question, but it is cheap either way, and the schema does not need to change to allow it later.
+
+## 9.3 Open for the operator
+
+Recorded here so the builder does not guess. See the conversation of 2026-12-27.
+
+1. **May a `projected` expiry date be stored at all?** (§6.1) The charter was unreachable, so the
+   2027-12-12 date rests on a 4-of-4 observed pattern, not on a published rule. If the answer is no,
+   phase 1 ships with zero data rows and §8's strongest test has nothing to run against.
+2. **Should a designation that lapses with no successor raise an alarm?** Cheap to add, and at 20
+   governments it is 20 annual reminders that would otherwise rely on memory.
+3. **A city whose charter says the Mayor serves *until a successor is chosen*** — projected row
+   anyway, or no row? `expires_after NOT NULL` is the hardest constraint here to change later.
 
 ## 10. Related
 
