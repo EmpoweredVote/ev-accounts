@@ -253,7 +253,7 @@ python3 scripts/legiscan/research_copies.py restore <topic folder> <piece>      
 - 🔴 Before `save`, write the topic's two lists in `TOPICS` at the top of the tool (`s3-prep-voting-rights` is the worked example):
   - **Left out: never stored, never deleted.** Every folder with "legiscan" or "openstates" in its name is left out by itself. Raw data also
     sits under other names (`winners21/ds21`, a `masterlist.json`, bulk rows of votes), so search the files for `roll_call_id`, `people_id`
-    and `change_hash`. Leave out a browser profile too: it holds cookies and sign-ins, and the check for our own keys does not see those.
+    and `change_hash`, and for bulk rows of votes without those names (count `"yea"` and `"nay"` a file: gun-policy had 13 such files). Leave out a browser profile too: it holds cookies and sign-ins, and the check for our own keys does not see those.
   - **Stays here, stored as well.** What the topic's start file names; folders that scripts of other topics read (search them for the folder
     name); the folders of saved bill texts that the source store points at (`saved_copy`: `git grep <topic folder> -- backend/data`),
     because `bill_readers.py` and `bill_table.py` open them; every folder of coded results; and what a link in a kept folder points at.
