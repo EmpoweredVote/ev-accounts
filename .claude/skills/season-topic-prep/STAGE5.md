@@ -1559,6 +1559,11 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    area was off the person's own state (fossil-fuels step 37). Plant two or three invented people with known answers.
    A batch whose people have no vote on file cannot pass the automatic write check (it needs two roll calls compared). Leave them
    waiting and say so; do not add a person with votes only to pass it.
+   (j) **The evidence step fetches every cited page it has no copy of**, with a browser name, and asks no robots file. For a page of a site
+   that bars bots (California's bill pages), put the official text in `<batch>/pages/<sha1 of the address>.txt` before `run_recipe.py`
+   starts; the text comes from the Legislature's bulk file. Fossil-fuels step 49 fetched one such page by mistake.
+   (k) **A stored U.S. Senate vote can be older than the official record.** A senator may change a vote days later (vote 28 of 2012-03-08
+   was changed on 2012-03-13). Before such a vote decides anything, compare it with the senate.gov XML of the roll call.
 1. **Draw the sample.** List the topic's own-words-only seats: codes with outcome `seated` and
    `evidence_basis: own-words`, and every seat at a level in the profile's `own_words_levels`. Hash a seed and record it in `stage5/blind-check/seed.txt` before you draw, as in
    Stage 1. Then draw at least 30, or every one if there are fewer. Record the drawn ids in the same file.
