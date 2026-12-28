@@ -214,6 +214,11 @@ class T(unittest.TestCase):
         form = 'Supervisor Lamp, District 9. ' * 40 + ('\n' + ' ' * 60) * 40 + 'captcha'
         self.assertGreater(len(form), 3000); self.assertEqual(ps.state_of('200', form), 'text')   # so does a short one with a captcha in its form
 
+    def test_a_loose_end_tag_does_not_swallow_the_page(self):
+        """capito.senate.gov closes a script with </script >: everything up to the next script was dropped, the statement with it."""
+        t = ps.page_text(b'<html><body><p>Menu</p><script>var a = 1;</script >\n<p>The lamp is mine.</p><script>var b = 2;</script></body></html>')
+        self.assertIn('The lamp is mine.', t); self.assertNotIn('var', t)
+
     def test_robots_longest_rule_and_both_groups(self):
         g = lambda t: ps.robots_groups('200', t); a = ps.robots_answer
         self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/b/c'), 'allowed'); self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/c'), 'bars every robot')
