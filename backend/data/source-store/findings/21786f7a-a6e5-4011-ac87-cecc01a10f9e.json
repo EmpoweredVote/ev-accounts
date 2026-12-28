@@ -1518,6 +1518,81 @@
           "sha256": "5db45e1d9bd91a9911ccaa7daa447ffdc8af111cab13a372af066ee5879eb049"
         }
       }
+    },
+    {
+      "id": "4218efe83ed4488f882ea64b554cbaee6269b295773321fca31e9f608de6371b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2024/bills/static/HB0029.html",
+      "date": "2024-02-15",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-29-2024",
+      "act": "nay",
+      "motion": "Senate passed 2nd reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "UT Senate, Senate passed 2nd reading, 2024-02-15: nay (tally 19–7); census gate: none.",
+      "subjects": [
+        "removal of sensitive material from schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on disk (education-library-books step 23)",
+        "fetched_at": "2026-12-28T18:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "364ab4ffc1600ce767348d512871dbe98bdafda343a44caf6f8f534744c35267",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2024/bills/static/HB0029.html",
+      "date": "2024-02-16",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-29-2024",
+      "act": "nay",
+      "motion": "Senate passed 3rd reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "UT Senate, Senate passed 3rd reading, 2024-02-16: nay (tally 15–7); census gate: none.",
+      "subjects": [
+        "removal of sensitive material from schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on disk (education-library-books step 23)",
+        "fetched_at": "2026-12-28T18:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fc577686d36cd1a89369179140b4ef2179d48e9a4d8f2d42ff48a04f2ebcc3ee",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2024/bills/static/HB0029.html",
+      "date": "2024-02-20",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-29-2024",
+      "act": "nay",
+      "motion": "Senate Senate Conference Committee - Final Passage",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "UT Senate, Senate Senate Conference Committee - Final Passage, 2024-02-20: nay (tally 19–8); census gate: none.",
+      "subjects": [
+        "removal of sensitive material from schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on disk (education-library-books step 23)",
+        "fetched_at": "2026-12-28T18:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
