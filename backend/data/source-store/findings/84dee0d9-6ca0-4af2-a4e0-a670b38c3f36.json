@@ -631,6 +631,30 @@
         "fetched_at": "2026-12-28T06:27:34.048Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "975bdca97f1b4b20708e7b622e34cd562c19defdece0dc1a99c59afac6a1925c",
+      "kind": "own-words",
+      "url": "https://www.terricarver.org/home",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I actively opposed ballot initiatives to undermine TABOR and impose the ill-advised rank-choice voting system on Colorado.",
+      "note": "Campaign website as a candidate for the state senate. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.212Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/140306a4431412b2e97b7f6647807f93cb3b22f4101345c3c6a69fb97fbb19c2",
+          "sha256": "140306a4431412b2e97b7f6647807f93cb3b22f4101345c3c6a69fb97fbb19c2"
+        }
+      }
     }
   ],
   "searches": [
@@ -780,6 +804,21 @@
       ],
       "found": 1,
       "at": "2026-12-28T06:27:34.048Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T07:26:59.212Z",
       "by": "source-collector"
     }
   ]

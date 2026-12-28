@@ -1139,6 +1139,54 @@
         "fetched_at": "2026-12-28T06:27:34.047Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "aaca5a3aa6e9158c7385d86a023ad1c1765a95c09d529d564e11c29545d38947",
+      "kind": "own-words",
+      "url": "https://static1.squarespace.com/static/646e9527629d3d016ce4b81c/t/692a097839755c1b3e95f62a/1764362616166/LWVCAPREG+Newsletter+Nov+2025+v4.pdf",
+      "date": "2025-11",
+      "date_precision": "month",
+      "passage": "Ranked choice voting is the first best step in restoring trust in our elections,” said Rabb, D-Phila. “It ensures the winner of any election has earned over 50% of the vote. It is one of the best tools we have to combat extremism, reduce negative campaigning, and restore faith in government.",
+      "note": "Statement as a state representative on introducing House Bill 123 again, a bill to let municipalities and counties adopt ranked-choice voting.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.203Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/346d53af21d30e3c7c88a0f65e76054aac7ce36f6b338532f4648b296c19ddf3",
+          "sha256": "346d53af21d30e3c7c88a0f65e76054aac7ce36f6b338532f4648b296c19ddf3"
+        }
+      }
+    },
+    {
+      "id": "31770caa809e8333980ed2f4187d05b361db4c9fd60ba9200e4fe2c7f521ab3c",
+      "kind": "own-words",
+      "url": "https://post-gazette.com/news/politics-state/2023/07/08/ranked-choice-voting-pa-legislation-rabb/stories/202307070086",
+      "date": "2023-07-08",
+      "date_precision": "day",
+      "passage": "That gives us a lot of data that helps every sector of society in ways that do not exist right now. And that’s really good for democracy, it’s good for campaigning, and it informs good policies,",
+      "note": "Said as a state representative on a bill of the same person for ranked-choice voting in municipal elections.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.203Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7ab41040a8e7a97b1794c32c8e687b250dbd2298a023702e61cf583c068ec720",
+          "sha256": "7ab41040a8e7a97b1794c32c8e687b250dbd2298a023702e61cf583c068ec720"
+        }
+      }
     }
   ],
   "searches": [
@@ -1346,6 +1394,21 @@
       ],
       "found": 6,
       "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T07:26:59.203Z",
       "by": "source-collector"
     }
   ]

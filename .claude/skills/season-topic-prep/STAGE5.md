@@ -249,6 +249,10 @@ roll call whole with the Clerk's XML, then file the acts. Also:
   every ruled bill with no counted act whenever votes are loaded.
 - **These people need reading, not searching.** Do not send them to the web search again: open the stored votes, sponsorships and saved pages, then place or explain them.
 - **An official sponsor list can stand beside the bill, not on it.** One state prints late co-sponsors in a separate PDF on the bill's page. Match its names by district.
+- **Late sponsors can stand only in the bill's history.** Wisconsin prints "Representative X added as a coauthor" there; LegiScan and Open States both miss it (2026-12-28). Read the
+  official history page before you write that a member did not sponsor.
+- **A session folder on this computer can be a part.** Some hold one or two bills, cut out for another topic. Print the number of bills beside each session a person sat in: under about 60 is
+  not a checked session, and the topic's bills there are read on the official site (2026-12-28: votes of six former legislators on bans were missed this way).
 - **Read what the older seasons cite before you write "only No votes".** The first dry run lists it under "OLDER SEASON PLACED THEM": one candidate with 12 No votes had spoken about drilling in 2026 interviews.
 
 ### 3. Search, one unit at a time

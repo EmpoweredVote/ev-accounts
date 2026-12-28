@@ -579,7 +579,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:02:10.915Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9486ec8da47e976a0e1312475ceb0f0aeeed21e88f9f9ab3ce396e1f22fc065b",
+          "sha256": "9486ec8da47e976a0e1312475ceb0f0aeeed21e88f9f9ab3ce396e1f22fc065b"
+        }
       }
     }
   ],
@@ -764,6 +768,21 @@
       "found": 1,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.212Z",
+      "by": "source-collector"
     }
   ]
 }

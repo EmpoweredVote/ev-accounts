@@ -171,6 +171,48 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1cd433b29c2817fc95679dd6d9094f8869562b4a6d845952532aefdc55f58686",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/ajr101",
+      "date": "2024-01-16",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Assembly Joint Resolution 101 (2023-24), Wisconsin",
+      "note": "Added as a coauthor, as a state representative. The resolution would put a ban on ranked-choice voting in the state constitution.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.188Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3bf25ba6962c13de59f66aa6e56ee05169b2360005ef45afd4ce521fa5eb8fd7",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/sjr94",
+      "date": "2024-01-16",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Senate Joint Resolution 94 (2023-24), Wisconsin",
+      "note": "Added as a cosponsor, as a state representative. The resolution would put a ban on ranked-choice voting in the state constitution.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.188Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -301,6 +343,21 @@
       ],
       "found": 0,
       "at": "2026-12-28T05:06:37.840Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T07:26:59.188Z",
       "by": "source-collector"
     }
   ]
