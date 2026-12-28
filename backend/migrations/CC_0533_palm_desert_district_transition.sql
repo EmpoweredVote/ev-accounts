@@ -11,6 +11,16 @@
 -- council agenda was posted. ▶ BEFORE APPLYING: read the 2026-12-10 agenda/minutes. If the oath was another day, change
 -- the ONE date in cc0533_install below, and change start_precision from 'month' to 'day' once the day is confirmed.
 --
+-- ✅ CONFIRMED 2026-12-28, before applying. The oath was taken at the 2026-12-10 regular meeting:
+--   * agenda item 4.c, "Administration of the Oath of Office to City Councilmembers"
+--     (pub-palmdesert.escribemeetings.com/Meeting.aspx?Id=5a7525bf-8f4c-4b42-a09d-2fa02cc0af4b&Agenda=Agenda&lang=English);
+--   * kesq.com, 2026-12-10, reports Greenwood sworn in for District 5 and Harnik's final meeting; californiarecord.org's
+--     summary of the meeting names both Trubee and Greenwood taking the oath;
+--   * palmdesert.gov/government/city-council, read 2026-12-28, lists Trubee in District 4 and Greenwood in District 5, no Harnik.
+--   So start_precision is now 'day'. Minutes were not posted on 2026-12-28.
+-- EDITED 2026-12-28, still unapplied: PostGIS moved from schema public to extensions on 2026-12-16, so the City Hall
+--   check in step 5 failed with "function public.st_makepoint(numeric, numeric) does not exist". It now names extensions.
+--
 -- THE RESULT. Riverside ROV, update #27 (2026-11-25): District 4 Evan Trubee 2,240 (57.29%) v Jonathon Polly 1,670;
 -- District 5 John Greenwood 2,799 (59.76%) v Ralph E. Perry 1,885. Harnik was not a candidate.
 --
@@ -113,9 +123,9 @@ UPDATE essentials.office_terms t
    AND t.term_end IS NULL;
 
 INSERT INTO essentials.office_terms (office_id, politician_id, term_start, start_precision, how_started, source)
-SELECT v.oid, v.pid, (SELECT d FROM cc0533_install), 'month', 'elected',
-       'Elected 2026-11-03, ' || v.contest || ', Riverside County ROV (update #27, 2026-11-25). Term starts at the installation meeting '
-       || '(expected the first December regular meeting; see CC_0533 header). (CC_0533)'
+SELECT v.oid, v.pid, (SELECT d FROM cc0533_install), 'day', 'elected',
+       'Elected 2026-11-03, ' || v.contest || ', Riverside County ROV (update #27, 2026-11-25). Oath of office at the 2026-12-10 regular meeting '
+       || '(agenda item 4.c; see CC_0533 header). (CC_0533)'
   FROM (VALUES
     ('4751be2d-9c2d-4461-8b18-03714c21f8cc'::uuid, '27b019ff-125a-473c-9a64-40233ce81968'::uuid, 'Palm Desert City Council District 4: Trubee 2,240 v Polly 1,670'),
     ('99642daa-1a33-4099-a641-aa94abcc0138'::uuid, 'c70d6462-0dbc-467f-b56b-9b341a845c70'::uuid, 'Palm Desert City Council District 5: Greenwood 2,799 v Perry 1,885')
@@ -234,7 +244,7 @@ BEGIN
     JOIN essentials.offices o ON o.district_id = d.id AND o.chamber_id = 'a67fdb55-661f-481c-8636-912266a8e6e3'::uuid
     JOIN essentials.office_current_holder och ON och.office_id = o.id
     JOIN essentials.politicians p ON p.id = och.politician_id
-   WHERE public.ST_Covers(gb.geometry, public.ST_SetSRID(public.ST_MakePoint(-116.382312, 33.728917), 4326));
+   WHERE extensions.ST_Covers(gb.geometry, extensions.ST_SetSRID(extensions.ST_MakePoint(-116.382312, 33.728917), 4326));
   IF bad IS DISTINCT FROM 'Karina Moreno' THEN RAISE EXCEPTION 'CC_0533: City Hall resolves to [%], expected Karina Moreno only', bad; END IF;
 
   RAISE NOTICE 'CC_0533 OK: Palm Desert now five districts; at-large seats retired';
