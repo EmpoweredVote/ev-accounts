@@ -62,7 +62,8 @@ const plain = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 /** Placed on own words, and no stretch the explanation quotes (3 words or more) is in a stored quote: the row shows page furniture. */
 export function wordsNotStored(r: { outcome: string; statement: boolean; reasoning?: string | null; snippets: string[] }): boolean {
   if (r.outcome !== 'seated' || !r.statement || !r.snippets.length) return false;
-  const quoted = [...(r.reasoning ?? '').matchAll(/[“"]([^”"]+)[”"]/g)].map((m) => plain(m[1])).filter((q) => q.split(' ').length >= 3);
+  // "That matches “…”" quotes our own answer, never the person.
+  const quoted = [...(r.reasoning ?? '').replace(/\bmatch(?:es|ing)?\s+[“"][^”"]+[”"]/g, ' ').matchAll(/[“"]([^”"]+)[”"]/g)].map((m) => plain(m[1])).filter((q) => q.split(' ').length >= 3);
   const stored = r.snippets.map(plain);
   // The first 40 characters: a stored passage may end before a long quotation does.
   return quoted.length > 0 && !quoted.some((q) => stored.some((s) => s.includes(q.slice(0, 40).trim())));

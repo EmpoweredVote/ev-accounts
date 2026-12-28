@@ -1238,6 +1238,10 @@ names a placed person with no stored quote. Run it again after any repair that r
 `WORDS NOT STORED` (not a fault, exit code unchanged) names a person placed on their own words whose stored quotes hold none of the words the
 explanation quotes: the page prints the name far from the words, so the run stored the header or footer that ties the page to them (19 of 53
 people on education-library-books, 2026-12-27). Replace those rows with the exact words from the cited page, in one transaction on the draft season.
+The same happens to everyone placed on a **paper they signed**: the run stores the list of names (299 people on 2020-election, 2026-12-28). Add the
+paper's words once per paper by script and keep the row with the names. Cut from the right place on the page: the first hit was another
+state's certificate in a file of five, and another candidate's answer to the same question in a questionnaire. A bill's page often
+lacks the bill's words: cite the text beside it when the placement is written.
 It also runs `npm run page -- check --topic <key>`: `PAGES` means that a page of this topic waits for the store or has no address, and
 the topic stays open until it is sent (`npm run page -- sync`) or handed over with its address (`save --manifest`).
 Exit 1 lists who lacks an answer, an explanation or a source, or whose placement text still uses our working words (a rung number, "counted act"). (`auto_yes.py` refuses such a text before the write, condition `plain-words`; for one already in the draft, copy its batch to a new batch folder holding only the reworded people, reword `research.csv` and the code file, and write that: a `refresh`.) A `doesnt-fit` person with a quoted passage and no reason
