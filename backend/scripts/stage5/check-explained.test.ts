@@ -152,4 +152,27 @@ describe('wordsNotStored', () => {
     // the person's own words after it still count
     expect(wordsNotStored(row(stored, { reasoning: 'That matches "The election was stolen." Lee also wrote "every ballot must be counted again".' }))).toBe(true);
   });
+  it('our own answer after "fits" or "meets" is no quotation either (3 of 102 names on fossil-fuels, 2026-12-28)', () => {
+    const stored = ['New oil and gas has no place in the future of this county.'];
+    expect(wordsNotStored(row(stored, { reasoning: 'Lee said new oil and gas has no place there. That fits "Stop approving new drilling and mining."' }))).toBe(false);
+    expect(wordsNotStored(row(stored, { reasoning: 'Lee answered "Yes", which meets "Make it easier or cheaper to drill and mine."' }))).toBe(false);
+    expect(wordsNotStored(row(stored, { reasoning: 'That fits "Stop approving new drilling." Lee also wrote "every well must be closed by then".' }))).toBe(true);
+  });
+  it('a stored passage that is a stretch of the quotation counts from five words on (abortion, 2026-12-28)', () => {
+    const r = { reasoning: 'Lee wrote: "I fully support the recent bill and will continue to support legislation that seeks to end it altogether."' };
+    expect(wordsNotStored(row(['will continue to support legislation that seeks to end it altogether'], r))).toBe(false);
+    expect(wordsNotStored(row(['support the recent bill'], r))).toBe(true); // four words say too little
+    expect(wordsNotStored(row(['will continue to support legislation that seeks to open new schools'], r))).toBe(true);
+  });
+  it('a one-word answer counts when it stands right after its question', () => {
+    const r = { reasoning: 'Asked when it should be allowed, Lee answered: "None". Lee agreed that it "deserves legal protection from the first day".' };
+    expect(wordsNotStored(row(['Under what circumstances should it be allowed? None'], r))).toBe(false);
+    expect(wordsNotStored(row(['None of the committee members were present at the meeting.'], r))).toBe(true);
+    expect(wordsNotStored(row(['Under what circumstances should it be allowed? Nonetheless we go on'], r))).toBe(true);
+  });
+  it('a quotation shortened with "..." is looked up piece by piece', () => {
+    const r = { reasoning: 'The bill says: "providing proof of residence ... By the written statement of an elector".' };
+    expect(wordsNotStored(row(['making an oath in the form prescribed by the department and providing proof of residence.'], r))).toBe(false);
+    expect(wordsNotStored(row(['LegiScan PA SB442: Ann Lee is listed as a cosponsor.'], r))).toBe(true);
+  });
 });

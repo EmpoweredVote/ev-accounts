@@ -17,6 +17,7 @@ import { isOfficialHost, isOfficialLine, parseOfficialLine, parseSignedLine } fr
 import { BLANK_REASONS, isBlankReason } from './blankReasons.js';
 import { namesParty } from './partyLabels.js';
 import { menuLike } from './menuText.js';
+import { wordsNotStored } from './wordsNotStored.js';
 // Type-only: erased at runtime, so it does not pull db.js in before a test's mock (see below).
 import type { Queryable } from './seasonService.js';
 
@@ -949,6 +950,14 @@ export async function resolveResearchReview(
     }, client);
 
     await accumulateEvidence(machineVerifiedRows, client, evidenceOpts);
+
+    // DE-338: the verifier refuses the quoted words when no name stands near them, and the voter would see only a header. Say so now.
+    if (wordsNotStored({ outcome: finalValue === 0 ? 'blank' : 'seated', statement: row.evidenceType === 'statement', reasoning: finalReasoning,
+      snippets: [...machineVerifiedRows.map((r) => r.snippet), ...humanSnippet.values()] })) {
+      const dropped = row.evidence.flatMap((e) => [...new Set(e.snippets.filter((s) => publishable(e.url, s) === null).map((s) => `${e.url} (${s.verdict})`))]);
+      console.warn(`WORDS NOT STORED: ${row.fullNameRaw}, ${row.topicKey}: none of the words the explanation quotes is among the stored quotes. `
+        + `Passages not stored: ${dropped.join('; ') || 'none'}. Store the exact words from our copy of the page (STAGE5.md step 16).`);
+    }
 
     // Only rows that carry a tier, or that could be overwriting one, name the CA_0300 column — so a
     // legacy row's approval writes the same SQL it always did.
