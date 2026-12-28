@@ -5,6 +5,16 @@ import page_store as ps  # noqa: E402
 A, B = '7e09d11d-b6cf-5d7d-b90b-8a84838cc9d9', '11111111-1111-4111-8111-111111111111'
 
 
+def columns_pdf(left, right):
+    """A one-page PDF with two columns of text."""
+    s = 'BT /F 10 Tf ' + ' '.join(f'1 0 0 1 {x} {700 - 12 * i} Tm ({w}) Tj' for x, c in ((50, left), (320, right)) for i, w in enumerate(c)) + ' ET'
+    objs = ['<</Type/Catalog/Pages 2 0 R>>', '<</Type/Pages/Kids[3 0 R]/Count 1>>', '<</Type/Page/Parent 2 0 R/MediaBox[0 0 612 792]/Contents 4 0 R/Resources<</Font<</F 5 0 R>>>>>>',
+            f'<</Length {len(s)}>>stream\n{s}\nendstream', '<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>']
+    out, at = b'%PDF-1.4\n', []
+    for i, o in enumerate(objs, 1): at.append(len(out)); out += f'{i} 0 obj{o}endobj\n'.encode()
+    x = len(out); return out + f'xref\n0 {len(objs) + 1}\n0000000000 65535 f \n'.encode() + b''.join(f'{a:010} 00000 n \n'.encode() for a in at) + f'trailer<</Size {len(objs) + 1}/Root 1 0 R>>\nstartxref\n{x}\n%%EOF'.encode()
+
+
 class Site(http.server.BaseHTTPRequestHandler):
     robots, seen = 'User-agent: *\nDisallow: /shut\n', []
     def do_GET(self):
@@ -163,6 +173,38 @@ class T(unittest.TestCase):
     def test_link_reads_past_tags_and_apostrophes_but_not_past_a_changed_word(self):
         import link_copies as lc; t = lc.letters(lc.flat('It\u2019s the <'.replace('<', '') + "\n people\n ' s lamp, not the king ' s"))
         self.assertTrue(lc.stands(lc.pieces("It's the people\u2019s lamp"), t)); self.assertFalse(lc.stands(lc.pieces("It is the people's lamp"), t)); self.assertFalse(lc.stands(lc.pieces('the people'), t))
+
+    def test_link_reads_past_what_the_page_itself_puts_into_the_words(self):
+        import link_copies as lc
+        def ok(passage, page): return lc.on_page(passage, page)
+        W = 'The lamp must stay lit. We will carry it home'
+        for page in ('\u201cThe lamp must stay lit,\u201d said Rep. Ann Lee (D-Texas). \u201cWe will carry it home.\u201d', '"The lamp must stay lit," Lee, a member of the house, said in an interview. "We will carry it home."',
+                     'The lamp must stay lit.2 We will carry it home', 'The lamp must stay\n\n[[Page H4274]]\n\nlit. We will carry it home'): self.assertTrue(ok(W, page), page)
+        for page in ('\u201cThe lamp must stay lit,\u201d said Lee. Smith said, \u201cWe will carry it home.\u201d',                      # two speakers
+                     '\u201cThe lamp must stay lit,\u201d said Lee. \u201cOnly on Mondays. We will carry it home.\u201d',                   # the speaker's own words left out
+                     'The lamp must stay lit, said Lee. We will carry it home', '\u201cThe lamp must stay lit.\u201d \u201cWe will not carry it home.\u201d'): self.assertFalse(ok(W, page), page)
+        rows = ['the lamp of the', 'village must stay lit', 'through the night and', 'all of us will carry', 'it home at dawn']
+        self.assertTrue(ok('must stay lit through the night and all of us', ''.join(f'{n}    {r}\n\n' for n, r in enumerate(rows, 1))))
+        self.assertFalse(ok('must stay lit through the night and all of us', 'village must stay lit\n40    through the night and\n75    all of us will carry'))   # figures, not line numbers
+
+    def test_link_takes_a_short_heading_only_as_a_whole_line(self):
+        import link_copies as lc
+        self.assertTrue(lc.on_page('Keep it lit', 'Issues\n \u2022 Keep it lit!\nHome')); self.assertFalse(lc.on_page('Keep it lit', 'They say keep it lit no more')); self.assertFalse(lc.on_page('Lit', 'Lit\n'))
+
+    def test_link_reads_a_pdf_of_two_columns(self):
+        import link_copies as lc
+        pdf = columns_pdf(['the lamp of the village', 'must stay lit all night'], ['another speaker wants', 'to sell it at the fair'])
+        self.assertNotIn('village must stay', ' '.join(ps.page_text(pdf).split())); f = self.file('p1.txt', ps.page_text(pdf))
+        with open(f[:-4] + '.pdf', 'wb') as h: h.write(pdf)
+        self.run_('save', '--manifest', self.manifest((f, 'https://a.org/1', A, 'lamps', 'opened by a person', '2026-12-27')))
+        p, got = self.findings(('https://a.org/1', 'the lamp of the village must stay lit all night'), ('https://a.org/1', 'the lamp of the village another speaker wants to sell it at the fair'))
+        for f in ('p1.txt', 'p1.pdf'): os.remove(os.path.join(self.d, f))   # another computer: the store has them
+        r = self.run_('link', '--findings', os.path.dirname(p), '--write'); self.assertEqual(r.returncode, 0, r.stderr); self.assertEqual(got(), [self.pages()[0]['file_sha256'], None])
+
+    def test_an_article_kept_in_a_script_is_read(self):
+        art = '<p>The lamp must stay lit, she said &ldquo;all night&rdquo;.</p>' + '<p>And so it was in the village.</p>' * 20; data = 'window.M = ' + json.dumps({'css': 'p { x }', 'story': art})
+        t = ps.page_text(f'<html><body><p>Menu</p><script>{data}</script></body></html>'.encode()); self.assertIn('The lamp must stay lit, she said \u201call night\u201d.', t); self.assertNotIn('{ x }', t)
+        t = ps.page_text(f'<html><body>{art}<script>{data}</script></body></html>'.encode()); self.assertEqual(t.count('must stay lit'), 1)   # shown already: not twice
 
     def test_link_never_reformats_a_file(self):
         self.file('p1.txt', 'the lamp is mine and I will carry it'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
