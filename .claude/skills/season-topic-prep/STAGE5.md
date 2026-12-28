@@ -124,6 +124,17 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   Read the cited news page before writing "nothing found": one of seven people was quoted there. On a page of many interviews,
   read whose answer it is. If nothing is left, move the account to `set_aside` with the reason; `split-codes.ts` refuses
   "nothing found" while the account is still in use.
+- 🔴 **Found the official roll call? File it for everyone who voted, not only for the people on your list.** (Guns step 71,
+  2026-12-27.) The list held two Bend councilors. The minutes named seven, and four of the others stood as "nothing found" after
+  one search. Check every name in the vote against the roster, both sides and the mover and seconder. The same goes for a county board.
+- **Cite the vote that decided it.** An ordinance has two readings, and a council can vote again: Bend adopted on March 4, 2026, two
+  weeks after the first reading, and Spokane passed C36534 on July 8, 2024, agreed on July 15 to vote again, and passed it for good on
+  July 22. Search the next three or four weeks of minutes for the item's number or title before you write the date and the count.
+- **Take the date, the mover and the seconder from the record, never from the news page that led you there.** Leon County's vote was on
+  October 28, 2025, not in November, and the news account had the wrong seconder.
+- **Read the reason in the minutes before you read a No.** A Leon County commissioner voted against asking the state for four gun laws
+  because the request could hurt the county's lobbying, not because of the laws. The summary says so. The minutes' account of
+  a speech stays the clerk's words: it explains the vote and never stands as the person's own statement.
 - No party names or colours anywhere. Never infer a stance from silence.
 
 ## Who is in scope, and the 2026 election
@@ -1301,7 +1312,7 @@ Run from `backend/` with `--profile <stage5>/topic-profile.json`. `<batch>` is a
 leaves files in `<stage5>/summaries/<batch>/`.
 
 🔴 **Before the two checks are paid for** (fossil-fuels step 39, 2026-12-27: each of these was found after them):
-- **Open every cited link by script.** A "not found" page gets an archived copy on which the quote was seen, a bare home page
+- **Open every cited link by script.** A "not found" page gets its new address or an archived copy (section 9, "Page gone"), a bare home page
   gets a precise link, and a quote that stands only on Ballotpedia needs `check-survey-passages.ts` or the original page.
   A changed link changes the finding id, so the codes and drafts must be updated before the texts are assembled.
 - **Read the older pages** that the dry run of `topic-stage5-write.ts` names under "OLDER SEASON PLACED THEM". A council vote
@@ -1707,6 +1718,14 @@ cannot confirm (`below-threshold`), in this order:
      read the page again before you write `closed` or `nothing` (`page_window.cjs open` waits up to 20 seconds more).
    - **Try an address you guessed last.** Open the listed address and the links on that page first. On fossil-fuels (2026-12-27) a
      guessed vote sheet address gave "access denied", and the bill's own page linked the right one.
+   - 🔴 **Put council and county sites that refused our tools on the list, and do not tell the runner to skip them.** "A local vote alone
+     places nobody" is true, but the vote still turns "nothing found" into an explained record. On guns (2026-12-27) the session
+     advised against opening the last three; all three opened, and seven people changed. Say what a page can change, then let the runner choose.
+   - **Where the minutes were on those three sites.** Leon County FL: the county site links to the clerk of court, whose list
+     (`leonclerk.com`, Board Minutes) fills a few seconds after the page opens. Bend OR: the list is on `bend.granicus.com/ViewPublisher.php?view_id=9`;
+     a Granicus `MinutesViewer.php` link can end in a Google viewer, and the `url=` part of that address is the PDF itself
+     (`DocumentViewer.php?file=…pdf`). Spokane WA: the roll calls are in the weekly Official Gazette (`my.spokanecity.org/opendata/gazettes/`), one to
+     three weeks after the meeting. Its first page answered 403 and loaded when opened once more in the same window. Try once more, then stop.
    - 🔴 **On Vote Smart, read the "By:" line before anybody gets the text.** The page stands on one official's list and can still be
      somebody else's article. On fossil-fuels (2026-12-27) both Vote Smart texts that were read were by another person than our list said.
    - **A council file you cannot find by address:** ask the public Legistar API first (section 1). If that council has none,
@@ -1798,7 +1817,9 @@ cannot confirm (`below-threshold`), in this order:
      is then "not on the page when re-fetched", so the words stay off the page. In guns step 64 that hid the words of two people.
    - Read what the draft already holds for each person first. The page may already be cited, and a full statement may hold a
      sentence the cited article left out.
-   - Page gone or site expired: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that
+   - Page gone or site expired: first look for the same title on the same site. A redesign moves every page at once: one member's site
+     went from `/posts/` to `/media/press-releases/`, and all six cited pages were there (2026-12-27; one address had changed a letter
+     too, so read the site's own list). See the quoted words on the new page, then change the link. Not there: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that
      is free to read (an official's own news room first), before closing the row.
    - A blanket yes from the runner covers opening and reading. It never covers a name that is not on the paper.
 9. **Rows that ask to confirm a name.** Look in our own database first (`legislative_bill_cosponsors`,
