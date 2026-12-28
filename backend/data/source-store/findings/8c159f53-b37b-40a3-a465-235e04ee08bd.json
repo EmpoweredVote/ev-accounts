@@ -161,6 +161,56 @@
         "fetched_at": "2026-12-28T17:20:16.128Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3f1dadaa97f5af80f5af6477d5bccfdd45dba04f79af0f4a46775577d8fdc7e1",
+      "kind": "record",
+      "url": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=4112025&sy=2025&txtFormat=html",
+      "date": "2025-03-26",
+      "date_precision": "day",
+      "instrument_id": "NH-HB-324-2025",
+      "act": "nay",
+      "motion": "OTP",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NH House, OTP, 2025-03-26: nay (tally 183–148); census gate: none.",
+      "subjects": [
+        "Prohibiting obscene or harmful sexual materials in schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States copy on disk (education-library-books step 25)",
+        "fetched_at": "2026-12-28T22:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4ab9aca1ec84d3419ab685538a1ad23168aaf50fcb1639c7e259d26f6e71d14b",
+      "kind": "record",
+      "url": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=23842024&sy=2024&txtFormat=html",
+      "date": "2024-02-15",
+      "date_precision": "day",
+      "instrument_id": "NH-HB-1419-2024",
+      "act": "nay",
+      "motion": "OTP",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NH House, OTP, 2024-02-15: nay (tally 162–187); census gate: none.",
+      "subjects": [
+        "Prohibiting obscene or harmful sexual materials in schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States copy on disk (education-library-books step 25)",
+        "fetched_at": "2026-12-28T22:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

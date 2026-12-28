@@ -517,6 +517,54 @@
         "fetched_at": "2026-12-27T05:40:39.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c692c688ff9a41c0ca828d109d8ee65c0b0220b79d35df33b01307d5ff4ae0bb",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/document/proposaltext/2023/REG/AB642.pdf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "WI-AB-642-2023",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Named as a sponsor on the introduced text of WI-AB-642-2023.",
+      "subjects": [
+        "Notice to parents of the school library materials a pupil under 16 borrows"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "names printed on the bill (education-library-books step 25)",
+        "fetched_at": "2026-12-28T22:30:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c2b1d018198f674851029cdda6aa07a0ba244bfff58b5341638cea844cb7a1e4",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/document/proposaltext/2023/REG/SB597.pdf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "WI-SB-597-2023",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Named as a sponsor on the introduced text of WI-SB-597-2023.",
+      "subjects": [
+        "Notice to parents of the school library materials a pupil under 16 borrows"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "names printed on the bill (education-library-books step 25)",
+        "fetched_at": "2026-12-28T22:30:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

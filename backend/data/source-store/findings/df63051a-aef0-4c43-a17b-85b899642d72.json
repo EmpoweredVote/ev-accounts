@@ -360,6 +360,31 @@
         "fetched_at": "2026-12-28T17:20:16.131Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9f6cceabda13dc1b2851cd05e4fb906a07c250f3d3e5de38c8239c0565b31a88",
+      "kind": "record",
+      "url": "https://legislation.nysenate.gov/pdf/bills/2025/S1099",
+      "date": "2025-06-17",
+      "date_precision": "day",
+      "instrument_id": "NY-S-1099-2025",
+      "act": "yea",
+      "motion": "Assembly Vote",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NY Assembly, Assembly Vote, 2025-06-17: yea (tally 89–46); census gate: none.",
+      "subjects": [
+        "School library collections and access to a wide array of materials"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States copy on disk (education-library-books step 25)",
+        "fetched_at": "2026-12-28T22:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

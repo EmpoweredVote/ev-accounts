@@ -397,6 +397,55 @@
         "fetched_at": "2026-12-28T17:20:16.115Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "019e85640dddfa1c7222f9da96bbb127e3b853e57ee8cd615d4638edf7a3e0cd",
+      "kind": "record",
+      "url": "https://www.ilga.gov/documents/legislation/103/HB/PDF/10300HB2789enr.pdf",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "instrument_id": "IL-HB-2789-2023",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IL House, Third Reading, 2023-03-22: yea (tally 69–39); census gate: none.",
+      "subjects": [
+        "State library grants only for libraries that bar removing books over partisan or doctrinal disapproval"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States copy on disk (education-library-books step 25)",
+        "fetched_at": "2026-12-28T22:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b002bb42050cc510de139212df396864e70559637860e46153201e44101b5621",
+      "kind": "record",
+      "url": "https://www.ilga.gov/documents/legislation/103/HB/PDF/10300HB2789enr.pdf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "IL-HB-2789-2023",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor (cosponsor) of HB 2789 (2023).",
+      "subjects": [
+        "State library grants only for libraries that bar removing books over partisan or doctrinal disapproval"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States copy on disk (education-library-books step 25)",
+        "fetched_at": "2026-12-28T22:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
