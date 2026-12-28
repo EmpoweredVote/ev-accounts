@@ -153,6 +153,78 @@
           "sha256": "7248c8f06a091a4483110a086f3b9a74f60d17313b201f39e6e6771bc7dd3db6"
         }
       }
+    },
+    {
+      "id": "0c24b6cf2eb7eaec794bbf7be760dd25fc96574e3c464d44348da754d02eff8c",
+      "kind": "own-words",
+      "url": "https://wavepublication.com/weho-leaders-voice-opposition-to-abortion-ruling/",
+      "date": "2022-07-01",
+      "date_precision": "day",
+      "passage": "“We must band together to ensure everyone in this country has the right to access a safe and legal abortion.",
+      "note": "Said as a West Hollywood City Council member after the Supreme Court overturned Roe v. Wade, quoted by a local newspaper.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (six local officials left out by mistake)",
+        "fetched_at": "2026-12-28T03:38:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/step48-six/pages/2ac11dbfb6e70596.2026-12-27.txt",
+          "sha256": "067561a5b1f56ac48d3cd73f01fce3ab949170aa54dbf6e086b2b80c2ee57e07"
+        }
+      }
+    },
+    {
+      "id": "21103f77054ca1d568056c2b766ed94a40fd6ce5d6d8ec125e6e4703f893536e",
+      "kind": "own-words",
+      "url": "https://www.californiacitynews.org/2022/05/west-hollywood-affirms-commitment-abortion-rights.html",
+      "date": "2022-05-05",
+      "date_precision": "day",
+      "passage": "The news underscores what advocates have been saying: that we must act now to be prepared for the end of the right to abortion in this country. West Hollywood is the first city in the country to declare itself pro-choice and we will always rise up and fight back against these oppressive and draconian rulings.",
+      "note": "Said as a West Hollywood City Council member about the leaked draft of the ruling that overturned Roe v. Wade, quoted by a news site for California cities.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (six local officials left out by mistake)",
+        "fetched_at": "2026-12-28T03:38:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/step48-six/pages/395787aa0dbeacce.2026-12-27.txt",
+          "sha256": "ea611e773c043abff24fd15f63275ae971808088848fa958cd8f8aba903ba0a4"
+        }
+      }
+    },
+    {
+      "id": "cafaee33043ccbb6d15012f666ea922e5a063fb3f8a58c1fe5d65dddb0f97935",
+      "kind": "own-words",
+      "url": "https://www.losangelesblade.com/2026/05/10/meet-john-erickson-candidate-for-california-state-senate-district-24/",
+      "date": "2026-05-10",
+      "date_precision": "day",
+      "passage": "“I’m running to fix the way we build housing, fund health care, defend democracy and LGBTQ+ rights, fight ICE, and protect reproductive rights,”",
+      "note": "Said as a candidate for the California State Senate in 2026, while a West Hollywood City Council member, quoted by a newspaper.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (six local officials left out by mistake)",
+        "fetched_at": "2026-12-28T03:38:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/step48-six/pages/897f42d4c345852b.2026-12-27.txt",
+          "sha256": "a7a8e551e840c94f62a87e518f0b1a3db303d5a61d17c1a0a068b7c227920cc7"
+        }
+      }
     }
   ],
   "searches": [
@@ -213,6 +285,24 @@
       "found": 2,
       "at": "2026-12-27T05:40:39.000Z",
       "by": "border-security unread pages opened one by one (step 26)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (John Erickson West Hollywood city council official website issues reproductive freedom abortion; John Erickson State Senate District 24 candidate questionnaire answers abortion; What has John Erickson of West Hollywood said about abortion?)",
+        "extra search: West Hollywood council resolutions",
+        "documents of councils we hold: this place is not among them",
+        "pages saved for all topics: searched",
+        "blocked: https://www.weho.org (robots file not readable)",
+        "blocked: https://weho.granicus.com council minutes (robots file bars every robot)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T03:38:00Z",
+      "by": "abortion Stage 5 step 48 (six local officials left out by mistake)"
     }
   ]
 }
