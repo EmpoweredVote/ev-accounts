@@ -92,30 +92,6 @@
       }
     },
     {
-      "id": "518688dec99da34adb4ddc1217ab90c1686907da848b20f0439153ed09d72261",
-      "kind": "own-words",
-      "url": "https://www.sos.wa.gov/sites/default/files/2026-10/Voters%20Pamphlet%202026%20-%20Edition%2004%C2%A0-%20King%20-%20Seattle.pdf",
-      "date": "2026-10",
-      "date_precision": "month",
-      "passage": "I fought back when Trump was reelected, restoring the [...] abortion funding he eliminated",
-      "note": "Own statement as a candidate for the Washington House in the state's official voters' pamphlet for the 2026 general election. The words stand in two parts because the page is printed in columns.",
-      "subjects": [
-        "access to abortion"
-      ],
-      "topic_keys": [
-        "abortion"
-      ],
-      "provenance": {
-        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
-        "fetched_at": "2026-12-27T20:56:00Z",
-        "method": "curl",
-        "saved_copy": {
-          "path": "saved-pages/0d1272e4967187048d9ab80031c644c72da09acada5a7b031340a0d4c225fc88",
-          "sha256": "0d1272e4967187048d9ab80031c644c72da09acada5a7b031340a0d4c225fc88"
-        }
-      }
-    },
-    {
       "id": "4c4406b344813657ad0b02d472aca8266344c9022335319a6b7fa0b4fe907791",
       "kind": "own-words",
       "url": "https://37dems.org/wp-content/uploads/2026/05/State-House-LD-37-Representative-Pos.-1-Kelabe-Tewolde.pdf",
@@ -326,9 +302,9 @@
         "abortion"
       ],
       "places": [
-        "three web searches, all finished (Kelabe Tewolde Washington state representative campaign website issues abortion; Kelabe Tewolde Washington candidate questionnaire forum abortion Roe v. Wade; What has state representative Kelabe Tewolde of Washington said about abortion?); 23 pages listed or crawled, 10 opened, 11 barred by the site's robots file, 2 would not open; words or acts of the person on abortion found"
+        "three web searches, all finished (Kelabe Tewolde Washington state representative campaign website issues abortion; Kelabe Tewolde Washington candidate questionnaire forum abortion Roe v. Wade; What has state representative Kelabe Tewolde of Washington said about abortion?); 23 pages listed or crawled, 10 opened, 11 barred by the site's robots file, 2 would not open; the words first filed are another candidate's (set aside, DE-329); none of this person on abortion"
       ],
-      "found": 1,
+      "found": 0,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
     },
@@ -421,6 +397,36 @@
       "found": 2,
       "at": "2026-12-28T17:20:16.122Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "518688dec99da34adb4ddc1217ab90c1686907da848b20f0439153ed09d72261",
+        "kind": "own-words",
+        "url": "https://www.sos.wa.gov/sites/default/files/2026-10/Voters%20Pamphlet%202026%20-%20Edition%2004%C2%A0-%20King%20-%20Seattle.pdf",
+        "date": "2026-10",
+        "date_precision": "month",
+        "passage": "I fought back when Trump was reelected, restoring the [...] abortion funding he eliminated",
+        "note": "Own statement as a candidate for the Washington House in the state's official voters' pamphlet for the 2026 general election. The words stand in two parts because the page is printed in columns.",
+        "subjects": [
+          "access to abortion"
+        ],
+        "topic_keys": [
+          "abortion"
+        ],
+        "provenance": {
+          "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+          "fetched_at": "2026-12-27T20:56:00Z",
+          "method": "curl",
+          "saved_copy": {
+            "path": "saved-pages/0d1272e4967187048d9ab80031c644c72da09acada5a7b031340a0d4c225fc88",
+            "sha256": "0d1272e4967187048d9ab80031c644c72da09acada5a7b031340a0d4c225fc88"
+          }
+        }
+      },
+      "reason": "The words are Chipalo Street's statement for State Senate, District 37, on page 45 of the pamphlet. This person's own statement is on page 46 and does not mention abortion.",
+      "at": "2026-12-28T19:22:41.736Z"
     }
   ]
 }

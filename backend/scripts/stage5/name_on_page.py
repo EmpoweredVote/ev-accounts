@@ -13,7 +13,9 @@ the words is somebody else. One senator held the words of the next speaker in th
 shows up here too.
 OTHER SECTION = the page has a heading for each candidate ("X's Response", "Name: X", "X Party: ...") and the last one above the quote is
               somebody else's. TWO COLUMNS = the saved text runs two columns together: look at the page as a picture, in whose column it stands.
-Four of 95 cited quotes failed these two on 2026-12-28 (homelessness-response), all with the right full name on the page.
+OTHER AUTHOR = a post on a person's own site opens with "Posted <date> By <somebody else>": the words are the author's, not the site owner's. Five
+quotes of one post by a student held a state lawmaker's place for six weeks (gun-policy, 2026-12-28).
+Four of 95 cited quotes failed OTHER SECTION and TWO COLUMNS on 2026-12-28 (homelessness-response), all with the right full name on the page.
 A person or an agent opens each listed page. A clean list does not prove the speaker: another name can stand between the two.
 Exit 1 when anything is listed, 2 when there was nothing to check."""
 import collections, html, json, re, sys, unicodedata
@@ -53,6 +55,25 @@ def other_section(name, passage, text):
     return ''
 
 
+MONTH = r'(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? \d{1,2},? \d{4}'
+NAME = r"([A-Z][\w'’-]+(?: [A-Z]\.)?(?: (?:de|la|van|von|[A-Z][\w'’-]+)){1,3})"
+AUTHOR = re.compile(rf'(?:\b(?:Posted|Published)(?: on)?:? {MONTH}|{MONTH}),? ?[|•·–-]? ?B[Yy]:? {NAME}')
+STAFF = re.compile(r"\b(?:Admin|Staff|Office|Team|Campaign|Press|Communications|Webmaster|Editor)\b", re.I)
+
+
+def own_site(name, url):
+    """is the address this person's own site: the surname and the first name, or the surname and a campaign or office word"""
+    host = re.sub(r'^www\.', '', re.sub(r'^https?://', '', (url or '').lower()).split('/')[0]); first, last = (re.sub(r'[^a-z]', '', x) for x in parts(name))
+    return len(last) > 2 and last in host and (first in host or bool(re.search(r'for|elect|vote|rep|sen|gov|mayor', host.replace(last, ' '))))
+
+
+def other_author(name, passage, text):
+    """the author line above the passage on a person's own site when it names somebody else, else ''"""
+    t = re.sub(r'\s+', ' ', html.unescape(text)); at = t.find(re.sub(r'\s+', ' ', html.unescape(passage)).strip()); above = [m[1] for m in AUTHOR.finditer(t, 0, at)] if at > 0 else []
+    if not above or STAFF.search(above[-1]): return ''
+    return '' if re.search(rf'\b{re.escape(parts(name)[1])}\b', fold(above[-1])) else above[-1]
+
+
 def two_columns(passage, text):
     """the line that holds a piece of the passage beside a piece of something else, else ''"""
     q = fold(passage)
@@ -62,13 +83,14 @@ def two_columns(passage, text):
     return ''
 
 
-def check(name, passage, text):
+def check(name, passage, text, url=''):
     """(verdict, detail); verdict is None when the name stands where it should"""
     t = fold(text); last = re.escape(parts(name)[1])
     whole = fold(passage); at = t.find(whole)  # the whole passage first: a voter guide prints the same question for every candidate
     if at < 0:  # cut with an ellipsis: the first words of its longest piece
         piece = max((fold(x) for x in re.split(r'\[?(?:\.\.\.|…)\]?', passage)), key=len); at = t.find(' '.join(piece.split()[:8]))
     if not whole or at < 0: return 'NO QUOTE', ''
+    if own_site(name, url) and (a := other_author(name, passage, text)): return 'OTHER AUTHOR', a
     found = places(name, t)
     if not found:
         near = collections.Counter(m[1] for m in re.finditer(rf"([a-z'-]+) {last}\b", t)).most_common(5)
@@ -98,8 +120,8 @@ def record_speaker(name, passage, page):
 def main(argv):
     rows = json.load(open(argv[0])); listed = collections.Counter()
     for r in rows:
-        look = record_speaker if re.search(r'/CREC-\d{4}-', r.get('url') or '') else check
-        v, d = look(r['name'], r['passage'], open(r['file'], errors='ignore').read())
+        text = open(r['file'], errors='ignore').read(); url = r.get('url') or ''
+        v, d = record_speaker(r['name'], r['passage'], text) if re.search(r'/CREC-\d{4}-', url) else check(r['name'], r['passage'], text, url)
         if v: listed[v] += 1; print(v, r['name'], d, r.get('url', r['file']), sep='\t')
     print(f'checked {len(rows)} quotes; listed {sum(listed.values())}', dict(listed))
     return 2 if not rows else 1 if listed else 0
