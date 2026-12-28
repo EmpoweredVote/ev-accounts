@@ -256,3 +256,18 @@ describe('a governor\'s signature on a saved official page', () => {
     if (why !== 'record-match') expect(r.lines).toEqual([]);
   });
 });
+
+describe('a state printed beside a name (House Clerk roll calls)', () => {
+  // Roll 678 of 2008 prints "Davis (IL)" and "Davis (KY)" where two members share a surname.
+  const m = (first_name: string, last_name: string, district: string): OfficialMember => ({ name: `${first_name} ${last_name}`, first_name, last_name, district });
+  const house = [m('Danny', 'Davis', 'IL-7'), m('Geoff', 'Davis', 'KY-4'), m('Lincoln', 'Davis', 'TN'), m('Steve', 'Cohen', 'TN')];
+  it('means the member from that state', () => {
+    expect(membersFor('Davis (IL)', house).map((x) => x.name)).toEqual(['Danny Davis']);
+    expect(membersFor('Davis, Lincoln (TN)', house).map((x) => x.name)).toEqual(['Lincoln Davis']);
+  });
+  it('fits nobody from another state, and nobody whose state the roster does not hold', () => {
+    expect(membersFor('Davis (CA)', house)).toEqual([]);
+    expect(membersFor('Davis (IL)', [m('Danny', 'Davis', '7')])).toEqual([]);
+  });
+  it('leaves a bare surname meaning every member of that name', () => expect(membersFor('Davis', house)).toHaveLength(3));
+});
