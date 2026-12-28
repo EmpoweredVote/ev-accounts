@@ -64,7 +64,83 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 18 search",
         "fetched_at": "2026-12-28T12:15:15.061Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ad9f313b3dc6b3c7d3ccc6ae459fb79a9d529a405c758aa2b687e9653121227c",
+          "sha256": "ad9f313b3dc6b3c7d3ccc6ae459fb79a9d529a405c758aa2b687e9653121227c"
+        }
+      }
+    },
+    {
+      "id": "61fac7f725e084bf2d4a9de4ede9dd78c554b70aae4e30d24e9c3ca44d175604",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/connor-murray-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Governor Healey faced an extraordinarily difficult situation driven by limited shelter capacity and increased demand for services. While the administration took important steps to expand capacity and manage the immediate crisis, the experience has also highlighted longstanding failures to produce enough housing and adequately fund shelter programs.",
+      "note": "Murray, candidate for Massachusetts representative (18th Essex), written answer to an advocacy group's 2026 questionnaire.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.532Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ad9f313b3dc6b3c7d3ccc6ae459fb79a9d529a405c758aa2b687e9653121227c",
+          "sha256": "ad9f313b3dc6b3c7d3ccc6ae459fb79a9d529a405c758aa2b687e9653121227c"
+        }
+      }
+    },
+    {
+      "id": "b053331129f67a956ad93f996163bd9a40a6202c5eb092a16bfcb091761122af",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/connor-murray-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Would you support efforts to locate both long-term housing and short-term shelter in your district? YES",
+      "note": "Murray, candidate for Massachusetts representative (18th Essex), written answer to an advocacy group's 2026 questionnaire.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.532Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ad9f313b3dc6b3c7d3ccc6ae459fb79a9d529a405c758aa2b687e9653121227c",
+          "sha256": "ad9f313b3dc6b3c7d3ccc6ae459fb79a9d529a405c758aa2b687e9653121227c"
+        }
+      }
+    },
+    {
+      "id": "0a6a6b27169e048d0258d95e04df5ec06d5f2d7738384e9b3511d91f1db43607",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/connor-murray-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Would you support easing access to Mass IDs for people experiencing homelessness by waiving the $25 fee for IDs and easing the verification requirements for youth and adults who are unhoused and seeking IDs? YES",
+      "note": "Murray, candidate for Massachusetts representative (18th Essex), written answer to an advocacy group's 2026 questionnaire.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.532Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ad9f313b3dc6b3c7d3ccc6ae459fb79a9d529a405c758aa2b687e9653121227c",
+          "sha256": "ad9f313b3dc6b3c7d3ccc6ae459fb79a9d529a405c758aa2b687e9653121227c"
+        }
       }
     }
   ],
@@ -220,6 +296,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.194Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 3,
+      "at": "2026-12-28T16:02:10.532Z",
       "by": "source-collector"
     }
   ]

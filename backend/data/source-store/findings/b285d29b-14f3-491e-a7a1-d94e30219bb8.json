@@ -204,6 +204,27 @@
         "fetched_at": "2026-12-27T06:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "87bb14381aeefd77db1343a1112e145bc2f7238819e775a3cf6e77a3b5008f55",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81397",
+      "date": "2024-03-18",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "House Bill 2782 (2024), Arizona: House passage",
+      "note": "Passed 31 to 28. The bill limits state homeless service grants to drug-free zones and tracks what happens to each homeless person who gets those services.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.536Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -375,6 +396,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.189Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.536Z",
       "by": "source-collector"
     }
   ]

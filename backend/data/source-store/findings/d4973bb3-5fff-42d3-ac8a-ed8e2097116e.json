@@ -1,6 +1,79 @@
 {
   "politician_id": "d4973bb3-5fff-42d3-ac8a-ed8e2097116e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b46e2f226683699513ac582925295cff8114dad218a4f4c142484061aa8b74c6",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2012/07/16235-ikaika-anderson-answers-honolulu-council-survey/",
+      "date": "2012",
+      "date_precision": "year",
+      "passage": "I look forward to working with the City’s recently re-initiated Office of Housing towards solutions to assisting our homeless brothers and sisters. I remain hopeful that the City can partner with the non-profit and private sectors on a successful first housing initiative.",
+      "note": "Ikaika Anderson, then Honolulu City Council member, written answer to Civil Beat's candidate survey.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.532Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/29a109645e20edc73cee4d78ce0adebb897014ff8c7cd64cf217e5139b9934d1",
+          "sha256": "29a109645e20edc73cee4d78ce0adebb897014ff8c7cd64cf217e5139b9934d1"
+        }
+      }
+    },
+    {
+      "id": "7e3f7035da08dafed8d41b8add46754eac1754d13b09cc46af7c996875c7ef30",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2022/06/candidate-qa-lieutenant-governor-ikaika-anderson/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "In 2019 as Honolulu City Council chair, my office partnered with the office of the lieutenant governor and the Waimanalo community to establish Hui Mahi‘ai ‘Aina, a tiny-home communal village modeled on the kauhale concept offering shelter and wrap-around services to our homeless population.",
+      "note": "Ikaika Anderson, written answer in a Civil Beat lieutenant governor candidate Q&A, describing what he did as council chair.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.532Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fd4201a058667b76ffa0aaa2a4ecac7d741791c2ecb64c81dd4330e1edb9aad5",
+          "sha256": "fd4201a058667b76ffa0aaa2a4ecac7d741791c2ecb64c81dd4330e1edb9aad5"
+        }
+      }
+    },
+    {
+      "id": "9c9b452000577340f4b5e0d5acc9ccba4b624c09d4057cf9508cb6965c0664a4",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2022/06/candidate-qa-lieutenant-governor-ikaika-anderson/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "As lieutenant governor, my office will identify state-owned lands across Hawaii where additional kauhale are feasible, and work with the governor and local communities to establish more of these villages to service our homeless ohana.",
+      "note": "Ikaika Anderson, written answer in a Civil Beat candidate Q&A as candidate for lieutenant governor.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.532Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fd4201a058667b76ffa0aaa2a4ecac7d741791c2ecb64c81dd4330e1edb9aad5",
+          "sha256": "fd4201a058667b76ffa0aaa2a4ecac7d741791c2ecb64c81dd4330e1edb9aad5"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -173,6 +246,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.205Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 3,
+      "at": "2026-12-28T16:02:10.532Z",
       "by": "source-collector"
     }
   ]

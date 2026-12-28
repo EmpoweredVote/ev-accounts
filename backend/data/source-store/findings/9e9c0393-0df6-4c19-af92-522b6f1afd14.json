@@ -293,6 +293,30 @@
           "sha256": "c7f4b413970b909805311ca2ab7d839a86fd87cb0eeec0f353fd105a4b4aef54"
         }
       }
+    },
+    {
+      "id": "29f65a150e4345ae83ec086155d6c7ff3b1d352d0a040ab849058d45ee3c88d9",
+      "kind": "own-words",
+      "url": "https://vote4anthony.helpjuice.com/authors/1928829",
+      "date": "2025-03-14",
+      "date_precision": "day",
+      "passage": "Homelessness is often a mental health issue. I've actually had some temporarily homeless friends. Aside from treatment, creating jobs is the best way to address mental health and homelessness. I've seen mental issues vanish with when people get good jobs, and, sometimes, a little medicine.",
+      "note": "Constantino's own campaign question-and-answer page, published under his name.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.533Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c4ce2ea9e0cae938bde39dd76f604e860472ba195b1070036794776cd59be16f",
+          "sha256": "c4ce2ea9e0cae938bde39dd76f604e860472ba195b1070036794776cd59be16f"
+        }
+      }
     }
   ],
   "searches": [
@@ -473,6 +497,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.205Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.533Z",
       "by": "source-collector"
     }
   ]

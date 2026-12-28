@@ -240,7 +240,59 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 16 search",
         "fetched_at": "2026-12-26T18:21:21.652Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d2e2ad42f5d42129671268f874b79a5143da790be5c2b53d37cd2fe58822fed3",
+          "sha256": "d2e2ad42f5d42129671268f874b79a5143da790be5c2b53d37cd2fe58822fed3"
+        }
+      }
+    },
+    {
+      "id": "d390071f48b269e6da6b9200cd5d4c0f033b63c1355ec58f18917f73d5cbefb8",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Stephen_Otterstrom",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "In the short-term, the city needs to open up its properties during deadly extreme heat and cold to provide relief, and we must partner with churches and non-profits who already engage in this life-saving work. In the long-term, the city must prioritize buying and converting existing structures to provide housing, resources, and support to help those in need.",
+      "note": "Stephen Otterstrom, as a Salt Lake City council candidate; own campaign text reproduced on the candidate's Ballotpedia page. The page has no date. The words are from an earlier race for city council.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/77747fe1f7ba0d25cac66438be39db35b834fdc0fa2c23ab6152ba29e008a6dd",
+          "sha256": "77747fe1f7ba0d25cac66438be39db35b834fdc0fa2c23ab6152ba29e008a6dd"
+        }
+      }
+    },
+    {
+      "id": "bea0e2e6358866f5b4d0b8934d59fbf47d218b22a72324cb22fdefa481605773",
+      "kind": "own-words",
+      "url": "https://www.stephenforslc.com/platform",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "It must incentivize converting existing structures to provide housing. In the long-term, the state needs to address the roots of the problem in order to stem the increase in homelessness, including providing mental healthcare access, adequate housing availability, and addiction treatment resources.",
+      "note": "Stephen Otterstrom, candidate for state representative; platform page on the candidate's own campaign site.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d2e2ad42f5d42129671268f874b79a5143da790be5c2b53d37cd2fe58822fed3",
+          "sha256": "d2e2ad42f5d42129671268f874b79a5143da790be5c2b53d37cd2fe58822fed3"
+        }
       }
     }
   ],
@@ -465,6 +517,20 @@
       "found": 1,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T16:02:10.534Z",
+      "by": "source-collector"
     }
   ]
 }

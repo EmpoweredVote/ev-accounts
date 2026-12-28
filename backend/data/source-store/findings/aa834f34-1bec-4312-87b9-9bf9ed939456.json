@@ -266,6 +266,48 @@
         "fetched_at": "2026-12-28T06:27:34.048Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6b3fac59a4f51b015ff65e2b884621b56de09a4956c9afe64ea2d447de836d62",
+      "kind": "record",
+      "url": "https://legiscan.com/ME/bill/LD2/2023",
+      "date": "2023-05-30",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "LD 2 (2023), Maine: Senate vote",
+      "note": "Passed 26 to 4. The bill creates a Housing First fund and program that pays for support services in permanent housing for people who are homeless long term.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.536Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "db9773671a4178225eebbe32ffda471059a7890fcf92014d0b2424337ca4c8db",
+      "kind": "record",
+      "url": "https://legiscan.com/ME/bill/LD2/2023",
+      "date": "2023",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "LD 2 (2023), Maine",
+      "note": "Listed among the sponsors and cosponsors. The bill creates a Housing First fund and program that pays for support services in permanent housing for people who are homeless long term.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.536Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -445,6 +487,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.210Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T16:02:10.536Z",
       "by": "source-collector"
     }
   ]

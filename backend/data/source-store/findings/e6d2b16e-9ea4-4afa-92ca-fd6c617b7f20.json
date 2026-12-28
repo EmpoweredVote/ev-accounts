@@ -96,6 +96,30 @@
           "sha256": "867cb2ee8c2116eeeeaf1eb9001f40f0983279743c6469ee7cb4a71c0c6a86d6"
         }
       }
+    },
+    {
+      "id": "beea11c9d1eddfa29e314b5c4b8514a36829fae5c505dc91e09e15be9366cc2b",
+      "kind": "own-words",
+      "url": "https://wellmanformo.com/policy",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We must reverse Secretary Collins’ staffing cuts and reinstate personnel at the VA, strengthen the PACT Act to support toxic-exposed veterans, and reduce veteran homelessness while improving access to timely, high-quality medical and employment support.",
+      "note": "Fred Wellman's campaign policy page, as candidate for U.S. Representative in Missouri.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.530Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/dc0283cf2f017aea8a01969e708ec4fc68f3bcc9538dd0c81d5efb63fb291d6c",
+          "sha256": "dc0283cf2f017aea8a01969e708ec4fc68f3bcc9538dd0c81d5efb63fb291d6c"
+        }
+      }
     }
   ],
   "searches": [
@@ -275,6 +299,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.203Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.530Z",
       "by": "source-collector"
     }
   ]

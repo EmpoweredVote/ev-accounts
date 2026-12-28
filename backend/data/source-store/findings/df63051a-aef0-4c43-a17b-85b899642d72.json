@@ -232,6 +232,54 @@
         "fetched_at": "2026-12-27T15:16:09.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3af8548f2cc9d9279d7ce2d9f5759bae34f362bfacc71b5c4b3a2b1467d8a4a8",
+      "kind": "own-words",
+      "url": "https://docs.google.com/document/d/1kcnRYDJJouRGbCabl2sw8j6pnH6Zza7j/export?format=pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Homelessness cannot be prevented without more homes, and Housing for All is a core pillar of my campaign. I support the expansion of supportive housing for homeless individuals particularly struggling to find stable housing and reintegrate with their communities.",
+      "note": "Claire Valdez, congressional candidate and state assembly member; own written questionnaire answer.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bf7bd192910d4047d71ce0957bdd14bea03740dbfe9a42757d28de9585773baf",
+          "sha256": "bf7bd192910d4047d71ce0957bdd14bea03740dbfe9a42757d28de9585773baf"
+        }
+      }
+    },
+    {
+      "id": "b1dd7a59653b3559955bbc166b8f45cc34b5d13201d12eb06ef41ccd7d4c63e6",
+      "kind": "own-words",
+      "url": "https://jimowles.org/news/candidate-answers-to-joldc-claire-valdez-for-us-congress-ny-07-2026",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I have not opposed any shelters, and additionally believe that most shelter spaces are inadequate and often dangerous for those who rely on them. The real solution is more permanently affordable housing.",
+      "note": "Claire Valdez, congressional candidate and state assembly member; own written questionnaire answer to an organization.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8146ec9d42c8ece50fc7e83de489b7383cb388e77a6b2f15324999f96a6197f6",
+          "sha256": "8146ec9d42c8ece50fc7e83de489b7383cb388e77a6b2f15324999f96a6197f6"
+        }
+      }
     }
   ],
   "searches": [
@@ -384,6 +432,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.211Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T16:02:10.534Z",
       "by": "source-collector"
     }
   ],

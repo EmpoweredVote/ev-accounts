@@ -605,6 +605,78 @@
           "sha256": "f34e43aff9f1ec36068bdb32ef6483a65530736c8a2f4547071654ce4b5be5e7"
         }
       }
+    },
+    {
+      "id": "7e6d3172c8a1acc5bed3c5952b92eb42db90925a95a2b19041ab4c312cf2b2e8",
+      "kind": "own-words",
+      "url": "https://marypeltola.com/priorities/veterans/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Mary won’t rest until every veteran has a stable, affordable, safe roof over their head. She’ll keep fighting to end veteran homelessness , and supports restoring the U.S. Interagency Council on Homelessness, expanding permanent supportive housing units , safeguarding VA home loans , and increasing federal funding for veteran housing.",
+      "note": "Mary Peltola, Senate candidate; veterans priorities page on the candidate's own campaign site. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4c194d4b8faca7486729aa49a5c6856492c153f411dff3f3dd2a1f7fce0d2354",
+          "sha256": "4c194d4b8faca7486729aa49a5c6856492c153f411dff3f3dd2a1f7fce0d2354"
+        }
+      }
+    },
+    {
+      "id": "fff3e96d11913404c1ea84f36a8effabf45ce9e15dd8532bbc031340b74a9834",
+      "kind": "own-words",
+      "url": "https://endhomelessness.org/wp-content/uploads/2024/06/Moore-FY25-HAG-Sign-On-Letter.pdf",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "passage": "For over a decade, federal policy has emphasized the effectiveness of Housing First, an evidence-based, system-wide approach to homelessness.",
+      "note": "Letter to a House spending subcommittee, signed as a member of the U.S. House with many others. It asks for $4.75 billion for federal homeless assistance grants, which pay for shelters, rapid rehousing and permanent supportive housing.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c76a5b9ada39f5f8ca46951e7dbdf40612029fdefd003f6576a4c23c5936ffd8",
+          "sha256": "c76a5b9ada39f5f8ca46951e7dbdf40612029fdefd003f6576a4c23c5936ffd8"
+        }
+      }
+    },
+    {
+      "id": "ece6f189ed8151f1db1b7e00b17f1589067e1a5c41e33987e7b5a66757f94815",
+      "kind": "own-words",
+      "url": "https://lindasanchez.house.gov/media-center/press-releases/s-nchez-makes-push-expand-veteran-housing-eligibility",
+      "date": "2023-01-24",
+      "date_precision": "day",
+      "passage": "we urge you to broadly exclude veteran disability benefits as income and increase affordable housing assistance for thousands of our nation's veterans. These changes, if finalized, would assist many veterans experiencing homelessness in becoming eligible for HUD-assisted housing.",
+      "note": "Letter to the federal housing department, signed as a member of the U.S. House with others. It is about veterans only.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d08d19b432af311ae9b36f72f7ad8fd3aa5c200bc1da9aa66a38d9a93cd24f7a",
+          "sha256": "d08d19b432af311ae9b36f72f7ad8fd3aa5c200bc1da9aa66a38d9a93cd24f7a"
+        }
+      }
     }
   ],
   "searches": [
@@ -778,6 +850,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.191Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 3,
+      "at": "2026-12-28T16:02:10.534Z",
       "by": "source-collector"
     }
   ]

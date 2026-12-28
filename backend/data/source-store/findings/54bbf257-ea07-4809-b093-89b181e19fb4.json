@@ -98,6 +98,26 @@
           "sha256": "e396f7798fd0b12ee90fa41306f3ec687fd9b84fa74f6f971515c8416ec52ad1"
         }
       }
+    },
+    {
+      "id": "c873dc92b1072307530c38c8634a701ddceb096a328a6dc864894fcd4b17974a",
+      "kind": "own-words",
+      "url": "https://voterguide.abundanceny.org/past-elections/primary-2026/questionnaires/darializa-avila-chevalier-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Homelessness: Congress should increase federal funding for Housing First approaches, including permanent supportive housing, as the primary strategy for addressing homelessness. Agree",
+      "note": "Answer in the 2026 questionnaire of Abundance New York, as a candidate for the U.S. House. The passage holds the printed statement and the answer, Agree.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -246,6 +266,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.205Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.535Z",
       "by": "source-collector"
     }
   ]

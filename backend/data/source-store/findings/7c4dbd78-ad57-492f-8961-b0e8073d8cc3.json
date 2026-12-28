@@ -48,6 +48,30 @@
           "sha256": "817fef9b44e1050ad6abe178fed9d019b4d3469267a6c78391d69f79529e0328"
         }
       }
+    },
+    {
+      "id": "d8fec740251dca917352b9e009fb4569b0ef069936f24a6f2ab90ef99b677d7e",
+      "kind": "own-words",
+      "url": "https://www.denisekrause.com/campaign-issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Many working families cannot find a stable place to live, and homelessness keeps growing in our communities. When people don't have homes, or have homes they can barely afford, they face barriers to employment and education. As your senator, I'll fight for the RIGHT kind of housing development and support programs that help people experiencing homelessness get back on their feet",
+      "note": "Denise D. Krause, candidate for state senate; issues page on the candidate's own campaign site.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/817fef9b44e1050ad6abe178fed9d019b4d3469267a6c78391d69f79529e0328",
+          "sha256": "817fef9b44e1050ad6abe178fed9d019b4d3469267a6c78391d69f79529e0328"
+        }
+      }
     }
   ],
   "searches": [
@@ -203,6 +227,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.534Z",
+      "by": "source-collector"
     }
   ]
 }

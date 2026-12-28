@@ -730,6 +730,90 @@
         "fetched_at": "2026-12-28T06:27:34.048Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "eb530fabde380cfd16e818b612eeb1c1cac9733354876775c387241e6518c3fa",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-242",
+      "date": "2021-06-07",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 21-242 (2021), Colorado: House vote",
+      "note": "Passed 42 to 22. The bill lets a state housing fund pay for rent help, support for tenants, and hotels turned into shelter or housing for homeless people.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "78bc6b83ab835cc9803ca63772551dce836cad7b143fdad2e997435d3f6145a7",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1377",
+      "date": "2022-05-02",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 22-1377 (2022), Colorado: House vote",
+      "note": "Passed 41 to 24. The bill creates grants for homeless services and housing, from emergency shelters to permanent supportive housing.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e753e5215d344cc30cc28dce221eb73fa2a520067e3a1b034dca094d17e46a9f",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1083",
+      "date": "2022-05-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 22-1083 (2022), Colorado: House vote",
+      "note": "Passed 58 to 7. The bill gives a tax credit to people who donate to nonprofits that provide supportive housing, shelter or services for homeless people.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ad1224621d1d94df016a1a2960eea0f1e3afc74071fcab5e7bb3c605a630238c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1292",
+      "date": "2018-04-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 18-1292 (2018), Colorado: House vote",
+      "note": "Passed 38 to 23. The bill creates a pilot grant program for groups that help homeless people, with aid such as job programs, housing vouchers and food.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -888,6 +972,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.214Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 4,
+      "at": "2026-12-28T16:02:10.535Z",
       "by": "source-collector"
     }
   ]

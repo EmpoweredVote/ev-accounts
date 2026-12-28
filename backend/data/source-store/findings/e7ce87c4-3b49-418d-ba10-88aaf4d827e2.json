@@ -576,6 +576,51 @@
         "fetched_at": "2026-12-28T06:27:34.048Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "02b9073b42d51d529c351c70cbe0c450d2aed1c2ce3a4b5c4fe253b40a3ac5ee",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-01-04/content-1867383-az-democratic-senator-we-desperately-need-bipartisan-solutions-states-biggest-issues",
+      "date": "2024-01-04",
+      "date_precision": "day",
+      "passage": "MARSH: Oh, absolutely. Oh, yeah. They go hand in hand. Yes. So any solution probably will as well? MARSH: Yes. I think most of the solutions that we are looking at for housing will mitigate the homelessness issue that we are also facing. That's also a crisis.",
+      "note": "Christine Marsh, state senator, answering in a public radio interview.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f2c75d8687bdf36ef2abf8198b65687e139d73c4e1fdb78acee7daa6f7b022f4",
+          "sha256": "f2c75d8687bdf36ef2abf8198b65687e139d73c4e1fdb78acee7daa6f7b022f4"
+        }
+      }
+    },
+    {
+      "id": "d81ad5313acf28f21747a4d59c5ced5ad0843fd8c756a52103bd69091932f41d",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79279",
+      "date": "2023-03-21",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 1585 (2023), Arizona: Senate passage",
+      "note": "Passed 18 to 11. The bill is titled \"homelessness; rights; eviction; housing; appropriation\". Its text was not read in this step.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -758,6 +803,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.196Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T16:02:10.534Z",
       "by": "source-collector"
     }
   ]

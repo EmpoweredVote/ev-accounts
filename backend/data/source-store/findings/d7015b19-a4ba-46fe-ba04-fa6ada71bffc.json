@@ -138,6 +138,30 @@
           "sha256": "5d94db2d96524cd459b5e33ea20bd7e4d4e1727e841036224699c36d46e5409c"
         }
       }
+    },
+    {
+      "id": "e7a2d4f8c4166fd92c90c742e6494b5eaadb22b763b0c9acab369cc5a862b032",
+      "kind": "own-words",
+      "url": "https://www.officialhacksandwonks.com/the-fighting-37th-has-a-new-contender-kelabe-tewolde-eyes-house-seat/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "[00:09:39] Crystal Fincher: Do you support using state funds to purchase vacant hotels for immediate homeless shelter? [00:09:45] Kelabe Tewolde: Yes, I do.",
+      "note": "Tewolde, candidate for Washington state representative (37th district), spoken yes/no answer in a podcast interview transcript.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.532Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/45d3d4ec21e98d469afde99e51d87fdf61b5b12a6eed26f43a089f59e17cb7c4",
+          "sha256": "45d3d4ec21e98d469afde99e51d87fdf61b5b12a6eed26f43a089f59e17cb7c4"
+        }
+      }
     }
   ],
   "searches": [
@@ -328,6 +352,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.532Z",
+      "by": "source-collector"
     }
   ]
 }

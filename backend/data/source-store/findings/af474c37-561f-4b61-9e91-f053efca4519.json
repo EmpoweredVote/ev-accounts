@@ -220,6 +220,30 @@
           "sha256": "073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111"
         }
       }
+    },
+    {
+      "id": "d492496d949994455cb357f0b98fac3110acfdfcb24a9c5484b1925c6692f5a2",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Create real enforcement mechanisms for the Residential Landlord Tenant Act Fund the permanent supportive housing the state recently made legal to build Expand social housing that is publicly owned and permanently affordable, building on the social housing law passed in 2026",
+      "note": "Harless, candidate for Washington state representative, her campaign priorities page.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.532Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111",
+          "sha256": "073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111"
+        }
+      }
     }
   ],
   "searches": [
@@ -406,6 +430,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.532Z",
+      "by": "source-collector"
     }
   ]
 }
