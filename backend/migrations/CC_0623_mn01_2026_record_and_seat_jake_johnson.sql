@@ -74,6 +74,8 @@
 -- @incumbency-decision: no-effect — the new term begins 2027-01-03 and the predecessor closes at
 -- 2027-01-02, both after the 2026-11-03 election day this office carries. No boundary crosses an
 -- election day, so no cached race_candidates.is_incumbent answer can move.
+-- @profile-decision: follow-up — Jake Johnson has a photo and no contact row; add the House office's
+-- phone and page once house.gov publishes them, on or after 2027-01-03
 -- ─────────────────────────────────────────────────────────────────────────────────────────────
 
 BEGIN;
