@@ -89,10 +89,12 @@ SHORT = 400   # a page with less text than this was not read: 21 characters ("re
 
 def state_of(code, t):
     """text, thin, empty, refused or gone: the same marks as page_scan/build.py."""
-    n = len(t.strip())
-    if len(re.sub(r'\W+', '', t)) < 40: return 'refused' if code in ('401', '403', '429', '451', '202', '503') else 'gone' if code in ('404', '410') else 'empty'
-    if (code in ('401', '403', '429', '451', '202', '503') and n < 3000) or (n < 3000 and WALL.search(t)): return 'refused'
-    if (code and code != '200' and n < 3000) or (n < 6000 and re.search(r'page not found|404 not found|error 404', t[:1500], re.I)): return 'gone'
+    n, shut = len(t.strip()), code in ('401', '403', '429', '451', '202', '503')
+    words = len(re.sub(r'\s+', ' ', t).strip())   # for an answer that is an error: its menu is mostly blank space, and 1,762 characters counted as 7,579
+    if len(re.sub(r'\W+', '', t)) < 40: return 'refused' if shut else 'gone' if code in ('404', '410') else 'empty'
+    if code in ('404', '410'): return 'gone'
+    if (shut and words < 3000) or (n < 3000 and WALL.search(t)): return 'refused'   # `words` here would shut real short pages with a captcha in a form
+    if (code and code != '200' and words < 3000) or (n < 6000 and re.search(r'page not found|404 not found|error 404', t[:1500], re.I)): return 'gone'
     return 'thin' if n < SHORT else 'text'
 
 

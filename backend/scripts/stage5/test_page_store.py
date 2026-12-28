@@ -203,6 +203,17 @@ class T(unittest.TestCase):
         self.assertTrue(files[0]['body_text'].startswith('Text only: the file itself')); self.assertIn('the lamp is big', files[0]['body_text']); S = ps.FolderStore(self.store); ps.send(S, [(r, files, blobs)])
         self.assertEqual(sp.missing_lines(root, S.held()), [])
 
+    def test_a_long_error_page_is_never_read_as_the_page(self):
+        """budzinski.house.gov answers 404 with its whole menu: 7,579 characters, 1,762 without the blank space. It was stored as a page we had read."""
+        menu = 'Page Not Found | A Member' + ''.join(f'\n{" " * 60}\nMenu item {i}' for i in range(130))
+        self.assertGreater(len(menu), 6000); self.assertEqual(ps.state_of('404', menu), 'gone')
+        self.assertEqual(ps.state_of('404', 'word ' * 3000), 'gone')                     # a 404 is gone at any length
+        shut = 'Sorry, this page is closed to you.' + ('\n' + ' ' * 60 + '\nMenu item') * 80
+        self.assertGreater(len(shut), 3000); self.assertEqual(ps.state_of('403', shut), 'refused')
+        self.assertEqual(ps.state_of('200', 'I will carry the lamp. ' * 300), 'text')    # a real page stays a page
+        form = 'Supervisor Lamp, District 9. ' * 40 + ('\n' + ' ' * 60) * 40 + 'captcha'
+        self.assertGreater(len(form), 3000); self.assertEqual(ps.state_of('200', form), 'text')   # so does a short one with a captcha in its form
+
     def test_robots_longest_rule_and_both_groups(self):
         g = lambda t: ps.robots_groups('200', t); a = ps.robots_answer
         self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/b/c'), 'allowed'); self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/c'), 'bars every robot')
