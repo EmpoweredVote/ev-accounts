@@ -528,6 +528,48 @@
           "sha256": "002958806d1b56a7c5d78421b0b9ce2b6ea397bd0318ac79ab2c0518cdf009fc"
         }
       }
+    },
+    {
+      "id": "ba623523a8b69256e06966aa93651e81dabc0cec0cac08e21e1f3d456c249d35",
+      "kind": "own-words",
+      "url": "https://static.texastribune.org/media/files/965725d7f01b8a25ca44b6fde2f5519b/krauseletter.pdf",
+      "date": "2021-10-25",
+      "date_precision": "day",
+      "passage": "Recently, a number of Texas school districts around the state including Carroll ISD 1, Spring Branch ISD2, Lake Travis ISD3, Leander ISD4, and Katy ISD5, have removed books from libraries and/or classrooms after receiving objections from students, parents, and taxpayers.",
+      "note": "Letter from Krause as Chairman of the Texas House Committee on General Investigating to the TEA and superintendents, published by the Texas Tribune, about school districts removing books. Signed paper.",
+      "subjects": [
+        "school library books",
+        "book removal"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 19 search",
+        "fetched_at": "2026-12-28T12:28:58.318Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6f6c9f95b32eca8093bba0bf8c2ec707a3e8b321e7c7134edc90cc1f88980b0a",
+      "kind": "own-words",
+      "url": "https://static.texastribune.org/media/files/965725d7f01b8a25ca44b6fde2f5519b/krauseletter.pdf",
+      "date": "2021-10-25",
+      "date_precision": "day",
+      "passage": "Please identify how many copies of each book in the attached Addendum your District possesses and at what campus locations including school library and classroom collections.",
+      "note": "Request in the same letter from Krause as committee chairman, asking districts to report copies of listed books in school libraries and classrooms. Signed paper.",
+      "subjects": [
+        "school library books",
+        "committee inquiry"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 19 search",
+        "fetched_at": "2026-12-28T12:28:58.318Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -603,6 +645,20 @@
       "found": 1,
       "at": "2026-12-27T18:16:00Z",
       "by": "border-security closing step, unread leads in saved pages (step 38)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Matt Krause\" Tarrant County Texas candidate questionnaire library book bans: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
     }
   ]
 }

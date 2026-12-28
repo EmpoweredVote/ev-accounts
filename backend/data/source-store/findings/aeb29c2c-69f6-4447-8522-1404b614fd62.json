@@ -216,6 +216,26 @@
           "sha256": "04b3305900a60f8f2f258de6d4256f34ada58aefe66ac0cbd4da7fbb91fe5655"
         }
       }
+    },
+    {
+      "id": "fea0fb87abca00c25f3a8c267b3ab8bf3b64bd976cfc72d716e0f1ad41c6efd2",
+      "kind": "own-words",
+      "url": "https://medford-transcripts.github.io/electeds/Justin%20Tseng.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "While some leaders are busy banning books and turning neighbors against each other, we're building a city that welcomes everyone and works for all of us.",
+      "note": "Medford transcript excerpts, campaign statement spoken by Tseng, on book banning.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 19 search",
+        "fetched_at": "2026-12-24T12:22:31.902Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -303,6 +323,20 @@
       "found": 0,
       "at": "2026-12-24T12:22:16.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Justin Tseng\" Medford Massachusetts candidate questionnaire library book bans: finished",
+        "12 pages listed, 4 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
     }
   ]
 }
