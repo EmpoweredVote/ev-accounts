@@ -24,6 +24,26 @@
           "sha256": "0427bee51231f2683932c2bc77f1d1bda91b0a89abca2b6c90cd318b5b7ea112"
         }
       }
+    },
+    {
+      "id": "6cb7256d55c14711f31169e64811422099c00973720288af0d27cb871f47ce20",
+      "kind": "own-words",
+      "url": "https://blogforarizona.net/education-prodigy-armando-montero-seeks-a-second-term-on-the-tempe-union-high-school-governing-board",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "“To the question on book bans and the attacks on the LGBTQ community, we, as a board, have been very outspoken against these types of attacks on our students.",
+      "note": "Blog for Arizona interview, about book bans, as Tempe Union High School board member seeking a second term.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:15:58.293Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -176,6 +196,21 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.855Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Armando Montero\" Arizona state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 5 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/95982/race/30487/election/1455 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

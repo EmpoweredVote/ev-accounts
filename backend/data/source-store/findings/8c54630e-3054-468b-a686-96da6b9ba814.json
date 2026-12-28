@@ -135,6 +135,27 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "22a0fb5aefc833a37493af6927fbcd2293aa55cdd3efb344a4571e3fd16d9205",
+      "kind": "own-words",
+      "url": "https://news.delaware.gov/2025/09/15/governor-matt-meyer-signs-pro-free-speech-legislation/",
+      "date": "2025-09-15",
+      "date_precision": "day",
+      "passage": "These bills protect Delawareans’ voices — whether it’s standing up to powerful interests or ensuring our libraries remain places where every child can explore, learn, and see themselves reflected in the stories they read. These laws will help us raise a generation of critical thinkers and empathetic leaders, because our communities are stronger when we engage with ideas, not erase them.",
+      "note": "Delaware Governor's office news release on signing HB 119 and SB 80, which cover access to books in public and school libraries, as Governor.",
+      "subjects": [
+        "library books",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:29.704Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -240,6 +261,20 @@
       "found": 2,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Matt Meyer\" Delaware Governor candidate questionnaire library book bans: finished",
+        "12 pages listed, 5 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

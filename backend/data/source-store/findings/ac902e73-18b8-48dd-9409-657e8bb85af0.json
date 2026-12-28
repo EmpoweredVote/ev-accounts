@@ -1507,6 +1507,27 @@
           "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
         }
       }
+    },
+    {
+      "id": "72004ae1d7a29b79133dbe9027039e9c042959f088a58f11c030b0df82d46a5d",
+      "kind": "own-words",
+      "url": "https://edmnvotes.org/wp-content/uploads/2024/09/40A-Kelly-Moller.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I gladly supported our “ban on book bans” this session to push back against those big money groups.",
+      "note": "Answer on the 2024 Education Minnesota candidate endorsement questionnaire (edmnvotes.org), as candidate, about students' freedom to read.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:50:00.219Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1638,6 +1659,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kelly Moller\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 1 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46433/race/12196/election/801 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46433/race/12322/election/981 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

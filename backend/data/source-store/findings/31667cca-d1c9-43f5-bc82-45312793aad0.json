@@ -245,6 +245,28 @@
           "sha256": "4fbc19a12df77f2d16f80ff8e427fa9f171303f64aeced8d7be7e157074bdeb0"
         }
       }
+    },
+    {
+      "id": "bb0f702c25de517f16ef8c0c9a58f62a1f0114b6b3a75ff932598769b9235ef7",
+      "kind": "own-words",
+      "url": "https://www.rmequality.org/post/2026-primary-election-candidates-for-attorney-general",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Colorado has enacted broad and powerful protections of librarians and educators against ill-informed censorship campaigns, and I will be energetic in upholding those protections, whether that be in the form of litigation to block illegal censorship or in rallying support for teachers and parents and students who must be free to read and learn from as many different sources of knowledge as possible. I will stand firm against efforts to close the minds of our students and our neighbors.",
+      "note": "Response in Rocky Mountain Equality (rmequality.org) 2026 primary questionnaire for Attorney General candidates, about censorship and librarians.",
+      "subjects": [
+        "freedom to read",
+        "librarians",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-26T19:40:44.924Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -356,6 +378,20 @@
       "found": 1,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jena Griswold\" Colorado Attorney General candidate questionnaire library book bans: finished",
+        "13 pages listed, 5 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -1,6 +1,29 @@
 {
   "politician_id": "78dc0743-20bd-4207-a0be-f5bcb7c9a4f3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "176ac62f42c1ce3c72ad3a109c7ebc5f9aa6126bb6cb07576ddcad0c3f7a0bbc",
+      "kind": "own-words",
+      "url": "https://www.1011now.com/2024/04/25/state-board-education-candidate-profile-kristin-christensen/",
+      "date": "2024-04-25",
+      "date_precision": "day",
+      "passage": "Our librarians are highly trained and skilled in sourcing library materials that are pertinent, age appropriate, and engaging for students. I trust that our librarians are providing materials to students that are age appropriate, diverse, and expand points of view. Local school districts have policies and procedures in place to handle parental concerns regarding books and library materials.",
+      "note": "1011 Now candidate profile, Christensen's answer on efforts to ban library books, as candidate for state board of education.",
+      "subjects": [
+        "library books",
+        "librarians",
+        "parent concerns"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-27T15:01:32.775Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -88,6 +111,22 @@
       "found": 0,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kristin Christensen\" Nebraska State Board of Education Member candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/79925/race/19862/election/1205 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/79925/race/19862/election/1099 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

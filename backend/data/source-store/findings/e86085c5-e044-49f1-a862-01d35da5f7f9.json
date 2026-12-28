@@ -1222,6 +1222,111 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c2b94eec99959f0574b63dac1ee8b5d8b7a760c6f1f8fa18b5f228aea9410187",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15430/49109",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Simply making a book unavailable in a school library is not a book ban. This conflates the correct societal function of protecting children from age-inappropriate materials in schools with images such as Nazi Germany’s criminalization of literature or North Korea where one can be imprisoned for simply owning a Bible.",
+      "note": "Legislative update letter on the House website, as state representative, about the 2024 'Book Banning Prohibited' proposal.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:50:30.954Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e97dc78759c30375d14c1a457a7c11a85183a9f2256a016354af8f2b1e8780a0",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15430/49109",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The filtering of age-inappropriate school materials is an appropriate function of society. For schools, this decision belongs at the local level with locally elected school board members, parents, teachers, librarians, and administrators.",
+      "note": "Same letter, about who decides on school library materials.",
+      "subjects": [
+        "school library books",
+        "local control"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:50:30.954Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f96012c0eaa13b3f13f359fd019329bdb9d3baaa56c9d5a7c13fb34a6960be4a",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15430/49109",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "School districts currently have a process, developed by locally elected school boards, for how to remove books deemed age inappropriate from school libraries. Under this bill, that local process will disappear.",
+      "note": "Same letter, about removing books from school libraries.",
+      "subjects": [
+        "school library books",
+        "book removal"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:50:30.954Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bc217fb7e75a3100d9fbcffc300aa5334ad1b918487059cc28f5d3839de6b21a",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15430/49109",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Secondly, the law dictates that only one person, a “qualified librarian,” gets to decide what books are selected or removed from a school library, and any removal must adhere to the strict criteria above. This leaves parents, teachers, administrators, and school boards totally out of the picture.",
+      "note": "Same letter, about librarians and school library book decisions.",
+      "subjects": [
+        "school librarians",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:50:30.954Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7a3a9d60c030a2fc5f96b5b1ddd271df75c1197fbac90ea22589d510de7b27f0",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15430/49109",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Good luck to parents who want to challenge materials they deem inappropriate for their child. While one portion of Minnesota law allows parents to challenge curriculum or assignments for their child, this proposed law would make it impossible for school boards, teachers, or administrators to respond to that challenge.",
+      "note": "Same letter, about parents challenging materials.",
+      "subjects": [
+        "parent challenges",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:50:30.954Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1292,6 +1397,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Peggy Bennett\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 5,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

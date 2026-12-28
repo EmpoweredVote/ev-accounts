@@ -1146,6 +1146,27 @@
           "sha256": "6e63f49a943f67943dc7fe95893f0da3d5365d52f88ac38a8c16aa9c36e8ce05"
         }
       }
+    },
+    {
+      "id": "a802c560adacf27f30588d82f3c4a64be4d776559484b31e86f9e785c8392d83",
+      "kind": "own-words",
+      "url": "https://37dems.org/wp-content/uploads/2024/05/State-Executive-_-Secretary-of-State-_-Steve-Hobbs.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "In the last three legislative sessions, we've made major strides in voter access and ease of registration, cyber- and physical security of election tools and voting centers, security of election workers in a period when we're witnessing historic turnover of seasoned election officials due to threats and harassment, protection of public libraries and the freedom to read, and accessibility of state business services.",
+      "note": "King County Democrats 2024 endorsement questionnaire answer, as candidate for Secretary of State, on public libraries and the freedom to read.",
+      "subjects": [
+        "freedom to read",
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:44:18.729Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1261,6 +1282,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Steve Hobbs\" Washington Secretary of State candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

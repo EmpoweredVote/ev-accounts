@@ -881,6 +881,27 @@
           "sha256": "3e57d34bdf7028f717ab52da464195a7b6f421849f5bafe3f4e28da47d988087"
         }
       }
+    },
+    {
+      "id": "80d46a32bed5e9982e2219050e032e2ed2ab932f07dce5feee725a97fed39200",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/45B-Patty-Acomb.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I do not support banning books from public school libraries and would rather see districts allow individual parents the right to read and monitor books they do not want their children to have access to.",
+      "note": "Education Minnesota legislative screening questionnaire (edmnvotes.org), Q16 answer on freedom to read, as candidate.",
+      "subjects": [
+        "school library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:59.113Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1010,6 +1031,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Patty Acomb\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

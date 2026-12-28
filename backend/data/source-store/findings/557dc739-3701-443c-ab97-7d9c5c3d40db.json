@@ -343,6 +343,88 @@
         "fetched_at": "2026-12-24T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f99e687401c158b31294684ed9a0456c270e8e72e0644a9223d65a5475e4fb84",
+      "kind": "own-words",
+      "url": "https://capitolfax.com/2023/02/06/pritzker-stands-behind-his-messaging-claims-support-for-candidates/",
+      "date": "2023-02-06",
+      "date_precision": "day",
+      "passage": "That we are opposed to banning books in the state of Illinois is something that people ought to know about us.",
+      "note": "Answer at a business event as transcribed by Capitol Fax, about banning books in Illinois, as governor.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:07:18.119Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "83c637dadaaf27dca9258ca775665ebbbc0c00c759768a77fc86d0ffc0211f9f",
+      "kind": "own-words",
+      "url": "https://www.nprillinois.org/illinois/2023-06-12/pritzker-signs-anti-book-ban-legislation",
+      "date": "2023-06-12",
+      "date_precision": "day",
+      "passage": "But banning books from libraries isn't about that at all. Book bans are about censorship, marginalizing people, marginalizing ideas and facts. Regimes ban books, not democracies.",
+      "note": "Spoken at the signing of HB 2789 at the Harold Washington Library, as reported by NPR Illinois/Capitol News Illinois, about book bans, as governor.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:07:16.230Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "829ad3b8e65b1907af7cbd0dbcd484b36927e4e993b9180202e9a7138c82ca0e",
+      "kind": "own-words",
+      "url": "https://gov.illinois.gov/news/press-release.26575.html",
+      "date": "2023-06-12",
+      "date_precision": "day",
+      "passage": "Young people shouldn't be kept from learning about the realities of our world; I want them to become critical thinkers, exposed to ideas that they disagree with, proud of what our nation has overcome, and thoughtful about what comes next. Everyone deserves to see themselves reflected in the books they read, the art they see, the history they learn. In Illinois, we are showing the nation what it really looks like to stand up for liberty.",
+      "note": "Governor's press release on signing the bill on book bans in libraries, gov.illinois.gov.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:02:25.232Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0dbacf25e37b39edd92dd889525fa891e2877b05a096fc5bb93be46cc14fd9e8",
+      "kind": "own-words",
+      "url": "https://muddyrivernews.com/politics/pritzker-discusses-book-bans-migrant-arrivals/20231004080136/",
+      "date": "2023-10-03",
+      "date_precision": "day",
+      "passage": "There are small mobs of people around the country and here in Illinois who are trying to use the terminology of freedom and saying that they are protecting our children, but they are using it as a veil for their bigotry,",
+      "note": "Remarks at the University of Chicago library on book bans, reported by Capitol News Illinois via Muddy River News, as governor.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:02:25.557Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -422,6 +504,21 @@
       "found": 6,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"JB Pritzker\" Illinois Governor candidate questionnaire library book bans: finished",
+        "9 pages listed, 5 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://news.yahoo.com/measure-aimed-preventing-book-bans-230900144.html?fr=sycsrp_catchall (NOT OPENED bars Claude by name)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

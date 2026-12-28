@@ -72,6 +72,109 @@
           "sha256": "face525c1598c2562b6610986f908502a03ebed8fb94c515ec26b48c9265dcb2"
         }
       }
+    },
+    {
+      "id": "26586fbc56bf7b6e857581aaf6e363858ccd59bf4200c9a0e6678406e19b5d03",
+      "kind": "own-words",
+      "url": "https://www.cbssports.com/nfl/news/former-nfl-punter-chris-kluwe-arrested-for-protesting-california-city-appearing-to-honor-donald-trump",
+      "date": "2025-02",
+      "date_precision": "month",
+      "passage": "MAGA stands for censorship and book bans,",
+      "note": "CBS Sports report of Kluwe's remarks at the Huntington Beach City Council meeting, February 2025, on censorship and book bans.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T03:26:42.698Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9555760901ae7884dc4ab6506cd1edd0a5fab5c35996763f521fab036d789097",
+      "kind": "own-words",
+      "url": "https://americanlibrariesmagazine.org/2025/04/04/newsmaker-chris-kluwe/",
+      "date": "2025-04",
+      "date_precision": "month",
+      "passage": "It’s the same as it ever was. There’s a reason [for the lyrics of] “Bulls on Parade” by Rage Against the Machine: “They don’t gotta burn the books / They just remove ’em.” That’s what authoritarian regimes always do. Libraries and books are always the first step, along with picking out marginalized and oppressed communities. We have to point it out for what it is, and we have to fight back against it.",
+      "note": "Interview in American Libraries Magazine on book bans, challenges and library defunding.",
+      "subjects": [
+        "book bans",
+        "libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:16:42.732Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "05734813ff57d561a0caa79d81985568a454038b726fd825b4e4a3536f982dac",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2026/12/02/former-vikings-punter-chris-kluwe-elected-to-california-assembly",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "passage": "And once I realized these people are trying to ban books, they're trying to come after our libraries, I felt like I had the civic duty to speak up against that kind of thing because that's not the type of city I want to live in.",
+      "note": "Interview on MPR News after election to California Assembly, on Huntington Beach council and books.",
+      "subjects": [
+        "book bans",
+        "libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:42:47.017Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "be94d8baab4bc38402215a5db86739954240db623c0159516e15b26943303cd8",
+      "kind": "own-words",
+      "url": "https://kluweoc.com/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I’ve had enough of politicians who put themselves and special interests first. I’m a dad, businessman, and former NFL player, and I’m not afraid to fight for what’s right, including standing up against book bans in Huntington Beach.",
+      "note": "Campaign site (kluweoc.com), 'Why I'm Running' statement, as candidate for State Assembly, on book bans in Huntington Beach.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:40:33.578Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bd69acdaf176c1a30c1f8dff983a29bd144bb18be430a498ce66514f5171523b",
+      "kind": "own-words",
+      "url": "https://www.kluweoc.com/news/news-2",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I’m a dad, businessman, and former NFL player, and I’m not afraid to fight for what’s right, including standing up against book bans in Huntington Beach.",
+      "note": "Campaign website 'Why I'm Running' statement, as candidate for Assembly.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:15:49.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -257,6 +360,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chris Kluwe\" California state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 8 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 5,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

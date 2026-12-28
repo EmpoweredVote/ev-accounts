@@ -1073,6 +1073,28 @@
           "sha256": "5e069bc4a2b4620a95deb5dcb7c743564f7f8faa4dd68ff9e4e7eb2fe7d03dcf"
         }
       }
+    },
+    {
+      "id": "f2c10ab30f171fb7592b9dcb2e24094086288abaa7b37e80966d0e0e9cafba26",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/46A-Larry-Kraft.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We need to protect progress we have made in MN, specifically with the 2024 law we passed (SF3567) that bans book and material removals or restrictions from public libraries, schools, and higher education institutions. The law ensures library staff control over the book and material selection process, and the ability to retire books that are beyond salvaging. It also renders illegal the removal of titles written by or about LGBTQ people and/or people of color. I'd also like us to consider eliminating opt-outs based on protected classes.",
+      "note": "Education Minnesota legislative screening questionnaire (edmnvotes.org), Q16 answer on freedom to read, as candidate.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "opt-outs"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:01.730Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1205,6 +1227,21 @@
       "found": 1,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Larry Kraft\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 3 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/71140/race/12343/election/1249 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

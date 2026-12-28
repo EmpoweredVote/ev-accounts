@@ -1,6 +1,28 @@
 {
   "politician_id": "74640141-c654-579d-8ae0-6936c1a646d6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ec1253e2be1285c223d259b615a82fa17767e2434d649a3a72b36a184626c360",
+      "kind": "own-words",
+      "url": "https://www.gnvinfo.com/amy-trask-announces-candidacy-for-fl-state-house-of-reps/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Trask said children “need access to education that isn’t whitewashed or censored” and need to be able to “read books without being worried it’s gonna be pulled off the shelves.”",
+      "note": "GnvInfo, campaign announcement for Florida House; on children reading books and books being pulled from shelves.",
+      "subjects": [
+        "book removal",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T07:27:24.906Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -201,6 +223,21 @@
       "found": 0,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amy Trask\" Florida state representative candidate questionnaire library book bans: finished",
+        "3 pages listed, 0 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/78021/race/31424/election/1464 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -1303,6 +1303,90 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f8562a7fc0925583808789908e7f02724086b605edd391a24d2972895780f23b",
+      "kind": "own-words",
+      "url": "https://news.prairiepublic.org/election-2024/2024-04-24/watch-armstrong-and-miller-face-off-in-north-dakota-primary-debate",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "passage": "And sure, I'm absolutely fine making sure that pornography isn't in school libraries. I just think when you get into particular issues about particular things, you are better off at the local level.",
+      "note": "Prairie Public primary debate transcript, about books in school libraries and local control, as candidate.",
+      "subjects": [
+        "school library books",
+        "local control"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:20:06.149Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "424fd2aac7abc0f1abcf0c16e0b90e0092d45a9981b13dc72ca3bcd88d821423",
+      "kind": "own-words",
+      "url": "https://knoxradio.com/?p=1052065",
+      "date": "2024-09-08",
+      "date_precision": "day",
+      "passage": "“I’m very less worried about what books my kids see in a library as to what they can get on their phone,” said Armstrong, referring to book ban bills that were discussed in the past session.",
+      "note": "KNOX Radio report of a gubernatorial candidate forum, about library books and book ban bills, as candidate.",
+      "subjects": [
+        "library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:15:54.409Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "62d721b7ee40bec1706e36f45929a5fe231d0b41cc83f3e56bd784bde1ed6648",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/minnesota/news/north-dakota-governor-library-restrictions-veto",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "passage": "In his veto message, Armstrong said the bill \"represents a misguided attempt to legislate morality through overreach and censorship. The bill imposes vague and punitive burdens on professionals and opens the door to a host of unintended and damaging consequences for our communities.\"",
+      "note": "AP story on CBS News Minnesota: veto message on a bill about sexual material in libraries and school libraries, as governor. Signed paper.",
+      "subjects": [
+        "library books",
+        "book restrictions"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:15:54.558Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e73ea3a51669e82bb11c3e99b7b41e7265dcf5f2cee6bd2e63ed87a2c4468ff1",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/prairie-pulse-governor-kelly-armstrong-3pjvgk",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Anybody can complain about any book and force three different procedural things to happen all the way up to a state's attorney in whatever county you live in, being forced to require a 60 day or within 60 days to write a state's attorney opinion.",
+      "note": "PBS Prairie Pulse interview transcript, about the vetoed library bill and complaints about books, as governor.",
+      "subjects": [
+        "book complaints",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:20:04.576Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1367,6 +1451,20 @@
       "found": 2,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kelly Armstrong\" North Dakota Governor candidate questionnaire library book bans: finished",
+        "13 pages listed, 6 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

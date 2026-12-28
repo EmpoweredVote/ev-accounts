@@ -3354,6 +3354,108 @@
           "sha256": "d22e8f99d6a1ae84163e28e3485ee80b15acc99f3d3b881d1d54a487e84fcd79"
         }
       }
+    },
+    {
+      "id": "6571f0b8fea7015c26854c0b620ce3bb778085af7411ace74a4d1b8a21be738d",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1386.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "You should not be able to ban books for other parents' children. In fact, this amendment exposes the bill as actually doing exactly that.",
+      "note": "House speech for an amendment to H.R. 5, a parents' rights bill, about books in schools.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:57:32.013Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aecccc6e0928acaa7f321dd4055d1d3b759257686f230bd78fabd47810b5ff97",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-05-20/html/CREC-2026-05-20-pt1-PgH3652.htm",
+      "date": "2026-05-20",
+      "date_precision": "day",
+      "passage": "This bill would prohibit the use of Federal funds to teach so-called gender ideology, whatever that is. Specifically, it bars any discussion of transgender people or topics in the classroom, banning books with transgender characters or that even discuss the existence of transgender people.",
+      "note": "House speech against H.R. 2616.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:57:44.709Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "59507971af1c16ee60bc7d82e7892fd308816c4287c233167db805cded78cee1",
+      "kind": "own-words",
+      "url": "https://bobbyscott.house.gov/media-center/press-releases/scott-leads-fight-against-anti-student-parent-educator-legislation",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "So, let’s be clear, these books were taught at the age-appropriate level. If we have a problem with it, you should call the librarian. Yet, still, Republican politicians are actually having them removed from classrooms and school libraries.",
+      "note": "Scott's House office press release on H.R. 5, the Politics Over Parents Act, about books removed from school libraries, as Ranking Member of the Education and Workforce Committee.",
+      "subjects": [
+        "school library books",
+        "book removals"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:34:20.582Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "575688bc2a8982d2218288d30d8759519889e0f254791074f8ea64b99483ad02",
+      "kind": "own-words",
+      "url": "https://bobbyscott.house.gov/media-center/press-releases/scott-leads-fight-against-anti-student-parent-educator-legislation",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "According to PEN America, more than 2,500 books were banned in schools during the school year 2021-22, and nearly 140 additional book bans have taken effect since July 2022.",
+      "note": "Scott's House office press release on H.R. 5, the Politics Over Parents Act, about school book bans, as Ranking Member.",
+      "subjects": [
+        "book bans",
+        "school books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:34:20.582Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d34925d5218198c339a1efcbd2a9e6a27befcba1a4e98df322801518635f569f",
+      "kind": "own-words",
+      "url": "https://bobbyscott.house.gov/media-center/press-releases/ranking-member-scott-leads-opposition-extreme-maga-republican-bill",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "First, they passed legislation that would facilitate the banning of books.",
+      "note": "Scott's House office press release opposing a House education bill, mentioning the earlier H.R. 5 and book bans, as Ranking Member.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T00:15:06.734Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3541,6 +3643,23 @@
       "found": 5,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Bobby Scott\" Virginia Congress candidate questionnaire library book bans: finished",
+        "8 pages listed, 1 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/683/race/6812/election/1227 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/683/race/6812/election/963 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/683/race/6812/election/790 (closed to us)"
+      ],
+      "found": 5,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

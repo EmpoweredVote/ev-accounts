@@ -963,6 +963,27 @@
           "sha256": "677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda"
         }
       }
+    },
+    {
+      "id": "228e13963866da951e197593a1b4e2db1388b0af22aea1d3a27bece079ac2870",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/60A-Sydney-Jordan.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Maintain our ban on book bans. Continue to protect tenure and educators who teach the truth.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for House District 60A.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:55.022Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1110,6 +1131,22 @@
       "found": 2,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sydney Jordan\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/54823/race/12346/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54823/race/12346/election/981 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

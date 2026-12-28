@@ -560,6 +560,27 @@
           "sha256": "05cec2d4713ee83432294a6ef2c7e5cd363d71b6a8b6ea4943649c0cb95abe9a"
         }
       }
+    },
+    {
+      "id": "d499df0982cd74b24cd1864ac65d3d886eb80578e029bed9074184a910a8b6f5",
+      "kind": "own-words",
+      "url": "https://grabien.com/story?id=427641",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We’ve seen book bans and whitewashing of history and culture wars getting into the classroom.",
+      "note": "Transcript of remarks by Roy Cooper as North Carolina governor on Grabien, about book bans in public schools.",
+      "subjects": [
+        "book bans",
+        "public schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:02:10.915Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -729,6 +750,20 @@
       "found": 1,
       "at": "2026-12-28T05:06:37.853Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Roy Cooper\" North Carolina U.S. Senate school library books book ban: finished",
+        "2 pages listed, 2 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

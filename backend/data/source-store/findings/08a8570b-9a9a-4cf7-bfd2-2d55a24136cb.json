@@ -394,6 +394,27 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "2a067cfcdd71d74436fe988d699d2eef4e3ad813856cabaddedaca96b6b0c716",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/55-Lindsey-Port.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I carried the bill to ban book banning. Exploring stories with different points of view can help to expand our students' minds, and being able to find main characters that look like you is critical to how you see your self.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for Senate District 55.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:32.376Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -552,6 +573,23 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lindsey Port\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 3 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/56827/race/34362/election/1498 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56827/race/12120/election/801 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56827/race/12119/election/981 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

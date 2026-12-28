@@ -1284,6 +1284,24 @@
       "found": 1,
       "at": "2026-12-27T18:39:07Z",
       "by": "border-security, pages opened by hand with the runner present (step 41)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chris May\" Indiana state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 2 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/29732/race/4962/election/1203 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29732/race/30714/election/1456 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29732/race/4962/election/956 (closed to us)",
+        "blocked: https://bookriot.com/librarians-running-for-office-2026/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

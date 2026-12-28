@@ -487,6 +487,49 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "00621980bb863f093c5a0ad8a889176895d608e3f05d726aec7c082984b04a2b",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/63-Zaynab-Mohamed.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I strongly oppose efforts to ban books or censor curriculum for political purposes. Decisions about school library collections or classroom materials should be guided by educators, librarians, and age-appropriate educational standards, not political pressure or special interests.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for Senate District 63.",
+      "subjects": [
+        "book bans",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:07.768Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6d24f7158e0d609a69aa46df51a1bed046d9f5409da04ca7f1fb9a02cfd25ace",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/63-Zaynab-Mohamed.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As a legislator, I am committed to fighting against book bans and to defending our students' freedom to read.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for Senate District 63.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:07.768Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -640,6 +683,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Zaynab Mohamed\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 4 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/73694/race/11393/election/981 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

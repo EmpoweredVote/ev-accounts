@@ -881,6 +881,27 @@
           "sha256": "3d8742326968bedfd0aa0cc18d939981f0f9ea0b385e4bcaecedc987897027d7"
         }
       }
+    },
+    {
+      "id": "cddcdc989689a31d85cc077e1277984a2b4f6778358f3d971afd0059304405e7",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/58A-Kristi-Pursell.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We passed a ban on banning books and I hope that is being enforced. Please tell me what else may be needed.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for House District 58A.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:44.964Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1029,6 +1050,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kristi Pursell\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

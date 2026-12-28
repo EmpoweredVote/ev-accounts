@@ -452,6 +452,49 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "ed1c0b0ebcec0a06a431118e3bd2f1f9fe7ada49e2508b0c315a9fe6b9d0b773",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/36-Heather-Gustafson.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Decisions about what belongs in a school library should be made by trained librarians and educators using established professional standards, not by politicians or outside groups pushing a political agenda. I oppose efforts to strip books from shelves because of who is in them or what they discuss.",
+      "note": "Answer to Q16 in the Education Minnesota legislative screening questionnaire, as candidate, on who decides school library books.",
+      "subjects": [
+        "school library books",
+        "librarians",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:28.798Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "415e0f046bd15fdf42ef8972cc4282847b66d4a6c4135a78197d3ce22a34d95d",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/36-Heather-Gustafson.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "At the same time, age-appropriateness is a real and separate question from content-based censorship. Elementary, middle, and high school students are at different developmental stages, and materials should be matched to their grade level, the same standard librarians already use for any subject matter, not just identity or race. That's a professional judgment, not a political one, and it shouldn't be used as a backdoor to ban books based on the identity of their characters.",
+      "note": "Answer to Q16 in the Education Minnesota legislative screening questionnaire, as candidate, on age limits for school library materials.",
+      "subjects": [
+        "age-appropriateness",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:28.798Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -627,6 +670,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Heather Gustafson\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "9 pages listed, 2 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/71164/race/12332/election/981 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

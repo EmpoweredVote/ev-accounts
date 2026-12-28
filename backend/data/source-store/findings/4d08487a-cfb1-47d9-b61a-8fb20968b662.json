@@ -508,6 +508,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7428de7700a8a16d124b5e20945d197d2e9c3475fef6855e779c380f89bb0438",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2024/09/4A-Heather-Keeler.pdf",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "How should Minnesota protect its students’ freedom to read? I'll continue to be a voice of protecting Books on the Ed Policy committee, you can watch the committee hearings and see my comments.",
+      "note": "Question and answer on the 2024 Education Minnesota candidate endorsement questionnaire (edmnvotes.org), as candidate.",
+      "subjects": [
+        "school library books",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:49:59.745Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -655,6 +676,23 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Heather Keeler\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 3 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/56907/race/12151/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56907/race/12151/election/801 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56907/race/12151/election/981 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

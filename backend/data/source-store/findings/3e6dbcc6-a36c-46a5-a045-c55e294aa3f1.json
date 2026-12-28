@@ -296,6 +296,26 @@
           "sha256": "acee728b341ae77cee70bc9bde0b7cbf38c272b54aca806f59d534188496e871"
         }
       }
+    },
+    {
+      "id": "560a3c45da07428e5fea0d22e9c5e50435a5635af46123530e8e6bf412c9faeb",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/67-Foung-Hawj.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We need to have more LGBTQ+ materials and communities without written history for and by these communities. As Chair of Legacy, I have prioritize resources for this purpose.",
+      "note": "Answer to Q16 on freedom to read, Minnesota Legislative Screening questionnaire (edmnvotes.org), as candidate for Senate District 67.",
+      "subjects": [
+        "library materials"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:25.615Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -451,6 +471,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Foung Hawj\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "5 pages listed, 0 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/50475/race/11307/election/801 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

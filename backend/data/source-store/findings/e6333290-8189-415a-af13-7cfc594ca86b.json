@@ -998,6 +998,27 @@
           "sha256": "677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda"
         }
       }
+    },
+    {
+      "id": "fcbcd93be7ddbb0c4939cf6f65ab67ea686f8f0c9df26368246650815c1f6720",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/44A-Peter-Fischer.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We must not ban any books in school libraries. Continue protections to meet students where they are at and accept them for whom they are.",
+      "note": "Education Minnesota legislative screening questionnaire (edmnvotes.org), Q16 answer on freedom to read, as candidate.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:53.976Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1145,6 +1166,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Peter Fischer\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 3 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46077/race/12245/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46077/race/12245/election/981 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

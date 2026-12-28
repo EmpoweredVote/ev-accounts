@@ -201,6 +201,27 @@
         "fetched_at": "2026-12-28T03:42:04.334Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a0ea16bece9a77f23e6d20c8e14ffdf48a8c760382aad57b6ccdb7016a84ad91",
+      "kind": "own-words",
+      "url": "https://www.rmequality.org/post/2026-primary-election-candidates-for-congressional-district-8",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Book bans and censorship harm all students.",
+      "note": "Rocky Mountain Equality 2026 primary questionnaire, answer as candidate for Congressional District 8.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T03:28:25.243Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -314,6 +335,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.853Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Manny Rutinel\" Colorado Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

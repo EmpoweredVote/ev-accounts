@@ -829,6 +829,27 @@
           "sha256": "5e069bc4a2b4620a95deb5dcb7c743564f7f8faa4dd68ff9e4e7eb2fe7d03dcf"
         }
       }
+    },
+    {
+      "id": "8ef5f42667e4108d2bf0ec574d54a03299b72e9e0d98d9afff0dba89996970e6",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/53B-Rick-Hansen.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "How should Minnesota protect its students' freedom to read? Provide support to school districts for academic freedom",
+      "note": "Question and answer, Q16, Education Minnesota legislative screening questionnaire, as candidate for House District 53B.",
+      "subjects": [
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:27.233Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -977,6 +998,22 @@
       "found": 2,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rick Hansen\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46093/race/12210/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46093/race/12210/election/981 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

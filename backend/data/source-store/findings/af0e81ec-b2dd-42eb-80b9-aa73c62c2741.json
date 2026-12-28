@@ -657,6 +657,27 @@
           "sha256": "8879e6e5b34d4213d132bbf950ef712a8bbcdb66a79d0033c109058cdca4b203"
         }
       }
+    },
+    {
+      "id": "d189665a624e707920278cb4ecb7311afae31b282dd90e307395cfdf9074899a",
+      "kind": "own-words",
+      "url": "https://justthenews.com/videos/wv-ag-morrisey-calls-age-appropriate-standards-libraries",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "\"We have to step back a little bit and know that there are appropriate standards to put in place,\" he says.",
+      "note": "Just the News video summary, about age-appropriate standards for children's books in libraries, as Attorney General.",
+      "subjects": [
+        "library books",
+        "age limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:16:33.180Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -757,6 +778,25 @@
       "found": 3,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Patrick Morrisey\" West Virginia Governor candidate questionnaire library book bans: finished",
+        "11 pages listed, 2 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/39345/race/19641/election/1213 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/39345/race/19641/election/1100 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/39345/race/12073/election/773 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/39345/race/6756/election/553 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/39345/race/6756/election/596 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

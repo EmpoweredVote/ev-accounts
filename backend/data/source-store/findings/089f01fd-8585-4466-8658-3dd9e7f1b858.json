@@ -184,6 +184,27 @@
         "fetched_at": "2026-12-27T16:57:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2685ba4d1758797832c61fed5b363f654825e8a46f46a47340734dbd323d4e65",
+      "kind": "own-words",
+      "url": "https://www.idahoednews.org/top-news/education-committee-chair-defends-record-amid-right-wing-primary-challenge/",
+      "date": "2024-05-10",
+      "date_precision": "day",
+      "passage": "simply requires librarians to move materials to an area of the library inaccessible to children.",
+      "note": "Idaho Education News, quoting Marmon's Facebook post as candidate, on HB 710 and library materials.",
+      "subjects": [
+        "library books",
+        "limits for children"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:31:43.560Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -348,6 +369,23 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kent Marmon\" Idaho state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/79833/race/13309/election/1209 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/79833/race/13309/election/1106 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/79833/race/26519/election/1401 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

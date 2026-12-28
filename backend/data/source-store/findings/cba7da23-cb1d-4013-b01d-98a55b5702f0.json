@@ -293,6 +293,48 @@
           "sha256": "574c1207cee981e7d71bd3acfa5be523c5d4332f4d8ca7668f0827bbeeece2fd"
         }
       }
+    },
+    {
+      "id": "f4301a0592240b71528704f266683e06fdd058d982d2e53e4d81e68f157b60ad",
+      "kind": "own-words",
+      "url": "https://alreporter.com/2023/11/16/wahl-plans-to-call-for-state-library-disaffiliation-from-ala",
+      "date": "2023-11",
+      "date_precision": "month",
+      "passage": "Libraries should be a place of leaning (sic), where we encourage uplifting content, and not a place that pushes a socialist and un-American political agenda.",
+      "note": "Quoted in Alabama Political Reporter, about library content and the American Library Association, as Alabama Public Library Service board member.",
+      "subjects": [
+        "library books",
+        "library content"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:04:28.585Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b74dd9af6e3c1359b4208a83f99d6dc4505849ceea67e27f75945f66d1ff8b79",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/alabama-libraries",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I really feel like the APLS board has done a good job listening to the public on the issue of the sexually-explicit material in children’s sections. We address concerns of parents and citizens across the state, and I really want the APLS to focus on new directions of reaching out to people and helping local libraries be more successful with their local communities",
+      "note": "Quoted in Alabama Reflector, about sexually explicit material in children's sections of libraries, as Alabama Public Library Service board member.",
+      "subjects": [
+        "library books for children",
+        "parents' concerns"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:04:28.946Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -424,6 +466,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.860Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Wahl\" Alabama Lieutenant Governor candidate questionnaire library book bans: finished",
+        "5 pages listed, 3 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

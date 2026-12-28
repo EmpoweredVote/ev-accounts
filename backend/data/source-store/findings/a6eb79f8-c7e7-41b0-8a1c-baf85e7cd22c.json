@@ -533,6 +533,28 @@
         "fetched_at": "2026-12-26T22:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8ae0980aba167d22ab179451c32e6ca173f86a6195a48ede37eb7247dc08621c",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/mary-keefe-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Right to Read. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Progressive Massachusetts 2026 questionnaire, answer on book removal in school and public libraries, as representative.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:43:06.243Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -648,6 +670,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mary Keefe\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "3 pages listed, 2 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

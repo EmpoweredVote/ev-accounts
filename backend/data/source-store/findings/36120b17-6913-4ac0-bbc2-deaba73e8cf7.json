@@ -1224,6 +1224,88 @@
           "sha256": "a6332be3049ac632e90d25f8500ce2d1c89da6567c5a5902eac64b295a405da6"
         }
       }
+    },
+    {
+      "id": "22f4630264c7b70ebfa7fc9b66f558a808c01bf7f6343c2e865710718c03a86a",
+      "kind": "own-words",
+      "url": "https://www.scag.gov/about-the-office/news/attorney-general-alan-wilson-fights-to-keep-inappropriate-material-out-of-public-schools/",
+      "date": "2025-12-22",
+      "date_precision": "day",
+      "passage": "The First Amendment does not compel public school libraries to stock their shelves with books containing graphic sexual material",
+      "note": "Attorney General's office news release on 21-state brief supporting a Florida school library law.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:54:39.312Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fe144947f330ee5a6e54a0ebb3991548855159e4c5098cd972e045c653a8639d",
+      "kind": "own-words",
+      "url": "https://www.scag.gov/about-the-office/news/attorney-general-alan-wilson-fights-to-keep-inappropriate-material-out-of-public-schools/",
+      "date": "2025-12-22",
+      "date_precision": "day",
+      "passage": "In fact, public school libraries should do all they can to protect their students from exposure to inappropriate material.",
+      "note": "Same news release, as Attorney General.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:54:39.312Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0772567e549665b28e0dc12febdf08caabe05c6ba2d35413fe6ab2a86ca1c617",
+      "kind": "own-words",
+      "url": "https://www.scag.gov/about-the-office/news/attorney-general-alan-wilson-supports-removing-inappropriate-material-from-library-shelves/",
+      "date": "2026-06-26",
+      "date_precision": "day",
+      "passage": "Books promoting gender transition have no business in children’s sections of libraries",
+      "note": "Attorney General's news release on Greenville County Library System removing materials.",
+      "subjects": [
+        "library books",
+        "children's section"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:17:28.500Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "20d13533e211ac832a1bb0000f477bbd66a9f9069bd208d67d0e038aba267535",
+      "kind": "own-words",
+      "url": "https://www.scag.gov/about-the-office/news/attorney-general-alan-wilson-supports-removing-inappropriate-material-from-library-shelves/",
+      "date": "2026-06-26",
+      "date_precision": "day",
+      "passage": "My office has continued to help our state libraries stay in alignment with state law and, as Attorney General, I will continue to ensure our children are not indoctrinated with woke ideology while parents are kept on the sideline.",
+      "note": "Same news release, as Attorney General.",
+      "subjects": [
+        "library books",
+        "parents"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:17:28.500Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1365,6 +1447,23 @@
       "found": 4,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Alan Wilson\" South Carolina Governor candidate questionnaire library book bans: finished",
+        "13 pages listed, 2 opened and read, 11 not opened (closed to our tools, gone or empty)",
+        "blocked: https://scdailygazette.com/2026/02/06/sexually-explicit-books-in-public-library-draw-gop-outrage-days-after-their-removal-from-shelves/ (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/24114/race/27677/election/1421 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/24114/race/33518/election/1484 (closed to us)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

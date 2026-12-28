@@ -120,6 +120,47 @@
           "sha256": "eda3ba983f302029a3bfb2534966c9252ddec3d5534d620267ccdddcf1d789c8"
         }
       }
+    },
+    {
+      "id": "d443e274a50c7d57860b52a34d9a7a5a2238d5db01ef7d716f370ae493b44fa6",
+      "kind": "own-words",
+      "url": "https://aaronkinsey.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Support policies that increase transparency around curriculum, library books, and school policies.",
+      "note": "Campaign site, on parental rights and library books, as State Board of Education candidate.",
+      "subjects": [
+        "library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:40:08.991Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4e89d447552c80257b3fd84a19a3f7c49ab9956d4d513ff3f9a2f1f8007c5228",
+      "kind": "own-words",
+      "url": "https://aaronkinsey.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Successfully battled radical leftist agendas by reforming curriculum guidelines and challenging librarian certification standards linked with the American Library Association.",
+      "note": "Campaign site, listing Kinsey's record on librarian certification standards, as State Board of Education chairman and candidate.",
+      "subjects": [
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:40:08.991Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -249,6 +290,21 @@
       "found": 0,
       "at": "2026-12-27T17:51:07.000Z",
       "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Aaron Kinsey\" Texas State Board of Education Member candidate questionnaire library book bans: finished",
+        "6 pages listed, 3 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/60412/race/11034/election/1214 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

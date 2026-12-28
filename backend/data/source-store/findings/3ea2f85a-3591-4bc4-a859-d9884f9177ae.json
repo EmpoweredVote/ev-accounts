@@ -257,6 +257,27 @@
           "sha256": "318545451d498bb38e54ba06db536536860f7e898c674c627918502d0a322e35"
         }
       }
+    },
+    {
+      "id": "470391c2b590ef26a46ccd61d417f24b37c36652ea98d26ae172bac39530b827",
+      "kind": "own-words",
+      "url": "https://online.flippingbook.com/view/833464637/33/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "My accomplishments include protecting girls’ sports (as per BP6145), ending COVID Mandates, exiting a non-transparent insurance provider, build- ing two schools debt-free, keeping boys & girls in their own bathrooms (as per BP6145), and creating a citizen library advisory group to make sure criminal- ly indecent content is not accessible in our school libraries and to also make sure age-appropriate books are located in their respected places.",
+      "note": "Alaska Miner Magazine, Fall 2024 legislature candidates guide, candidate statement about school library advisory group.",
+      "subjects": [
+        "school library books",
+        "library advisory group"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T03:26:27.056Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -420,6 +441,24 @@
       "found": 3,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Elexie Moore\" Alaska state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 5 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/82428/race/15043/election/1255 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/82428/race/27472/election/1416 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/82428/race/15043/election/1091 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/82428/race/34142/election/1493 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

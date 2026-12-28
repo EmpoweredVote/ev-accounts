@@ -1478,6 +1478,27 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fa10321fffc3ef5412c28cf1fb987c522702bcad8792b8fb9573cbe088178a34",
+      "kind": "own-words",
+      "url": "https://www.themainewire.com/2023/06/orono-democrat-compares-maine-republicans-to-nazis-for-wanting-porn-books-out-of-schools/",
+      "date": "2023-06",
+      "date_precision": "month",
+      "passage": "So the books being banned and challenged around the nation are often written by marginalized people, and students in clubs that would read them, or in classes, may have the– this may be the only way to learn about diversity,",
+      "note": "The Maine Wire, quoted in House debate on a bill to rate school library books, as representative.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:44:00.997Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1609,6 +1630,20 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Laurie Osher\" Maine state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 2 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

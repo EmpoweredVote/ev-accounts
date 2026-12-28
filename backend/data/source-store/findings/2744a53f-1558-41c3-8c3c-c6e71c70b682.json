@@ -1221,6 +1221,28 @@
           "sha256": "9a02da67f96bfb345152f27456a40412340ac45bd13237c6ee7f8bccd36d5cee"
         }
       }
+    },
+    {
+      "id": "7285fd63a5c26ae0f1ff2a75c2ee5060ff61e2fe2afbac5fe1cd8cb1f3e1f6e5",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/40-John-Marty.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We should oppose book bans and protect teachers and librarians who are punished for trying to give students a good education. Interference from parents, based on ideological opposition to anything that they don't like, undercuts our education system.",
+      "note": "Education Minnesota legislative screening questionnaire (edmnvotes.org), Q16 answer on freedom to read, as senator.",
+      "subjects": [
+        "book bans",
+        "librarians",
+        "parents"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:41.343Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1373,6 +1395,22 @@
       "found": 3,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Marty\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/50498/race/12116/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/50498/race/11396/election/801 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

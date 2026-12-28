@@ -444,6 +444,71 @@
           "sha256": "a79f8aa01cbdf61b53386baa94d62e6cf2ff1a7808a932e2d57da5bd3c04e609"
         }
       }
+    },
+    {
+      "id": "300574df0907f17253479793f271492c0028d35849c72f683e6351b99fa0fcd2",
+      "kind": "own-words",
+      "url": "https://willbrownsberger.com/category/justice-2/freedom-of-speech/",
+      "date": "2025-11-14",
+      "date_precision": "day",
+      "passage": "Yesterday the senate passed An Act Regarding Free Expression, protecting our freedom to read.",
+      "note": "Summary line of Brownsberger's post 'Freedom to Read' on willbrownsberger.com, as senator.",
+      "subjects": [
+        "freedom to read",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:13.845Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2fe092d71285dfc9e18b036332093a850da8d45610f394b760d11186d478a637",
+      "kind": "own-words",
+      "url": "https://willbrownsberger.com/anti-book-ban-bill-sent-to-governor/",
+      "date": "2026-08-12",
+      "date_precision": "day",
+      "passage": "Below is an official press release from July 31 announcing the final passage of legislation to protect librarians in public schools and public libraries from harassment by people intent on censorship.",
+      "note": "Post on willbrownsberger.com about the anti-book ban bill signed into law, as senator.",
+      "subjects": [
+        "school library books",
+        "censorship",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:11.589Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7e0fa691ccaf49e088647f94b755fe2bd3bd49512bc4d98c57a07346a59add16",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/will-brownsberger-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Right to Read. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Progressive Massachusetts 2026 questionnaire, Brownsberger's answer on legislation about book removal in public and school libraries, as senator.",
+      "subjects": [
+        "school library books",
+        "book removal",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:08.812Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -571,6 +636,21 @@
       "found": 1,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"William Brownsberger\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "4 pages listed, 3 opened and read, 1 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.foxnews.com/media/massachusetts-democrats-push-new-rules-limit-ability-challenge-explicit-library-books-critics-say (NOT OPENED bars Claude by name)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

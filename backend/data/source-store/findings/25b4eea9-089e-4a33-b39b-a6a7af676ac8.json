@@ -932,6 +932,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9f05e963d4a13016737e0fdd4bd7a037edab30fe506c27941d7a790089db9c07",
+      "kind": "own-words",
+      "url": "https://inkfreenews.com/2023/04/28/lawmaker-calls-school-book-ban-bill-a-joke",
+      "date": "2023-04-28",
+      "date_precision": "day",
+      "passage": "In the end, they’re going to be presented with decision-making that they already do on books that might be problematic to begin with. The whole thing is a bit of a joke.",
+      "note": "InkFreeNews.com, as state representative, on House Bill 1447 and school library book review.",
+      "subjects": [
+        "school library books",
+        "book review"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:30:17.323Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0c84729c69a5a7ff2ff6720f6cf1e2e8002a4c9c918f1e0cb39e3a4ce2e78925",
+      "kind": "own-words",
+      "url": "https://inkfreenews.com/2023/04/28/lawmaker-calls-school-book-ban-bill-a-joke",
+      "date": "2023-04-28",
+      "date_precision": "day",
+      "passage": "It will further guarantee that there will be an endless stream of circuses in school board meetings going forward from here",
+      "note": "InkFreeNews.com, as state representative, on House Bill 1447 and school library books.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:30:17.323Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1134,6 +1175,23 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ryan Dvorak\" Indiana state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 1 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.publicnewsservice.org/2023-04-28/education/in-lawmaker-calls-school-book-ban-bill-a-joke/a84248-1 (thin)",
+        "blocked: https://ivoterguide.com/candidate/29484/race/4891/election/480 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29484/race/30657/election/1456 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

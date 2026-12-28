@@ -109,6 +109,27 @@
         "fetched_at": "2026-12-27T16:57:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5db882deda2f1441cb9e4bf5f660951ec2d1306f9ad6367abc66234f2e0af041",
+      "kind": "own-words",
+      "url": "https://chalkbeat.org/detroit/2023/6/14/23761385/michigan-board-of-education-book-bans-library-civil-rights",
+      "date": "2023-06-14",
+      "date_precision": "day",
+      "passage": "I would like to make sure that it’s clear — that it is in here — that at least we can go on record and say that there is a level where certain books or certain materials should not be available in schools to students in any grade,",
+      "note": "Said at the State Board of Education meeting, reported by Chalkbeat Detroit, about books in schools, as board member.",
+      "subjects": [
+        "school library books",
+        "content limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:02:30.098Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -200,6 +221,20 @@
       "found": 0,
       "at": "2026-12-24T00:35:53.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tom McMillin\" Michigan State Board of Education Member candidate questionnaire library book bans: finished",
+        "8 pages listed, 6 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

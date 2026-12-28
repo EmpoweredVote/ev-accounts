@@ -1244,6 +1244,49 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "aa12049656f3c99bcf86b3369109cf5f93c1d8267d5385b98905bab31acade6d",
+      "kind": "own-words",
+      "url": "https://edmnvotes.org/wp-content/uploads/2024/09/46B-Cheryl-Youakim.pdf",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "Most educators believe students should have access to a wide range of age-appropriate books that include relatable characters and situations that reflect the diversity of Minnesota families. However, certain politicians and big money groups are trying to remove books from school libraries across America, particularly books with LGBTQ+ characters or those that deal with racism in America. How should Minnesota protect its students’ freedom to read? I supported the ban on box bans this session.",
+      "note": "Education Minnesota 2024 candidate endorsement questionnaire, answer on students' freedom to read, as candidate.",
+      "subjects": [
+        "book bans",
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:50:56.264Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "83e0971e3c8db5817c6dcfeb4c2005104a9dfa482c23b6f0b714364c5568e5ea",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/46B-Cheryl-Youakim.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "How should Minnesota protect its students' freedom to read? It is essential to our student's education have access to curriculum that reflects all of our communities. This leads to a well-rounded education.",
+      "note": "Education Minnesota legislative screening questionnaire (edmnvotes.org), printed Q16 on freedom to read with candidate's answer, as candidate.",
+      "subjects": [
+        "freedom to read",
+        "school materials"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:04.219Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1379,6 +1422,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cheryl Youakim\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46584/race/12237/election/1249 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

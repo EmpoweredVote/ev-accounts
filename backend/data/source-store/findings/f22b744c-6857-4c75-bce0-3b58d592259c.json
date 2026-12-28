@@ -267,6 +267,69 @@
           "sha256": "a04fc519141c9cec655bc9c2f7c843b1e1c1b2eeec961e92f4e16bd7523e8aef"
         }
       }
+    },
+    {
+      "id": "a2b939c068243e4037e2097d3fbf035d1feea9d97f3c21d602a1e94908042ec0",
+      "kind": "own-words",
+      "url": "https://www.ctpublic.org/news/2023-10-03/ct-librarians-encourage-reading-banned-books-its-the-freedom-of-choice",
+      "date": "2023-10-03",
+      "date_precision": "day",
+      "passage": "We've seen this growing trend of challengers looking to limit our freedom to read,",
+      "note": "Quoted by Connecticut Public Radio at New Haven Free Public Library during Banned Books Week, as Lieutenant Governor, on book challenges.",
+      "subjects": [
+        "book challenges",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:02:05.471Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0f486bce4c6602be11b3dec13d2aa1b252c25b3be65dcd768ca535297428a5de",
+      "kind": "own-words",
+      "url": "https://www.ctpublic.org/news/2025-10-09/ct-observes-banned-books-week-amid-book-censorship-attempts-and-new-state-law",
+      "date": "2025-10-09",
+      "date_precision": "day",
+      "passage": "Books have so much to teach us, and we have to keep our minds open to new ideas and new opportunities, and to do that, we have to keep our library shelves open as well.",
+      "note": "Quoted by Connecticut Public Radio at Hartford Public Library during Banned Books Week, as Lieutenant Governor, on keeping library shelves open.",
+      "subjects": [
+        "library books",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:02:02.624Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ad6fce2758a14d76b0dfdb8f7ce2ef85c73ebbc18a19da17e78e0bba8a42c201",
+      "kind": "own-words",
+      "url": "https://www.ctpublic.org/news/2025-10-09/ct-observes-banned-books-week-amid-book-censorship-attempts-and-new-state-law",
+      "date": "2025-10-09",
+      "date_precision": "day",
+      "passage": "We have to stand up to defend the freedom to read and learn and be our true selves without fear,",
+      "note": "Quoted by Connecticut Public Radio at Hartford Public Library during Banned Books Week, as Lieutenant Governor, on book bans.",
+      "subjects": [
+        "freedom to read",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:02:02.624Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -379,6 +442,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Susan Bysiewicz\" Connecticut Lieutenant Governor candidate questionnaire library book bans: finished",
+        "8 pages listed, 8 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

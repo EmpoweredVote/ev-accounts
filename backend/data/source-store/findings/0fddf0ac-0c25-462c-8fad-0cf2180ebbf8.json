@@ -145,6 +145,28 @@
           "sha256": "0ac6aa1b8cf8837f3d3cb27cc58e007d5c67af603c521b138853a3810c8a9a43"
         }
       }
+    },
+    {
+      "id": "d50071c9b778bbfbd51b0391a7950ef24605fd6ca52f546dbf4234e392872679",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/persis-yu-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Right to Read. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Answer on the Progressive Massachusetts 2026 legislative endorsement questionnaire, on book removal in school and public libraries.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:42:51.844Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -266,6 +288,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.844Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Persis Yu\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "2 pages listed, 2 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

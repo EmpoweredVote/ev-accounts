@@ -5208,6 +5208,27 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "0b00f9e48f7210d33ec0b2675aa76438ad641fb9332235b34040b97875652a44",
+      "kind": "own-words",
+      "url": "https://sd21.senate.ca.gov/news/2023/june/thurmond-and-limon-call-textbook-publishers-safeguard-access-diversity-and-equity",
+      "date": "2023-06-12",
+      "date_precision": "day",
+      "passage": "As our nation grapples with book bans and literary exclusions, it is critical that we ensure California students have access to information that is reflective of a more complete history and broader representation",
+      "note": "Senate office press release on task force with State Superintendent, on student access to books and materials, as senator.",
+      "subjects": [
+        "book bans",
+        "student access to information"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:16:58.829Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -5420,6 +5441,20 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Monique Limón\" California state senator candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

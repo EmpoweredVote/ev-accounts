@@ -121,6 +121,28 @@
           "sha256": "72306482ea8beb4f51d1a007b1613bdb22f5efd935b07d0ef236222f7b272b4b"
         }
       }
+    },
+    {
+      "id": "0c6d62d942410c21f4bf15593b0e336adbddfa9bcbb26bb9d9a00751b24dc8ca",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/leila-migliorelli-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Answer on the Progressive Massachusetts 2026 legislative endorsement questionnaire, Right to Read question.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:43:33.222Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -236,6 +258,22 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.857Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Leila Bhatti Migliorelli\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "3 pages listed, 1 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.boston.com/news/books/2026/06/26/massachusetts-house-passes-bill-safeguarding-libraries-from-book-bans/ (NOT OPENED bars Claude by name)",
+        "blocked: https://www.wbur.org/news/2026/08/11/massachuseets-library-book-ban-law (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

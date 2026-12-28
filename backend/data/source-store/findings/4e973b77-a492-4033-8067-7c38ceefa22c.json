@@ -303,6 +303,27 @@
           "sha256": "ec2efd1ed8370180cd6b5c4fd2a51b8f8c4dfe8e8073a5e1c63c23a658b644ef"
         }
       }
+    },
+    {
+      "id": "50d6bb58c2018830154da797f0cd9e8f1a0d6138770aad51f95f1fc4a6e383c0",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/64A-Meg-Luger-Nikolai.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Minnesota can strengthen its anti-book banning law to create penalties for book bans or shadow book bans so that there is a financial deterrent to reducing student access to reading materials. Right now, the law does create a mechanism for challenging bad choices on the part of school boards, but it should include financial disincentives (apart from just the cost of litigation). Secondly, the state should require districts to invest in libraries at all levels of education.",
+      "note": "Answer to Q16 on freedom to read, Minnesota Legislative Screening questionnaire (edmnvotes.org), as candidate for House District 64A.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:17.813Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -488,6 +509,20 @@
       "found": 0,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Meg Luger-Nikolai\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

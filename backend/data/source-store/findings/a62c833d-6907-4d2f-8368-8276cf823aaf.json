@@ -97,6 +97,28 @@
           "sha256": "34492a19e8c76ee43eef83678e5524ee234abc89fb8764b3981959fd213c6cec"
         }
       }
+    },
+    {
+      "id": "7cf4874d3adcc1206201c3f253f7edc8c32b1d4acdc48a0e8207bba7babb782d",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/ravi-simon-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Right to Read. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Answer on the Progressive Massachusetts 2026 legislative endorsement questionnaire, on book removal in school and public libraries.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:44:21.265Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -208,6 +230,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.844Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ravi Simon\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 3 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

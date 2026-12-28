@@ -72,6 +72,27 @@
           "sha256": "b66a15a9cb97a2e09f12bed3177e96d29541f517865c9b8f1fc25c9f89f78314"
         }
       }
+    },
+    {
+      "id": "16c67e698d7619da885a9059050c8bcb006ceba9974e3f32695609d2f4816f15",
+      "kind": "own-words",
+      "url": "https://chalkbeat.org/detroit/2023/6/14/23761385/michigan-board-of-education-book-bans-library-civil-rights",
+      "date": "2023-06-14",
+      "date_precision": "day",
+      "passage": "For some parents, they may not be ready for their children to read about some of those things, and that’s fine. We’re not trying to make decisions for their children, but we’re not trying to ban books from everybody.",
+      "note": "Said at the State Board of Education meeting, reported by Chalkbeat Detroit, about parents and book bans, as board co-vice president.",
+      "subjects": [
+        "parents' say",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:02:30.098Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -161,6 +182,21 @@
       "found": 1,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tiffany Tilley\" Michigan State Board of Education Member candidate questionnaire library book bans: finished",
+        "10 pages listed, 5 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/96823/race/31114/election/1460 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -777,6 +777,26 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "a67115a7ef898e35b27c833a25638b12d7ceacb8fde8e52a1bb7ef62ee33b9ea",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/47-Amanda-Hemmingsen-Jaeger.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I am proud that I helped pass legislation to ban book bans. Teaching should be inclusive, and led by educators who know the best practices for teaching age-appropriate material.",
+      "note": "Education Minnesota legislative screening questionnaire (edmnvotes.org), Q16 answer on freedom to read, as senator.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:06.690Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -912,6 +932,24 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amanda Hemmingsen-Jaeger\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/74257/race/34354/election/1498 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/74257/race/12202/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/74257/race/12202/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/74257/race/23512/election/1336 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

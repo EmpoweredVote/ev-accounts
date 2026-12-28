@@ -1,6 +1,27 @@
 {
   "politician_id": "bdedf1d3-a86e-4ac6-8cda-40748ff76b1c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "15e4c7bb662d4bfa5eddaa2e8de55fcb45e6e508b9728ba84b1af75884236cde",
+      "kind": "own-words",
+      "url": "https://ilana4regent.com/priorities/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We are in the fight of our lives to protect public education — from book bans, political interference, rising costs, and those trying to turn our classrooms into battlegrounds.",
+      "note": "Campaign site for CU Regent, priorities page; book bans in general.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T21:46:57.957Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -117,6 +138,21 @@
       "found": 0,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ilana Spiegel\" Colorado University of Regent candidate questionnaire library book bans: finished",
+        "8 pages listed, 4 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/95407/race/32773/election/1475 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

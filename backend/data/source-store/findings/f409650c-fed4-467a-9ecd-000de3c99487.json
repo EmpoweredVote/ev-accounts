@@ -931,6 +931,27 @@
           "sha256": "9193e749f558654be859148e59a4eef96c587d7a43bdaeb3c1ff683860cad785"
         }
       }
+    },
+    {
+      "id": "d87f55c15069af65176c833eb4d9195dde3259cc799b63b3f6cc21574722423a",
+      "kind": "own-words",
+      "url": "https://edmnvotes.org/wp-content/uploads/2024/09/48B-Lucy-Rehm.pdf",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "I believe that any attempt to ban age-appropriate literature in schools is inappropriate. All students should have access to such materials at school and this material should reflect the world around them.",
+      "note": "Answer on the 2024 Education Minnesota candidate endorsement questionnaire (edmnvotes.org), as candidate, about students' freedom to read.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:49:52.932Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1082,6 +1103,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lucy Rehm\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 2 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/74260/race/12205/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/74260/race/34488/election/1498 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

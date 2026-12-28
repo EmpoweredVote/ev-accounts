@@ -732,6 +732,69 @@
           "sha256": "311ab5dfd5a991bd738e510e3bd090b011293779acf05b6baf4401a97d09933b"
         }
       }
+    },
+    {
+      "id": "44d7257d82afef0ee2a899bc4bd78b4462ae4744fb7c963a135d54ca0b494b2f",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/61-Scott-Dibble.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Students, parents, educators, and librarians should all have a voice in the process, but any challenges to library materials should be handled through transparent, educationally grounded review procedures rather than blanket bans or censorship.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for Senate District 61.",
+      "subjects": [
+        "book challenges",
+        "review process",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:35:38.990Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b379743caf080225f0d020c2adf560170c067d170142a0979d3d4e848ead2c51",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/61-Scott-Dibble.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I am deeply concerned by efforts to remove books for political or ideological reasons, particularly when those efforts disproportionately target books featuring LGBTQ+ characters, people of color, or honest discussions of our nation's history. Decisions about library collections should be guided by educators, librarians, and age-appropriate professional standards—not by political pressure campaigns or outside interest groups seeking to restrict what students can read.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for Senate District 61.",
+      "subjects": [
+        "book removal",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:35:38.990Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f8870e1e912081733aa416c9570aa43114ca32771d7b71d7b18fa7499bc132b8",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/61-Scott-Dibble.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Minnesota has taken important steps to protect the freedom to read, and I support maintaining and strengthening those protections.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for Senate District 61.",
+      "subjects": [
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:35:38.990Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -882,6 +945,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"D. Scott Dibble\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

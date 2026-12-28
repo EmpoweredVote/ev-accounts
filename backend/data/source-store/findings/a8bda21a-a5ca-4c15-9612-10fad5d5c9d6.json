@@ -2011,6 +2011,48 @@
           "sha256": "89eba99f6f9f80371db903240fc9c5e31b0093625bc90d71dfbfd5fe8f86eed7"
         }
       }
+    },
+    {
+      "id": "2e2d947995b671570cdb7bfb91bc73363296c7a47449f6f854a01114ea9ea256",
+      "kind": "own-words",
+      "url": "https://uproxx.com/viral/ted-cruz-explicit-pornography-books-tweet",
+      "date": "2022-02-11",
+      "date_precision": "day",
+      "passage": "I don’t believe schools should be teaching explicit pornography to kids and advocates on the left that want schools to teach explicit pornography to kids are far out of the mainstream",
+      "note": "Quoted in Uproxx (citing Insider), as U.S. Senator, on explicit books in schools.",
+      "subjects": [
+        "school books",
+        "explicit content"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:34:20.296Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c354425b8e0d5acb71c4969d7ac643558c31ca72c8e7c2c8cc12a04e57b64bf8",
+      "kind": "own-words",
+      "url": "https://uproxx.com/viral/ted-cruz-explicit-pornography-books-tweet",
+      "date": "2022-02-11",
+      "date_precision": "day",
+      "passage": "I think most moms and most dads don’t want their elementary school teaching pornography to their children.",
+      "note": "Quoted in Uproxx (citing Insider), as U.S. Senator, on explicit books in schools and parents' wishes.",
+      "subjects": [
+        "school books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:34:20.296Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2123,6 +2165,20 @@
       "found": 5,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ted Cruz\" Texas U.S. Senate candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -539,6 +539,69 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "85ad55deaccf0875a0fea48acbe1064bdad7f4984138e53c3719bf532a6be96a",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/kansas-gop-senator-demands-immediate-removal-of-gender-queer-book-from-school-library/",
+      "date": "2022-04-18",
+      "date_precision": "day",
+      "passage": "In this case, this book has gone too far, and I pray he takes action for its removal.",
+      "note": "Kansas Reflector via Raw Story, as state senator, on the book \"Gender Queer\" in a school library.",
+      "subjects": [
+        "school library books",
+        "book removal"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:31:10.171Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "af89a6e3334fc404361ded2941c86fb1fa4c00eb0dff74dc5012793c569ca64d",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/kansas-gop-senator-demands-immediate-removal-of-gender-queer-book-from-school-library/",
+      "date": "2022-04-18",
+      "date_precision": "day",
+      "passage": "I am addressing this because the content, whether heterosexual or homosexual, is inappropriate",
+      "note": "Kansas Reflector via Raw Story, as state senator, on the book \"Gender Queer\" in a school library.",
+      "subjects": [
+        "school library books",
+        "book removal"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:31:10.171Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b6f657bb9d8270350d751737c932ee13003dc870cd25da6c9ac82a44176a7c6a",
+      "kind": "own-words",
+      "url": "https://www2.ljworld.com/opinion/2022/apr/23/opinion-politics-shouldnt-lead-to-book-banning/",
+      "date": "2022-04-23",
+      "date_precision": "day",
+      "passage": "As a Senator who represents the 19th district of Kansas, I’m calling on USD 450 to remove the book from its library",
+      "note": "Lawrence Journal-World opinion column quoting Kloos's Facebook page, as state senator, on a book in a school library.",
+      "subjects": [
+        "school library books",
+        "book removal"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:31:14.301Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -748,6 +811,23 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rick Kloos\" Kansas state senator candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://patch.com/kansas/across-ks/amp/30593464/kansas-gop-senator-demands-immediate-removal-of-gender-queer-book-from-school-library (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/54685/race/12227/election/797 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54685/race/12227/election/685 (closed to us)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

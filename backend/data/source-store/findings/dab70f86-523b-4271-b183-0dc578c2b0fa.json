@@ -625,6 +625,26 @@
           "sha256": "c1c72fb7c44ca3f0cd844742d23d692571211215f645806267cf69c9acc44e43"
         }
       }
+    },
+    {
+      "id": "26111ced074ad8fba7e0b9213f0e0ca89203fafac7f64f56e3b18a66dc5c06b5",
+      "kind": "own-words",
+      "url": "https://www.alabamaag.gov/wp-content/uploads/2025/12/2025.12.18-Amicus-Br.-Penguin-Random-House-v.-Gibson-File-Stamped-Version.pdf",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "passage": "The Free Speech Clause has no application when States and their political subdivisions make editorial choices about what materials to include and what materials to omit from public-school libraries.",
+      "note": "Court brief of 21 state attorneys general for a Florida law that bars school libraries from having books that describe sex acts. The brief argues what the First Amendment allows. Signed paper, as attorney general. Signed paper.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:39.734Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -748,6 +768,21 @@
       "found": 3,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kris Kobach\" Kansas Attorney General candidate questionnaire library book bans: finished",
+        "12 pages listed, 4 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/54939/race/31725/election/1468 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

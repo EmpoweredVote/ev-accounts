@@ -122,6 +122,27 @@
           "sha256": "934eca795f1ddc070e2cf3d7426d00c9f8b5fd37855025a829e0be19c409b1f8"
         }
       }
+    },
+    {
+      "id": "922462a25129129eaf284ef4af03c261f24ee3c488b2346b532c02f77575d4ed",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/will-mbah-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of color. Would you oppose such book-banning efforts if they occurred in your city? YES / NO My kids are avid readers with a wide variety of interest and curiosity.",
+      "note": "Answer on the Progressive Massachusetts 2025 municipal questionnaire (Somerville City Council), on book-banning efforts.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:42:44.928Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -242,6 +263,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.842Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Will Mbah\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

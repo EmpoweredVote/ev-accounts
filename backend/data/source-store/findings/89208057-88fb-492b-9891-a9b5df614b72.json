@@ -1,6 +1,49 @@
 {
   "politician_id": "89208057-88fb-492b-9891-a9b5df614b72",
-  "findings": [],
+  "findings": [
+    {
+      "id": "51407a7a1c7678a09d2e3f705554ecd9e76ae3e84a8bf7293f51727c16724757",
+      "kind": "own-words",
+      "url": "https://dianeravitch.net/2023/06/15/michigan-state-board-of-education-passes-resolution-supporting-freedom-to-read",
+      "date": "2023-06",
+      "date_precision": "month",
+      "passage": "Proud to introduce the “Freedom to Read” resolution yesterday. The State Board of Education respects the professional judgement of teachers and librarians when it comes to selecting learning materials that support the curriculum in their classrooms, and respects the rights of parents and caregivers to determine the developmental appropriateness of books and other materials for their children.",
+      "note": "Message sent to Diane Ravitch's blog about the Freedom to Read resolution Robinson introduced at the Michigan State Board of Education, as board member.",
+      "subjects": [
+        "freedom to read",
+        "librarians",
+        "parents"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:53.710Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7dae8b46baf2e262acc78f62310b7212a813ed43f29c6ccef07d15eabd2b7c38",
+      "kind": "own-words",
+      "url": "https://dianeravitch.net/2023/06/15/michigan-state-board-of-education-passes-resolution-supporting-freedom-to-read",
+      "date": "2023-06",
+      "date_precision": "month",
+      "passage": "“Closer to home, the Michigan Civil Rights Commission has asked the Attorney General for an official legal ruling on book banning as discrimination in respect to the Elliott Larsen Civil Rights Act that has expanded to include…LGBTQ+ communities,” Robinson said.",
+      "note": "Quoted in a report on the Michigan State Board of Education meeting adopting the Freedom to Read resolution, as board member.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:53.710Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -100,6 +143,21 @@
       "found": 0,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mitchell Robinson\" Michigan State Board of Education Member candidate questionnaire library book bans: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/74307/race/18410/election/976 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

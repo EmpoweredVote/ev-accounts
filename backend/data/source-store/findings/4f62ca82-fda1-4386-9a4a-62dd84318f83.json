@@ -1848,6 +1848,68 @@
           "sha256": "c47f419552d9e785181fe0dbe4a9227f243565ddf724756aa1aff9de03ae2030"
         }
       }
+    },
+    {
+      "id": "ef8d7ae13f068e404b7d9b10c4a99d8b91a161236f0c487df05032a7a289e5e9",
+      "kind": "own-words",
+      "url": "https://www2.cbn.com/news/us/dont-give-inch-gop-senators-read-sex-scenes-youth-books-make-their-point",
+      "date": "2023-09-13",
+      "date_precision": "day",
+      "passage": "This is not a ban. This is about schools deciding what's appropriate for school children, and sexually explicit, obscene, pornographic material isn't appropriate and many parents are legitimately concerned about that,",
+      "note": "CBN News report on Senate Judiciary Committee hearing on book bans, as U.S. Senator, about books in schools.",
+      "subjects": [
+        "school library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:02:34.546Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "568a1eddd9dd149438a4fb065217582e4278570a076c2ec14e2b8021f8b3ca0b",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50730818/mike-lee-says-books-arent-being-banned-slams-pornographic-material-in-school-libraries",
+      "date": "2023-09-15",
+      "date_precision": "day",
+      "passage": "No one here has banned any book; you can still get these books anywhere you want them,",
+      "note": "KSL.com report on Senate Judiciary Committee hearing on book bans, as U.S. Senator, about books in school libraries.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:02:29.630Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "30c8ec3d3b38dde5523d0613c5ffe0e8fcfaa1ccd770905fd762384b95d5c76b",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50730818/mike-lee-says-books-arent-being-banned-slams-pornographic-material-in-school-libraries",
+      "date": "2023-09-15",
+      "date_precision": "day",
+      "passage": "The question isn't whether to ban them, the question is whether they should be included in curriculum or in a school library.",
+      "note": "KSL.com report on Senate Judiciary Committee hearing on book bans, as U.S. Senator, about which books belong in school libraries.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:02:29.630Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1899,6 +1961,21 @@
       "found": 3,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Lee\" Utah U.S. Senate school library books book ban: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://lailluminator.com/2023/09/12/u-s-senate-judiciary-republicans-book-bans-arent-bans/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

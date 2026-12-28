@@ -347,6 +347,49 @@
           "sha256": "677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda"
         }
       }
+    },
+    {
+      "id": "ffc00f46296d4ee8955397106cace46438475e986196c9285e983f981b253eef",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/62-Omar-Fateh.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I believe that our incredible librarians and teachers have a good sense of what belongs in our public school libraries, and I trust them to do their jobs and adjudicate the texts they bring into our schools and libraries. One idea, is that parents who may take issue with certain texts or selections could bring their concerns to a panel for discussion. The State of Minnesota could require districts to have hearing panels composed of a combination of teachers and parents, evaluating the appropriateness of certain books that certain stakeholders may take issue with, and at what age those are appropriate or not.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for Senate District 62.",
+      "subjects": [
+        "book challenges",
+        "review panel",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:02.763Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c3e577aadd44d28ae39be3840e20006ee35e648bcff452ab3cd15f133f7a37cc",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/62-Omar-Fateh.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I believe that when big monied groups seek to apply pressure onto administrations to ban texts, districts, administrators, and school boards should not be allowed to ban books outright unless there is a fair hearing and there is a process.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for Senate District 62.",
+      "subjects": [
+        "book bans",
+        "review process"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:02.763Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -499,6 +542,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Omar Fateh\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 5 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/56639/race/11392/election/801 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56639/race/11392/election/981 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

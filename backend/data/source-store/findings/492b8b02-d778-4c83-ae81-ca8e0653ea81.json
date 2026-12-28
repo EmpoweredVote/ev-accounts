@@ -121,6 +121,28 @@
           "sha256": "f7f94be00ea3a30aabc01c15875ef9393b43c9d85a6a04c48a6137f703515e88"
         }
       }
+    },
+    {
+      "id": "a2c0fa70cec4800198c6176ccc814dbb12805864c70efac348751aa39a4d01ea",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/lora-wondolowski-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Right to Read. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Answer on the Progressive Massachusetts 2026 legislative endorsement questionnaire, on book removal in school and public libraries.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:43:57.494Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -235,6 +257,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.855Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lora Wondolowski\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "2 pages listed, 2 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

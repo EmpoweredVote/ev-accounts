@@ -449,6 +449,27 @@
           "sha256": "677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda"
         }
       }
+    },
+    {
+      "id": "85ec8dc85dd871144a2265d36734c0fd5156f27b1e834bcc78b3dfefe1496ce7",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=285",
+      "date": "2025-11",
+      "date_precision": "month",
+      "passage": "Protecting the integrity of free speech and expression is so important in a democracy, and in recognition of that, I am so grateful to have had the opportunity to work with my colleagues and stakeholders from all over Massachusetts to quickly move this bill favorably from committee and onto the Senate floor today.",
+      "note": "Quoted in Massachusetts Senate press release on Senate passage of S.2696 (library books bill), as Senate Chair of the Joint Committee on Tourism, Arts and Cultural Development.",
+      "subjects": [
+        "library books",
+        "free expression"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:35.226Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -567,6 +588,21 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Paul Mark\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 4 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.mass.gov/news/governor-healey-signs-freedom-to-read-law-keeping-book-bans-out-of-massachusetts-schools-and-libraries (NOT OPENED not readable)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
   "politician_id": "aa6f9287-98eb-458f-a5af-05b5110009f8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "34a0c6b87d663fb79c37c6f9d4b12c3d3af4763ebf4993722a79dc05c542c019",
+      "kind": "own-words",
+      "url": "https://mattpostformd.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Strengthen protections against book bans by requiring officials to certify they have read the books they seek to remove and making the decisions of librarian-and-parent review committees final",
+      "note": "Campaign website (mattpostformd.com), policy list on book bans and review committees, as candidate.",
+      "subjects": [
+        "book bans",
+        "review committees"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T03:28:14.946Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -125,6 +147,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.861Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Matt Post\" Maryland state representative candidate questionnaire library book bans: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

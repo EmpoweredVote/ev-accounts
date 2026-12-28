@@ -2052,6 +2052,67 @@
           "sha256": "087a306054db98af26c4edb5d0070198a335c1611a6854e268ff324c3e909e2b"
         }
       }
+    },
+    {
+      "id": "1262c8a044e6d0a6fd6c8f3d8ecd907f3e7e627ce0205e20b6b43069d38809bd",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-06-15/html/CREC-2023-06-15-pt1-PgS2118-3.htm",
+      "date": "2023-06-15",
+      "date_precision": "day",
+      "passage": "Far-right legislators are happy to ignore the First Amendment to ban books and keep kids away from their entirely made-up danger of drag shows;",
+      "note": "Senate speech.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:57:34.759Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "79f7de52106c3b5fb1b1abdeafbe346b475876ce8d8898f901622756c3697bdc",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-06-15/html/CREC-2023-06-15-pt1-PgS2118-3.htm",
+      "date": "2023-06-15",
+      "date_precision": "day",
+      "passage": "One school district in Florida even banned a kids' book about a penguin--a penguin--with two dads.",
+      "note": "Senate speech.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:57:34.759Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a0aa57ea7dd1dbc6feb110fa159f11d18161cd34b7c322f1cef933bb5511d384",
+      "kind": "own-words",
+      "url": "https://www.collins.senate.gov/newsroom/senators-collins-and-murray-statement-on-new-college-of-florida-discarding-nine-and-counting",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We stand against the senseless banning of books. Such actions go against our constitutional values and the idea that our universities should be places where the freedom of speech is allowed to flourish and perspectives of all kinds are heard.",
+      "note": "Joint statement with Sen. Collins on Collins Senate site, about New College of Florida discarding a book from its collection (college, not school library).",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:50.491Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2144,6 +2205,20 @@
       "found": 5,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Patty Murray\" Washington U.S. Senate school library books book ban: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

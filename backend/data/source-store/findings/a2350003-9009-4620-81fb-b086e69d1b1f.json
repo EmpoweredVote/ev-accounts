@@ -146,6 +146,27 @@
           "sha256": "538264464fcb4fc71e77408e0f8adbc104c369c24275138ab256b7c3dd7ea8bf"
         }
       }
+    },
+    {
+      "id": "eb74b8d8f502cfbbdbaff3b00060141ddc8e34b8c8b298d5a7fece9e82e0c668",
+      "kind": "own-words",
+      "url": "https://mea.org/?p=16197",
+      "date": "2022-06-01",
+      "date_precision": "day",
+      "passage": "“What I want known is that when members of the board push back on this rhetoric and propaganda, we carry the voices of parents who are opposed to this behavior,” Pugh said. “We hear from parents who see this national agenda for what it is, and we take up the fight along with them.”",
+      "note": "MEA Voice, on the State Board debate over resolutions about library book challenges, as board vice president.",
+      "subjects": [
+        "book challenges",
+        "parents"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:03:49.440Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -232,6 +253,21 @@
       "found": 0,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Pamela Pugh\" Michigan State Board of Education Member candidate questionnaire library book bans: finished",
+        "9 pages listed, 4 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/74303/race/18410/election/976 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

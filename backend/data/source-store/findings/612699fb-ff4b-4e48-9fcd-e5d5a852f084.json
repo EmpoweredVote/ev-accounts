@@ -24,6 +24,48 @@
           "sha256": "892c4399fdc61d9b73b5e4b821057f4c2899075f3e61d4231106dad5813c74a8"
         }
       }
+    },
+    {
+      "id": "41662168de1310af8132ae95e30d78958476b7b95660f28010657a494bec0be8",
+      "kind": "own-words",
+      "url": "https://hamawyfornj.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will stand against politically motivated attacks on journalists, frivolous lawsuits designed to silence media outlets, book bans in our schools and libraries, and laws that criminalize peaceful protest.",
+      "note": "Campaign site priorities page, on free speech and book bans in schools and libraries, as candidate for U.S. House.",
+      "subjects": [
+        "book bans",
+        "school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-27T20:22:46.794Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8ea85d70de862b2b77d4892d24ac2e07969d6286aee4b8df0bfd6814525c3ea2",
+      "kind": "own-words",
+      "url": "https://hamawyfornj.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will fight to restore and increase funding and fight back against book bans and censorship.",
+      "note": "Campaign site priorities page, on academic freedom and book bans, as candidate for U.S. House.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-27T20:22:46.794Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -171,6 +213,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.850Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Adam Hamawy\" New Jersey Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

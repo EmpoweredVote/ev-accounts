@@ -382,6 +382,48 @@
           "sha256": "0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf"
         }
       }
+    },
+    {
+      "id": "4de6d00a0e82d74dd711957dbefc45f400c51fde5eb9983137c0cbc81678360e",
+      "kind": "own-words",
+      "url": "https://franklinobserver.town.news/g/franklin-town-ma/n/349452/beacon-hill-roll-call",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Book bans suppress voices, erase perspectives and ultimately undermine our democracy, which relies on open access to ideas. By allowing creators to challenge these removals in court, we strengthen the bill’s protections for free expression and ensure that those most directly harmed have a path to justice.",
+      "note": "Quoted in Beacon Hill Roll Call (Franklin Observer) on Creem's amendment to S 2696 on challenging removals from school libraries, as senator.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:27.404Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "258859ce68e792a6e2c6388bfa3a3c1d71cc8273d1586c60beded9f97c9249be",
+      "kind": "own-words",
+      "url": "https://franklinobserver.town.news/g/franklin-town-ma/n/349452/beacon-hill-roll-call",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I filed this amendment because authors deserve the right to defend both their livelihoods and their freedom of expression when their work is removed from libraries,",
+      "note": "Quoted in Beacon Hill Roll Call (Franklin Observer) on Creem's amendment to S 2696, as senator.",
+      "subjects": [
+        "library book removal",
+        "authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:27.404Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -514,6 +556,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cynthia Creem\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "4 pages listed, 3 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

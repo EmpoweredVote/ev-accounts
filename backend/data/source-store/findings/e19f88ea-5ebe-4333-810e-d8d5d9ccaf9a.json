@@ -466,6 +466,27 @@
           "sha256": "1eaa7d4c7019d430f99cffb555f9c2a70fae0bd7bfbd6fddd05ab05ee460632c"
         }
       }
+    },
+    {
+      "id": "b3959f08d1a7f221c60acdb42e7f91b3a2c406b38fb4af843dbfced42bbde533",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/32B-Matt-Norris.pdf",
+      "date": "2026-06-15",
+      "date_precision": "day",
+      "passage": "The ban on book bans we passed in the 2024 legislative session is a good start. We should look at passing additional protections for teachers and librarians to exercise their professional judgment, and we must provide MDE and the Minnesota Department of Human Rights any tools they need to enforce existing law on this subject if school boards threaten not to follow them.",
+      "note": "Answer to Q16 in the Education Minnesota legislative screening questionnaire, as candidate, on the 2024 ban on book bans.",
+      "subjects": [
+        "book bans",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-25T02:55:54.746Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -638,6 +659,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Matt Norris\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/73876/race/12170/election/1249 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

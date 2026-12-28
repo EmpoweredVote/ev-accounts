@@ -347,6 +347,50 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "cf3472e541420d228763da1898157266c3d36eab8b8d385784cc418a68ed478d",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2024/09/45B-Ann-Johnson-Stewart.pdf",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "By banning the banning of books! And going one step further: by making sure that students feel supported and able to read all books, regardless of if they're in their library. Also: We must make sure that every school has a media specialist.",
+      "note": "Answer on the 2024 Education Minnesota candidate endorsement questionnaire (edmnvotes.org), as candidate, about students' freedom to read.",
+      "subjects": [
+        "book bans",
+        "school library books",
+        "school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:50:17.833Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97a3589da303fc9f255ddd9360e72cc14c2757196bc6eb1597bb2bef584707db",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/45-Ann-Johnson-Stewart.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Teachers and media specialists should be trusted to provide age-appropriate media for students. Students should be allowed to read current books and media that reflect our society's values today. That includes rights and freedoms for the LGTBQIA2+ communities. One parent should not decide what someone else's children have access to or read.",
+      "note": "Education Minnesota legislative screening questionnaire (edmnvotes.org), Q16 answer on freedom to read, as senator.",
+      "subjects": [
+        "school library books",
+        "parents' say",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:56.490Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -484,6 +528,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ann Johnson Stewart\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 3 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/56768/race/12321/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56768/race/12117/election/801 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -911,6 +911,27 @@
           "sha256": "85151d9b064e0d5651fbd63e9eb953168fcb06f25f042db3ec012d388f5abf66"
         }
       }
+    },
+    {
+      "id": "992bf843cad7e5dd9cb79a0d1d2e40ab72a85ceaedf1e525cc0d1ef2cc01271f",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/42-Bonnie-Westlin.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Individual parents can decide what materials they want their children to read, but they should not make the decision for other families. Our kids have a right to access truthful and accurate information without interference. Any attempts to ban books should be fought vigorously.",
+      "note": "Education Minnesota legislative screening questionnaire (edmnvotes.org), Q16 answer on freedom to read, as senator.",
+      "subjects": [
+        "book bans",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:43.911Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1051,6 +1072,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Bonnie Westlin\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 1 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/56764/race/12112/election/801 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56764/race/34349/election/1498 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

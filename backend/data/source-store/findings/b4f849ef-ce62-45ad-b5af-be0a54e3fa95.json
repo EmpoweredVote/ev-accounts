@@ -373,6 +373,24 @@
       "found": 3,
       "at": "2026-12-24T22:56:38.000Z",
       "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sarah Huckabee Sanders\" Arkansas Governor candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.au.org/the-latest/articles/ark-book-ban-law/ (NOT OPENED not readable)",
+        "blocked: https://news.yahoo.com/librarians-read-sarah-huckabee-sanders-160135225.html (NOT OPENED bars Claude by name)",
+        "blocked: https://katv.com/news/nation-world/presidential-hopeful-florida-desantis-inspires-book-bans-republican-lgbtq-bluest-eye-nobel-morrison-miami-dade-hill-climb-gorman-biden-american-library-association-moms-liberty-justice-central-arkansas-cals-coulter-sarah-huckabee-sanders-associated-press (NOT OPENED bars Claude by name)",
+        "blocked: https://www.allsides.com/news/2023-06-02-0700/politics-pissed-librarians-come-sarah-huckabee-sanders-kids-book-ban (REFUSED)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

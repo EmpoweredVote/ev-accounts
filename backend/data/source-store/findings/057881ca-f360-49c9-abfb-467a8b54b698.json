@@ -466,6 +466,91 @@
           "sha256": "f31b2110efdbf3720ba0371620a4c83d42ca1b77e2bf0f1d39cefd5fb63406ed"
         }
       }
+    },
+    {
+      "id": "3843eeb1299d99f276b8ba1fc19a4c98030bd69c6abcfbf443c3b3eab58d3555",
+      "kind": "own-words",
+      "url": "https://wyofile.com/heres-where-the-republican-candidates-for-wyoming-governor-diverge-on-policy/",
+      "date": "2026-06-18",
+      "date_precision": "day",
+      "passage": "“Look, I have no interest. I don’t even like — I don’t even like pornography. I don’t look at that stuff. No interest in it. I sure as hell don’t want young people having access to it,” he said. “But I also think that parents and local governments can take that up at the local level and have those conversations.”",
+      "note": "Said at a Wyoming Republican Party debate in Dubois, reported by WyoFile, on public library book policies, as candidate for governor.",
+      "subjects": [
+        "library books",
+        "parents' say",
+        "local control"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T21:59:50.236Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "55a70efe013baef8a267cc34707e973b637e217c70952889a66c93355b1d65b9",
+      "kind": "own-words",
+      "url": "https://wyofile.com/heres-where-the-republican-candidates-for-wyoming-governor-diverge-on-policy/",
+      "date": "2026-06-18",
+      "date_precision": "day",
+      "passage": "big government telling local communities and parents what their kids and children have access to.",
+      "note": "Barlow's description of recent legislative attempts on library book policy, quoted by WyoFile from a Dubois debate, as candidate for governor.",
+      "subjects": [
+        "library books",
+        "state book policy"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T21:59:50.236Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "70853f1170d12edea543a8a4eeb00d822664791359abceb12fca212ace7f5cbb",
+      "kind": "own-words",
+      "url": "https://wyofile.com/republican-governor-hopefuls-tout-conservative-bona-fides-at-wyoming-gop-debate/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Barlow described recent legislative attempts as “big government telling local communities and parents what their kids and children have access to.”",
+      "note": "WyoFile report of Republican governor primary debate, about library book bills, as candidate.",
+      "subjects": [
+        "library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:16:05.669Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "67656c7aeb534437b12f7a7eda8562da46248f25e00d361a6572430cf8a57563",
+      "kind": "own-words",
+      "url": "https://wyofile.com/republican-governor-hopefuls-tout-conservative-bona-fides-at-wyoming-gop-debate/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "“But I also think that parents and local governments can take that up at the local level and have those conversations.”",
+      "note": "WyoFile report of Republican governor primary debate, about children's access to books in libraries, as candidate.",
+      "subjects": [
+        "library books",
+        "local control"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:16:05.669Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -568,6 +653,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.863Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Eric Barlow\" Wyoming Governor candidate questionnaire library book bans: finished",
+        "10 pages listed, 8 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

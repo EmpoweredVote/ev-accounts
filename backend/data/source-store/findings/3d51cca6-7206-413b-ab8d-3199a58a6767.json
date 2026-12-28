@@ -1644,6 +1644,27 @@
           "sha256": "087a306054db98af26c4edb5d0070198a335c1611a6854e268ff324c3e909e2b"
         }
       }
+    },
+    {
+      "id": "4bf8b6316164804d4e884b90ee0461f9c1d109a90c18360645e198d25f35dff6",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/06/2026-Klobuchar-questionnaire.pdf",
+      "date": "2026-06",
+      "date_precision": "month",
+      "passage": "Banning books and stripping history from classrooms leaves kids less prepared for the world they're growing up in. As Governor, I'll stand with teachers, librarians, and school boards when they're attacked for teaching accurate, age-appropriate history, defend and promote students' rights to read and learn, and make sure every Minnesota student walks into a public school that's safe and welcoming.",
+      "note": "Answer to question 20 of an education questionnaire, as candidate for governor, on book bans.",
+      "subjects": [
+        "book bans",
+        "students' right to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:16:58.949Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1731,6 +1752,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amy Klobuchar\" Minnesota Governor candidate questionnaire library book bans: finished",
+        "12 pages listed, 3 opened and read, 9 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

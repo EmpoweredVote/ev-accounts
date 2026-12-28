@@ -120,6 +120,28 @@
           "sha256": "b5d23bd8c98d6aa0a5703f98b00e36324a90626eb0568fa8c3bbedb5d290fd40"
         }
       }
+    },
+    {
+      "id": "535382fa91e51e0f7eb44cdfb145d52e491be800a7d97141c9cb6820436dc225",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/lisa-lopez-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Answer on the Progressive Massachusetts 2026 legislative endorsement questionnaire, Right to Read question.",
+      "subjects": [
+        "book removal",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:44:14.802Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -232,6 +254,20 @@
       "found": 0,
       "at": "2026-12-28T05:06:37.859Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lisa Lopez\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

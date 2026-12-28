@@ -194,6 +194,49 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "811a5d1ebd9873c34463f7daa6d825046b9e0a9c6b21c683dd706ecfc1a22a22",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=285",
+      "date": "2025-11",
+      "date_precision": "month",
+      "passage": "By requiring our schools and libraries to develop comprehensive review policies, this legislation combats censorship efforts, safeguards librarians, ensures due process for books under scrutiny, and protects the integrity of reading materials for children and adults across the Commonwealth,",
+      "note": "Quoted in Massachusetts Senate press release on Senate passage of S.2696, as Chair of Senate Ways and Means.",
+      "subjects": [
+        "school library books",
+        "censorship",
+        "book review policies"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:35.226Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "64086757088db45b060ee867d855632160526533fd22bfe5d9a26c8be95192e5",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=285",
+      "date": "2025-11",
+      "date_precision": "month",
+      "passage": "As someone who loves to read and firmly believes in the right to free expression, I am grateful that the Senate has passed this meaningful bill, demonstrating our commitment to protecting literature in our schools and libraries.",
+      "note": "Quoted in Massachusetts Senate press release on Senate passage of S.2696, as senator.",
+      "subjects": [
+        "school libraries",
+        "free expression"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:35.226Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -384,6 +427,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Michael Rodrigues\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -525,6 +525,48 @@
           "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
         }
       }
+    },
+    {
+      "id": "af58169cf2737d8f1a4bd6a06923790230cd70e5c4c71bcb1502e37297d2b120",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/08B-Liish-Kozlowski.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Over my four years in the Legislature, we have protected students’ freedom to learn by banning book bans in public, K-12, and university libraries, investing in public libraries, defending educators and librarians, and passing student-led initiatives like Ethnic Studies and Indigenous Education for All.",
+      "note": "Answer to Q16 in the Education Minnesota legislative screening questionnaire, as legislator and candidate, on book bans.",
+      "subjects": [
+        "book bans",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:06.162Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4b5545827fd1bcc3a4a57c6330916882bc2d3b9b8cb9300e789a87f8cea847ca",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/08B-Liish-Kozlowski.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Public schools should be places of curiosity, critical thinking, and belonging—not political censorship. Decisions about educational materials belong with educators, librarians, students, and families, not politicians or well-funded special interests seeking to erase perspectives—or entire communities—they disagree with. Every child deserves the opportunity to learn, explore ideas, and see themselves in the pages of a book.",
+      "note": "Answer to Q16 in the Education Minnesota legislative screening questionnaire, as candidate, on who decides school materials.",
+      "subjects": [
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:06.162Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -660,6 +702,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Liish Kozlowski\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 4 opened and read, 1 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/73755/race/12085/election/1249 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }
