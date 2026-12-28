@@ -83,6 +83,7 @@ import { RequiredRoutesError, WAIVER_FLAG } from '../../src/lib/openstates/requi
 import { writeSessionPlan, writeSubjectsAndQueue } from '../../src/lib/openstates/billHistoryWrite.js';
 import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { flagValue } from '../../src/lib/openstates/cliArgs.js';
+import { sessionFolders } from '../../src/lib/legiscan/sessionDoor.js';
 import { expectedPerPerson, onlyPeopleDiffs, snapshotSession, type SessionSnapshot } from '../../src/lib/openstates/onlyPeopleReadback.js';
 import { dropVotesLegiScanHolds, legiScanHoldsKey, narrowPlanToPeople, NEAR_DAYS } from '../../src/lib/openstates/onlyPeoplePlan.js';
 
@@ -142,8 +143,8 @@ try {
 function crosscheck(dir: string | undefined): Map<string, Record<string, number>> {
   const out = new Map<string, Record<string, number>>();
   if (!dir) return out;
-  for (const d of fs.readdirSync(dir).filter((x) => x.startsWith(`${state}-`))) {
-    const f = path.join(dir, d, '.openstates.json');
+  for (const d of sessionFolders(state!, dir)) {
+    const f = path.join(d, '.openstates.json');
     if (!fs.existsSync(f)) continue;
     const j = JSON.parse(fs.readFileSync(f, 'utf8'));
     out.set(j.openstates_session, j.counts ?? {});

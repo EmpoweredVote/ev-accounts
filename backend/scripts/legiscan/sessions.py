@@ -4,7 +4,8 @@
   sessions.py session <ST>-<id>...  [--in <folder>]    print the path of each session, one a line
   sessions.py sessions <ST> [--in <folder>]            list every session we hold for the state (restores nothing)
   sessions.py all <ST> [--in <folder>]                 the same sessions, each one on this computer, one path a line
-  sessions.py relist                                   add new sessions of this computer to sessions.tsv
+  sessions.py rollcall <id>                            print the name of the session that holds this roll call
+  sessions.py relist                                   add new sessions of this computer to sessions.tsv and rollcalls.gz
 
 WHY: the session folders take 20 GB on one Mac, and each has a stored copy in our private bucket. A tool that opens the
 folders itself and finds one gone sees "no votes", or goes on to ask LegiScan, and one more repeat download ends our access.
@@ -12,16 +13,22 @@ So: a session on this computer = its path. Not here = our stored copy, put back 
 topic folders point there), compared with the list first. No stored copy, or no network = Missing, never an empty answer.
 
 --in <folder>: a topic's own folder of sessions (`<topic>/stage5/legiscan/ds`). It holds links; a link whose session is
-gone still counts, and comes back. Without it: everything we hold, by the list.
+gone still counts, and comes back. Without it: everything we hold, by the list. A folder that names no session of the state
+stops `sessions` and `all`; with --or-none they print nothing (the reader then says itself that it has none).
 
 sessions.tsv, beside this file, says for each session where it belongs, its years, and which folders in it are empty: an
 empty `vote` folder means "no votes were taken", and the packs of mac_copies.py do not carry it. The stored copies are in
 mac-copies.tsv (kind mac, or partial: only some bills of the session were ever fetched), cache-copies.tsv (kind openstates), or LegiScan's own ZIP in the bucket (kind original).
 Last use: an empty file per session in legiscan-cache/last-used, its date is the last time a tool asked for the session.
 
-Python: `sys.path` to this folder, then sessions.session(name), sessions.held(state), sessions.on_hand(state, folder).
+rollcalls.gz: every roll call number of every session (`<name> <tab> first number, then the steps`), since a roll call is
+asked for by its number alone.
+
+Python: `sys.path` to this folder (stage5: `import _door`), then sessions.session(name), sessions.held(state),
+sessions.on_hand(state, folder), and sessions.files(folder, state, 'XX', '*', 'bill', '*.json') in the place of
+glob(<folder>/<ST>-*/...).
 TypeScript: src/lib/legiscan/sessionDoor.ts, which runs this file."""
-import argparse, csv, io, json, os, re, shutil, sys, tarfile, tempfile, zipfile
+import argparse, csv, functools, glob, gzip, io, json, os, re, shutil, sys, tarfile, tempfile, zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -29,13 +36,16 @@ if str(HERE) not in sys.path: sys.path.insert(0, str(HERE))
 import fetch, mac_copies as mc  # noqa: E402
 
 LIST = HERE / 'sessions.tsv'
+CALLS = HERE / 'rollcalls.gz'
+MADE_UP = 900000  # session numbers from here on are our Open States conversions, not LegiScan's
 COLS = ['name', 'kind', 'home', 'year_start', 'year_end', 'bytes', 'empty_folders', 'version', 'files_sha256', 'marker']
 NAME = re.compile(r'[A-Z]{2}-\d+')
 ROOM = 2 * 2**30  # leave this much free on the disk
 
 
-class Missing(RuntimeError):
-    """The session is not here and could not be brought back. Stop: never go on as if it were empty, never ask LegiScan."""
+class Missing(SystemExit):
+    """The session is not here and could not be brought back. Stop: never go on as if it were empty, never ask LegiScan.
+    A SystemExit, so a reader's `except Exception` cannot turn it into "no votes"."""
 
 
 def root(): return Path(os.environ.get('BILL_SESSIONS_ROOT') or fetch._CACHE_HOME.parents[1])   # the .planning folder
@@ -115,23 +125,72 @@ def session(name, folder=None):
     return here if here and whole(here) else home
 
 
-def held(state, folder=None):
+def held(state, folder=None, or_none=False):
     """[line of the list] of every session of the state, oldest first. By the list, not by what is on the disk.
-    With `folder`: only those the folder names (a link to a session that is gone counts), and those that belong in it."""
+    With `folder`: only those the folder names (a link to a session that is gone counts), and those that belong in it.
+    `or_none`: [] when the folder is there and names no session of the state, for a reader that says so itself."""
     state, L = state.upper(), listed()
     names = {n for n in L if n.startswith(state + '-')}
     if folder:
-        if not os.path.isdir(folder): raise Missing(f'{folder}: no such folder')
-        real = Path(folder).resolve(); there = {n for n in os.listdir(folder) if NAME.fullmatch(n) and n.startswith(state + '-')}
-        names = there | {n for n in names if (root() / L[n]['home']).parent.resolve() == real and (root() / L[n]['home']).name == n}
+        there = {n for n in os.listdir(folder) if NAME.fullmatch(n) and n.startswith(state + '-')} if os.path.isdir(folder) else set()
+        names = there | (names & homes(folder))
+        if not names and not os.path.isdir(folder): raise Missing(f'{folder}: no such folder')
+        if not names and or_none: return []
     if not names: raise Missing(f'{state}: we hold no session of this state' + (f' in {folder}' if folder else ''))
     blank = lambda n: dict.fromkeys(COLS, '') | {'name': n, 'kind': 'not in the list'}
     return sorted((L.get(n) or blank(n) for n in names), key=lambda r: (r['year_start'] or '9999', r['year_end'], r['name']))
 
 
-def on_hand(state, folder=None):
-    """[path] of the same sessions, every one on this computer. One that cannot come back stops the whole answer."""
-    return [session(r['name'], folder) for r in held(state, folder)]
+def homes(folder):
+    """Names of the listed sessions whose own place is this folder, whether they (or the folder) are here or not."""
+    real = Path(folder).resolve()
+    return {n for n, r in listed().items() if (root() / r['home']).name == n and (root() / r['home']).parent.resolve() == real}
+
+
+def on_hand(state, folder=None, or_none=False, real=False):
+    """[path] of the same sessions, every one on this computer. One that cannot come back stops the whole answer.
+    `real`: LegiScan's own sessions only, not our Open States conversions."""
+    return [session(r['name'], folder) for r in held(state, folder, or_none) if not real or int(r['name'].split('-')[1]) < MADE_UP]
+
+
+def files(folder, state, *rest, real=False):
+    """[path as text] of what glob(<folder>/<ST>-*/<rest>) gives when every session is here; the missing ones come back first.
+    [] only when the folder is there and names no session of the state, or nothing in the sessions matches."""
+    got = [str(d) for d in on_hand(state, folder, or_none=True, real=real)]
+    return [f for d in got for f in glob.glob(os.path.join(glob.escape(d), *rest))] if rest else got
+
+
+@functools.lru_cache(1)
+def calls():
+    out = {}
+    with gzip.open(CALLS, 'rt', encoding='utf-8') as f:
+        for line in f:
+            name, steps = line.rstrip('\n').split('\t'); n = 0
+            for x in steps.split(): n += int(x); out[n] = name
+    return out
+
+
+def session_of_call(number):
+    """The name of the session that holds the roll call, or None when none of ours does."""
+    return calls().get(int(number))
+
+
+def call_line(name, home):
+    ids = sorted(int(f[:-5]) for v in glob.glob(f'{glob.escape(str(home))}/*/*/vote') for f in os.listdir(v) if re.fullmatch(r'\d+\.json', f))
+    return name + '\t' + ' '.join(str(b - a) for a, b in zip([0] + ids, ids))
+
+
+def write_calls(names, L):
+    """Add the sessions the file does not have yet. Every session of the list gets a line, an empty one too."""
+    have = {}
+    if CALLS.exists():
+        with gzip.open(CALLS, 'rt', encoding='utf-8') as f: have = {x.split('\t')[0]: x.rstrip('\n') for x in f}
+    new = [n for n in names if n not in have]
+    if not new: return
+    for n in new:
+        if not whole(root() / L[n]['home']): raise Missing(f'{n}: not on this computer, so its roll calls cannot be listed')
+        have[n] = call_line(n, root() / L[n]['home'])
+    tmp = CALLS.with_suffix('.tmp'); tmp.write_bytes(gzip.compress(''.join(have[n] + '\n' for n in sorted(have)).encode(), 9, mtime=0)); os.replace(tmp, CALLS); calls.cache_clear()
 
 
 def years(d):
@@ -180,22 +239,26 @@ def relist():
     tmp = LIST.with_suffix('.tmp')
     with open(tmp, 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, COLS, delimiter='\t', lineterminator='\n'); w.writeheader(); w.writerows(have[n] for n in sorted(have))
-    os.replace(tmp, LIST); print(len(have), 'sessions in the list'); return 1 if bad else 0
+    os.replace(tmp, LIST); write_calls(sorted(have), have); print(len(have), 'sessions in the list'); return 1 if bad else 0
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument('cmd', choices=['session', 'sessions', 'all', 'relist']); p.add_argument('what', nargs='*'); p.add_argument('--in', dest='folder'); a = p.parse_args()
+    p.add_argument('cmd', choices=['session', 'sessions', 'all', 'rollcall', 'relist']); p.add_argument('what', nargs='*'); p.add_argument('--in', dest='folder'); p.add_argument('--or-none', action='store_true'); a = p.parse_args()
     if a.cmd == 'relist': return relist()
-    if not a.what or a.cmd != 'session' and len(a.what) != 1: p.error(f'{a.cmd} needs ' + ('a session name' if a.cmd == 'session' else 'one state'))
+    if not a.what or a.cmd != 'session' and len(a.what) != 1: p.error(f'{a.cmd} needs ' + ({'session': 'a session name', 'rollcall': 'one roll call number'}.get(a.cmd, 'one state')))
     try:
-        if a.cmd == 'sessions':
-            for r in held(a.what[0], a.folder):
+        if a.cmd == 'rollcall':
+            n = session_of_call(a.what[0])
+            if not n: raise Missing(f'roll call {a.what[0]}: in none of our sessions')
+            print(n)
+        elif a.cmd == 'sessions':
+            for r in held(a.what[0], a.folder, a.or_none):
                 here = whole(Path(a.folder) / r['name'] if a.folder else root() / r['home'])
                 print(r['name'], r['kind'], f"{r['year_start']}-{r['year_end']}", 'here' if here else 'stored', sep='\t')
         else:
-            paths = on_hand(a.what[0], a.folder) if a.cmd == 'all' else [session(n, a.folder) for n in a.what]
-            print('\n'.join(map(str, paths)))   # only when every one is there
+            paths = on_hand(a.what[0], a.folder, a.or_none) if a.cmd == 'all' else [session(n, a.folder) for n in a.what]
+            if paths: print('\n'.join(map(str, paths)))   # only when every one is there
     except Missing as e: print(f'STOP. {e}', file=sys.stderr); return 3
     return 0
 

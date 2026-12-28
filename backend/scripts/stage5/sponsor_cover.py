@@ -46,6 +46,7 @@ Prints the LegiScan people it matched by name, so they can be added to idmap.tsv
 import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, opts, positional
+import _door
 from _legiscan_people import Matcher, read_idmap, read_people, read_roster
 
 USAGE = 'sponsor_cover.py <bills.json> --state XX --roster <tsv> --core <core.json> --ds <ds root> [--idmap <tsv>] [--since 2017] [--candidates <out.json>] [--triage <json> --write <out.json>] [--refile-tolerance 0.02 | --keep-refiled] [--refiled-out <json>] [--stubs-out <json>]'
@@ -55,7 +56,7 @@ TRIAGE = ('fill', 'stub', 'skip')
 def text_sizes(ds, st, ids):
     """bill_id -> size of its introduced text (else its first text), from the LegiScan dataset files."""
     out = {}
-    for f in glob.glob(os.path.join(ds, f'{st}-*', '*', '*', 'bill', '*.json')):
+    for f in _door.files(ds, st, '*', '*', 'bill', '*.json'):
         b = json.load(open(f)).get('bill', {})
         if b.get('bill_id') not in ids: continue
         t = b.get('texts') or []
@@ -70,7 +71,7 @@ def floor_voters(ds, st, ids, matcher):
     A floor roll call lists more than half as many members as the largest roll call of its chamber in that session.
     """
     out = {}
-    for d in glob.glob(os.path.join(ds, f'{st}-*', '*', '*')):
+    for d in _door.files(ds, st, '*', '*'):
         calls, top = [], {}
         for f in glob.glob(os.path.join(d, 'vote', '*.json')):
             r = json.load(open(f)).get('roll_call', {})

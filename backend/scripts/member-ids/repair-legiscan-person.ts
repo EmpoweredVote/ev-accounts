@@ -38,6 +38,7 @@ import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import pg from 'pg';
 import { flag, flags, hasFlag, loadBackendEnv } from '../lib/cliEnv.js';
+import { sessionNames, sessionPath } from '../../src/lib/legiscan/sessionDoor.js';
 
 loadBackendEnv(resolve(dirname(fileURLToPath(import.meta.url)), '..', '..'));
 
@@ -46,8 +47,9 @@ interface Evidence { votes: Set<string>; sponsor: Set<string>; cosponsor: Set<st
 function readDatasets(ds: string, st: string, ids: Set<number>, sessions: Set<string>): Map<number, Evidence> {
   const ev = new Map<number, Evidence>();
   const get = (id: number) => ev.get(id) ?? ev.set(id, { votes: new Set(), sponsor: new Set(), cosponsor: new Set(), name: '' }).get(id)!;
-  for (const dir of globSync(join(ds, `${st}-*`))) {
-    if (!sessions.has(dir.split('-').pop()!)) continue;
+  for (const name of sessionNames(ds)) {
+    if (!name.startsWith(`${st}-`) || !sessions.has(name.slice(3))) continue;
+    const dir = sessionPath(name, ds);
     for (const f of globSync(join(dir, '*', '*', 'people', '*.json'))) {
       const p = JSON.parse(readFileSync(f, 'utf8')).person;
       if (ids.has(p.people_id)) get(p.people_id).name = `${p.name} (${p.role} ${p.district})`;

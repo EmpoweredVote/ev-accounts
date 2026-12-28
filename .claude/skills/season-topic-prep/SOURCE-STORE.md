@@ -239,6 +239,9 @@ python3 scripts/legiscan/research_copies.py restore <topic folder> <piece>      
 - Links are never followed. Look first whether another folder links INTO this one: `s3-prep-gun-policy` holds the LegiScan
   sessions (`stage5/legiscan/ds`) and is used by most topics, and `s3-prep-voting-rights/stage5/remaining-states/{ky,tn,sc}` holds more.
   🔴 Never free those, nor `legiscan-cache/` or `bill-history/`.
+- A script that reads sessions uses the one door, never `glob(<ds>/<ST>-*)`: `_door.files` (Python) or `sessionFolders` (TypeScript), see
+  `scripts/legiscan/README.md`. By hand: `npm run session --silent --prefix backend -- session <ST>-<id>`. A link in a `ds` folder stays when
+  its session leaves the Mac; never delete the links.
 - `grep` the other topics' NEXT files and scripts for the folder's name before `free`: a method that another topic copies (gun-policy
   copies the search scripts of border-security) is set aside and put back in its place after it.
 - These stay on the Mac: files at the top of the topic folder and of each stage folder, `stage5/codes`, `stage5/blind-check`, `stage5/legiscan`.

@@ -17,6 +17,7 @@ is not a pass. Exit 1: a vote is not this member's, or differs. Exit 2: nothing 
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
+import _door
 import collections, csv, glob, json, re
 
 USAGE = 'member_votes.py --topic <key> --state XX --roster <tsv> --findings <dir> --member-ids <tsv> --datasets <dir>'
@@ -25,7 +26,7 @@ ST = ST.upper()
 ids = collections.defaultdict(set)
 for r in csv.DictReader(open(MAP), delimiter='\t'):
     if r['id_type'] == 'legiscan' and r['id_value'].isdigit(): ids[r['politician_id']].add(int(r['id_value']))
-real = [d for d in glob.glob(os.path.join(DS, f'{ST}-*')) if d.rsplit('-', 1)[1].isdigit() and int(d.rsplit('-', 1)[1]) < 900000]
+real = _door.files(DS, ST, real=True)
 load = lambda f: json.load(open(f))
 bills, calls = {}, {}
 files = collections.defaultdict(list)   # Utah writes HB0144 where our id says HB-144: the padding is dropped

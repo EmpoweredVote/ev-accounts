@@ -11,7 +11,8 @@ whole states in bulk. Same key = LegiScan sees one customer.
 Rules this tool enforces:
   1. One shared cache for every research topic: <cache>/<ST>-<session_id>/, with a
      .legiscan.json marker holding the dataset_hash it was downloaded at.
-  2. A cached session is never downloaded again. If LegiScan's hash changed, it is still
+  2. A cached session is never downloaded again. One we hold but that is not on this computer is not "new": it comes back
+     from our storage (sessions.py), or the run stops. If LegiScan's hash changed, it is still
      skipped unless --refresh-changed is given.
   3. Production's saved copy (bucket legiscan-datasets) is used first, with no LegiScan call.
      If production holds the SAME version but saved no copy (anything it loaded before
@@ -310,11 +311,17 @@ def main():
                    f"where legiscan_session_id in ({','.join(str(d['session_id']) for d in want)})")
         prod = {int(r.split('|')[0]): r.split('|')[1] for r in rows}
 
+    import sessions  # here, not at the top: sessions.py reads this module
     budget = min(a.max, DAILY_DOWNLOAD_CAP - downloads_today())
     done = 0
     for d in sorted(want, key=lambda x: -x['year_start']):
         sid, h = d['session_id'], d['dataset_hash']
         path = f'{CACHE}/{st}-{sid}'
+        if not os.path.isdir(path) and f'{st}-{sid}' in sessions.listed():
+            if not a.go:
+                print(f'{st}-{sid} stored(ours; comes back from our storage, no download) {path}')
+                continue
+            path = str(sessions.session(f'{st}-{sid}', CACHE))
         m = read_marker(path) if os.path.isdir(path) else None
         if os.path.isdir(path) and (m is None or m.get('dataset_hash') == h or not a.refresh_changed):
             status = 'cached' if (m is None or m.get('dataset_hash') == h) else 'cached-but-changed-upstream(skip; --refresh-changed to update)'
