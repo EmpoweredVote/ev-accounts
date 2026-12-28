@@ -1,7 +1,8 @@
 # Dated expiry for rotating council designations
 
 **Date:** 2026-12-27
-**Status:** design, awaiting approval
+**Status:** design, awaiting approval. Operator answered §9.3's three questions 2026-12-28;
+answers folded into §6.1, §7.1, §7.2 and the new §7.7.
 **Repo:** EmpoweredVote/ev-accounts (schema, function, schedule, data). **No frontend change.**
 **Supersedes:** `2026-12-17-rotating-council-designations-design.md`, whose approach was overtaken
 by migration 1863's parenthetical rule actually shipping (migration 1962, PR #2306, merged
@@ -53,7 +54,8 @@ certification, future-dated, never on the day.
 - **Changing how a designation is displayed.** Migration 1863's parenthetical rule stands exactly
   as written. This work changes *when* the parenthetical is present, never *what it looks like*.
 - Composing titles at read time. Considered and rejected — see §6.
-- Scraping reorganization results. Rows are written by hand from a citable source.
+- Scraping reorganization results. Rows are written by hand from a citable source. §7.7's weekly
+  review **raises a hand; it does not go and look.**
 - Touching the 1,233 seat-identity parentheticals, or any office without a designation row.
 - Back-filling historical mayors. The schema must permit it; this work does not do it.
 - Changing `office_terms`, the seat math, or the `coverage.js` ruling that a rotating mayoralty is
@@ -128,7 +130,10 @@ specific. The failure mode is understatement, never falsehood. That is why the c
 `expiry_basis` exists: every row says whether its end date is `sourced` or `projected`, so the two
 are never confused, and a projected date can be upgraded when the city publishes one.
 
-**This is the one judgement in this design that is the operator's to confirm, not the builder's.**
+✅ **DECIDED BY THE OPERATOR 2026-12-28: store it, but flag it.** A projected end date may be
+stored precisely *because* `expiry_basis` records that it is projected — the uncertainty travels
+with the row instead of living in someone's memory, and a `projected` date can be upgraded to
+`sourced` the moment a city publishes its rule. A row never implies more certainty than it has.
 
 ## 7. The design
 
@@ -143,7 +148,8 @@ are never confused, and a projected date can be upgraded when the city publishes
 | `base_title` | text NOT NULL | the exact title to revert to: `Council Member`. **Stored, never inferred** |
 | `effective_from` | date NOT NULL | |
 | `expires_after` | date **NOT NULL** | the point of the whole design |
-| `expiry_basis` | text NOT NULL CHECK IN (`sourced`, `projected`) | §6.1 |
+| `expiry_basis` | text NOT NULL CHECK IN (`sourced`, `projected`) | §6.1. Culver City's two rows are `projected` |
+| `holdover` | boolean NOT NULL DEFAULT false | the body's rule says the holder serves **until a successor is chosen**. Changes when the row expires — see §7.2 |
 | `source` | text NOT NULL | citable origin of the designation |
 | `notes` | text NULL | |
 | `created_at` | timestamptz NOT NULL DEFAULT now() | |
@@ -167,12 +173,28 @@ Constraints:
 For each designation row, compute what the title **ought** to be today:
 
 ```
+-- a holdover designation does not lapse on its projected date: the body's own rule
+-- says the holder keeps serving until a successor is chosen. It lapses only at the
+-- outer limit, by which point our model is demonstrably wrong.
+effective_end := CASE WHEN holdover
+                      THEN expires_after + HOLDOVER_GRACE_DAYS
+                      ELSE expires_after END
+
 expected := CASE
-  WHEN CURRENT_DATE BETWEEN effective_from AND expires_after
+  WHEN CURRENT_DATE BETWEEN effective_from AND effective_end
     THEN base_title || ' (' || designation || ')'
   ELSE base_title
 END
 ```
+
+⚠ **Why holdover rows do not lapse on the projected date — decided 2026-12-28.** For a city
+whose charter says the Mayor serves until a successor is chosen, expiring the title on a *projected*
+date would not be understatement, it would be **wrong**: that person is still the Mayor. So the
+parenthetical stands, and §7.7's weekly review is what raises a hand. `HOLDOVER_GRACE_DAYS` is a
+constant (proposed: **90**) and exists only so that a holdover row cannot become the very
+never-expiring parenthetical this work removes — if nothing has resolved in three months, our
+model of that city is wrong and the title should come down. No Culver City row sets `holdover`;
+this path is for phase 2.
 
 Then, and this is the part that matters most:
 
@@ -226,6 +248,11 @@ conflict. Scheduled a few minutes after the sweep, exactly as `frozen-invariant-
 This is what makes a stale mayor loud instead of silent, and it is the reason approach A is
 acceptable at all.
 
+🔑 **The daily assert covers JOB HEALTH ONLY** — did the sweep run, did it meet anything it
+could not explain. It deliberately says nothing about whether next December's rows have been
+written. That is §7.7's job, on a different cadence, because an operational alarm that also
+carries a yearly to-do becomes noise and stops being read.
+
 ### 7.4 Schedule
 
 Two daily `pg_cron` jobs as `postgres`, at a time not already occupied (existing jobs cluster at
@@ -274,6 +301,39 @@ survived one real expiry, the remaining 19 governments get sourced the same way:
 rule or the observed pattern, write the row, mark the basis honestly. A city whose pattern cannot
 be evidenced gets **no row** and keeps today's behaviour rather than an invented date.
 
+### 7.7 The review queue — raising a hand, weekly
+
+**Added 2026-12-28 at the operator's direction:** *"I don't expect to remember this in a year's
+time... but the alarm shouldn't trigger constantly, just when we think the time's up."*
+
+A designation needs human attention when its window has closed and nothing has replaced it. That is
+answerable from this table alone, with **no new schema concept** — expired rows are retained, so
+the condition is *an office whose most recent designation window has closed and which has no open
+row*.
+
+A **weekly** `pg_cron` job reports the open review items. Each carries the office, the government,
+the designation that lapsed, its `expiry_basis` and whether it is a `holdover`. Two states enter the
+queue:
+
+| state | meaning | what resolves it |
+|---|---|---|
+| **lapsed, no successor** | the window closed; the site now shows the plain seat title | write next year's row |
+| **holdover, past projected date** | the title is still displayed (§7.2) because the body's rule says the holder continues | confirm whether a successor was chosen, then write the row or extend the projection |
+
+**Why weekly and not daily.** The expiry is a yearly event and resolving it takes a human looking at
+a city's agenda. A daily reminder for a once-a-year task is noise, and noise gets filtered. Weekly
+is frequent enough that nothing is lost for long and rare enough to still be read. It is also the
+cadence the operator asked for on the holdover case.
+
+⚠ **This raises a hand; it does not go and look.** The weekly job reports that a designation is
+unresolved. It does **not** discover who the new Mayor is — scraping reorganization results stays
+a non-goal (§3), because it needs a stable source page per city and its own two-reading agreement
+rule, as `leadershipDrift` has for the two bodies it maintains. Automated detection is a separate,
+larger piece of work.
+
+🔑 The queue is **separate from the daily assert** and should be able to go unread for a week
+without anything breaking. The assert protects the data; the queue protects the calendar.
+
 ## 8. Verification — what must be proven, not asserted
 
 1. **Day-one no-op.** With the two Culver City rows written, the first sweep must change
@@ -288,11 +348,18 @@ be evidenced gets **no row** and keeps today's behaviour rather than an invented
 4. **The conflict guard holds.** In a transaction, set an office title to something the row does
    not predict, run the sweep, assert the title is **not** modified and `conflicts = 1` — then
    `ROLLBACK`. A sweep that passes tests 1–3 but fails this one is dangerous.
-5. **The 1,233 are untouched.** Count offices matching `\([^)]*\)` before and after; it must be
+5. **A holdover row does not lapse on its projected date.** In a transaction, set `holdover` and
+   move `expires_after` a week into the past; assert the title is **still** composed, and that the
+   office appears in the review queue. Move it past the grace limit; assert it now reverts.
+   `ROLLBACK`.
+6. **The review queue finds a lapse.** In a transaction, expire a row with no successor; assert it
+   appears in the weekly report exactly once and that the **daily assert still passes** — a
+   pending yearly to-do must not look like a broken job. `ROLLBACK`.
+7. **The 1,233 are untouched.** Count offices matching `\([^)]*\)` before and after; it must be
    identical.
-6. **The Mayor sub-group survives.** Re-run the real `groupIntoHierarchy` over the live Culver City
+8. **The Mayor sub-group survives.** Re-run the real `groupIntoHierarchy` over the live Culver City
    payload and confirm `[0] SUBGROUP "Mayor"` still leads, as it did on 2026-12-17.
-7. **Row counts, not success messages**, for the migration — and read the privilege/effect back
+9. **Row counts, not success messages**, for the migration — and read the privilege/effect back
    rather than trusting that a statement did not raise.
 
 ## 9. Left to the builder
@@ -366,17 +433,23 @@ the operator (§9.3). These four were settled here:
   has no open row" is answerable from this table alone. Whether we *want* that alarm is §9.3's
   question, but it is cheap either way, and the schema does not need to change to allow it later.
 
-## 9.3 Open for the operator
+## 9.3 Answered by the operator, 2026-12-28
 
-Recorded here so the builder does not guess. See the conversation of 2026-12-27.
+1. **May a `projected` expiry date be stored?** ✅ **Yes — stored, but flagged**, which is what
+   `expiry_basis` is for. The uncertainty travels with the row. → §6.1. Culver City's two rows
+   go in as `projected`, and the operator was told plainly that the charter could not be retrieved
+   and the date rests on a 4-of-4 observed pattern.
+2. **Should a lapse with no successor raise an alarm?** ✅ **Yes, but not constantly** — *"just
+   when we think the time's up."* → the weekly review queue, §7.7, kept deliberately separate
+   from the daily health assert.
+3. **A city whose Mayor serves until a successor is chosen?** ✅ **It gets a row, and that row does
+   not lapse on the projected date** — re-checked weekly instead. → §7.2 and §7.7.
+   `expires_after NOT NULL` therefore survives contact with phase 2: a holdover city still carries a
+   date, and `holdover` changes what that date *means* rather than allowing its absence.
 
-1. **May a `projected` expiry date be stored at all?** (§6.1) The charter was unreachable, so the
-   2027-12-12 date rests on a 4-of-4 observed pattern, not on a published rule. If the answer is no,
-   phase 1 ships with zero data rows and §8's strongest test has nothing to run against.
-2. **Should a designation that lapses with no successor raise an alarm?** Cheap to add, and at 20
-   governments it is 20 annual reminders that would otherwise rely on memory.
-3. **A city whose charter says the Mayor serves *until a successor is chosen*** — projected row
-   anyway, or no row? `expires_after NOT NULL` is the hardest constraint here to change later.
+⚠ **One thing the operator should know, stated when the answers were given:** the weekly check
+*prompts a human*; it does not detect a successor by itself. Automated detection would be a separate
+build.
 
 ## 10. Related
 
