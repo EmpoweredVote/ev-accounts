@@ -1760,6 +1760,30 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a0d5b18c0cb70b7c8299cc6d70b33723516cc415e2dc4e79376fbf58911f880a",
+      "kind": "own-words",
+      "url": "https://whro.org/news/41342-voter-guide-2023",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "Should there be limitations on access to certain books and materials in school libraries and classrooms? If so, what are examples of limitations you support? No. Allow librarians to do their jobs. Parents determine what is in the best interest of their children and what is age appropriate for their children, not the government.",
+      "note": "Written answer in a public radio station's 2023 guide to candidates.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-25T02:17:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ebf6e0e584ffcc18586b9c7e814d763970a3b9b0b0d5e228e2afdc75503b1de2",
+          "sha256": "ebf6e0e584ffcc18586b9c7e814d763970a3b9b0b0d5e228e2afdc75503b1de2"
+        }
+      }
     }
   ],
   "searches": [

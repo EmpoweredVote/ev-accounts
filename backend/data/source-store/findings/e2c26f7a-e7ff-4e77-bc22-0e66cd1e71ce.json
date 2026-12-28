@@ -1,6 +1,31 @@
 {
   "politician_id": "e2c26f7a-e7ff-4e77-bc22-0e66cd1e71ce",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e58237188d2b9808f9b75a714ddd26e7ac21f76613885c9adea4a4a1dc65cd11",
+      "kind": "own-words",
+      "url": "https://ballotready.org/people/sarah-reale-d77a512e-e07a-40eb-957b-0578ec3ceeb1",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Push back against battles over teaching history, race, sex education, and science and stop unnecessary book banning.",
+      "note": "Issue list on a voter site, taken from the campaign site.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-24T23:50:34Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0786236b8642ae8b8fe2cd61f703db84a3d85d5233b44d893cc8cc754365e75a",
+          "sha256": "0786236b8642ae8b8fe2cd61f703db84a3d85d5233b44d893cc8cc754365e75a"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
