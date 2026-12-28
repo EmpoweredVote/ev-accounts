@@ -299,6 +299,9 @@ person who declined this year may have answered before.
 (180,000 pages, about 80 seconds, no model call). It gave the topic's own answers of 5 new officials that `find` and passages cut near a
 name had missed: a street newspaper's questionnaire saved for another candidate, a person listed with a middle initial, a questionnaire
 whose page the other topic's word filter had dropped. Most hits are other people on the same page: check the speaker and the state.
+🔴 **Before "nothing found", give it `--opened <tsv: politician_id, file>` too: the pages each person's own search opened** (library books
+step 18, 2026-12-28). There the surname alone counts. A city questionnaire printed a councilor's answers under a nickname; the page was
+opened, the reader said "no answer", and only the surname found it. Read each hit; most are namesakes and street or city names.
 🔴 **An Open States vote labelled "Committee or not placed" is a floor vote when the tally is the size of the chamber** (same step): that
 label stands on every Colorado, Nevada, Maine and Maryland floor vote. And compare bill numbers without the session prefix and
 zeros: Colorado `SB21-242` is `SB242` in one source, Tennessee `HB0978` is `HB978`.
