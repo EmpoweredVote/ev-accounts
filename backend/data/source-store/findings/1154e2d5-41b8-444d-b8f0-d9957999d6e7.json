@@ -1265,6 +1265,98 @@
           "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
         }
       }
+    },
+    {
+      "id": "d66cf2b02741b38d46fdd740fc784539e6e012e9ba1f9619a72baefb78f036f7",
+      "kind": "own-words",
+      "url": "https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+      "date": "2020-12",
+      "date_precision": "month",
+      "passage": "Our democracy has been tested, and today the Electoral College will certify Joe Biden's win. Dangerous attempts to subvert democracy show that we must never stop fighting for a more perfect union.",
+      "note": "Statement as a member of the U.S. House, printed in a Texas Tribune list on abc13.com that asked members of Congress whether they accept the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/435334a02f27fc348ec32452a8565e8ce9f8a2da96b1020e0b68f8cd40691c89",
+          "sha256": "435334a02f27fc348ec32452a8565e8ce9f8a2da96b1020e0b68f8cd40691c89"
+        }
+      }
+    },
+    {
+      "id": "62104e3d636a696119ee39823b500d8f7cb6a9e01d5cc8f585d79952c9db4445",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/texas/news/texas-republicans-congress-divided-challenging-2020-presidential-election-results",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "I think that this is really a dangerous attempt to subvert our democracy, and to disregard the will of the American people. And tomorrow, I'm going to vote to affirm the voices of the American people who came out in record numbers.",
+      "note": "Interview with CBS Texas as a member of the U.S. House, on the plan to object to electoral votes on 2021-01-06.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/88a38f146e0d61c64f25b248bbf078d4accf20e310fe2408fe2dada3b49f0819",
+          "sha256": "88a38f146e0d61c64f25b248bbf078d4accf20e310fe2408fe2dada3b49f0819"
+        }
+      }
+    },
+    {
+      "id": "e8fea7465df80dbe8521fb0270454eb495d436730ffe86f84e4bb0030d74c810",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/14/text",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "Trump for his call to the Georgia Secretary of State on January 2, 2021, during which he asked Secretary Raffensperger to overturn the results of a freely and fairly administered election in the State of Georgia, thereby compromising the very foundation of our Constitution;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 14, 117th Congress: Censuring and condemning President Donald J. Trump for attempting to overturn the results of the November 2020 presidential election in the State of Georgia.",
+      "note": "The measure they sponsored, dated 2021-01-04; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d7cb15b8ab773c227d450af6fbdeb1c1db9c4797e7d4c395c473e7255acb2592",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/24/text",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "In the months preceding the Joint Session, President Trump repeatedly issued false statements asserting that the Presidential election results were the product of widespread fraud and should not be accepted by the American people or certified by State or Federal officials.",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 24, 117th Congress: Impeaching Donald John Trump, President of the United States, for high crimes and misdemeanors.",
+      "note": "The measure they sponsored, dated 2021-01-11; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1323,6 +1415,20 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 4,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
     }
   ]
 }

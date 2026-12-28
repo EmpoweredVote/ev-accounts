@@ -532,6 +532,50 @@
           "sha256": "9a02da67f96bfb345152f27456a40412340ac45bd13237c6ee7f8bccd36d5cee"
         }
       }
+    },
+    {
+      "id": "d851e042ba6e7b07c1b09d4b3f47fff1cf6c45fbd8bb7e5f7c295bda97031832",
+      "kind": "own-words",
+      "url": "https://pbswisconsin.org/video-stub-for-election-denial-and-wisconsins-2026-races-for-governor-ag/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We have free and fair elections here in the state of Wisconsin, and I’m always going to sing and yell at the mountaintops about how I believe in our election system. But you’re not going to get that with Congressman Tom Tiffany. I mean, we’re talking about someone who voted against certifying the 2020 election for Wisconsin voters. Someone who’s not willing to stand up and say Donald Trump actually lost the 2020 election.",
+      "note": "Interview with PBS Wisconsin as a candidate for governor, from the transcript.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "81426b6c87dc0f487e81b560754539fec1e61383c803a57a7db585088fa446e5",
+      "kind": "own-words",
+      "url": "https://www.fox6now.com/news/fbi-sought-interview-milwaukee-county-elections-director-official",
+      "date": "2026-05",
+      "date_precision": "month",
+      "passage": "In 2020, election clerks did their jobs. The election was safe and secure. Donald Trump lost the popular vote in Wisconsin. No amount of fear and intimidation from the Trump administration will change that truth.",
+      "note": "Full statement as Milwaukee County Executive on the FBI visit to the county elections director, printed by FOX6 Milwaukee.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7ff46f4628d547a420463f7a18a24d5fc82a35ee6e50da4c953e4fc1e935f43e",
+          "sha256": "7ff46f4628d547a420463f7a18a24d5fc82a35ee6e50da4c953e4fc1e935f43e"
+        }
+      }
     }
   ],
   "searches": [
@@ -650,6 +694,20 @@
       "found": 1,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
     }
   ]
 }
