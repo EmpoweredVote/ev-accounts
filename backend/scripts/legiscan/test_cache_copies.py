@@ -18,7 +18,7 @@ class T(unittest.TestCase):
             self.bucket[path] = body; return 200, b''
         return (200, self.bucket[path]) if path in self.bucket else (400, b'not found')
     def run_(self, *a):
-        with mock.patch.object(sys, 'argv', ['x', *a]), contextlib.redirect_stdout(io.StringIO()) as o: return c.main(), o.getvalue()
+        with mock.patch.object(sys, 'argv', ['x', *a, '--jobs', '1']), contextlib.redirect_stdout(io.StringIO()) as o: return c.main(), o.getvalue()
     def save(self): return self.run_('save', '--cache', str(self.d / 'cache'))
 
     def test_saves_in_parts_reads_back_and_leaves_what_is_there(self):
@@ -39,6 +39,36 @@ class T(unittest.TestCase):
 
     def test_a_changed_file_is_stored_again_beside_the_old_one(self):
         self.save(); n = len(self.bucket); (self.d / 'cache/openstates/name_overrides.json').write_text('{"a": 1}'); self.save(); self.assertEqual(len(self.bucket), n + 1)
+
+    def session(self):
+        s = self.d / 'cache/datasets-openstates/KS-900001'; (s / 'KS/2025/bill').mkdir(parents=True); (s / 'KS/2025/vote').mkdir()
+        (s / '.openstates.json').write_text('{}'); (s / 'KS/2025/bill/1.json').write_text('{"bill": 1}'); return s
+
+    def test_a_converted_session_comes_back_to_its_own_path_with_its_empty_folders(self):
+        s = self.session(); self.assertEqual(self.save()[0], 0); r = c.index()['session-KS-900001']; self.assertEqual(r['files'], '3')   # two files, one empty folder
+        go = ('restore', 'session-KS-900001', '--cache', str(self.d / 'cache'))
+        with self.assertRaises(SystemExit) as e: self.run_(*go)
+        self.assertIn('already on this computer', str(e.exception)); s.rename(self.d / 'aside'); self.run_(*go)
+        self.assertEqual((s / 'KS/2025/bill/1.json').read_text(), '{"bill": 1}'); self.assertTrue((s / 'KS/2025/vote').is_dir()); self.assertTrue((s / '.openstates.json').exists())
+        self.assertEqual([x.name for x in s.parent.iterdir()], ['KS-900001']); self.assertIn('already there session-KS-900001', self.save()[1])
+
+    def test_a_session_whose_unpacking_stops_halfway_never_looks_whole(self):
+        s = self.session(); self.save(); s.rename(self.d / 'aside')
+        with mock.patch.object(c.tarfile.TarFile, 'extractall', side_effect=OSError('No space left on device')), self.assertRaises(OSError): self.run_('restore', 'session-KS-900001', '--cache', str(self.d / 'cache'))
+        self.assertFalse(s.exists())
+        def half(t, base, **k): (Path(base) / 'KS-900001').mkdir()
+        with mock.patch.object(c.tarfile.TarFile, 'extractall', half), self.assertRaises(SystemExit): self.run_('restore', 'session-KS-900001', '--cache', str(self.d / 'cache'))
+        self.assertFalse(s.exists()); self.run_('restore', 'session-KS-900001', '--cache', str(self.d / 'cache')); self.assertTrue(s.exists())
+
+    def test_a_link_inside_a_session_stops_the_save(self):
+        s = self.session(); (s / 'KS/2025/people').symlink_to(self.d)
+        with self.assertRaises(SystemExit) as e: self.save()
+        self.assertIn('not a plain file', str(e.exception)); self.assertFalse([p for p in self.bucket if 'session-' in p])
+
+    def test_a_refused_upload_fails_that_piece_only(self):
+        self.session(); real = self.http
+        with mock.patch.object(c.mc, 'http', lambda m, p, b=None: (500, b'down') if 'session-' in p else real(m, p, b)): code, said = self.save()
+        self.assertEqual(code, 1); self.assertIn('FAILED session-KS-900001', said); self.assertIn('id_registry.json', c.index()); self.assertNotIn('session-KS-900001', c.index())
 
 
 if __name__ == '__main__': unittest.main()
