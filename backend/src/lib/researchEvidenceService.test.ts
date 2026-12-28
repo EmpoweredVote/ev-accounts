@@ -156,6 +156,29 @@ describe('accumulateEvidence', () => {
     expect(await accumulateEvidence([r, { ...r, snippet_index: 1 }])).toBe(1);
   });
 
+  // DE-326 (2026-12-28): the unique index had no season, so a Season 3 quote was dropped without a word when Season 1 or 2
+  // cited the same page. The insert names no index: it must run on the old index and on the one with a season.
+  it('names no season-less index in ON CONFLICT, for the open season and for a draft', async () => {
+    const { accumulateEvidence } = await import('./researchEvidenceService.js');
+    const r = { politician_id: 'p', topic_id: 't', source_url: 'u', snippet: 's', snippet_index: 0, batch_id: 'b' };
+    await accumulateEvidence([r]);
+    await accumulateEvidence([r], undefined, { seasonId: 'draft-id' });
+    const sqls = mockQuery.mock.calls.map((c: any[]) => String(c[0])).filter((q) => /INSERT INTO inform\.politician_context_evidence/.test(q));
+    expect(sqls).toHaveLength(2);
+    for (const q of sqls) expect(q).toMatch(/ON CONFLICT DO NOTHING/);
+  });
+
+  it('says so when the database stores nothing for a quote', async () => {
+    const { accumulateEvidence } = await import('./researchEvidenceService.js');
+    const r = { politician_id: 'p', topic_id: 't', source_url: 'https://a.example', snippet: 's', snippet_index: 0, batch_id: 'b' };
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    mockQuery.mockResolvedValueOnce({ rows: [], rowCount: 1 }).mockResolvedValueOnce({ rows: [], rowCount: 0 });
+    expect(await accumulateEvidence([r, { ...r, snippet_index: 1 }])).toBe(1);
+    expect(warn).toHaveBeenCalledTimes(1);
+    expect(warn).toHaveBeenCalledWith(expect.stringMatching(/NOT stored.*https:\/\/a\.example #1/));
+    warn.mockRestore();
+  });
+
   it('writes on the caller\'s transaction client when given one, not on the pool', async () => {
     const { accumulateEvidence } = await import('./researchEvidenceService.js');
     const client = { query: vi.fn().mockResolvedValue({ rows: [], rowCount: 1 }) };
@@ -693,6 +716,25 @@ describe('resolveResearchReview — citations written on approval, not at queue 
       await run([{ url: 'https://a.example', snippet: '  We had a free and fair election  ' }]);
       const calls = mockClientQuery.mock.calls.filter((c) => String(c[0]).includes('politician_context_evidence'));
       expect(calls.map((c) => c[1])).toEqual([['p1', 't1', 'https://a.example', 'We had a free and fair election', 'quote-checked-rev-1']]);
+    });
+    // DE-326: a hand-checked page went the same way as accumulateEvidence, on both the open and the draft branch.
+    it.each([
+      ['the open season', {}],
+      ['a draft season', { season_id: 'draft-id', target_season_status: 'draft' }],
+    ])('names no season-less index for %s, and says so when nothing is stored', async (_n, extra) => {
+      const { resolveResearchReview } = await import('./researchEvidenceService.js');
+      const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+      mockQuery.mockReset().mockResolvedValue({ rows: [] });
+      mockQuery.mockResolvedValueOnce({ rows: [{ ...reviewRow, ...extra }] });
+      mockClientQuery.mockImplementation(async (q: unknown) => (
+        String(q).includes('INSERT INTO inform.politician_context_evidence') ? { rows: [], rowCount: 0 } : { rows: [{ number: 3 }], rowCount: 1 }));
+      await resolveResearchReview('rev-1', 'editor-1', ['https://a.example']);
+      const sqls = mockClientQuery.mock.calls.map((c) => String(c[0])).filter((q) => q.includes('INSERT INTO inform.politician_context_evidence'));
+      expect(sqls.length).toBeGreaterThan(0);
+      for (const q of sqls) expect(q).toMatch(/ON CONFLICT DO NOTHING/);
+      expect(warn).toHaveBeenCalledWith(expect.stringMatching(/NOT stored.*https:\/\/a\.example/));
+      warn.mockRestore();
+      mockClientQuery.mockReset().mockResolvedValue({ rows: [], rowCount: 1 });
     });
     it.each([
       ['a party label', { url: 'https://a.example', snippet: 'Republicans continued their attack' }, /party label/],

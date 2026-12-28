@@ -946,8 +946,8 @@ export interface ContextEvidenceDate {
 export async function getPoliticianContext(politicianId: string, topicId: string) {
   // `evidence` (CA_0301) carries the date of each source, for ComparePanel. It is one
   // entry per URL in `sources` that has a date; an undated source has no entry.
-  //   - politician_context_evidence has no season column, so the newest-season rule is
-  //     applied through `c.sources`: only URLs the chosen season's context lists.
+  //   - A page's date holds in every season, so evidence rows of any published season count, and the newest-season
+  //     rule is applied through `c.sources`: only URLs the chosen season's context lists.
   //   - One URL can have several snippets with different dates. The earliest wins
   //     (ties by snippet_index), so the date never depends on row order.
   //   - source_date is cast to text: a pg `date` would become a JS Date and shift a
@@ -1480,6 +1480,16 @@ export function groupCitationRows(rows: RawCitationRow[]): TopicCitationBlock[] 
       });
     }
     const block = blockMap.get(r.topic_key)!;
+    // DE-326: two published seasons can each store the same words from the same page. Show them once: the first row
+    // (newest check, by the query's order), with the repeat's date when it has none.
+    const shown = block.citations.find((c) => c.source_url === r.source_url && c.snippet === r.snippet);
+    if (shown) {
+      if (!shown.source_date && r.source_date) {
+        shown.source_date = r.source_date;
+        shown.source_date_precision = r.source_date_precision ?? null;
+      }
+      continue;
+    }
     if (r.verified_at > block.last_verified_at) block.last_verified_at = r.verified_at;
     let domain = r.source_url;
     try { domain = new URL(r.source_url).hostname; } catch { /* keep raw url as fallback */ }

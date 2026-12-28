@@ -64,4 +64,7 @@ writes its own rows.
 - You opened each profile on essentials.empowered.vote and saw the photo, the contact details and the description.
 - `npm run check:headshot-column --prefix backend` names none of them.
 
-Compass stances are a separate process (`/research-stances`), and are not part of this card.
+Compass stances are a separate process (`/research-stances`), and are not part of this card. 🔴 But hand the person over:
+a compass topic that is already finished never looks for newcomers by itself. Run `scripts/stage5/closing-check-all.ts`
+(`season-topic-prep/STAGE5.md`, "A finished topic does not stay finished") and add everyone it names to
+`.planning/todos/late-additions-NEXT.md`.
