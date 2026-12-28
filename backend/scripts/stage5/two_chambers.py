@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Votes that may belong to a namesake: one person recorded in both chambers of one state on one day.
   python3 -I scripts/stage5/two_chambers.py --findings <source-store/findings> [--days N] [--against <findings already on file>]
+One file = one person: a file that holds everybody's votes is read as one person.
 Exit 1 when a person has a House (or Assembly) and a Senate vote on the same day: nobody sits in both. With --days N it also lists,
 without failing, people whose votes in the two chambers lie within N days: a real mid-session move, or a namesake. Reads the chamber
 from the front of each vote's note ("KS House, ..."); a vote whose note names no chamber cannot be judged and is counted.
