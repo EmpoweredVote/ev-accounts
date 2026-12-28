@@ -224,6 +224,48 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "fd439e1230d1fb6a4eedef6e8f473b4dc75d39cead4acc28035f04bea786bcbc",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0315&item=1&snum=129",
+      "date": "2019-03-05",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "LD 1083 (2019), Maine",
+      "note": "First sponsor, as a state senator. The bill uses ranked-choice voting in elections for President. The address closes itself to our tools; the sponsor is taken from the session file and the text from the copy on file.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "76941671b72a8aa029d9ef1a09fd66673de64f2582c4b5d1d890fa939739f2b8",
+      "kind": "record",
+      "url": "https://open.pluralpolicy.com/me/bills/130/LD202/",
+      "date": "2021-01-25",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "LD 202 (2021), Maine",
+      "note": "Cosponsor, as president of the state Senate. The bill would change the state constitution for ranked-choice voting. The text as filed only changes \"plurality\" to \"majority\"; the version the Senate accepted orders ranked ballots for governor and the state legislature.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.048Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -374,6 +416,20 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:27:34.048Z",
+      "by": "source-collector"
     }
   ]
 }

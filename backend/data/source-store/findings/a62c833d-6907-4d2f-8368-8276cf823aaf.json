@@ -117,7 +117,59 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-24T23:44:21.265Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/34492a19e8c76ee43eef83678e5524ee234abc89fb8764b3981959fd213c6cec",
+          "sha256": "34492a19e8c76ee43eef83678e5524ee234abc89fb8764b3981959fd213c6cec"
+        }
+      }
+    },
+    {
+      "id": "e0c99fc989fa857b2a6df65e4568e733aac6afad6372dbf5eb535848df7246f0",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/ravi-simon-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Would you support legislation to allow cities and towns to adopt ranked choice voting in local elections? YES",
+      "note": "Answer in the written 2026 candidate questionnaire of Progressive Massachusetts, as a candidate for the state legislature. The passage holds the printed question and the answer, YES.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/34492a19e8c76ee43eef83678e5524ee234abc89fb8764b3981959fd213c6cec",
+          "sha256": "34492a19e8c76ee43eef83678e5524ee234abc89fb8764b3981959fd213c6cec"
+        }
+      }
+    },
+    {
+      "id": "314d561c932b798125dc34e112bf258a4699302c0d2064e1b44639eb7d021118",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/ravi-simon-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I believe Massachusetts should make it easier to vote in our elections, implement ranked choice voting so multi-candidate races have more representative outcomes, and reform our redistricting process to ensure more competitive races.",
+      "note": "Same questionnaire, on principles for good government. Another answer names ranked choice voting as the policy of another state to adopt in Massachusetts.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/34492a19e8c76ee43eef83678e5524ee234abc89fb8764b3981959fd213c6cec",
+          "sha256": "34492a19e8c76ee43eef83678e5524ee234abc89fb8764b3981959fd213c6cec"
+        }
       }
     }
   ],
@@ -244,6 +296,20 @@
       "found": 1,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:27:34.046Z",
+      "by": "source-collector"
     }
   ]
 }

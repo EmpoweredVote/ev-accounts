@@ -74,6 +74,30 @@
           "sha256": "c54c3486c60c8a3095bd4635786621b9aa4bf2c10eb4b4510d0f25bd7db34526"
         }
       }
+    },
+    {
+      "id": "3df51f6eb2a69d09c9248b811014deff06ccd64653156db3f2fd82be8eab7341",
+      "kind": "own-words",
+      "url": "https://hannahforgovernor.com/accomplishments/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As a legislator, Hannah cosponsored early ranked choice voting legislation, helping lay the groundwork for the system we use today.",
+      "note": "Campaign website as a candidate for governor, on earlier work in the state House. The bill is not named. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a9cbb5d4e9eec81f37e0f9b3c0326679ab6c9305b750842708ddada5068d44a3",
+          "sha256": "a9cbb5d4e9eec81f37e0f9b3c0326679ab6c9305b750842708ddada5068d44a3"
+        }
+      }
     }
   ],
   "searches": [
@@ -216,6 +240,20 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
     }
   ]
 }

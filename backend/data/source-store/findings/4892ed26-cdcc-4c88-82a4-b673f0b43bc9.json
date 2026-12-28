@@ -529,6 +529,48 @@
           "sha256": "153302bf8bd6db45ef19c9b925053a83c2034cdfc127e3907be248d487d6a537"
         }
       }
+    },
+    {
+      "id": "49da7e2d59a25849bba3996fdce3f387b1cac5be3835e44fa01d8cdd0dc16785",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/document/proposaltext/2019/REG/AB732.pdf",
+      "date": "2020-01-09",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Assembly Bill 732 (2019-20), Wisconsin",
+      "note": "One of the authors, as a state representative. The bill says: \"all elections shall be conducted using ranked-choice voting\", except recalls and town or village caucuses.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "da03d3cbd569744461e8751fcc8856d01d7667adef0d432937f27f0ad77c970d",
+      "kind": "record",
+      "url": "https://legiscan.com/WI/bill/AB1010/2019",
+      "date": "2020-03-20",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Assembly Bill 1010 (2019-20), Wisconsin",
+      "note": "One of the authors, as a state representative. The bill would let local governments choose ranked-choice voting for their own elections. Senate Bill 893 is the same bill; also a sponsor there.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.048Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -675,6 +717,20 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:27:34.048Z",
+      "by": "source-collector"
     }
   ]
 }

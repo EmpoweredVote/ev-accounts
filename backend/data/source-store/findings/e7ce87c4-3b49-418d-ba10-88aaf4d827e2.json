@@ -555,6 +555,27 @@
           "sha256": "70d049f3a4cfd8aa1c5ff529e5c683aad13c826a19ad27acdcad4bb9dd6a7545"
         }
       }
+    },
+    {
+      "id": "999a20dc9e75fd54483c6a5e7a9f727e50ccb73629afae158cd3263c27ec3aaa",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/55leg/1R/bills/SB1698P.htm",
+      "date": "2021-02-03",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Senate Bill 1698 (2021), Arizona",
+      "note": "Cosponsor, as a state senator. The bill says: \"Notwithstanding any other law, the single-seat ranked choice voting method may be used in any city, town or county election contest\" with three or more choices.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.048Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -709,6 +730,20 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.048Z",
+      "by": "source-collector"
     }
   ]
 }

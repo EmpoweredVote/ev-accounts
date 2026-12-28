@@ -141,7 +141,35 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-24T23:42:44.928Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a63e32fdb14c99c78be8cf737af14bffd3c8d5d0054aca8534c61863a4040fdb",
+          "sha256": "a63e32fdb14c99c78be8cf737af14bffd3c8d5d0054aca8534c61863a4040fdb"
+        }
+      }
+    },
+    {
+      "id": "b2a6e01dab2ebd17398eb04b099806ccaf24fc735ff29fc030afbfb753d94580",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/will-mbah-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Would you support legislation to allow cities and towns to adopt ranked choice voting in local elections? YES",
+      "note": "Answer in the written 2026 candidate questionnaire of Progressive Massachusetts, as a candidate for the state legislature. The passage holds the printed question and the answer, YES.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/934eca795f1ddc070e2cf3d7426d00c9f8b5fd37855025a829e0be19c409b1f8",
+          "sha256": "934eca795f1ddc070e2cf3d7426d00c9f8b5fd37855025a829e0be19c409b1f8"
+        }
       }
     }
   ],
@@ -277,6 +305,20 @@
       "found": 1,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.046Z",
+      "by": "source-collector"
     }
   ]
 }

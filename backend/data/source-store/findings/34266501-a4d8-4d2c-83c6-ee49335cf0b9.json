@@ -2129,6 +2129,27 @@
           "sha256": "7ccc30abb549ff7c54f56819828ecae0b8f9c9f46b5dcf03997317373703888a"
         }
       }
+    },
+    {
+      "id": "8b78cc954c5832307cbee231ee3f23cd9572609014265275ac1c420d2a916711",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB1820&GA=112",
+      "date": "2022-02-14",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 1820 / House Bill 1868 (2022), Tennessee: House passage",
+      "note": "Passed the House 74 to 19. The bill says: \"A county election commission shall not utilize instant runoff voting or ranked choice voting to conduct an election in this state for a statewide or local government office.\"",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2237,6 +2258,20 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
     }
   ]
 }

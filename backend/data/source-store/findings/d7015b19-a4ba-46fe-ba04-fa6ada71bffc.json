@@ -114,6 +114,30 @@
           "sha256": "0d1272e4967187048d9ab80031c644c72da09acada5a7b031340a0d4c225fc88"
         }
       }
+    },
+    {
+      "id": "4c4406b344813657ad0b02d472aca8266344c9022335319a6b7fa0b4fe907791",
+      "kind": "own-words",
+      "url": "https://37dems.org/wp-content/uploads/2026/05/State-House-LD-37-Representative-Pos.-1-Kelabe-Tewolde.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will push for voting protections including Ranked Choice Voting and defending our vote by mail system, one of the most accessible and secure in the country.",
+      "note": "Written answer in a 2026 endorsement questionnaire of a local political group, as a candidate for the state house.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5d94db2d96524cd459b5e33ea20bd7e4d4e1727e841036224699c36d46e5409c",
+          "sha256": "5d94db2d96524cd459b5e33ea20bd7e4d4e1727e841036224699c36d46e5409c"
+        }
+      }
     }
   ],
   "searches": [
@@ -258,6 +282,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T05:06:37.842Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.046Z",
       "by": "source-collector"
     }
   ]

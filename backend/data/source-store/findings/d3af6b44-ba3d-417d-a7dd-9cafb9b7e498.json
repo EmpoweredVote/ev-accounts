@@ -92,7 +92,59 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-24T23:43:00.878Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/37d192545fa261308b297a9d57e9d48fcaba89178bd0c7a5e66b7d1a93c9ea68",
+          "sha256": "37d192545fa261308b297a9d57e9d48fcaba89178bd0c7a5e66b7d1a93c9ea68"
+        }
+      }
+    },
+    {
+      "id": "281ba6d7c5b1441ae023d044623d366014f86ff26a584922fdfcef4b6cc6e867",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/jack-richardson-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Would you support legislation to allow cities and towns to adopt ranked choice voting in local elections? YES",
+      "note": "Answer in the written 2026 candidate questionnaire of Progressive Massachusetts, as a candidate for the state legislature. The passage holds the printed question and the answer, YES.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/37d192545fa261308b297a9d57e9d48fcaba89178bd0c7a5e66b7d1a93c9ea68",
+          "sha256": "37d192545fa261308b297a9d57e9d48fcaba89178bd0c7a5e66b7d1a93c9ea68"
+        }
+      }
+    },
+    {
+      "id": "21f1c9e8000d364270bb82cb51d1da29f077cfb5508b3ed46acf6b1c096a4046",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/jack-richardson-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I believe in public financing of elections, ranked choice voting, and banning corporate PAC money.",
+      "note": "Same questionnaire, on principles for good government.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/37d192545fa261308b297a9d57e9d48fcaba89178bd0c7a5e66b7d1a93c9ea68",
+          "sha256": "37d192545fa261308b297a9d57e9d48fcaba89178bd0c7a5e66b7d1a93c9ea68"
+        }
       }
     }
   ],
@@ -210,6 +262,20 @@
       "found": 1,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:27:34.046Z",
+      "by": "source-collector"
     }
   ]
 }

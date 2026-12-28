@@ -709,6 +709,27 @@
         "fetched_at": "2026-12-28T03:42:04.333Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e79083e015505e1fbdd35877b65d0d8d70db2a60097de5b6617156b1c553c761",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bill_votes/13632",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 1071 (2021), Colorado: House repassage",
+      "note": "Passed the House. The bill sets rules for cities and towns that choose instant runoff voting, and lets them hold that election as part of an election the county runs.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.048Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -839,6 +860,20 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.048Z",
+      "by": "source-collector"
     }
   ]
 }
