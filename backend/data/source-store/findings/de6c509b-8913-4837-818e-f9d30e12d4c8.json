@@ -1,6 +1,31 @@
 {
   "politician_id": "de6c509b-8913-4837-818e-f9d30e12d4c8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "26a33a4b9558e7b2e68bfce84f688310f2b89ff565ab01e08b3c89d91c58608e",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/tiffany-clark-5a01d2e4-c462-4572-a98c-188db7829f51",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Stop book bans! Learn more Protect the integrity and acknowledge the diversity of students and cultures in public education.",
+      "note": "Issue list on a voter site, taken from the campaign site.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-24T21:49:03Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a6fefb292077f1d95498624b1865bc3499d449c77f9287f4bd0aaa872c096560",
+          "sha256": "a6fefb292077f1d95498624b1865bc3499d449c77f9287f4bd0aaa872c096560"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -630,7 +630,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-22T23:30:19.350Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2da3145604aa0a2aeec7724a096f766b4fe82f0b62a5041329563dc043969f24",
+          "sha256": "2da3145604aa0a2aeec7724a096f766b4fe82f0b62a5041329563dc043969f24"
+        }
       }
     },
     {
@@ -651,7 +655,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-22T23:30:19.350Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2da3145604aa0a2aeec7724a096f766b4fe82f0b62a5041329563dc043969f24",
+          "sha256": "2da3145604aa0a2aeec7724a096f766b4fe82f0b62a5041329563dc043969f24"
+        }
       }
     },
     {
@@ -672,7 +680,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-22T23:30:19.350Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/aa63e85d1ed366d9d3a7fc2ab89c7470655f101d43df127910b8919068dbfe93",
+          "sha256": "aa63e85d1ed366d9d3a7fc2ab89c7470655f101d43df127910b8919068dbfe93"
+        }
       }
     },
     {
@@ -1590,6 +1602,30 @@
         "saved_copy": {
           "path": "saved-pages/6961c734980520e9a27863e23233e8f9810ffcb3141c3942a8eb6440f8bb7520",
           "sha256": "6961c734980520e9a27863e23233e8f9810ffcb3141c3942a8eb6440f8bb7520"
+        }
+      }
+    },
+    {
+      "id": "40db96d465645d8ac0b3f5994add43ad4d0f7290c4752160d8490ae782038a19",
+      "kind": "own-words",
+      "url": "https://www.davemin.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Since my time in the State Senate, I’ve fought back forcefully against their culture war efforts, including by issuing statements, writing letters, and even speaking at Council Chambers against book bans, voter suppression efforts, and proposals targeting the LGBTQ+ community.",
+      "note": "Campaign site.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-28T03:24:54Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/36ab07795800c69d74b6b132bbddd92ef7715ede4138d7a656ef26627a388a81",
+          "sha256": "36ab07795800c69d74b6b132bbddd92ef7715ede4138d7a656ef26627a388a81"
         }
       }
     }

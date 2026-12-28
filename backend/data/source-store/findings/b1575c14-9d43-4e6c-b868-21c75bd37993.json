@@ -1,6 +1,31 @@
 {
   "politician_id": "b1575c14-9d43-4e6c-b868-21c75bd37993",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4314238df685855d3e18dc8814ad9464114c777d063d56ae89341fd02ae1c2cf",
+      "kind": "own-words",
+      "url": "https://boulderweekly.com/content-archives/voters-guide/board-education-district-2/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "“I really do believe that public education is a place where we should all come together and we should all figure out how to navigate that without pulling kids out, without othering others,” she says. “You can have those conversations at home and in your church and in whatever groups you want your family and your kids to belong to. But I don’t think that it works to narrow curriculum, to narrow the books that are available.”",
+      "note": "Quoted in a newspaper guide; the paper says they \"would also oppose book banning efforts\" (the paper's words).",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-24T23:44:07Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d1d3bf931c9f2535d394a5d19ab16c984a5b2f8d2f68de8d366f1e30f14f45e1",
+          "sha256": "d1d3bf931c9f2535d394a5d19ab16c984a5b2f8d2f68de8d366f1e30f14f45e1"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

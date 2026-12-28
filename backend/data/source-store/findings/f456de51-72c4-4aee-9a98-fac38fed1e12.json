@@ -1,6 +1,31 @@
 {
   "politician_id": "f456de51-72c4-4aee-9a98-fac38fed1e12",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c3b65e8416b01a3c327aa00b9d4f55a439cc06abfe67c4d5e3fe8e337cf7df6d",
+      "kind": "own-words",
+      "url": "https://rockymountainvoice.com/?p=112495",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Wright shared, “I’m not for banning books. But for some of these explicit sex books, there should be ratings so that parents are aware and can give permission. I do not think third-graders should be reading books about anal sex or masturbation.”",
+      "note": "Quoted in a news story. The story says they suggest a rating system for educational materials, like movie ratings.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-24T23:45:04Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/76850107925a012032f69ab9e265214871a10808cca10da966f08889815f21a3",
+          "sha256": "76850107925a012032f69ab9e265214871a10808cca10da966f08889815f21a3"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

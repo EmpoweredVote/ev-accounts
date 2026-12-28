@@ -1676,7 +1676,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-22T23:30:19.525Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0cbe3a33df88cec1fee0b35e5a0c8ae03e6a19cf3ebc97b7fd59a8e4d3dcfa1e",
+          "sha256": "0cbe3a33df88cec1fee0b35e5a0c8ae03e6a19cf3ebc97b7fd59a8e4d3dcfa1e"
+        }
       }
     },
     {
@@ -1698,7 +1702,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-22T23:30:19.525Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0cbe3a33df88cec1fee0b35e5a0c8ae03e6a19cf3ebc97b7fd59a8e4d3dcfa1e",
+          "sha256": "0cbe3a33df88cec1fee0b35e5a0c8ae03e6a19cf3ebc97b7fd59a8e4d3dcfa1e"
+        }
       }
     },
     {
@@ -2479,6 +2487,30 @@
         "saved_copy": {
           "path": "saved-pages/50c9cc9613f7504acfa89d45f6342c5894d13587a508436034fd24dd4d67bf60",
           "sha256": "50c9cc9613f7504acfa89d45f6342c5894d13587a508436034fd24dd4d67bf60"
+        }
+      }
+    },
+    {
+      "id": "d62a508963cf117f76fd5a79312496c881019fc596a7f4ed460616bb6533f440",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1348.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "H.R. 5 seeks to undermine the relationship between parents and teachers, to facilitate book banning, and to make our most marginalized children less safe.",
+      "note": "U.S. House speech on H.R. 5.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-27T01:28:41Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d22e8f99d6a1ae84163e28e3485ee80b15acc99f3d3b881d1d54a487e84fcd79",
+          "sha256": "d22e8f99d6a1ae84163e28e3485ee80b15acc99f3d3b881d1d54a487e84fcd79"
         }
       }
     }
