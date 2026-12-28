@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { spawnSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -154,5 +155,14 @@ describe('retired seats: kept for history, not counted in the size', () => {
 
   it('is applied to both the seat count and the people count', () => {
     expect(CHAMBER_SQL.split(`AND NOT ${RETIRED_SEAT_SQL}`)).toHaveLength(3);
+  });
+
+  it('is the same rule in the migration template, so a migration and the nightly check agree', () => {
+    const template = readFileSync(
+      fileURLToPath(new URL('../migrations/_templates/body_completeness_delta.sql', import.meta.url)),
+      'utf8',
+    );
+    const squash = (sql: string) => sql.replace(/\s+/g, ' ');
+    expect(squash(template)).toContain(squash(`AND NOT ${RETIRED_SEAT_SQL}`));
   });
 });
