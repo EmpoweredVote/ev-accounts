@@ -98,6 +98,78 @@
           "sha256": "e06d1f25127fd9b4f7be6aa709f326e5ae5d05dbc411fc51680da7d82d550564"
         }
       }
+    },
+    {
+      "id": "7362f7d0ab8c7a01e897355290b495f3d5fc5c53fe9374f77fcf97135a7101da",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/819406-ryan-elijah-says-he-doesnt-think-the-2020-election-was-stolen-reversing-position-he-held-ahead-of-gop-primary/",
+      "date": "2026-08",
+      "date_precision": "month",
+      "passage": "I’m with Cory. I do not believe President Biden got more votes than Donald Trump in that race",
+      "note": "Said at a primary debate as a candidate for the U.S. House, asked whether the 2020 election was compromised. The other candidate had just said it was stolen. Quoted by Florida Politics, which says that the candidate later changed what they say.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.860Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d7e20d113590f5266e934df30f08c295324d35b9d1aa04d8344a9550f4832174",
+          "sha256": "d7e20d113590f5266e934df30f08c295324d35b9d1aa04d8344a9550f4832174"
+        }
+      }
+    },
+    {
+      "id": "00ed7047b133ddbb03ce685f830932ad860d782d4a2f13194a35ad4d8dbbd814",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/819406-ryan-elijah-says-he-doesnt-think-the-2020-election-was-stolen-reversing-position-he-held-ahead-of-gop-primary/",
+      "date": "2026-09",
+      "date_precision": "month",
+      "passage": "“No,” Elijah said. “And you know what? Here’s the problem, Matt. People would always ask me that and this is what I hear from Floridians. Look forward. That’s been six or seven years ago.",
+      "note": "Answer to the question whether the election was stolen. Television interview with WKMG News 6 after the primary, as the nominee for the U.S. House, later than the debate answer. Quoted by Florida Politics.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.860Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d7e20d113590f5266e934df30f08c295324d35b9d1aa04d8344a9550f4832174",
+          "sha256": "d7e20d113590f5266e934df30f08c295324d35b9d1aa04d8344a9550f4832174"
+        }
+      }
+    },
+    {
+      "id": "1be31350b49b466948fcd7a7d783c015a237937527461e82ad929b5476795d2c",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/819406-ryan-elijah-says-he-doesnt-think-the-2020-election-was-stolen-reversing-position-he-held-ahead-of-gop-primary/",
+      "date": "2026-09",
+      "date_precision": "month",
+      "passage": "I mean, Joe Biden was elected President and nobody’s disputing that.",
+      "note": "Same television interview with WKMG News 6 after the primary, later than the debate answer. Quoted by Florida Politics.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.860Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d7e20d113590f5266e934df30f08c295324d35b9d1aa04d8344a9550f4832174",
+          "sha256": "d7e20d113590f5266e934df30f08c295324d35b9d1aa04d8344a9550f4832174"
+        }
+      }
     }
   ],
   "searches": [
@@ -204,6 +276,24 @@
       "found": 1,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "not reviewed: a story of 2026-11-14 on political.org, the site asks our tools to stay out",
+        "blocked: https://www.clickorlando.com/news/local/2026/09/08/in-their-own-words-elijah-and-dalton-on-the-issues-facing-floridas-7th-district/ In their own words: Elijah and Dalton on the issues facing Florida’s 7th district (the site asks our tools to stay out)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T05:06:37.860Z",
+      "by": "source-collector"
     }
   ]
 }

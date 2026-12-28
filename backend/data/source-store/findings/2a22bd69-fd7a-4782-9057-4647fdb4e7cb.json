@@ -1150,6 +1150,102 @@
         "fetched_at": "2026-12-28T03:42:04.333Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3b67cdd2a60d36fee78a22c0e1340f2afa918181970008ec71133059e478d99f",
+      "kind": "own-words",
+      "url": "https://vademocrats.org/news/new-video-rep-luria-upholds-oath-kiggans-doubts-biden-election-win/",
+      "date": "2022-07-21",
+      "date_precision": "day",
+      "passage": "Like all of us, I watched with horror as our Capitol was overrun on January 6 by those seeking to overturn a free and fair election. As a 20-year Navy veteran, I swore an oath multiple times through my career to support and defend our constitution against all enemies foreign and domestic.",
+      "note": "Said as a member of the U.S. House and of the January 6 committee, printed in a party press release.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.859Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/03540b6deb4b8acd4a1966f4f41362aade6aec62ad2ec7d4594562f18ca89b23",
+          "sha256": "03540b6deb4b8acd4a1966f4f41362aade6aec62ad2ec7d4594562f18ca89b23"
+        }
+      }
+    },
+    {
+      "id": "0ef99eeb230882c8f8420e8e0a4ac149e25d89d467fbd190e4fca9262388f852",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/elaine-luria",
+      "date": "2022-10-12",
+      "date_precision": "day",
+      "passage": "There are legal means by which to object or question election results, and those are through the courts and through procedures.",
+      "note": "Said at a debate in Virginia Beach as a member of the U.S. House, asked about false claims of stolen presidential elections. Quoted by Raw Story.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.859Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/34e68e2f388855d307608be40e4c2137478df9b0f6ec1ecaca093bfa71844fba",
+          "sha256": "34e68e2f388855d307608be40e4c2137478df9b0f6ec1ecaca093bfa71844fba"
+        }
+      }
+    },
+    {
+      "id": "a5bcf48f8ca437559e2a84436c8e8f1445ec192a56631822be6658102592f991",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/elaine-luria",
+      "date": "2022-10-12",
+      "date_precision": "day",
+      "passage": "Donald Trump knew that was a lie when he said it, he convinced millions of Americans of it,",
+      "note": "Same debate, on the claim that the 2020 election was stolen. Quoted by Raw Story.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.859Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/34e68e2f388855d307608be40e4c2137478df9b0f6ec1ecaca093bfa71844fba",
+          "sha256": "34e68e2f388855d307608be40e4c2137478df9b0f6ec1ecaca093bfa71844fba"
+        }
+      }
+    },
+    {
+      "id": "bae5d7699b6b9c90f110cb8cd9cc10cc58d2e1513de123857cdec389ce982a4d",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/watch-rep-luria-describes-trumps-coordinated-multi-part-plan-to-overturn-2020-election-results",
+      "date": "2022-10-13",
+      "date_precision": "day",
+      "passage": "These actions, taken directly by the president himself, made it clear what his intentions were: to prevent the orderly transfer of power",
+      "note": "Said at a hearing of the January 6 committee as a member of the U.S. House, on efforts to overturn the 2020 result. Quoted by PBS News.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.859Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8c86af880387e1ccdc0a4c225716c70f761f29dbbfea71f6451a3a610119dead",
+          "sha256": "8c86af880387e1ccdc0a4c225716c70f761f29dbbfea71f6451a3a610119dead"
+        }
+      }
     }
   ],
   "searches": [
@@ -1260,6 +1356,22 @@
       "found": 4,
       "at": "2026-12-28T03:42:04.333Z",
       "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 4,
+      "at": "2026-12-28T05:06:37.859Z",
+      "by": "source-collector"
     }
   ]
 }

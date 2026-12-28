@@ -24,6 +24,30 @@
           "sha256": "77f2f015e96cbf549383bd343a0d6c4f5658c4468c63e330b9a36f9dd051eafb"
         }
       }
+    },
+    {
+      "id": "0ebc4147a654153b50a4a3054b59f9b2f77592aca6dd6709a46467bcc73e45c5",
+      "kind": "own-words",
+      "url": "https://sightmagazine.com.au/features/the-interview-rev-frederick-haynes-iii-winner-of-a-texas-congressional-seat/",
+      "date": "2026-11",
+      "date_precision": "month",
+      "passage": "are you not concerned because you’re either that detached from reality, or you have a game plan where you’re going to basically overturn the will of the people as you tried to do January 6?",
+      "note": "Interview after winning a seat in the U.S. House, about the president and the coming certification of ballots. Printed by Sight Magazine.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.853Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/618d73f1b99452716827cae87294138d1d171cdc5be74420a3523a341c60a3b5",
+          "sha256": "618d73f1b99452716827cae87294138d1d171cdc5be74420a3523a341c60a3b5"
+        }
+      }
     }
   ],
   "searches": [
@@ -166,6 +190,22 @@
       "found": 0,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.853Z",
+      "by": "source-collector"
     }
   ]
 }

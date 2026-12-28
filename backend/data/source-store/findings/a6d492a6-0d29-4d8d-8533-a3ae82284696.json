@@ -171,6 +171,54 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4012e8767425d134cadf441f6455becbdc8cef4a3cf4cb65b7f1a9393a1afbbf",
+      "kind": "own-words",
+      "url": "https://brennancenter.org/es/node/9607",
+      "date": "2021-09",
+      "date_precision": "month",
+      "passage": "The election was free, fair, and was executed with integrity. There was no significant voter fraud and President Biden was the clear winner.",
+      "note": "Statement of the campaign for governor, as a former state representative, on the review of the 2020 ballots of Maricopa County. Quoted by the Brennan Center.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.857Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/91502495d873591c0b6b35250c2eb256133bc228b384c63438fd83eb48601260",
+          "sha256": "91502495d873591c0b6b35250c2eb256133bc228b384c63438fd83eb48601260"
+        }
+      }
+    },
+    {
+      "id": "a83cfb9984944aa09089db0f1f6f4b88bdcf09ba7511c879253888f1fde71127",
+      "kind": "own-words",
+      "url": "https://brennancenter.org/es/node/9607",
+      "date": "2021-09",
+      "date_precision": "month",
+      "passage": "Challenging the outcome of elections without real evidence must not become our new normal.",
+      "note": "Same statement on the review of the 2020 ballots of Maricopa County. Quoted by the Brennan Center.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.857Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/91502495d873591c0b6b35250c2eb256133bc228b384c63438fd83eb48601260",
+          "sha256": "91502495d873591c0b6b35250c2eb256133bc228b384c63438fd83eb48601260"
+        }
+      }
     }
   ],
   "searches": [
@@ -281,6 +329,22 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T05:06:37.857Z",
+      "by": "source-collector"
     }
   ]
 }

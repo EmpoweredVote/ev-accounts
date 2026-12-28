@@ -98,6 +98,54 @@
           "sha256": "a4fdd08e849395d671efa8d0fb46e856af59925a2dcc80209b519bfcbe7cfc66"
         }
       }
+    },
+    {
+      "id": "7c23f7fccdac6448a30db33f123b9f5a17f46d0a8c16f6f3a017f20c71110272",
+      "kind": "own-words",
+      "url": "https://www.cityandstatepa.com/politics/2024/11/stelson-thanks-supporters-election-night-event-hershey/400861/",
+      "date": "2024-11",
+      "date_precision": "month",
+      "passage": "We may not have full answers tonight. There’s only one election-denier in this race and it’s not me, so I’d prefer that we count all the votes",
+      "note": "Said on election night 2024 as a candidate for the U.S. House, on the count in that race and the other candidate's part in 2020. Quoted by City & State Pennsylvania.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.851Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b0b383462b1a2e5cd4a1bf18cdf4a9885afd5eaac670c829cac3ab6b24e4cb60",
+          "sha256": "b0b383462b1a2e5cd4a1bf18cdf4a9885afd5eaac670c829cac3ab6b24e4cb60"
+        }
+      }
+    },
+    {
+      "id": "cf98eb8c9b18cf93e5240bd36376818fbfe14728c5eff200d2507eb2a74242e4",
+      "kind": "own-words",
+      "url": "https://www.spotlightpa.org/news/2026/10/scott-perry-janelle-stelson-10th-congressional-district-election-anti-corruption-campaign-finance-elections/",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "one of the architects of January 6, so deeply involved in the deadly insurrection,",
+      "note": "Said of the other candidate, as a candidate for the U.S. House. Quoted by Spotlight PA.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.851Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bd023c95999fadc21245b1baff175e4142466a74bc6b1afc50bca115aa20e09a",
+          "sha256": "bd023c95999fadc21245b1baff175e4142466a74bc6b1afc50bca115aa20e09a"
+        }
+      }
     }
   ],
   "searches": [
@@ -197,6 +245,22 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T05:06:37.851Z",
+      "by": "source-collector"
     }
   ]
 }

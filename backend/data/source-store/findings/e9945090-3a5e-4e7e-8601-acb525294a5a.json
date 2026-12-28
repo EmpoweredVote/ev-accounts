@@ -550,7 +550,11 @@
       "provenance": {
         "fetched_by": "2020-election step 66 (pages and papers on file)",
         "fetched_at": "2026-12-28T03:42:04.333Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/dd5f0a758db4d2245a0473c6a27c3c5340475ac53b542a9eac580aad60d01b50",
+          "sha256": "dd5f0a758db4d2245a0473c6a27c3c5340475ac53b542a9eac580aad60d01b50"
+        }
       }
     },
     {
@@ -574,6 +578,54 @@
         "saved_copy": {
           "path": "saved-pages/7ff46f4628d547a420463f7a18a24d5fc82a35ee6e50da4c953e4fc1e935f43e",
           "sha256": "7ff46f4628d547a420463f7a18a24d5fc82a35ee6e50da4c953e4fc1e935f43e"
+        }
+      }
+    },
+    {
+      "id": "045bca7d37acee4d7a16103e96aaa51de0cdadfcdfcbf6649e3ed87d8ff7af65",
+      "kind": "own-words",
+      "url": "https://upnorthnewswi.com/news/politics/tom-tiffany-doubles-down-on-2020-election-denialism/",
+      "date": "2026-05",
+      "date_precision": "month",
+      "passage": "when you’re having FBI agents approaching Milwaukee County’s election director at her home versus actually contacting Milwaukee County [and] meeting her in her place of employment. Instead of us focusing on how we address the rising costs that we’re seeing across the entire country, we’re continually litigating and relitigating the 2020 election.",
+      "note": "Said as Milwaukee County Executive and a candidate for governor, on the FBI visit to the county elections director. Quoted by UpNorthNews.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.863Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5272e101e05e0be5f6f99b4a0cccd8b55f59b6a885d480d80169d045d98bf1ee",
+          "sha256": "5272e101e05e0be5f6f99b4a0cccd8b55f59b6a885d480d80169d045d98bf1ee"
+        }
+      }
+    },
+    {
+      "id": "9bfb98e952a85be21fc7f597a445d434d48851aaf525b731e901d21fbc917ddc",
+      "kind": "own-words",
+      "url": "https://pbswisconsin.org/news-item/the-2020-vote-is-a-focus-of-wisconsins-only-gubernatorial-debate-in-2026/",
+      "date": "2026-10-21",
+      "date_precision": "day",
+      "passage": "He didn’t say anything nefarious was going on with our elections,” Crowley said. “He didn’t say anything happened throughout the process. He just didn’t like the fact of how money was being spent.",
+      "note": "Said at a debate as a candidate for governor, on the other candidate's reasons for objecting to electoral votes in 2021. Quoted by PBS Wisconsin.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.863Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0b674f42822ca302c4fe3d9aaa1d44cb91d66a4e4b54dac65f02daebababce01",
+          "sha256": "0b674f42822ca302c4fe3d9aaa1d44cb91d66a4e4b54dac65f02daebababce01"
         }
       }
     }
@@ -708,6 +760,23 @@
       "found": 2,
       "at": "2026-12-28T03:42:04.333Z",
       "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://fox11online.com/news/political/david-crowley-tom-tiffany-in-depth-interviews-wisconsin-governor-race-affordability-budget-surplus-school-education-funding-taxes-data-centers Wisconsin governor candidates Crowley, Tiffany go in-depth on the issues (the site asks our tools to stay out)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T05:06:37.863Z",
+      "by": "source-collector"
     }
   ]
 }

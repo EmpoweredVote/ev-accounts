@@ -72,6 +72,30 @@
           "sha256": "48418a1532823bb41788c50d5e2cd3c8f46308b58ff3012d3ccc114e33d70cb8"
         }
       }
+    },
+    {
+      "id": "a9243168046bf9e54e0f421c19f39029c9acf4d21e1ee57163022f45afe77522",
+      "kind": "own-words",
+      "url": "https://www.killinforcolorado.com/frequently-asked-questions",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Following the 2020 presidential election, Crank used his talk radio platform to promote debunked claims of election fraud, elevate conspiracy theories, and call for valid votes to be thrown out.",
+      "note": "Questions and answers on the campaign website for the U.S. House, about the other candidate. The page has no date.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.862Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8c3fea77ccef4f03172c65e3dcb70395fbb04ca7ebe6188f49715d02a6585748",
+          "sha256": "8c3fea77ccef4f03172c65e3dcb70395fbb04ca7ebe6188f49715d02a6585748"
+        }
+      }
     }
   ],
   "searches": [
@@ -188,6 +212,22 @@
       "found": 1,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.862Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-23T21:48:40.686Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bc2b6fb32900ed042beb5c0c93fb7b9ae764363c607e7d27b5f4dbeb2bb8ce47",
+          "sha256": "bc2b6fb32900ed042beb5c0c93fb7b9ae764363c607e7d27b5f4dbeb2bb8ce47"
+        }
       }
     },
     {
@@ -222,6 +226,22 @@
       "found": 2,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.859Z",
+      "by": "source-collector"
     }
   ]
 }

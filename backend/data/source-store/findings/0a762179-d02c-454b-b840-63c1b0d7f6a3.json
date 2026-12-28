@@ -25,6 +25,54 @@
           "sha256": "c5a0429fd3cb9c8206e003c5b0a08683c3c09b5fe731d0ae805e67c0cbb54cd0"
         }
       }
+    },
+    {
+      "id": "4b4d8c5c17fa5ae40666ab4f7d9a47096358b07a6f86591e04c7b8777f9a2abf",
+      "kind": "own-words",
+      "url": "https://www.wsbtv.com/news/local/newly-elected-georgia-secretary-state-supports-changes-elections-law-passed-by-republicans/EAIBJKDNZ5FEBAEQECXUYJNIIE/",
+      "date": "2026-11-19",
+      "date_precision": "day",
+      "passage": "There’s a lot of misinformation that’s out there, and it often times goes uncalled. I will call it out,",
+      "note": "Said as the newly elected secretary of state, on election misinformation. Quoted by WSB-TV.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.861Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5d6dd59bd87658d9817b7f76a9679a0c21c6c4223e369310381f5610e41b8494",
+          "sha256": "5d6dd59bd87658d9817b7f76a9679a0c21c6c4223e369310381f5610e41b8494"
+        }
+      }
+    },
+    {
+      "id": "c4a6a9680167fa57d71d7af13df025713cf0893706947ad1bc374753c322ee38",
+      "kind": "own-words",
+      "url": "https://cobbcountycourier.com/2026/12/penny-brown-reynolds-vows-to-come-into-georgia-top-elections-chief-role-like-a-mighty-rushing-wind/",
+      "date": "2026-12",
+      "date_precision": "month",
+      "passage": "But the principles of which we will move forward will not be on unfounded conspiracy theories.",
+      "note": "Said as the incoming secretary of state, on work with the State Election Board. Quoted by the Cobb County Courier.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.861Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/704c28231f4189bfe70fddf94f65351f585ebacdaf027e71c8f2986545e6f53c",
+          "sha256": "704c28231f4189bfe70fddf94f65351f585ebacdaf027e71c8f2986545e6f53c"
+        }
+      }
     }
   ],
   "searches": [
@@ -148,6 +196,22 @@
       "found": 0,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T05:06:37.861Z",
+      "by": "source-collector"
     }
   ]
 }

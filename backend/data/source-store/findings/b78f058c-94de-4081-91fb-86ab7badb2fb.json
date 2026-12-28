@@ -808,6 +808,24 @@
       "found": 1,
       "at": "2026-12-27T14:52:26.000Z",
       "by": "border-security pages opened with Chris Andrews (steps 30 and 33)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject",
+        "blocked: https://sltrib.com/news/politics/2020/12/07/utah-rep-ben-mcadams utah rep ben mcadams (the site asks our tools to stay out)",
+        "blocked: https://www.axios.com/local/salt-lake-city/2026/06/04/ben-mcadams-1st-congressional-district-race-primary Q&A: Ben McAdams says he'll stand up to Trump again (the site refused our tool)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.846Z",
+      "by": "source-collector"
     }
   ]
 }

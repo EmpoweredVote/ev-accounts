@@ -1357,6 +1357,30 @@
         "fetched_at": "2026-12-28T03:42:04.333Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f01069e3364e357ed7195023275b6a9ba78af4fb9069325b7a126d88d78aa2f4",
+      "kind": "own-words",
+      "url": "https://northdallasgazette.com/?p=80808",
+      "date": "2022-01-27",
+      "date_precision": "day",
+      "passage": "Following the November 2020 election, then President Trump led a now infamous campaign to undermine the credibility of those results. All subsequent investigations into those claims, including those led by Republican governors, confirmed that there was no widespread election rigging and that the results were indeed valid.",
+      "note": "Letter to the U.S. Department of Justice that Allred led as a member of the U.S. House, on the audit of the 2020 election in four Texas counties. Printed in full by the North Dallas Gazette.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.846Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5557eb5b02450db107d337cdb8766125869605d05803b05837e97ef8c430679c",
+          "sha256": "5557eb5b02450db107d337cdb8766125869605d05803b05837e97ef8c430679c"
+        }
+      }
     }
   ],
   "searches": [
@@ -1429,6 +1453,23 @@
       "found": 4,
       "at": "2026-12-28T03:42:04.333Z",
       "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://colinallred.com/?p=1222 On the Issues (the site asks our tools to stay out)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.846Z",
+      "by": "source-collector"
     }
   ]
 }

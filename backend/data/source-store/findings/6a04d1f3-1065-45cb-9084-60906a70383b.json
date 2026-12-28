@@ -1596,6 +1596,78 @@
           "sha256": "28c089535a297e5ffd751639920e32ab7fe8ab551db1c59fc1cc9b32b582ec7e"
         }
       }
+    },
+    {
+      "id": "1fc52dde6ba79c4d46fa674f3c36ee85d7c5e41d39ac52b77cb1b5267dcd7492",
+      "kind": "own-words",
+      "url": "https://www.alreporter.com/2020/12/31/jerry-carl-plans-to-join-brooks-in-challenging-presidential-election-results/",
+      "date": "2020-12",
+      "date_precision": "month",
+      "passage": "Americans deserve the right to participate in free and fair elections, but many voters feel they were robbed of this opportunity in states where verified fraud and irregularities occurred on November 3rd. If given the opportunity to challenge electors from these states, I will certainly do so. President Trump has had our backs, and now is the time for us to have his as he rightfully pursues challenges to election fraud.",
+      "note": "Posted as a member-elect of the U.S. House, on objecting to electoral votes on January 6, 2021. Quoted by Alabama Political Reporter.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.840Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/991a0895c04fc9ef3fb9201278e2dea972758dee7080ebe0d813c05ea989bbb3",
+          "sha256": "991a0895c04fc9ef3fb9201278e2dea972758dee7080ebe0d813c05ea989bbb3"
+        }
+      }
+    },
+    {
+      "id": "823a4dd16f51e1bc1c219c0f3ec9f675805657a47ddc405d00c6ef0c9a9afde7",
+      "kind": "own-words",
+      "url": "https://www.alreporter.com/2021/01/08/carl-doubles-down-on-vote-to-challenge-to-electoral-college-results",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "After significant research into the numerous complaints of voter fraud and irregularities in both Arizona and Pennsylvania, I became convinced it was necessary for me to exercise my Constitutional duty to challenge the slate of electors from these two states,",
+      "note": "Statement as a member of the U.S. House, giving the reason for the votes to object to the electoral votes of Arizona and Pennsylvania. Quoted by Alabama Political Reporter.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.840Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/82e71272bb3fad17c691fb50e6f5678e0ebebcbacfff042c82438f664b473be5",
+          "sha256": "82e71272bb3fad17c691fb50e6f5678e0ebebcbacfff042c82438f664b473be5"
+        }
+      }
+    },
+    {
+      "id": "b1f4f4f0cfc4ae0da2c056fae8dc560193034e520fdc167c35b1686a18344c4c",
+      "kind": "own-words",
+      "url": "https://www.alreporter.com/2021/01/08/carl-doubles-down-on-vote-to-challenge-to-electoral-college-results",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "the evidence of a significant lack of election integrity in both Arizona and Pennsylvania cannot be tolerated.",
+      "note": "Later part of the same statement on the votes to object to electoral votes. Quoted by Alabama Political Reporter.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.840Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/82e71272bb3fad17c691fb50e6f5678e0ebebcbacfff042c82438f664b473be5",
+          "sha256": "82e71272bb3fad17c691fb50e6f5678e0ebebcbacfff042c82438f664b473be5"
+        }
+      }
     }
   ],
   "searches": [
@@ -1696,6 +1768,22 @@
       "found": 2,
       "at": "2026-12-28T03:42:04.333Z",
       "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 3,
+      "at": "2026-12-28T05:06:37.840Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -244,6 +244,54 @@
           "sha256": "489edf95f2388e4c116bc26f3d892081de750c5e9f303019781926886e73eb24"
         }
       }
+    },
+    {
+      "id": "5763b05ea3cab2492110ac5bb913c6f4c54f8aab8a5f5d91db0ce9eda04b349b",
+      "kind": "own-words",
+      "url": "https://internewscast.com/news/us/ny-house-candidate-cait-conley-calls-trump-americas-greatest-threat/",
+      "date": "2026-09-28",
+      "date_precision": "day",
+      "passage": "The biggest threat that we faced wasn’t from our foreign adversaries. It was from the consequence of the big lie that 2020 was rigged right inside our own country",
+      "note": "Said at an AFL-CIO candidates' night as a candidate for the U.S. House, on leading a federal election security mission in 2024. Quoted by Internewscast.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.859Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f2c00ea39b34f317651a7ccbb002e2d0c8a1993455a2639e4864ad0c8f0d595c",
+          "sha256": "f2c00ea39b34f317651a7ccbb002e2d0c8a1993455a2639e4864ad0c8f0d595c"
+        }
+      }
+    },
+    {
+      "id": "c70a668e7e6441dda83bdc6a7e0c3fa5f0b4a468311cfb730e4097e952bfc8ee",
+      "kind": "own-words",
+      "url": "https://dianeravitch.net/2026/06/22/new-york-vote-for-cait-conley-in-district-17/",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "passage": "I led the election security mission for 2024, pushed back on Trump’s lies that 2020 was rigged or stolen.",
+      "note": "Interview as a candidate for the U.S. House, on earlier work at the federal election security agency. Printed on Diane Ravitch's blog.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.859Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7edbe8795443fc79980fe69a7999bf4e0b5261b969a5e9d0a0bb341f786813d8",
+          "sha256": "7edbe8795443fc79980fe69a7999bf4e0b5261b969a5e9d0a0bb341f786813d8"
+        }
+      }
     }
   ],
   "searches": [
@@ -360,6 +408,22 @@
       "found": 1,
       "at": "2026-12-28T03:42:04.333Z",
       "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T05:06:37.859Z",
+      "by": "source-collector"
     }
   ]
 }
