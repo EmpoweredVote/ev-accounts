@@ -82,6 +82,9 @@ method itself.
 - When ids change, map old to new for one person at a time.
 - **Report a sample check for each rung**, never only as a total; if one rung fails, check everyone on it. A check matched
   20 of 20 while 3 of 24 on one rung were wrong.
+- **A pack for blind readers describes a bill from the settled bill table, in the version the person joined or voted on**, and holds
+  the topic's rule for bills with several subjects. A pack made from a raw reading of the committee version gave a cosponsor of the
+  introduced bill a rung, and both readers agreed on it (border-security step 42). Put five made-up people with known answers in it.
 - Never mix a sample of one group with a full count of another in one share: scale the sample, or give no share.
 
 ## Before and after a write

@@ -1301,7 +1301,7 @@ Run from `backend/` with `--profile <stage5>/topic-profile.json`. `<batch>` is a
 leaves files in `<stage5>/summaries/<batch>/`.
 
 🔴 **Before the two checks are paid for** (fossil-fuels step 39, 2026-12-27: each of these was found after them):
-- **Open every cited link by script.** A "not found" page gets an archived copy on which the quote was seen, a bare home page
+- **Open every cited link by script.** A "not found" page gets its new address or an archived copy (section 9, "Page gone"), a bare home page
   gets a precise link, and a quote that stands only on Ballotpedia needs `check-survey-passages.ts` or the original page.
   A changed link changes the finding id, so the codes and drafts must be updated before the texts are assembled.
 - **Read the older pages** that the dry run of `topic-stage5-write.ts` names under "OLDER SEASON PLACED THEM". A council vote
@@ -1798,7 +1798,9 @@ cannot confirm (`below-threshold`), in this order:
      is then "not on the page when re-fetched", so the words stay off the page. In guns step 64 that hid the words of two people.
    - Read what the draft already holds for each person first. The page may already be cited, and a full statement may hold a
      sentence the cited article left out.
-   - Page gone or site expired: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that
+   - Page gone or site expired: first look for the same title on the same site. A redesign moves every page at once: one member's site
+     went from `/posts/` to `/media/press-releases/`, and all six cited pages were there (2026-12-27; one address had changed a letter
+     too, so read the site's own list). See the quoted words on the new page, then change the link. Not there: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that
      is free to read (an official's own news room first), before closing the row.
    - A blanket yes from the runner covers opening and reading. It never covers a name that is not on the paper.
 9. **Rows that ask to confirm a name.** Look in our own database first (`legislative_bill_cosponsors`,
