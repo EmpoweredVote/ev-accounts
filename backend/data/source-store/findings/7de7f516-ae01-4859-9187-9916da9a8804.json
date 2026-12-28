@@ -1196,6 +1196,54 @@
           "sha256": "45251e132eb0debb6487bf722eca0730fcefa582b890c23994e1d77d2c253718"
         }
       }
+    },
+    {
+      "id": "48e8b5a70a0b0c4e39365b83733c86d30d76ea8a1a4904f0ff5fe473f2afa41d",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb1374",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "PA-HB-1374-2023",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "removing books from school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5ebba72bfea9cae837fe2e7de93a2407c76bb903245309e4788cc4f10e2519ec",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2021&sind=0&body=H&type=B&BN=2929",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "PA-HB-2929-2022",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "removing books from school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

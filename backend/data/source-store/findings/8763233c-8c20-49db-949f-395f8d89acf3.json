@@ -1110,6 +1110,30 @@
           "sha256": "64bde1ca043a6e2b0c7f559db6eea237e3906581740c771a713cf55129e08659"
         }
       }
+    },
+    {
+      "id": "48e8b5a70a0b0c4e39365b83733c86d30d76ea8a1a4904f0ff5fe473f2afa41d",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb1374",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "PA-HB-1374-2023",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "removing books from school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

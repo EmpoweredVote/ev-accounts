@@ -683,6 +683,30 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2501047ade9e2743ca2b855ccc5d9b7274401db9258b112f94e8e0f546dbcb99",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb102.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "KY-SB-102-2023",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "material harmful to minors on school property"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

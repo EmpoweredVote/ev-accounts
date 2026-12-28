@@ -1026,6 +1026,30 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c2fa791dfa73d4df4765e5f6284f460ed56fc10a04a36b76cff937564f07077c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB338",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "TX-HB-338-2023",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "age ratings for school books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

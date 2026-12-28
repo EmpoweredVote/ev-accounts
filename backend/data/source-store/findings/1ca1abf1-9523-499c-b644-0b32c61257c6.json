@@ -621,6 +621,55 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8d8cd01af714869257a1888be355f746209497568fd2d7d78ab9a9655eeea438",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d614a3a8a042991aec71c792a9ed1f06679fa4ce6255a2bbc99ea3130a9279b5",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "yea",
+      "motion": "Third reading. Carried by Frederick. Passed.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Frederick. Passed., 2025-03-31: yea (tally 18–10); census gate: none.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1121,6 +1121,55 @@
           "sha256": "978f10bbf8ff181a6a1197b7b36b47089d91e4da9fa35c055b33e6e81f5e382e"
         }
       }
+    },
+    {
+      "id": "e898902f3b36e91246cb03b230424a20ec5f951765fff10f323c43af0e4097a8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H636",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "NC-H-636-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "sexual content and vulgar language in school library media"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8caeed2c0c1aa2b4171c4b0d7478e62468012b166f5c202cba6b56b273c6ff70",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Veto Override, 2025-07-29: yea (tally 72–48); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

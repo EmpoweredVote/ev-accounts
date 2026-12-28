@@ -221,6 +221,56 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9f22af106eb992373f020f13672961f39766ffa9f229fe747832c817e1dd3c92",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1499",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1499-2026",
+      "act": "yea",
+      "motion": "Read third time and passed House (62-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, Read third time and passed House (62-Y 35-N 0-A), 2026-02-10: yea (tally 62–35); census gate: none.",
+      "subjects": [
+        "HB 1499 (2026 Virginia Regular Session): DOE; policies relating to instructional material that contains sexually explici"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cd3db4a5837e20f35d1503c56225be2bb7000635c579b6ef27c06681160fc4bb",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB19",
+      "date": "2026-02-23",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-19-2026",
+      "act": "yea",
+      "motion": "Passed House (62-Y 34-N 0-A)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, Passed House (62-Y 34-N 0-A), 2026-02-23: yea (tally 62–34); census gate: none.",
+      "subjects": [
+        "SB 19 (2026 Virginia Regular Session): DOE; policies relating to instructional material that contains sexually explicit "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

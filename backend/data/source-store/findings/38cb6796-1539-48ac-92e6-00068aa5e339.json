@@ -1336,6 +1336,30 @@
           "sha256": "162f82279dd1bdb31fbbd81c55924afaf035d576615c7d9ecef1f458f4b8d6ea"
         }
       }
+    },
+    {
+      "id": "adbd5c7eb450ea20b334d23523355b4682fc76570d934fabe70674659c8a38aa",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB1126",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "VA-HB-1126-2022",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "parents opting a child out of library books and lessons"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

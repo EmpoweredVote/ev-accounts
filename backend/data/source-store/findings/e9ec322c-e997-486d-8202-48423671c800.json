@@ -776,6 +776,30 @@
         "fetched_at": "2026-12-24T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8d8b7db7d75df08e2a490ed64ebff19c0a0b984c3ee8e2816b058078d67b7e14",
+      "kind": "record",
+      "url": "http://www.senate.mo.gov/24info/BTS_Web/Bill.aspx?SessionType=R&BillID=420",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MO-SB-950-2024",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "explicit sexual material given to students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

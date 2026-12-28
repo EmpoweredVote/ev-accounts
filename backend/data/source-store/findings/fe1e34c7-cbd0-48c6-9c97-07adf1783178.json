@@ -353,6 +353,56 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e94bff4921471708591b955945c2357969369c53f735656a80ec43aea9ec218c",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25730",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1239-2025",
+      "act": "nay",
+      "motion": "Motion to amend",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SD Senate, Motion to amend, 2025-03-10: nay (tally 18–16); census gate: none.",
+      "subjects": [
+        "HB 1239 (2025 South Dakota Regular Session): Revise certain provisions related to the restriction of access to obscene m"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29797ed452a5390abe1a87bcf6957f93010bd929c751c45cb6800ada7c3b0822",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25730",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1239-2025",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "SD Senate, Do Pass Amended, 2025-03-10: yea (tally 32–2); census gate: near-unanimous.",
+      "subjects": [
+        "HB 1239 (2025 South Dakota Regular Session): Revise certain provisions related to the restriction of access to obscene m"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

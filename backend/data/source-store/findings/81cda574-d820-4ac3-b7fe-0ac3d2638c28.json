@@ -795,6 +795,31 @@
         "fetched_at": "2026-12-27T19:35:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bf0f41602de5d26500d718cd9f823acf3fe4e0bbe9c90cc5cfb2cd80c4a3645a",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "nay",
+      "motion": "Carried by Nelson. Passed.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR House, Carried by Nelson. Passed., 2025-06-09: nay (tally 34–21); census gate: none.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

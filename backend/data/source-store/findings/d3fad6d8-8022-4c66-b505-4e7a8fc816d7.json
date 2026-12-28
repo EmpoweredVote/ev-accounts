@@ -2531,6 +2531,31 @@
         "fetched_at": "2026-12-27T07:10:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "eca7232c945aaa45a6e089bd3523a50b164d07331edae9a6a4b48bfbf3c2efa2",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=2331&year=2023",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2331-2024",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage as Amended by the Senate",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage as Amended by the Senate, 2024-02-22: nay (tally 29–20); census gate: none.",
+      "subjects": [
+        "HB 2331 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

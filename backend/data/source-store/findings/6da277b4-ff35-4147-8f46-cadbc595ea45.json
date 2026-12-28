@@ -605,6 +605,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b96443a6185bf02c6b6bf8e959e34be6a6e598b2a461cf5ea8e4080700474ef2",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "yea",
+      "motion": "Senate: Cloture, Rule 15a",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SC Senate, Senate: Cloture, Rule 15a, 2023-05-10: yea (tally 26–17); census gate: none.",
+      "subjects": [
+        "H 3728 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

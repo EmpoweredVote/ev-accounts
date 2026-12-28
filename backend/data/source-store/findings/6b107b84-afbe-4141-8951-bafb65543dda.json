@@ -664,6 +664,56 @@
           "sha256": "f8edb275f674a1f945c902d59a621765b1eb80ec60bb1c826c440f76329777e7"
         }
       }
+    },
+    {
+      "id": "cdb8e153b20ac552ca12f87514efb9ccb647b37ae265ed6677789102709f4097",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "nay",
+      "motion": "Third reading. Carried by Frederick. Passed.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Frederick. Passed., 2025-03-31: nay (tally 18–10); census gate: none.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b42d4e259aa323ab59704d277bcca91ba9476a4406e864c303ac4d7d5ded1c3a",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1583",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1583-2024",
+      "act": "nay",
+      "motion": "Rules suspended. Third reading. Carried by Frederick. Pass",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR Senate, Rules suspended. Third reading. Carried by Frederick. Pass, 2024-02-27: nay (tally 17–12); census gate: none.",
+      "subjects": [
+        "SB 1583 (2024 Oregon Regular Session): Relating to access to materials; declaring an emergency"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

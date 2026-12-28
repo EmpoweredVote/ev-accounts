@@ -2211,6 +2211,30 @@
         "fetched_at": "2026-12-24T04:20:28.012Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d3b0436de52074215ff8ca58ff0d650fc096d4f5d316c28195ccaec47f0af758",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0710?ys=2026RS",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MD-HB-710-2026",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "display of obscene items at schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1344,6 +1344,31 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a7a714101a398e2d993c0f5be500266590ce9e7c47d3d22f68b1a40fd4a8b772",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25730",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1239-2025",
+      "act": "yea",
+      "motion": "Do Pass",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SD House, Do Pass, 2025-02-20: yea (tally 38–32); census gate: none.",
+      "subjects": [
+        "HB 1239 (2025 South Dakota Regular Session): Revise certain provisions related to the restriction of access to obscene m"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

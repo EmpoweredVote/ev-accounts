@@ -1912,6 +1912,56 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ab033df197139fd8878df7609c511120a47ffe7b4141e6835000abbacb71c4a1",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=2331&year=2023",
+      "date": "2024-02-10",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2331-2024",
+      "act": "nay",
+      "motion": "House 3rd Reading & Final Passage (#7)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage (#7), 2024-02-10: nay (tally 58–39); census gate: none.",
+      "subjects": [
+        "HB 2331 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b6e2d53adf8cd7cbee60e5e9736a623c9b5e65edff952dd82b44a96f52aa2235",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=2331&year=2023",
+      "date": "2024-03-05",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2331-2024",
+      "act": "nay",
+      "motion": "House Final Passage as Amended by the Senate (#24)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the Senate (#24), 2024-03-05: nay (tally 57–38); census gate: none.",
+      "subjects": [
+        "HB 2331 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

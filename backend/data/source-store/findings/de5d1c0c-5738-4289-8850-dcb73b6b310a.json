@@ -576,6 +576,31 @@
           "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
         }
       }
+    },
+    {
+      "id": "9e5807b50ba76a4a83818582e1d91bb62b22ef5def29d4ca5945afde6ea65a3c",
+      "kind": "record",
+      "url": "https://capitol.tn.gov/Bills/114/Bill/SB1112.pdf",
+      "date": "2025-04-10",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1112-2025",
+      "act": "yea",
+      "motion": "House FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSI",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "TN House, House FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSI, 2025-04-10: yea (tally 94–0); census gate: near-unanimous.",
+      "subjects": [
+        "SB 1112 (2025-2026 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 49, relative to school ma"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

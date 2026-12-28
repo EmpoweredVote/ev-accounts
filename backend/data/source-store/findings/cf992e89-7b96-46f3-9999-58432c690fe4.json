@@ -1564,6 +1564,56 @@
           "sha256": "71af05bfe8f02af9d9e2c9d3075af77c620d10aec56c4b8c44c095e51aac91aa"
         }
       }
+    },
+    {
+      "id": "45eaab6e2c3a943e25244d7aec6358051b9f3e26737872d4cccff28c65f1b773",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=2331&year=2023",
+      "date": "2024-02-10",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2331-2024",
+      "act": "yea",
+      "motion": "House 3rd Reading & Final Passage (#7)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage (#7), 2024-02-10: yea (tally 58–39); census gate: none.",
+      "subjects": [
+        "HB 2331 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8a050b37a6bc7dcf21f8d00102607212f0838cdd343bd5eaecf7e577d64222e6",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=2331&year=2023",
+      "date": "2024-03-05",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2331-2024",
+      "act": "yea",
+      "motion": "House Final Passage as Amended by the Senate (#24)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the Senate (#24), 2024-03-05: yea (tally 57–38); census gate: none.",
+      "subjects": [
+        "HB 2331 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

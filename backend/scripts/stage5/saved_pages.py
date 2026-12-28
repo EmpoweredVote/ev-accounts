@@ -389,7 +389,7 @@ def find(root, research, words, people, ctx, out):
         with (open(name, 'w', encoding='utf-8') if name else os.fdopen(os.dup(1), 'w', encoding='utf-8')) as dest:
             print('politician_id\taddress\tfile\tsaved_for\twords\tpage_starts', file=dest)
             for x in found:
-                print('\t'.join(y.replace('\t', ' ') for y in x), file=dest)
+                print('\t'.join(' '.join(re.split(r'[\t\r\n\v\f\x85\u2028\u2029]', y)) for y in x), file=dest)   # a bare line break in a page would cut the row in two
     hit = {ps.address_key(x[1]) for x in lines}; have = {ps.address_key(t[1]) for t in todo if t[2].startswith('store:')}
     unread = [(p, g['url'], g['why'], g['date']) for k, g in sorted(short_pages(root, research).items()) if k not in hit | have for p in sorted(g['people'] & set(people))]
     if out:

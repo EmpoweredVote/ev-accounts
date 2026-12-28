@@ -231,6 +231,30 @@
           "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
         }
       }
+    },
+    {
+      "id": "2cd75ced06f3bba822053f4072ff1766ca180dd8edcf490d8da12d1ea8244708",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB2481&year=2024&code=R&style=new",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MO-HB-2481-2024",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "public money and book bans in libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
