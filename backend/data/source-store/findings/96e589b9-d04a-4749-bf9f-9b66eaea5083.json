@@ -2365,6 +2365,169 @@
           "sha256": "832116ddc13ba8cf57fac2c730d06c52ba331aecfb7fb28daa99a7d4de0c557e"
         }
       }
+    },
+    {
+      "id": "7e0b450bcaa8cf8795927b97bebe00b3936e72bd3bfd8bdb7f1526fa2cf673dd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/692",
+      "date": "2019-05-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-692-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 692 (2019): Pre-existing Conditions Protection Act of 2019",
+      "subjects": [
+        "bar insurers from excluding health conditions people already have, but only once the Affordable Care Act is repealed"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "99887e9176d9cea9c467e1d73c2626250b74d3d3c3e2f11833ad7dedb2ec2779",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3799",
+      "date": "2023-06-05",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3799-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 3799 (2023): CHOICE Arrangement Act",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f7a200fbdcb742e9ceb55cab86e6529478b6a2cd69a1a14ec88b1d2ce71b2996",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4727",
+      "date": "2023-07-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4727-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4727 (2023): No Obamacare for Illegal Aliens Act of 2023",
+      "subjects": [
+        "bar people whose only status is deferred action from marketplace health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eb6cf457303113be504ef4be9fae4e8dca46e6f8eefb86bd09ade86b2435e1c6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9fdd58970947430f8c06a804325239c1e4d76251d8a647cae42936a756dbf932",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-resolution/271",
+      "date": "2019-04-03",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-271-2019",
+      "act": "nay",
+      "motion": "On agreeing to the resolution RC# 146",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On agreeing to the resolution RC# 146, 2019-04-03: nay (tally 240-186).",
+      "subjects": [
+        "urge the Justice Department to stop its court effort against the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11a02adf83092d5788e7507a68992037e21d28ecf4765c607fea3c3641738801",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3799",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3799-2023",
+      "act": "yea",
+      "motion": "On Passage RC# 282",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 282, 2023-06-21: yea (tally 220-209).",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

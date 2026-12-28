@@ -46,7 +46,7 @@ At the end it prints the PREVIEW numbers (step 13 is still written by hand, and 
 import csv, glob, json, os, re, shutil, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, positional
-from _onfile import dataset_gaps, newest_roll_call, onfile_env, sessions_on_disk
+from _onfile import dataset_gaps, ds_state, newest_roll_call, onfile_env, sessions_on_disk
 
 BACKEND = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 FINDINGS = os.path.join(BACKEND, 'data', 'source-store', 'findings')
@@ -475,7 +475,7 @@ def main():
     c = json.load(open(os.path.join(b, 'recipe.json')))
     for k in ('stage5', 'topic', 'unit', 'level', 'roster', 'codes', 'saved_root'):
         if k not in c: raise SystemExit(f'recipe.json needs "{k}"')
-    on = onfile_env(c['stage5'], c.get('state', '')) if not c.get('legiscan_live') else {}
+    on = onfile_env(c['stage5'], ds_state(c)) if not c.get('legiscan_live') else {}
     os.environ.update(on)
     if on: print(f"LegiScan: reading the datasets on disk ({on['LEGISCAN_DATASETS']}, {on['LEGISCAN_DATASET_STATES']}); no API call. The live API needs the runner's yes: \"legiscan_live\": true in recipe.json.")
     try:

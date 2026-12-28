@@ -8,6 +8,7 @@
  *   House  (totals above 150): the Clerk XML, https://clerk.house.gov/evs/<year>/roll<NNN>.xml, from `RC# <n>`.
  *   Senate (115th Congress on): the LegiScan roll call, https://legiscan.com/US/rollcall/<bill>/id/<id>, from the
  *          table's `legiscan-<id>`; the pair goes to scripts/legiscan-evidence-lines.ts.
+ *   House roll call with no `RC#`: a table id `house-clerk-<congress>-<year>-<n>` holds the number (healthcare, 2026-12-28).
  *   House roll call the table gives no roll number: when the finding cites the Clerk's own page for a roll call of
  *          that year (https://clerk.house.gov/Votes/2022410 is roll 410 of 2022; `clerkPageRoll`), that roll number
  *          names the Clerk XML, and federal-votes.ts still checks the XML shows the table's bill and that number
@@ -127,6 +128,12 @@ function clerkOnlyRoll(s: SeatedVote): number | null {
   return motionClaimMismatch(s.motion, { rc, yes: s.yes, no: s.no }) ? null : rc;
 }
 
+/** The roll number in a table id the Clerk loader wrote, `house-clerk-<congress>-<year>-<roll>`, when its Congress and year are the roll call's own. */
+function clerkIdRoll(r: TableRollCall): number | null {
+  const m = /^house-clerk-(\d+)-(\d{4})-(\d+)$/.exec(r.external_vote_id);
+  return m && m[1] === String(r.congress) && m[2] === r.date.slice(0, 4) ? Number(m[3]) : null;
+}
+
 export function planCitations(
   seated: SeatedVote[],
   rolls: TableRollCall[],
@@ -157,7 +164,7 @@ export function planCitations(
       continue;
     }
     if (match.kind === 'many') { hold(`table: ${match.candidates.length} roll calls fit (${match.candidates.join(', ')})`); continue; }
-    const roll = match.roll;
+    const roll = match.roll.rc === null ? { ...match.roll, rc: clerkIdRoll(match.roll) } : match.roll;
     const isHouse = roll.yes + roll.no > HOUSE_MIN_TOTAL;
     // The table has no number for this House roll call: the Clerk page the finding cites, or the one number its motion
     // names, gives it. The two must agree, and the Clerk XML is still checked for the bill and that number.

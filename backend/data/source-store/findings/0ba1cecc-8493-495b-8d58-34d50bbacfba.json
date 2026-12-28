@@ -1043,6 +1043,72 @@
           "sha256": "2001c8aff957d7e8aa972b0793596bee7fe3fc6128cb4a709cb94ac20c0096d9"
         }
       }
+    },
+    {
+      "id": "9b13afd679b291b97d15f70257647442c5d46464451304aeaa6269639da59f73",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/76",
+      "date": "2024-05-21",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-76-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S.J.Res. 76 (2024): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Labor rela",
+      "subjects": [
+        "cancel the 2024 federal rule on short-term health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6eede1b6aa2887bb2bedc7ac3458525297f06eb401b46702445d45cf37bc3ae4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3380",
+      "date": "2025-12-08",
+      "date_precision": "day",
+      "instrument_id": "US-S-3380-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 3380 (2025): ACA Marketplace Integrity Act",
+      "subjects": [
+        "limit premium tax credits so that people pay at least $5 a month, and check who enrolls"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "521948dce69cec9f684fe18ccf1062cacb887f2b027056682f51f92aea3aee80",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/186",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-186-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 186 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

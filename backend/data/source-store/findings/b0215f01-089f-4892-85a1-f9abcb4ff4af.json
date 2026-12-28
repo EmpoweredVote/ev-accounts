@@ -846,6 +846,97 @@
         "fetched_at": "2026-12-28T07:57:24.782Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a641d0aac06db6500b25f188547223eb08ef38a1e38940e9e4574835f35d1682",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3069",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3069-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 3069 (2025): Medicare for All Act",
+      "subjects": [
+        "create one national health insurance program, Medicare for All"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "586fb80b8963676fedf3d49b6bf971971e69608123d0b2e2ca7aa6d1ac1323ad",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4104",
+      "date": "2026-09-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4104-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4104 (2025): Health Equity and Access under the Law for Immigrant Families Act of 2025",
+      "subjects": [
+        "open the premium tax credits and the insurance marketplaces to more immigrants"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0dc52191053c796fbeb49de030a023bb730ef181c799728ba3c917c0b21896cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10875",
+      "date": "2026-10-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-10875-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 10875 (2026): To amend titles II and XVIII of the Social Security Act to lower the Medicare eligibility age to 50, and for other purposes.",
+      "subjects": [
+        "lower the age for Medicare to 50"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "66c38cdbb8d435a58aaa40d2a267863efbbd233c2fa6c19f7835f4aae2e590eb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: yea (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

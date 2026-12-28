@@ -554,6 +554,7 @@ def legiscan_is_read_from_the_datasets_on_disk_by_default(t):
     assert of.onfile_env(S, 'xx', env={'LEGISCAN_LIVE': '1'}) == {}, 'the runner allowed the live API'
     assert of.onfile_env(S, 'xx', env={'LEGISCAN_DATASETS': '/else'}) == {}, 'the caller already chose'
     assert of.onfile_env(S, 'yy', env={}) == {}, 'no datasets for that state'
+    assert [of.ds_state(r) for r in ({'unit': 'federal', 'state': ''}, {'unit': 'state:mo', 'state': 'MO'}, {'unit': 'local', 'state': ''})] == ['US', 'MO', ''], 'the federal unit reads the US datasets'
     assert of.newest_roll_call(ds, 'xx') == ('2024-05-01', 1)
     # a session just opened, with bills and no roll call yet, gives way to the newest session that holds one (fl-01)
     n = f'{ds}/XX-2/XX/s2'; os.makedirs(f'{n}/bill'); os.makedirs(f'{n}/vote')
@@ -1469,6 +1470,14 @@ def desk_write_auto_files_held_fault_and_row_held_items(t):
     assert 'WRITTEN and APPROVED' not in F['said'][0] and '7 row(s) still pending' in F['said'][0] and '--unverifiable-blank' in F['said'][0], F['said'][0]
     after['approve-batch.ts'] = lambda: open(f'{B}/approve.txt', 'w').write('approved 7, failed 0\n')
     assert go('--approve-yes', 'ok') == 0 and 'WRITTEN and APPROVED' in F['said'][0], 'the approval can be run again once the rows are fixed'
+    # healthcare us-01, 2026-12-28: under --auto every approval failed on a database error (42P10, an index changed on master)
+    # and desk.py printed APPROVED and put 18 rows on Chris's list. A database error is a fault to fix; a refusal (P0001) is a row to look at.
+    B = fresh(); after['approve-batch.ts'] = lambda: open(f'{B}/approve.txt', 'w').write('FAIL xx-01 Ann A 42P10 there is no unique or exclusion constraint\napproved 0, failed 1\n')
+    n0 = len([i for i in wl_lines(t) if i['kind'] == 'row-held'])
+    assert go('--auto') == 2 and 'APPROVED' not in open(f'{B}/PREVIEW.md').read() and 'WRITTEN and APPROVED' not in F['said'][0], F['said'][0]
+    assert item('fault.tp.xx.xx-01-approve')['closed'] is None and len([i for i in wl_lines(t) if i['kind'] == 'row-held']) == n0
+    after['approve-batch.ts'] = lambda: open(f'{B}/approve.txt', 'w').write('approved 1, failed 0\n')
+    assert go('--auto') == 0 and item('fault.tp.xx.xx-01-approve')['closed'], F['said'][0]
     # a check's failed condition names a person (c_own_words joins full names): the item carries the id, never the name
     B = fresh(); json.dump([{'full_name': 'Bo B', 'politician_id': 'pid-b'}], open(f'{B}/politicians.json', 'w'))
     orig = F['dk'].sh

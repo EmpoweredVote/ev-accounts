@@ -442,8 +442,8 @@ def write():
         stop(2, 'no editor id for --auto: set "auto_editor_id" in the topic profile (the automatic writer\'s own editor row), or pass --editor-id <uuid>. '
                 'A person\'s "editor_id" is never used under --auto.' if auto else 'no editor id: pass --editor-id <uuid>, or set "editor_id" in the topic profile.')
     c = json.load(open(f'{B}/recipe.json'))
-    from _onfile import onfile_env
-    env = {'ADMIN_INGEST_TOKEN': 'placeholder', **(onfile_env(c['stage5'], c.get('state', '')) if not c.get('legiscan_live') else {})}
+    from _onfile import ds_state, onfile_env
+    env = {'ADMIN_INGEST_TOKEN': 'placeholder', **(onfile_env(c['stage5'], ds_state(c)) if not c.get('legiscan_live') else {})}
     tsx = 'npx tsx --env-file=.env'
     back = lambda n: f"{tsx} scripts/stage5/readback.ts --topic {c['topic']} {B}/pids-write.txt --batch-id {batch} > {B}/readback-{n}.txt 2>&1"
     # the verifier's --apply on the draft season names what allows it: the runner's words, or the batch-write log
@@ -541,6 +541,10 @@ def write():
             stop(2, f'{name} failed (exit {rc}). The batch is written; the approval may be part done. Tail:\n' + (out or read(f'{B}/approve.txt'))[-900:])
     a, r2 = read(f'{B}/approve.txt'), read(f'{B}/readback-2.txt')
     m = re.search(r'approved (\d+), failed (\d+)', a); failed = int(m.group(2)) if m else 0
+    db = re.findall(r'^FAIL .* ([0-9][0-9A-Z]{4}) ', a, re.M)   # an SQLSTATE; a rule's own refusal is P0001
+    if auto and db:   # healthcare us-01, 2026-12-28: 18 approvals failed on 42P10 and the batch was called APPROVED
+        fault('approve', 0, f'The batch is written; {len(db)} approval(s) failed on a database error ({", ".join(sorted(set(db)))}). Fix the cause (is the branch behind master?), then run --auto again: it approves only.', next(c for n, c in more() if n == 'approve'))
+        stop(2, f'the batch is WRITTEN; {len(db)} approval(s) failed on a database error ({", ".join(sorted(set(db)))}), see {B}/approve.txt. Not approved. Is the branch behind master?')
     if failed and not auto:   # lesson 2026-12-16 gun-policy 5-5: "approved 0, failed 7" was printed as APPROVED
         line = f"- APPROVAL LEFT {failed} PENDING (on the runner: {ayes.strip()!r}): {pick(r'.*approved \d+.*', a)}"
         open(f'{B}/PREVIEW.md', 'a').write(line + '\n'); print(line)

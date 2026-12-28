@@ -858,6 +858,48 @@
           "sha256": "aa95455fb6f1dbfa6e0f28037b4d658df6e629e1338b9d33d7490ed60c3ec270"
         }
       }
+    },
+    {
+      "id": "ce2e44681ae38c9afd0a7165c8fa3d67f254e2410077a42afdf70b4e80d16f7d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2556",
+      "date": "2025-07-30",
+      "date_precision": "day",
+      "instrument_id": "US-S-2556-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 2556 (2025): Protecting Health Care and Lowering Costs Act",
+      "subjects": [
+        "make the larger tax credits that lower health insurance premiums permanent"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8ac25f266d364d7cd666ae6fffc60410159ce19ee5e97e4f030261a106a82183",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-10-23/html/CREC-2025-10-23-pt1-PgS7728.htm",
+      "date": "2025-10-23",
+      "date_precision": "day",
+      "passage": "Americans' health insurance premiums will skyrocket in 2026 unless the Congress acts to renew these subsidies.",
+      "note": "Speech on the Senate floor about the enhanced premium tax credits.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 4",
+        "fetched_at": "2026-12-28T20:15:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

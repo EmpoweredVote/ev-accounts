@@ -630,6 +630,28 @@
           "sha256": "bd24c5ec05b032d8a3c6eaf2d7bb122bf40b84a01d9b3e26fe0dd6d054d65043"
         }
       }
+    },
+    {
+      "id": "18da0c30cefdcbe8f0a5653ad2d5be8c639153c8ca070f1a2115c6ae26c92133",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2374",
+      "date": "2023-07-19",
+      "date_precision": "day",
+      "instrument_id": "US-S-2374-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S. 2374 (2023): No Obamacare for Illegal Aliens Act",
+      "subjects": [
+        "bar people whose only status is deferred action from marketplace health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

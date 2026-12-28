@@ -310,6 +310,28 @@
           "sha256": "a2fd5b45a1c135e0f15ceaa77796301b42f5ddd866940db25e175eb4a8f908d9"
         }
       }
+    },
+    {
+      "id": "4bb1ddf7446ef3f3098d9361e3fe40e78b86fca8f057b28d71da91f94a8bfd61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/110th-congress/senate-bill/3072",
+      "date": "2008-06-24",
+      "date_precision": "day",
+      "instrument_id": "US-S-3072-2008",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 3072 (2008): Making Health Care More Affordable Act of 2008",
+      "subjects": [
+        "give people a tax credit for health insurance, and also allow association health plans and plans sold across state lines"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

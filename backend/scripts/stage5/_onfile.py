@@ -14,6 +14,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import _door
 
 
+def ds_state(recipe):
+    """The two letters whose datasets a recipe reads: its state, or US for the federal unit, whose recipe has an empty state.
+    Healthcare us-01 (2026-12-28) read one vote of Congress from the live API while the US datasets were on disk."""
+    return recipe.get('state') or ('US' if recipe.get('unit') == 'federal' else '')
+
+
 def onfile_env(stage5, state, env=os.environ):
     if env.get('LEGISCAN_DATASETS') or env.get('LEGISCAN_LIVE') == '1' or not state: return {}
     root = os.path.join(stage5, 'legiscan', 'ds')

@@ -505,6 +505,28 @@
           "sha256": "4506bd6d3e7cba9635ad7b512948576bd1355a7c21c7573503423b98bced5c1f"
         }
       }
+    },
+    {
+      "id": "02f18741f4b526e9ceb417135b5d06230145125f3d2d3fe96ae4b875e0465e4c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1101",
+      "date": "2017-03-10",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1101-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1101 (2017): Small Business Health Fairness Act of 2017",
+      "subjects": [
+        "set separate federal rules for association health plans, which small businesses join to buy insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
