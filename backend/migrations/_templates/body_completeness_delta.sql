@@ -119,6 +119,7 @@ DO $$
 DECLARE
   v_stated  int;
   v_offices int;
+  v_filled  int;
   v_people  int;
   v_chamber uuid := '00000000-0000-0000-0000-000000000000';  -- ← your chamber
 BEGIN
@@ -135,11 +136,15 @@ BEGIN
   )
   SELECT ch.official_count,
          (SELECT count(*) FROM seats),
-         (SELECT count(DISTINCT t.politician_id)
+         (SELECT count(DISTINCT h.office_id)
             FROM seats s
-            JOIN essentials.office_terms t ON t.office_id = s.id
-           WHERE t.politician_id IS NOT NULL)
-    INTO v_stated, v_offices, v_people
+            JOIN essentials.current_office_holders h ON h.office_id = s.id
+           WHERE h.politician_id IS NOT NULL),
+         (SELECT count(DISTINCT h.politician_id)
+            FROM seats s
+            JOIN essentials.current_office_holders h ON h.office_id = s.id
+           WHERE h.politician_id IS NOT NULL)
+    INTO v_stated, v_offices, v_filled, v_people
     FROM essentials.chambers ch WHERE ch.id = v_chamber;
 
   IF v_stated IS NULL OR v_stated = 0 THEN
@@ -157,12 +162,21 @@ BEGIN
   -- 🔴 ASK HOW MANY DISTINCT PEOPLE HOLD THE BODY'S OFFICES, NOT HOW MANY OFFICES ARE FILLED.
   -- Bangor (9 offices / 9 people) wanted a retitle; South Portland (8 offices / 7 people) wanted a
   -- delete. Both read "every seat occupied" and both agreed with their own chamber row.
-  IF v_people <> v_offices THEN
+  --
+  -- ⚠ CURRENT holders against FILLED seats. Counting every term ever recorded fails any body with a
+  -- former member on record; comparing with ALL seats fails any body with a real vacancy. A holder
+  -- whose term starts later is not counted until then, so check a future-dated seating by hand.
+  IF v_people < v_filled THEN
     RAISE EXCEPTION
-      'chamber % holds % offices but only % distinct people. One person holds two seats on this '
+      'chamber % has % filled seats but only % distinct people. One person holds two seats on this '
       'body — which is South Portland''s signature, where the mayor row and District 5 were the '
       'same woman. Read the charter before deciding whether to retitle or delete.',
-      v_chamber, v_offices, v_people;
+      v_chamber, v_filled, v_people;
+  END IF;
+  IF v_people > v_filled THEN
+    RAISE EXCEPTION
+      'chamber % has % filled seats but % current holders. A seat has two holders at once: an '
+      'earlier term was not closed.', v_chamber, v_filled, v_people;
   END IF;
 END $$;
 
