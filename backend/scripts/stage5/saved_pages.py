@@ -168,15 +168,23 @@ def to_hand_list(root, new):
         seen = {(r['address'], r['hash']) for r in have}
         add_ = [r for r in new if not ((k := (r['address'], r['hash'])) in seen or seen.add(k))]
         with open(out + '.tmp', 'w', encoding='utf-8', newline='') as f:
-            w = csv.DictWriter(f, COLS, delimiter='\t', quoting=csv.QUOTE_NONE, escapechar='\\', lineterminator='\n')
-            w.writeheader()
-            w.writerows(have + add_)
+            # no csv writer: it escapes a backslash or a quote, `rows` does not take that back, and each save doubled them (5.4 GB, 2026-12-28)
+            f.writelines('\t'.join(re.sub(r'[\t\r\n]+', ' ', r[c] or '') for c in COLS) + '\n' for r in [dict(zip(COLS, COLS)), *have, *add_])
         os.replace(out + '.tmp', out)
     print(f'{len(add_)} added, {len(have) + len(add_)} in {out}')
 
 
 def hand_row(root, research, r):
     return page_row(root, research, os.path.join(research, r['file']), r['address'], ids_of(r['people']), ids_of(r['topic']), r['how'], r['date_saved'], 'hand', 'not recorded: saved by hand', True)
+
+
+def names_for(path, research):
+    """{id: name} from the first roster.tsv above the file: an id alone does not show that it is the wrong person's."""
+    d, top = os.path.dirname(path), os.path.realpath(research)
+    while d.startswith(top + os.sep):
+        if os.path.exists(os.path.join(d, 'roster.tsv')): return {r['politician_id']: r['full_name'] for r in rows(os.path.join(d, 'roster.tsv'))}
+        d = os.path.dirname(d)
+    return {}
 
 
 def add(root, research, manifest):
@@ -192,6 +200,7 @@ def add(root, research, manifest):
         with open(p, 'rb') as f: body = f.read()
         if not ps.page_text(body).strip():
             sys.exit(f'no text in {p}: save the text beside a PDF or picture and add that file')
+        if (names := names_for(p, research)): print(f'FOR\t{os.path.basename(p)}\t' + '; '.join(names.get(i) or f'{i} (not on the roster)' for i in ids_of(r['people'])))
         new.append(dict(zip(COLS, [r['url'].strip(), os.path.relpath(p, os.path.realpath(research)), ps.sha(body), r['topic'], ' '.join(ids_of(r['people'])), r['how'], r['date']])))
     to_hand_list(root, new)
     return deliver(root, research, [hand_row(root, research, r)[0] for r in new])

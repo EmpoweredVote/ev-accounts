@@ -303,6 +303,30 @@ class T(unittest.TestCase):
         form = 'Supervisor Lamp, District 9. ' * 40 + ('\n' + ' ' * 60) * 40 + 'captcha'
         self.assertGreater(len(form), 3000); self.assertEqual(ps.state_of('200', form), 'text')   # so does a short one with a captcha in its form
 
+    def test_a_backslash_in_an_address_does_not_grow(self):
+        """2026-12-28: the writer escaped what the reader does not unescape, so each save doubled the backslashes of one address: 10 of them became 5.4 GB."""
+        f, L = self.file('s3-prep-lamps/pages/g.txt', 'good words ' * 60), os.path.join(self.d, 'person-pages/hand-pages.tsv')
+        u = 'https://x.org/\\\\a\\"b"'; self.run_('add', '--manifest', self.manifest((f, u, A, 'lamps', 'by\\hand', '2026-12-28'))); one = open(L).read()
+        self.assertIn(u + '\t', one); self.assertIn('\tby\\hand\t', one)
+        for i in range(2): self.run_('add', '--manifest', self.manifest((self.file(f's3-prep-lamps/pages/{i}.txt', f'words {i} ' * 60), f'https://x.org/{i}', A, 'lamps', 'by hand', '2026-12-28')))
+        self.assertEqual(open(L).read()[:len(one)], one)
+
+    def test_a_slider_page_is_not_the_page(self):
+        """law.alaska.gov, 2026-12-28: 711 characters of "Slide right to secure your access" counted as a page we had read."""
+        self.assertEqual(ps.state_of('', 'Verification Required\nThis visual verification may not be accessible to you.\nSlide right to secure your access\n' + 'Need help? Submit feedback. ' * 20), 'refused')
+        self.assertEqual(ps.state_of('', 'We detected unusual activity from your device or network. ' + 'Reasons may include taps. ' * 20), 'refused')
+        self.assertEqual(ps.state_of('', 'She asked for verification of the unusual activity in the lamp fund. ' * 10), 'text')
+
+    def test_a_manifest_says_whom_each_file_is_for(self):
+        """2026-12-28: a row for Amy Tatom held the id of another candidate of the same pamphlet. Both names stand in the file, so only the name beside the id shows it."""
+        self.file('s3-prep-lamps/stage5/roster.tsv', f'politician_id\tfull_name\n{A}\tKina Lamp\n')
+        f = self.file('s3-prep-lamps/stage5/pages/g.txt', 'good words ' * 60); B = '0' * 8 + '-0000-4000-8000-' + '0' * 12
+        r = self.run_('save', '--manifest', self.manifest((f, 'https://x.org/g', f'{A} {B}', 'lamps', 'by hand', '2026-12-28')))
+        self.assertEqual(r.returncode, 0, r.stderr); self.assertIn(f'FOR\tg.txt\tKina Lamp; {B} (not on the roster)', r.stdout)
+        g = self.file('s3-prep-lamps/pages/h.txt', 'other words ' * 60)   # no roster above it: nothing to say, and no error
+        r = self.run_('save', '--manifest', self.manifest((g, 'https://x.org/h', A, 'lamps', 'by hand', '2026-12-28')))
+        self.assertEqual(r.returncode, 0, r.stderr); self.assertNotIn('FOR\t', r.stdout)
+
     def test_a_loose_end_tag_does_not_swallow_the_page(self):
         """capito.senate.gov closes a script with </script >: everything up to the next script was dropped, the statement with it."""
         t = ps.page_text(b'<html><body><p>Menu</p><script>var a = 1;</script >\n<p>The lamp is mine.</p><script>var b = 2;</script></body></html>')

@@ -95,7 +95,7 @@ def article_in_script(t):
 def text_key(t): return sha(re.sub(r'\W+', '', t.lower()).encode('utf-8', 'replace'))[:16]
 
 
-WALL = re.compile(r'just a moment|are you a robot|captcha|access denied|enable javascript and cookies|verify you are human|request unsuccessful|attention required', re.I)
+WALL = re.compile(r'just a moment|are you a robot|captcha|access denied|enable javascript and cookies|verify you are human|request unsuccessful|attention required|visual verification|unusual activity from your (?:device|network)', re.I)
 
 
 SHORT = 400   # a page with less text than this was not read: 21 characters ("refused") stood as a saved page until 2026-12-27
