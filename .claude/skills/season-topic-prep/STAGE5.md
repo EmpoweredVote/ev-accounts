@@ -1867,7 +1867,10 @@ cannot confirm (`below-threshold`), in this order:
      🔴 Run `python3 -I scripts/stage5/name_on_page.py <quotes.json>` on every quote before the blind readers. It lists a quote whose
      person is not on the page by first name and surname together, or is named only far below it. Open each page it lists: nicknames
      and the Congressional Record ("Ms. CHU") are harmless. On 2026-12-28 five people held another person's words; two were in the
-     draft, both passed by two blind readers. A clean list is not proof: another name can stand between the person's and the quote. A quote that fails this check stays off the voter page. Keep a picture as proof
+     draft, both passed by two blind readers. Later that day four of 95 cited homelessness quotes were another candidate's although the
+     right full name was on the page. The tool now lists them too: OTHER SECTION (the last candidate heading above the quote is somebody
+     else's) and TWO COLUMNS (the saved text runs two columns together; look at the page as a picture). A clean list is not proof: on
+     a page with several people, read upward from the quote to the nearest name. A quote that fails this check stays off the voter page. Keep a picture as proof
      only where the words are inside an image.
    - **Save the whole page, not only this topic's lines,** and add it to the store for all topics (`npm run page -- save --manifest`,
      [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). A questionnaire answers many topics: store each answer under its own.
