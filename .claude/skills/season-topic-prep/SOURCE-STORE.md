@@ -203,6 +203,11 @@ a voter guide questionnaire asks about ten topics at once.
 
   Take the bill texts out of the list first: they come through `bill-text`, never through `save`. Then run `link --out` again: "the
   words are not on our copy" means that the page changed, moved, or keeps the words in a linked PDF. Look at each one.
+  `link` itself reads past "he said" between two halves of a quotation, page, footnote and line numbers, and PDF columns. What is
+  left was, for 98 quotes of border-security (2026-12-27; no placement changed): words of the speaker left out without "[…]", or two
+  passages in the wrong order (correct the passage to the page's words; the id changes, so carry it into the code files); a scanned
+  PDF (read its pictures, save the text beside the PDF); a meeting page of our own (save the transcript from
+  accounts-api, `/api/meetings/<id>/transcript`, under the page's address); a page that refuses us (a person opens it).
 - **A page you saved in the browser is two files with one name:** `.html`, the whole page as it came (the proof), and `.txt`, its text with
   `Address:` and `Opened:` lines (for reading). For a PDF keep the PDF and the `.txt`. No screenshots: they cannot be
   searched and cost tokens at every look. Files stay in the topic's research folder, never in the repo: the repo is public,

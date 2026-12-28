@@ -73,9 +73,23 @@ def page_text(b):
         if isinstance(j, dict) and isinstance(j.get('text'), str): return j['text']
         return t
     if k == 'html':
-        t = re.sub(r'(?is)<(script|style|noscript)\b.*?</\1\s*>', ' ', t)
-        t = html.unescape(re.sub(r'<[^>]+>', '\n', t))
+        kept = article_in_script(t); t = re.sub(r'(?is)<(script|style|noscript)\b.*?</\1\s*>', ' ', t); bare = lambda x: html.unescape(re.sub(r'<[^>]+>', '\n', x))
+        t = bare(t); seen = re.sub(r'\W+', '', t)
+        for x in map(bare, kept):
+            if re.sub(r'\W+', '', x) not in seen: t += '\n' + x
     return t
+
+
+def article_in_script(t):
+    """Some sites send the article as a string inside a script and draw it later: a page of 142,000 characters read as a menu (2026-12-27)."""
+    out = []
+    for m in re.finditer(r'(?is)<script\b[^>]*>(.*?)</script\s*>', t):
+        for s in re.finditer(r'"((?:[^"\\]|\\.)*)"', m[1]) if re.search(r'(<|\\u003c)p\b', m[1]) else ():
+            if len(s[1]) < 400 or not re.search(r'(<|\\u003c)p\b', s[1]): continue
+            try: x = json.loads(s[0], strict=False)
+            except ValueError: continue
+            if len(re.sub(r'<[^>]+>', '', x)) >= 400: out.append(x)
+    return out
 
 
 def text_key(t): return sha(re.sub(r'\W+', '', t.lower()).encode('utf-8', 'replace'))[:16]
@@ -302,6 +316,9 @@ class LiveStore:
 
     def unverified(self): return self.sql("select jsonb_build_array(sha256, file_type) from essentials.saved_page_files where verified_at is null and byte_size > 0")
     def verified(self, shas): self.sql("update essentials.saved_page_files f set verified_at = now() from j where f.sha256 = j.d #>> '{}'", list(shas))
+    def originals(self, shas, kind):
+        """{sha256: bytes} of the files of this type among them."""
+        return {s: self.read(s, kind) for s in self.sql("select to_jsonb(sha256) from essentials.saved_page_files where file_type = '%s' and byte_size > 0 and sha256 in (select d #>> '{}' from j)" % kind, list(shas))} if shas else {}
     def read(self, s, k):
         status, b = self.http('GET', path_of(s, k))
         if status != 200: raise Refused(f'read {s[:12]}: {status}')
@@ -350,6 +367,7 @@ class FolderStore:
     def also_for(self, rows): P = self._t('pages'); self.add([dict(P['|'.join((r['address'], r['file_sha256'], r['saved_on']))], people=r['people'], topics=r['topics']) for r in rows], [])
     def unverified(self): return [[s, f['file_type']] for s, f in self._t('files').items() if not f.get('verified_at') and f['byte_size']]
     def verified(self, shas): F = self._t('files'); [F[s].update(verified_at='x') for s in shas]; self._t('files', F)
+    def originals(self, shas, kind): F = self._t('files'); return {s: self.read(s, kind) for s in shas if F[s]['file_type'] == kind}
     def read(self, s, k): return open(os.path.join(self.root, 'files', f'{s}.{EXT[k]}'), 'rb').read()
 
 
