@@ -1477,6 +1477,112 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7116b2dbfb146502f1143a7f7d0e43d82633be49e83849cf82afc90912951bd1",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/magazine-your-land/2988615/banning-book-bans/",
+      "date": "2024-02",
+      "date_precision": "month",
+      "passage": "“This is about a slippery slope of censorship,” she said in a February hearing. “This is about taking books out of libraries, and when does it stop?”",
+      "note": "Washington Examiner column quoting Jones's at a February 2024 hearing on the Freedom to Read bill, as delegate.",
+      "subjects": [
+        "censorship",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:28.345Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d2d3bc59955597908c2e316d5e31328c7775469baea83862af6932f71757df3c",
+      "kind": "own-words",
+      "url": "https://mgaleg.maryland.gov/cmte_testimony/2024/wam/1sHSWQtrBlmNwXwPZuNzUdfWG9UnXetEP.pdf",
+      "date": "2024-02-21",
+      "date_precision": "day",
+      "passage": "I have authored HB 785 because the freedom to read is about freedom of choice. It’s about freedom of information. It’s about allowing individuals to decide what books they want to read, and not having that decision made for them.",
+      "note": "Testimony to the Maryland House Ways and Means Committee for HB 785, Freedom to Read Act, as delegate.",
+      "subjects": [
+        "freedom to read",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:48:13.315Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0e150600379f0550a86a5177bcd0d74d71fa92fa6c4be5c2989bb9d50a56202c",
+      "kind": "own-words",
+      "url": "https://mgaleg.maryland.gov/cmte_testimony/2024/wam/1sHSWQtrBlmNwXwPZuNzUdfWG9UnXetEP.pdf",
+      "date": "2024-02-21",
+      "date_precision": "day",
+      "passage": "HB 785 will protect Maryland’s library collections and the librarians who curate them. This crucial and timely legislation will safeguard our libraries from becoming the next frontier of censorship, protecting literature and the freedom for readers to choose for themselves.",
+      "note": "Testimony to the Maryland House Ways and Means Committee for HB 785, Freedom to Read Act, as delegate.",
+      "subjects": [
+        "library collections",
+        "censorship",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:48:13.315Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "72582c5f084cfdec684c6ac6886616f887929ef5ccf00040c5757e5380f3e7f7",
+      "kind": "own-words",
+      "url": "https://mgaleg.maryland.gov/cmte_testimony/2024/wam/1sHSWQtrBlmNwXwPZuNzUdfWG9UnXetEP.pdf",
+      "date": "2024-02-21",
+      "date_precision": "day",
+      "passage": "This system works, and we must trust these professionals, not individuals who often haven’t read the material.",
+      "note": "Testimony to the Maryland House Ways and Means Committee for HB 785 on librarians choosing library books, as delegate.",
+      "subjects": [
+        "librarians",
+        "book challenges"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:48:13.315Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "be2cefb0fbc78530be049b7ae4b13fa20fac74f98b644db83f712523c85f8624",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/magazine-your-land/2988615/banning-book-bans/",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "passage": "I really want to leave the job of the library collection, the curation of the collection, to the highly-educated professionals that we have, and we’re lucky to have,” Jones said.",
+      "note": "Washington Examiner column quoting Jones's on who should choose library collection books, as delegate.",
+      "subjects": [
+        "librarians",
+        "library collections"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:28.345Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1614,6 +1720,20 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Dana Jones\" Maryland state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 5,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

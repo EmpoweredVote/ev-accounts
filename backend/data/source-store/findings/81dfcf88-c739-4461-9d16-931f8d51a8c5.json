@@ -320,6 +320,90 @@
           "sha256": "9a02da67f96bfb345152f27456a40412340ac45bd13237c6ee7f8bccd36d5cee"
         }
       }
+    },
+    {
+      "id": "0ffb6e234eece11853afd98f5596ee55171ddb7190a26b7b5cee5f4e47728063",
+      "kind": "own-words",
+      "url": "https://timesofsandiego.com/politics/2023/06/27/la-county-moves-ahead-with-making-ebooks-available-statewide-for-teens-residents/",
+      "date": "2023-06-27",
+      "date_precision": "day",
+      "passage": "I am deeply troubled by rise in bans on books that uplift the experience of LGBTQ+ people, people of color, and historically marginalized communities,” Horvath said in a statement after the vote. “L.A. County is prepared to expand access to literature throughout our state as others seek to ban it. We have an obligation to ensure that residents across California are able to consume literature that promotes inclusive learning and a truthful telling of our nation’s history.",
+      "note": "Statement after a county board vote on library e-books, in the Times of San Diego, as supervisor.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:35:49.649Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0257d6b48fbdac718089f52055fe140de5de77518689a699c688f28f8989a3ca",
+      "kind": "own-words",
+      "url": "https://timesofsandiego.com/politics/2023/06/27/la-county-moves-ahead-with-making-ebooks-available-statewide-for-teens-residents/",
+      "date": "2023-06-27",
+      "date_precision": "day",
+      "passage": "We’ve seen concerted efforts to do the same in other parts of the state, such as the San Ramon Valley Unified School District in the Bay Area and Kingsburg Elementary Charter School District in the Central Valley whose book challenge policy allows for a book’s immediate removal in response to a single parent’s objection",
+      "note": "Motion to the county board by supervisors Horvath and Hahn on library e-books, as quoted in the Times of San Diego. Signed paper.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:35:49.649Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5636d32dbc921a6ff4536ae43c35ded121bd4247f29e68ddf976e0d775cad501",
+      "kind": "own-words",
+      "url": "https://lindseyhorvath.lacounty.gov/expand-access-library-cards/",
+      "date": "2023-06-27",
+      "date_precision": "day",
+      "passage": "I am deeply troubled by rise in bans on books that uplift the experience of LGBTQ+ people, people of color, and historically marginalized communities. LA County is prepared to expand access to literature throughout our state as others seek to ban it,",
+      "note": "LA County Supervisor press release on digital library cards and book bans, as supervisor.",
+      "subjects": [
+        "book bans",
+        "public library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T09:49:40.948Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "96c72cf9fe8db7338378748ac0b8736a6b6d742692c383f993d8b8e13059719c",
+      "kind": "own-words",
+      "url": "https://lindseyhorvath.lacounty.gov/expand-access-library-cards/",
+      "date": "2023-06-27",
+      "date_precision": "day",
+      "passage": "We have an obligation to ensure that residents across California are able to consume literature that promotes inclusive learning and a truthful telling of our nation’s history.",
+      "note": "LA County Supervisor press release on digital library cards and book bans, as supervisor.",
+      "subjects": [
+        "book bans",
+        "access to books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T09:49:40.948Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -424,6 +508,20 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lindsey Horvath\" Los Angeles County California candidate questionnaire library book bans: finished",
+        "3 pages listed, 2 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

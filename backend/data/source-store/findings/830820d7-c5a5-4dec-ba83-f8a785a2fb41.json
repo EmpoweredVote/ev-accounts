@@ -2028,6 +2028,47 @@
           "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
         }
       }
+    },
+    {
+      "id": "9f4cfa1d1b35e5b6b1ed40d289fe0b2a387ad4b19681db90bc063b77a3ec5eb6",
+      "kind": "own-words",
+      "url": "https://www.politicalemails.org/messages/1034157/html_body",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "My amendment stated: “A school library within a school site must restrict all student access to material that is reasonably believed to be obscene or child pornography or material harmful to minors under federal or state law.” The intent of my amendment was to protect children against harmful content that may also be in physical form such as books or magazines.",
+      "note": "Legislative email update, as state senator, about Lucero's amendment on obscene material in school libraries.",
+      "subjects": [
+        "school library books",
+        "content limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:34.935Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "df01c1b4d553ee2f52677ee112c30b5ac53fffe78afb2b3917bbfa88ebb590c8",
+      "kind": "own-words",
+      "url": "https://www.politicalemails.org/messages/1034157/html_body",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "During the same debate on the K-12 Education funding omnibus bill last week, I also offered a second amendment that utilizes the identical language as current law to also apply to content in hard-copy form in school libraries.",
+      "note": "Legislative email update, as state senator, about Lucero's school library amendment.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:34.935Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2095,6 +2136,23 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Eric Lucero\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 4 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46423/race/34337/election/1498 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46423/race/12108/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46423/race/12167/election/801 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

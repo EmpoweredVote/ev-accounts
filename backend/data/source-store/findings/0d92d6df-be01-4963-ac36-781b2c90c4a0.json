@@ -412,6 +412,27 @@
           "sha256": "d95e592af39f5c70ca31b66dd3cc88c2ae9fcbd412cd20e2f8260a5e6a18b193"
         }
       }
+    },
+    {
+      "id": "a56e3f34da61ed1c3961a87aa3aed330824a23eeba15c7b8919e96eda094f3fc",
+      "kind": "own-words",
+      "url": "https://www.abccolumbia.com/?p=2534679",
+      "date": "2025-02-19",
+      "date_precision": "day",
+      "passage": "“This legislation really is about protecting and having the backs of librarians across our state,” says Bauer.",
+      "note": "ABC Columbia (WOLO), press conference on a Freedom to Read bill for school librarians, as official.",
+      "subjects": [
+        "librarians",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:22:53.661Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -557,6 +578,21 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Heather Bauer\" South Carolina state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://abcnews4.com/newsletter-daily/freedom-to-read-bill-aims-to-combat-south-carolina-book-bans (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

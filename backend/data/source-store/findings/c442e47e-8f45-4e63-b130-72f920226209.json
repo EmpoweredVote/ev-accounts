@@ -24,6 +24,27 @@
           "sha256": "221779f215f268ffc5bbc1288bbe67f412e5995594707d86c047ca5ad2b4199c"
         }
       }
+    },
+    {
+      "id": "861f9d0638a9357f9ba4fa3cefbab88fab6d382e41cf4f304e6e0f39b6fa60b6",
+      "kind": "own-words",
+      "url": "https://danecounty.gov/PressDetail/11487",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "books are essential for broadening our perspectives and deepening our understanding of the world, especially on topics like race, gender, sexuality, and other aspects of identity that face social injustice. Censorship of books poses a serious threat to democracy and our individual freedoms.",
+      "note": "Statement on a county board resolution on Banned Books Week, on the Dane County site, as county supervisor.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:35:48.916Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -112,6 +133,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Yogesh Chawla\" Dane County Wisconsin candidate questionnaire library book bans: finished",
+        "13 pages listed, 5 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

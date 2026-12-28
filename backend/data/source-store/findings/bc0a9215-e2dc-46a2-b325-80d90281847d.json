@@ -583,6 +583,89 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5110ad62793debd7d27f51bab616fde86930005a82242f9091ef42029e6ec530",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/as-culture-wars-flare-at-libraries-nevada-lawmaker-seeks-to-move-book-ban-decisions-to-courts",
+      "date": "2025-04",
+      "date_precision": "month",
+      "passage": "\"It's heartbreaking that we even have to consider bills like this in 2025,\"",
+      "note": "Quoted in The Nevada Independent interview about AB416 and book bans, as assemblymember.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:22:13.085Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4424934e59a9c4c90b3bd03cac5e321c9ac5d978f0b497e27c1c5a7d2c0f1c78",
+      "kind": "own-words",
+      "url": "https://archive.leg.state.nv.us/Session/83rd2025/Minutes/Assembly/JUD/Final/762.pdf",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "Assembly Bill 416 aims to protect students' rights to access information and prevent undue censorship in our schools, institutions of higher learning, and public libraries, while also providing protection for our educators and library workers.",
+      "note": "Testimony at Nevada Assembly Judiciary Committee hearing on AB 416, as bill sponsor.",
+      "subjects": [
+        "school library books",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:22:35.753Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1076c099469b85f7061eeda94b857d3f71df2bcf07e4418c2c53280adf5ba8dd",
+      "kind": "own-words",
+      "url": "https://archive.leg.state.nv.us/Session/83rd2025/Minutes/Assembly/JUD/Final/762.pdf",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "passage": "In recent years, we have seen a troubling rise in attempts to ban books from school libraries across the country and here in Nevada.",
+      "note": "Testimony at Nevada Assembly Judiciary Committee hearing on AB 416, as bill sponsor.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:22:35.753Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f19b2d5c23f9621dfae088659e5c303ed8c10c889dc5f69366615228a8c1cdc4",
+      "kind": "own-words",
+      "url": "https://www.kunr.org/nevada-state-government/2025-04-09/ab-416-aims-to-ban-book-bans-in-nevadas-public-institutions",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "“It’s not about the obscenity. The ALA (American Library Association) already said that one third of the books that were attempted to be censored were about racism or themes of racism. So this is what this agenda is really about,”",
+      "note": "Quoted by KUNR public radio about AB 416 and book censorship, as assemblymember.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:22:13.185Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -704,6 +787,22 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brittney Miller\" Nevada state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 6 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/50582/race/16105/election/1221 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/50582/race/16105/election/968 (closed to us)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

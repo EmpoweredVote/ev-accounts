@@ -1994,6 +1994,49 @@
           "sha256": "1d789876c73de54fc4c924e9d4e47282932a4c6875e99be1eedce8a7b73b6235"
         }
       }
+    },
+    {
+      "id": "8dc4d3c33e61201cab9355c9aa80f2a92e3e033a76665c64b53e477dfeac2ec0",
+      "kind": "own-words",
+      "url": "https://www.philking.com/category/news/",
+      "date": "2026-08-19",
+      "date_precision": "day",
+      "passage": "Books containing pornography and other offensive material have been found in many public school libraries. Many other books have been found to be simply adult material not suitable for children. Parents know their children best and should have the opportunity to determine whether a book’s content is appropriate for their child’s age, maturity and family values.",
+      "note": "Newsletter on King's own site (philking.com), as state senator, about school library books and parents' say.",
+      "subjects": [
+        "school library books",
+        "parental choice",
+        "content limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-24T06:51:23.150Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bb1765546381df606af8a99a9b4e7e3818b75eade59c1e856d9d0cc801eab501",
+      "kind": "own-words",
+      "url": "https://www.philking.com/about/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Stopped the sexualization of Texas children by ensuring sexually explicit books aren’t in school libraries, outlawing digital child sexual abuse material, and ensuring public school employees will be held accountable for sexual misconduct with students.",
+      "note": "Record list on the 'Meet Phil' page of King's own site (philking.com), as state senator, about sexually explicit books in school libraries.",
+      "subjects": [
+        "school library books",
+        "content limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:27:39.465Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2104,6 +2147,20 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Phil King\" Texas state senator candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

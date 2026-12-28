@@ -48,6 +48,27 @@
           "sha256": "923294f484edd7df7b34b7799d6f055ab7bd7d72091c24bb016ed5fcdbd7e623"
         }
       }
+    },
+    {
+      "id": "1762430ca814f394ca0d6523fef91ccd6c98f35660ac212855843a8b6667c1df",
+      "kind": "own-words",
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=392926",
+      "date": "2022-09-01",
+      "date_precision": "day",
+      "passage": "The Council supports the American Library Association's \"Freedom to Read\" statement and opposes book banning.",
+      "note": "Austin City Council resolution 20220901-086, adopted; the Austin Monitor names the council member among its co-sponsors. The resolution is about the public library. Signed paper.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:36:24.897Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -181,6 +202,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Natasha Harper-Madison\" Austin Texas candidate questionnaire library book bans: finished",
+        "4 pages listed, 0 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

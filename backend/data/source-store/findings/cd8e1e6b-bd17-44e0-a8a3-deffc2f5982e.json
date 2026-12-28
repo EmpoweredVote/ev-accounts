@@ -418,6 +418,68 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "cda505b72a6f94accf919620ecea01f3c5787c9fe07cbb0289543e2f0706fd54",
+      "kind": "own-words",
+      "url": "https://portlandtribune.com/?p=5233",
+      "date": "2025-07-01",
+      "date_precision": "day",
+      "passage": "You can remove a book if the content is too graphic,” Javadi told lawmakers.",
+      "note": "Portland Tribune quotes Javadi's House floor remarks on Senate Bill 1098, as state representative.",
+      "subjects": [
+        "school library books",
+        "book removal"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:00.894Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "98d42659ef894ef760cfe8088259d103c7babb911531f09e641d543b4fec8f64",
+      "kind": "own-words",
+      "url": "https://portlandtribune.com/?p=5233",
+      "date": "2025-07-01",
+      "date_precision": "day",
+      "passage": "She knows SB 1098 was not about putting porn in school.",
+      "note": "Portland Tribune quotes Javadi on Senate Bill 1098 on school library books, as state representative.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:00.894Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b8eab31eb2ee9a0d55183f6e5c4fcfd4579e60d4beb28831e9359abd6ad4ba34",
+      "kind": "own-words",
+      "url": "https://www.metroweekly.com/2025/09/oregon-republican-switches-parties-lgbtq/",
+      "date": "2025-09",
+      "date_precision": "month",
+      "passage": "You can remove it if it’s not age-appropriate, but you can’t remove it just because the author is gay or Muslim or Black or because the story centers on someone that makes you uncomfortable. Let’s not teach our kids that their stories are too controversial to belong on the shelf.",
+      "note": "Metro Weekly quotes Javadi's House floor remarks on the Oregon bill on school library books, as state representative.",
+      "subjects": [
+        "school library books",
+        "book removal"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:02.256Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -573,6 +635,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cyrus Javadi\" Oregon state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 7 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

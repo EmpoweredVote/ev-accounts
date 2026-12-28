@@ -170,6 +170,27 @@
           "sha256": "2f82fd278bea36d0be1dc0912e4c6f8f5843599e89a50719785a47101cfc2921"
         }
       }
+    },
+    {
+      "id": "102d9c90c8f66c5fc199edf0c188ee4d7340927f79fb21592c774235c2ca8f7e",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/ben-ewen-campen-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of color. Would you oppose such book-banning efforts if they occurred in your city? YES",
+      "note": "Answer on the Progressive Massachusetts 2025 municipal questionnaire, on book-banning efforts in schools, as candidate.",
+      "subjects": [
+        "book banning",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:30:20.864Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -257,6 +278,20 @@
       "found": 2,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ben Ewen-Campen\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

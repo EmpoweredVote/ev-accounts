@@ -24,6 +24,27 @@
           "sha256": "14077ab9371b4eed80fe9131338630a119d84e1fd96680fe97d075e3ca417c3c"
         }
       }
+    },
+    {
+      "id": "b6d3891ca75bb726d6d47a678a1b7c563f0be2c92a3f1360029e1ebc0f0281f2",
+      "kind": "own-words",
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=479699",
+      "date": "2026-08-27",
+      "date_precision": "day",
+      "passage": "Approve a resolution declaring the City of Austin as a Book Safe Harbor, signifying the City’s commitment to safeguarding equitable access to library materials, protecting the community’s freedom to read",
+      "note": "Austin City Council agenda item that names the council member as a sponsor. The resolution is about the public library. Signed paper.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:35:51.908Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -157,6 +178,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"José Velásquez\" Austin Texas candidate questionnaire library book bans: finished",
+        "6 pages listed, 3 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

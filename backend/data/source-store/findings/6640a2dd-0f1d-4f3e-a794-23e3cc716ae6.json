@@ -435,6 +435,27 @@
         "fetched_at": "2026-12-27T10:32:08Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0257d6b48fbdac718089f52055fe140de5de77518689a699c688f28f8989a3ca",
+      "kind": "own-words",
+      "url": "https://timesofsandiego.com/politics/2023/06/27/la-county-moves-ahead-with-making-ebooks-available-statewide-for-teens-residents/",
+      "date": "2023-06-27",
+      "date_precision": "day",
+      "passage": "We’ve seen concerted efforts to do the same in other parts of the state, such as the San Ramon Valley Unified School District in the Bay Area and Kingsburg Elementary Charter School District in the Central Valley whose book challenge policy allows for a book’s immediate removal in response to a single parent’s objection",
+      "note": "Motion to the county board by supervisors Horvath and Hahn on library e-books, as quoted in the Times of San Diego. Signed paper.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:35:49.649Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -523,6 +544,20 @@
       "found": 1,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Janice Hahn\" Los Angeles County California candidate questionnaire library book bans: finished",
+        "3 pages listed, 0 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

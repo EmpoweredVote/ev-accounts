@@ -945,6 +945,26 @@
           "sha256": "ed4f12e47f2755d03c311eafde7af779e070190bc5e595dc874bf2d3cbb5f694"
         }
       }
+    },
+    {
+      "id": "8fff68a7efa59a422c2048ab8e420562946f0d65799b643aa5fb46475d413105",
+      "kind": "own-words",
+      "url": "https://hopper4texas.com/news/",
+      "date": "2025-03-14",
+      "date_precision": "day",
+      "passage": "New Legislation Would Block School Library Books Deemed Too Explicit for Prisons March 14, 2025 According to the recently drafted proposal, those books deemed to explicit for Texas prisons would also be inaccessible to children in public schools.",
+      "note": "News item on hopper4texas.com, state representative's campaign site; about a proposal on school library books.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:27:47.002Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1045,6 +1065,25 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Andy Hopper\" Texas state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 3 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/57083/race/21556/election/1192 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57083/race/6655/election/1079 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57083/race/23673/election/1343 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57083/race/6655/election/1214 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57083/race/6655/election/871 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

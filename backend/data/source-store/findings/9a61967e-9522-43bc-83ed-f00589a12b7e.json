@@ -1,6 +1,49 @@
 {
   "politician_id": "9a61967e-9522-43bc-83ed-f00589a12b7e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "34cf9776aa99afd36e0623158c0507b2e8aac50a516dd3b0eda397278a239776",
+      "kind": "own-words",
+      "url": "https://austin.culturemap.com/news/city-life/book-safe-harbor-library-centennial/",
+      "date": "2026-08-26",
+      "date_precision": "day",
+      "passage": "Today we’re building on an Austin tradition of being on the right side of history by standing up for intellectual freedom",
+      "note": "Said at a press conference on a resolution on public library books, on the CultureMap Austin site, as council member.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:36:23.979Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b6d3891ca75bb726d6d47a678a1b7c563f0be2c92a3f1360029e1ebc0f0281f2",
+      "kind": "own-words",
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=479699",
+      "date": "2026-08-27",
+      "date_precision": "day",
+      "passage": "Approve a resolution declaring the City of Austin as a Book Safe Harbor, signifying the City’s commitment to safeguarding equitable access to library materials, protecting the community’s freedom to read",
+      "note": "Austin City Council agenda item that names the council member as a sponsor. The resolution is about the public library. Signed paper.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:35:51.908Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -102,6 +145,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Krista Laine\" Austin Texas candidate questionnaire library book bans: finished",
+        "3 pages listed, 1 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

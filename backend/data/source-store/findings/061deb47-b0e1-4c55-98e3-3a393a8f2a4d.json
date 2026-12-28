@@ -117,6 +117,69 @@
           "sha256": "ae6d773a95acc1cb273f2e0586cd6ea3d1794f24e9c435f4ce20a62cf0e8fab3"
         }
       }
+    },
+    {
+      "id": "8a4e920289a6809be5ecf872fdbaac57b316675f90343d6ba26d8f9da41dc43f",
+      "kind": "own-words",
+      "url": "https://austinmonitor.com/stories/2022/09/council-opposes-book-banning-adopts-freedom-to-read-resolution/",
+      "date": "2022-09-01",
+      "date_precision": "day",
+      "passage": "The irresponsible book banning we’ve seen happening around the state and country sets an alarming and dangerous precedent. While so many of our civil liberties are dwindling, City Council must be ready and willing to fight back on all fronts.",
+      "note": "Said at a council meeting on a resolution on the freedom to read, in the Austin Monitor, as council member.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:35:48.677Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1762430ca814f394ca0d6523fef91ccd6c98f35660ac212855843a8b6667c1df",
+      "kind": "own-words",
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=392926",
+      "date": "2022-09-01",
+      "date_precision": "day",
+      "passage": "The Council supports the American Library Association's \"Freedom to Read\" statement and opposes book banning.",
+      "note": "Austin City Council resolution 20220901-086, adopted; the Austin Monitor names the council member among its co-sponsors. The resolution is about the public library. Signed paper.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:36:24.897Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b6d3891ca75bb726d6d47a678a1b7c563f0be2c92a3f1360029e1ebc0f0281f2",
+      "kind": "own-words",
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=479699",
+      "date": "2026-08-27",
+      "date_precision": "day",
+      "passage": "Approve a resolution declaring the City of Austin as a Book Safe Harbor, signifying the City’s commitment to safeguarding equitable access to library materials, protecting the community’s freedom to read",
+      "note": "Austin City Council agenda item that names the council member as a sponsor. The resolution is about the public library. Signed paper.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:35:51.908Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -263,6 +326,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Vanessa Fuentes\" Austin Texas candidate questionnaire library book bans: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

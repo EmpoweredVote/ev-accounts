@@ -759,6 +759,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dc5e18d10c4138a751d5a6de616292b65727d7dc76141aad4984408025ff67c4",
+      "kind": "own-words",
+      "url": "https://hpr1.com/index.php/opinion/letters-to-the-editor/nd-state-senator-ryan-braunberger",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Senate Bill 2123 is an attempt to censor books that discuss any form of sexuality that can be displayed in schools, libraries, colleges, and universities. This bill is counter to the First Amendment and takes away parental rights. We currently have decency regulations that protect children from pornographic images. Therefore this legislation is unnecessary and is government overreach.",
+      "note": "Letter to the editor under Braunberger's name in the High Plains Reader (Fargo), as state senator, about Senate Bill 2123 and books in schools and libraries.",
+      "subjects": [
+        "censorship",
+        "school library books",
+        "parental rights"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-25T02:55:43.183Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -911,6 +933,24 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ryan Braunberger\" North Dakota state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 4 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.yahoo.com/news/bill-targeting-library-content-passes-004047422.html (NOT OPENED bars Claude by name)",
+        "blocked: https://www.yahoo.com/news/library-content-bill-faces-skepticism-000636981.html (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/73517/race/20389/election/1222 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/73517/race/17815/election/972 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

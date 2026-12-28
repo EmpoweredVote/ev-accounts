@@ -592,6 +592,68 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7636425c947c3f01620582897426fe57a233a562b844f70eb8247b338be91bd2",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2024R1/Downloads/PublicTestimonyDocument/116658",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "This marginalization of students through the banning of books is exactly why this bill is necessary and why I support it.",
+      "note": "Written testimony to Oregon legislative committee supporting SB 1583, on discrimination in school book selection, as official.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:42.629Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d683fc7d537a9f5d77703bf136c8a82ee8924f0fee22cfe90baf559b9a6123d0",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2024R1/Downloads/PublicTestimonyDocument/116658",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "SB 1583A will not prevent them from considering age, vulgarity, and/or educational value as they make their selection decisions or consider book challenges. Parents will also be able to continue to submit complaints and concerns.",
+      "note": "Written testimony to Oregon legislative committee supporting SB 1583, on book challenges and parent complaints, as official.",
+      "subjects": [
+        "book challenges",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:42.629Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9db7b2c1b62a7b42bed6efad555b091e304e3a25b97090c64abe37d3ea976bf0",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2024R1/Downloads/PublicTestimonyDocument/116658",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "What this bill does is ensure that students who may already feel marginalized or isolated can read books that center on identities and stories that they can relate to.",
+      "note": "Written testimony to Oregon legislative committee supporting SB 1583, as official.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:42.629Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -750,6 +812,20 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Susan McLain\" Oregon state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 6 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

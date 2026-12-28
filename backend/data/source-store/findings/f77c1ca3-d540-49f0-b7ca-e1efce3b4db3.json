@@ -1237,6 +1237,27 @@
         "fetched_at": "2026-12-24T04:56:42.218Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2a669171c6c5e221da8a9e9723dd9c558c25a37a088ca469aa2874822f8d558e",
+      "kind": "own-words",
+      "url": "https://www.wkyufm.org/news/2023-02-24/book-banning-bill-passes-kentucky-senate",
+      "date": "2023-02",
+      "date_precision": "month",
+      "passage": "“Make no mistake about Senate Bill 5,” Democratic Sen. Reggie Thomas of Lexington said, speaking in opposition on the Senate floor. “We are continuing to go down the path now of banning books that we as a Legislature say we don't like.”",
+      "note": "WKYU report on Senate floor debate over Senate Bill 5 on school book challenges, as state senator.",
+      "subjects": [
+        "book bans",
+        "school books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:21.524Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1433,6 +1454,21 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Reginald Thomas\" Kentucky state senator candidate questionnaire library book bans: finished",
+        "11 pages listed, 3 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://lpm.org/news/2023-02-24/book-banning-bill-passes-kentucky-senate (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

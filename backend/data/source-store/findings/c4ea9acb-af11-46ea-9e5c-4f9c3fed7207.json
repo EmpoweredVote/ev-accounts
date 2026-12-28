@@ -1451,6 +1451,27 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "93b2ee02c7ac735f99e353b15e96c327b0d767c544b2099260b4db7662da7794",
+      "kind": "own-words",
+      "url": "https://jeffleach.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We strengthened protections to ensure that obscene or sexually explicit materials are kept out of public schools and libraries, so students can focus on learning in a safe, age-appropriate environment.",
+      "note": "Jeff Leach's own site, Issues page, on keeping obscene materials out of public schools and libraries, as official.",
+      "subjects": [
+        "school library books",
+        "sexually explicit content"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:27:44.279Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1531,6 +1552,26 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jeff Leach\" Texas state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 0 opened and read, 12 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/3137/race/6658/election/1214 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/3137/race/6658/election/943 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/3137/race/6658/election/871 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/3137/race/6658/election/1079 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/3137/race/6658/election/592 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/3137/race/6658/election/791 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

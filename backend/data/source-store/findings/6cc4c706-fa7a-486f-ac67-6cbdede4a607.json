@@ -1223,6 +1223,48 @@
           "sha256": "2dea457dedb54a521ccea2a3ec44208328ec607499831a9fd63175bc6e671c0b"
         }
       }
+    },
+    {
+      "id": "55bedd3eadb0edc23eda1a3a8bf1d6dbb83553d068d1ddc21804858fcb78478a",
+      "kind": "own-words",
+      "url": "https://jimmccune.src.wastateleg.org/controversial-curriculum-choices-bill-moves-forward-wa-senate/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "This kind of printed visual material of dirty sexual talk and pictures of sexual activity [has] no place in our K-12 schools, and I’m very sad to see these books have no ratings on them.",
+      "note": "Quoted in a news report of a Senate committee debate on McCune's amendment, about books in schools and school libraries, as State Senator.",
+      "subjects": [
+        "school library books",
+        "content limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T04:34:26.904Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1de703d3812efbbab2ab86fa8b72650d0884b1282797a828271c964eb7e67da4",
+      "kind": "own-words",
+      "url": "https://jimmccune.src.wastateleg.org/controversial-curriculum-choices-bill-moves-forward-wa-senate/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "It prohibits school boards from approving the use of any textbook or instructional materials, supplemental instructional material or other material for student instruction if it contains erotic material, sexually explicit material or lewd material,",
+      "note": "Quoted in a news report describing McCune's amendment in Senate committee, about material with certain content in schools, as State Senator.",
+      "subjects": [
+        "content bans",
+        "school materials"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T04:34:26.904Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1381,6 +1423,22 @@
       "found": 0,
       "at": "2026-12-24T08:52:25.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jim McCune\" Washington state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 5 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/54462/race/9889/election/707 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54462/race/9889/election/802 (closed to us)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

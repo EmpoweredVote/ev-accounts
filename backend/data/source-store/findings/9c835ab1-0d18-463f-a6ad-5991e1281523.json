@@ -1594,6 +1594,47 @@
           "sha256": "0e5597065838ebd98d14a9a994fe8737e88e0ff8546282d9efdeba19122447f3"
         }
       }
+    },
+    {
+      "id": "5c1373a4fd4a03a5ba309ce2e8b57ce82c6a806338b23ffd674eac8fe30d74a9",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=42882",
+      "date": "2024-06-17",
+      "date_precision": "day",
+      "passage": "This year Democrats passed a deeply troubling new law that would give licensed librarians sole authority over what books are placed in school libraries. It strips away the ability of parents and school boards to have input library materials – especially those containing obscene, explicit, or age-inappropriate content for young children.",
+      "note": "Column on Minnesota Senate Republicans site, as senator, about school library book selection and parent input.",
+      "subjects": [
+        "school library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:19.804Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fa5fd84216138017fdb731ea810f1d188c8de948ecbfa00a573ddec51949b03f",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=42882",
+      "date": "2024-06-17",
+      "date_precision": "day",
+      "passage": "Instead, explicit books are being offered in school libraries, exposing students to inappropriate or harmful content.",
+      "note": "Same column, about content of books in school libraries.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:19.804Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1661,6 +1702,21 @@
       "found": 3,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Glenn Gruenhagen\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46084/race/12136/election/689 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

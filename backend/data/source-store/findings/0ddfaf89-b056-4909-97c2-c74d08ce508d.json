@@ -961,6 +961,27 @@
           "sha256": "eb736c930c13b1f4c87ddf4ec515727104ac6d83f4bfe0d8d1c6c0800fd7b7c8"
         }
       }
+    },
+    {
+      "id": "3015a6088f22f3546078e01dc2da6073c73afacb1e559e3a829e858c69a80f78",
+      "kind": "own-words",
+      "url": "https://housedems.com/paiz-named-michigan-library-associations-2025-legislator-of-the-year/",
+      "date": "2025-11-12",
+      "date_precision": "day",
+      "passage": "When we protect access to books, we open a child’s world, we empower teenagers to explore challenging ideas and we defend every adult’s right to stay informed in a complicated world",
+      "note": "Michigan House Democrats press release, as state representative, on the Freedom to Read Act and library books.",
+      "subjects": [
+        "freedom to read",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:42.495Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1152,6 +1173,22 @@
       "found": 1,
       "at": "2026-12-27T14:52:26.000Z",
       "by": "border-security pages opened with Chris Andrews (steps 30 and 33)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Veronica Paiz\" Michigan state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 5 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/74228/race/8584/election/1244 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/74228/race/8572/election/976 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

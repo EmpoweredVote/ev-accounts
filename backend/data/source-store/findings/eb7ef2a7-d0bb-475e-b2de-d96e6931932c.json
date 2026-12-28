@@ -1516,6 +1516,27 @@
           "sha256": "99e1d429a9f8b28dab3da56355105da4c3ea38f64e2b588fd794f78a7df17a37"
         }
       }
+    },
+    {
+      "id": "8367a59cb5516971f4b24da4284893f529f6a13b9f4f5adfd874e17ab8e76988",
+      "kind": "own-words",
+      "url": "https://radio.kttz.org/2026-07-10/book-bans-take-center-stage-at-lubbock-isd-budget-meeting-sen-perry-says-state-law-revisions-may-be-needed",
+      "date": "2026-07-10",
+      "date_precision": "day",
+      "passage": "Public school libraries should be a safe place, should be a place where parents and grandparents don't have to wonder about the derogatory terms that are being used in context of female anatomy, and the whole book that's around that,",
+      "note": "KTTZ report on Lubbock ISD board meeting, state senator on school library books.",
+      "subjects": [
+        "school library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T09:49:37.192Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1602,6 +1623,23 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Charles Perry\" Texas state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 2 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/2912/race/4195/election/320 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/2912/race/261/election/218 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/2912/race/11085/election/791 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

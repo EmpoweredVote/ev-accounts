@@ -288,6 +288,27 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "31701b173b166d034907f0f14cfc8870eeb7e08e7124d04c120419cb13f79256",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1470",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "Today is a great day for our librarians, our students, and all those committed to the fundamental principle of intellectual freedom,",
+      "note": "Massachusetts Legislature press release on passing the free expression bill on school and public library books, as House sponsor.",
+      "subjects": [
+        "freedom to read",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:43:46.860Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -483,6 +504,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Moran\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

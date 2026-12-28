@@ -347,6 +347,27 @@
         "fetched_at": "2026-12-27T17:18:50Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f757ace1abca763cb765224e3991e6c00545d4bbb206a2d9c88125cd9d833e54",
+      "kind": "own-words",
+      "url": "https://teachthevote.atpe.org/Candidates/Cassandra-Hernandez",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Most parents I know are secure in the knowledge that they themselves have the greatest influence on their children. They aren’t threatened by a diverse library. We have bigger things to be concerned about in public education - like a massive staffing shortage and safety issues. Let’s solve those problems and not micromanage every school librarian & teacher in the state of Texas. If a parent wishes for their child to not be exposed to certain content at school, that's fine - but it shouldn't lead to that desire vetoing other parent's wishes.",
+      "note": "ATPE Teach the Vote candidate questionnaire answer on parents' wishes and school libraries, as candidate/representative.",
+      "subjects": [
+        "school library books",
+        "parental opt-out"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:07:50.468Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -527,6 +548,20 @@
       "found": 1,
       "at": "2026-12-27T17:18:50Z",
       "by": "border-security stored votes on border resolutions (step 39)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cassandra Garcia Hernandez\" Texas state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 6 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

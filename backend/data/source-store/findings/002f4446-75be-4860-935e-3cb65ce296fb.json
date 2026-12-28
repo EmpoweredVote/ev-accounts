@@ -876,6 +876,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "df269694b30b1f818ecc9a00cb6e5ab4ab977602af89de1008df3594ec4e7fba",
+      "kind": "own-words",
+      "url": "https://www.stangerdes.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Texas parents can count on Stan Gerdes to protect children from radical leftist attempts to sexualize and exploit them. In the 89th Legislative Session, he helped pass strong laws to stop gender modification procedures on minors, ban explicit drag shows for children, and crack down on obscene materials in schools and libraries.",
+      "note": "Issues page of Gerdes's campaign site (stangerdes.com), on obscene materials in schools and libraries, as State Representative.",
+      "subjects": [
+        "school library books",
+        "obscene materials"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-24T07:27:14.308Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1023,6 +1044,26 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Stan Gerdes\" Texas state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 1 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/60794/race/99/election/1079 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60794/race/99/election/1214 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60794/race/99/election/871 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60794/race/99/election/943 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60794/race/23626/election/1343 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60794/race/17703/election/932 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

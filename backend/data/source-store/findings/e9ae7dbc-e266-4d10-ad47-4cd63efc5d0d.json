@@ -492,6 +492,26 @@
           "sha256": "20615bceb0f76616eb81b7599c27f9eddaed525fd7244df27ad60567d91895b6"
         }
       }
+    },
+    {
+      "id": "10c9614e0c1555edd352d7354d27afa196def4ff52c699f51c14e3759460bf93",
+      "kind": "own-words",
+      "url": "https://www.mollyfortexas.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Molly is opposed to school vouchers, charter school expansion, and book bans.",
+      "note": "Text of Cook's campaign site (mollyfortexas.com), issues page, on book bans, as candidate for Texas Senate.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-25T02:52:40.765Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -691,6 +711,21 @@
       "found": 1,
       "at": "2026-12-27T17:18:50Z",
       "by": "border-security stored votes on border resolutions (step 39)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Molly Cook\" Texas state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 7 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/83316/race/15217/election/1214 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

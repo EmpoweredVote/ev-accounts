@@ -932,6 +932,69 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "cc7d518493d9431a12822594220233f0c8213e4d74c6c9064080d038fb24efa9",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/senatedemocrats/Documents/SB%201583%20Release.pdf",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "passage": "Book banning is a widespread tool used to oppress free speech and thought in Oregon and nationwide,",
+      "note": "Quoted in a press release from the Office of Senator Lew Frederick on Senate Bill 1583, as sponsor.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:26:37.292Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "124be2d9b6f7615f84cfb30c8b7aecc4e3a7b9f33c4db9447aa053bac854490a",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/senatedemocrats/Documents/SB%201583%20Release.pdf",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "passage": "All kids deserve the opportunity to see themselves, their families, and members of their community represented in the books they read. Oregonians should get to decide what they personally read, not political agendas.",
+      "note": "Quoted in a press release from the Office of Senator Lew Frederick on Senate Bill 1583, as sponsor.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:26:37.292Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "be0fc6fb5f49e5c898cc88f47dc0613c88d6a7656a45a548ecf317c256995a3b",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/senatedemocrats/Documents/Senate%20Bill%20Keeps%20School%20Book%20Decisions%20Local%20and%20Fair.pdf",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "passage": "Discriminatory book bans in schools—and the censorship that goes along with them— undermine Oregon values, and prevent students from learning about the history, experiences, and viewpoints of all communities,",
+      "note": "Quoted in an Oregon Senate majority office press release on Senate Bill 1098, the Freedom to Read bill, as sponsor.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:26:32.324Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1094,6 +1157,20 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lew Frederick\" Oregon state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

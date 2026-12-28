@@ -953,6 +953,48 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e8228b2301fff09dd7d3471fc29944da3a30088f9ca9fb03e40f7b7ad1fcca31",
+      "kind": "own-words",
+      "url": "https://pasenate.com/?p=132054",
+      "date": "2022-07",
+      "date_precision": "month",
+      "passage": "Policies like the book ban passed by CBSD today do nothing to protect the most vulnerable children in our schools, and only further legitimize discrimination and division within our community. Instead of working together to provide an inclusive and safe environment for all students in CBSD to learn, study, and question, tonight’s action by the Board brings us one step closer to the book-burning dystopia created by Ray Bradbury in Fahrenheit 451. Indeed, CBSD’s book ban policy opens the door for further and future book bans on any other ground such as religious beliefs, political views, or revisionist history. Where will it stop?",
+      "note": "Statement on pasenate.com about the Central Bucks School District library book policy, as state senator.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:55.626Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b801711584702c6bf4bc0d18d19d3baacbf6d528a426400e64ba2b425b166fbc",
+      "kind": "own-words",
+      "url": "https://pasenate.com/?p=132054",
+      "date": "2022-07",
+      "date_precision": "month",
+      "passage": "Though proponents claim this policy is about parental choice and protecting innocents from graphic sexual imagery, the language is much, much broader. Moreover, most of the examples offered to support this and similar book bans feature LGBTQ characters and relationships. Make no mistake, homophobia and transphobia are at the heart of this policy, LGBTQ-affirming materials will be the first and possibly only ones banned, and LGBTQ youth will be the ones who suffer.",
+      "note": "Statement on pasenate.com about the Central Bucks School District library book policy, as state senator.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:55.626Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1091,6 +1133,22 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Maria Collett\" Pennsylvania state senator candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/42391/race/13641/election/948 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/42391/race/6780/election/610 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

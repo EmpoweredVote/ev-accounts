@@ -1608,6 +1608,48 @@
         "fetched_at": "2026-12-24T15:56:57.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "10863fe2e51e15c09b2abffce976e9a554f3f551f4f9efa4cfe919d8774010b6",
+      "kind": "own-words",
+      "url": "https://knoxvilledailysun.com/news/2026/may/rep-mckenzie-praises-return-of-roots.html",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "Roots won a Pulitzer Prize and became a cultural touchstone that inspired and united millions of Americans. I knew that taking it out of the hands of thousands of schoolchildren in Knox County would be a grave injustice.",
+      "note": "Knoxville Daily Sun, quoted as state representative on Roots being removed from Knox County school libraries.",
+      "subjects": [
+        "school library books",
+        "book removal"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:22:39.600Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "123b890b15430b75a806686d1783f301e614c70d530bc4949a694a8d986635ad",
+      "kind": "own-words",
+      "url": "https://knoxvilledailysun.com/news/2026/may/rep-mckenzie-praises-return-of-roots.html",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "passage": "When I heard about the banning of Alex Haley's Roots: The Saga of an American Family from Knox County Schools, I was extremely disappointed, but sadly, not completely surprised,",
+      "note": "Knoxville Daily Sun, quoted as state representative on Roots being banned in Knox County Schools.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:22:39.600Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1793,6 +1835,21 @@
       "found": 0,
       "at": "2026-12-24T10:31:01.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sam McKenzie\" Tennessee state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://tennesseelookout.com/2026/06/10/tennessee-republican-senator-wants-to-change-book-ban-law/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

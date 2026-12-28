@@ -1775,6 +1775,27 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b87e8f889e64676f7bdd7ee1c068c028daf03db27ebd2899ef1569f6d786e37c",
+      "kind": "own-words",
+      "url": "https://willmetcalf.com/?p=15",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In addition, Will co-authored the READER Act, HB 900, to ban sexually explicit and inappropriate content in public school libraries.",
+      "note": "Issues page of willmetcalf.com, state representative's own site; about HB 900 and school library content.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:27:44.278Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1883,6 +1904,28 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Will Metcalf\" Texas state representative candidate questionnaire library book bans: finished",
+        "13 pages listed, 1 opened and read, 12 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/19476/race/98/election/1214 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19476/race/98/election/871 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19476/race/98/election/477 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19476/race/98/election/403 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19476/race/23625/election/1343 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19476/race/98/election/218 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19476/race/98/election/296 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19476/race/98/election/592 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

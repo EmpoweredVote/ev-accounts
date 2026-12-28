@@ -2608,6 +2608,28 @@
           "sha256": "9c39e802a5dd0b2264bee1f4e08ae1dca1c922b103f4be92548f3aec54bbcec5"
         }
       }
+    },
+    {
+      "id": "280bbc7affc7a01c62c23e74bc2abbfe73a969518c9697abc5491f43c65d90b0",
+      "kind": "own-words",
+      "url": "https://melissagarffballard.com/in-the-news",
+      "date": "2022-05-18",
+      "date_precision": "day",
+      "passage": "I wanted to highlight Rep Karianne Lisonbee defense of H.B. 374 , where she explained the bill has been inaccurately described as a “book ban.” She emphasized the legislation simply establishes a process to enforce an existing 1993 state law, which already prohibits pornographic or indecent material in schools. She also made clear the bill does not target books based on race, gender, or political viewpoints, but instead provides a clear definition of sensitive materials to ensure sexually explicit content is not accessible in K–12 school libraries.",
+      "note": "Melissa Ballard's own site, 'In the News' page, Ballard's note on a Deseret News item about H.B. 374 and school library books, as official.",
+      "subjects": [
+        "school library books",
+        "book bans",
+        "sexually explicit content"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:27:41.832Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2677,6 +2699,23 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Melissa Ballard\" Utah state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 0 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/57769/race/15793/election/1233 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57769/race/15793/election/967 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57769/race/33752/election/1486 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

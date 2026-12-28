@@ -1374,6 +1374,27 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8b3812a7196e44e62dbd420081165cc427bb8b9cd1ebbc0978d8c031159736be",
+      "kind": "own-words",
+      "url": "https://www.bellfortexas.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In this past session, Keith passed legislation that banned inappropriate explicit material in school libraries and stopped biological men from competing in girls’ sports.",
+      "note": "Campaign site (bellfortexas.com, Issues page) on school library material legislation, as state representative.",
+      "subjects": [
+        "school library books",
+        "content bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:27:46.999Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1460,6 +1481,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Keith Bell\" Texas state representative candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

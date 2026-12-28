@@ -277,6 +277,49 @@
         "fetched_at": "2026-12-26T22:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f5e3b6936100cd60b0d9ba7d0d21e31aa05c09f07cb565fa512c781f4f16dfec",
+      "kind": "own-words",
+      "url": "https://www.wamc.org/news/2025-07-24/mass-bills-aimed-at-protecting-librarians-preventing-book-bans-get-hearing",
+      "date": "2025-07-23",
+      "date_precision": "day",
+      "passage": "Too often, our libraries are the last refuge for some of our most vulnerable in our communities and we have a unique responsibility to make sure we're standing up for them,",
+      "note": "WAMC Northeast Public Radio, quoted at a July 2025 legislative hearing on library bills and book challenges, as state representative.",
+      "subjects": [
+        "libraries",
+        "book challenges"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:42:50.726Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7b90efef2a40639a7effce7799ff6d6f3fbbaeb913a579a61fccee60fc424365",
+      "kind": "own-words",
+      "url": "https://www.aaronsaunders.org/newsletters",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "At a time when book challenges and censorship efforts are increasing across the country, Massachusetts is once again standing up for free expression, academic freedom, and the fundamental right to read. I recently joined Governor Healey as she signed the \"Freedom to Read\" bill into law, keeping book bans out of schools and libraries. As an original sponsor of the bill, it was very gratifying to see this bill make it through the legislative process and gain so much support from my colleagues. I am grateful to Governor Healey and her leadership in getting this bill signed into law. Protecting the integrity of our libraries is critical, and this legislation ensures they remain places where everyone can access a wide range of ideas and perspectives.",
+      "note": "Newsletter on Saunders's campaign site (aaronsaunders.org), about the Freedom to Read law, as State Representative.",
+      "subjects": [
+        "freedom to read",
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-25T02:12:26.153Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -477,6 +520,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Aaron Saunders\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 5 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }
