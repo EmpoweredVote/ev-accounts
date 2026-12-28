@@ -77,6 +77,7 @@ import { PHOTO_RESTRICTION_SELECT_SQL, type PhotoRestriction } from './photoRest
 import { PHOTO_CREDIT_SELECT_SQL, type PhotoCredit } from './photoCredit.js';
 import { IS_INCUMBENT_SELECT_SQL } from './incumbency.js';
 import { SEAT_TRANSITION_SELECT_SQL, SEAT_TRANSITION_JOINS_SQL } from './transitionQuery.js';
+import { OFFICE_SINCE_JOIN_SQL, OFFICE_SINCE_SELECT_SQL } from './officeSince.js';
 export { GeocodingError };
 
 /**
@@ -1478,6 +1479,9 @@ export interface PoliticianDetail {
   term_start: string;
   term_end: string;
   term_date_precision: string;
+  /** When they first took this office, across re-elections. '' = not known. See officeSince.ts. */
+  office_since: string;
+  office_since_precision: string;
   appointment_date: string;
   // Office details
   office_id: string | null;
@@ -1623,6 +1627,7 @@ export async function getPoliticianById(id: string): Promise<PoliticianDetail | 
            COALESCE(to_char(och.term_start, 'YYYY-MM-DD'), '') AS term_start,
            COALESCE(to_char(och.term_end, 'YYYY-MM-DD'), '') AS term_end,
            COALESCE(CASE WHEN och.term_start IS NOT NULL THEN och.start_precision END, '') AS term_date_precision,
+${OFFICE_SINCE_SELECT_SQL},
            COALESCE(p.appointment_date::text, '') AS appointment_date,
            o.title AS office_title, o.representing_state, o.representing_city,
            o.voting_powers, o.representation_note,
@@ -1666,6 +1671,7 @@ ${SEAT_TRANSITION_SELECT_SQL}
     -- what returned two "Aaron Freeman"s until CC_0103 removed the duplicate office (2026-09-12).
     LEFT JOIN essentials.office_current_holder och ON och.politician_id = p.id
     LEFT JOIN essentials.offices o ON o.id = och.office_id
+${OFFICE_SINCE_JOIN_SQL}
 ${SEAT_TRANSITION_JOINS_SQL}
     LEFT JOIN essentials.districts d ON d.id = o.district_id
     LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
@@ -1862,6 +1868,8 @@ ${SEAT_TRANSITION_JOINS_SQL}
     term_start: row.term_start ?? '',
     term_end: row.term_end ?? '',
     term_date_precision: row.term_date_precision ?? '',
+    office_since: row.office_since ?? '',
+    office_since_precision: row.office_since_precision ?? '',
     appointment_date: row.appointment_date ?? '',
     office_id: row.office_id ?? null,
     office_title: row.office_title ?? '',

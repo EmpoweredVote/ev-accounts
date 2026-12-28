@@ -290,6 +290,28 @@ describe('getPoliticianById arriving seat', () => {
   });
 });
 
+describe('getPoliticianById office_since', () => {
+  const query = vi.mocked(pool.query);
+
+  it('walks the terms of the same person in the same office, beside the current term', async () => {
+    query.mockReset();
+    query.mockResolvedValue({ rows: [] } as never);
+    await getPoliticianById('00000000-0000-0000-0000-000000000000');
+    const sql = String(query.mock.calls[0][0]);
+    expect(sql).toMatch(/ot\.office_id = och\.office_id\s+AND ot\.politician_id = och\.politician_id/);
+    expect(sql).toMatch(/to_char\(office_since\.term_start, 'YYYY-MM-DD'\), ''\) AS office_since,/);
+    expect(sql).toMatch(/to_char\(och\.term_start, 'YYYY-MM-DD'\), ''\) AS term_start,/);
+  });
+
+  it('serves the field as an empty string when the first start is not known', async () => {
+    query.mockReset();
+    query.mockResolvedValue({ rows: [] } as never);
+    query.mockResolvedValueOnce({ rows: [{ id: 'x', term_start: '2026-11-09', office_since: null }] } as never);
+    const pol = await getPoliticianById('x');
+    expect(pol).toMatchObject({ term_start: '2026-11-09', office_since: '', office_since_precision: '' });
+  });
+});
+
 // ---------------------------------------------------------------------------
 // The county geoid: reported by Civic Spaces 2026-11-18.
 // `locality.county_name` named the county for the whole country while `county`
