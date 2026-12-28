@@ -52,6 +52,7 @@ it before any query or migration that touches offices, terms, vacancies or polit
   - 🔴 **A roster that omits a name is not a date, and cannot source one.** The same 2026-11-30 Indiana directory omitted a judge who sits for another month and listed two new judges as magistrates six days after their appointment. It is authoritative for WHO SITS; it is not a term table.
   - 🔴 **`vacant_since` is the first EMPTY day — departure + 1.** A date copied off a source is usually one day early.
 - 🔴 **Seating someone is half the job: their profile is the other half.** State `-- @profile-decision: complete | follow-up | no-newcomer — why` in the migration (`check:profile-decisions`, on PRs), then run the skill `complete-officeholder-profile`. Never hold a correction for a photo: `follow-up` is a normal answer.
+- 🔴 **Lowering `essentials.allow_duplicate_name` needs `-- @duplicate-pair: <uuid>|<uuid>`** (or `none — why`) and a sourced verdict in `backend/data/duplicate-people-baseline.json`, in the same PR (`check:duplicate-pair-decisions`). Without it master goes red after the merge (CA_0819).
 - Don't invent dates: use `start_precision => 'year'` or `'unknown'`. Don't write a vacancy span with an unknown start.
 - 🔴 **`politicians.is_incumbent` was dropped (CA_0378).** Use `isIncumbentSql()` in `backend/src/lib/incumbency.ts`. 🔴 `check:occupancy` does not scan `backend/migrations/`, so a new migration naming it fails only at apply (`42703`).
 - `politicians.valid_from` / `valid_to` / `office_id` are deprecated snapshots.

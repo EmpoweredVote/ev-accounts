@@ -112,6 +112,7 @@
     "coding:inputs": "tsx scripts/build-coder-inputs.ts",
     "coding:report": "tsx scripts/code-stance-batch.ts",
     "reliability:report": "tsx scripts/reliability-report.ts",
+    "check:duplicate-pair-decisions": "node scripts/check-duplicate-pair-decisions.mjs",
     "check:duplicate-people": "node scripts/check-duplicate-people.mjs",
     "check:duplicate-people:verbose": "node scripts/check-duplicate-people.mjs --verbose",
     "audit:stance-citations": "node scripts/audit-stance-citations.mjs",
