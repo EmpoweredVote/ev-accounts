@@ -1,5 +1,13 @@
 # Dated designations for rotating council titles (Mayor / Vice Mayor)
 
+> **SUPERSEDED 2026-12-27** by `2026-12-27-rotating-designation-expiry-design.md`.
+> Its chosen approach - serve a dated designation as its own field and compose the title at read
+> time - was overtaken when migration 1863's parenthetical rule turned out to already solve the
+> display problem (migration 1962, PR #2306, merged 2026-12-23). The remaining defect is that a
+> parenthetical never expires, and that is what the newer document designs.
+> Kept for the record: section 7.4's finding that `Profile.jsx` does not render the title line at
+> all, and that an ev-ui tag push moves seven products, still holds and is carried forward.
+
 **Date:** 2026-12-17
 **Status:** design, awaiting approval
 **Repos:** EmpoweredVote/ev-accounts (schema, API), EmpoweredVote/essentials (render)
