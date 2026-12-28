@@ -191,6 +191,18 @@ a voter guide questionnaire asks about ten topics at once.
   opened; a finding there with another method fails CI. Run it (with `--people <file>`) before the commit of new findings.
 - **A topic does not close while a page is missing:** `npm run page -- check --topic <key>` exits 1 while a page waits, a list line
   is not in the store, or a new page file has no address. `check-explained.ts` runs it.
+  🔴 It looks at the pages we saved, never at the pages we **cite**: border-security closed with a clean check while 1,016 cited
+  addresses had no copy, because a session had read them without `save` (2026-12-27). So before a topic closes, list and save those too:
+
+  ```bash
+  npm run page -- link --out <stage5>/left.tsv
+  awk -F'\t' -v k=<key> '$5=="page not in the store" && (","$3",") ~ (","k",") {p[$4]=p[$4]" "$1} END{for(u in p) print u"\t"substr(p[u],2)}' \
+    <stage5>/left.tsv > <stage5>/cited-not-saved.tsv
+  npm run page -- save --topic <key> --urls <stage5>/cited-not-saved.tsv
+  ```
+
+  Take the bill texts out of the list first: they come through `bill-text`, never through `save`. Then run `link --out` again: "the
+  words are not on our copy" means that the page changed, moved, or keeps the words in a linked PDF. Look at each one.
 - **A page you saved in the browser is two files with one name:** `.html`, the whole page as it came (the proof), and `.txt`, its text with
   `Address:` and `Opened:` lines (for reading). For a PDF keep the PDF and the `.txt`. No screenshots: they cannot be
   searched and cost tokens at every look. Files stay in the topic's research folder, never in the repo: the repo is public,
@@ -222,6 +234,8 @@ python3 scripts/legiscan/research_copies.py restore <topic folder> <piece>      
 - Links are never followed. Look first whether another folder links INTO this one: `s3-prep-gun-policy` holds the LegiScan
   sessions (`stage5/legiscan/ds`) and is used by most topics, and `s3-prep-voting-rights/stage5/remaining-states/{ky,tn,sc}` holds more.
   🔴 Never free those, nor `legiscan-cache/` or `bill-history/`.
+- `grep` the other topics' NEXT files and scripts for the folder's name before `free`: a method that another topic copies (gun-policy
+  copies the search scripts of border-security) is set aside and put back in its place after it.
 - These stay on the Mac: files at the top of the topic folder and of each stage folder, `stage5/codes`, `stage5/blind-check`, `stage5/legiscan`.
 - 🔴 Before `save`, write the topic's two lists in `TOPICS` at the top of the tool (`s3-prep-voting-rights` is the worked example):
   - **Left out: never stored, never deleted.** Every folder with "legiscan" or "openstates" in its name is left out by itself. Raw data also
