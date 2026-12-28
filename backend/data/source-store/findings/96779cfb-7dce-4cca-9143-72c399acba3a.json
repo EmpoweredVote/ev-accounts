@@ -146,9 +146,9 @@
       }
     },
     {
-      "id": "a386938ed056e2916a78e60a6c19bca981787a59d144df7b73ca40e7298f5032",
+      "id": "8c06c5ebbc34a203df910c8a0d5baf499e0119c2e284b2f4190ff0fc8fdf450a",
       "kind": "own-words",
-      "url": "https://georgekhalaf.com/",
+      "url": "https://georgekhalaf.com/#:~:text=I%20will%20support%20our%20brave%20men%20and%20women",
       "date": "2026",
       "date_precision": "year",
       "passage": "I will support our brave men and women in law enforcement, vote for tough policies that keep criminals off our streets, and combat the epidemic of homelessness that is often driven by drug addiction and mental illness.",
@@ -354,6 +354,36 @@
       "found": 0,
       "at": "2026-12-28T17:20:16.128Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "a386938ed056e2916a78e60a6c19bca981787a59d144df7b73ca40e7298f5032",
+        "kind": "own-words",
+        "url": "https://georgekhalaf.com/",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "I will support our brave men and women in law enforcement, vote for tough policies that keep criminals off our streets, and combat the epidemic of homelessness that is often driven by drug addiction and mental illness.",
+        "note": "Khalaf, candidate for Arizona state representative, his campaign site.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T16:02:10.532Z",
+          "method": "webfetch",
+          "saved_copy": {
+            "path": "saved-pages/60d38940bd7518c0dcc8d9bc7243fc5d7f42cb15557ea157dd79bfe138ee20af",
+            "sha256": "60d38940bd7518c0dcc8d9bc7243fc5d7f42cb15557ea157dd79bfe138ee20af"
+          }
+        }
+      },
+      "reason": "Replaced by the same words with a link that opens at them.",
+      "at": "2026-12-28T17:55:39.557Z"
     }
   ]
 }

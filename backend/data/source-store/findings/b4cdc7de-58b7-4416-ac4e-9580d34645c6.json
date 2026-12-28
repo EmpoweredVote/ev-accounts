@@ -22,9 +22,9 @@
       }
     },
     {
-      "id": "83a0f0a5b64c295ab7b516144334b663ee24b35d74b3b8ad2548d85f135d6171",
+      "id": "6012895254618295dffdccffc72cfe0d28da40724ce3acd52fcca2b0f1e30d03",
       "kind": "own-words",
-      "url": "https://ballotpedia.org/Deken_Letinich",
+      "url": "https://ballotpedia.org/Deken_Letinich#Campaign_themes",
       "date": "2026",
       "date_precision": "year",
       "passage": "A story that has made a lasting impact on me was from a man in my district who, through a government assistance program designed for veterans, went from being homeless to a homeowner providing for his children and working at the VA.",
@@ -240,6 +240,32 @@
       "found": 1,
       "at": "2026-12-28T17:20:16.116Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "83a0f0a5b64c295ab7b516144334b663ee24b35d74b3b8ad2548d85f135d6171",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Deken_Letinich",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "A story that has made a lasting impact on me was from a man in my district who, through a government assistance program designed for veterans, went from being homeless to a homeowner providing for his children and working at the VA.",
+        "note": "Answer to the 2026 survey of Ballotpedia, as a candidate for the state house. The page has no date.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T17:20:16.116Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Replaced by the same words with a link to the survey part of the page.",
+      "at": "2026-12-28T17:54:59.620Z"
     }
   ]
 }

@@ -182,13 +182,13 @@
       }
     },
     {
-      "id": "ebfb953d65eeb5524fa2029aa02ffb9f57e84fbdd92e7e4c1d3ccef98f1a7acd",
+      "id": "155e58ec19115d5077db50be7f483b398d529d2f2f69544b0434164cb0928a28",
       "kind": "own-words",
-      "url": "https://ballotpedia.org/Richard_Ojeda",
-      "date": "2018",
+      "url": "https://web.archive.org/web/20140522234952/http://www.richardojeda.com/where_i_stand",
+      "date": "2014",
       "date_precision": "year",
       "passage": "We have a great need for increased substance abuse prevention programs, homelessness and transitional housing services, and family support programs that will not only help these folks recover, but stop this vicious cycle of families having to depend on social welfare to meet their daily living needs and never being able to adequately provide for their families.",
-      "note": "Website of an earlier campaign for the U.S. House, in 2018, as copied by Ballotpedia. The page has no date.",
+      "note": "Campaign website of an earlier race for the U.S. House, as the Internet Archive saved it on May 22, 2014.",
       "subjects": [
         "homelessness"
       ],
@@ -196,19 +196,19 @@
         "homelessness-response"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-28T17:20:16.132Z",
-        "method": "webfetch"
+        "fetched_by": "homelessness winners step 3",
+        "fetched_at": "2026-12-28T17:42:03.628Z",
+        "method": "curl"
       }
     },
     {
-      "id": "71a79414ee3c3852190bcbec96ca34bcedf556448f81cf571f4bcca0eaff37bb",
+      "id": "f8c7813e8f4356236291936c85fc0f56fbc6e9a1334827fbf1b4ce2d9b45ed06",
       "kind": "own-words",
-      "url": "https://ballotpedia.org/Richard_Ojeda",
-      "date": "2018",
+      "url": "https://web.archive.org/web/20140522234952/http://www.richardojeda.com/where_i_stand",
+      "date": "2014",
       "date_precision": "year",
       "passage": "The homeless issue for veterans in this country is unacceptable. If a person dedicates years of their life to serve this nation, it is our responsibility to ensure that we do everything in our power to return the favor and serve them in their time of need. I will place a high priority on supporting homeless, medical, and elderly centers dedicated towards veterans in our district.",
-      "note": "Website of an earlier campaign for the U.S. House, in 2018, as copied by Ballotpedia. The page has no date. From the part on veterans.",
+      "note": "Campaign website of an earlier race for the U.S. House, part on veterans, as the Internet Archive saved it on May 22, 2014.",
       "subjects": [
         "homelessness"
       ],
@@ -216,9 +216,9 @@
         "homelessness-response"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-28T17:20:16.132Z",
-        "method": "webfetch"
+        "fetched_by": "homelessness winners step 3",
+        "fetched_at": "2026-12-28T17:42:03.628Z",
+        "method": "curl"
       }
     }
   ],
@@ -486,6 +486,54 @@
       },
       "reason": "Ballotpedia only reprints this text; it is not a survey answer. Words from the person's own campaign site are filed from the original page (fossil-fuels Stage 5 step 39).",
       "at": "2026-12-27T15:16:18Z"
+    },
+    {
+      "finding": {
+        "id": "ebfb953d65eeb5524fa2029aa02ffb9f57e84fbdd92e7e4c1d3ccef98f1a7acd",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Richard_Ojeda",
+        "date": "2018",
+        "date_precision": "year",
+        "passage": "We have a great need for increased substance abuse prevention programs, homelessness and transitional housing services, and family support programs that will not only help these folks recover, but stop this vicious cycle of families having to depend on social welfare to meet their daily living needs and never being able to adequately provide for their families.",
+        "note": "Website of an earlier campaign for the U.S. House, in 2018, as copied by Ballotpedia. The page has no date.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T17:20:16.132Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Campaign text as copied by Ballotpedia. Replaced by the original page, from the Internet Archive.",
+      "at": "2026-12-28T17:42:03.628Z"
+    },
+    {
+      "finding": {
+        "id": "71a79414ee3c3852190bcbec96ca34bcedf556448f81cf571f4bcca0eaff37bb",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Richard_Ojeda",
+        "date": "2018",
+        "date_precision": "year",
+        "passage": "The homeless issue for veterans in this country is unacceptable. If a person dedicates years of their life to serve this nation, it is our responsibility to ensure that we do everything in our power to return the favor and serve them in their time of need. I will place a high priority on supporting homeless, medical, and elderly centers dedicated towards veterans in our district.",
+        "note": "Website of an earlier campaign for the U.S. House, in 2018, as copied by Ballotpedia. The page has no date. From the part on veterans.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T17:20:16.132Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Campaign text as copied by Ballotpedia. Replaced by the original page, from the Internet Archive.",
+      "at": "2026-12-28T17:42:03.628Z"
     }
   ]
 }
