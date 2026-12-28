@@ -9,7 +9,7 @@ function session(answers: (string | Error)[], waits?: number[], archiveClosed = 
   const seen = { live: 0, wayback: 0, slept: [] as number[] };
   const none = async () => null;
   const s = createVerificationFetchSession({
-    robotsAllows: async () => true, congressAdapter: none, igaAdapter: none, maRollCallAdapter: none, stateRollCallAdapter: none,
+    barsClaude: async () => false, robotsAllows: async () => true, congressAdapter: none, igaAdapter: none, maRollCallAdapter: none, stateRollCallAdapter: none,
     httpFetch: async () => { const a = answers[Math.min(seen.live++, answers.length - 1)]; if (a instanceof Error) throw a; return a; },
     wayback: async () => { seen.wayback++; return null; },
     sleep: async (ms) => { seen.slept.push(ms); },

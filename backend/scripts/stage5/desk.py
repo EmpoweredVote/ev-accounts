@@ -88,6 +88,7 @@ close   after leg B ended `DONE B`: runs close_state.py with every leg's transcr
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
+import _door
 import auto_yes, stale_text, waiting
 import glob, json, re, shlex, subprocess
 
@@ -231,11 +232,12 @@ def start():
         sys.exit(7)
     pf = os.path.join(BACKEND, 'data', 'legislatures', f'{xx}.json')
     name = row[1] or (json.load(open(pf)).get('name') if os.path.exists(pf) else '') or XX
-    ds = glob.glob(f'{S}/legiscan/ds/{XX}-*')
+    ds = [r['name'] for r in _door.held(XX, f'{S}/legiscan/ds', or_none=True)] if os.path.lexists(f'{S}/legiscan/ds') else []   # by the list: nothing is brought back here
+    conv = [int(n.split('-')[1]) >= _door.MADE_UP for n in ds]
     who = sh('npm run steward --silent -- who')[1]
     proof = reader_proof(S, xx)
     f = {'lease': next((' '.join(l.split()) for l in who.splitlines() if re.search(rf'\bstate:{xx}\b', l)), ''),
-         'openstates': any(os.path.exists(os.path.join(d, '.openstates.json')) for d in ds), 'legiscan': any(not os.path.exists(os.path.join(d, '.openstates.json')) for d in ds),
+         'openstates': any(conv), 'legiscan': not all(conv),
          'profile': not sh(f'git cat-file -e origin/master:backend/data/legislatures/{xx}.json', ROOT)[0], 'proved': bool(proof),
          'reader': name in read(os.path.join(BACKEND, 'src', 'lib', 'stateRollCallEvidence.ts'))}
     step, because = decide_step(f)

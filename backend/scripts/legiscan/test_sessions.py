@@ -1,5 +1,5 @@
 """Tests of sessions.py: a workspace of its own and a dictionary for the bucket; no network."""
-import contextlib, io, json, os, shutil, sys, tempfile, unittest, zipfile
+import contextlib, glob, gzip, io, json, os, shutil, sys, tempfile, unittest, zipfile
 from pathlib import Path
 from unittest import mock
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -14,7 +14,7 @@ def tree(d): return {str(x.relative_to(d)): x.read_bytes() if x.is_file() else N
 class T(unittest.TestCase):
     def setUp(self):
         t = tempfile.TemporaryDirectory(); self.addCleanup(t.cleanup); self.d = Path(t.name).resolve() / '.planning'; self.bucket = {}; self.calls = []
-        for x in (mock.patch.dict(os.environ, BILL_SESSIONS_ROOT=str(self.d)), mock.patch.object(s, 'LIST', self.d / 'sessions.tsv'), mock.patch.object(mc, 'INDEX', self.d / 'mac.tsv'),
+        for x in (mock.patch.dict(os.environ, BILL_SESSIONS_ROOT=str(self.d)), mock.patch.object(s, 'LIST', self.d / 'sessions.tsv'), mock.patch.object(s, 'CALLS', self.d / 'rollcalls.gz'), mock.patch.object(mc, 'INDEX', self.d / 'mac.tsv'),
                   mock.patch.object(cc, 'INDEX', self.d / 'cache.tsv'), mock.patch.object(mc, 'http', self.http), mock.patch.object(s, 'ROOM', 0),
                   mock.patch.object(fetch, 'api', side_effect=AssertionError('LegiScan was called')), mock.patch.object(fetch, 'download', side_effect=AssertionError('LegiScan was called'))): x.start(); self.addCleanup(x.stop)
         self.mac = self.make('research/ky/legiscan/1027', 'KY', 1027, 2014, '1' * 32, vote=False)
@@ -31,7 +31,7 @@ class T(unittest.TestCase):
         self.bucket[f"UT/2214/{'2' * 32}.zip"] = b.getvalue()
         said, _, row = mc.save_one(str(self.mac), False); self.assertEqual(said, 'saved'); mc.write_index([row])
         with mock.patch.object(sys, 'argv', ['x', 'save', '--only', 'session-', '--jobs', '1', '--cache', str(self.d / 'research/legiscan-cache')]), contextlib.redirect_stdout(io.StringIO()): self.assertEqual(cc.main(), 0)
-        self.assertEqual(self.run_('relist')[0], 0)
+        s.calls.cache_clear(); self.addCleanup(s.calls.cache_clear); self.assertEqual(self.run_('relist')[0], 0)
 
     def make(self, at, st, sid, year, version, vote=True):
         d = self.d / at; x = d / st / f'{year}-{year}_Regular'; (x / 'bill').mkdir(parents=True); (x / 'vote').mkdir()
@@ -95,10 +95,45 @@ class T(unittest.TestCase):
         def slow(r, tmp): real(r, tmp); shutil.copytree(keep, self.orig)
         with mock.patch.object(s, 'unpack', slow): self.assertEqual(self.quiet(s.session, 'UT-2214'), self.orig)
 
+    def test_files_reads_like_glob_and_brings_back_what_a_dangling_link_hides(self):
+        g = lambda: sorted(glob.glob(str(self.d / DS / 'KY-*/*/*/bill/*.json'))); before = g(); self.assertEqual(len(before), 2)
+        self.assertEqual(sorted(s.files(self.d / DS, 'KY', '*', '*', 'bill', '*.json')), before)
+        shutil.rmtree(self.mac); shutil.rmtree(self.os); self.assertEqual(g(), [])      # the fault: the links are there, glob sees no bill
+        self.assertEqual(len(glob.glob(str(self.d / DS / 'KY-*'))), 2)
+        with mock.patch.object(mc, 'http', lambda *a: (0, b'')), contextlib.redirect_stderr(io.StringIO()):
+            try: s.files(self.d / DS, 'KY', '*'); said = 'went on'
+            except Exception: said = 'a reader could swallow it'
+            except SystemExit as e: said = str(e)
+        self.assertIn('not brought back', said)
+        self.assertEqual(sorted(self.quiet(s.files, self.d / DS, 'KY', '*', '*', 'bill', '*.json')), before)
+
+    def test_files_says_none_only_for_a_folder_that_names_none(self):
+        self.assertEqual(s.files(self.d / DS, 'WY', '*'), []); self.assertEqual(self.run_('all', 'WY', '--in', str(self.d / DS), '--or-none')[:2], (0, ''))
+        with self.assertRaisesRegex(s.Missing, 'no such folder'): s.files(self.d / 'nowhere', 'KY', '*')
+        shutil.rmtree(self.d / DS); self.assertEqual(len(self.quiet(s.files, self.d / DS, 'UT', '*', '*', 'bill', '*.json')), 1)   # its own folder is gone, not empty
+
+    def test_real_leaves_the_conversions_alone(self):
+        shutil.rmtree(self.os); self.assertEqual(s.files(self.d / DS, 'KY', real=True), [str(self.d / DS / 'KY-1027')]); self.assertFalse(self.os.exists())
+
+    def test_a_roll_call_names_its_session_when_the_session_is_gone(self):
+        x = self.make(f'{DS}/UT-2300', 'UT', 2300, 2027, '3' * 32); v = next(x.glob('*/*/vote')); (v / '7.json').unlink()
+        for n in (12, 13, 900): (v / f'{n}.json').write_text('{}')
+        b = io.BytesIO()
+        with zipfile.ZipFile(b, 'w') as z:
+            for f in x.rglob('*'):
+                if f.is_file() and f.name != '.legiscan.json': z.write(f, f.relative_to(x))
+        self.bucket[f"UT/2300/{'3' * 32}.zip"] = b.getvalue(); self.assertEqual(self.run_('relist')[0], 0)
+        shutil.rmtree(x); self.assertEqual([s.session_of_call(n) for n in (12, '13', 900, 14)], ['UT-2300'] * 3 + [None])
+        self.assertEqual(self.run_('rollcall', '900')[:2], (0, 'UT-2300\n')); self.assertEqual(self.run_('rollcall', '14')[0], 3)
+
     def test_the_repo_list_covers_every_stored_copy(self):
         here = Path(s.__file__).parent; names = lambda f, k: {k(l.split('\t')) for l in (here / f).read_text().splitlines()[1:]}
         L = names('sessions.tsv', lambda x: x[0]); stored = names('mac-copies.tsv', lambda x: f'{x[0]}-{x[1]}') | {n[8:] for n in names('cache-copies.tsv', lambda x: x[0]) if n.startswith('session-')}
         self.assertGreater(len(stored), 600); self.assertEqual(stored - L, set(), 'run: sessions.py relist')
+        s.calls.cache_clear()
+        with mock.patch.object(s, 'CALLS', here / 'rollcalls.gz'):
+            with gzip.open(s.CALLS, 'rt') as f: self.assertEqual({x.split('\t')[0] for x in f}, L)
+            self.assertGreater(len(s.calls()), 900000)
 
 
 if __name__ == '__main__': unittest.main()

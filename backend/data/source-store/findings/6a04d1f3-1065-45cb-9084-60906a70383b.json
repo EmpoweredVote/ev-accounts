@@ -1548,6 +1548,54 @@
           "sha256": "f1a852fc022bf9ba2cb194f18887da880611289b1dd7f03bb0bac4db9b3d1aab"
         }
       }
+    },
+    {
+      "id": "32d36be175b41fe5e1109e1cf034b4cdb7c978a0fa90da9808bae7fecd31b3ea",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/u-s-rep-elects-jerry-carl-barry-moore-sign-on-to-letter-to-pelosi-urging-investigations-into-alleged-2020-voter-fraud",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "Americans should be able to have faith that our elections are free and fair,",
+      "note": "His post on Twitter as a member-elect of the U.S. House, quoted by Yellowhammer News, on why he signed the letter of 2020-12-15 that asked the Speaker to investigate the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/28c089535a297e5ffd751639920e32ab7fe8ab551db1c59fc1cc9b32b582ec7e",
+          "sha256": "28c089535a297e5ffd751639920e32ab7fe8ab551db1c59fc1cc9b32b582ec7e"
+        }
+      }
+    },
+    {
+      "id": "4d7655dc6a835c95b363678895b1d629849013bce2b017e5ff6726aee5a9256d",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/u-s-rep-elects-jerry-carl-barry-moore-sign-on-to-letter-to-pelosi-urging-investigations-into-alleged-2020-voter-fraud",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "Our constituents demand that these reported gross violations of our elections process are investigated seriously with the intent of restoring confidence in our electoral process,",
+      "note": "Letter to the Speaker of the U.S. House that he signed as a member-elect, quoted by Yellowhammer News. The page says the letter does not claim that an investigation would overturn the election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/28c089535a297e5ffd751639920e32ab7fe8ab551db1c59fc1cc9b32b582ec7e",
+          "sha256": "28c089535a297e5ffd751639920e32ab7fe8ab551db1c59fc1cc9b32b582ec7e"
+        }
+      }
     }
   ],
   "searches": [
@@ -1634,6 +1682,20 @@
       "found": 4,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "politician_id": "16e6538f-b0d8-48a1-8d17-030f05dc2f8a",
+  "sources": [
+    {
+      "url": "https://elections.alaska.gov/doc/oep/2024/Merrick,%20Kelly%20R_Sen%20L_Eng_v1.pdf",
+      "kind": "own-words",
+      "topic_keys": [
+        "abortion"
+      ],
+      "useful": true,
+      "note": "Service in the Alaska House in 2020, when House Bill 302 was filed (its page prints surnames only): 2019 – 2022 State Representative, District 14, Eagle River",
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (who sat in the Alaska House in 2020)",
+        "fetched_at": "2026-12-28T03:15:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "office": "State House (AK)",
+      "start": "2019",
+      "end": "2022",
+      "precision": "year",
+      "source": "https://elections.alaska.gov/doc/oep/2024/Merrick,%20Kelly%20R_Sen%20L_Eng_v1.pdf"
+    }
+  ]
+}

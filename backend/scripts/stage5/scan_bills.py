@@ -11,6 +11,7 @@ Moved from the gun-policy research folder (scan_gun.py, 2026-11); add a topic by
 import json, re, sys, glob, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, positional
+import _door
 TOPICS = {}
 TOPICS["gun-policy"] = (re.compile(r"\b(fire ?arms?|hand ?guns?|guns?|rifles?|shotguns?|pistols?|revolvers?|ammunition|weapons?|"
                  r"concealed carry|license to carry|carry permit|red flag|extreme risk|silencers?|suppressors?|"
@@ -109,7 +110,7 @@ if topic not in TOPICS: raise SystemExit(f'no keyword list for {topic}: add one 
 POS, NEG, KEEP = TOPICS[topic]
 hits = []
 for st in states:
-    for d in sorted(glob.glob(os.path.join(root, f"{st}-*"))):
+    for d in sorted(_door.files(root, st)):
         sid = int(d.rsplit('-', 1)[1])
         for f in glob.glob(os.path.join(d, '*', '*', 'bill', '*.json')):
             b = json.load(open(f))['bill']

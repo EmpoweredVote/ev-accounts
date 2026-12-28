@@ -186,6 +186,10 @@ Members with no politician id land in `stage5/prefill/unmatched.json`. Match the
 (official member lists, never surname alone), set the ids on the instruments, and run the pre-fill again; it adds
 only what is new.
 
+**A person added after the census** (gun policy step 72): read the `skipped` list, then compare the person's findings with
+every stored roll call of each bill. `gates.tsv` can name an early vote as a chamber's last one: California's vote on a
+bill's first text (2015, consent calendar) stood in for the vote on the final text (2016, concurrence), the opposite way.
+
 **`--from-table` (federal votes; leave it out when the census has no `US-` instrument).** It also reads the
 roster's federal roll calls on the census bills from `essentials.legislative_votes` (read only; roster ids with a
 bioguide id), takes findings from the table, and checks each hand-listed vote against it, by politician id, never by
@@ -758,7 +762,8 @@ the file it leaves in the batch folder, `stage5/write/<unit>-NN/` (for example `
 🔴 **LegiScan is read from the datasets on disk, never from the live API by default** (2026-11-14: Tennessee, Kentucky
 and South Carolina each hit the monthly cap at step 7 with the datasets on disk). `run_recipe.py` and
 `write-batch.sh` set `LEGISCAN_DATASETS` themselves when `stage5/legiscan/ds` holds the state; step 7 prints which
-was read and the newest roll call on disk. The live API (`"legiscan_live": true` in `recipe.json`) is for a vote
+was read and the newest roll call on disk. A session that is not on this Mac comes back from our storage by itself; if it cannot,
+the tool stops ("no stored copy", "not brought back"): that is never "no votes" and never a reason for the live API. The live API (`"legiscan_live": true` in `recipe.json`) is for a vote
 later than the datasets or a bill they do not hold; it runs inside the research share's counted gate (CA_0459), and a
 refusal is a `fault` item. Step 7 also stops on any vote or
 sponsorship that got no LegiScan line (`legiscan/no-line.json`): find the cause before holding the person.
@@ -1757,8 +1762,10 @@ cannot confirm (`below-threshold`), in this order:
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
    speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
    was read with the runner on that date, then `done --result words`. Other results: `nothing`, `not-them`, `closed`, `gone`.
-   A site that bars our tools stays barred at save time too: the fetchers refuse it before any request
-   (`scripts/lib/barredSites.ts` and `scripts/stage5/_barred.py`; add a new barred site to both). Put the text from the
+   A site that bars our tools stays barred at save time too: the fetchers refuse it before any request. They read each site's
+   robots file for Claude's own names, archived copies included (2026-12-27), and the verifier then reports `robots_disallowed`:
+   that is this list's work, never a broken link. `REFUSED_FROM` in `scripts/lib/barredSites.ts` and `scripts/stage5/_barred.py` holds the
+   sites where the store refuses a new finding that no person saved; add a site with today's date, and older findings stay valid and counted. Put the text from the
    saved page in `<batch>/pages`, and count the quote check in the token estimate.
 6. **Code, write and explain** these people as any others: two blind readers, never the person who opened the page. Our
    checker cannot fetch the page again, so a placement goes through `approve-batch.ts --hand-checked`. That flag says a
@@ -1840,7 +1847,14 @@ cannot confirm (`below-threshold`), in this order:
      sentence the cited article left out.
    - Page gone or site expired: first look for the same title on the same site. A redesign moves every page at once: one member's site
      went from `/posts/` to `/media/press-releases/`, and all six cited pages were there (2026-12-27; one address had changed a letter
-     too, so read the site's own list). See the quoted words on the new page, then change the link. Not there: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that
+     too, so read the site's own list). See the quoted words on the new page, then change the link. Not there: try its archive.org copy once.
+     House sites have a title search: `/media/press-releases?title=<two or three words>`. In the new addresses "u-s" is "us" and
+     "gottheimers" is "gottheimer-s".
+     🔴 One dead link often means that the whole site moved: open the others. If so, search the findings of **every topic** for that site and move them all in one go. Asked
+     for 5 links, we found 12 more, one the only source of a placed person (2026-12-27). A new link gives an own-words finding or a record a new
+     id: carry it into `codes`, `codes-final` and `coded-summaries` of each topic, and change the draft's `sources` and stored quotes in
+     one transaction with an undo test. When no text changes, no batch and no text checks are needed.
+   - Page behind a sign-in: search once for the person's own words on a site that
      is free to read (an official's own news room first), before closing the row.
    - A blanket yes from the runner covers opening and reading. It never covers a name that is not on the paper.
 9. **Rows that ask to confirm a name.** Look in our own database first (`legislative_bill_cosponsors`,

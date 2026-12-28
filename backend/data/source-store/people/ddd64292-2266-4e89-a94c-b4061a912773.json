@@ -1,0 +1,27 @@
+{
+  "politician_id": "ddd64292-2266-4e89-a94c-b4061a912773",
+  "sources": [
+    {
+      "url": "https://elections.alaska.gov/doc/oep/2026/STUTES,%20LOUISE%20B_SD%20C_Eng_v1.pdf",
+      "kind": "own-words",
+      "topic_keys": [
+        "abortion"
+      ],
+      "useful": true,
+      "note": "Service in the Alaska House in 2020, when House Bill 302 was filed (its page prints surnames only): State Representative District 5 (previously District 32) 2014-present; House Majority Whip 2015-2020",
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (who sat in the Alaska House in 2020)",
+        "fetched_at": "2026-12-28T03:15:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "office": "State House (AK)",
+      "start": "2014",
+      "precision": "year",
+      "source": "https://elections.alaska.gov/doc/oep/2026/STUTES,%20LOUISE%20B_SD%20C_Eng_v1.pdf"
+    }
+  ]
+}

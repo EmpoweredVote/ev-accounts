@@ -783,6 +783,28 @@
           "sha256": "7f6ab8eadedb1e254a27865fc3db1aae6a5726165249990273772bd6547fdcc6"
         }
       }
+    },
+    {
+      "id": "9feebb2aaa5f26914204778cd3853eba30a9e020e51e6383104d96af2b05b3c0",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/20/20A115/165483/20210106111344769_Gohmert%20v%20Pence%20Stay%20Appl%20App%20final%202d.pdf",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "WHEREAS, that election was marred by irregularities so significant as to render it highly doubtful whether the certified results accurately represent the will of the voters;",
+      "act": "signed",
+      "motion": "Signed: A Joint Resolution of the 54th Legislature, State of Arizona, to the 116th Congress, Office of the President of the Senate, Presiding",
+      "note": "Signed paper, dated 2020-12-14; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -885,6 +907,20 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
     }
   ]
 }

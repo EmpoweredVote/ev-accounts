@@ -14,7 +14,7 @@ import { createHash } from 'node:crypto';
 import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { basename, dirname, join, relative } from 'node:path';
 import { z } from 'zod';
-import { isBarredSite } from './barredSites.js';
+import { refusedSite } from './barredSites.js';
 
 // ---------- shared pieces ----------
 
@@ -639,17 +639,40 @@ function addressProblems(root: string): { file: string; error: string }[] {
 /**
  * Sites whose robots.txt names Claude. No tool opens them, so a new finding may cite one only from a page a person saved
  * (method hand-saved). On 2026-12-24, 142 of 390 stored iVoterGuide findings had no page text to prove them: a fetch tool had
- * returned the wording. Older findings are sorted and repaired by hand, not here.
+ * returned the wording. Older findings are sorted and repaired by hand, not here. Each site has its own date (barredSites.ts).
  */
-const BARRED_FROM = '2026-12-24T21:00:00.000Z';
+type StoredFinding = { id?: string; url?: string; provenance?: { fetched_at?: string; method?: string } };
+
+/** Did a tool open the page? `api`: the data came from an official API or Open States, and the address is only the citation. */
+const toolOpened = (x: StoredFinding, host: string) =>
+  x.provenance?.method !== 'hand-saved' && !(x.provenance?.method === 'api' && host !== 'ivoterguide.com');
 
 export function barredSiteProblems(root: string): { file: string; error: string }[] {
   return walkJson(join(root, 'findings')).flatMap((f) => {
-    let findings: { id?: string; url?: string; provenance?: { fetched_at?: string; method?: string } }[];
+    let findings: StoredFinding[];
     try { findings = JSON.parse(readFileSync(f, 'utf8')).findings ?? []; } catch { return []; }
-    return findings.filter((x) => isBarredSite(x.url ?? '') && (x.provenance?.fetched_at ?? '') >= BARRED_FROM && x.provenance?.method !== 'hand-saved')
+    return findings.filter((x) => { const s = refusedSite(x.url ?? ''); return s && (x.provenance?.fetched_at ?? '') >= s.from && toolOpened(x, s.host); })
       .map((x) => ({ file: relative(root, f), error: `finding ${(x.id ?? '').slice(0, 12)}: ${x.url} is on a site that bars our tools (robots.txt); find the same words elsewhere, or cite a page a person saved (method hand-saved). Often the page is on file and only the method is wrong: npm run page -- link --write --people <file of ids> sets it` }));
   });
+}
+
+/** Findings a tool took from such a site before its date. Valid, never hidden: `source-store -- validate` prints them. */
+export function toolFetchedBacklog(root: string): { host: string; from: string; findings: number; people: number }[] {
+  const n = new Map<string, { host: string; from: string; findings: number; people: number }>();
+  for (const f of walkJson(join(root, 'findings'))) {
+    let findings: StoredFinding[];
+    try { findings = JSON.parse(readFileSync(f, 'utf8')).findings ?? []; } catch { continue; }
+    const seen = new Set<string>();
+    for (const x of findings) {
+      const s = refusedSite(x.url ?? '');
+      if (!s || (x.provenance?.fetched_at ?? '') >= s.from || !toolOpened(x, s.host)) continue;
+      const at = n.get(s.host) ?? { ...s, findings: 0, people: 0 };
+      at.findings += 1;
+      if (!seen.has(s.host)) { seen.add(s.host); at.people += 1; }
+      n.set(s.host, at);
+    }
+  }
+  return [...n.values()].sort((a, b) => a.host.localeCompare(b.host));
 }
 
 /** A finding both in use and set aside: some tool wrote it back without the merge. */

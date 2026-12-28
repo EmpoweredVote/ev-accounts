@@ -23,7 +23,9 @@ members are skipped, no people are created. The bill link comes from the LegiSca
 number, matched to legislative_bills.external_id (<congress>-<TYPE>-<n>); unmatched
 roll calls keep a null bill_id. Party is never stored.
 """
-import base64, collections, glob, json, os, re, subprocess, sys, zipfile
+import base64, collections, json, os, re, subprocess, sys, zipfile
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'legiscan'))
+import sessions  # noqa: E402  the one door to the session folders
 
 # Bioguide ids from the id map only (ADR 0009 § 1, § 4): politicians.bioguide_id is a copy being retired, and a
 # `name` row is a lead, never a link. Copied in each script because `python3 -I` cannot import a sibling file;
@@ -145,7 +147,7 @@ def main():
     for pid, v in psql("select politician_id, id_value from essentials.legislative_politician_id_map where id_type='legiscan'"):
         lg[v].add(pid)
     member = {}
-    for f in glob.glob(os.path.join(ds, 'US-*/US/*/people/*.json')):
+    for f in sessions.files(ds, 'US', 'US', '*', 'people', '*.json'):
         p = json.load(open(f))['person']
         s = bg.get(p.get('bioguide_id') or '') or lg.get(str(p['people_id']))
         if s and len(s) == 1:
@@ -165,7 +167,7 @@ def main():
     print(f'members already loaded (skipped): {len(have)}; members to consider: {len(set(member.values()))}')
     # LegiScan bill id -> our external_id
     bill_key = {}
-    for f in glob.glob(os.path.join(ds, 'US-*/US/*/bill/*.json')):
+    for f in sessions.files(ds, 'US', 'US', '*', 'bill', '*.json'):
         b = json.load(open(f))['bill']
         m = re.match(r'([A-Z]+)(\d+)$', b['bill_number'])
         c = re.match(r'(\d+)', b['session']['session_name'])
@@ -173,7 +175,7 @@ def main():
             bill_key[b['bill_id']] = f'{c.group(1)}-{TYPE_MAP[m.group(1)]}-{m.group(2)}'
     n = rc = nobill = 0
     with open(os.path.join(out, 'stg_votes.tsv'), 'w') as fo:
-        for f in sorted(glob.glob(os.path.join(ds, 'US-*/US/*/vote/*.json'))):
+        for f in sorted(sessions.files(ds, 'US', 'US', '*', 'vote', '*.json')):
             r = json.load(open(f))['roll_call']
             file_congress = int(re.search(r'_(\d+)\w+_Congress', f).group(1))
             if congress and file_congress != congress:

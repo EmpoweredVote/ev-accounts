@@ -1,0 +1,27 @@
+{
+  "politician_id": "11b4e18b-2b7a-4662-8e09-87bef0f902f9",
+  "sources": [
+    {
+      "url": "https://elections.alaska.gov/doc/oep/2026/PRAX,%20GLENN%20M.%20MIKE_HD%2033_Eng_v2.pdf",
+      "kind": "own-words",
+      "topic_keys": [
+        "abortion"
+      ],
+      "useful": true,
+      "note": "Service in the Alaska House in 2020, when House Bill 302 was filed (its page prints surnames only): In 2020, Governor Mike Dunleavy appointed Mike to the Alaska House to fill the North Pole seat vacated by Rep. Tammie Wilson. Voters have returned him every election since.",
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (who sat in the Alaska House in 2020)",
+        "fetched_at": "2026-12-28T03:15:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "office": "State House (AK)",
+      "start": "2020",
+      "precision": "year",
+      "source": "https://elections.alaska.gov/doc/oep/2026/PRAX,%20GLENN%20M.%20MIKE_HD%2033_Eng_v2.pdf"
+    }
+  ]
+}

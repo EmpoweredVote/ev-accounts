@@ -1,6 +1,103 @@
 {
   "politician_id": "daae06aa-22ab-4e9d-958e-abd839c8ca93",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9176ccdad1eac9ef53b2280009a50676ef49bdab87f65eacb9f050eb6e7eafb3",
+      "kind": "own-words",
+      "url": "https://www.denvergazette.com/2022/11/22/red-flag-laws-are-only-as-effective-as-the-frequency-with-which-they-get-used/",
+      "date": "2022-11-22",
+      "date_precision": "day",
+      "passage": "“it is designed to violate a persons (sic) due process rights and is unconstitutional.",
+      "note": "On Colorado's red-flag law, quoted in a November 2022 news story, which gives no date for the words; the \"(sic)\" is the newspaper's. Said as district attorney or as a candidate for the office",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, officials once left out by mistake (step 72)",
+        "fetched_at": "2026-12-28T03:41:11Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/840d855929d26bffc9c27804e85469e666aaa5eac56a2e2f8987c9dcba3f4aa4",
+          "sha256": "840d855929d26bffc9c27804e85469e666aaa5eac56a2e2f8987c9dcba3f4aa4"
+        }
+      }
+    },
+    {
+      "id": "d83408ccc2df638d7f46d96daec362e4f8634623b85ad7ef1993f8fecb2203d1",
+      "kind": "own-words",
+      "url": "https://www.denvergazette.com/2022/11/22/red-flag-laws-are-only-as-effective-as-the-frequency-with-which-they-get-used/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "“As DA, I promise that those living in the 4th Judicial District can rest easy knowing that their DA’s Office will not participate in ‘red flag’ confiscations,”",
+      "note": "From a 2020 campaign post on Facebook as candidate for district attorney, quoted in a November 2022 news story",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, officials once left out by mistake (step 72)",
+        "fetched_at": "2026-12-28T03:41:11Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/840d855929d26bffc9c27804e85469e666aaa5eac56a2e2f8987c9dcba3f4aa4",
+          "sha256": "840d855929d26bffc9c27804e85469e666aaa5eac56a2e2f8987c9dcba3f4aa4"
+        }
+      }
+    },
+    {
+      "id": "03c71e7cd83308edbc062d2c59e3132a47713b8356a9b8b555ccd4c720111378",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2026/10/29/michael-allen-can-change-his-mind-he-needs-to-explain-why-guest-column/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "“very much against the unconstitutional red flag law.”",
+      "note": "Words from Allen's first campaign for district attorney, quoted in an October 2026 guest column by a former district attorney who backed the law. The same column says, in its author's words, that Allen now says the law was amended to let district attorneys file petitions and that Allen supports enforcing it; no words of Allen's own on that change are on file",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, officials once left out by mistake (step 72)",
+        "fetched_at": "2026-12-28T03:41:11Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dea16489f65303bbee0f2be1d7e515a21fdeacf913b16eb7b8bb7c9d936c28d0",
+          "sha256": "dea16489f65303bbee0f2be1d7e515a21fdeacf913b16eb7b8bb7c9d936c28d0"
+        }
+      }
+    },
+    {
+      "id": "cb03d81deef8e6e69c4fb22b0bc73a0387926d666af4545cdad1e4684ef514d8",
+      "kind": "own-words",
+      "url": "https://www.kktv.com/news/2026/06/23/primary-profiles-interviews-with-attorney-general-candidates",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "I’m always going to be guided by the U.S. Constitution, the Colorado Constitution and the laws that are passed in the state of Colorado.",
+      "note": "Answer as candidate for attorney general in June 2026, asked whether Colorado should fight to keep its gun restrictions against federal lawsuits; the answer names no gun law",
+      "subjects": [
+        "defending state gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, officials once left out by mistake (step 72)",
+        "fetched_at": "2026-12-28T03:41:11Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2e6c012ddd59930769a7d24e5290ec8d33d6f77dce793e27205bf18a09a16d74",
+          "sha256": "2e6c012ddd59930769a7d24e5290ec8d33d6f77dce793e27205bf18a09a16d74"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -44,6 +141,39 @@
       "found": 0,
       "at": "2026-12-24T11:53:45.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Michael Allen district attorney Colorado Springs attorney general campaign website issues abortion; Michael Allen Colorado attorney general candidate questionnaire answers abortion; What has district attorney Michael Allen of Colorado Springs said about abortion?)",
+        "extra searches: the 2020 statement and Proposition 115",
+        "documents of councils we hold: this place is not among them",
+        "pages saved for all topics: searched",
+        "blocked: https://www.cpr.org/2026/10/15/republican-attorney-general-candidate-michael-allen/ (robots file bars Claude by name)",
+        "blocked: https://www.yahoo.com/news/politics/articles/colorado-election-q-colorado-ag-202610614.html (robots file bars Claude by name)",
+        "blocked: https://coloradonewsline.com/2026/10/15/griswold-allen-attorney-general-debate/ (robots file bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/90112 (not opened)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T03:38:00Z",
+      "by": "abortion Stage 5 step 48 (six local officials left out by mistake)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "three web searches by name (own site; questionnaires; interviews), saved pages of all topics, votes in every earlier office"
+      ],
+      "found": 4,
+      "at": "2026-12-28T03:41:11Z",
+      "by": "gun-policy Stage 5, officials once left out by mistake (step 72)"
     }
   ]
 }

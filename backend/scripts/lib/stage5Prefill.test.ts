@@ -67,6 +67,19 @@ describe('prefillFindings', () => {
     expect(findings[0].findings.map((f) => f.motion)).toEqual(['final passage']);
   });
 
+  it('picks the counted vote by its totals when one body took the same motion twice that day', () => {
+    // Colorado SB17-116, 2017-03-23: 18-17, then 19-16. The vote was skipped and the member had no finding (gun policy step 72).
+    const i = inst('IN-SB-483-2011', [{ name: 'One', politician_id: P1, vote: 'yea' }]);
+    i.votes.push({ ...i.votes[0], yes: 28, no: 22, members: [{ name: 'One', politician_id: P1, vote: 'nay' }] });
+    const run = (g: GateRow) => prefillFindings([i], [g], roster, 'voting-rights', subjects);
+    expect(run({ ...gate('IN-SB-483-2011'), yes: '28', no: '22' }).findings[0].findings.map((f) => f.act)).toEqual(['nay']);
+    expect(run({ ...gate('IN-SB-483-2011'), yes: '30', no: '20' }).findings[0].findings.map((f) => f.act)).toEqual(['yea']);
+    expect(run(gate('IN-SB-483-2011')).skipped).toHaveLength(1); // no totals in the row: it never picks
+    expect(run({ ...gate('IN-SB-483-2011'), yes: '1', no: '2' }).skipped).toHaveLength(1);
+    const [row] = parseGatesTsv('instrument_id\tvote_date\tbody\tmotion\tyes\tno\tgate\nX\t2011-04-12\tB\tm\t28\t22\tnone\n');
+    expect([row.yes, row.no, row.gate]).toEqual(['28', '22', 'none']);
+  });
+
   it('picks the counted vote by motion when one body voted twice that day', () => {
     const i = inst('IN-SB-483-2011', [{ name: 'One', politician_id: P1, vote: 'yea' }]);
     i.votes.push({ date: '2011-04-12', body: 'Indiana Senate', motion: 'amendment 3', kind: 'roll-call', yes: 10, no: 40, members: [{ name: 'One', politician_id: P1, vote: 'nay' }] });
@@ -273,7 +286,7 @@ describe('parseGatesTsv', () => {
   it('reads the census gates file', () => {
     const text = 'instrument_id\tvote_date\tbody\tmotion\tkind\tyes\tno\tabsent\tbody_size\town_motion\thigher_law_duty\tmulti_subject\tgate\tnote\n'
       + 'US-HR-22-2025\t2025-04-10\tUS House\tfinal passage (On Passage)\troll-call\t220\t208\t5\t435\ttrue\tfalse\tfalse\t\t\n';
-    expect(parseGatesTsv(text)).toEqual([{ instrument_id: 'US-HR-22-2025', vote_date: '2025-04-10', body: 'US House', motion: 'final passage (On Passage)', gate: '' }]);
+    expect(parseGatesTsv(text)).toEqual([{ instrument_id: 'US-HR-22-2025', vote_date: '2025-04-10', body: 'US House', motion: 'final passage (On Passage)', gate: '', yes: '220', no: '208' }]);
   });
 });
 

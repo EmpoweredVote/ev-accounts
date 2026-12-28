@@ -5,7 +5,9 @@ made by name is reported so it can be saved there once (review 2026-11-12, chang
 hand work in IN, NC, WI and GA). A name match needs the first three letters of the first name (or of the nickname
 LegiScan prints, or of a quoted nickname in the roster name) and the whole last name, and it must be unique.
 """
-import csv, glob, json, os, re, unicodedata
+import csv, glob, json, os, re, sys, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import _door  # noqa: E402
 
 SUFFIX = {'jr', 'sr', 'ii', 'iii', 'iv'}
 
@@ -35,7 +37,7 @@ def read_idmap(path):
 def read_people(ds_root, state):
     """LegiScan people of one state's datasets (`<ds_root>/<ST>-<sid>/<...>/people/*.json`), by people_id."""
     out = {}
-    for f in glob.glob(os.path.join(ds_root, f'{state}-*', '*', '*', 'people', '*.json')):
+    for f in _door.files(ds_root, state, '*', '*', 'people', '*.json'):
         p = json.load(open(f))['person']
         out[p['people_id']] = p
     return out
