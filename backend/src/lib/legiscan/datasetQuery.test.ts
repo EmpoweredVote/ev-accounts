@@ -1,4 +1,4 @@
-import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -13,7 +13,6 @@ function root(): string {
   writeFileSync(join(d, 'bill', 'HB0010.json'), JSON.stringify({ bill: { bill_id: 501, bill_number: 'HB10', session_id: 77, session, votes: [{ roll_call_id: 9001, chamber: 'H', yea: 70, nay: 20 }] } }));
   writeFileSync(join(d, 'vote', '9001.json'), JSON.stringify({ roll_call: { roll_call_id: 9001, bill_id: 501, chamber: 'H', yea: 70, nay: 20, votes: [{ people_id: 1, vote_id: 1, vote_text: 'Yea' }] } }));
   writeFileSync(join(d, 'people', '1.json'), JSON.stringify({ person: { people_id: 1, name: 'Ann Example', first_name: 'Ann', last_name: 'Example' } }));
-  mkdirSync(join(r, 'WA-88', 'WA'), { recursive: true });
   return r;
 }
 
@@ -34,5 +33,14 @@ describe('datasetQuery', () => {
     expect(() => datasetQuery(r, 'getBill', { id: '999' })).toThrow(/not in the datasets/);
     expect(() => datasetQuery(r, 'getRollCall', { id: '1' })).toThrow(/not in the datasets/);
     expect(() => datasetQuery(r, 'getBillText', { id: '1' })).toThrow(/not answered/);
+  });
+  it('a session the folder names that is gone is never "no votes" and never "not in the datasets"', () => {
+    const g = root();
+    symlinkSync(join(g, 'gone'), join(g, 'TN-1000')); // the link stays when its session goes
+    symlinkSync(join(g, 'gone2'), join(g, 'WA-999'));
+    expect(() => datasetQuery(g, 'getSessionList', { state: 'TN' })).toThrow(/STOP/);
+    expect(() => datasetQuery(g, 'getSessionPeople', { id: '1000' })).toThrow(/STOP/);
+    expect(() => datasetQuery(g, 'getBill', { id: '999' })).toThrow(/cannot tell/);
+    expect(datasetQuery(g, 'getBill', { id: '501' }).bill.bill_number).toBe('HB10'); // what is here is still read
   });
 });

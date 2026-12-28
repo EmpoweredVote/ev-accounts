@@ -33,6 +33,7 @@ import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import pg from 'pg';
 import { flag, flags, hasFlag, loadBackendEnv } from '../lib/cliEnv.js';
+import { sessionFolders } from '../../src/lib/legiscan/sessionDoor.js';
 import {
   billKey, billsVerdict, parseLegiscanSeat, sponsorTotals, parseOurSeat, seatsAgree, seatText, type Chamber, type Seat,
 } from '../../src/lib/legiscanSeatCheck.js';
@@ -50,7 +51,7 @@ export interface Verdict { verdict: 'confirmed' | 'conflicts' | 'cannot tell'; m
 function readPeople(ds: string, st: string): { people: Map<number, LsRecord[]>; sessions: string[] } {
   const people = new Map<number, LsRecord[]>();
   const sessions: string[] = [];
-  for (const dir of globSync(join(ds, `${st}-*`))) {
+  for (const dir of sessionFolders(st, ds)) {
     const sid = Number(basename(dir).split('-').pop());
     if (!Number.isInteger(sid) || sid >= 900000) continue; // convert.py copies: made-up people ids
     const metaPath = join(dir, '.legiscan.json');

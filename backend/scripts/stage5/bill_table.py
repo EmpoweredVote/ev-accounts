@@ -101,6 +101,7 @@ import csv, glob, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, positional
 from _against import act_for_bill
+import _door
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STORE = os.path.normpath(os.path.join(HERE, '..', '..', 'data', 'source-store'))
@@ -586,7 +587,7 @@ def votes_on_disk(table, store, ids, ds, state):
     """Votes of in-scope people on a bill WITH a rung, whose bill has no roll call in the datasets on disk.
     Returns (misses {bill: (reason, {person ids}, {those with no other such vote at that rung on disk})}, votes examined, bill files indexed, (first year, last year) with a roll call)."""
     idx, years = {}, set()
-    for d in glob.glob(os.path.join(ds, f'{state.upper()}-*', '*', '*', 'bill')):
+    for d in _door.files(ds, state, '*', '*', 'bill'):
         for n in sorted(os.listdir(d)):
             m = re.match(r'([A-Z]+)0*(\d+)\.json$', n)
             if not m: continue
@@ -725,7 +726,7 @@ def main():
                 one_person.add(s5, pid, st, 'yes-both-sides-of-middle', fids, f"r{'/'.join(sorted({x.split()[1][1:] for x in lo}))}|Yes on {', '.join(lo)}",
                                f"r{'/'.join(sorted({x.split()[1][1:] for x in hi}))}|Yes on {', '.join(hi)}", 'bill_table',
                                keep_released=True)   # a person released for these same findings is not held again
-        vl, vcode, _ = votes_report(table, store, ids, ds, st) if st and os.path.isdir(ds) else (['votes: NOT CHECKED (no --ds/--state, and none found beside the table).'], 2, set())
+        vl, vcode, _ = votes_report(table, store, ids, ds, st) if st and (os.path.lexists(ds) or _door.homes(ds)) else (['votes: NOT CHECKED (no --ds/--state, and none found beside the table).'], 2, set())
         md += '\n## Votes with no roll call on disk\n\n' + '\n'.join(vl) + '\n'
         dest = opt('--out')
         if dest: open(dest, 'w').write(md)

@@ -6,7 +6,7 @@ from unittest import mock
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import legiscan_counted as lc  # noqa: E402
 
-ENV = {'DATABASE_URL': 'postgres://u:p@h:5432/db', 'LEGISCAN_API_KEY': 'k', 'LEGISCAN_CACHE': '/nonexistent-legiscan-cache'}
+ENV = {'DATABASE_URL': 'postgres://u:p@h:5432/db', 'LEGISCAN_API_KEY': 'k', 'LEGISCAN_CACHE': 'none'}
 
 
 class Fake:
@@ -130,6 +130,17 @@ class OurCopyFirst(unittest.TestCase):
             self.assertTrue(check(r), op)
             self.assertEqual(fake.urls, [], op)
             self.assertFalse(any('take_query' in s for s in fake.sql), op)
+
+    def test_a_session_we_hold_that_is_gone_stops_and_never_asks_legiscan(self):
+        # MI-2183 is in sessions.tsv and holds roll call 1729151 (rollcalls.gz). No storage here: it cannot come back.
+        for op, params in [('getRollCall', {'id': 1729151}), ('getSessionPeople', {'id': 2183}), ('getBill', {'id': 9001}), ('getRollCall', {'id': 99999999})]:
+            sent = []
+            with mock.patch.dict(os.environ, BILL_SESSIONS_ROOT=self.root + '/none', LEGISCAN_ENV_FILE='/nonexistent'), \
+                    mock.patch.object(Fake, 'urlopen', lambda *a, **k: sent.append(1)), \
+                    mock.patch.object(lc._door().mc, 'http', lambda *a: (0, b'')):
+                with self.assertRaises(SystemExit, msg=op) as cm:
+                    self.run_q(op, claim_rows='2183', **params)
+            self.assertRegex(str(cm.exception), 'not brought back|Open States'); self.assertEqual(sent, [], op)
 
     def test_control_what_we_do_not_hold_is_asked_of_legiscan(self):
         for op, params, rows in [('getRollCall', {'id': 7999}, '2214'), ('getSessionPeople', {'id': 9999}, '2214'),

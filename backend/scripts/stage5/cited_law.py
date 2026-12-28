@@ -132,6 +132,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the s
 from _args import opt, opts
 import bill_table
 import _cited_proof
+import _door
 from _cited_page import ALLOWED_HOSTS, ProofError, extract, fetch, host_ok, page_text
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -460,10 +461,10 @@ def bill_date_source(bill_id, ds_root, dates_tsv):
     (that file has exactly one text and no text date: the earliest history[].date, controller ruling R6), `--dates`
     (its row there); (None, None) when none gives one."""
     m = ID.match(bill_id)
-    if m and ds_root and os.path.isdir(ds_root):
+    if m and ds_root and (os.path.lexists(ds_root) or _door.homes(ds_root)):   # a topic with no ds folder has only --dates
         XX, typ, n = m.group(1), m.group(2), m.group(3)
         got, hist = [], []
-        for f in glob.glob(os.path.join(ds_root, f'{XX}-*', XX, '*', 'bill', f'{typ}*{n}.json')):
+        for f in _door.files(ds_root, XX, XX, '*', 'bill', f'{typ}*{n}.json'):
             try: b = json.load(open(f))['bill']
             except (OSError, ValueError, KeyError): continue
             if dataset_iid(b, XX) != bill_id: continue

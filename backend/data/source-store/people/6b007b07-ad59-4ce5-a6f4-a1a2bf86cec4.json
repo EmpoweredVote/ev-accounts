@@ -1,0 +1,28 @@
+{
+  "politician_id": "6b007b07-ad59-4ce5-a6f4-a1a2bf86cec4",
+  "sources": [
+    {
+      "url": "https://elections.alaska.gov/doc/oep/2026/TILTON,%20CATHY_%20Sen%20M_%20Eng_v2.pdf",
+      "kind": "own-words",
+      "topic_keys": [
+        "abortion"
+      ],
+      "useful": true,
+      "note": "Service in the Alaska House in 2020, when House Bill 302 was filed (its page prints surnames only): State Representative - 2015 to 2025",
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (who sat in the Alaska House in 2020)",
+        "fetched_at": "2026-12-28T03:15:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "office": "State House (AK)",
+      "start": "2015",
+      "end": "2025",
+      "precision": "year",
+      "source": "https://elections.alaska.gov/doc/oep/2026/TILTON,%20CATHY_%20Sen%20M_%20Eng_v2.pdf"
+    }
+  ]
+}
