@@ -65,8 +65,9 @@ export function wordsNotStored(r: { outcome: string; statement: boolean; reasoni
   // "That matches “…”" quotes our own answer, never the person.
   const quoted = [...(r.reasoning ?? '').replace(/\bmatch(?:es|ing)?\s+[“"][^”"]+[”"]/g, ' ').matchAll(/[“"]([^”"]+)[”"]/g)].map((m) => plain(m[1])).filter((q) => q.split(' ').length >= 3);
   const stored = r.snippets.map(plain);
-  // The first 40 characters: a stored passage may end before a long quotation does.
-  return quoted.length > 0 && !quoted.some((q) => stored.some((s) => s.includes(q.slice(0, 40).trim())));
+  // 40 characters from the start: a stored passage may end before a long quotation does. Or 40 from 20 on: it may start a word later.
+  const parts = (q: string) => [q.slice(0, 40).trim(), ...(q.length >= 60 ? [q.slice(20, 60).trim()] : [])];
+  return quoted.length > 0 && !quoted.some((q) => parts(q).some((w) => stored.some((s) => s.includes(w))));
 }
 
 /** What the page check's answer means here: null when nothing holds the topic open. `code` null: it could not run. */

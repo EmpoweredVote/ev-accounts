@@ -240,6 +240,16 @@ class T(unittest.TestCase):
         self.assertEqual(self.run_('check', '--topic', 'lamps').returncode, 1); self.assertEqual(self.run_('sync').returncode, 0)
         self.assertEqual({p['address'][len(self.u):]: p['usable'] for p in self.pages()}, {'/a': True, '/shut': False}); self.assertEqual(self.run_('check', '--topic', 'lamps').returncode, 0)
 
+    def test_a_working_copy_is_known_by_the_page_map_of_its_script(self):
+        """A search script writes pages/<hash of the address>.txt from pages the store already has (5,206 files, 2026-12-28)."""
+        import hashlib, page_scan, saved_pages
+        self.run_('save', '--url', self.u + '/a', '--topic', 'lamps', '--people', A); name = lambda u: hashlib.sha256(u.encode()).hexdigest()[:24]
+        go = lambda: page_scan.check(os.path.join(self.d, 'person-pages'), self.d, 'lamps', [], saved_pages.missing_lines, ps.FolderStore(self.store), '2026-01-01')
+        w = 's3-prep-lamps/stage5/w/'; self.file(w + f"pages/{name(self.u + '/a')}.txt", '200\nI will carry the lamp.'); self.assertEqual(go(), 1, 'no map: nobody knows the address')
+        self.file(w + 'pagemap.json', json.dumps({self.u + '/a': ['text', 'on file', 'x'], self.u + '/lost': ['text', 'allowed', 'y']})); self.assertEqual(go(), 0)
+        lost = self.file(w + f"pages/{name(self.u + '/lost')}.txt", '200\nA page the store never got.'); self.assertEqual(go(), 1, 'in the map, not in the store'); os.remove(lost)
+        self.file(w + 'pages/' + 'ab' * 12 + '.txt', '200\nNot in the map.'); self.assertEqual(go(), 1)
+
     def test_check_asks_for_its_own_topic_first(self):
         import page_scan, saved_pages; asked = []
         class S(ps.FolderStore):

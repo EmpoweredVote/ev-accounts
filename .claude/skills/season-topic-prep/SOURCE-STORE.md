@@ -191,6 +191,8 @@ a voter guide questionnaire asks about ten topics at once.
   opened; a finding there with another method fails CI. Run it (with `--people <file>`) before the commit of new findings.
 - **A topic does not close while a page is missing:** `npm run page -- check --topic <key>` exits 1 while a page waits, a list line
   is not in the store, or a new page file has no address. `check-explained.ts` runs it.
+  A script's working copies (`pages/<first 24 of sha256(address)>.txt`) pass when `pagemap.json` beside the folder lists the address and
+  the store has it.
   🔴 It looks at the pages we saved, never at the pages we **cite**: border-security closed with a clean check while 1,016 cited
   addresses had no copy, because a session had read them without `save` (2026-12-27). So before a topic closes, list and save those too:
 
