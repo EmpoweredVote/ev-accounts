@@ -317,6 +317,26 @@
           "sha256": "df1b1ac2f8111c79221e5b76d458fa76adb2d854e7500a1be062aa43c2f51c38"
         }
       }
+    },
+    {
+      "id": "94e8c19dc538ff336bba93acda84da8a328aad25fae77ea1560461762c72be68",
+      "kind": "own-words",
+      "url": "https://www.alfonsoforwisconsin.com/issues/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Instead of helping Americans at home, Washington poured billions of dollars into forever wars and foreign aid. Meanwhile, thousands of people are homeless and suffering in Wisconsin alone. Michael Alfonso will put America First, fix problems here, and stop wasteful foreign spending.",
+      "note": "Campaign website, issues page, as a candidate for the U.S. House. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.133Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -466,6 +486,21 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.214Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.133Z",
       "by": "source-collector"
     }
   ]

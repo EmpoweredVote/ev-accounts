@@ -338,6 +338,47 @@
         "fetched_at": "2026-12-28T16:02:10.534Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8f406db946f5a33b1c8612f4c3fd8920b84fff74ca02bde41c1d7e29b31186be",
+      "kind": "own-words",
+      "url": "https://www.kunc.org/politics/2026-04-13/colorados-homelessness-response-is-fragmented-a-new-bill-aims-to-fix-that",
+      "date": "2026-04-13",
+      "date_precision": "day",
+      "passage": "Folks from across different cities and localities should be able to come together, pool their resources, pool their expertise.",
+      "note": "Interview as a state representative and sponsor of House Bill 1202, which lets local governments form a joint body on homelessness.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.116Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b8f47b357e893bebc7a75bec163718e9b3509a04cdc04328beed8f63bf592064",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB25-1032",
+      "date": "2025-01-08",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "House Bill 25-1032 (2025), Colorado",
+      "note": "Prime sponsor, as a state representative. The title is \"Improving Infrastructure to Reduce Homelessness\". It did not pass.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.116Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -493,6 +534,22 @@
       ],
       "found": 5,
       "at": "2026-12-28T16:02:10.534Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://www.coloradocommunitymedia.com/archives/commerce-city/news/equity/article_ecb9cd78-8a60-5d6e-a822-8540c143e5b5.html Rep. Manny Rutinel on immigrant fears, tackling homelessness and how he’ll sharpen his efforts — and dance steps — in 2025 (the site asks our tools to stay out)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.116Z",
       "by": "source-collector"
     }
   ]

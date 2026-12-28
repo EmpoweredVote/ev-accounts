@@ -119,6 +119,48 @@
         "fetched_at": "2026-12-27T04:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fc6f6f48523d7c00cf6612a4f73b99470ea9e9ee2ab4b4909557a80011abe144",
+      "kind": "record",
+      "url": "https://gc.nh.gov/bill_status/legacy/bs2016/Roll_Calls/billstatus_rcdetails.aspx?vs=202&sy=2024&lb=H&eb=HB1199&sortoption=&txtsessionyear=2024&txtbillnumber=HB1199&ddlsponsors=&lsr=2449",
+      "date": "2024-04-11",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "House Bill 1199 (2024), New Hampshire: motion to postpone the bill indefinitely",
+      "note": "The motion passed 192 to 190, which ended the bill. The bill would have paid for advocates for homeless young people. A vote against the motion kept the bill alive.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.128Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b6213029141331c9240c6ba1fb63db552cc12c6c39604f606327740e5a3581f0",
+      "kind": "record",
+      "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=2508&sy=2024&sortoption=&txtsessionyear=2024&txtbillnumber=HB1544",
+      "date": "2024",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "House Bill 1544 (2024), New Hampshire",
+      "note": "One of the sponsors, as a state representative. The title is \"relative to indemnification for municipalities adopting policies to address homelessness\". The bill was sent to study.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.128Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -270,6 +312,21 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.128Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -72,6 +72,26 @@
           "sha256": "817fef9b44e1050ad6abe178fed9d019b4d3469267a6c78391d69f79529e0328"
         }
       }
+    },
+    {
+      "id": "b3950ac8760dc3b290eb3ec5e9eed1ff54aa24b7a19e950dacb1492b50b08933",
+      "kind": "own-words",
+      "url": "https://ashland.news/election-2026-denise-krause-faces-former-medford-chamber-ceo-brad-hicks-and-independent-candidate-clay-bearnson-in-oregon-senate-district-3-race/",
+      "date": "2026-10-10",
+      "date_precision": "day",
+      "passage": "I think we need to have a separate place for women to be safe.",
+      "note": "Said at an event as a candidate for the state senate, about a lawn in Ashland where homeless people may sleep at night.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.122Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -240,6 +260,21 @@
       ],
       "found": 1,
       "at": "2026-12-28T16:02:10.534Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.122Z",
       "by": "source-collector"
     }
   ]

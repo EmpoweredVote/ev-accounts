@@ -621,6 +621,26 @@
         "fetched_at": "2026-12-28T16:02:10.534Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b7dd18f24e2dc78f77716f2ec19d56a295b83542759469cd561e012d2d1a80c9",
+      "kind": "own-words",
+      "url": "https://www.azhousedemocrats.com/post/ld-4-senator-and-representative-support-scottsdale-effort-to-help-homeless-seniors-families",
+      "date": "2023-07-11",
+      "date_precision": "day",
+      "passage": "It's simple: this program is working but fails to play into the extremist narrative that our homeless population is dangerous and unworthy of investment. As elected officials, it is not our job to stand in the way of progress. The city has found a path forward that supports some of our most vulnerable and makes our society safer in the long run. I am excited to see the work these new funds make possible and look forward to supporting the city in this work.",
+      "note": "Statement as a state senator in support of a Scottsdale program that houses homeless older people and families in a hotel.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.122Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -817,6 +837,21 @@
       ],
       "found": 2,
       "at": "2026-12-28T16:02:10.534Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.122Z",
       "by": "source-collector"
     }
   ]

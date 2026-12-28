@@ -447,6 +447,86 @@
         "fetched_at": "2026-12-28T16:02:10.535Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "60369f19f974dc17aba43a6b7d7dee86d24cfa28d148d94b6fe8d8596a92ead4",
+      "kind": "own-words",
+      "url": "https://homeless.lacounty.gov/news/four-more-housing-developments/",
+      "date": "2021-12-07",
+      "date_precision": "day",
+      "passage": "Offering more affordable housing is the most effective way to combat our region’s homelessness crisis. Communities thrive when families are given opportunities to access an affordable home of their own.",
+      "note": "Statement as a Los Angeles County supervisor after the board gave $11 million to four affordable housing projects.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.117Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e946dbde2bb6a9c5792883f5ccde1085e126d2fbbb85f572775e93bd6aa255ed",
+      "kind": "own-words",
+      "url": "https://homeless.lacounty.gov/news/a-pathway-home-in-east-los-angeles/",
+      "date": "2025-03-07",
+      "date_precision": "day",
+      "passage": "The East Los Angeles Pathway Home operation focused on individuals living in unsafe, inoperable RVs, and encampments providing them not just with temporary shelter, but with the opportunity to regain stability and self-sufficiency. By offering safe, supportive housing and vital services, we are helping people take the crucial steps toward permanent housing and a brighter future, with dignity and respect every step of the way.",
+      "note": "Statement as a Los Angeles County supervisor on moving people from vehicles and camps to interim housing.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.117Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a4ac20da01c1b90e47e0480e53d9aebb06a00e7b2dd665995709bacb82b43bb1",
+      "kind": "own-words",
+      "url": "https://heysocal.com/2024/07/25/supervisor-solis-presents-2m-grant-to-el-monte-for-interim-housing",
+      "date": "2024-07-25",
+      "date_precision": "day",
+      "passage": "While some communities continue to push back against offering our most vulnerable a chance, the City of El Monte has been a leading partner in our fight to solve homelessness. To that end, I am proud to show my gratitude by providing the City of El Monte with $2 million to support operations and services at their two Homekey sites.",
+      "note": "Statement as a Los Angeles County supervisor on a grant of $2 million for two housing sites for homeless people in El Monte.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.117Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f33fe48be4eb6f931a928647ffd228b66aaec0ec9289b1ceee496b38ea103843",
+      "kind": "own-words",
+      "url": "https://prnewswire.com/news-releases/secretary-of-labor-to-chair-homelessness-council-hhs-secretary-vice-chair-112019384.html",
+      "date": "2010-12-16",
+      "date_precision": "day",
+      "passage": "I look forward to building upon Secretary Donovan's leadership of the council to promote the importance of interagency collaboration as we implement Opening Doors . The bottom line is that the best defense against homelessness is a job that pays. That is why the Department of Labor is leading efforts to prevent and end homelessness with job training and employment services for this underserved population.",
+      "note": "Statement as U.S. secretary of labor on being elected chair of the federal council on homelessness.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.117Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -624,6 +704,23 @@
       ],
       "found": 7,
       "at": "2026-12-28T16:02:10.535Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://hildalsolis.org/housing-and-homelessness/ Housing & Homelessness (the site asks our tools to stay out)",
+        "blocked: https://hildalsolis.org/los-angeles-county-moves-to-implement-task-force-recommendations-on-latino-homelessness/ los angeles county moves to implement task force recommendations on latino homelessness (the site asks our tools to stay out)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T17:20:16.117Z",
       "by": "source-collector"
     }
   ]

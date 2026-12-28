@@ -162,6 +162,46 @@
           "sha256": "45d3d4ec21e98d469afde99e51d87fdf61b5b12a6eed26f43a089f59e17cb7c4"
         }
       }
+    },
+    {
+      "id": "224e98342f6ba05a57a21c6e93c41ed50d3b53a8190798deae14f2f2c290875c",
+      "kind": "own-words",
+      "url": "https://iexaminer.org/representative-elect-kelabe-tewolde-heads-to-olympia-with-housing-and-a-public-health-response-in-little-saigon-on-his-agenda/",
+      "date": "2026-12-07",
+      "date_precision": "day",
+      "passage": "I think what we need to have is a public health approach to it,",
+      "note": "Interview as representative-elect, on people with addiction and homeless people at a street corner in Seattle. The article adds that this would mean bringing services to people.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.122Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c844728bb3589dea1e684fa2ec36404118e4cb989c686e29fdbeb03ac0de7166",
+      "kind": "own-words",
+      "url": "https://iexaminer.org/representative-elect-kelabe-tewolde-heads-to-olympia-with-housing-and-a-public-health-response-in-little-saigon-on-his-agenda/",
+      "date": "2026-12-07",
+      "date_precision": "day",
+      "passage": "I’m not a police-first type of person,",
+      "note": "Same interview.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.122Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -365,6 +405,21 @@
       ],
       "found": 1,
       "at": "2026-12-28T16:02:10.532Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.122Z",
       "by": "source-collector"
     }
   ]

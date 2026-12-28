@@ -122,6 +122,26 @@
         "fetched_at": "2026-12-27T06:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fa7e7c1d1e0c011b2dde3b72bec5f89dfe7a3b29019bffd2f8a5467c35a8b84a",
+      "kind": "own-words",
+      "url": "https://mikeforok.com/faq/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Address homelessness at its root causes of drug addiction and mental illness with accountability, a massive expansion of treatment beds, and proven recovery programs that lead to independence.",
+      "note": "Campaign website, answer to \"Where does Mike stand on homelessness?\", as a candidate for governor. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.122Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -278,6 +298,21 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.197Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.122Z",
       "by": "source-collector"
     }
   ]

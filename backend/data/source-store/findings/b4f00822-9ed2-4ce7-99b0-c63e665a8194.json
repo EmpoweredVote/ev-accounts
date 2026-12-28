@@ -560,6 +560,46 @@
           "sha256": "22c5a829ea7c128726dadbcf941656719326eb3874e5ba55e90f7f300e9cfdcd"
         }
       }
+    },
+    {
+      "id": "d18f8e37dcc50adedc4f7b14a733cefc12d2fde7c36a8a8aa4dd8d780c5b18e2",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/politics/2026-10-29/meet-lakesha-womack-the-first-time-candidate-challenging-tim-moore",
+      "date": "2026-10-29",
+      "date_precision": "day",
+      "passage": "I can't preach about the hungry if I'm not willing to advocate for policies that will eradicate poverty. I can't preach about people being homeless if I'm not willing to advocate for policies that will actually solve that.",
+      "note": "Radio interview, as a candidate for the U.S. House.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.126Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4712ec437de9a62b6b1947071c476486c955cdd0b75bbd70d7791e95e77b6354",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/lakesha-womack-democratic-candidate-for-ncs-14th-congressional-district-5dyxti/",
+      "date": "2026-08-31",
+      "date_precision": "day",
+      "passage": "I am in conversation with state candidates to talk about how can we solve this issue in the long term to make sure that all of our schools are fully funded and that we don't have unhoused students who are worried about food security as well as where they're gonna live.",
+      "note": "Television interview, as a candidate for the U.S. House, on schools and students without a home.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.126Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -721,6 +761,22 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.204Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://www.wunc.org/2026-12-08/lakesha-womack-from-housing-insecure-to-the-u-s-house © 2026 WUNC News (the site asks our tools to stay out)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.126Z",
       "by": "source-collector"
     }
   ]

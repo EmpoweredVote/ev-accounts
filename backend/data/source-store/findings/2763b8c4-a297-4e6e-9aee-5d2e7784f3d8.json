@@ -493,6 +493,27 @@
           "sha256": "4f1c6fbc27a701d412f59c72e0f5389d444a96b99eabaf80d018dfb1a9e39f21"
         }
       }
+    },
+    {
+      "id": "918a3474e0791b0db17cadff936a1790f5f40c34a9ba0a4dfaf9da09889e3f50",
+      "kind": "record",
+      "url": "https://www.ilga.gov/Documents/legislation/votehistory/98/senate/09800SB1210_05282013_001000C.pdf",
+      "date": "2013-05-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 1210 (2013), Illinois: Senate concurrence",
+      "note": "Passed 48 to 7. The act, a bill of rights for homeless people, says that a person may not lose rights for being homeless, such as moving freely in public places.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.132Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -648,6 +669,22 @@
       ],
       "found": 1,
       "at": "2026-12-28T16:02:10.533Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://www.accessliving.org/wp-content/uploads/2026/02/Biss_Candidate_Questionnaire.pdf Biss Candidate Questionnaire (the site asks our tools to stay out)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.132Z",
       "by": "source-collector"
     }
   ]

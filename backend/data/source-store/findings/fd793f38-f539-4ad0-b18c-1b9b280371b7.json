@@ -138,6 +138,26 @@
           "sha256": "9be1487f5214a6ca0ed89cfcf3e5b1e499e8d66117a2af86ebbd29fa4eef2325"
         }
       }
+    },
+    {
+      "id": "63c9a4b2c0a0eeb4ecd6ea5d172fee7459a69968aab0de1eca4903fe15a64061",
+      "kind": "own-words",
+      "url": "https://mullockforcongress.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "End veteran homelessness in South Jersey",
+      "note": "Campaign website, part on veterans, in a list of aims, as a candidate for the U.S. House. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.116Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -305,6 +325,21 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.189Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.116Z",
       "by": "source-collector"
     }
   ]

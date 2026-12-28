@@ -929,6 +929,66 @@
         "fetched_at": "2026-12-28T16:02:10.535Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "db059b56cc3236869615d16c27bd656f9d1228c261db00ca601231c0d8a929c4",
+      "kind": "own-words",
+      "url": "https://www.cityofsacramento.gov/content/dam/portal/clerk/Elections/2024-Election-Documents/Candidates/Richard-Pan-Candidate-Worksheet---Website.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "As Mayor, I will bring my experience as a physician and public health expert to tackle homelessness with a results first approach that includes housing, prevention, treatment, and enforcement.",
+      "note": "Candidate statement for mayor of Sacramento.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.131Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dee5c3a745a57773604c5465df21592b497adf3b74f147892403e2f0706fa149",
+      "kind": "own-words",
+      "url": "https://www.capradio.org/articles/2024/02/28/sacramento-mayoral-candidate-profile-former-state-senator-dr-richard-pan/",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "passage": "That is certainly one thing we can draw on to keep people housed, instead of having them on the street,",
+      "note": "Interview as a candidate for mayor of Sacramento, on a state program that helps people keep or find a home.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.131Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bc055421a1aeb5872b45e4c22126e70078bad7f65818b54cb4a00d8811e46550",
+      "kind": "own-words",
+      "url": "https://californialocal.com/localnews/sacramento/ca/article/show/46119-dr-richard-pan-running-for-mayor/",
+      "date": "2023-08-05",
+      "date_precision": "day",
+      "passage": "But what we first got to do is try to keep people from becoming homeless, because that makes the situation a lot worse.",
+      "note": "Interview as a candidate for mayor of Sacramento.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.131Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1114,6 +1174,21 @@
       ],
       "found": 10,
       "at": "2026-12-28T16:02:10.535Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 3,
+      "at": "2026-12-28T17:20:16.131Z",
       "by": "source-collector"
     }
   ]

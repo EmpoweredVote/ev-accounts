@@ -280,6 +280,86 @@
           "sha256": "8146ec9d42c8ece50fc7e83de489b7383cb388e77a6b2f15324999f96a6197f6"
         }
       }
+    },
+    {
+      "id": "3e3b5a5714537f282e0aa4c4f2b16e9b3d76d5aace5b666568d02da6fd2f3585",
+      "kind": "own-words",
+      "url": "https://clairevaldezforcongress.com/issues/memo/housing",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Claire supports a Housing First model that treats housing as the first step toward stability, not a reward that must be earned. She will fight to dramatically expand permanent supportive housing and ensure people experiencing homelessness can access stable housing quickly and without unnecessary barriers.",
+      "note": "Campaign website, housing page, as a candidate for the U.S. House. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.131Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0b4385f9d2b60f52623b270ddce0239a21d669ad2b88d497a4aec6b3bc75a80d",
+      "kind": "own-words",
+      "url": "https://clairevaldezforcongress.com/issues/memo/housing",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Claire will fight to fully fund vouchers so every qualifying household gets the support they need to stay housed, protect mixed-status families from being pushed out of housing programs, and crack down on landlords who illegally discriminate against voucher holders.",
+      "note": "Campaign website, housing page, as a candidate for the U.S. House. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.131Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5627c2f2271856f080c459e2780de7e6af25e69f70a60572fb1aa04a59fffc36",
+      "kind": "own-words",
+      "url": "https://clairevaldezforcongress.com/issues/memo/housing",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "In the richest country in the world, nobody should be forced to sleep on the street because they cannot afford housing – and nobody should be fined, arrested, or have their belongings seized for having nowhere to go.",
+      "note": "Campaign website, housing page, as a candidate for the U.S. House. The page has no date. From the part on camping bans and clearing of camps.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.131Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "68af2953dd97be11ca85b8d9185c09ffc6a9dcca28acf7391567e25bd14c8461",
+      "kind": "own-words",
+      "url": "https://thetenant.org/district-37-claire-valdez/",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "passage": "I support the Housing Access Voucher Program to help tenants who are at risk of eviction or those who are experiencing homelessness find stable housing.",
+      "note": "Answer to a questionnaire of a tenants’ newspaper as a candidate for the state assembly.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.131Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -446,6 +526,23 @@
       ],
       "found": 2,
       "at": "2026-12-28T16:02:10.534Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://bushwickdaily.com/community/claire-valdez-assembly-housing-crisis-opinion/ Albany Can Solve The Housing Crisis, Says Claire Valdez (the site refused our request)",
+        "blocked: https://www.nysenate.gov/legislation/bills/2025/A1704 New York Housing Access Voucher bill A1704 (2025) (the site refused our request)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T17:20:16.131Z",
       "by": "source-collector"
     }
   ],

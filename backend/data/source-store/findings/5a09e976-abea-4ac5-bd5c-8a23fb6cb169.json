@@ -243,6 +243,46 @@
           "sha256": "934eca795f1ddc070e2cf3d7426d00c9f8b5fd37855025a829e0be19c409b1f8"
         }
       }
+    },
+    {
+      "id": "9af64b407fc278db2f23636372c85079f1687ba773037ff0902372086e3e728e",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/will-mbah-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I also support stronger inclusionary zoning policies, protections against eviction and discrimination, and investments in supportive housing and homelessness prevention.",
+      "note": "Answer in the 2026 questionnaire of Progressive Massachusetts, as a candidate for the state house, on housing. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.126Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5df5eebe4efd121e13e7d63be872e7f4160971bed234316872e790d6d4b45b85",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/will-mbah-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "once elected I helped lead the effort to create Somerville’s Office of Housing Stability. That office works to support tenants facing eviction, connect residents to housing resources and legal assistance, provide housing navigation services, and help stabilize vulnerable households at risk of displacement.",
+      "note": "Answer in the 2026 questionnaire of Progressive Massachusetts, as a candidate for the state house, on work as a member of the Somerville City Council. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.126Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -420,6 +460,21 @@
       ],
       "found": 3,
       "at": "2026-12-28T16:02:10.533Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.126Z",
       "by": "source-collector"
     }
   ]
