@@ -218,7 +218,8 @@ a voter guide questionnaire asks about ten topics at once.
   searched and cost tokens at every look. Files stay in the topic's research folder, never in the repo: the repo is public,
   and the pages belong to others.
 - **Then hand it over:** `npm run page -- save --manifest <tsv>` (columns `file url people topic how date`). Name
-  **everybody** the page speaks for, by id: all signers of a letter, all candidates of a questionnaire.
+  **everybody** the page speaks for, by id: all signers of a letter, all candidates of a questionnaire. The command prints
+  `FOR <file> <names>`: read the names. An id of another candidate in the same pamphlet passes every other check (2026-12-28).
 - **Store what the page answers on every topic**, not only yours: one finding per answer, with that topic's key. Leave the
   coding to that topic.
 - Pages that older scripts saved came in with the scan in `.planning/research/person-pages` (its README), then
