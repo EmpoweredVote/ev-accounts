@@ -1275,6 +1275,11 @@ names a placed person with no stored quote. Run it again after any repair that r
 `WORDS NOT STORED` (not a fault, exit code unchanged) names a person placed on their own words whose stored quotes hold none of the words the
 explanation quotes: the page prints the name far from the words, so the run stored the header or footer that ties the page to them (19 of 53
 people on education-library-books, 2026-12-27). Replace those rows with the exact words from the cited page, in one transaction on the draft season.
+🔴 The cause is the verifier's name rule: a passage with no name within 500 characters gets `name_not_present`, and the approval leaves it out, together
+with its address when no other passage of that page passes (290 people in eight topics, 2026-12-28). Do not loosen the rule: it keeps out another person's words.
+The approval prints the same `WORDS NOT STORED` line with the page and the reason. Read that line after each write and store the words then. If the address was
+left out too, add it at the END of the sources, because the text counts them as [1], [2]. A survey statement goes in only together with the person's answer:
+alone it reads as the opposite. No text comes from a copy marked not usable; an approved finding whose passage we linked to its copy may be used.
 The same happens to everyone placed on a **paper they signed**: the run stores the list of names (299 people on 2020-election, 2026-12-28). Add the
 paper's words once per paper by script and keep the row with the names. Cut from the right place on the page: the first hit was another
 state's certificate in a file of five, and another candidate's answer to the same question in a questionnaire. A bill's page often

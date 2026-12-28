@@ -943,6 +943,40 @@ describe('validStoredSpan (I6)', () => {
   });
 });
 
+describe('resolveResearchReview — quoted words that the approval drops (DE-338)', () => {
+  // The verifier found the quoted words on the page, but no name beside them: only the header row is published.
+  const QUOTE = 'a photo ID should be shown by every voter at every election';
+  const reviewRow = (over: Record<string, unknown> = {}) => ({
+    id: 'rev-w', batch_id: 'batch-w', politician_id: 'p1', full_name_raw: 'Jane Doe', topic_id: 't1', topic_key: 'voting-rights',
+    proposed_value: 3, proposed_reasoning: `Jane Doe wrote: "${QUOTE}".`, evidence_type: 'statement',
+    evidence: [{ url: 'https://a.example', snippets: [
+      { snippet_index: 0, snippet: FULL_SNIPPET, verdict: 'verified', matched_span: SPAN },
+      { snippet_index: 1, snippet: `I think ${QUOTE}, and I said so.`, verdict: 'name_not_present' },
+    ] }],
+    verified_source_count: 1, threshold: 1, status: 'pending', re_research_attempted: false, created_at: '2026-12-28T00:00:00Z', ...over,
+  });
+  const run = async (over: Record<string, unknown> = {}) => {
+    mockQuery.mockClear(); mockClientQuery.mockClear();
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    try {
+      const { resolveResearchReview } = await import('./researchEvidenceService.js');
+      mockQuery.mockResolvedValueOnce({ rows: [reviewRow(over)] });
+      await resolveResearchReview('rev-w', 'editor-1');
+      return warn.mock.calls.map((c) => String(c[0])).filter((l) => l.includes('WORDS NOT STORED'));
+    } finally { warn.mockRestore(); }
+  };
+  it('names the person, the page and the reason', async () => {
+    const said = await run();
+    expect(said).toHaveLength(1);
+    expect(said[0]).toMatch(/Jane Doe.*voting-rights.*https:\/\/a\.example \(name_not_present\)/s);
+  });
+  it('is silent when the words are published, for a vote, and for a blank', async () => {
+    expect(await run({ proposed_reasoning: `Jane Doe: "${SPAN}".` })).toEqual([]);
+    expect(await run({ evidence_type: 'record' })).toEqual([]);
+    expect(await run({ proposed_value: 0, proposed_blank_reason: 'no-evidence' })).toEqual([]);
+  });
+});
+
 describe('resolveResearchReview — coder-pipeline rows: source dates (CA_0301) and evidence tier (CA_0300)', () => {
   const coderRow = (over: Record<string, unknown> = {}) => ({
     id: 'rev-2', batch_id: 'batch-2', politician_id: 'p1', full_name_raw: 'Jane Doe', topic_id: 't1',
