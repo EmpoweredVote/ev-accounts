@@ -247,6 +247,56 @@
         "fetched_at": "2026-12-26T22:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "130d2f3959b226f19d4057279af4b408bafc78ec947e1f092af5081da45f93d2",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House S. 2726 On passing to be engrossed, as amended",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House S. 2726 On passing to be engrossed, as amended, 2026-06-10: yea (tally 153–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "444612ee264e1aef8d8bdf238d752e195a10279e882a43d3ed37e33a3f597fa7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House Enacted - 156 YEAS to 1 NAYS",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House Enacted - 156 YEAS to 1 NAYS, 2026-07-31: yea (tally 151–1); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

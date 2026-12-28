@@ -241,6 +241,30 @@
           "sha256": "f2e0a4fdd3b14c6d71e1ba636abcff797a18c648e996600b8ba8556f00cc8bf9"
         }
       }
+    },
+    {
+      "id": "a4050b23515653c57f2c127887f52344dd758108a21d5c66ab03c570c57a550f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H3594",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MA-H-3594-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

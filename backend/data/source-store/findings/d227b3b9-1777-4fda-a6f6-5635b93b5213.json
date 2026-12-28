@@ -620,6 +620,56 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b1c324ed3de709f50b1762b5752ee18bb7ec0ec0297d50fcd17bbb37a8842102",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb58/",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-58-2021",
+      "act": "yea",
+      "motion": "Conference Committee Report was adopted;",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KS House, Conference Committee Report was adopted;, 2022-04-01: yea (tally 67–46); census gate: none.",
+      "subjects": [
+        "parents' bill of rights; challenges to school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "303f91b292457fa4d48a7efb59e5f4ebe46ae4e10f56f4cc493a4e7328cf7d75",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb58/",
+      "date": "2022-04-28",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-58-2021",
+      "act": "yea",
+      "motion": "Motion to override veto failed; Veto sustained;",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KS House, Motion to override veto failed; Veto sustained;, 2022-04-28: yea (tally 72–50); census gate: none.",
+      "subjects": [
+        "parents' bill of rights; challenges to school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

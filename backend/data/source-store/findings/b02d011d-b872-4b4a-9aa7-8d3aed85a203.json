@@ -314,6 +314,55 @@
           "sha256": "77c51cf7587c76f6ba79088598c2c6b1fa1677dffd52e285265ba6667a4a2fb9"
         }
       }
+    },
+    {
+      "id": "b89e040e97bd3989544ae107f9ab9f8df5f2eeb274d63a4b39755906bc5954a2",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=441",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MO-SB-276-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "sexual material in school digital library catalogs"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bbd17344b596f39ea858306e0bf5a2279348ce5cb491045e06e1cab241a7c441",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/22info/BTS_Web/Bill.aspx?SessionType=R&BillID=71259740",
+      "date": "2022-05-12",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-775-2022",
+      "act": "yea",
+      "motion": "House: SB 775 BILLS IN CONFERENCE",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MO House, House: SB 775 BILLS IN CONFERENCE, 2022-05-12: yea (tally 141–0); census gate: near-unanimous.",
+      "subjects": [
+        "explicit sexual material given to students, in a wide law on courts and crime"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

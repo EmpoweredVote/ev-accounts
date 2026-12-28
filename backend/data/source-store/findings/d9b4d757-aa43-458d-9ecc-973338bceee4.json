@@ -172,6 +172,31 @@
           "sha256": "7e33f66bce278e62c6cad70da3e279d8450bd2b6b88ffa2dc34b8fc0b23981af"
         }
       }
+    },
+    {
+      "id": "946838b5b5447bdd542ad9fe92d1c73b44b3418a8434b1eb18e3a5a76f6e4ec3",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-17",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "signed",
+      "motion": "Governor approval",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: signed by the governor on 2024-05-17.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the bill's own history in the legislature data set on disk (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
