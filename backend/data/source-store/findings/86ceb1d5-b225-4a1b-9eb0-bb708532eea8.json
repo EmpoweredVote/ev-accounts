@@ -68,6 +68,68 @@
         "fetched_at": "2026-12-24T12:50:28Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "08ce19249581adb792e47061d08d21527b8634bf8145db14d99ea0fa3570306f",
+      "kind": "own-words",
+      "url": "https://californiainsider.com/news/huntington-beach-reaffirms-constitutional-rights-after-feud-among-election-rivals-5664290",
+      "date": "2025-03",
+      "date_precision": "month",
+      "passage": "This is normalizing adults bathing nude with children. This is a pedophile’s dream,",
+      "note": "California Insider/NTD report of Williams's remarks at a March 19 Huntington Beach council meeting about the book \"The Big Bath House\" in a city library's children's section; as council member.",
+      "subjects": [
+        "library books",
+        "children's section"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-27T02:39:43.488Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "616a5e3d850f230f8570b1256e71a75a6dde746984444d08c3d68e4547b24b92",
+      "kind": "own-words",
+      "url": "https://laist.com/news/politics/huntington-beach-library-censorship",
+      "date": "2025-07-21",
+      "date_precision": "day",
+      "passage": "I think that we all believe in censorship to some degree. And I guess the question is, where's that threshold?",
+      "note": "LAist interview quote, asked whether Huntington Beach's library book restriction efforts are censorship; as council member.",
+      "subjects": [
+        "school library books",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-28T11:25:54.667Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "879860eeabeccf339d358b0dc75ecaee12a63cf088baf273808e2b4f16b99ed3",
+      "kind": "own-words",
+      "url": "https://laist.com/news/politics/huntington-beach-library-censorship",
+      "date": "2025-07-21",
+      "date_precision": "day",
+      "passage": "The people have spoken,",
+      "note": "LAist phone interview quote after the June 2025 special election repealing the library book review board; as council member.",
+      "subjects": [
+        "library book review board"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-28T11:25:54.667Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -172,6 +234,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chad Williams\" Huntington Beach California candidate questionnaire library book bans: finished",
+        "4 pages listed, 3 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
     }
   ]
 }

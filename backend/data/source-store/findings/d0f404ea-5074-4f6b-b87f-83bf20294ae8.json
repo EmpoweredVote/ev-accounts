@@ -456,6 +456,49 @@
           "sha256": "38a7a8f11ddadf2b83a0d3a1b70ceee4511bf55c4fc7d29f9504060ec276c819"
         }
       }
+    },
+    {
+      "id": "2fac9a498d9b7a2d4cb3e14ca0ca73af4cc647bbe1cc290382701a0cd57e80f1",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/pressrelease/senator-agard-statement-on-republicans-continued-book-banning-and-censorship-efforts/",
+      "date": "2023-11-28",
+      "date_precision": "day",
+      "passage": "How hypocritical that Wisconsin Republicans, the party of ‘small government’, want to ban books and know what every individual is checking out from the library. This Orwellian inspired overreach is chilling and intimidates our librarians and educators under the facade of parental rights. Senate Democrats do not support these GOP efforts to stifle learning and limit access to information.",
+      "note": "Press release statement carried by Urban Milwaukee, as state Senate leader, on bills about library checkout notices and book bans.",
+      "subjects": [
+        "book bans",
+        "school library books",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-28T11:47:38.365Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b0fad2bf028089ec92f17b9bae526a0c26d8faab4a788893d06fbde5abef01c1",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/pressrelease/senator-agard-statement-on-republicans-continued-book-banning-and-censorship-efforts/",
+      "date": "2023-11-28",
+      "date_precision": "day",
+      "passage": "Parents in Wisconsin already have the ability to see what their child is checking out from the library—but this proposed legislation would discourage kids from exploring all the perspectives and stories that a library has to offer.",
+      "note": "Press release statement carried by Urban Milwaukee, as state Senate leader, on SB597 and SB598 (parent notice of library checkouts).",
+      "subjects": [
+        "parents' notice of checkouts",
+        "library access"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-28T11:47:38.365Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -558,6 +601,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Melissa Agard\" Dane County Wisconsin candidate questionnaire library book bans: finished",
+        "12 pages listed, 6 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
     }
   ]
 }

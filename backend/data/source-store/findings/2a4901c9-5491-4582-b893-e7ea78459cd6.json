@@ -68,6 +68,28 @@
           "sha256": "2c2c854df39c0225c0261708a119f3f2397567226ac26de7978d3c534a69d87e"
         }
       }
+    },
+    {
+      "id": "0acd7170c09a206ea799999cdcb880c2a8f70668c2c423290267ed05602a31a2",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/leon-county-superintendent-of-schools-candidate-forum-june-272024-srkgjw",
+      "date": "2024-06-27",
+      "date_precision": "day",
+      "passage": "WE HAVE OVER 400,000 TITLES IN OUR MEDIA CENTERS, WHICH IS A LOT. FROM TIME TO TIME WE WILL COME ACROSS A BOOK THAT HAS BEEN DONATED THAT MAY BE AGE INAPPROPRIATE FOR STUDENTS AND IF WE COME ACROSS THOSE BOOKS WE WILL REMOVE THEM. ALL I ASK IS IF YOU HAVE A LIST, DON'T MAKE POLITICAL THEATER OUT OF THIS. WE HAVE A COMMITTEE THAT EVALUATES THEM COMPRISED OF PROFESSIONAL MEDIA SPECIALISTS AND IF THERE ARE MATERIALS THAT ARE INAPPROPRIATE, WE WILL HAVE THEM REMOVED.",
+      "note": "PBS/WFSU Leon County superintendent candidate forum, answering whether Hanna's administration removed books from school libraries; as superintendent and candidate.",
+      "subjects": [
+        "school library books",
+        "book removal",
+        "book review committee"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-28T05:50:03.428Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -156,6 +178,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rocky Hanna\" Leon County Florida candidate questionnaire library book bans: finished",
+        "5 pages listed, 4 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
     }
   ]
 }

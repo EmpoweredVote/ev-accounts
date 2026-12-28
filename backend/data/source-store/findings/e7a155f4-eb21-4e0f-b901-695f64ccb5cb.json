@@ -114,6 +114,28 @@
         "fetched_at": "2026-12-22T23:40:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "eff22ce0e71042f7c230b77ba432ee63b2482837163a5eb85ef7af981d080e2f",
+      "kind": "own-words",
+      "url": "https://www.prideatthepier.org/huntington-beach-2026",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "passage": "I implore everyone to look up the book \"Let's Talk About It.\" This book is currently in the “Young Adults” section of the Library which is accessible to 13-year-olds. A “Young Adult” is 18, 19, 20 years of age, not 13. You are either an 18-year-old+ adult or you are a child, kid, minor. This book “Let’s Talk About It” has hardcore, graphic images of sexual intercourse that if these images were placed on a movie screen, a child could not view them without being accompanied by an adult because they are so sexually graphic. If they can't be seen on a movie screen by a child, kid, minor, why can they be seen at the Library without the consent of their parent or guardian?”",
+      "note": "May 14, 2025 Facebook post (quoted by Pride at the Pier) on Huntington Beach Measures A and B and a library book's access without parental consent, as council member.",
+      "subjects": [
+        "library books",
+        "parental consent",
+        "age limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-27T17:25:17.750Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -236,6 +258,22 @@
       "found": 0,
       "at": "2026-12-27T17:38:00Z",
       "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Casey McKeon\" Huntington Beach California candidate questionnaire library book bans: finished",
+        "2 pages listed, 0 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.libraryjournal.com/story/huntington-beach-agrees-to-postpone-library-materials-screening-proposal-restores-fy23-24-budget (NOT OPENED not readable)",
+        "blocked: https://inkl.com/news/gustavo-arellano-a-california-city-wants-to-keep-obscene-books-away-from-children-good-luck (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
     }
   ]
 }

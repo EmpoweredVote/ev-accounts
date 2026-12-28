@@ -48,6 +48,27 @@
           "sha256": "df6ef831ee2ddfa16a1e7bfe65a23094eb93b57c1e15acab30562af8df508056"
         }
       }
+    },
+    {
+      "id": "604ac033361c7a7a8ef39ac4c00cb0b3339510faa16c6cb8da11d2a2b52edf8b",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/emily-hardt-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of color. Would you oppose such book-banning efforts if they occurred in your city? YES / NO",
+      "note": "Marked answer in a Progressive Massachusetts candidate questionnaire: YES is highlighted on the original page (the text copy does not show the mark).",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-28T12:16:56.340Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -121,6 +142,20 @@
       "found": 1,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Emily Hardt\" Somerville Massachusetts candidate questionnaire library book bans: finished",
+        "4 pages listed, 4 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
     }
   ]
 }

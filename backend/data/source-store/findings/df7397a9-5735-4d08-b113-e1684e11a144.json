@@ -24,6 +24,27 @@
           "sha256": "6a3825c5a64e6e35e7e0e87c7b23901cefd9bb23d0e40325a8c330f0f94ccc19"
         }
       }
+    },
+    {
+      "id": "e9e6dd6f8fd001788998fb35dab8a233ecf609035e1392982d99d76a3ade7e39",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/zac-bears-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of color. Would you oppose such book-banning efforts if they occurred in your city? YES",
+      "note": "Progressive Massachusetts 2025 municipal candidate questionnaire, answer on opposing book-banning efforts in schools, as candidate.",
+      "subjects": [
+        "school book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-28T11:56:29.672Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -111,6 +132,20 @@
       "found": 0,
       "at": "2026-12-24T12:20:37.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Isaac Bears\" Medford Massachusetts candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
     }
   ]
 }

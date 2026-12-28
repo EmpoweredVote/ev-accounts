@@ -256,6 +256,13 @@ roll call whole with the Clerk's XML, then file the acts. Also:
 - **Read what the older seasons cite before you write "only No votes".** The first dry run lists it under "OLDER SEASON PLACED THEM": one candidate with 12 No votes had spoken about drilling in 2026 interviews.
 
 ### 3. Search, one unit at a time
+- 🔴 **A questionnaire can print YES / NO and mark the answer with a highlight.** The text copy drops the mark, so a reader reports "no
+  answer given". School library books step 18 (2026-12-28): four city officials had marked YES to the topic's own question. `saved_pages.py
+  save` now warns, and `find --out` lists such pages in `<out>.marks.tsv`. Render the page (`pdftoppm`), look, and write in the note that
+  the mark was seen on the original page.
+- **Open a group's own election pages, not only its sitemap.** The same step: the sitemap listed no questionnaire, but the group's page for
+  each election links them all. It gave two legislators whose one web search had found nothing. Match by first and last name, then
+  check the office on the paper: one address belonged to a namesake in another city.
 
 🔴 **Look in the pages already saved for every topic before the first search** (`npm run page -- find`,
 [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). It takes no model call.

@@ -499,6 +499,56 @@
           "sha256": "173a70a2ed79a5c6a44b92147b524b5bf0b6d9b01387be9f6ff3842dfcb22d10"
         }
       }
+    },
+    {
+      "id": "1cfbd1deb094841f6915b0450354ef51e241a3f8bc25b2f3b46adb955a5aecbf",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2024/bills/static/HB0029.html",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-29-2024",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2024-01-30: yea (tally 51–16); census gate: none. The vote was on an earlier version than the final text.",
+      "subjects": [
+        "sensitive materials in schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 18)",
+        "fetched_at": "2026-12-28T11:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9d92f1a85a617e60d8cfc91596bc76118ff0c14be39ca9219e5cd002727e8129",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2024/bills/static/HB0029.html",
+      "date": "2024-02-21",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-29-2024",
+      "act": "nay",
+      "motion": "House House Conference Committee - Final Passage",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "UT House, House House Conference Committee - Final Passage, 2024-02-21: nay (tally 52–18); census gate: none.",
+      "subjects": [
+        "sensitive materials in schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 18)",
+        "fetched_at": "2026-12-28T11:50:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -573,6 +623,22 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Marsha Judkins\" Provo Utah candidate questionnaire library book bans: finished",
+        "13 pages listed, 7 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/57828/race/15817/election/967 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57828/race/15817/election/882 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
     }
   ]
 }

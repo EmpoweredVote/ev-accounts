@@ -201,6 +201,81 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "208d4f30dbf8dd8970e55aa4eaa0b354221612efbced77eb4c91356c84565513",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1447-2023",
+      "act": "nay",
+      "motion": "Senate - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN Senate, Senate - Rules Suspended. Conference Committee Report 1, 2023-04-27: nay (tally 39–10); census gate: none.",
+      "subjects": [
+        "obscene matter and removal requests in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 18)",
+        "fetched_at": "2026-12-28T11:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bb05fee0be38881fd9e16a530879b901e690bc98ae748abcca3e27d8d89039a7",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/senate/17",
+      "date": "2022-02-01",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-17-2022",
+      "act": "nay",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2022-02-01: nay (tally 34–15); census gate: none.",
+      "subjects": [
+        "material harmful to minors in schools and libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 18)",
+        "fetched_at": "2026-12-28T11:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "86896c94be21c1ef274a6240968c9971124481df14da5ecf5338de61edc4132b",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2021/bills/senate/288",
+      "date": "2021-02-17",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-288-2021",
+      "act": "nay",
+      "motion": "Senate - Committee Vote",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN Senate committee, Senate - Committee Vote, 2021-02-17: nay (tally 7–6); census gate: none.",
+      "subjects": [
+        "material harmful to minors in schools and libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 18)",
+        "fetched_at": "2026-12-28T11:50:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -290,6 +365,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Eddie Melton\" Gary Indiana candidate questionnaire library book bans: finished",
+        "11 pages listed, 7 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
     }
   ]
 }

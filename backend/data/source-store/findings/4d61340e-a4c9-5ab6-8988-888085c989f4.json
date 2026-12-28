@@ -48,6 +48,27 @@
           "sha256": "df319839106784531495c2119728061c9762d039f2e47ab1e6677478f9e287ad"
         }
       }
+    },
+    {
+      "id": "4cd71ac24339bdf8e4034d8139ba6182f9086607368be5ef9d2e13b5c2ec7a7c",
+      "kind": "own-words",
+      "url": "https://www.voteamydrake.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Standing with parents when our local library displayed obscene materials in the children’s section",
+      "note": "Campaign issues site, list of what Drake has done in office on a local library's children's section.",
+      "subjects": [
+        "public library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-26T20:25:31.534Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -150,6 +171,21 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amy Drake\" St. Joseph County Indiana candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://news.yahoo.com/viewpoint-libertarian-perspective-library-debate-101022246.html?fr=sycsrp_catchall (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
     }
   ]
 }

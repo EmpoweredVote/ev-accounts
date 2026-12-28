@@ -1,6 +1,28 @@
 {
   "politician_id": "c0ba9af7-714c-44c7-a3e4-abf735fb0ad9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a697c7db57cead07d75b6ddbfbeb820e8b5ba5b95b343ee0f1ff6d20e04308b7",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/nicole-mcclain-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of color. Would you oppose such book-banning efforts if they occurred in your city? YES / NO",
+      "note": "Marked answer in a Progressive Massachusetts candidate questionnaire: YES is highlighted on the original page (the text copy does not show the mark).",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 18 search",
+        "fetched_at": "2026-12-28T12:16:49.639Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -101,6 +123,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Nicole McClain\" Lynn Massachusetts candidate questionnaire library book bans: finished",
+        "5 pages listed, 5 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
     }
   ]
 }
