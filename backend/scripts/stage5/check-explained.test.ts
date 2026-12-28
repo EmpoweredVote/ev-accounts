@@ -141,4 +141,10 @@ describe('wordsNotStored', () => {
     expect(wordsNotStored(row(['footer'], { reasoning: 'No quotation here.' }))).toBe(false);
     expect(wordsNotStored(row([]))).toBe(false);
   });
+  it('the answer the words match is not a quotation of the person (5 of 30 names on 2020-election were this, 2026-12-28)', () => {
+    const stored = ['When asked if Joe Biden won the election, Lee answered “no,” while Ray said “yes.”'];
+    expect(wordsNotStored(row(stored, { reasoning: 'Asked if Joe Biden won, Lee answered "no". That matches "The election was stolen from Donald Trump."' }))).toBe(false);
+    // the person's own words after it still count
+    expect(wordsNotStored(row(stored, { reasoning: 'That matches "The election was stolen." Lee also wrote "every ballot must be counted again".' }))).toBe(true);
+  });
 });
