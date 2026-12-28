@@ -67,6 +67,72 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0e3507eb1c88ac6f7c756a74ec6639fb40b90394d1bf3f4c6f5934fdc0732d67",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/139864",
+      "date": "2021-09-28",
+      "date_precision": "day",
+      "passage": "Hacer un llamado urgente al Presidente de Estados Unidos, Joseph Biden, para que detenga la deportación de miles de personas de nacionalidad haitiana y para que garantice la concesión de remedios encaminados a proveer un trato digno y humanitario [...] ofrezca alternativas humanitarias tales como: “permisos humanitarios” (paroles), regularización de condición migratoria y asilo a través del mecanismo de estatus temporero (Temporary Protected Status",
+      "instrument_id": "PR-RC-547-2021",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Resolution 547 (RC 547), in the author list of the Legislature's bill site. What it does: It asks the president to stop deporting thousands of Haitians and to offer them humanitarian options, asylum among them.",
+      "subjects": [
+        "asylum at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (border-security, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:33:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7e50bde1e12a7a529e2e687105193205e50a4f7419af68c5dbfedb5525429bde",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/126226",
+      "date": "2018-06-19",
+      "date_precision": "day",
+      "passage": "Se expresa el más fuerte y enérgico rechazo a las políticas migratorias xenofóbicas e inhumanas del Gobierno de los Estados Unidos y su Presidente, Donald J. Trump, las cuales han provocado la separación forzosa de más de 2,000 niños y niñas de sus madres y padres durante las pasadas seis semanas, así como el encierro de estos niños y niñas en instalaciones de tipo carcelario a través de los Estados Unidos",
+      "instrument_id": "PR-RC-1010-2018",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Resolution 1010 (RC 1010), in the author list of the Legislature's bill site. What it does: It rejects federal immigration policies that separated more than 2,000 children from their parents and held the children in jail-like places.",
+      "subjects": [
+        "asylum at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (border-security, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:33:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a13146b7ec14d9c609bf2d148a692cdafa145a5237026d066e39b19f168df67a",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/125339",
+      "date": "2017-01-30",
+      "date_precision": "day",
+      "passage": "exprese su más profundo rechazo a la aprobación por parte del presidente de Estados Unidos, Donald Trump de una Orden Ejecutiva firmada el 27 de enero de 2017, cuya implantación tendría efectos detrimentales para con la protección y promoción de derechos humanos fundamentales. Sección 2.-Se objeta el contenido de la Orden Ejecutiva de referencia, por considerarlo en su aplicación, generador de violaciones a normas de protección de derechos humanos y a estándares establecidos y aceptados por la comunidad internacional, para la protección de refugiados y asilados",
+      "instrument_id": "PR-RC-123-2017",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Resolution 123 (RC 123), in the author list of the Legislature's bill site. What it does: It rejects the president's order of January 27, 2017, and says the order breaks international standards that protect refugees and people with asylum.",
+      "subjects": [
+        "asylum at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (border-security, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:33:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -247,6 +313,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T15:33:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (border-security, 2026-12-28)"
     }
   ]
 }

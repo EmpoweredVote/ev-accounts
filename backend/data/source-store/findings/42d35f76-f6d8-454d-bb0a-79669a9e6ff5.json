@@ -22,6 +22,50 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b09a5565b8fead863187847d14fcb2c50eaa8b1fece58e7a851405dfbac5eb55",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/161244",
+      "date": "2026-05-15",
+      "date_precision": "day",
+      "passage": "Para enmendar el Artículo 2.09 de la Ley 168-2019, según enmendada, conocida como “Ley de Armas de Puerto Rico de 2020”, a los fines de disponer que constituirá fundamento para rehusar expedir una licencia de armas o revocar una licencia vigente el incumplimiento con la obligación de notificar a la Policía de Puerto Rico la venta, donación, traspaso o cesión de cualquier arma de fuego, o haber incurrido en conducta negligente en el manejo de un arma de fuego al apuntar imprudentemente o realizar disparos al aire; realizar enmiendas técnicas; facultar la reglamentación; y para otros fines relacionados.",
+      "instrument_id": "PR-PC-1280-2026",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 1280 (PC 1280), in the author list of the Legislature's bill site. What it does: The title says that not reporting a gun transfer, or reckless conduct with a gun, would be a reason to refuse or revoke a gun license.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ef14db99336fdd136641706270fe16f11d79a5064eaf50ead133589d6c4941c9",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/161090",
+      "date": "2026-04-30",
+      "date_precision": "day",
+      "passage": "Para añadir un nuevo inciso (g) al Artículo 2.07 de la Ley 168-2019, según enmendada, conocida como “Ley de Armas de Puerto Rico de 2020”, a los fines de reconocer y autorizar el uso de plataformas de simulación virtual, sistemas inmersivos, realidad aumentada o realidad virtual como un método alterno para cumplir, total o parcialmente, con el requisito de adiestramiento en el uso y manejo de armas de fuego; establecer los parámetros mínimos para su utilización; facultar al Superintendente de la Policía de Puerto Rico a reglamentar su implementación, certificación y supervisión; y para otros fines relacionados.",
+      "instrument_id": "PR-PC-1243-2026",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 1243 (PC 1243), in the author list of the Legislature's bill site. What it does: The title says virtual simulation could count toward the training for a gun license.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -199,6 +243,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
     }
   ]
 }

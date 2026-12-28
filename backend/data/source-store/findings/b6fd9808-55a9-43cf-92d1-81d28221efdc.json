@@ -1,6 +1,51 @@
 {
   "politician_id": "b6fd9808-55a9-43cf-92d1-81d28221efdc",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9ee314e241714fb4a52ca9f2ab62a4b123814ff39cca9d67fc0db4ad2822a58f",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/138523",
+      "date": "2021-04-28",
+      "date_precision": "day",
+      "passage": "el Departamento remitirá por medios electrónicos de manera rápida, accesible, segura y confidencial todo formulario de solicitud o renovación de la Licencia de Conducir o Tarjeta de Identificación a la Comisión Estatal de Elecciones [...] El proceso de inscripción se hará de manera automática y no requerirá de acción ulterior por parte de la persona solicitante",
+      "instrument_id": "PR-PC-691-2021",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 691 (PC 691), in the author list of the Legislature's bill site. What it does: It sends driver's license and ID card forms to the election commission, which registers people unless they say no.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:25:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "395fe462b3bb2d6b150cbaff41fcc3feb0c499a9d407f52d7281360c40ad2dce",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/141404",
+      "date": "2022-05-27",
+      "date_precision": "day",
+      "passage": "El Elector que no muestre una identificación válida autorizada por esta Ley [votará en el colegio de “Añadidos a Mano”.] deberá acudir a la JIP o a las Oficinas que la Comisión indique para obtener su Tarjeta de Identificación Electoral.",
+      "instrument_id": "PR-PC-1379-2022",
+      "act": "sponsor",
+      "note": "Co-author of Puerto Rico House Bill 1379 (2021-2024): named as \"Ferrer Santiago\" on the cover page of the bill as filed on 2022-05-27; the Legislature's bill site lists only the first two authors and \"Miembros PPD\". What it does: It changes many parts of the election code. A voter without a valid ID would have to go and get an election ID card.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:40:00Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -192,6 +237,34 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter identification"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:25:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter identification"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:40:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)"
     }
   ]
 }

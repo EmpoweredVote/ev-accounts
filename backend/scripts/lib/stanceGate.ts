@@ -233,7 +233,8 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   /\bO-\d{4,5}\b/,
   /\bR-\d{5,6}\b/,
   /\bProposition [A-Z0-9]{1,3}\b/,
-  /(?<![A-Za-z]\.)\bS\.?\s?\d{1,4}\b/,
+  // Not the "S. 693" inside Puerto Rico's "P. del S. 693", which is a bill of its own Senate (2026-12-28).
+  /(?<![A-Za-z]\.)(?<!\bdel )\bS\.?\s?\d{1,4}\b/,
   // South Carolina (2026-11-10): House bills are four-digit and printed bare — "H 3003" in prose, "H. 3003"
   // in the journals, "H3003" in a LegiScan line. All three canonicalize to "h3003". Four digits only, so a
   // stray "H 12" is never read as a bill.
@@ -274,6 +275,11 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // vote line (329 instrument-not-cited). canonicalizeInstrumentId drops the year: "HB23-1219" is "hb1219".
   // A coder may write it with a space, "SB 25-003" (co-01): read the same.
   /\b(?:HB|SB|HCR|SCR|HJR|SJR|HR|SR) ?\d{2}[AB]?-\d{3,4}\b/,
+  // Puerto Rico (abortion, 2026-12-28) prints a House bill as "P. de la C. 1084" on the bill, "Proyecto de la Cámara
+  // (PC1084)" on its page, and a Senate bill as "P. del S. 693" or "Proyecto del Senado 693" in the journal; our texts
+  // say "House Bill 1084". Bills only: a joint resolution ("R. C. de la C. 353") is another measure and is not read.
+  /\bP\. ?(?:de la C|del S)\. ?\d{1,4}\b/,
+  /\bProyecto (?:de la C[aá]mara|del Senado) (?:\(P[CS])?\d{1,4}\b/,
 ];
 
 /**
@@ -323,6 +329,7 @@ const SPELLED_OUT: [RegExp, string][] = [
   [/^housejointresolution/, 'hjr'], [/^senatejointresolution/, 'sjr'], [/^houseconcurrentresolution/, 'hcr'], [/^senateconcurrentresolution/, 'scr'],
   [/^senateresolution/, 'sr'], [/^houseresolutionno/, 'hr'], [/^housebill/, 'hb'], [/^senatebill/, 'sb'], [/^assemblybill/, 'ab'],
   [/^legislativedocumentno/, 'ld'], [/^housedocketno/, 'hd'], [/^senatedocketno/, 'sd'],
+  [/^(?:pdelac|proyectodelac[aá]?mara(?:pc)?)(?=\d)/, 'hb'], [/^(?:pdels|proyectodelsenado(?:ps)?)(?=\d)/, 'sb'],
 ];
 
 /**

@@ -1,6 +1,73 @@
 {
   "politician_id": "c9f49620-5991-4710-b052-90511a670fcd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "774bc5ec3df4f11956ad803bbb0599586fa708cb20706b8c72fb30669516d2ed",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/139890",
+      "date": "2021-10-05",
+      "date_precision": "day",
+      "passage": "realizar una profunda y minuciosa investigación sobre el uso de los recaudos por concepto de licencias y multas por parte del Negociado de la Policía de Puerto Rico",
+      "instrument_id": "PR-RC-556-2021",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Resolution 556 (RC 556), in the author list of the Legislature's bill site. What it does: A House committee would study how the police use the money from gun licenses and fines.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ba0ce16e9ba43e375861a39c7cefd61abecbb05b3caf9d2e6fea48e7c97951bc",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/153458",
+      "date": "2025-01-31",
+      "date_precision": "day",
+      "passage": "Para ordenar a la Comisión de Seguridad Pública de la Cámara de Representantes de Puerto Rico, realizar una investigación exhaustiva sobre el manejo y distribución de los recaudos generados por concepto de licencias y multas relacionadas con el Negociado de la Policía de Puerto Rico conforme a lo dispuesto en la Ley 168-2019, según enmendada, conocida como “Ley de Armas de Puerto Rico de 2020”; examinar posibles medidas para optimizar su utilización; y para otros fines relacionados.",
+      "instrument_id": "PR-RC-92-2025",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Resolution 92 (RC 92), in the author list of the Legislature's bill site. What it does: The title says a House committee would study how the money from gun licenses and fines is used.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a5ff59a6cc77d2140e3898ef34e8570e0af8fbc957c5f00e8156c6af81711195",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/145210",
+      "date": "2023-10-11",
+      "date_precision": "day",
+      "passage": "Será Elector de Puerto Rico toda persona extranjera domiciliada en Puerto Rico que tenga permiso de residencia legal permanente emitido por el gobierno de Estados Unidos de América [...] deberá presentar la tarjeta de residencia permanente emitida por el gobierno de Estados Unidos de América y se identificará como residente legal permanente",
+      "instrument_id": "PR-PC-1891-2023",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 1891 (PC 1891), in the author list of the Legislature's bill site. What it does: It lets lawful permanent residents who live in Puerto Rico register and vote, with their residence card as proof.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:25:00Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -191,6 +258,34 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter identification"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:25:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)"
     }
   ]
 }

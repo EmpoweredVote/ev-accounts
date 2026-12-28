@@ -26,6 +26,84 @@
           "sha256": "f875549d1c7889137c14fe3071ee71ed108d3506406a1035b781e065e766ec0d"
         }
       }
+    },
+    {
+      "id": "e9c230bff2f7bd2ab1db01c65d35c18300d6240657ae0eb521a82738b2d6aae5",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/060826.pdf",
+      "date": "2026-06-08",
+      "date_precision": "day",
+      "passage": "Cuando el tribunal determine que existen motivos suficientes para creer que la parte peticionaria ha sido víctima de un delito violento en el que medie un arma de fuego o arma blanca, según tipificado en esta Ley, podrá emitir una orden de protección y ordenará a la parte peticionada entregar a la Policía de Puerto Rico para su custodia, bien sea con carácter temporero, indefinido o permanente, cualquier arma de fuego sobre la cual se le haya expedido una licencia de armas, tener o poseer, de portación, de tiro al blanco o cualquier combinación de estas, según fuere el caso, y ordenará la suspensión de la licencia de armas del peticionado bajo los mismos términos",
+      "instrument_id": "PR-PS-1010-2026",
+      "act": "yea",
+      "motion": "Votación Final, PS 1010",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "PR Senate, Votación Final, PS 1010, 2026-06-08: yea (tally 23–4; Senate roll call at votaciones.senado.evotepr.com). What it does: As passed by the Senate on 2026-06-08: a victim of a violent crime with a gun or blade could ask a court for a protection order; the court would order the other person to hand their guns to the police and suspend their gun license.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cf6f208cad5309d41c849471586cd9a54dac6d4c3003002ba43e7a1892ecb37f",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/111025.pdf",
+      "date": "2025-11-10",
+      "date_precision": "day",
+      "passage": "si el tribunal encuentra mediante prueba clara, robusta y convincente que el peticionado representa un peligro significativo de causar lesiones personales a sí mismo o a otros al tener bajo su custodia o control, o al comprar, poseer o recibir, un arma de fuego o cualquier munición, deberá expedir una orden de protección por riesgo extremo por el período de tiempo que considere apropiado, hasta un máximo de doce (12) meses",
+      "instrument_id": "PR-PS-711-2025",
+      "act": "nay",
+      "motion": "Votación Final, PS 711",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "PR Senate, Votación Final, PS 711, 2025-11-10: nay (tally 15–9; Senate roll call at votaciones.senado.evotepr.com). What it does: As passed by the Senate on 2025-11-10: relatives, health workers and police could ask a court to bar a person found to be dangerous from having or buying guns, for up to 12 months.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6f332cacc2cd4f2e3a1bdc31b4923da76281ea05c03b9fc23fc4411f8b99849d",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/158328",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "passage": "deberá presentar el Certificado de su Nacimiento en esa jurisdicción, el US Passport u otro documento oficial y fehaciente que exprese inequívocamente su fecha y lugar de nacimiento",
+      "instrument_id": "PR-PS-717-2025",
+      "act": "nay",
+      "motion": "Concurrence with the House changes, PS 717",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "PR Senate, Concurrence with the House changes, PS 717, 2026-02-26: nay (tally 18–6; Senate roll call at votaciones.senado.evotepr.com). What it does: It changes many parts of the 2020 election code. It keeps the rule on the papers people give to register, such as a birth certificate or passport for those born outside Puerto Rico.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:25:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -219,6 +297,34 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter identification"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:25:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)"
     }
   ]
 }
