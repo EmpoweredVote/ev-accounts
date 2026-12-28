@@ -75,30 +75,6 @@
       }
     },
     {
-      "id": "6e409f260e19459820f087b3462ff8faf628064df139decc326d0f31c31d5ac3",
-      "kind": "own-words",
-      "url": "https://www.ballotready.org/people/harrison-tibbetts",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "As someone who has served the homeless and the poor, I will always keep and maintain a compassionate and understanding heart when it comes to helping them, but I believe that everyone must be held accountable for actions that negatively affect our society, such as public drug use.",
-      "note": "Harrison (Jack) Tibbetts's candidate stance text on housing, as listed by a voter guide site; written in the first person.",
-      "subjects": [
-        "homelessness"
-      ],
-      "topic_keys": [
-        "homelessness-response"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-28T16:02:10.533Z",
-        "method": "webfetch",
-        "saved_copy": {
-          "path": "saved-pages/8a6d3596cf4eb4c99876d63c6d00fa13a3ec59b6eebd4f0cee9256f423ce3a7d",
-          "sha256": "8a6d3596cf4eb4c99876d63c6d00fa13a3ec59b6eebd4f0cee9256f423ce3a7d"
-        }
-      }
-    },
-    {
       "id": "ed2479aecb9bd73f84aba512a5f5e63803ebc985b0c6f87474077fa241a12566",
       "kind": "own-words",
       "url": "https://lookouteugene-springfield.com/story/government-politics/2026/10/10/three-vie-to-succeed-cedric-hayden-representing-vast-rural-senate-district/",
@@ -144,26 +120,6 @@
           "path": "saved-pages/b185e151eb635243e73f674400dd42c6f599a1d8c677d8ad5d77b872634ec117",
           "sha256": "b185e151eb635243e73f674400dd42c6f599a1d8c677d8ad5d77b872634ec117"
         }
-      }
-    },
-    {
-      "id": "c52b39f5915e63b8621159a359d7ab494ebcaf05468d71b445183c22fa2537df",
-      "kind": "own-words",
-      "url": "https://lookouteugene-springfield.com/story/government-politics/2026/04/29/3-republicans-vie-for-senate-district-6-seat-after-incumbent-barred-from-running/",
-      "date": "2026-04-29",
-      "date_precision": "day",
-      "passage": "I would support real solutions for affordable housing, behavioral health services, addiction treatment along with diversion programs.",
-      "note": "Written answer to a newspaper as a candidate for the state senate, in a part headed \"Addressing housing and homelessness\".",
-      "subjects": [
-        "homelessness"
-      ],
-      "topic_keys": [
-        "homelessness-response"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-28T17:20:16.116Z",
-        "method": "webfetch"
       }
     },
     {
@@ -399,6 +355,60 @@
       "found": 4,
       "at": "2026-12-28T17:20:16.116Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "6e409f260e19459820f087b3462ff8faf628064df139decc326d0f31c31d5ac3",
+        "kind": "own-words",
+        "url": "https://www.ballotready.org/people/harrison-tibbetts",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "As someone who has served the homeless and the poor, I will always keep and maintain a compassionate and understanding heart when it comes to helping them, but I believe that everyone must be held accountable for actions that negatively affect our society, such as public drug use.",
+        "note": "Harrison (Jack) Tibbetts's candidate stance text on housing, as listed by a voter guide site; written in the first person.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T16:02:10.533Z",
+          "method": "webfetch",
+          "saved_copy": {
+            "path": "saved-pages/8a6d3596cf4eb4c99876d63c6d00fa13a3ec59b6eebd4f0cee9256f423ce3a7d",
+            "sha256": "8a6d3596cf4eb4c99876d63c6d00fa13a3ec59b6eebd4f0cee9256f423ce3a7d"
+          }
+        }
+      },
+      "reason": "Text on BallotReady with no link to its source.",
+      "at": "2026-12-28T17:42:03.628Z"
+    },
+    {
+      "finding": {
+        "id": "c52b39f5915e63b8621159a359d7ab494ebcaf05468d71b445183c22fa2537df",
+        "kind": "own-words",
+        "url": "https://lookouteugene-springfield.com/story/government-politics/2026/04/29/3-republicans-vie-for-senate-district-6-seat-after-incumbent-barred-from-running/",
+        "date": "2026-04-29",
+        "date_precision": "day",
+        "passage": "I would support real solutions for affordable housing, behavioral health services, addiction treatment along with diversion programs.",
+        "note": "Written answer to a newspaper as a candidate for the state senate, in a part headed \"Addressing housing and homelessness\".",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T17:20:16.116Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "These are the words of Nicole De Graff, another candidate on the same page.",
+      "at": "2026-12-28T18:06:27.144Z"
     }
   ]
 }

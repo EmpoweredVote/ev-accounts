@@ -1,27 +1,6 @@
 {
   "politician_id": "e7dac0ac-f294-43b8-9eb0-f5be4022b4b2",
-  "findings": [
-    {
-      "id": "e059bdea22b2faeb9110a462058856d9ed6a932325b3cf0965493bdf03ec4183",
-      "kind": "own-words",
-      "url": "https://www.springfieldcityclub.org/wp-content/uploads/pdf%20posts/October-22.pdf",
-      "date": "2020",
-      "date_precision": "year",
-      "passage": "prevent homelessness. Provide shelter for unhoused",
-      "note": "Candidate page of a Springfield civic club for a debate in October 2020, from an earlier run for the city council. The full point is \"Develop affordable housing to prevent homelessness. Provide shelter for unhoused residents\"; the page prints two columns side by side.",
-      "subjects": [
-        "homelessness"
-      ],
-      "topic_keys": [
-        "homelessness-response"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-28T17:20:16.116Z",
-        "method": "webfetch"
-      }
-    }
-  ],
+  "findings": [],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -195,6 +174,32 @@
       "found": 1,
       "at": "2026-12-28T17:20:16.116Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "e059bdea22b2faeb9110a462058856d9ed6a932325b3cf0965493bdf03ec4183",
+        "kind": "own-words",
+        "url": "https://www.springfieldcityclub.org/wp-content/uploads/pdf%20posts/October-22.pdf",
+        "date": "2020",
+        "date_precision": "year",
+        "passage": "prevent homelessness. Provide shelter for unhoused",
+        "note": "Candidate page of a Springfield civic club for a debate in October 2020, from an earlier run for the city council. The full point is \"Develop affordable housing to prevent homelessness. Provide shelter for unhoused residents\"; the page prints two columns side by side.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T17:20:16.116Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "These are the words of the other candidate on the page, which prints two columns side by side.",
+      "at": "2026-12-28T18:06:27.144Z"
     }
   ]
 }

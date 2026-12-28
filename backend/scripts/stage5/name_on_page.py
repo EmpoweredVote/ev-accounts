@@ -11,6 +11,9 @@ NO QUOTE    = the passage is not in the file, so nothing was checked.
 WRONG SPEAKER = a Congressional Record page, where "Mr. DURBIN." opens each speech and first names are not printed: the last speaker before
 the words is somebody else. One senator held the words of the next speaker in the draft (2026-12-28). A list of signers or a vote list
 shows up here too.
+OTHER SECTION = the page has a heading for each candidate ("X's Response", "Name: X", "X Party: ...") and the last one above the quote is
+              somebody else's. TWO COLUMNS = the saved text runs two columns together: look at the page as a picture, in whose column it stands.
+Four of 95 cited quotes failed these two on 2026-12-28 (homelessness-response), all with the right full name on the page.
 A person or an agent opens each listed page. A clean list does not prove the speaker: another name can stand between the two.
 Exit 1 when anything is listed, 2 when there was nothing to check."""
 import collections, html, json, re, sys, unicodedata
@@ -37,6 +40,28 @@ def places(name, text):
     return sorted(m.start() for p in (rf"\b{first}\b[a-z' -]{{0,25}}\b{last}\b", rf"\b{last}\b,? {first}\b") for m in re.finditer(p, text))
 
 
+HEADS = (r"(?:[A-Z][\w.'’-]+ ){1,3}?[A-Z][\w.-]+['’]s (?:Response|Answers?)\b", r'\b(?:Name|Candidate): [A-Z][\w.-]+ [A-Z][^:]{0,40}', r"(?:[A-Z][\w.'’-]* ){1,3}Party(?: Affiliation)?:")
+
+
+def other_section(name, passage, text):
+    """the heading above the passage when it is another candidate's, else ''. A page with one heading of a kind is one person's form."""
+    t = re.sub(r'\s+', ' ', html.unescape(text)); q = re.sub(r'\s+', ' ', html.unescape(passage)).strip(); at = t.find(q); last = parts(name)[1]
+    if not q or at < 0: return ''
+    for h in HEADS:
+        found = [(m.start(), m[0]) for m in re.finditer(h, t)]; above = [x for x in found if x[0] <= at]
+        if len(found) > 1 and above and not re.search(rf'\b{re.escape(last)}\b', fold(above[-1][1])): return above[-1][1].strip()
+    return ''
+
+
+def two_columns(passage, text):
+    """the line that holds a piece of the passage beside a piece of something else, else ''"""
+    q = fold(passage)
+    for line in text.splitlines():
+        cells = [c for c in (fold(x) for x in re.split(r'\s{3,}', line.strip())) if len(c) < 200 and c.count(' ') > 1]
+        if len(cells) > 1 and any(c in q or q in c for c in cells) and not all(c in q for c in cells): return ' | '.join(cells)
+    return ''
+
+
 def check(name, passage, text):
     """(verdict, detail); verdict is None when the name stands where it should"""
     t = fold(text); last = re.escape(parts(name)[1])
@@ -50,6 +75,8 @@ def check(name, passage, text):
         return 'NOT ON PAGE', ', '.join(f'{w} {n}x' for w, n in near)
     end = at + len(whole)
     if found[0] > end + BELOW: return 'ONLY BELOW', f'{found[0] - end} characters after the quote'
+    if o := other_section(name, passage, text): return 'OTHER SECTION', o
+    if c := two_columns(passage, text): return 'TWO COLUMNS', c
     return None, ''
 
 

@@ -186,26 +186,6 @@
         "fetched_at": "2026-12-28T17:20:16.132Z",
         "method": "webfetch"
       }
-    },
-    {
-      "id": "61847fb08b7284e1fc92502839ec2a0781c131ef784c18e7f8ffd7ad08887cd6",
-      "kind": "own-words",
-      "url": "https://ballotpedia.org/Melat_Kiros",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "Over 770,000 people experience homelessness on any given night in the U.S. while we sit idly by with the resources to end it ten-fold. When people have a place to call home, everything else becomes possible, it's time we prioritize housing as a basic human right.",
-      "note": "Campaign website, housing, as copied by Ballotpedia, as a candidate for the U.S. House. The page has no date.",
-      "subjects": [
-        "homelessness"
-      ],
-      "topic_keys": [
-        "homelessness-response"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-28T17:20:16.132Z",
-        "method": "webfetch"
-      }
     }
   ],
   "searches": [
@@ -388,6 +368,32 @@
       "found": 2,
       "at": "2026-12-28T17:20:16.132Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "61847fb08b7284e1fc92502839ec2a0781c131ef784c18e7f8ffd7ad08887cd6",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Melat_Kiros",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "Over 770,000 people experience homelessness on any given night in the U.S. while we sit idly by with the resources to end it ten-fold. When people have a place to call home, everything else becomes possible, it's time we prioritize housing as a basic human right.",
+        "note": "Campaign website, housing, as copied by Ballotpedia, as a candidate for the U.S. House. The page has no date.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T17:20:16.132Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Campaign text as copied by Ballotpedia, not a survey answer.",
+      "at": "2026-12-28T17:42:03.628Z"
     }
   ]
 }

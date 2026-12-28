@@ -44,30 +44,6 @@
       }
     },
     {
-      "id": "047535f98cccab767fbe8dc7a19bf6de67293c0483c9fe5441349dc90b6763d9",
-      "kind": "own-words",
-      "url": "https://www.ballotready.org/people/kaylee-kuehn",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "I also support addressing homelessness with compassion, accountability, mental health support, and treatment services because people deserve both safety and dignity.",
-      "note": "Kaylee Kuehn, candidate for state representative; own candidate statement as shown on a voter information page.",
-      "subjects": [
-        "homelessness"
-      ],
-      "topic_keys": [
-        "homelessness-response"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-28T16:02:10.534Z",
-        "method": "webfetch",
-        "saved_copy": {
-          "path": "saved-pages/997e07f9dcea67b034444f44b5c44ca917b52c2e44abef540b7d826dc0a9f944",
-          "sha256": "997e07f9dcea67b034444f44b5c44ca917b52c2e44abef540b7d826dc0a9f944"
-        }
-      }
-    },
-    {
       "id": "83da184692c242c23d5c7c721d1f77bfc2395c88d96b7042fa02332c44b8ce47",
       "kind": "own-words",
       "url": "https://www.myclallamcounty.com/2026/10/09/24th-district-house-candidates-clash-over-taxes-homelessness/",
@@ -305,6 +281,36 @@
       "found": 1,
       "at": "2026-12-28T17:20:16.118Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "047535f98cccab767fbe8dc7a19bf6de67293c0483c9fe5441349dc90b6763d9",
+        "kind": "own-words",
+        "url": "https://www.ballotready.org/people/kaylee-kuehn",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "I also support addressing homelessness with compassion, accountability, mental health support, and treatment services because people deserve both safety and dignity.",
+        "note": "Kaylee Kuehn, candidate for state representative; own candidate statement as shown on a voter information page.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T16:02:10.534Z",
+          "method": "webfetch",
+          "saved_copy": {
+            "path": "saved-pages/997e07f9dcea67b034444f44b5c44ca917b52c2e44abef540b7d826dc0a9f944",
+            "sha256": "997e07f9dcea67b034444f44b5c44ca917b52c2e44abef540b7d826dc0a9f944"
+          }
+        }
+      },
+      "reason": "Text on BallotReady with no link to its source.",
+      "at": "2026-12-28T17:42:03.628Z"
     }
   ]
 }

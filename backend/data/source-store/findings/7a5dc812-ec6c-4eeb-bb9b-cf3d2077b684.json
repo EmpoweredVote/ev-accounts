@@ -269,30 +269,6 @@
       }
     },
     {
-      "id": "172848574425a24000492107e44e033919778c59615b8787a78ccb5f000cc3a5",
-      "kind": "own-words",
-      "url": "https://ballotpedia.org/Josh_Turek",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "Ensure every veteran has access to quality health care, including mental health care. Support and expand the PACT Act to ensure veterans exposed to toxic substances during their military service have the care and benefits they need. Address veteran homelessness. End unnecessary wars that put American lives at risk.",
-      "note": "Turek, U.S. Senate candidate (IA), campaign platform text reproduced on Ballotpedia. Only a brief mention of veteran homelessness.",
-      "subjects": [
-        "homelessness"
-      ],
-      "topic_keys": [
-        "homelessness-response"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-28T16:02:10.532Z",
-        "method": "webfetch",
-        "saved_copy": {
-          "path": "saved-pages/d55c75687fc2cd2988beb739532e4f8164f1e5050716753df7c39b624a0cf51d",
-          "sha256": "d55c75687fc2cd2988beb739532e4f8164f1e5050716753df7c39b624a0cf51d"
-        }
-      }
-    },
-    {
       "id": "d24b08aafcf6d47fea40fee8617e4aa6434160ebf0e7e6d531a9bb63189b9f2c",
       "kind": "record",
       "url": "https://www.legis.iowa.gov/docs/publications/LGI/90/HF371.pdf",
@@ -503,6 +479,36 @@
       "found": 1,
       "at": "2026-12-28T17:20:16.121Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "172848574425a24000492107e44e033919778c59615b8787a78ccb5f000cc3a5",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Josh_Turek",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "Ensure every veteran has access to quality health care, including mental health care. Support and expand the PACT Act to ensure veterans exposed to toxic substances during their military service have the care and benefits they need. Address veteran homelessness. End unnecessary wars that put American lives at risk.",
+        "note": "Turek, U.S. Senate candidate (IA), campaign platform text reproduced on Ballotpedia. Only a brief mention of veteran homelessness.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T16:02:10.532Z",
+          "method": "webfetch",
+          "saved_copy": {
+            "path": "saved-pages/d55c75687fc2cd2988beb739532e4f8164f1e5050716753df7c39b624a0cf51d",
+            "sha256": "d55c75687fc2cd2988beb739532e4f8164f1e5050716753df7c39b624a0cf51d"
+          }
+        }
+      },
+      "reason": "Campaign text as copied by Ballotpedia, not a survey answer.",
+      "at": "2026-12-28T17:42:03.628Z"
     }
   ]
 }

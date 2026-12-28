@@ -64,3 +64,37 @@ def test_main_uses_the_speaker_check_on_a_record_page(tmp_path, capsys):
     quotes.write_text(json.dumps([{'name': 'Chuck Schumer', 'passage': 'These book bans are an affront.', 'file': str(page), 'url': 'https://www.govinfo.gov/content/pkg/CREC-2023-06-22/html/x.htm'}]))
     assert n.main([str(quotes)]) == 1
     assert 'WRONG SPEAKER\tChuck Schumer\tDURBIN' in capsys.readouterr().out
+
+
+# homelessness-response, 2026-12-28: four of 95 cited quotes were another candidate's, with the right full name on the page
+GUIDE = "Shannon Bird's Response In the legislature I increased funding for homelessness services. Manny Rutinel's Response Our diversity is our strength. Shannon Bird's Response More."
+FORMS = ('Three vie, among them Jack Tibbetts. Nicole De Graff Party: Republican Age: 52 I would support real solutions for affordable housing. '
+         'Jack Tibbetts Party: Republican Age: 36 Stop new taxes.')
+COLUMNS = ('Kori Rodley is a life-long                      Occupation: Director,\n'
+           'old Calvin. They are expecting their second               prevent homelessness. Provide shelter for unhoused\n'
+           'grandchild in late October of 2020.                       residents.\n')
+
+
+def test_an_answer_under_another_candidates_heading():
+    q = 'I increased funding for homelessness services.'
+    assert n.check('Manny Rutinel', q, GUIDE) == ('OTHER SECTION', "Shannon Bird's Response")
+    assert n.check('Shannon Bird', q, GUIDE)[0] is None
+    assert n.check('Manny Rutinel', 'Our diversity is our strength.', GUIDE)[0] is None
+    q = 'I would support real solutions for affordable housing.'
+    assert n.check('Jack Tibbetts', q, FORMS)[0] == 'OTHER SECTION'
+    assert n.check('Nicole De Graff', q, FORMS)[0] is None
+
+
+def test_one_form_of_one_person_has_no_other_section():
+    assert n.check('Will Mbah', 'Shelter alone is not enough.', 'Candidate: Will Mbah Office Sought: House Party: Democrat Shelter alone is not enough.')[0] is None
+
+
+def test_two_columns_side_by_side_must_be_looked_at():
+    assert n.check('Kori Rodley', 'prevent homelessness. Provide shelter for unhoused', COLUMNS)[0] == 'TWO COLUMNS'
+    assert n.check('Kori Rodley', 'I back shelters for all.', 'Kori Rodley\nI back shelters for all.\n')[0] is None
+
+
+def test_a_web_form_or_a_page_saved_on_one_line_is_not_a_second_candidate():
+    page = 'Ann Bell for House. We need more shelters. Name: Email: Name: Phone: ' + 'word ' * 60 + '   Skip to main content of page'
+    assert n.check('Ann Bell', 'We need more shelters.', page)[0] is None
+    assert n.check('Ann Bell', 'We need more shelters.', 'Name: Email Name: Email ' + page)[0] is None

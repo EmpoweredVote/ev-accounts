@@ -471,30 +471,6 @@
       }
     },
     {
-      "id": "1b36fb99fe9cc383cfae47cdd13cb4a61fbb798d4b3497625d8caa9c4ce80c48",
-      "kind": "own-words",
-      "url": "https://ballotpedia.org/Daniel_Biss",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "Addressing the Veterans’ Mental Health Crisis and Veteran Homelessness: In Washington, I’ll seek to end the veteran’s mental health crisis. We need to ensure that every veteran who needs or wants it has access to appropriate mental health treatment. I’ll also work to fully fund and expand existing programs that work to address the epidemic of homelessness among our veterans.",
-      "note": "Biss's campaign text on veterans, as reproduced on Ballotpedia.",
-      "subjects": [
-        "homelessness"
-      ],
-      "topic_keys": [
-        "homelessness-response"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-28T16:02:10.533Z",
-        "method": "webfetch",
-        "saved_copy": {
-          "path": "saved-pages/4f1c6fbc27a701d412f59c72e0f5389d444a96b99eabaf80d018dfb1a9e39f21",
-          "sha256": "4f1c6fbc27a701d412f59c72e0f5389d444a96b99eabaf80d018dfb1a9e39f21"
-        }
-      }
-    },
-    {
       "id": "918a3474e0791b0db17cadff936a1790f5f40c34a9ba0a4dfaf9da09889e3f50",
       "kind": "record",
       "url": "https://www.ilga.gov/Documents/legislation/votehistory/98/senate/09800SB1210_05282013_001000C.pdf",
@@ -686,6 +662,36 @@
       "found": 1,
       "at": "2026-12-28T17:20:16.132Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "1b36fb99fe9cc383cfae47cdd13cb4a61fbb798d4b3497625d8caa9c4ce80c48",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Daniel_Biss",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "Addressing the Veterans’ Mental Health Crisis and Veteran Homelessness: In Washington, I’ll seek to end the veteran’s mental health crisis. We need to ensure that every veteran who needs or wants it has access to appropriate mental health treatment. I’ll also work to fully fund and expand existing programs that work to address the epidemic of homelessness among our veterans.",
+        "note": "Biss's campaign text on veterans, as reproduced on Ballotpedia.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T16:02:10.533Z",
+          "method": "webfetch",
+          "saved_copy": {
+            "path": "saved-pages/4f1c6fbc27a701d412f59c72e0f5389d444a96b99eabaf80d018dfb1a9e39f21",
+            "sha256": "4f1c6fbc27a701d412f59c72e0f5389d444a96b99eabaf80d018dfb1a9e39f21"
+          }
+        }
+      },
+      "reason": "Campaign text as copied by Ballotpedia, not a survey answer.",
+      "at": "2026-12-28T17:42:03.628Z"
     }
   ]
 }

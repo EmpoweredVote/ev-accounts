@@ -28,13 +28,13 @@
       }
     },
     {
-      "id": "d86cc05fa93b8fb399eb2e27a9ad30a714d7718f67e0650b207f94c6bdad26f6",
+      "id": "64d1f0a49bcb37950de942bcf4eb0bd7bf43ec0c3975290ea72faaf889d032e9",
       "kind": "own-words",
-      "url": "https://reedyberg.com/",
+      "url": "https://reedyberg.com/#:~:text=Fix%20the%20Homelessness%20Crisis",
       "date": "2026",
       "date_precision": "year",
-      "passage": "the housing first model isn't working. placing people in government housing with zero requirements (no mental health treatment, no addiction treatment) does nothing to actually help them. reedy supports amending the program to require treatment as a condition of housing assistance. taxpayers deserve results, not a system that warehouses people without addressing root causes.",
-      "note": "Reedy Berg's campaign site, as candidate for Washington state representative (LD 15); written about the candidate in the third person.",
+      "passage": "The Housing First model isn't working. Placing people in government housing with zero requirements (no mental health treatment, no addiction treatment) does nothing to actually help them. Reedy supports amending the program to require treatment as a condition of housing assistance. Taxpayers deserve results, not a system that warehouses people without addressing root causes.",
+      "note": "Campaign website, as a candidate for the state house. The page has no date.",
       "subjects": [
         "homelessness"
       ],
@@ -42,13 +42,9 @@
         "homelessness-response"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-28T16:02:10.530Z",
-        "method": "webfetch",
-        "saved_copy": {
-          "path": "saved-pages/2d129a9c70029cde7106339c06c3da261e5f70f5c406c4343fb063f588d83e81",
-          "sha256": "2d129a9c70029cde7106339c06c3da261e5f70f5c406c4343fb063f588d83e81"
-        }
+        "fetched_by": "homelessness winners step 3",
+        "fetched_at": "2026-12-28T17:42:03.628Z",
+        "method": "curl"
       }
     }
   ],
@@ -263,6 +259,36 @@
       "found": 0,
       "at": "2026-12-28T17:20:16.124Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "d86cc05fa93b8fb399eb2e27a9ad30a714d7718f67e0650b207f94c6bdad26f6",
+        "kind": "own-words",
+        "url": "https://reedyberg.com/",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "the housing first model isn't working. placing people in government housing with zero requirements (no mental health treatment, no addiction treatment) does nothing to actually help them. reedy supports amending the program to require treatment as a condition of housing assistance. taxpayers deserve results, not a system that warehouses people without addressing root causes.",
+        "note": "Reedy Berg's campaign site, as candidate for Washington state representative (LD 15); written about the candidate in the third person.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T16:02:10.530Z",
+          "method": "webfetch",
+          "saved_copy": {
+            "path": "saved-pages/2d129a9c70029cde7106339c06c3da261e5f70f5c406c4343fb063f588d83e81",
+            "sha256": "2d129a9c70029cde7106339c06c3da261e5f70f5c406c4343fb063f588d83e81"
+          }
+        }
+      },
+      "reason": "Copied in small letters, so it is not word for word. Replaced by the exact words.",
+      "at": "2026-12-28T17:42:03.628Z"
     }
   ]
 }
