@@ -1529,6 +1529,48 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a39dd4da2c1d40e6fb2f87f332c33b6b43885de0ac29dbf82c8f47e34a5100da",
+      "kind": "own-words",
+      "url": "https://www.whro.org/2023-09-27/election-2023-house-of-delegates-candidate-responses",
+      "date": "2023-09",
+      "date_precision": "month",
+      "passage": "This debate is an example of the politicization of a core American value, the freedom to read and think what we want in a democracy. When politicians try to decide what books should be in a public library, they are denying other people their basic freedom to read and decide for themselves what is appropriate for their families. Legislators should not be making decisions about what we can and cannot read.",
+      "note": "WHRO 2023 House of Delegates candidate questionnaire, answer on limits on books in school libraries, as candidate.",
+      "subjects": [
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-27T17:25:59.966Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2950d218d49f098d7019dc5e2f29aca58e0e50d0a30ba4d4915beffa9603ae87",
+      "kind": "own-words",
+      "url": "https://www.wmra.org/2026-02-10/books-and-school-libraries-still-on-the-minds-of-advocates-and-legislators",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "passage": "We want to make sure that students have the freedom to read and that school librarians are protected from lawsuits. We don’t want a handful of parents deciding what every family’s children can read across the Commonwealth",
+      "note": "Radio IQ/WMRA report on school library bills, quoted as delegate.",
+      "subjects": [
+        "freedom to read",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T09:50:17.625Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1620,6 +1662,23 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Shelly Simonds\" Virginia state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 3 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/26819/race/18997/election/1312 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/26819/race/6435/election/711 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/26819/race/6435/election/848 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

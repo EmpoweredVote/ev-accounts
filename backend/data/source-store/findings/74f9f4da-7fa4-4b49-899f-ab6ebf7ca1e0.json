@@ -1108,6 +1108,48 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "604354405a87667707db9ec7df0aa5bc3c66020de532900dd54972fad6a46544",
+      "kind": "own-words",
+      "url": "https://legis.wisconsin.gov/assembly/91/emerson/media/kz2jovoc/emerson-statement-on-anti-book-banning-bill.pdf",
+      "date": "2023-10-23",
+      "date_precision": "day",
+      "passage": "“The banning of books in libraries and schools directly targets the freedoms that our democracy is founded on and restricts access to diverse perspectives and values. All ages benefit from the knowledge books have to offer in schools and in libraries, but it is in particular, an injustice to hide valuable ideas and information from children, simply on the grounds of a difference of opinion.",
+      "note": "Press release statement from Rep. Emerson's office on Emerson's Anti-Book Banning bill, Wisconsin Assembly.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T09:56:24.815Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7225721396bb3554ccc33225d8a5dcf26373f773bffb2f3566f9bb4ed27eecd2",
+      "kind": "own-words",
+      "url": "https://legis.wisconsin.gov/assembly/91/emerson/media/kz2jovoc/emerson-statement-on-anti-book-banning-bill.pdf",
+      "date": "2023-10-23",
+      "date_precision": "day",
+      "passage": "“I am proud to have authored and introduced an Anti-Book Banning bill during Free Speech Week. This bill prevents government funded institutions from banning access to books or other media on the grounds of ideas presented in the book or media or ideals of the creators of the books or media.",
+      "note": "Press release statement by Rep. Emerson on Emerson's Anti-Book Banning bill, Wisconsin Assembly.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T09:56:24.815Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1306,6 +1348,25 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jodi Emerson\" Wisconsin state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 3 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.wispolitics.com/2023/rep-emerson-statement-on-anti-book-banning-bill/ (REFUSED)",
+        "blocked: https://ivoterguide.com/candidate/44218/race/4266/election/1251 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/44218/race/4266/election/640 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/44218/race/4266/election/985 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/44218/race/4266/election/803 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

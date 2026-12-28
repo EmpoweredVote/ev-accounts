@@ -913,6 +913,27 @@
           "sha256": "bbe6a901f5b089a1b47ad820aac5373bf15b98e3edb161a72771fa7d249b444a"
         }
       }
+    },
+    {
+      "id": "9d266a48b113feb1ebbc997b42bc1cc25b7fb6699d1bc6663d53c88f32965dc9",
+      "kind": "own-words",
+      "url": "https://teachthevote.atpe.org/Candidates/Ben-Bumgarner",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "There are big fights about questionable materials in our schools libraries. They shouldn’t be there. I believe our constituents should be allowed to protest pornographic literature and lawmakers should be able to overrule these materials when appropriate.",
+      "note": "Answer to an ATPE Teach the Vote candidate questionnaire, Texas House, on school library materials.",
+      "subjects": [
+        "school library books",
+        "book removal"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-25T02:18:56.277Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1047,6 +1068,23 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ben Bumgarner\" Texas state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 2 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/60495/race/205/election/1079 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60495/race/205/election/943 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60495/race/17709/election/932 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

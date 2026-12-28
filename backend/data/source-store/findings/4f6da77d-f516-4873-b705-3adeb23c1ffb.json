@@ -1700,6 +1700,49 @@
           "sha256": "7c6b26cd1c48c0fd30c882f511c6b95507508503c06b7284dfada41c15b1c238"
         }
       }
+    },
+    {
+      "id": "38562cb554153900b0b8f82a028c10de697423a45a9b0d14615770f681a91cda",
+      "kind": "own-words",
+      "url": "https://jaredpatterson.net/issues-protecting-the-innocence-of-children/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "After joining with concerned moms across Texas and fighting against sexually explicit materials in schools at the local level, I filed and passed HB 900, The READER Act. This bill requires book vendors appropriately rate educational resources sold to districts, bans sexually explicit content and provides greater transparency and parental controls for other relevant materials.",
+      "note": "Jared Patterson's own campaign/office site, 'Protecting The Innocence Of Children' page, on HB 900 (READER Act) and school materials, as official.",
+      "subjects": [
+        "school library books",
+        "sexually explicit content",
+        "parental controls"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:27:41.843Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bc18c6da43b115a40bff3afa567ccf9fd701bf7283fca65ce5054465473c66c1",
+      "kind": "own-words",
+      "url": "https://jaredpatterson.net/issues-educating-children-in-texas/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "HB 900 from the 88th session eliminates sexually explicit materials from school libraries, classroom libraries and online catalogs. It also requires transparency and parental controls on other sexually relevant materials and requires book vendors to rate materials.",
+      "note": "Jared Patterson's own site, 'Educating Children In Texas' page, on HB 900 and school library materials, as official.",
+      "subjects": [
+        "school library books",
+        "parental controls"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:27:46.992Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1831,6 +1874,23 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jared Patterson\" Texas state representative candidate questionnaire library book bans: finished",
+        "13 pages listed, 1 opened and read, 12 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/19492/race/6683/election/592 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19492/race/6683/election/542 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19492/race/6683/election/791 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

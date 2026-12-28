@@ -1051,6 +1051,27 @@
           "sha256": "ebf6e0e584ffcc18586b9c7e814d763970a3b9b0b0d5e228e2afdc75503b1de2"
         }
       }
+    },
+    {
+      "id": "661fa7857bf191beed50a456e1645e15a55cbb5274aaac1120cef95b5fbe7a95",
+      "kind": "own-words",
+      "url": "https://www.whro.org/2023-09-27/election-2023-house-of-delegates-candidate-responses",
+      "date": "2023-09",
+      "date_precision": "month",
+      "passage": "Whether there should be limitations on access to certain books and materials in school libraries and classrooms is a complex and debated issue. There is no one-size-fits-all answer, as it depends on various factors, including the age and maturity of the students, community values, and educational goals. The \"why\" behind limiting access matters. We should actively include a wide range of voices and perspectives in our collections, promoting inclusivity and diversity while ensuring that content is mature and age-appropriate.",
+      "note": "WHRO 2023 House of Delegates candidate questionnaire, answer on limits on books in school libraries, as candidate.",
+      "subjects": [
+        "school library books",
+        "age limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-27T17:25:59.966Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1239,6 +1260,22 @@
       "found": 0,
       "at": "2026-12-24T06:45:42.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jackie Hope Glass\" Virginia state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/75237/race/19020/election/1054 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/75237/race/19020/election/1312 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

@@ -147,6 +147,27 @@
           "sha256": "60d2d03031a0d2deb0f8a268209134d797f8fb52dc661ea717f76ed817f8606d"
         }
       }
+    },
+    {
+      "id": "b6d3891ca75bb726d6d47a678a1b7c563f0be2c92a3f1360029e1ebc0f0281f2",
+      "kind": "own-words",
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=479699",
+      "date": "2026-08-27",
+      "date_precision": "day",
+      "passage": "Approve a resolution declaring the City of Austin as a Book Safe Harbor, signifying the City’s commitment to safeguarding equitable access to library materials, protecting the community’s freedom to read",
+      "note": "Austin City Council agenda item that names the council member as a sponsor. The resolution is about the public library. Signed paper.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:35:51.908Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -280,6 +301,21 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Siegel\" Austin Texas candidate questionnaire library book bans: finished",
+        "9 pages listed, 6 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/42038/race/6567/election/592 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

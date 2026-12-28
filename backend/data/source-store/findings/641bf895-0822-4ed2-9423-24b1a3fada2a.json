@@ -940,6 +940,28 @@
           "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
         }
       }
+    },
+    {
+      "id": "a14c6de5776e8c23c0ce3b13fa023b61416219c8075b5554a2ef73348ebcd055",
+      "kind": "own-words",
+      "url": "https://edmnvotes.org/wp-content/uploads/2024/09/39B-Sandra-Feist.pdf",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "Most educators believe students should have access to a wide range of age-appropriate books that include relatable characters and situations that reflect the diversity of Minnesota families. However, certain politicians and big money groups are trying to remove books from school libraries across America, particularly books with LGBTQ+ characters or those that deal with racism in America. How should Minnesota protect its students’ freedom to read? Well, we banned book bans, so that was a good first step! Honestly, the other thing we need to do is just really focus on school board elections and try to keep anti-book board members out of leadership positions. I'm very troubled by this trend.",
+      "note": "Education Minnesota 2024 candidate endorsement questionnaire, question 22 on school library books and freedom to read, as candidate.",
+      "subjects": [
+        "school library books",
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:04.933Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1076,6 +1098,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sandra Feist\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 2 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/54782/race/12195/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54782/race/12195/election/981 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

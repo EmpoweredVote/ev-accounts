@@ -746,6 +746,48 @@
           "sha256": "677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda"
         }
       }
+    },
+    {
+      "id": "563c056df2170ad7382a292c8fda2c25c8f4551677b8fd657ff8e4f3e85b3d40",
+      "kind": "own-words",
+      "url": "https://pasenate.com/?p=138340",
+      "date": "2023-10-06",
+      "date_precision": "day",
+      "passage": "Book bans are part of a fear mongering, hate-filled, discriminatory, national political agenda that is taking aim at our public schools and libraries across the nation and here in our Commonwealth. All students – no matter what they look like, how they identify, where they are from, or who they love – deserve to see themselves or discover themselves in stories told in books – and book bans strip that freedom away,",
+      "note": "Quoted in Pennsylvania Senate Democrats release on hearing on book bans in public and school libraries, as senator and hearing co-host.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:22:24.460Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1bfe45f50353d8a5dcda8514e4a3dd3cf9972630008702fca79a085fc82f5290",
+      "kind": "own-words",
+      "url": "https://pasenate.com/?p=138340",
+      "date": "2023-10-06",
+      "date_precision": "day",
+      "passage": "Book bans and censorship are part of a greater movement to whitewash history and silence already marginalized and minority communities – and we need our all elected officials to stand up for free speech and protect all of our children from any attack that threatens their ability to thrive and be who they are.",
+      "note": "Quoted in Pennsylvania Senate Democrats release on hearing on book bans in public and school libraries, as senator and hearing co-host.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:22:24.460Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -938,6 +980,23 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Katie Muth\" Pennsylvania state senator candidate questionnaire library book bans: finished",
+        "9 pages listed, 4 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://mychesco.com/a/news/government/censorship-crisis-pa-senate-democrats-tackle-rising-book-bans-in-public-libraries (REFUSED)",
+        "blocked: https://ivoterguide.com/candidate/42462/race/6796/election/948 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/42462/race/6796/election/610 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

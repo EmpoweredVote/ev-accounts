@@ -69,6 +69,48 @@
           "sha256": "46a58d2deaac43fdd48ea4d17cbfaa3aa9a8ff1074439b3b2c23f9e920021d9b"
         }
       }
+    },
+    {
+      "id": "0025d46b43f55c757fe3012ac3056be19d3dea88df88cc196a5982867c7c35c4",
+      "kind": "own-words",
+      "url": "https://austinmonitor.com/stories/2022/09/council-opposes-book-banning-adopts-freedom-to-read-resolution/",
+      "date": "2022-09-01",
+      "date_precision": "day",
+      "passage": "So I understand personally the challenges and trials associated with this crucial profession. I remember visiting her library as a child and admiring the banned book displays which defied the oppressive nature of state censorship.",
+      "note": "Said at a council meeting on a resolution on the freedom to read, in the Austin Monitor, as council member. Speaks of a public school library.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:35:48.677Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1762430ca814f394ca0d6523fef91ccd6c98f35660ac212855843a8b6667c1df",
+      "kind": "own-words",
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=392926",
+      "date": "2022-09-01",
+      "date_precision": "day",
+      "passage": "The Council supports the American Library Association's \"Freedom to Read\" statement and opposes book banning.",
+      "note": "Austin City Council resolution 20220901-086, adopted; the Austin Monitor names the council member among its co-sponsors. The resolution is about the public library. Signed paper.",
+      "subjects": [
+        "book bans",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:36:24.897Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -202,6 +244,20 @@
       "found": 0,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"José Vela\" Austin Texas candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

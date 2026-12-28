@@ -497,6 +497,27 @@
           "sha256": "8085a5bd8bc08deff31fe179dadfad34e977f7cdb850f07f1a067ebe127e0bad"
         }
       }
+    },
+    {
+      "id": "4643da5723b15675d91bd1904cf4897cbb6c349ff0042e61f7401826b066475c",
+      "kind": "own-words",
+      "url": "https://www.voteluluflores.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Stand up for academic freedom and fight curriculum censorship or book bans",
+      "note": "Campaign site voteluluflores.com issues page, diversity, equity and inclusion list, as candidate.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-25T02:13:16.531Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -666,6 +687,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lulu Flores\" Texas state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

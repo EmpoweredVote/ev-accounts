@@ -297,6 +297,129 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fa45ece25e49d6e1aa804e0ffb1dae877707560fde1dfc999a9deb7e1270dbdd",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/ORLEG/bulletins/385581a",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "SB 1583, introduced by Senator Lew Frederick (North and North East Portland), would prohibit discrimination when selecting textbooks, instructional and program materials, or library books in public schools (a ban on book bans).",
+      "note": "Legislative newsletter, describing a bill Jama signed on to as Chief Sponsor, as State Senator.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-23T22:14:07.837Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f18b326f8437e437b179fdd9e3e56b93969b19e8c1ddfe11c5457feb6734d4f3",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2025R1/Downloads/PublicTestimonyDocument/140287",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Oregon has an opportunity to lead the nation by standing up for intellectual freedom and the right to read. I urge you to pass SB 1098 and affirm that in Oregon, we don’t ban books, stories, or difficult conversations; we embrace and celebrate them.",
+      "note": "Written testimony to Oregon legislative committee supporting SB 1098, on school library books, as official.",
+      "subjects": [
+        "freedom to read",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:52.490Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "817aa1cb16ebce85ff7b04af0e33fba797c43884ccfc3b27a90eff4972527a2b",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2025R1/Downloads/PublicTestimonyDocument/140287",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I write to you today in strong support of SB 1098, which would prohibit discrimination in selecting books for public school libraries and classrooms.",
+      "note": "Written testimony to Oregon legislative committee on SB 1098, as official.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:52.490Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a5b28e1a78533d0f9873ebd035be8f0ca2a04c25d213e7b418600f367b2818dc",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2025R1/Downloads/PublicTestimonyDocument/140287",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "By banning books, we ban ideas, stifle curiosity, and send a dangerous message.",
+      "note": "Written testimony to Oregon legislative committee supporting SB 1098, as official.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:52.490Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b4eb202384c1cf39de8347e316dddbf7fe941131b52dd0a8606f3e59bce3b95b",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2024R1/Downloads/PublicTestimonyDocument/108350",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Book bans and other censorship efforts are a direct attack on the values of a pluralistic, just society.",
+      "note": "Written testimony to Oregon Senate education committee supporting SB 1583, as official.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:24:00.397Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "859bb7322034048b59c9672a32e95c3114a1d4ff8c627f512e41dcb201b4163a",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2024R1/Downloads/PublicTestimonyDocument/108350",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I write to you today in support of SB 1583, which would prohibit discrimination in the selection of instructional materials and library books in Oregon’s public schools.",
+      "note": "Written testimony to Oregon Senate education committee on SB 1583, as official.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:24:00.397Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -458,6 +581,20 @@
       "found": 1,
       "at": "2026-12-27T15:43:05Z",
       "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kayse Jama\" Oregon state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 9 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 6,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

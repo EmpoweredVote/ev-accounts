@@ -656,6 +656,30 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8d9d8edb817ecae43ac58f7a10c8bf72a85a66534ff4ea17bc0c803b2891fb5c",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H595",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "NC-H-595-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "H 595 (2025-2026 Session): Parental Rights for Curriculum and Books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 17)",
+        "fetched_at": "2026-12-28T08:45:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -749,6 +773,21 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Dean Arp\" North Carolina state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 3 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/4725/race/8383/election/1206 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

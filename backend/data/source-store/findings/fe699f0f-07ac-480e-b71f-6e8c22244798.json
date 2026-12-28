@@ -533,6 +533,89 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5130ff5ff895d71c6244db7a77c011ad77b6b9d36c0ef0539e14c860f31a563a",
+      "kind": "own-words",
+      "url": "https://buckscountybeacon.com/2023/07/state-senator-cappelletti-to-introduce-legislation-to-protect-public-libraries-from-right-wing-book-banning",
+      "date": "2023-07",
+      "date_precision": "month",
+      "passage": "When we look through history, the people who have banned books, who have burned books, have never ended up on the right side of history,",
+      "note": "Quoted in Bucks County Beacon on Cappelletti's proposed bill to prohibit book banning, as state senator.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:03.799Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e6f17742bd5cc21a648d1bd0fd490ba03dcdefe62ea232a1a70c24902aadfbb0",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/pittsburgh/news/state-senator-wants-to-ban-book-bans-in-pennsylvania/",
+      "date": "2023-07-13",
+      "date_precision": "day",
+      "passage": "If you as a parent don't want your children to access certain books, talk to your librarian. Let them know what's appropriate for you. Work with your child to make sure they are accessing what you think is appropriate books.",
+      "note": "Quoted by CBS Pittsburgh about Cappelletti's bill to bar book bans in schools and libraries, as state senator.",
+      "subjects": [
+        "school library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:42.269Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "141f18ffee0b173a06646f776c4765c3749a9784d4279d559180bef1767dd5a8",
+      "kind": "own-words",
+      "url": "https://keystonenewsroom.com/2025/10/24/senator-wants-to-prohibit-book-bans-for-pennsylvania-funded-libraries/",
+      "date": "2025-10",
+      "date_precision": "month",
+      "passage": "The idea of banning books is a direct contradiction to First Amendment guarantees of freedom of speech and press, integral elements of democracy",
+      "note": "Co-sponsorship memo, quoted by The Keystone, on prohibiting book bans in publicly funded libraries, as state senator.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:01.963Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "68b84679c93b57048872350d585aba6ad7ff11bf3dd44d6e929c8439888db8c9",
+      "kind": "own-words",
+      "url": "https://keystonenewsroom.com/2025/10/24/senator-wants-to-prohibit-book-bans-for-pennsylvania-funded-libraries/",
+      "date": "2025-10",
+      "date_precision": "month",
+      "passage": "Americans have a right to explore and engage with differing perspectives to form their own views. Public libraries are places where young people should be able to learn about themselves and people who are different from them, not denied access to the diverse perspectives that books and art offer us all.",
+      "note": "Co-sponsorship memo, quoted by The Keystone, on book bans in public libraries, as state senator.",
+      "subjects": [
+        "public library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:01.963Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -654,6 +737,20 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amanda Cappelletti\" Pennsylvania state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 7 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

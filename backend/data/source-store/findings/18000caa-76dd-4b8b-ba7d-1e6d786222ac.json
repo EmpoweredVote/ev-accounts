@@ -1312,6 +1312,26 @@
           "sha256": "43299f99aade35d3572f4190bb6d450e544be21de1d5448939ba74b661b1a648"
         }
       }
+    },
+    {
+      "id": "e52ea8d411cbb3028be5253f0c1124ed138cd526c2ee0802eea24b3329e17950",
+      "kind": "own-words",
+      "url": "https://pghlesbian.com/?p=39452",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "When they wanted to ban books with “explicit content,” which was really just any LGBTQ content, I voted no.",
+      "note": "Own answer in a Pgh Lesbian political Q&A, as state senator, about a proposal to ban books.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:22:51.133Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1475,6 +1495,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jay Costa\" Pennsylvania state senator candidate questionnaire library book bans: finished",
+        "9 pages listed, 5 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

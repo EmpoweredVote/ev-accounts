@@ -2543,6 +2543,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "74ff34616f11c32da82000b9c205d0aedb878048472d3ff2707c089e445d0d6c",
+      "kind": "own-words",
+      "url": "https://hpr1.com/index.php/feature/news/we-do-not-want-to-expose-them-to-that",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "“The bill is about pornography for children,” Steiner said. “I am definitely opposed to pornography for children.”",
+      "note": "High Plains Reader, on HB 1205 on library books, as official.",
+      "subjects": [
+        "library books",
+        "content limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:22:55.231Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2589,6 +2610,22 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Vicky Steiner\" North Dakota state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 4 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.yahoo.com/news/library-content-bill-faces-skepticism-000636981.html (NOT OPENED bars Claude by name)",
+        "blocked: https://www.yahoo.com/news/lawmakers-weigh-library-censorship-again-110049704.html (NOT OPENED bars Claude by name)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

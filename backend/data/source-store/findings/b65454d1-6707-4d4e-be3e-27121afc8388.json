@@ -921,6 +921,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a97e5b9e8fd8db26422ed84ee662d4d3e551c50425593c7564abde9d75693ff8",
+      "kind": "own-words",
+      "url": "https://www.whro.org/2023-09-27/elections-2023-state-senate-candidate-responses",
+      "date": "2023-09",
+      "date_precision": "month",
+      "passage": "Nobody is suggesting that inappropriate material be allowed in libraries. But what we cannot allow is our libraries to be taken over by political activists who are offended by books that we've taught for generations. “The Color Purple,” “To Kill a Mockingbird,” “Of Mice and Men,” “1984,” “Catcher in the Rye,” the list goes on … all these books are being banned in schools across the country because extreme political activists are waging war against them. And that is unacceptable. We should be deferring to education experts — not the whims of the political fringes.",
+      "note": "WHRO 2023 state Senate candidate questionnaire answer on limits on books in school libraries and classrooms, as candidate.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-25T02:17:56.615Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1108,6 +1129,23 @@
       "found": 0,
       "at": "2026-12-24T06:44:26.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Angelia Williams Graves\" Virginia state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 3 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.virginiamercury.com/2023/10/11/in-henrico-virginia-senate-candidates-battle-over-banning-books-accusation/ (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/57253/race/18908/election/1054 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57253/race/12663/election/820 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

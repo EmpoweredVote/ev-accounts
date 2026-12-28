@@ -2022,6 +2022,68 @@
         "fetched_at": "2026-12-27T19:35:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7c2af877f49276c23413b7aa6dd8aa2518f838958cf746ef982274869441c6d8",
+      "kind": "own-words",
+      "url": "https://townlift.com/2023/07/fire-at-will-utah-state-representative-mike-kohler/",
+      "date": "2023-07",
+      "date_precision": "month",
+      "passage": "My personal view is that I’m not for a book ban, all you do is make them popular",
+      "note": "TownLift interview, state representative on book bans in Utah schools.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T09:49:27.361Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3a8f8bcfc889e823862180b7150b6d2d759995499f53ff9765b0312bd7df700b",
+      "kind": "own-words",
+      "url": "https://townlift.com/2023/07/fire-at-will-utah-state-representative-mike-kohler/",
+      "date": "2023-07",
+      "date_precision": "month",
+      "passage": "But I do think that libraries in elementary, middle schools, and high schools should be age appropriate. I think a lot of it is that parent’s committees haven’t had time to work, but I think in some cases, I think political statements were being made.",
+      "note": "TownLift interview, state representative on school library books and age limits.",
+      "subjects": [
+        "school library books",
+        "age limits"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T09:49:27.361Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "46e9a3ce10117fc5a42aae366924df189d901851241d116478c6574460fabd3c",
+      "kind": "own-words",
+      "url": "https://townlift.com/2023/07/fire-at-will-utah-state-representative-mike-kohler/",
+      "date": "2023-07",
+      "date_precision": "month",
+      "passage": "If you’re 21, you can read whatever you want. And if you’re a parent, and you want your kid to read something, then that’s your choice. But sensitive and pornographic material should not be in libraries.",
+      "note": "TownLift interview, state representative on sensitive material in school libraries.",
+      "subjects": [
+        "school library books",
+        "parents' choice"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T09:49:27.361Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2123,6 +2185,23 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Kohler\" Utah state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 5 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/57832/race/15815/election/1233 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57832/race/15815/election/967 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57832/race/15815/election/882 (closed to us)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

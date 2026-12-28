@@ -623,6 +623,27 @@
           "sha256": "72df96ae1f3cf1681eeded64568703e552a16ce70c6a94aa90b8f3e08b68163b"
         }
       }
+    },
+    {
+      "id": "0431208af84aa454f5c96b2a92dc7607d2bc5ccf10f6552bbaa062a15e33ba3e",
+      "kind": "own-words",
+      "url": "https://www.whro.org/2023-09-27/election-2023-house-of-delegates-candidate-responses",
+      "date": "2023-09",
+      "date_precision": "month",
+      "passage": "Should there be limitations on access to certain books and materials in school libraries and classrooms? If so, what are examples of limitations you support? Lately, there has been much to be said about the limitations on certain books in our libraries and classrooms. I believe that we have intelligent, thoughtful, experienced educators that are administrators of our public education systems. Their focus should be on providing optimum educational opportunities for our youth so that they can learn and flourish as productive citizens.",
+      "note": "WHRO 2023 House of Delegates candidate questionnaire, answer on limits on books in school libraries, as candidate.",
+      "subjects": [
+        "school library books",
+        "limits on books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-27T17:25:59.966Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -713,6 +734,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"C. Hayes\" Virginia state representative candidate questionnaire library book bans: finished",
+        "2 pages listed, 2 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

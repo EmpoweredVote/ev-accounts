@@ -1034,6 +1034,48 @@
         "fetched_at": "2026-12-24T04:20:28.011Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f8db0a1e696f0d1959c33b525f661096f011473f06b02245573c6e0ac8a5d835",
+      "kind": "own-words",
+      "url": "https://ccxmedia.org/news/newsmakers-rep-frazier-calls-book-ban-legislation-a-net-positive",
+      "date": "2024-05-26",
+      "date_precision": "day",
+      "passage": "It’s about putting a process in place. Each school district will have to have a policy in place to evaluate and determine which types of materials and books that we have in public libraries.",
+      "note": "CCX Media Newsmakers interview, as state representative, about the 2024 school library materials bill.",
+      "subjects": [
+        "school library books",
+        "reviewing books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:33.383Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7b7b66b645fb176e9e841a27dcc268297e3c0144d049710b0326898d5bb3c748",
+      "kind": "own-words",
+      "url": "https://ccxmedia.org/news/newsmakers-rep-frazier-calls-book-ban-legislation-a-net-positive",
+      "date": "2024-05-26",
+      "date_precision": "day",
+      "passage": "We have not taken away the ability of parents to come in and say, ‘hey, I think these materials and this curriculum is not ok for my kid, I would like the district to review it.’ That process will still be in place, but we will have some uniformity around the process.",
+      "note": "CCX Media Newsmakers interview, as state representative, about parents asking for review of school materials.",
+      "subjects": [
+        "parents' say",
+        "reviewing books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:33.383Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1197,6 +1239,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cedrick Frazier\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 5 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/54785/race/12340/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54785/race/12200/election/801 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

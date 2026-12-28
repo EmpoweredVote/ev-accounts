@@ -1953,6 +1953,27 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "875ca1b8ded3e95d304487b36342a1f9f523cb2eaba1c89bd764e3d664eab2e4",
+      "kind": "own-words",
+      "url": "https://www.fcnp.com/2023/01/20/delegate-marcus-simons-richmond-report-42/",
+      "date": "2023-01-20",
+      "date_precision": "day",
+      "passage": "In response to the growing and disturbing number of books being targeted by far-right MAGA activists around the Country and here in Virginia, I set up the library outside my office to give folks an opportunity to see and borrow some of the books that are being taken out of circulation.",
+      "note": "Fairfax County Times column, Delegate's Richmond report, on a little banned book library at the office.",
+      "subjects": [
+        "book bans",
+        "access to books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T09:49:42.476Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2059,6 +2080,23 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Marcus Simon\" Virginia state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/26799/race/18940/election/1312 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/26799/race/4422/election/344 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/26799/race/6519/election/848 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

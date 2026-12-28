@@ -1249,6 +1249,30 @@
           "sha256": "9e1274d51913d7377dce1717d50b6769c598a0df6570bf62ef6ff3ddffc503f8"
         }
       }
+    },
+    {
+      "id": "ba59999eaf08c8c8ab8e9b4bc190790cf0059046a9989fce7a3732a796cdca55",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1195/details",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "IN-HB-1195-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "HB 1195 (2025 Regular Session): Pornographic material."
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 17)",
+        "fetched_at": "2026-12-28T08:45:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1381,6 +1405,26 @@
       "found": 1,
       "at": "2026-12-27T18:39:07Z",
       "by": "border-security, pages opened by hand with the runner present (step 41)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Martin Carbaugh\" Indiana state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 1 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/25264/race/4282/election/480 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/25264/race/24273/election/1357 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/25264/race/4282/election/1096 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/25264/race/4282/election/392 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/25264/race/4282/election/284 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/25264/race/4282/election/956 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

@@ -1048,6 +1048,26 @@
           "sha256": "db162ed93e0336abf94c103fe4e02c8bf33b1a2248b84b72c4009fc49c445e83"
         }
       }
+    },
+    {
+      "id": "59f3126dcf01dc071714fc7e8ca78cbae751537387d1b82a033923fd2c1c76c6",
+      "kind": "own-words",
+      "url": "https://www.washingtonblade.com/2024/03/27/joe-vogel-would-make-history-if-elected-to-congress/",
+      "date": "2024-03",
+      "date_precision": "month",
+      "passage": "Book bans in a free democratic society have absolutely no place",
+      "note": "Quoted in Washington Blade interview on book bans and Moms for Liberty in Maryland, as a delegate and congressional candidate.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:47:15.674Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1173,6 +1193,20 @@
       "found": 0,
       "at": "2026-12-24T09:14:39.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Joe Vogel\" Maryland state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 2 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

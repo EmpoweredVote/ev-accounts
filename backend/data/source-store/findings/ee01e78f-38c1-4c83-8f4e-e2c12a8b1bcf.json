@@ -656,6 +656,31 @@
           "sha256": "5db1e845e9a03dcf26c23363d1d0109daa9527b8d37ff0cf663864060a912ffe"
         }
       }
+    },
+    {
+      "id": "c92f1bb2ba4c1f22f804d41acd84e0587c97f04e57e8c1693fce5ff26a3e4937",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1069/ByCategory",
+      "date": "2023-05-03",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1069-2023",
+      "act": "nay",
+      "motion": "Senate: Third Reading RCS#3",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#3, 2023-05-03: nay (tally 27–12); census gate: none.",
+      "subjects": [
+        "HB 1069 (2023 Florida Regular Session): Education"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 17)",
+        "fetched_at": "2026-12-28T08:35:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -758,6 +783,21 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Bobby Powell\" Palm Beach County Florida candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/26747/race/15766/election/991 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

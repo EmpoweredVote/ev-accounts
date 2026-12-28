@@ -238,6 +238,47 @@
           "sha256": "b41f296a485730752dcd5618b93ef661fca5432a8890b67e5c9270b5026b2e80"
         }
       }
+    },
+    {
+      "id": "3c47e3359c88a6c327269d6ebcddd85f7c78a22d2c2d9e5b5d55402e4efe9dcf",
+      "kind": "own-words",
+      "url": "https://teachthevote.atpe.org/Candidates/Lauren-Simmons",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need to get politics out of our public education system. While I certainly support making accommodations for the healthcare, safety, and learning needs of students, censorship, book bans, and other considerations are not appropriate.",
+      "note": "Answer on the ATPE Teach the Vote questionnaire, on book bans and parents' wishes in public schools, as candidate for Texas House.",
+      "subjects": [
+        "book bans",
+        "censorship"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:43:51.116Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e66c69ac8d5c084ed9a4b09a73fd716a899a399c3ccb7f74e73ba0ba28d2424a",
+      "kind": "own-words",
+      "url": "https://defendernetwork.com/people/dn-news-profiles/state-rep-lauren-simmons-texas/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Especially now when we’re talking about banning books that contain history and anti-DEI measures…but there is a reason why those things were in place,",
+      "note": "Quoted in the Defender Network profile, on banning books, as State Representative.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-25T02:56:15.702Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -407,6 +448,20 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lauren Ashley Simmons\" Texas state representative candidate questionnaire library book bans: finished",
+        "13 pages listed, 6 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

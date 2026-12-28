@@ -1017,6 +1017,93 @@
           "sha256": "9e1274d51913d7377dce1717d50b6769c598a0df6570bf62ef6ff3ddffc503f8"
         }
       }
+    },
+    {
+      "id": "ba59999eaf08c8c8ab8e9b4bc190790cf0059046a9989fce7a3732a796cdca55",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1195/details",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "IN-HB-1195-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "HB 1195 (2025 Regular Session): Pornographic material."
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 17)",
+        "fetched_at": "2026-12-28T08:45:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1ac73e7f276924417d92b998407f1ff82a2c333788de51a32ca1b14e1a22b4bb",
+      "kind": "own-words",
+      "url": "https://www.insideindianabusiness.com/articles/bill-would-expand-k-12-curricular-material-ban-to-include-pornographic-material",
+      "date": "2025-01-27",
+      "date_precision": "day",
+      "passage": "A lot of the books are being interpreted differently…and what we want to do is keep obscene materials away from children.",
+      "note": "Indiana Capital Chronicle, on Abbott's HB 1195 on pornographic material in K-12 schools, as state representative.",
+      "subjects": [
+        "school library books",
+        "obscene material"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:05.204Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "90e689f7f5d1b29b85fa34ed1aed0fa75b243bf3dba8d2d61b66d48c319d1e50",
+      "kind": "own-words",
+      "url": "https://www.insideindianabusiness.com/articles/bill-would-expand-k-12-curricular-material-ban-to-include-pornographic-material",
+      "date": "2025-01-27",
+      "date_precision": "day",
+      "passage": "There are some artistic things, and there are questionable books, that one person might think, ‘No, that shouldn’t be here,’ because it’s a community standard. But others think it’s OK",
+      "note": "Indiana Capital Chronicle, on Abbott's HB 1195 on pornographic material in schools, as state representative.",
+      "subjects": [
+        "school library books",
+        "community standards"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:05.204Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c1df9fb18f79ec1ea628b5f5bb8c2ed149681b2490990dd94286c756d43824f1",
+      "kind": "own-words",
+      "url": "https://www.insideindianabusiness.com/articles/bill-would-expand-k-12-curricular-material-ban-to-include-pornographic-material",
+      "date": "2025-01-27",
+      "date_precision": "day",
+      "passage": "And something to remember is—as it was addressed in the Supreme Court—with First Amendment rights, the school is a government entity…and we have control over that. Thus, those rights apply in a different level and magnitude than they do for the general public.",
+      "note": "Indiana Capital Chronicle, on Abbott's HB 1195 and school book removal, as state representative.",
+      "subjects": [
+        "school library books",
+        "book removal"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:05.204Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1148,6 +1235,20 @@
       "found": 1,
       "at": "2026-12-27T18:39:07Z",
       "by": "border-security, pages opened by hand with the runner present (step 41)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David Abbott\" Indiana state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

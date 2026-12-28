@@ -987,6 +987,88 @@
         "fetched_at": "2026-11-01T08:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e2f4d4de8e476aad3c2d49edad91085f1e5758f917eb01d02f26c1d74cb03fd0",
+      "kind": "own-words",
+      "url": "https://bridgemi.com/michigan-government/democratic-bills-aim-rein-library-book-challenges-michigan",
+      "date": "2024-11-18",
+      "date_precision": "day",
+      "passage": "What we’re trying to do is support libraries and take some of the pressure off the local librarians so there’s not so much personal attack going on,",
+      "note": "Bridge Michigan, on House Bills 6034 and 6035 (Freedom to Read Act, public and district libraries), as state representative.",
+      "subjects": [
+        "library book challenges",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:44:01.279Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "eade9ce4ed99b6506a4508f72f1ec84e34aa167b9ef7e79d572afea1145deb6e",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=3250157",
+      "date": "2024-12-04",
+      "date_precision": "day",
+      "passage": "[The bills] will protect local control in our libraries by establishing clear standards and processes for selecting and withdrawing materials from collections. By protecting our libraries, we’re not just preserving those books, we are supporting freedom, community, and the values that unite us.",
+      "note": "Testimony reported by The Center Square in the Washington Examiner, on HB 6034 and 6035 on public library materials, as state representative.",
+      "subjects": [
+        "library materials",
+        "library book removal"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:44:23.913Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "43f3d5159b61b6c131b6b06f852771d57116e6ac5e52e5890cbce11da5ca2784",
+      "kind": "own-words",
+      "url": "https://housedems.com/?p=307368",
+      "date": "2025-03-13",
+      "date_precision": "day",
+      "passage": "The Freedom to Read Act champions our democratic values, ensuring that the right to read remains an unassailable freedom.",
+      "note": "Michigan House Democrats press release on introducing the Freedom to Read Act, HB 4250 and 4251, as state representative.",
+      "subjects": [
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:44:19.660Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6d81e907c18c00a060b8b1267ec185ccc55e54c929b60d036d6e87a56f16627a",
+      "kind": "own-words",
+      "url": "https://housedems.com/?p=307368",
+      "date": "2025-03-13",
+      "date_precision": "day",
+      "passage": "Every person deserves the opportunity to see themselves and others in the stories they read, to learn about different perspectives and to build empathy and understanding",
+      "note": "Michigan House Democrats press release on the Freedom to Read Act, as state representative.",
+      "subjects": [
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:44:19.660Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1164,6 +1246,23 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Carol Glanville\" Michigan state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 5 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/65043/race/8551/election/976 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/65043/race/15583/election/930 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/65043/race/8551/election/1244 (closed to us)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

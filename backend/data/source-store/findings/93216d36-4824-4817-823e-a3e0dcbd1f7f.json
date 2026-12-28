@@ -1165,6 +1165,9 @@
       "instrument_id": "UT-HB-29-2024",
       "act": "yea",
       "motion": "Conference Committee - Final Passage",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
       "note": "UT House, Conference Committee - Final Passage, 2024-02-21: yea (tally 52–18); census gate: none.",
       "subjects": [
         "review of challenged school library books, which can remove a book for all students"
@@ -1180,9 +1183,6 @@
           "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/UT-HB-29-2024.txt",
           "sha256": "8e23862583b512d9400411b716378c8aff3b67642096ffb255499c8349ec5d70"
         }
-      },
-      "gate_by_topic": {
-        "education-library-books": "none"
       }
     }
   ],
@@ -1321,6 +1321,22 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ariel Defay\" Utah state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 0 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/80637/race/33747/election/1486 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80637/race/15788/election/1233 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

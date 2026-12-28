@@ -639,6 +639,88 @@
           "sha256": "0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf"
         }
       }
+    },
+    {
+      "id": "1bed546adfd9dadf601ccf22d19b760abe7c2ebc85fe544356b3ba648ba4c694",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1471",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "The bill we send to the Governor’s desk today is a bold statement against the dystopian attempts to ban books in our schools and public libraries",
+      "note": "Massachusetts Legislature press release, as lead Senate sponsor on S.2696, about banning books in schools and public libraries.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:42:17.405Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f9ca7a00ce5e160b7405a9eef644e08ebec8feb3f54b0ffe1b46a617259ad25d",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1471",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "Massachusetts is not immune from politically motivated attempts at censorship, and violent threats against librarians have brought real harm to our communities. With this legislation, we safeguard everyone’s right to intellectual discovery, while protecting the people who make our libraries and schools such vibrant places of curiosity and possibility.",
+      "note": "Massachusetts Legislature press release, as lead Senate sponsor on S.2696, about censorship and librarians.",
+      "subjects": [
+        "censorship",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:42:17.405Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ae44e0dcace2d8d894f4624c5c260e9780f58f7ad076013d57f979a9e55fb635",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1471",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "Today's action sends a clear message — in Massachusetts, we don’t ban books, we champion them.",
+      "note": "Massachusetts Legislature press release, as lead Senate sponsor on S.2696, about banning books.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T05:42:17.405Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6b656c187608858ce479f44b553ffdce6d45353ab6b3243ffa1180439a077b02",
+      "kind": "own-words",
+      "url": "https://www.senatorcyr.com/press",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We Must Fight Back Against Book Bans",
+      "note": "Title of a commentary listed under Ideas & Commentary on Julian Cyr's Senate site; only the title shown, as official.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:27:36.343Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -766,6 +848,21 @@
       "found": 2,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Julian Cyr\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 3 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://news.yahoo.com/cyr-seeks-guarantee-school-library-101152365.html (NOT OPENED bars Claude by name)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

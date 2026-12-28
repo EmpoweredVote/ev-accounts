@@ -1074,6 +1074,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0f70b41c0be671892e3c094a849916582bc3bc1e17a3a6a6983767788dcc1381",
+      "kind": "own-words",
+      "url": "https://electedelson.com/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Mark proudly supported the Freedom to Read Act, a piece of legislation that works against book bans. We have seen an increased number of instances of individuals trying to remove books from school curriculums and public libraries related to the LGBTQ+ and Jewish communities. At a time where we are regularly reading news of hate crimes, expanding access to educational materials that unite us, instead of divide us, is imperative.",
+      "note": "Text on Delegate Edelson's own campaign/office site (electedelson.com), about the Freedom to Read Act and book bans.",
+      "subjects": [
+        "book bans",
+        "freedom to read",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-25T02:12:31.861Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1221,6 +1243,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mark Edelson\" Maryland state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

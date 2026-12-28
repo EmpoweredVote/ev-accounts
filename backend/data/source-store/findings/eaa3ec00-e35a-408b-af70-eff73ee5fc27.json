@@ -1059,6 +1059,69 @@
         "fetched_at": "2026-12-27T13:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0ad18405238b38dab0b2e2fea297cb505de5a4475572d948fd8ea47869dabe56",
+      "kind": "own-words",
+      "url": "https://senatorscottmartinpa.com/?p=5680",
+      "date": "2022-06-21",
+      "date_precision": "day",
+      "passage": "Under Senate Bill 1277, parents would have the opportunity to review learning materials and the power to opt their children out of that coursework or prevent their child from viewing that particular book from the library.",
+      "note": "Press release on Senator Martin's own site about Senate Bill 1277, as senator.",
+      "subjects": [
+        "school library books",
+        "parents' permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:49.601Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bcf1d43bcb8ebd7651e11c8d5fedbe32e6a813926b27829653f161545879991e",
+      "kind": "own-words",
+      "url": "https://senatorscottmartinpa.com/?p=6772",
+      "date": "2023-10-27",
+      "date_precision": "day",
+      "passage": "It would not ban any books from Pennsylvania school curriculum or libraries, but rather empower parents to control only what their own children have access to in school.",
+      "note": "Senator Martin's e-news on Martin's own site, about Senate Bill 7 on school books, as senator.",
+      "subjects": [
+        "school library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:01.980Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "34d6edc0f0461ed8dc4a1f59cb7bb4cd8728e336d3b6fe8b801ea9ef6606c783",
+      "kind": "own-words",
+      "url": "https://senatorscottmartinpa.com/?p=6772",
+      "date": "2023-10-27",
+      "date_precision": "day",
+      "passage": "The Senate approved legislation that would empower parents to protect their own child from accessing sexually explicit content at school, without impacting the books available to other students.",
+      "note": "Senator Martin's e-news on Martin's own site, about Senate Bill 7, as senator.",
+      "subjects": [
+        "school library books",
+        "parents' permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T10:23:01.980Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1259,6 +1322,24 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Scott Martin\" Pennsylvania state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 4 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/29895/race/5002/election/778 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29895/race/17639/election/1228 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29895/race/5002/election/486 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29895/race/5002/election/417 (closed to us)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

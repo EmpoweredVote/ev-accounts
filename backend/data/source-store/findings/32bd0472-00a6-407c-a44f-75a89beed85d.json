@@ -1690,6 +1690,67 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "787496d7d15c3e20a643d3b29aaecf57c99fdbe923e4ad7e2a799788832cd3b0",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/SJUD-2307-20250210-36684-F-ERBELE_ROBERT.pdf",
+      "date": "2025-02",
+      "date_precision": "month",
+      "passage": "When my constituents informed me that the Librarian and the Superintendent would not honor their request to remove the book I encouraged them to get a petition of support from the patrons of the district, which they did and had over 200 signatures in a very short time.",
+      "note": "Written testimony to the North Dakota Senate Judiciary committee on a bill (SB 2307), as a senator, about a school library book.",
+      "subjects": [
+        "school library books",
+        "removing books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:48:12.145Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b83aa213935917326af9f27aab3b8585314d7fdfd24651f4872b895e7fa4309b",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/SJUD-2307-20250210-36684-F-ERBELE_ROBERT.pdf",
+      "date": "2025-02",
+      "date_precision": "month",
+      "passage": "As I see it a book has no soul or feelings, it will not be hurt if it is not read. Any one can buy the book and put it on their coffee table if they so choose, but an educational institution funded by taxpayer dollars should not be buying books of a suspect nature, there are thousands of good beneficial books to choose for a public school.",
+      "note": "Written testimony to the North Dakota Senate Judiciary committee, as a senator, about books bought by public schools.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:48:12.145Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aa92eafbbe17d59a5569263945b6b010040c1f3689ca925515b738306d70cf34",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/SJUD-2307-20250210-36684-F-ERBELE_ROBERT.pdf",
+      "date": "2025-02",
+      "date_precision": "month",
+      "passage": "What I saw was the sexualization of our children, and a weaponization of children against their parents.",
+      "note": "Written testimony to the North Dakota Senate Judiciary committee, as a senator, about a school book dispute.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:48:12.145Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1736,6 +1797,21 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Robert Erbele\" North Dakota state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/60006/race/20407/election/1222 (closed to us)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

@@ -570,6 +570,48 @@
           "sha256": "a2ee95d3b6df383e27013c8b19387437cfeb67715da6139a196a6364e3d8b3a3"
         }
       }
+    },
+    {
+      "id": "42cb801a5709ae8241258f9220395e7bc757f791be64426b47aaff4d23326305",
+      "kind": "own-words",
+      "url": "https://www.senatormikemoore.com/new-blog/2025/11/17/senate-passes-bill-guarding-against-politically-motivated-book-bans",
+      "date": "2025-11-17",
+      "date_precision": "day",
+      "passage": "“At a time when book bans are being enacted across the nation, Massachusetts is acting to protect the most basic rights guaranteed by the United States Constitution: freedom of speech, freedom of information, and freedom of expression. I am proud to have voted to approve this bipartisan bill because our constitutional rights are and will always be worth fighting for.”",
+      "note": "Senate newsroom post on S.2696, a bill on school and public library book removal, as state senator.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:27.200Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a1e1ecbad481cecf12320f7cc763f79ec89285119d0c4176855778b8dc8ae656",
+      "kind": "own-words",
+      "url": "https://www.senatormikemoore.com/new-blog/2025/11/17/senate-passes-bill-guarding-against-politically-motivated-book-bans",
+      "date": "2025-11-17",
+      "date_precision": "day",
+      "passage": "“Massachusetts has long led the nation in education and a big part of that is the abundance of information; if you are curious about the world around you, our public libraries will have a book where you can learn all about it — even controversial subjects. This legislation protects this legacy of freedom of thought while creating structured processes for how we decide whether a book is appropriate or not,”",
+      "note": "Senate newsroom post on S.2696, a bill on library books and how removal is decided, as state senator.",
+      "subjects": [
+        "library books",
+        "book challenges"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:27.200Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -770,6 +812,20 @@
       "found": 1,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Michael Moore\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "4 pages listed, 4 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

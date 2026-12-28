@@ -384,6 +384,111 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8c9df07d6ce44d7c03b15b0d6589ad66d8b213f9cfc1187405a989bd13315d80",
+      "kind": "own-words",
+      "url": "https://mblc.state.ma.us/mblc_blog/2025/11/14/oliveiraspeech11_13_2025/",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "It guarantees that materials remain accessible during review and that librarians and educators are protected when they uphold the values of intellectual freedom.",
+      "note": "Speech at Massachusetts Senate hearing on An Act Regarding Free Expression, about library materials during challenges.",
+      "subjects": [
+        "school library books",
+        "book challenges"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:34.420Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "63ce225f5f9da3a206311d874a305849900f58fa555dd5f1700d3a74cf74f07f",
+      "kind": "own-words",
+      "url": "https://mblc.state.ma.us/mblc_blog/2025/11/14/oliveiraspeech11_13_2025/",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "And to make sure that decisions about library materials are made by trained, professional librarians, not by politicians or activists looking to score points in a culture war.",
+      "note": "Speech at Massachusetts Senate hearing on An Act Regarding Free Expression, about who decides library materials.",
+      "subjects": [
+        "librarians",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:34.420Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fe4c12857568e7bb078462efebc5e71c40351e9349044431fc0273ac4752acac",
+      "kind": "own-words",
+      "url": "https://mblc.state.ma.us/mblc_blog/2025/11/14/oliveiraspeech11_13_2025/",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "These loud voices, driven by a hate organization based nearly 100 miles outside of my community claimed to “protect children.” But the truth is, it wasn’t about protection. It was about control.",
+      "note": "Speech at Massachusetts Senate hearing, about calls to ban books from Ludlow school libraries.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:46:34.420Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "507e17d7bf203318315a98b7a5820771dbb69924a01246cdbdafaee33ac13d41",
+      "kind": "own-words",
+      "url": "https://mblc.state.ma.us/mblc_blog/?p=2177",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "It ensures that challenges to library materials are handled transparently and professionally. It guarantees that materials remain accessible during review and that librarians and educators are protected when they uphold the values of intellectual freedom.",
+      "note": "Speech at Massachusetts Senate hearing on An Act Regarding Free Expression, posted on the MBLC blog, about challenges to library materials, as senator.",
+      "subjects": [
+        "school library books",
+        "reviewing challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:47:24.944Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cc38cdfa4fa4431e1de48089d43c46ee6ea16a7f6acb2c908fa90da2a123a464",
+      "kind": "own-words",
+      "url": "https://mblc.state.ma.us/mblc_blog/?p=2177",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "Before being elected to this legislature, the Ludlow School Committee began hearing from a small, but loud minority that would have banned certain books from our school libraries.",
+      "note": "Speech at Massachusetts Senate hearing on An Act Regarding Free Expression, posted on the MBLC blog, about a book ban request in Ludlow, as senator.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:47:24.944Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -587,6 +692,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jacob Oliveira\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 6 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 5,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

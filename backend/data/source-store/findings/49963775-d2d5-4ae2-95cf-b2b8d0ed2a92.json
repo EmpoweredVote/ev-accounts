@@ -604,6 +604,28 @@
           "sha256": "f2e0a4fdd3b14c6d71e1ba636abcff797a18c648e996600b8ba8556f00cc8bf9"
         }
       }
+    },
+    {
+      "id": "3aaa5740450359f39642bb78c16f52ebfced804deaf92ca746106e79b527bbad",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/mike-connolly-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Answer to the Progressive Massachusetts 2026 questionnaire, Right to Read question on school and public library books, as representative.",
+      "subjects": [
+        "school library books",
+        "freedom to read",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:47:27.351Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -733,6 +755,20 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Connolly\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 6 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

@@ -1881,6 +1881,68 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ca5fc8d948e044c1a80f0154d4a410d6edddc725ce30f00ed81f6a0dc0ba6ce9",
+      "kind": "own-words",
+      "url": "https://www.indianasenaterepublicans.com/state-sen-jim-tomes-statement-on-senate-bill-12",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "It is important to understand that this bill does not ban or censor any books - only removes the 'educational' defense a library can use if the presence of an inappropriate book accessible to children comes into question.",
+      "note": "Indiana Senate Republicans site, Tomes's statement on Senate Bill 12 about books in school libraries, as state senator.",
+      "subjects": [
+        "school library books",
+        "obscene material"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:47:22.326Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ba853feccc90af6266302500208be3c95c277b9a845bac2585babcce2055ecb9",
+      "kind": "own-words",
+      "url": "https://www.indianasenaterepublicans.com/state-sen-jim-tomes-statement-on-senate-bill-12",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Senate Bill 12 is a bill that addresses this issue in a simple way, striking the word 'educational' out of our current statute and taking away the excuse that these books hold any educational value if a school decides to make them available in their library.",
+      "note": "Indiana Senate Republicans site, Tomes's statement on Senate Bill 12 about school library books.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:47:22.326Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f30f83e222cae50db82cab20ebbe114a085857589c43e6b0678ae06ad34d13bc",
+      "kind": "own-words",
+      "url": "https://www.indianasenaterepublicans.com/state-sen-jim-tomes-statement-on-senate-bill-12",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "About four years ago, I was approached by concerned parents who showed me a series of books they discovered were readily available to their children in school and public libraries. These books contain obscene, pornographic material no child should be exposed to.",
+      "note": "Indiana Senate Republicans site, Tomes's statement on Senate Bill 12 about books in school and public libraries.",
+      "subjects": [
+        "school library books",
+        "obscene material"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:47:22.326Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2018,6 +2080,22 @@
       "found": 1,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"James Tomes\" Indiana state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://indianacapitalchronicle.com/2023/03/01/indiana-senate-advances-bill-to-ban-certain-library-materials-for-minors (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/29454/race/30648/election/1456 (closed to us)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

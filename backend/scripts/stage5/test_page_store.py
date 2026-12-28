@@ -293,6 +293,24 @@ class T(unittest.TestCase):
         t = ps.page_text(b'<html><body><p>Menu</p><script>var a = 1;</script >\n<p>The lamp is mine.</p><script>var b = 2;</script></body></html>')
         self.assertIn('The lamp is mine.', t); self.assertNotIn('var', t)
 
+    def test_a_dead_network_is_not_a_result(self):
+        """28 December 2026: the network dropped, 1,773 pages came back "not readable", the save ended with exit 0 and 500 people looked as if nothing had been found."""
+        import unittest.mock as m
+        dead = self.file('dead.tsv', ''.join(f'http://127.0.0.1:1/p{i}\t{A}\n' for i in range(20)))
+        with m.patch.dict(os.environ, SAVED_PAGES_CONTROL='http://127.0.0.1:1/'): r = self.run_('save', '--urls', dead, '--topic', 'lamps')
+        self.assertEqual(r.stdout.count('NOT OPENED'), 20, r.stdout + r.stderr); self.assertEqual(r.returncode, 3, r.stderr); self.assertIn('NOT A RESULT', r.stderr)
+        with m.patch.dict(os.environ, SAVED_PAGES_CONTROL=self.u + '/a'): r = self.run_('save', '--urls', dead, '--topic', 'lamps')   # the sites are silent, the network is fine
+        self.assertEqual(r.returncode, 0, r.stderr); self.assertNotIn('NOT A RESULT', r.stderr)
+
+    def test_a_short_drop_is_seen_after_the_network_is_back(self):
+        """The control answers again by the time it is asked; a site that was silent and answers now gives the drop away."""
+        import saved_pages as sp
+        class Net:
+            def __init__(self, up): self.up = up
+            def get(self, u): return ('200', b'', u) if any(x in u for x in self.up) else ('000', b'', u)
+        silent = [f'https://s{i}.org/p' for i in range(30)]
+        self.assertTrue(sp.network_was_down(Net(['s1', 'example.com']), silent)); self.assertFalse(sp.network_was_down(Net(['s7.org', 'example.com']), silent)); self.assertTrue(sp.network_was_down(Net([]), silent))
+
     def test_robots_longest_rule_and_both_groups(self):
         g = lambda t: ps.robots_groups('200', t); a = ps.robots_answer
         self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/b/c'), 'allowed'); self.assertEqual(a(g('User-agent: *\nDisallow: /a\nAllow: /a/b'), 'https://x.org/a/c'), 'bars every robot')

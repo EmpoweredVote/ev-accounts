@@ -691,6 +691,27 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "653c40951381517e4673764adb3a9dfcf71318911e4a8c5883503a341cf1c571",
+      "kind": "own-words",
+      "url": "https://pasenate.com/?p=138486",
+      "date": "2023-10-18",
+      "date_precision": "day",
+      "passage": "SB 7 is a book ban in violation of the 1st Amendment but it is also a part of the plan to destroy public education in direct violation of the Pennsylvania Constitution. So I am a firm No today, I was a No last time we ran this bill, and I will be a No for every step this Committee takes towards dismantling public education.",
+      "note": "Statement on Pennsylvania Senate Democrats site, as Senate Education Committee minority chair, on committee vote on SB 7.",
+      "subjects": [
+        "book ban bill",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T07:34:53.344Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1038,6 +1059,23 @@
       "found": 0,
       "at": "2026-12-27T10:14:17.722Z",
       "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lindsey Williams\" Pennsylvania state senator candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.wesa.fm/politics-government/2023-09-25/democrats-stop-book-ban-pa-republican-senate (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/42460/race/13654/election/948 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/42460/race/6772/election/610 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }
