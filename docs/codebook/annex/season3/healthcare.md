@@ -25,7 +25,9 @@
    - A repeal of the whole act that puts smaller help or rules in its place _(head; three of three test readers)_.
    - Not 5: some help or some rules remain, or new ones replace them.
 5. **"Leave insurance to the private market, with no government help or rules."**
-   - Ends all help and rules, such as repealing the whole Affordable Care Act with nothing in its place. Own words for that, or for no government role in health insurance.
+   - Own words for no government help and no rules, or for no government role in health insurance.
+   - Own words that Medicare and Medicaid are enough and no other taxpayer-funded program is needed, with nothing for rules on insurers _(head, 2026-12-28; 18 of 18 blind readings of two such statements)_. "No new programs" alone is blank (2 of 6 readings said 5): it leaves existing help open.
+   - 🔴 **A repeal of the whole Affordable Care Act is not enough on its own** _(head, 2026-12-28)_: see "Repeal" under the landing rules.
    - Praise of markets or competition alone is blank _(head)_.
 
 **Landing rules**
@@ -34,7 +36,12 @@
 - A repeal bill that also ends the Medicaid expansion is read on its private insurance part alone _(head)_. The Medicaid part belongs to `medicare/aid` and does not make the bill `multi-subject` when both parts repeal the same act.
 - One record that adds one kind of help or rule and cuts another: leave it blank and flag it _(head)_.
 - One person with acts on 3 and on 4: the newer act governs only on the same thing; otherwise blank, `adjacent-chairs`, and flag it _(head)_. The wording review counts these people.
-- "Repeal and replace" in own words with no replacement named is 5; with smaller help or rules named, 4 _(head)_.
+- **Repeal** _(head, 2026-12-28, after the first research; replaces the reading that a whole repeal is 5)_. A repeal names what should end, not what should follow.
+  - A bill, vote or own words for repealing the whole act, or for "repeal and replace" with nothing named: no rung on its own, `direction-only`.
+  - The same person also backed a bill that cuts or loosens part of the help or rules, or named smaller help or rules: 4.
+  - The same person also said that government should give no help and set no rules: 5.
+  - Why: of the 98 people a whole repeal had put on 5, 97 had also backed a bill that keeps some help, and the four of them in the own-words sample all named smaller help or rules. Readers who were not told our rules put "repeal and replace" on 5 in 0 of 24 readings, a bare "repeal" in 1 of 24, and a whole-repeal bill in 8 of 24.
+- Rungs 3 and 4 on one part: the explanation names the part the record shows and says that the other part is not shown _(head, 2026-12-28)_.
 - More help and the same help both sit on 3. Tag which one the record shows, because the wording review reports it _(head)_.
 
 **No rung**
