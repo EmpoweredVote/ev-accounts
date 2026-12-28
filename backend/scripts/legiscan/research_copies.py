@@ -16,6 +16,8 @@ Such a file proves nothing and is never cited; it is kept so that nothing is los
 It uses the pack, store and read-back of cache_copies.py, in the same private bucket, under mac-copies/research/<topic>/.
 research-copies.tsv, beside this file and in git, is the list. Links are never followed or deleted: they point at the LegiScan
 sessions other topics read. `save` refuses a file that holds a value of our own .env. `free` keeps what KEEP names.
+Two lists a topic can add to, in TOPICS: what is LEFT OUT (never stored, never deleted: LegiScan and Open States files, a
+browser profile with sign-ins) and what is stored but also STAYS here (other topics' scripts or our tools read it).
 """
 import argparse, concurrent.futures as cf, datetime, io, os, re, sys, tarfile, threading
 from compression import zstd
@@ -30,15 +32,49 @@ COLS = ['topic', *cc.COLS]
 BATCH = 150 * 2**20      # bytes of files in one piece, before packing
 # read by our tools or by people after a topic is closed: stays on this computer as well
 KEEP = re.compile(r'^(?:[^/]+|stage\d[^/]*/[^/]+|stage5/(?:codes|blind-check|legiscan)/.*)$')
+# never stored and never deleted, in every topic: any folder named after LegiScan or Open States
+LEFT_OUT = r'(?:^|/)[^/]*(?:legiscan|open-?states)[^/]*/'
+# {topic folder: (left out as well, stays here as well)}, matched from the start of the path inside the topic folder
+TOPICS = {'s3-prep-voting-rights': (
+    # the KY, TN and SC sessions are linked from eight other folders; the rest are raw answers of the two services or bulk rows of their votes
+    r'stage5/remaining-states/(?:ky|tn|sc|oh/bills/ga132)/|stage5/write/(?:tx-held-blanks/|(?:nc-01|wi-01)/vote-rollcalls\.json$|nc-01/bill-votes\.json$|wi-01/ab7s-out\.json$|tx-r18/bill-votes[^/]*$)'
+    r'|stage5-r7/(?:winners21/(?:ds21/|ls/|dbvotes\.json$|dbspons\.json$)|unread27/(?:scan|cand|osp|idmap)\.json$|wide23/(?:scan|trumbull)\.json$|norung/work/scan_amd\.json$'
+    r'|newstates/(?:acts[^/]*|bills-all|picked)\.tsv$|nothing/(?:chkout|hits)\.json$)'
+    r'|stage5-r7/open17/live/profile/'                                    # a Chrome profile: cookies and sign-ins
+    r'|stage5/ut/(?:HANDOVER-A|STOP1-QUESTIONS)\.md$',                     # hold a value of our .env (an address), so `save` refuses them
+    # named by the Season 4 start file, and what a link in open17 points at
+    r'stage5-r7/(?:(?:open17|open28|amd27/write2/backup|step18/now)/|step15/unread-pages\.tsv$)'
+    # read by scripts of other topics
+    r'|stage5-r7/winners21/|stage5/write/(?:az-01|in-01-held|ma-01|mi-01|w3-r24/fed-warner)/'
+    # the coded results (step8 holds everyone with a rung, each later step its own people) and the blind checks
+    r'|stage5-r7/step8/stage5/|stage5-r7/(?:[^/]+/)+codes(?:-now)?/|stage5-r7/(?:words|amd27/blind|norung/blind)/'
+    # saved bill texts the source store points at (saved_copy): bill_readers.py and bill_table.py open them; and the texts the bill-reader pilot reads
+    r'|stage4-f/owed/raw/|stage5/raw/|stage5-r7/(?:bills|newstates|missed|rolls)/texts/|stage5-r7/missed/filed/|stage5-r7/unread27/(?:txt|raw)/'
+    r'|stage5-r7/(?:settle16|gov25|named24|gap11|step18)/txt/|stage5-r7/pages22/bills/|stage5/remaining-states/(?:oh/bills/text|ms/raw-bills)/')}
 NOT_SECRET = {'EV_AUTO_EDITOR_ID'}
 
 
-def files_of(folder):
-    """Every plain file, in name order. A link is left out and never followed."""
-    out = []
+def rules(topic):
+    """(left out, stays here): two patterns to search in a path inside the topic folder. A folder's path ends in /."""
+    out, keep = TOPICS.get(topic, (r'(?!)', r'(?!)'))
+    return re.compile(f'{LEFT_OUT}|^(?:{out})', re.I), re.compile(f'{KEEP.pattern}|^(?:{keep})')
+
+
+def walk(folder):
+    """(plain files in name order, folders and files left out, folders gone through). A link is never followed or listed."""
+    out, left, dirs, skip = [], [], [], rules(Path(folder).name)[0]
     for d, subs, names in os.walk(folder):
-        out += [Path(d) / n for n in names if n != '.DS_Store' and not (Path(d) / n).is_symlink()]
-    return sorted(out, key=lambda p: str(p.relative_to(folder)))
+        rel = lambda n: str((Path(d) / n).relative_to(folder))
+        gone = [n for n in subs if skip.search(rel(n) + '/') and not (Path(d) / n).is_symlink()]
+        subs[:] = [n for n in subs if n not in gone]; left += [rel(n) + '/' for n in gone]; dirs.append(d)
+        for n in names:
+            if n == '.DS_Store' or (Path(d) / n).is_symlink(): continue
+            if skip.search(rel(n)): left.append(rel(n))
+            else: out.append(Path(d) / n)
+    return sorted(out, key=lambda p: str(p.relative_to(folder))), sorted(left), dirs
+
+
+def files_of(folder): return walk(folder)[0]
 
 
 def pieces(folder):
@@ -143,15 +179,17 @@ def main(argv=None):
     print(f'{len(got)} pieces read back and equal to the list, {sum(map(len, got.values()))} files')
     if a.cmd == 'check': return 0
     safe = {(n, h) for e in got.values() for n, (h, _) in e.items()}; go, kept, new = [], 0, []
-    for f in files_of(folder):
+    files, left, dirs = walk(folder); keep = rules(a.topic)[1]
+    for f in files:
         n = str(f.relative_to(folder))
-        if KEEP.match(n): kept += 1
+        if keep.search(n): kept += 1
         elif (n, sha_of(f)) in safe: go.append(f)
         else: new.append(n)
     print(f'{len(go)} files can go ({sum(f.stat().st_blocks for f in go) * 512 / 1e9:.2f} GB); {kept} stay for our tools; {len(new)} are not stored in this form and stay', *new[:5], sep='\n  ')
+    print(f'{len(left)} folders and files are left out (never stored, never deleted)', *left, sep='\n  ')
     if a.go:
         for f in go: f.unlink()
-        for d, _, _ in sorted(os.walk(folder), key=lambda x: -len(x[0])):
+        for d in sorted(dirs, key=lambda x: -len(x)):
             if d != str(folder) and not os.listdir(d): os.rmdir(d)
         print('deleted', len(go))
     return 0
