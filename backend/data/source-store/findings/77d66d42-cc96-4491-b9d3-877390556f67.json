@@ -952,6 +952,117 @@
         "fetched_at": "2026-12-27T04:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6ded6ae766515619cb09487432aa938899856ba4046113d785fdb6a72f0589c4",
+      "kind": "own-words",
+      "url": "https://debhaaland.com/wp-content/uploads/2026/03/Public-Safety-Policy-Plan-PDF-2.pdf",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "Address homelessness with Housing First. This evidence-based approach prioritizes providing permanent, stable housing without barriers to entry. Long-term stable living environments get people off the streets, ensure their safety, and help them access mental health and substance use disorder treatment they need.",
+      "note": "Haaland's campaign public safety plan (candidate for Governor of NM).",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.531Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b57dac3c5ba407e992dc839965b499f8711b4a754162e5f1318f502c828b0954",
+          "sha256": "b57dac3c5ba407e992dc839965b499f8711b4a754162e5f1318f502c828b0954"
+        }
+      }
+    },
+    {
+      "id": "69aaf7ec46c44cfd01120fc334ba98828d1069133a0d4c2f8fb62754abdcab93",
+      "kind": "own-words",
+      "url": "https://nlihc.org/sites/default/files/4.10.20_COVID-19_Fourth-Stimulus-Letter_FINAL.pdf",
+      "date": "2020-04-10",
+      "date_precision": "day",
+      "passage": "the best way to promote the health of individuals experiencing homelessness is to house them in their own spaces, which would also help to open additional shelter space for individuals currently living on the streets. Therefore, $4 billion in ESG funding should be designated specifically to house a significant portion through rapid re-housing.",
+      "note": "Letter to the leaders of the U.S. House, signed as a member with many others, on the next COVID-19 aid bill. It also asks for $11.5 billion for safe shelters. ESG is a federal grant program for homeless aid.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.531Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/167cc361f5ca17db81827a58a2689fc32dcafedb42d464b32cd4fc5518ee9bc6",
+          "sha256": "167cc361f5ca17db81827a58a2689fc32dcafedb42d464b32cd4fc5518ee9bc6"
+        }
+      }
+    },
+    {
+      "id": "09bf6a77e21f3fe033afd996d8306fc82ab21c3719f796596d2e5c5fc421c8ad",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/7301",
+      "date": "2020-06-29",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "H.R. 7301 (2020), U.S. House: House passage",
+      "note": "Passed 232 to 180. The bill gives housing help during the COVID-19 pandemic, including rent help, limits on evictions and foreclosures, and aid for homeless people. Much of it is about renters and homeowners in general.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.531Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "265489b6e6781bc520ee6fb89a7e5df02d543003811f0b1a02519bc3fd8c8efd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/5187",
+      "date": "2019",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "H.R. 5187 (2019), U.S. House",
+      "note": "Listed among the sponsors and cosponsors. The Housing is Infrastructure Act authorizes more money for many housing programs. Much of it is about low-cost housing in general.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.531Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b96ca3e14b8618de490306d0b7cfe2ec31a791196d9a4f9b3725828cdee4fd70",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/6820",
+      "date": "2020",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "H.R. 6820 (2020), U.S. House",
+      "note": "Listed among the sponsors and cosponsors. The bill provides emergency rent help during the COVID-19 pandemic through a federal homeless aid grant program.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.531Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1084,6 +1195,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.211Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 5,
+      "at": "2026-12-28T16:02:10.531Z",
       "by": "source-collector"
     }
   ]

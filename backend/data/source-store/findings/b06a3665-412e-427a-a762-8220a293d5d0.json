@@ -230,6 +230,114 @@
           "sha256": "a9f7a8e8d3ff822a5832117674947ef798645d05a123726c2c955e41e2e2fbe4"
         }
       }
+    },
+    {
+      "id": "5d8d2fe94f9600e4dc0e24d67ec737d51df862b5c96a756df412f31ecf30883d",
+      "kind": "own-words",
+      "url": "https://www.rmequality.org/post/2026-primary-election-candidates-for-congressional-district-8",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "In the legislature, as a member of the Joint Budget Committee, I increased funding for homelessness services and passed major legislation to increase housing supply to create more affordable housing.",
+      "note": "Manny Rutinel, congressional candidate and state representative; own questionnaire response.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a9f7a8e8d3ff822a5832117674947ef798645d05a123726c2c955e41e2e2fbe4",
+          "sha256": "a9f7a8e8d3ff822a5832117674947ef798645d05a123726c2c955e41e2e2fbe4"
+        }
+      }
+    },
+    {
+      "id": "47c96c8758f419db0124a946ce7cdc542cd9829e11a55a897a67d9d41c3cfb4e",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1015",
+      "date": "2026-04-30",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 26-1015 (2026), Colorado: House vote",
+      "note": "Passed 47 to 16. The bill keeps the tax credit for people who donate to groups that help homeless people. Its text was not opened: the site closes the files to our tools.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d8f8cee90bd1cf821bd0976036b0c6951a36fce17bcccd17f080f7c719c1e099",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1015",
+      "date": "2026",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "House Bill 26-1015 (2026), Colorado",
+      "note": "Listed among the sponsors and cosponsors. The bill keeps the tax credit for people who donate to groups that help homeless people. Its text was not opened: the site closes the files to our tools.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9b1395451577e50d8631d5ffa831d52f2325a184f1f0e055d7ea74691593a7ad",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1202",
+      "date": "2026-03-09",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 26-1202 (2026), Colorado: House vote",
+      "note": "Passed 38 to 23. The bill has a state department propose a statewide strategy on homelessness.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bc26c35518cf0d1340bfbcdafbfc0dfa4d717bdaac8154b3c04af290fbc42b63",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1202",
+      "date": "2026",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "House Bill 26-1202 (2026), Colorado",
+      "note": "Listed among the sponsors and cosponsors. The bill has a state department propose a statewide strategy on homelessness.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -371,6 +479,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.189Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 5,
+      "at": "2026-12-28T16:02:10.534Z",
       "by": "source-collector"
     }
   ]

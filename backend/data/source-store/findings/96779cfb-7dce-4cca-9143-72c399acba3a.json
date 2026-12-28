@@ -144,6 +144,30 @@
           "sha256": "fcc2f98a57fdfebf6cdba45a8d8c13df4ec8b96e44b3ee4b142c86a8f2c1d732"
         }
       }
+    },
+    {
+      "id": "a386938ed056e2916a78e60a6c19bca981787a59d144df7b73ca40e7298f5032",
+      "kind": "own-words",
+      "url": "https://georgekhalaf.com/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will support our brave men and women in law enforcement, vote for tough policies that keep criminals off our streets, and combat the epidemic of homelessness that is often driven by drug addiction and mental illness.",
+      "note": "Khalaf, candidate for Arizona state representative, his campaign site.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.532Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/60d38940bd7518c0dcc8d9bc7243fc5d7f42cb15557ea157dd79bfe138ee20af",
+          "sha256": "60d38940bd7518c0dcc8d9bc7243fc5d7f42cb15557ea157dd79bfe138ee20af"
+        }
+      }
     }
   ],
   "searches": [
@@ -300,6 +324,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.207Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.532Z",
       "by": "source-collector"
     }
   ]

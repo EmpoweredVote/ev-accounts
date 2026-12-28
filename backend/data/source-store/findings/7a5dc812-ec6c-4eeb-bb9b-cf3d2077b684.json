@@ -267,6 +267,30 @@
           "sha256": "c009b3f84d40c3d60e89c0a4e777a0bc19bb96e8966d7b679d14eb4c8038951d"
         }
       }
+    },
+    {
+      "id": "172848574425a24000492107e44e033919778c59615b8787a78ccb5f000cc3a5",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Josh_Turek",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Ensure every veteran has access to quality health care, including mental health care. Support and expand the PACT Act to ensure veterans exposed to toxic substances during their military service have the care and benefits they need. Address veteran homelessness. End unnecessary wars that put American lives at risk.",
+      "note": "Turek, U.S. Senate candidate (IA), campaign platform text reproduced on Ballotpedia. Only a brief mention of veteran homelessness.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.532Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d55c75687fc2cd2988beb739532e4f8164f1e5050716753df7c39b624a0cf51d",
+          "sha256": "d55c75687fc2cd2988beb739532e4f8164f1e5050716753df7c39b624a0cf51d"
+        }
+      }
     }
   ],
   "searches": [
@@ -427,6 +451,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.196Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.532Z",
       "by": "source-collector"
     }
   ]

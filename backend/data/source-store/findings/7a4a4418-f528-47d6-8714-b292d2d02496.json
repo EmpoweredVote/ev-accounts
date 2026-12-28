@@ -739,6 +739,27 @@
           "sha256": "f87adfcf0a48bf585cbe7fc6910611f6548c7f17238bd41987a1fe5c2d752164"
         }
       }
+    },
+    {
+      "id": "9fbbbf58791eebf62334148e1f5d81b126a5b66f67cb0c0e9b2b67a35ff22ab5",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1232",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 23-1232 (2023), Colorado: House vote",
+      "note": "Passed 47 to 18. The bill lets a state grant program pay for more than one regional campus that responds to homelessness in the Denver area.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -890,6 +911,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.206Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.535Z",
       "by": "source-collector"
     }
   ]

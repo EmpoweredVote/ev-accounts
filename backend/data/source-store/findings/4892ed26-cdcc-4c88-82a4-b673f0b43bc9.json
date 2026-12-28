@@ -571,6 +571,27 @@
         "fetched_at": "2026-12-28T06:27:34.048Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "51fa86423dda582831f4ffe6fb6cbc771aec75fa1db101b2de3c90034e9acffe",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab377",
+      "date": "2017",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Assembly Bill 377 (2017), Wisconsin",
+      "note": "Listed among the sponsors and cosponsors. The bill adds money for transitional housing grants for homeless people.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.536Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -745,6 +766,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.187Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.536Z",
       "by": "source-collector"
     }
   ]

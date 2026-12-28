@@ -1,6 +1,75 @@
 {
   "politician_id": "b77caa26-b55a-4d98-a74c-cb210542b16e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e0cff12653b51862b1e6b837086cc7cb3bd88a4a4bdea91e4251b85d602050ad",
+      "kind": "own-words",
+      "url": "https://www.streetroots.org/?p=17083",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "While we are working to prevent evictions, we must also be working to get folks who have been experiencing long-term homelessness into permanent housing and supportive services to finally end the cycle of homelessness in our state.",
+      "note": "Written answer to the 2026 questionnaire of Street Roots, a street newspaper in Portland, as a candidate for the state house. The question was whether the candidate will push to restore money for eviction prevention and supportive housing that was cut in favor of more shelters.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c6e58be410652bd5d71c04d7c2f13d0ca1a02cb6f49bd3e5b802b880734f6a99",
+          "sha256": "c6e58be410652bd5d71c04d7c2f13d0ca1a02cb6f49bd3e5b802b880734f6a99"
+        }
+      }
+    },
+    {
+      "id": "2fbbd800f9d7572d2e783e1803fa21b96f6754f8a332819fa0825796bafc522d",
+      "kind": "own-words",
+      "url": "https://www.streetroots.org/?p=17083",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I believe that we must repeal this law and make significant investments in directly helping folks experiencing homelessness through each step of the rehousing process.",
+      "note": "Written answer to the 2026 questionnaire of Street Roots, a street newspaper in Portland, as a candidate for the state house. The question was about the state law on local rules for sleeping outdoors.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c6e58be410652bd5d71c04d7c2f13d0ca1a02cb6f49bd3e5b802b880734f6a99",
+          "sha256": "c6e58be410652bd5d71c04d7c2f13d0ca1a02cb6f49bd3e5b802b880734f6a99"
+        }
+      }
+    },
+    {
+      "id": "a2be8844aa9bf761f6040202becfeca06993f011fa6996a0e739ad409ea4bc45",
+      "kind": "own-words",
+      "url": "https://recalibrateportland.substack.com/p/tammy-carpenter-in-her-own-words",
+      "date": "2026-05-01",
+      "date_precision": "day",
+      "passage": "How would you address homelessness in Portland? I support universal housing programs and the Renters’ Bill of Rights.",
+      "note": "Written answer to a questionnaire, as printed in a newsletter that opposes the candidate. The passage holds the printed question and the answer.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "education-library-books",
@@ -170,6 +239,20 @@
       "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 3,
+      "at": "2026-12-28T16:02:10.534Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1,6 +1,79 @@
 {
   "politician_id": "6f831148-95eb-4b1f-ad76-ff66dac9c22a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "30eed28e1d1b705c4d3b7edbce991aa72640c4652e0ae0cf71e3137b718ac74d",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Virginia_Stapleton",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "During my time on Salem City Council, we approved over 4,300 units of new housing for low income earners, veterans, and our seniors. We also added 1000 shelter beds to help individuals and families get off the streets and back into safe housing. At a time when the state homelessness rate was increasing by 22%, Salem was able to reduce homelessness by 7%.",
+      "note": "Stapleton, Salem city councilor and candidate for Oregon Senate, Ballotpedia candidate questionnaire.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.531Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/996de5a70a22e2b030580676adeb44b589d8e320707afed9238e8d5e7af2d4ac",
+          "sha256": "996de5a70a22e2b030580676adeb44b589d8e320707afed9238e8d5e7af2d4ac"
+        }
+      }
+    },
+    {
+      "id": "2ddff4c795afa3ef7b66a12289aaeafbe5fd8c03275c69d26b713d63e1e74a10",
+      "kind": "own-words",
+      "url": "https://www.electvirginiastapleton.com/meetvirginia",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We moved quickly to use federal dollars to set up low barrier shelters around the city, including our Navigation Center. Since that time we’ve seen hundreds moved off our streets and into stable housing.",
+      "note": "Stapleton, Salem city councilor and candidate for Oregon Senate, her campaign site biography. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.531Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0051c6a646ebc1ec606122946598a20512d68bf43b11f307218744fbcc21816f",
+          "sha256": "0051c6a646ebc1ec606122946598a20512d68bf43b11f307218744fbcc21816f"
+        }
+      }
+    },
+    {
+      "id": "294fa9f83942463b8c9adb4a730ef098f8adc05963f307ec6edbf4271e0c99b8",
+      "kind": "own-words",
+      "url": "https://www.electvirginiastapleton.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I am not willing to settle for our neighbors living on the streets and entire generations of young people unable to buy their first home.",
+      "note": "Stapleton, Salem city councilor and candidate for Oregon Senate, her campaign site priorities page.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.531Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3e7b1910a2e4de4c2b68d0cac6b7763bae5f6dc3190cd95d73e6d13a64bb6e64",
+          "sha256": "3e7b1910a2e4de4c2b68d0cac6b7763bae5f6dc3190cd95d73e6d13a64bb6e64"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -158,6 +231,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 3,
+      "at": "2026-12-28T16:02:10.531Z",
+      "by": "source-collector"
     }
   ]
 }

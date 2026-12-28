@@ -147,6 +147,30 @@
           "sha256": "ba6a9e42b1cc06aed907048c4403f7b6df106d3064bbcfa9cdd9807180459641"
         }
       }
+    },
+    {
+      "id": "f11a65da5a36cb0bb0ba33e2dbfef285fc4247922ab6d43416438a87d272bab8",
+      "kind": "own-words",
+      "url": "https://samformontana.com/policies/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The number of Montanans experiencing homelessness has nearly doubled in the last 20 years, and senior homelessness is projected to triple by 2030. We have to do better than that. We can afford to make sure that no one who is elderly ends up living on the street or without their basic needs met. We owe that to seniors in this country, and to ourselves as Americans.",
+      "note": "Forstag's own campaign site, policies page, on seniors.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.533Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ba6a9e42b1cc06aed907048c4403f7b6df106d3064bbcfa9cdd9807180459641",
+          "sha256": "ba6a9e42b1cc06aed907048c4403f7b6df106d3064bbcfa9cdd9807180459641"
+        }
+      }
     }
   ],
   "searches": [
@@ -309,6 +333,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.200Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.533Z",
       "by": "source-collector"
     }
   ]

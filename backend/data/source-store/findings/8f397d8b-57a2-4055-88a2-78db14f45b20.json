@@ -808,6 +808,27 @@
         "fetched_at": "2026-12-27T04:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f18fa6ee66f2e7539eb89421807d6b080670fb603189a5512957a13a386f688c",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10391/Overview",
+      "date": "2023-06-05",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 400 (2023), Nevada: Assembly vote",
+      "note": "Passed 28 to 14. The bill pays for programs to address homelessness, including emergency and supportive housing.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -953,6 +974,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.203Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.535Z",
       "by": "source-collector"
     }
   ]

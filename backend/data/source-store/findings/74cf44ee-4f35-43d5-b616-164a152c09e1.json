@@ -73,6 +73,78 @@
           "sha256": "5b4728f2283ca9297ff1c2802dd2bf85bfb127a38ad58ffb5fc5cebbc6fa792e"
         }
       }
+    },
+    {
+      "id": "6e409f260e19459820f087b3462ff8faf628064df139decc326d0f31c31d5ac3",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/harrison-tibbetts",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As someone who has served the homeless and the poor, I will always keep and maintain a compassionate and understanding heart when it comes to helping them, but I believe that everyone must be held accountable for actions that negatively affect our society, such as public drug use.",
+      "note": "Harrison (Jack) Tibbetts's candidate stance text on housing, as listed by a voter guide site; written in the first person.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.533Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8a6d3596cf4eb4c99876d63c6d00fa13a3ec59b6eebd4f0cee9256f423ce3a7d",
+          "sha256": "8a6d3596cf4eb4c99876d63c6d00fa13a3ec59b6eebd4f0cee9256f423ce3a7d"
+        }
+      }
+    },
+    {
+      "id": "ed2479aecb9bd73f84aba512a5f5e63803ebc985b0c6f87474077fa241a12566",
+      "kind": "own-words",
+      "url": "https://lookouteugene-springfield.com/story/government-politics/2026/10/10/three-vie-to-succeed-cedric-hayden-representing-vast-rural-senate-district/",
+      "date": "2026-10-10",
+      "date_precision": "day",
+      "passage": "“From even a service provider’s perspective, allowing people to do drugs in public spaces or leave trash is not only really bad for the general public; it’s bad for that homeless person too, because there is not enough of that push to say, ‘Hey, you need to get into services,’”",
+      "note": "Tibbetts, state senate candidate, quoted by a news site on repealing a law about local rules on sleeping outdoors.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.533Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/504ffa5051272b6a8cfec655bba5b547d7a4af919b6c41685f54be1ca2ae535d",
+          "sha256": "504ffa5051272b6a8cfec655bba5b547d7a4af919b6c41685f54be1ca2ae535d"
+        }
+      }
+    },
+    {
+      "id": "e2579a83becf9bf233e897f78f646c5496a02d1e82b35ac4f6f12b5212b78afe",
+      "kind": "own-words",
+      "url": "https://www.klcc.org/politics-government/2026-04-30/linn-and-lane-county-republicans-compete-for-open-oregon-state-senate-seat",
+      "date": "2026-04-30",
+      "date_precision": "day",
+      "passage": "“The idea that we're letting people just sleep and exist in these camps is really harmful,” said Tibbets. “I don't see that as compassion. I see that as cruelty.”",
+      "note": "Tibbetts (spelled Tibbets in this sentence), state senate candidate, quoted by a public radio station.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.533Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b185e151eb635243e73f674400dd42c6f599a1d8c677d8ad5d77b872634ec117",
+          "sha256": "b185e151eb635243e73f674400dd42c6f599a1d8c677d8ad5d77b872634ec117"
+        }
+      }
     }
   ],
   "searches": [
@@ -218,6 +290,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 3,
+      "at": "2026-12-28T16:02:10.533Z",
+      "by": "source-collector"
     }
   ]
 }

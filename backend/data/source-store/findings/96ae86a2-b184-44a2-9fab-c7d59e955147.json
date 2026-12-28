@@ -49,6 +49,30 @@
           "sha256": "6020bef79b4cbe76cd65b7be402d1332e1ca8fdfa8b5972bb205c19a95c29973"
         }
       }
+    },
+    {
+      "id": "736195785b5a93ac857a81fe9a4e1671efb8982adb3d6aafbc8232a8603d6651",
+      "kind": "own-words",
+      "url": "https://cobbcountycourier.com/2020/04/shelia-edwards-district-4/",
+      "date": "2020-04",
+      "date_precision": "month",
+      "passage": "“Something that I’ve been looking at is Tiny Homes. I want to explore that for veterans, seniors and homeless people on the rebound,”",
+      "note": "Shelia Edwards, county commission candidate, quoted by a local news site.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.533Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e059367add5ee839df739d18f83203c80588bef9e3d0e15dbc24887739cfb989",
+          "sha256": "e059367add5ee839df739d18f83203c80588bef9e3d0e15dbc24887739cfb989"
+        }
+      }
     }
   ],
   "searches": [
@@ -215,6 +239,20 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.202Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.533Z",
       "by": "source-collector"
     }
   ]
