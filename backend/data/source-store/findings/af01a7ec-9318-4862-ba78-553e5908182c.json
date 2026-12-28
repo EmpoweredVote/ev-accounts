@@ -1559,13 +1559,13 @@
       }
     },
     {
-      "id": "eb2f60ac751c78a809174fda3e25f97b20281bd068159048f1e0200d7931fedf",
+      "id": "58e7b07e1d2e552cb4f23809946e76942bdc210611effdb703c320b0a3ebcbb1",
       "kind": "own-words",
-      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-06-22/html/CREC-2023-06-22-pt1-PgS2197-7.htm",
-      "date": "2023-06-22",
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-floor-remarks-on-the-far-right-effort-to-ban-books",
+      "date": "2022-02-02",
       "date_precision": "day",
-      "passage": "libraries and classrooms, and many of these books focus, at least in part, on LGBTQ identity and history. This is not a coincidence because these book bans are not only an affront to the First Amendment; they are a shameful and deliberate effort to erase the LGBTQ community from the American story.",
-      "note": "U.S. Senate speech.",
+      "passage": "With an intensity not seen in decades, far-right extremists at the local and state level are engaging in efforts to ban hundreds of book titles from the shelves of schools and public libraries. These efforts are framed as an attempt to regulate obscene or inappropriate content. But if you take even a passing glance at the books under scrutiny, it’s clear the goal here is to censor and suppress materials that deal with matters of race, sexual and gender orientation, and more broadly speaking, social injustice.",
+      "note": "U.S. Senate speech; the text is on the Senate Democrats' site.",
       "subjects": [
         "book bans"
       ],
@@ -1573,12 +1573,36 @@
         "education-library-books"
       ],
       "provenance": {
-        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
-        "fetched_at": "2026-12-27T01:26:05Z",
+        "fetched_by": "saved pages read again (education-library-books step 22)",
+        "fetched_at": "2026-12-28T23:30:00.000Z",
         "method": "curl",
         "saved_copy": {
-          "path": "saved-pages/49e18af8fecf2663d4012e8983fc930caad747ea7b502f93abf225b48384a2a2",
-          "sha256": "49e18af8fecf2663d4012e8983fc930caad747ea7b502f93abf225b48384a2a2"
+          "path": "saved-pages/da30336dc347bd440cf05ddc477fd0a7f4fbef9028b87eba920653c039f434a7",
+          "sha256": "da30336dc347bd440cf05ddc477fd0a7f4fbef9028b87eba920653c039f434a7"
+        }
+      }
+    },
+    {
+      "id": "2f9f811ff13f9f92871efef566c69dbdbeffd439681bc24a69d6109fb1e8d232",
+      "kind": "own-words",
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/02/03/2022/majority-leader-schumer-floor-remarks-on-the-far-right-effort-to-ban-books",
+      "date": "2022-02-03",
+      "date_precision": "day",
+      "passage": "These unprecedented efforts by the far-right to ban books that explore injustice and racism are deeply disturbing and nakedly Orwellian. They should be opposed at the state level before more damage is done to our students and to our country.",
+      "note": "U.S. Senate speech; the text is on the Senate Democrats' site.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "saved pages read again (education-library-books step 22)",
+        "fetched_at": "2026-12-28T23:30:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/816d11d552f0343d84e7c255f6fa2d6fa2285b5b8992715ab678233353f897fe",
+          "sha256": "816d11d552f0343d84e7c255f6fa2d6fa2285b5b8992715ab678233353f897fe"
         }
       }
     }
@@ -1717,6 +1741,36 @@
       "found": 2,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "eb2f60ac751c78a809174fda3e25f97b20281bd068159048f1e0200d7931fedf",
+        "kind": "own-words",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-06-22/html/CREC-2023-06-22-pt1-PgS2197-7.htm",
+        "date": "2023-06-22",
+        "date_precision": "day",
+        "passage": "libraries and classrooms, and many of these books focus, at least in part, on LGBTQ identity and history. This is not a coincidence because these book bans are not only an affront to the First Amendment; they are a shameful and deliberate effort to erase the LGBTQ community from the American story.",
+        "note": "U.S. Senate speech.",
+        "subjects": [
+          "book bans"
+        ],
+        "topic_keys": [
+          "education-library-books"
+        ],
+        "provenance": {
+          "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+          "fetched_at": "2026-12-27T01:26:05Z",
+          "method": "curl",
+          "saved_copy": {
+            "path": "saved-pages/49e18af8fecf2663d4012e8983fc930caad747ea7b502f93abf225b48384a2a2",
+            "sha256": "49e18af8fecf2663d4012e8983fc930caad747ea7b502f93abf225b48384a2a2"
+          }
+        }
+      },
+      "reason": "Wrong person: on this page of the Congressional Record the words are Senator Durbin's, who took the floor after Senator Schumer.",
+      "at": "2026-12-28T23:30:00.000Z"
     }
   ]
 }

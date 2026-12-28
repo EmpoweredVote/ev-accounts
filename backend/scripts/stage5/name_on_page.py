@@ -8,6 +8,9 @@ after the other, and the words above Dionne Foster's name were the candidate's b
 NOT ON PAGE = first name and surname never stand together (it prints the names that do stand before the surname; a nickname shows up here).
 ONLY BELOW  = the name first stands more than 400 characters after the quote, so somebody else may be speaking.
 NO QUOTE    = the passage is not in the file, so nothing was checked.
+WRONG SPEAKER = a Congressional Record page, where "Mr. DURBIN." opens each speech and first names are not printed: the last speaker before
+the words is somebody else. One senator held the words of the next speaker in the draft (2026-12-28). A list of signers or a vote list
+shows up here too.
 OTHER SECTION = the page has a heading for each candidate ("X's Response", "Name: X", "X Party: ...") and the last one above the quote is
               somebody else's. TWO COLUMNS = the saved text runs two columns together: look at the page as a picture, in whose column it stands.
 Four of 95 cited quotes failed these two on 2026-12-28 (homelessness-response), all with the right full name on the page.
@@ -16,6 +19,9 @@ Exit 1 when anything is listed, 2 when there was nothing to check."""
 import collections, html, json, re, sys, unicodedata
 
 BELOW = 400  # a news story prints the name just after the words: '"...," said Supervisor Connie Chan'
+
+SPEAKER = re.compile(r"(?:\b(?:(?:Mr|Ms|Mrs|Dr)\.|Miss) ((?:(?:Mc|Mac|De|La|Le|Di|Du|Van |de la )?[A-Z][A-Z'-]+ ?)+)(?: of [A-Z][A-Za-z ]{2,20})?\."
+                     r"|\bThe (?:ACTING |Acting )?((?:PRESIDING OFFICER|SPEAKER|PRESIDENT|VICE PRESIDENT|CHAIR)\b)[^.]{0,40}\.)")
 
 
 def fold(s):
@@ -74,10 +80,26 @@ def check(name, passage, text):
     return None, ''
 
 
+def record_speaker(name, passage, page):
+    """The same verdicts for a Congressional Record page, by who has the floor where the words start"""
+    t = re.sub(r'\s+', ' ', re.sub(r'\[\[Page [^\]]*\]\]', ' ', unicodedata.normalize('NFKD', html.unescape(re.sub(r'<[^>]+>', ' ', page))).encode('ascii', 'ignore').decode())); at = []
+    flat = ''.join(at.append(i) or c for i, c in enumerate(t.lower()) if c.isalnum())
+    want = re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFKD', passage).encode('ascii', 'ignore').decode().lower()); starts = [m.start() for m in re.finditer(re.escape(want), flat)] if want else []
+    if not starts: return 'NO QUOTE', ''
+    said = []
+    for i in starts:
+        # a passage may open with the speaker's own "Mr. STEUBE."
+        own = SPEAKER.match(t, at[i]); before = [own] if own else list(SPEAKER.finditer(t, 0, at[i])); m = before[-1] if before else None
+        said.append((m[1] or m[2]).strip() if m else 'nobody named')
+    last = re.sub(r'[^a-z]', '', parts(name)[1])
+    return (None, '') if any(last == re.sub(r'[^a-z]', '', fold(w).split()[-1]) or last == re.sub(r'[^a-z]', '', fold(w)) for w in said) else ('WRONG SPEAKER', said[0])
+
+
 def main(argv):
     rows = json.load(open(argv[0])); listed = collections.Counter()
     for r in rows:
-        v, d = check(r['name'], r['passage'], open(r['file'], errors='ignore').read())
+        look = record_speaker if re.search(r'/CREC-\d{4}-', r.get('url') or '') else check
+        v, d = look(r['name'], r['passage'], open(r['file'], errors='ignore').read())
         if v: listed[v] += 1; print(v, r['name'], d, r.get('url', r['file']), sep='\t')
     print(f'checked {len(rows)} quotes; listed {sum(listed.values())}', dict(listed))
     return 2 if not rows else 1 if listed else 0

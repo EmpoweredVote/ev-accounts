@@ -554,7 +554,7 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   sponsor it.
   Before you write what a vote was on, run `python3 -I scripts/stage5/vote_version.py --store data/source-store --topic <key>`:
   it lists votes older than the text on file. "amended" is a different text: read the one that chamber had. "possible":
-  compare the two. South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then
+  compare the two. "earlier": these people voted only on the first text, so quote that one for them (GA SB 226, 2021). South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then
   replaced it with an appeal process (2026-12-28).
 - **A failed amendment can place people when the bill cannot** (gun policy, step 52, 2026-12-26). A bill on many
   subjects shows a direction only, but a roll call on an amendment to delete its topic part is a vote on that part.
@@ -1866,10 +1866,13 @@ cannot confirm (`below-threshold`), in this order:
      name or under the question it answers. A page with several people's answers needs the name above that answer, not only on the page (2026-12-28: a Virginia page, two candidates).
      🔴 Run `python3 -I scripts/stage5/name_on_page.py <quotes.json>` on every quote before the blind readers. It lists a quote whose
      person is not on the page by first name and surname together, or is named only far below it. Open each page it lists: nicknames
-     and the Congressional Record ("Ms. CHU") are harmless. On 2026-12-28 five people held another person's words; two were in the
+     are harmless. On 2026-12-28 five people held another person's words; two were in the
      draft, both passed by two blind readers. Later that day four of 95 cited homelessness quotes were another candidate's although the
      right full name was on the page. The tool now lists them too: OTHER SECTION (the last candidate heading above the quote is somebody
-     else's) and TWO COLUMNS (the saved text runs two columns together; look at the page as a picture). A clean list is not proof: on
+     else's) and TWO COLUMNS (the saved text runs two columns together; look at the page as a picture). On a Congressional Record page it
+     finds who has the floor where the words start. 🔴 WRONG SPEAKER there is never harmless, except in a list of signers or a vote list:
+     this file called Record pages harmless, and one senator held the words of the next speaker. Before a topic closes, run it on the
+     quotes of the older steps too. A clean list is not proof: on
      a page with several people, read upward from the quote to the nearest name. A quote that fails this check stays off the voter page. Keep a picture as proof
      only where the words are inside an image.
    - **Save the whole page, not only this topic's lines,** and add it to the store for all topics (`npm run page -- save --manifest`,
