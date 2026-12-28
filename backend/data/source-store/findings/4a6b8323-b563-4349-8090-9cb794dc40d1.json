@@ -440,6 +440,56 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "78fc9c10321cbd642b9995d8447c944624cb3d08b3f456ed2667ad6c4d211a70",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1069/ByCategory",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1069-2023",
+      "act": "nay",
+      "motion": "House A - 618355, Adoption, Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, House A - 618355, Adoption, Second Reading, 2023-03-30: nay (tally 33–83); census gate: none.",
+      "subjects": [
+        "HB 1069 (2023 Florida Regular Session): Education"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 17)",
+        "fetched_at": "2026-12-28T08:35:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a00cfa69ec00a7d30a1bfabd6bbf1508f0c32adff8b2c718d9360186804682da",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1069/ByCategory",
+      "date": "2023-03-31",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1069-2023",
+      "act": "yea",
+      "motion": "House Passage, Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, House Passage, Third Reading, 2023-03-31: yea (tally 77–35); census gate: none.",
+      "subjects": [
+        "HB 1069 (2023 Florida Regular Session): Education"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 17)",
+        "fetched_at": "2026-12-28T08:35:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

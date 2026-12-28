@@ -207,6 +207,15 @@ def already(research, want, topic):
     return [x for x in want if key(x[0]) not in have]
 
 
+def network_was_down(F, silent):
+    """Many addresses gave no answer: was it this computer's network, or the sites? Down when the control address is silent, or when a site that was silent answers now (a short drop)."""
+    hosts = list(dict.fromkeys(f'{(p := urlsplit(u)).scheme}://{p.netloc}/robots.txt' for u in silent)); some = hosts[::max(1, len(hosts) // 40)]
+    ok = lambda u: ps.robots_groups(*(lambda c, b, _: (c, b.decode('utf-8', 'replace')))(*F.get(u))) is not None
+    if not ok(os.environ.get('SAVED_PAGES_CONTROL', 'https://example.com/')): return True
+    with ThreadPoolExecutor(8) as ex: back = sum(ex.map(ok, some))
+    return back * 4 >= len(some)   # one or two that come back are slow sites, not a drop
+
+
 def save(root, research, a):
     """Fetch, keep, send. One line a page: SAVED, or why not."""
     want = [(u, a.people or '') for u in a.url or []]
@@ -221,7 +230,7 @@ def save(root, research, a):
     today = datetime.date.today().isoformat()
     d = os.path.realpath(a.dir or os.path.join(research, 'saved-pages', a.topic))
     if not d.startswith(os.path.realpath(research) + os.sep): sys.exit(f'--dir must be inside the research folder: {d}')
-    os.makedirs(d, exist_ok=True); F = ps.Fetcher(); out, hand = [], []
+    os.makedirs(d, exist_ok=True); F = ps.Fetcher(); out, hand = [], []; dead = []
 
     def one(x):
         u, p = x; robots, code, body, final = F.page(ps.clean_address(u))
@@ -238,8 +247,12 @@ def save(root, research, a):
     with ThreadPoolExecutor(8) as ex:
         for said, row, h in ex.map(one, mixed_sites(want)):
             print(said, flush=True); out += [row] if row else []; hand += [h] if h else []
+            if said.startswith('NO ANSWER') or '\tnot readable' in said: dead.append(said.split('\t')[1])
     if hand: to_hand_list(root, hand)
-    return deliver(root, research, out) if out or waiting(root) else 0
+    done = deliver(root, research, out) if out or waiting(root) else 0
+    if len(dead) >= 20 and len(dead) * 2 > len(want) and network_was_down(ps.Fetcher(), dead):
+        print(f'NOT A RESULT: {len(dead)} of {len(want)} addresses gave no answer, and the network was down. Ask for them again; nobody here may be called "nothing found".', file=sys.stderr); return 3
+    return done
 
 
 def scan_ok(r):
