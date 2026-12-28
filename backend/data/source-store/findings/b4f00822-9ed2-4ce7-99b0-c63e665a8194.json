@@ -536,6 +536,30 @@
           "sha256": "0445126b42ae0d87c0bfb61f16af2ca1d1f4c2cbb6fa336c46d7b74129f9f669"
         }
       }
+    },
+    {
+      "id": "a488d5ed31b60e1fba3e666fc7395736e40f072c6ed7c7ee49d157dcb817a7d7",
+      "kind": "own-words",
+      "url": "https://www.thenewworld.co.uk/andrew-buncombe-lakesha-womack-a-blue-wave-congresswoman-prepares-for-political-battle/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "You can never say with American politics because when Joe Biden was elected president, we thought that that was the end, and then they came back.",
+      "note": "Interview with The New World as a candidate for the U.S. House, on the future of the movement around Donald Trump. The page has no date.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.853Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/22c5a829ea7c128726dadbcf941656719326eb3874e5ba55e90f7f300e9cfdcd",
+          "sha256": "22c5a829ea7c128726dadbcf941656719326eb3874e5ba55e90f7f300e9cfdcd"
+        }
+      }
     }
   ],
   "searches": [
@@ -653,6 +677,22 @@
       "found": 0,
       "at": "2026-12-27T16:58:48Z",
       "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.853Z",
+      "by": "source-collector"
     }
   ]
 }

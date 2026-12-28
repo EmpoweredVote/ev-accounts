@@ -145,6 +145,54 @@
           "sha256": "ae9fcda943daef065079b76f006f009b3a72c91b8d33d0dc748ee883b08623e5"
         }
       }
+    },
+    {
+      "id": "50c3fed719d5e8d0031a1f10e25423f4f66911dc4ba12a6655ee5179cff19353",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/politics/2026/04/09/georgia-republican-candidate-donated-kinzinger-pac-trump-go-down-political-flames/",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "On January 12, 2021, Cowan said the events of January 6, 2021, “should be forever ignominiously known as ‘Trump’s Rebellion’ so future generations will know the who and what occurred immediately.",
+      "note": "Post on Twitter after a campaign for the U.S. House, later deleted, quoted by Breitbart. The words in quotation marks are Cowan's.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.847Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/91e2ff411b214193f5379d41335b5ccf3b175dedb7d17dac955a2818250eaeae",
+          "sha256": "91e2ff411b214193f5379d41335b5ccf3b175dedb7d17dac955a2818250eaeae"
+        }
+      }
+    },
+    {
+      "id": "42fee9f2b8930c1c63ec11c0ff18ad695f6a430bc600f23776dba58e5e372b93",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/politics/2026/04/09/georgia-republican-candidate-donated-kinzinger-pac-trump-go-down-political-flames/",
+      "date": "2022-01-15",
+      "date_precision": "day",
+      "passage": "On January 15, 2022, Cowan responded to a video of Trump discussing the 2020 election by writing, “He should’ve taken Hannity’s advice and not mention the election again … sounds like drunk uncle here.",
+      "note": "Post on Twitter, later deleted, quoted by Breitbart. The words in quotation marks are Cowan's.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.847Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/91e2ff411b214193f5379d41335b5ccf3b175dedb7d17dac955a2818250eaeae",
+          "sha256": "91e2ff411b214193f5379d41335b5ccf3b175dedb7d17dac955a2818250eaeae"
+        }
+      }
     }
   ],
   "searches": [
@@ -240,6 +288,23 @@
       "found": 0,
       "at": "2026-12-27T20:56:00Z",
       "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://newschannel9.com/news/beyond-the-podium/know-your-candidates/full-interview-with-john-cowan-candidate-in-georgias-14th-congressional-district GA Congressional candidate John Cowan talks election controversies, BLM protests, and more (the site asks our tools to stay out)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T05:06:37.847Z",
+      "by": "source-collector"
     }
   ]
 }

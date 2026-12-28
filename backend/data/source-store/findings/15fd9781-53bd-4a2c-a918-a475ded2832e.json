@@ -122,6 +122,30 @@
           "sha256": "f97c89111b7f2746fdcd3ca4231ffd28ca69310d3ac6c89fdb8fd39de4db28a1"
         }
       }
+    },
+    {
+      "id": "5cacfad62d45d283e3a7164f9af6911d40dde6be6ff46d7655944500df584e7a",
+      "kind": "own-words",
+      "url": "https://politifact.com/article/2021/jan/04/combating-false-claims-about-wisconsins-election-r/",
+      "date": "2023-09-01",
+      "date_precision": "day",
+      "passage": "Derrick Van Orden is one of the only members of Congress who participated in the deadly January 6th insurrection. He now serves in the building he tried to burn down.",
+      "note": "Post on X as a candidate for the U.S. House, about the other candidate. Quoted by PolitiFact.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1cb29f60a7bf6d25b82f7f76500e6042ab913a324588be0123920e2468e73cbb",
+          "sha256": "1cb29f60a7bf6d25b82f7f76500e6042ab913a324588be0123920e2468e73cbb"
+        }
+      }
     }
   ],
   "searches": [
@@ -214,6 +238,22 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.842Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -114,6 +114,30 @@
           "sha256": "60abd9c136874aed2ea17691fbb5899c48f7c0731e20633602fb3c9cfd9b109a"
         }
       }
+    },
+    {
+      "id": "23cf714478d6939207e27d3bca1dc254ad831226018b68a577eb6f114cdc5a3b",
+      "kind": "own-words",
+      "url": "https://mullockforcongress.com/news-events",
+      "date": "2026-09-01",
+      "date_precision": "day",
+      "passage": "Zack Mullock examines Jeff Van Drew's record on election integrity — from paying a now-imprisoned operative to voting against certifying the 2020 results.",
+      "note": "News page of the campaign website for the U.S. House, about a letter by Mullock in the Press of Atlantic City.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.849Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9be1487f5214a6ca0ed89cfcf3e5b1e499e8d66117a2af86ebbd29fa4eef2325",
+          "sha256": "9be1487f5214a6ca0ed89cfcf3e5b1e499e8d66117a2af86ebbd29fa4eef2325"
+        }
+      }
     }
   ],
   "searches": [
@@ -237,6 +261,22 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.849Z",
+      "by": "source-collector"
     }
   ]
 }

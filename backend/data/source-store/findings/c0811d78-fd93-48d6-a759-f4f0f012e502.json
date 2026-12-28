@@ -317,6 +317,54 @@
           "sha256": "e27a0469222df8ec5539faba72fe51fa7b39fba802bc01df7822dc3d2bce00b4"
         }
       }
+    },
+    {
+      "id": "509bde890d26ba06a48fa9ba75ca065c2344c60849b84e9c86ea6e46ff39a97d",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/iowa-press-debates-1st-congressional-district-qh1myt",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "When a state votes and when we have our voters vote on this issue, it is the voters whose voice ought to count and that is the total that ought to be certified.If it's the vote of the people and that is established by our trusted auditors and other people working there then it should be certified.",
+      "note": "Answer in an Iowa PBS debate as a candidate for the U.S. House, asked when Congress should object to a state's electoral votes.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.861Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8ae9296216cd4907fcdd932fa0725e890fbc0c08941dbca4a0d8b7845b118871",
+          "sha256": "8ae9296216cd4907fcdd932fa0725e890fbc0c08941dbca4a0d8b7845b118871"
+        }
+      }
+    },
+    {
+      "id": "9ecbfd35e83dc72c92d5c0c37c127976d557423f5a72b0d0b19c539fdc755328",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/iowa-press-debates-1st-congressional-district-qh1myt",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "And the Electoral Count Act that was just passed in the House, which Mariannette Miller-Meeks voted against, is aimed at securing our elections, making sure that it's the voters that count here, not that their will is being substituted for politicians.",
+      "note": "Same debate, on the bill to change how Congress counts electoral votes.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.861Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8ae9296216cd4907fcdd932fa0725e890fbc0c08941dbca4a0d8b7845b118871",
+          "sha256": "8ae9296216cd4907fcdd932fa0725e890fbc0c08941dbca4a0d8b7845b118871"
+        }
+      }
     }
   ],
   "searches": [
@@ -422,6 +470,22 @@
       "found": 2,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T05:06:37.861Z",
+      "by": "source-collector"
     }
   ]
 }

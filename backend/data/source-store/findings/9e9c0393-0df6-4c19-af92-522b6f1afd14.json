@@ -269,6 +269,30 @@
           "sha256": "fcd34abca108dae9259bf5af76954c852484a5328dc405d7158a395cf6c6f575"
         }
       }
+    },
+    {
+      "id": "78c10b55159bcb9956038a2693754f8f6334ec2b794fc1fc00dd3919996b9a2e",
+      "kind": "own-words",
+      "url": "https://vote4anthony.helpjuice.com/issues/who-won-the-2020-election",
+      "date": "2025-03-09",
+      "date_precision": "day",
+      "passage": "Mass Mail In Ballots in 2020 led to immeasurable amounts of voter intimidation and coercion which likely explains why 6.3 million Biden voters disappeared in 2024. We have laws that make it illegal to intimidate voters at the polls for a reason. Mass Mail In Ballots allow for unlimited intimidation which is why they must be banned. They were the primary cause of the tremendous uncertainty over the 2020 results. To this day, no one knows how many coerced ballots were submitted in 2020. Despite the controversy, President Trump graciously vacated the White House which prompted me to immediately buy a Mar a Lago membership to show my appreciate for his service to America.",
+      "note": "Whole answer to the question \"Who won the 2020 election?\" on the campaign website, written by the candidate, dated March 9, 2025.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.840Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c7f4b413970b909805311ca2ab7d839a86fd87cb0eeec0f353fd105a4b4aef54",
+          "sha256": "c7f4b413970b909805311ca2ab7d839a86fd87cb0eeec0f353fd105a4b4aef54"
+        }
+      }
     }
   ],
   "searches": [
@@ -405,6 +429,22 @@
       "found": 2,
       "at": "2026-12-28T03:42:04.333Z",
       "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.840Z",
+      "by": "source-collector"
     }
   ]
 }

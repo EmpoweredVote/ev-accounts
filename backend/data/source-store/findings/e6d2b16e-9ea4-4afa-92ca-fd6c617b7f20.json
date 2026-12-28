@@ -72,6 +72,30 @@
           "sha256": "dc0283cf2f017aea8a01969e708ec4fc68f3bcc9538dd0c81d5efb63fb291d6c"
         }
       }
+    },
+    {
+      "id": "27eb9505c3f2c5626276cb3d405c7c5cb93e29985759fae99928e5fe8a51a6e4",
+      "kind": "own-words",
+      "url": "https://www.wellmanformo.com/press-center",
+      "date": "2026-01",
+      "date_precision": "month",
+      "passage": "January 6 was not an isolated event. It was a warning,” Wellman said. “When Congress abandons its constitutional duty, power concentrates. And eventually, it is used recklessly.",
+      "note": "Press release of the campaign for the U.S. House on the use of force in Venezuela.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.851Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/867cb2ee8c2116eeeeaf1eb9001f40f0983279743c6469ee7cb4a71c0c6a86d6",
+          "sha256": "867cb2ee8c2116eeeeaf1eb9001f40f0983279743c6469ee7cb4a71c0c6a86d6"
+        }
+      }
     }
   ],
   "searches": [
@@ -207,6 +231,22 @@
       "found": 0,
       "at": "2026-12-27T04:09:26Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.851Z",
+      "by": "source-collector"
     }
   ]
 }

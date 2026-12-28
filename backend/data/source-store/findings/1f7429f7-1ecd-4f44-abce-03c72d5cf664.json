@@ -536,6 +536,30 @@
           "sha256": "1b295ba451d9e65f48e6ab302c7366950ff38e37e4bb5535ba3c67d2338fbe44"
         }
       }
+    },
+    {
+      "id": "c8baf79e51b7a094d3eddc20c44e73039edbd4bee5c9f9b884c40006a5cc1cfd",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/politics/2020-11-03/north-carolina-gov-roy-cooper-wins-reelection",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "I know that there are a lot of important races that are still too close to call, and we must let the process work to be sure that all the legal votes are counted.",
+      "note": "Said as governor on election night 2020, before the presidential result was known. Quoted by WFAE.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.853Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/05cec2d4713ee83432294a6ef2c7e5cd363d71b6a8b6ea4943649c0cb95abe9a",
+          "sha256": "05cec2d4713ee83432294a6ef2c7e5cd363d71b6a8b6ea4943649c0cb95abe9a"
+        }
+      }
     }
   ],
   "searches": [
@@ -689,6 +713,22 @@
       "found": 1,
       "at": "2026-12-27T16:58:48Z",
       "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.853Z",
+      "by": "source-collector"
     }
   ]
 }

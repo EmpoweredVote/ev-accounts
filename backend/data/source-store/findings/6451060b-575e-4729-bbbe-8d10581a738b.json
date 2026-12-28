@@ -456,6 +456,30 @@
           "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
         }
       }
+    },
+    {
+      "id": "818d143b041fbe7d8c466549ac56ee96398f179f1c2585a8b9f20bb37d45a7e2",
+      "kind": "own-words",
+      "url": "https://amishforarizona.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Extremists have cast doubt on the results of our elections, threatened to decertify the will of Arizona’s voters, and incited a deadly insurrection to stop the counting of votes.",
+      "note": "Issues page of the campaign website for the U.S. House, under \"democracy\". The page has no date.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.845Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/55b3e0495471a3d6a5d12c97be4db5f5c3faec27b2bebcbbddfdfb1091006633",
+          "sha256": "55b3e0495471a3d6a5d12c97be4db5f5c3faec27b2bebcbbddfdfb1091006633"
+        }
+      }
     }
   ],
   "searches": [
@@ -565,6 +589,22 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.845Z",
+      "by": "source-collector"
     }
   ]
 }

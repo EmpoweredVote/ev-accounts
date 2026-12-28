@@ -143,6 +143,30 @@
         "fetched_at": "2026-12-27T06:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "aca398595533f71d7f155904cf9355987b82839158cfbfa76be31bee8cd66a2c",
+      "kind": "own-words",
+      "url": "https://freepressokc.com/?p=19273",
+      "date": "2021-02",
+      "date_precision": "month",
+      "passage": "people who stormed the Capitol “felt hopeless because of a rigged election",
+      "note": "Said at the Conservative Political Action Conference as a former Speaker of the Oklahoma House, quoted by Oklahoma City Free Press. Only the words \"felt hopeless because of a rigged election\" are Shannon's; the paper gives the rest in its own words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.862Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8267579b1f9d2b8848536439fa75ae11e473b33e12a0f16fb36f792dd6e0fbfe",
+          "sha256": "8267579b1f9d2b8848536439fa75ae11e473b33e12a0f16fb36f792dd6e0fbfe"
+        }
+      }
     }
   ],
   "searches": [
@@ -230,6 +254,22 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.862Z",
+      "by": "source-collector"
     }
   ]
 }
