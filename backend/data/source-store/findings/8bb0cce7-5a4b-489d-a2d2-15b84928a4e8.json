@@ -395,6 +395,54 @@
           "sha256": "889a92e309c0235aadbc9216313164a3abc7aa2b233aed8b550d1de30a001061"
         }
       }
+    },
+    {
+      "id": "f1a02a4ac2092298b88a6b79f11bee3198ca0fc31414c44d39527349c9fd567f",
+      "kind": "own-words",
+      "url": "https://static1.squarespace.com/static/679fe9bc92446c2cd8a85967/t/69e8f7dae110ee01e60fdb1b/1776875482321/Dan+Koh+-+20260222+Interview+-+Transcript-1.pdf",
+      "date": "2026-02-22",
+      "date_precision": "day",
+      "passage": "We should go to ranked-choice voting nationally, and we should abolish the Electoral College.",
+      "note": "Interview as a candidate for the U.S. House, from the transcript, on election reform. The date is in the name of the file.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.213Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0776ecb35b8a8ee76c56ebc2cb259b4a9c971e47ac7cfdd0375fab58c0cc9600",
+          "sha256": "0776ecb35b8a8ee76c56ebc2cb259b4a9c971e47ac7cfdd0375fab58c0cc9600"
+        }
+      }
+    },
+    {
+      "id": "76d8ec1c4faa1a9344a0ee4ca16bda196651499993fce7c93cc0402d02ff52cb",
+      "kind": "own-words",
+      "url": "https://swampscotttides.org/news/meet-the-candidates-dan-koh-6th-congressional-district/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I’m for ranked choice voting. I’m for banning stock trading. These are steps that I think would make democracy a lot healthier.",
+      "note": "Profile in a local paper as a candidate for the U.S. House, on money in politics. The day is not given.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.213Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a927170006b2ec47afe319d5e91730996d19f6ea9c8d026ff9cc344c34039ba8",
+          "sha256": "a927170006b2ec47afe319d5e91730996d19f6ea9c8d026ff9cc344c34039ba8"
+        }
+      }
     }
   ],
   "searches": [
@@ -546,6 +594,21 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T07:26:59.213Z",
+      "by": "source-collector"
     }
   ]
 }

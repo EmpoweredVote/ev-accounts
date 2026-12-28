@@ -312,7 +312,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:04:28.585Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/110af534efb9f48fdf2486c1ba411502b0587b5a949d3b9944fe99794c46ebf9",
+          "sha256": "110af534efb9f48fdf2486c1ba411502b0587b5a949d3b9944fe99794c46ebf9"
+        }
       }
     },
     {
@@ -333,7 +337,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:04:28.946Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2787537d5638f5bb2c5bfee21f1f1dbfe46fb7822cfbf572a79832f87f0c6f9d",
+          "sha256": "2787537d5638f5bb2c5bfee21f1f1dbfe46fb7822cfbf572a79832f87f0c6f9d"
+        }
       }
     }
   ],
@@ -480,6 +488,21 @@
       "found": 2,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.195Z",
+      "by": "source-collector"
     }
   ]
 }

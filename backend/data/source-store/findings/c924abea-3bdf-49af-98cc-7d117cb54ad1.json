@@ -221,6 +221,30 @@
           "sha256": "2575e5cc7e7299376352d1cd5daf4b869ff62dd4c1f69cb16787d7c11f121fb1"
         }
       }
+    },
+    {
+      "id": "1a580900c1c172bbf864d3475c34d6788fa6fbaa771da5e1c782e5604f307ed4",
+      "kind": "own-words",
+      "url": "https://onlyinbridgeport.com/wordpress/ranked-choice-voting-passes-election-committee-bipartisan-municipal-leaders-urge-state-authorization-of-opt-in/",
+      "date": "2026-03-12",
+      "date_precision": "day",
+      "passage": "Ranked Choice Voting is a thoughtful reform that helps ensure winners earn broad support while encouraging more constructive, issue-focused campaigns. Giving municipalities the option to adopt RCV is a practical way to strengthen confidence in our elections and better reflect the will of the voters we serve.",
+      "note": "Statement as a former mayor of Hartford, in a group of local leaders asking Connecticut to let municipalities choose ranked-choice voting.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.193Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/471ed885db674e78abbff39915111d193838ab29c0c97492eed85444e551c37f",
+          "sha256": "471ed885db674e78abbff39915111d193838ab29c0c97492eed85444e551c37f"
+        }
+      }
     }
   ],
   "searches": [
@@ -336,6 +360,21 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T07:26:59.193Z",
+      "by": "source-collector"
     }
   ]
 }

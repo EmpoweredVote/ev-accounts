@@ -267,6 +267,30 @@
           "sha256": "0ac6aa1b8cf8837f3d3cb27cc58e007d5c67af603c521b138853a3810c8a9a43"
         }
       }
+    },
+    {
+      "id": "a11af0d083c1600c28710f5a8e218b34d54a339def94849848e67365fdb019bc",
+      "kind": "own-words",
+      "url": "https://www.electpersis.com/about",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As a community organizer, Persis educated voters on the power of ranked choice voting as a means to increase participation and amplify voices in our democracy.",
+      "note": "Campaign website, in the third person. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.196Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/81049def689a7a73119c098c57dc98f8569b3ad634065f132b2b5e5d2dade825",
+          "sha256": "81049def689a7a73119c098c57dc98f8569b3ad634065f132b2b5e5d2dade825"
+        }
+      }
     }
   ],
   "searches": [
@@ -415,6 +439,21 @@
       ],
       "found": 4,
       "at": "2026-12-28T06:27:34.046Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T07:26:59.196Z",
       "by": "source-collector"
     }
   ]

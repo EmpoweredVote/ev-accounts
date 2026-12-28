@@ -126,6 +126,27 @@
           "sha256": "81d1a650be9c420d6eafd2d06980cf7d2924cfb9bbcd5687d8cc36d65a599e19"
         }
       }
+    },
+    {
+      "id": "8cd9735b005494f807f77066d6dd92ed2df05f48f84126a177e1441dc9b16063",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1375136",
+      "date": "2024-05-15",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 101 (2024), Louisiana: House final passage",
+      "note": "Passed the House 73 to 23. The act says the method \"shall not be used in determining the election or nomination of any candidate to any local, state, or federal elective office in this state\"; votes of military and overseas voters are exempt.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.191Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -273,6 +294,21 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T07:26:59.191Z",
+      "by": "source-collector"
     }
   ]
 }

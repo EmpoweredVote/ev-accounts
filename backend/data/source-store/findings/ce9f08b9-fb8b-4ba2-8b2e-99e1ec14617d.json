@@ -383,6 +383,54 @@
         "fetched_at": "2026-12-28T05:06:37.849Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8308a5cfc8fb064dbb9aaac02b0e85b6863721aed3b334115a57e122f344e034",
+      "kind": "own-words",
+      "url": "https://talkingpointsmemo.com/muckraker/lepage-includes-stolen-election-note-while-certifying-ranked-choice-race",
+      "date": "2018-12-28",
+      "date_precision": "day",
+      "passage": "Ranked Choice Voting didn’t result in a true majority as promised-simply a plurality measured differently. It didn’t keep big money out of politics & didn’t result in a more civil election",
+      "note": "Post as governor of Maine, printed in the article, on signing the certificate of a U.S. House election decided by ranked-choice voting.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.194Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bd3da1e0575280cd4b17afd9df4d26b521ab4d9d5099d9307e5429438d6d319f",
+          "sha256": "bd3da1e0575280cd4b17afd9df4d26b521ab4d9d5099d9307e5429438d6d319f"
+        }
+      }
+    },
+    {
+      "id": "fb9b42db3cc07dc1c5500510a3b678862605ce1f2048d6e2b13b2be769d6bfea",
+      "kind": "own-words",
+      "url": "https://talkingpointsmemo.com/muckraker/lepage-includes-stolen-election-note-while-certifying-ranked-choice-race",
+      "date": "2018-12-28",
+      "date_precision": "day",
+      "passage": "the most horrific thing in the world",
+      "note": "Words the article gives to the governor about the ranked-choice system; it does not say when they were said.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.194Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bd3da1e0575280cd4b17afd9df4d26b521ab4d9d5099d9307e5429438d6d319f",
+          "sha256": "bd3da1e0575280cd4b17afd9df4d26b521ab4d9d5099d9307e5429438d6d319f"
+        }
+      }
     }
   ],
   "searches": [
@@ -510,6 +558,23 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://www.pressherald.com/2018/06/12/voters-turn-out-for-historic-election-day/ As Mainers vote in first ranked-choice election, LePage says he probably won't certify referendum results (the site asks our tools to stay out)",
+        "blocked: https://www.huffpost.com/entry/paul-lepage-maine-ranked-choice-voting_n_5c267e05e4b05c88b7002f8b Maine Gov. Paul LePage Certifies Election Result But Still Complains It Was Stolen (the site asks our tools to stay out)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T07:26:59.194Z",
+      "by": "source-collector"
     }
   ]
 }

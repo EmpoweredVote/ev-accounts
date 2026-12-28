@@ -1104,7 +1104,11 @@
       "provenance": {
         "fetched_by": "2020-election step 66 (pages and papers on file)",
         "fetched_at": "2026-12-28T03:42:04.333Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ef17135d6f6068e48c49ea8beb611509a58e74a3f0cbf5cd1235bb5fdfa9479a",
+          "sha256": "ef17135d6f6068e48c49ea8beb611509a58e74a3f0cbf5cd1235bb5fdfa9479a"
+        }
       }
     },
     {
@@ -1126,7 +1130,11 @@
       "provenance": {
         "fetched_by": "2020-election step 66 (pages and papers on file)",
         "fetched_at": "2026-12-28T03:42:04.333Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d68cd630461de691860751819d7ee1f65bb7531846c423eb2ae57f905bf674c9",
+          "sha256": "d68cd630461de691860751819d7ee1f65bb7531846c423eb2ae57f905bf674c9"
+        }
       }
     },
     {
@@ -1148,7 +1156,11 @@
       "provenance": {
         "fetched_by": "2020-election step 66 (pages and papers on file)",
         "fetched_at": "2026-12-28T03:42:04.333Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b0cc1d2f58a5ff70852538f15a206c17d7598ed8d9416ac84dba4b49b46dbf6b",
+          "sha256": "b0cc1d2f58a5ff70852538f15a206c17d7598ed8d9416ac84dba4b49b46dbf6b"
+        }
       }
     },
     {
@@ -1386,6 +1398,21 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.201Z",
+      "by": "source-collector"
     }
   ]
 }

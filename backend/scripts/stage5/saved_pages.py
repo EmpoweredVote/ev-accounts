@@ -31,6 +31,7 @@ A citation always links the original address. Our copy is private: never cite it
 """
 import argparse, csv, datetime, fcntl, hashlib, json, multiprocessing, os, re, sys
 from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urlsplit
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -69,6 +70,14 @@ class Lock:
 
 
 # ---------------------------------------------------------------- saving
+
+def mixed_sites(want):
+    """The same pages, one of each site in turn. A list sorted by address put all 8 workers on one site, where 7 of them only
+    waited for its two-second pause (2026-12-28: 642 pages at one a second). The pause itself is the Fetcher's and stays."""
+    by = {}
+    for x in want: by.setdefault(urlsplit(x[0]).netloc.lower(), []).append(x)
+    return [L[n] for n in range(max(map(len, by.values()), default=0)) for L in by.values() if n < len(L)]
+
 
 def original_of(path):
     """The page as it came, kept beside its text under the same name."""
@@ -227,7 +236,7 @@ def save(root, research, a):
         h = dict(zip(COLS, [u, row['local_file'], row['file_sha256'], a.topic, ' '.join(ids), how, today])) if state == 'text' and ids else None
         return f'{"SAVED" if state == "text" else "UNREAD (short)" if state == "thin" else state.upper()}\t{u}\t{len(t.strip())} characters\t{name}.txt', row, h
     with ThreadPoolExecutor(8) as ex:
-        for said, row, h in ex.map(one, want):
+        for said, row, h in ex.map(one, mixed_sites(want)):
             print(said, flush=True); out += [row] if row else []; hand += [h] if h else []
     if hand: to_hand_list(root, hand)
     return deliver(root, research, out) if out or waiting(root) else 0

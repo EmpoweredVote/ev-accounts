@@ -238,6 +238,163 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:03:36.047Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/53690902d42708d5165d56a9761568336615283e7ba16c946b19294bbcd6b827",
+          "sha256": "53690902d42708d5165d56a9761568336615283e7ba16c946b19294bbcd6b827"
+        }
+      }
+    },
+    {
+      "id": "7de6024bb80969ae1b3b49b5512429c2798e9574ad829f5b3cb05fae3abc0a97",
+      "kind": "own-words",
+      "url": "https://www.raccoonvalleyradio.com/?p=469209",
+      "date": "2025-03-23",
+      "date_precision": "day",
+      "passage": "The great thing is that they really do have choices. You get to rank your choices, so if there’s more than one candidate you like, you can indicate that, and then if nobody gets the majority of the vote, then it kind of shifts the vote to the next candidate to show who do the people really want.",
+      "note": "Interview as a state senator on ranked-choice voting, after the state Senate passed a ban.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.200Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1965d9481f3504614df44b5f66cb84de43a908e438d33150741df42c20f5865d",
+          "sha256": "1965d9481f3504614df44b5f66cb84de43a908e438d33150741df42c20f5865d"
+        }
+      }
+    },
+    {
+      "id": "9a4c72424e50d7b05a2e1425a5dbfabcf373fe360de45a249613f602947f04ba",
+      "kind": "own-words",
+      "url": "https://sarahforiowa.com/sarah-trone-garriott-announces-run-for-congress-against-zach-nunn-in-iowas-third-district/",
+      "date": "2025-05-05",
+      "date_precision": "day",
+      "passage": "Trone Garriott also pointed to legislation she’s filed at the state level to require term limits for lawmakers , allow ranked-choice voting and ban insider trading by legislators . She said those are policies she’d like to pursue in Congress as well.",
+      "note": "News story printed on the campaign website, on the start of the run for the U.S. House.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.200Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cfb3ea55654006819be6f5ab69a4426d18a849db5a71ce241d00bce8464eee45",
+          "sha256": "cfb3ea55654006819be6f5ab69a4426d18a849db5a71ce241d00bce8464eee45"
+        }
+      }
+    },
+    {
+      "id": "bda604bbe479da53428a0ecab71c5f51e706c79d9bd9247314e06406cf5b05e4",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/SJNL/20250319_SJNL.pdf",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Senate File 459 (2025), Iowa: Senate passage",
+      "note": "Passed the Senate 34 to 13. A vote against a ban. The bill says: \"An election in this state shall not be conducted using ranked choice voting or instant runoff voting, including an election for any statewide, local government, or other office.\"",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.200Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "38d96eb7b45f4cac4bda1cc423a45b9c6b6f26fae7dc3fb3f3da3761a7eb9f77",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/AMDI/91/S3032.pdf",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Senate File 459 (2025), Iowa: amendment S-3032",
+      "note": "Offered the amendment, which lost 13 to 34. It says: \"A local government election may be conducted using ranked choice voting or instant runoff voting.\" It left the ban on statewide elections in the bill.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.200Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "15db9335982770d5f6e2a7daba9cbb0bfac23ba7be58973eaffed5a4a82da0fd",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/AMDI/91/S3077.pdf",
+      "date": "2025-04-07",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "House File 954 (2025), Iowa: amendment S-3077",
+      "note": "Offered the amendment, which lost 13 to 34. It says: \"A local government election may be conducted using ranked choice voting or instant runoff voting.\"",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.200Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7c24f17d624313a67a1a8119473b6c8f294f7ae9ffb244801dea4e1e0e338edc",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/SJNL/20250407_SJNL.pdf",
+      "date": "2025-04-07",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "House File 954 (2025), Iowa: Senate passage",
+      "note": "Passed the Senate 32 to 15. The act has many parts on the conduct of elections; one of them bans ranked-choice voting in every election in the state.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.200Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "33121c85825e1e3447ad1b018e2d36b6c8a7157b2aff763a3a9c28af0033757e",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/LGI/91/attachments/SF561.html",
+      "date": "2025",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Senate File 561 (2025), Iowa",
+      "note": "First sponsor, as a state senator. The bill lets a local government election \"be conducted using ranked choice voting or instant runoff voting\". The bill page we read shows no day; the session year is given.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.200Z",
         "method": "curl"
       }
     }
@@ -375,6 +532,21 @@
       "found": 1,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 7,
+      "at": "2026-12-28T07:26:59.200Z",
+      "by": "source-collector"
     }
   ]
 }
