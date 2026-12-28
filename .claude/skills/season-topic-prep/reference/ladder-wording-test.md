@@ -59,3 +59,10 @@ that reach a rung** beside the agreement. Blanks agree with each other: 45 of 45
 of them were blank. Read why each one is blank before blaming the rungs or the records. **Agreement is not proof
 of the rung:** if the readers' rules are looser than the rung's own words, readers agree and the rung is still unproved.
 Write the rules before drawing the records, and check that each rule asks for everything its rung says.
+
+🔴 **Run the records a second time without the reading rules** (healthcare, 2026-12-28), with new readers and only the
+question and the rungs. With the rule "help only, or rules only, is enough", 45 of 45 bills agreed. Without it, readers
+placed 11 of 11 bills of one rung and 1 of 8 of its neighbour, whose wording said more than any of its bills shows. Do
+this before the owner approves the wording, because the rungs with a gap are the ones to reword. Ask "which answer does
+this record show? 0 if it does not show which"; asking for "the best fit" hides the gap (30 of 48 against 11 of 48).
+Include a bare "repeal the law" record on any topic that has one law at its centre: it names what ends, not what follows.
