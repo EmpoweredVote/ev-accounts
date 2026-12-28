@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { parseOfficialLine } from '../../src/lib/officialRecordEvidence.js';
-import { takeOfficialLines, takeUnmapped, withOwnPages, type PersonLine, type Unmapped } from './officialLines.js';
+import { officialPerson, takeOfficialLines, takeUnmapped, withOwnPages, type PersonLine, type Unmapped } from './officialLines.js';
 
 const J = 'https://le.utah.gov/~2021/journal/h0045.pdf';
 const V = 'https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2021GS&voteid=1298&house=H';
@@ -98,4 +98,11 @@ describe('takeUnmapped', () => {
     const r = takeUnmapped({}, [vote(over)], lines, tallies); expect(r.added).toEqual([]); expect(r.left).toHaveLength(1); expect(r.needs).toEqual({});
   });
   it('refuses two votes of one person on one page', () => { expect(() => takeUnmapped({}, [vote(), vote()], lines, tallies)).toThrow(/two votes/); });
+});
+
+describe('officialPerson', () => {
+  it('takes the surname from the full name, as the verifier does', () => {
+    expect(officialPerson('p', 'Gay Lynn Bennion')).toEqual({ fullName: 'Gay Lynn Bennion', lastName: 'Bennion', politicianId: 'p' });
+    expect(officialPerson('p', 'R. Neil Walter Jr.').lastName).toBe('Walter');
+  });
 });

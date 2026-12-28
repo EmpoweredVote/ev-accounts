@@ -18,8 +18,8 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { readOfficialRecords } from '../../src/lib/officialRecordPages.js';
-import { officialLinesFor, parseOfficialLine, type OfficialPerson } from '../../src/lib/officialRecordEvidence.js';
-import { takeOfficialLines, takeUnmapped, withOwnPages, type Need, type RollCall, type Unmapped } from '../lib/officialLines.js';
+import { officialLinesFor, parseOfficialLine } from '../../src/lib/officialRecordEvidence.js';
+import { officialPerson, takeOfficialLines, takeUnmapped, withOwnPages, type Need, type RollCall, type Unmapped } from '../lib/officialLines.js';
 
 const B = resolve(process.argv[2] ?? '');
 const file = join(B, 'official-records.json');
@@ -33,12 +33,11 @@ if (bad.length) { console.error(`official-records.json has ${bad.length} record(
 
 const { pool } = await import('../../src/lib/db.js');
 const ids = readFileSync(join(B, 'pids.txt'), 'utf8').split(/\s+/).filter(Boolean);
-const { rows } = await pool.query<{ id: string; full_name: string; last_name: string }>(
-  'select id, full_name, last_name from essentials.politicians where id = any($1::uuid[])', [ids]);
+const { rows } = await pool.query<{ id: string; full_name: string }>(
+  'select id, full_name from essentials.politicians where id = any($1::uuid[])', [ids]);
 await pool.end();
 const linesOf = new Map(rows.map((p) => {
-  const who: OfficialPerson = { fullName: p.full_name, lastName: p.last_name, politicianId: p.id };
-  return [p.full_name, officialLinesFor(records, who).map((l) => ({ ...l, parsed: parseOfficialLine(l.line)! }))];
+  return [p.full_name, officialLinesFor(records, officialPerson(p.id, p.full_name)).map((l) => ({ ...l, parsed: parseOfficialLine(l.line)! }))];
 }));
 
 const out = 'legiscan/legiscan-evidence.csv';

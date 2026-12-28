@@ -1,5 +1,12 @@
 /** The matching half of scripts/stage5/official-lines.ts: which saved official line answers which vote. No I/O. */
-import type { OfficialLine } from '../../src/lib/officialRecordEvidence.js';
+import type { OfficialLine, OfficialPerson } from '../../src/lib/officialRecordEvidence.js';
+import { lastNameOf } from '../../src/lib/researchVerifier.js';
+
+/**
+ * The person a line is built for, with the verifier's own surname rule and never the table's last_name: the table splits
+ * "Gay Lynn Bennion" into "Gay" and "Lynn Bennion", so no line was offered for a vote the verifier passes (2026-12-27).
+ */
+export const officialPerson = (politicianId: string, fullName: string): OfficialPerson => ({ fullName, lastName: lastNameOf(fullName), politicianId });
 
 /** `call`: the vote's key in rollcall-map.json, for a state that files every roll call of a bill under one address (Washington). */
 export interface Need { url: string; official: string; act: string; instrument?: string; call?: string }
