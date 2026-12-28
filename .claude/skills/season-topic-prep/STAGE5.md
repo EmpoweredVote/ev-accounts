@@ -1312,6 +1312,11 @@ office, leaving). Never quote "N people have no result" from one step's list. Fo
 roster said 913, and ten who stay in office were on no list. Judged, nine of them got a result (2026-12-27). Run it
 **before** the working files go to private storage: the lists it needs had to be brought back.
 
+🔴 **A finished topic does not stay finished: repeat the check on all of them** after anyone is seated, and just before the
+season opens: `npx tsx --env-file=.env scripts/stage5/closing-check-all.ts --planning <abs .planning>` (seconds; reads only).
+Two officials seated on 2026-12-28 had no result on six and seven finished topics. Search a missing person on every topic
+that names them in one run: `.planning/todos/late-additions-NEXT.md` holds the steps.
+
 It also names the people who are coded but not in the draft. 🔴 **Before a topic closes, each of them needs a reason on
 file**: on the left-out list, or waiting for one named page. On abortion (2026-12-26), 14 people held for a former name,
 a bare surname or a closed old page had waited two days behind a count nobody opened. Six of them had also never been
