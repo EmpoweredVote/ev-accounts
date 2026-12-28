@@ -554,6 +554,7 @@ def legiscan_is_read_from_the_datasets_on_disk_by_default(t):
     assert of.onfile_env(S, 'xx', env={'LEGISCAN_LIVE': '1'}) == {}, 'the runner allowed the live API'
     assert of.onfile_env(S, 'xx', env={'LEGISCAN_DATASETS': '/else'}) == {}, 'the caller already chose'
     assert of.onfile_env(S, 'yy', env={}) == {}, 'no datasets for that state'
+    assert [of.ds_state(r) for r in ({'unit': 'federal', 'state': ''}, {'unit': 'state:mo', 'state': 'MO'}, {'unit': 'local', 'state': ''})] == ['US', 'MO', ''], 'the federal unit reads the US datasets'
     assert of.newest_roll_call(ds, 'xx') == ('2024-05-01', 1)
     # a session just opened, with bills and no roll call yet, gives way to the newest session that holds one (fl-01)
     n = f'{ds}/XX-2/XX/s2'; os.makedirs(f'{n}/bill'); os.makedirs(f'{n}/vote')

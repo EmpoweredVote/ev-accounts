@@ -1624,6 +1624,97 @@
         "fetched_at": "2026-12-28T05:04:54.348Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "13e2307de6b94bbf80c04beb100a5db675f4e9442de7acd7e36eb12c097e008c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/1125",
+      "date": "2019-04-10",
+      "date_precision": "day",
+      "instrument_id": "US-S-1125-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 1125 (2019): Protect Act",
+      "subjects": [
+        "bar insurers from excluding health conditions people already have"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "89def993a2b3a28fb23629905a13f02e11a9186aedbf11107030d232e382fb7d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3932",
+      "date": "2024-03-12",
+      "date_precision": "day",
+      "instrument_id": "US-S-3932-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S. 3932 (2024): Patient's Choice Act of 2024",
+      "subjects": [
+        "block a federal limit on short-term health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "521948dce69cec9f684fe18ccf1062cacb887f2b027056682f51f92aea3aee80",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/186",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-186-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 186 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5ba24649a8cb588839e22723ea36be13547e6484eb27f6ff6c3da2eb6c2e09f8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-joint-resolution/52",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-52-2019",
+      "act": "nay",
+      "motion": "Failed of passage in Senate RC# 337",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US Senate, Failed of passage in Senate RC# 337, 2019-10-30: nay (tally 43-52).",
+      "subjects": [
+        "cancel a 2018 federal policy that gave states more room to waive rules of the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

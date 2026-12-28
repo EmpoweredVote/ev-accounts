@@ -826,6 +826,50 @@
           "sha256": "defe3c00af8a5faa02772e93f9ea6f0f72ca957930586a0210bc91fb50265120"
         }
       }
+    },
+    {
+      "id": "ce2e44681ae38c9afd0a7165c8fa3d67f254e2410077a42afdf70b4e80d16f7d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2556",
+      "date": "2025-07-30",
+      "date_precision": "day",
+      "instrument_id": "US-S-2556-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 2556 (2025): Protecting Health Care and Lowering Costs Act",
+      "subjects": [
+        "make the larger tax credits that lower health insurance premiums permanent"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eaac8d299d30b4bbc2385778cd2510cbe3fd4516ea693ee6bcd3b787c679c6f6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3274",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-S-3274-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S. 3274 (2025): Healthy MOM Act",
+      "subjects": [
+        "require insurers to let people sign up when they become pregnant"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

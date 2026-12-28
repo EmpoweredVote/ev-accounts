@@ -2060,6 +2060,241 @@
           "sha256": "087a306054db98af26c4edb5d0070198a335c1611a6854e268ff324c3e909e2b"
         }
       }
+    },
+    {
+      "id": "b622ef001bc77b93f9a39da2bffc4ecb6ec923f3f142473ddf8eeb260c91db9f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-resolution/1031",
+      "date": "2018-07-25",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-1031-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.Res. 1031 (2018): Authorizing certain Committees of the House of Representatives to intervene in the case of Texas v. United States, No. 4:18-cv-00167-O (N.D. Tex.) and authorizi",
+      "subjects": [
+        "have the House defend the Affordable Care Act in court"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "611ab92d3975d23b817ec8dcb53c4cb1403bd626c0281f7a2f4f078153157348",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/489",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "US-S-489-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 489 (2019): State Public Option Act",
+      "subjects": [
+        "let states offer residents the choice to buy into Medicaid"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "012883c20678b525723a65ca5de67d70444356d1026bbdacb4a34e6a35f03acc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-resolution/134",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "instrument_id": "US-SRES-134-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S.Res. 134 (2019): A resolution expressing the sense of the Senate that the Department of Justice should reverse its position in Texas v. United States, No. 4:18-cv-00167-O (N.D. ",
+      "subjects": [
+        "urge the Justice Department to stop its court effort against the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ce2e44681ae38c9afd0a7165c8fa3d67f254e2410077a42afdf70b4e80d16f7d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2556",
+      "date": "2025-07-30",
+      "date_precision": "day",
+      "instrument_id": "US-S-2556-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 2556 (2025): Protecting Health Care and Lowering Costs Act",
+      "subjects": [
+        "make the larger tax credits that lower health insurance premiums permanent"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b380bfe9c00817cb97dac8ffc1212d78f78cf803e91b79d05a69c225954d4884",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-joint-resolution/52",
+      "date": "2019-07-31",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-52-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S.J.Res. 52 (2019): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Secretary of the Treasur",
+      "subjects": [
+        "cancel a 2018 federal policy that gave states more room to waive rules of the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "42685cca1bc60f223a48d2f64ea0fe2b2c2fe07c8ddb79d2d09072f89432b6f9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1628",
+      "date": "2017-05-04",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1628-2017",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage, 2017-05-04: nay (tally 217-213).",
+      "subjects": [
+        "end the payments that lower out-of-pocket costs under the Affordable Care Act, loosen some of its insurance rules, and give states money to "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5edb8578a64ffb885594e1c97e1d1726024fe99b976c3c753e37d21ce17709be",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6311",
+      "date": "2018-07-25",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6311-2018",
+      "act": "yea",
+      "motion": "On passage RC# 376",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On passage RC# 376, 2018-07-25: yea (tally 242-176).",
+      "subjects": [
+        "let anyone who buys their own insurance choose a cheaper \"copper\" plan that covers less"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "39141857ff2aac8b3618149597fc6a6f3019bb33f6f78131780887c7fdd18ca7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-joint-resolution/52",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-52-2019",
+      "act": "yea",
+      "motion": "Failed of passage in Senate RC# 337",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US Senate, Failed of passage in Senate RC# 337, 2019-10-30: yea (tally 43-52).",
+      "subjects": [
+        "cancel a 2018 federal policy that gave states more room to waive rules of the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "70c334cc2195670111515d8138d0f8adc9d8ec3a99a7bde88bad5535c6ff5baf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1101",
+      "date": "2017-03-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1101-2017",
+      "act": "nay",
+      "motion": "On passage RC# 186",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On passage RC# 186, 2017-03-22: nay (tally 236-175).",
+      "subjects": [
+        "set separate federal rules for association health plans, which small businesses join to buy insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5a3a6addeef18ad4ea6893f26087ffcaa55527d15af4728c5a9792ab88c937d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2581",
+      "date": "2017-06-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2581-2017",
+      "act": "nay",
+      "motion": "On passage RC# 306",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On passage RC# 306, 2017-06-13: nay (tally 238-184).",
+      "subjects": [
+        "stop advance payments of the premium tax credit until a person's citizenship or immigration status is verified"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

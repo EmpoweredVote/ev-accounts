@@ -527,6 +527,169 @@
         "fetched_at": "2026-12-28T17:20:16.117Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "09f5e0508c9ac7bbdeb875ecf1d4372fe32ae2f25299928dbf59d4c61b625832",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/1200",
+      "date": "2005-07-29",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1200-2005",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1200 (2005): American Health Security Act of 2005",
+      "subjects": [
+        "create a national program, run by the states, that gives everyone health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e470705a2146c04dfca9cfa9c30c06c85b9c5f8ded6793f1120ac4a1758e150c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/110th-congress/house-bill/506",
+      "date": "2008-02-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-506-2007",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 506 (2007): Health Partnership Through Creative Federalism Act",
+      "subjects": [
+        "give states grants to cover more people, and not let those programs exclude health conditions people already have"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d94f87b555d15b55efc1f816fe94fedb04311ef0127874bb9f9a74a5fb3d820b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/110th-congress/house-bill/676",
+      "date": "2007-02-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-676-2007",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 676 (2007): United States National Health Insurance Act (or the Expanded and Improved Medicare for All Act)",
+      "subjects": [
+        "cover everyone in the country through one public program, and bar private insurance that duplicates it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e0f02ca093b5bb045b242e893bd54208fd13b9ee80ae262542300f94f27ee728",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/110th-congress/house-concurrent-resolution/400",
+      "date": "2008-07-31",
+      "date_precision": "day",
+      "instrument_id": "US-HCONRES-400-2008",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.Con.Res. 400 (2008): Expressing the support of the Congress regarding the need to ensure health care for women and health care for all in national health care reform.",
+      "subjects": [
+        "commit Congress to health care for everyone with a choice of public and private plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "154f796e0a4e49a7914d102202b84fbf7c3146390920bd7675fc2b70db7dc0cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/660",
+      "date": "2003-06-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-660-2003",
+      "act": "nay",
+      "motion": "On Passage: Small Business Health Fairness Act of 2003",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Small Business Health Fairness Act of 2003, 2003-06-19: nay (tally 262-162).",
+      "subjects": [
+        "allow association health plans that do not have to follow state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "17c2bf5e8b9059362d45d7c6a0a89ce42561d4d1e1ec9416e73ef0629f2947f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/525",
+      "date": "2005-07-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-525-2005",
+      "act": "nay",
+      "motion": "On Passage: To amend title I of the Employee Retirement Income Security Act of 1974 to improve access and choice for entrepreneurs with small businesses with respect to medical care for their emplopyees",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: To amend title I of the Employee Retirement Income Security Act of 1974 to improve access and choice for entrepreneurs with small businesses with respect to medical care for their emplopyees, 2005-07-26: nay (tally 263-165).",
+      "subjects": [
+        "allow association health plans that do not have to follow state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d1b10013d3692f063df7ed77edaf0414a6f1014efc81bd94c81a4fdc4dc0f7b3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/4281",
+      "date": "2004-05-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4281-2004",
+      "act": "nay",
+      "motion": "On Passage: Small Business Health Fairness Act of 2004",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Small Business Health Fairness Act of 2004, 2004-05-13: nay (tally 252-162).",
+      "subjects": [
+        "allow association health plans that do not have to follow state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

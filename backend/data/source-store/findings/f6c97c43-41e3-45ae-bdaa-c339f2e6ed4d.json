@@ -761,6 +761,50 @@
         "fetched_at": "2026-12-28T20:30:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e3b2d538c78e7e3089e2f7f05fd2454a7788dcedbba0ab67daa52b792d9a83b4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/186",
+      "date": "2025-09-16",
+      "date_precision": "day",
+      "instrument_id": "US-S-186-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 186 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f51652b0865b08a537989ee85c753fbd7c1e45d4ccb920736aaaabc21cf6efd8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1847",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "instrument_id": "US-S-1847-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 1847 (2025): Association Health Plans Act",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

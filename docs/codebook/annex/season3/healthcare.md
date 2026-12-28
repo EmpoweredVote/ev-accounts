@@ -36,6 +36,7 @@
 - A repeal bill that also ends the Medicaid expansion is read on its private insurance part alone _(head)_. The Medicaid part belongs to `medicare/aid` and does not make the bill `multi-subject` when both parts repeal the same act.
 - One record that adds one kind of help or rule and cuts another: leave it blank and flag it _(head)_.
 - One person with acts on 3 and on 4: the newer act governs only on the same thing; otherwise blank, `adjacent-chairs`, and flag it _(head)_. The wording review counts these people.
+- The same rule holds for an act on 1 or 2 against an older act on 4 or 5 (codebook, whole-career rule 2) _(head, 2026-12-28)_. An act on 1 is on both parts, because one public plan takes the place of private insurance. An act on 2 is on neither, because the public plan stands beside private insurance. The explanation names the older act and says why the newer one counts. Before this line, a 2025 bill for one public plan and a 2013 vote on insurer rules gave a blank.
 - **Repeal** _(head, 2026-12-28, after the first research; replaces the reading that a whole repeal is 5)_. A repeal names what should end, not what should follow.
   - A bill, vote or own words for repealing the whole act, or for "repeal and replace" with nothing named: no rung on its own, `direction-only`.
   - The same person also backed a bill that cuts or loosens part of the help or rules, or named smaller help or rules: 4.

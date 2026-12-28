@@ -5068,6 +5068,28 @@
           "sha256": "d1bc213ff9d26b65c8107a9f61e02a7271d034700502ec3d3e4005f700ec9e86"
         }
       }
+    },
+    {
+      "id": "723fe8efbab754393b894e803700a9b201d420c57f0d8029e2fdf6d04d517d64",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6010",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6010-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 6010 (2025): To amend the Internal Revenue Code of 1986 to extend and modify the enhanced premium tax credit, and for other purposes.",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums for 2026 and 2027, up to a higher income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

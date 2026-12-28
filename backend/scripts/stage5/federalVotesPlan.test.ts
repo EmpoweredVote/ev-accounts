@@ -145,6 +145,15 @@ describe('planCitations', () => {
     expect(p.unmapped[0].reason).toMatch(/before the 115th Congress/);
     expect(p.senate).toHaveLength(0);
   });
+  it('reads the roll number from a table id the Clerk loader wrote (healthcare us-01: H.R. 596, roll 58 of 2015)', () => {
+    const r = roll({ rc: null, question: 'On Passage', external_vote_id: 'house-clerk-118-2023-252' });
+    expect(planCitations([seatedHouse], [r]).house[0]).toMatchObject({ url: 'https://clerk.house.gov/evs/2023/roll252.xml', rc: 252 });
+    const named = { ...seatedHouse, motion: 'On Passage (House roll call 102)' };
+    expect(planCitations([named], [r]).unmapped[0].reason).toBe('motion names roll call 102; the table roll call is 252');
+    for (const id of ['house-clerk-118-2022-252', 'house-clerk-117-2023-252']) {
+      expect(planCitations([seatedHouse], [{ ...r, external_vote_id: id }]).house).toHaveLength(0);
+    }
+  });
   it('holds a House roll call the table gives no roll number', () => {
     const p = planCitations([seatedHouse], [roll({ rc: null, question: 'On Passage' })]);
     expect(p.unmapped[0].reason).toMatch(/no roll number/);

@@ -145,6 +145,28 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ba1cf0839000159fd7fa0db6411157334cf7c59a6fac87151b1b87b4ad97179c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6479",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6479-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 6479 (2025): Puerto Rico Affordable Care Act of 2025",
+      "subjects": [
+        "bring the premium tax credits and the insurance market rules of the Affordable Care Act to Puerto Rico"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -442,8 +442,8 @@ def write():
         stop(2, 'no editor id for --auto: set "auto_editor_id" in the topic profile (the automatic writer\'s own editor row), or pass --editor-id <uuid>. '
                 'A person\'s "editor_id" is never used under --auto.' if auto else 'no editor id: pass --editor-id <uuid>, or set "editor_id" in the topic profile.')
     c = json.load(open(f'{B}/recipe.json'))
-    from _onfile import onfile_env
-    env = {'ADMIN_INGEST_TOKEN': 'placeholder', **(onfile_env(c['stage5'], c.get('state', '')) if not c.get('legiscan_live') else {})}
+    from _onfile import ds_state, onfile_env
+    env = {'ADMIN_INGEST_TOKEN': 'placeholder', **(onfile_env(c['stage5'], ds_state(c)) if not c.get('legiscan_live') else {})}
     tsx = 'npx tsx --env-file=.env'
     back = lambda n: f"{tsx} scripts/stage5/readback.ts --topic {c['topic']} {B}/pids-write.txt --batch-id {batch} > {B}/readback-{n}.txt 2>&1"
     # the verifier's --apply on the draft season names what allows it: the runner's words, or the batch-write log

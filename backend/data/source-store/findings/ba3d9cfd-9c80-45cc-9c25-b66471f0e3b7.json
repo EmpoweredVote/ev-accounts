@@ -440,6 +440,28 @@
           "sha256": "a3af2cf980a0d1411ea7973b3fd5a4578bf6072ce650ea351e848557c0c49934"
         }
       }
+    },
+    {
+      "id": "3c48ef956bf5d7625ccdecc1e578435490ea024b9a49577fe254092568bb3cf8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3610",
+      "date": "2020-05-07",
+      "date_precision": "day",
+      "instrument_id": "US-S-3610-2020",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 3610 (2020): American Healthshare Plans Act of 2020",
+      "subjects": [
+        "let groups called healthshare pools offer health plans to their members as an employer can"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
