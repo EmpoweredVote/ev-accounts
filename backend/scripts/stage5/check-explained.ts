@@ -23,6 +23,9 @@
  * Read the words and code the person again; words that say nothing on the topic go in `seen_finding_ids`.
  * A person with a result whose own words were filed after the code was made is printed as READ AGAIN, not as a fault: the
  * words may have been read since, or may move the person (6 people on abortion, 4 moved, 2026-12-26).
+ * A person placed on their own words, when none of the words the explanation quotes is among the stored quotes, is printed as
+ * WORDS NOT STORED, not as a fault: the reader would see a page's header or footer as the evidence (19 of 53 people had only
+ * such rows on education-library-books, 2026-12-27). Store the words themselves, exact and from the cited page.
  * Last it runs `saved_pages.py check`: a topic does not close while a page it saved is missing from the shared store (PAGES).
  * Exit 0: all fine. Exit 1: someone lacks it (--list prints the ids). Exit 2: bad arguments, or nobody to check.
  */
@@ -53,6 +56,16 @@ export function missing(r: ExplainedRow): string | null {
     return r.sources > 0 || r.passages > 0 ? null : 'doesnt-fit: an explanation with no source';
   }
   return r.outcome === 'no-stance' ? null : `unknown outcome ${r.outcome}`;
+}
+
+const plain = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+/** Placed on own words, and no stretch the explanation quotes (3 words or more) is in a stored quote: the row shows page furniture. */
+export function wordsNotStored(r: { outcome: string; statement: boolean; reasoning?: string | null; snippets: string[] }): boolean {
+  if (r.outcome !== 'seated' || !r.statement || !r.snippets.length) return false;
+  const quoted = [...(r.reasoning ?? '').matchAll(/[“"]([^”"]+)[”"]/g)].map((m) => plain(m[1])).filter((q) => q.split(' ').length >= 3);
+  const stored = r.snippets.map(plain);
+  // The first 40 characters: a stored passage may end before a long quotation does.
+  return quoted.length > 0 && !quoted.some((q) => stored.some((s) => s.includes(q.slice(0, 40).trim())));
 }
 
 /** What the page check's answer means here: null when nothing holds the topic open. `code` null: it could not run. */
@@ -122,7 +135,11 @@ const SQL = `SELECT res.politician_id::text, res.outcome, (a.politician_id IS NO
     (SELECT count(*)::int FROM inform.own_words_passages w
       WHERE w.politician_id = res.politician_id AND w.topic_id = res.topic_id AND w.season_id = res.season_id) AS passages,
     (SELECT count(*)::int FROM inform.politician_context_evidence e
-      WHERE e.politician_id = res.politician_id AND e.topic_id = res.topic_id AND e.season_id = res.season_id) AS quotes
+      WHERE e.politician_id = res.politician_id AND e.topic_id = res.topic_id AND e.season_id = res.season_id) AS quotes,
+    ARRAY(SELECT e.snippet FROM inform.politician_context_evidence e
+      WHERE e.politician_id = res.politician_id AND e.topic_id = res.topic_id AND e.season_id = res.season_id) AS snippets,
+    EXISTS (SELECT 1 FROM inform.stance_research_review v WHERE v.politician_id = res.politician_id AND v.topic_id = res.topic_id
+      AND v.season_id = res.season_id AND v.status = 'resolved' AND v.evidence_type = 'statement') AS statement
   FROM inform.topic_research_outcomes res
   LEFT JOIN inform.politician_answers a ON a.politician_id = res.politician_id AND a.topic_id = res.topic_id AND a.season_id = res.season_id
   LEFT JOIN inform.politician_context x ON x.politician_id = res.politician_id AND x.topic_id = res.topic_id AND x.season_id = res.season_id
@@ -140,7 +157,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const { pool } = await import('../../src/lib/db.js');
   const topic = flag('--topic', 'check-explained.ts --topic <key> [--codes <dir>] [--list]');
   const codesDir = process.argv.includes('--codes') ? flag('--codes', 'check-explained.ts --topic <key> --codes <stage5>/codes') : null;
-  const { rows } = await pool.query<ExplainedRow & { value: number | null; source_urls: string[]; passage_findings: string[] }>(SQL, [await topicId(topic), await draftSeasonId()]);
+  const { rows } = await pool.query<ExplainedRow & { value: number | null; source_urls: string[]; passage_findings: string[]; snippets: string[]; statement: boolean }>(SQL, [await topicId(topic), await draftSeasonId()]);
   await pool.end();
   if (!rows.length) { console.error(`${topic}: nobody researched in the draft season, so nothing was checked`); process.exit(2); }
   const bad = new Map<string, string[]>();
@@ -152,6 +169,11 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     const text = existsSync(f) ? readFileSync(f, 'utf8') : '';
     const m = text.includes('"set_aside"') ? quotesSetAside(r, JSON.parse(text)) : null;
     if (m) bad.set(m, [...(bad.get(m) ?? []), r.politician_id]);
+  }
+  const furniture = rows.filter(wordsNotStored).map((r) => r.politician_id);
+  if (furniture.length) {
+    console.log(`WORDS NOT STORED ${furniture.length}  placed on own words, but no words the explanation quotes are among the stored quotes`);
+    if (furniture.length <= 40 || process.argv.includes('--list')) for (const i of furniture) console.log(`  ${i}`);
   }
   let unsaved = 0;
   const later: string[] = [];
