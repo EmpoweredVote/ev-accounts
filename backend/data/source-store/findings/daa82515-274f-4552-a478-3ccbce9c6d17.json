@@ -121,30 +121,6 @@
           "sha256": "1bbef8f8f0b031a3e13175034e9ea8d1c03254d68673e81f2905bc0938ce1fa9"
         }
       }
-    },
-    {
-      "id": "ffc1bc59b1fde11ae88bdf7922fe9f734228daf8d905fc66b545cb514bbb5578",
-      "kind": "own-words",
-      "url": "https://www.ballotready.org/people/chelsea-dimas",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "Housing is a human right. As a community we must work together to make affordable housing accessible for ALL and that includes helping our unhoused neighbors. Some suggested remedies are strengthening tenant protections, housing vouchers low-income programs, building partnerships with developers to prioritize more affordable housing, providing financial relief resources for homeowners that are struggling, education and down-payment assistance for first-time buyers, especially first generation home buyers.",
-      "note": "Dimas's candidate stance text on housing, as listed by a voter guide site; written in the first person.",
-      "subjects": [
-        "homelessness"
-      ],
-      "topic_keys": [
-        "homelessness-response"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-28T16:02:10.533Z",
-        "method": "webfetch",
-        "saved_copy": {
-          "path": "saved-pages/ddbdbf380cc1afa7d69330a80d676525a91cea7ec67482baaf9ec02a05bf5f39",
-          "sha256": "ddbdbf380cc1afa7d69330a80d676525a91cea7ec67482baaf9ec02a05bf5f39"
-        }
-      }
     }
   ],
   "searches": [
@@ -336,6 +312,36 @@
       "found": 0,
       "at": "2026-12-28T17:20:16.130Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "ffc1bc59b1fde11ae88bdf7922fe9f734228daf8d905fc66b545cb514bbb5578",
+        "kind": "own-words",
+        "url": "https://www.ballotready.org/people/chelsea-dimas",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "Housing is a human right. As a community we must work together to make affordable housing accessible for ALL and that includes helping our unhoused neighbors. Some suggested remedies are strengthening tenant protections, housing vouchers low-income programs, building partnerships with developers to prioritize more affordable housing, providing financial relief resources for homeowners that are struggling, education and down-payment assistance for first-time buyers, especially first generation home buyers.",
+        "note": "Dimas's candidate stance text on housing, as listed by a voter guide site; written in the first person.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T16:02:10.533Z",
+          "method": "webfetch",
+          "saved_copy": {
+            "path": "saved-pages/ddbdbf380cc1afa7d69330a80d676525a91cea7ec67482baaf9ec02a05bf5f39",
+            "sha256": "ddbdbf380cc1afa7d69330a80d676525a91cea7ec67482baaf9ec02a05bf5f39"
+          }
+        }
+      },
+      "reason": "Text on BallotReady with no link to its source. The original page was not found (looked at 2026-12-28).",
+      "at": "2026-12-28T17:42:03.628Z"
     }
   ]
 }

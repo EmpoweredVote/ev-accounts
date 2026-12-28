@@ -24,26 +24,6 @@
           "sha256": "6cf8b97a0c1a1aa8c08b688960282b4b9e4f4b50b614c79b1fd888f78a1c0cfc"
         }
       }
-    },
-    {
-      "id": "3f7aa339c5a08ccbcd645c9362a111594d023ae6032eb457ab6d93945a31a7b9",
-      "kind": "own-words",
-      "url": "https://sos.oregon.gov/elections/Voters-Pamphlet/Documents/VP_G26-Book12_web.pdf",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "practical solutions to homelessness and addiction that restore",
-      "note": "State voters’ pamphlet of November 2026, as a candidate for the state senate. The full point is \"I will support law enforcement, behavioral-health resources, and practical solutions to homelessness and addiction that restore safety and compassion to our communities\"; the page prints two columns side by side.",
-      "subjects": [
-        "homelessness"
-      ],
-      "topic_keys": [
-        "homelessness-response"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-28T17:20:16.121Z",
-        "method": "webfetch"
-      }
     }
   ],
   "searches": [
@@ -203,6 +183,32 @@
       "found": 1,
       "at": "2026-12-28T17:20:16.121Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "3f7aa339c5a08ccbcd645c9362a111594d023ae6032eb457ab6d93945a31a7b9",
+        "kind": "own-words",
+        "url": "https://sos.oregon.gov/elections/Voters-Pamphlet/Documents/VP_G26-Book12_web.pdf",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "practical solutions to homelessness and addiction that restore",
+        "note": "State voters’ pamphlet of November 2026, as a candidate for the state senate. The full point is \"I will support law enforcement, behavioral-health resources, and practical solutions to homelessness and addiction that restore safety and compassion to our communities\"; the page prints two columns side by side.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T17:20:16.121Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "These are the words of G Mark Norman on page 48. The page prints two candidates side by side.",
+      "at": "2026-12-28T18:06:27.144Z"
     }
   ]
 }

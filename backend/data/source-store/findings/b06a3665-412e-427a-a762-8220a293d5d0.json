@@ -232,30 +232,6 @@
       }
     },
     {
-      "id": "5d8d2fe94f9600e4dc0e24d67ec737d51df862b5c96a756df412f31ecf30883d",
-      "kind": "own-words",
-      "url": "https://www.rmequality.org/post/2026-primary-election-candidates-for-congressional-district-8",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "In the legislature, as a member of the Joint Budget Committee, I increased funding for homelessness services and passed major legislation to increase housing supply to create more affordable housing.",
-      "note": "Manny Rutinel, congressional candidate and state representative; own questionnaire response.",
-      "subjects": [
-        "homelessness"
-      ],
-      "topic_keys": [
-        "homelessness-response"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-28T16:02:10.534Z",
-        "method": "webfetch",
-        "saved_copy": {
-          "path": "saved-pages/a9f7a8e8d3ff822a5832117674947ef798645d05a123726c2c955e41e2e2fbe4",
-          "sha256": "a9f7a8e8d3ff822a5832117674947ef798645d05a123726c2c955e41e2e2fbe4"
-        }
-      }
-    },
-    {
       "id": "47c96c8758f419db0124a946ce7cdc542cd9829e11a55a897a67d9d41c3cfb4e",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/HB26-1015",
@@ -551,6 +527,36 @@
       "found": 2,
       "at": "2026-12-28T17:20:16.116Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "5d8d2fe94f9600e4dc0e24d67ec737d51df862b5c96a756df412f31ecf30883d",
+        "kind": "own-words",
+        "url": "https://www.rmequality.org/post/2026-primary-election-candidates-for-congressional-district-8",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "In the legislature, as a member of the Joint Budget Committee, I increased funding for homelessness services and passed major legislation to increase housing supply to create more affordable housing.",
+        "note": "Manny Rutinel, congressional candidate and state representative; own questionnaire response.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T16:02:10.534Z",
+          "method": "webfetch",
+          "saved_copy": {
+            "path": "saved-pages/a9f7a8e8d3ff822a5832117674947ef798645d05a123726c2c955e41e2e2fbe4",
+            "sha256": "a9f7a8e8d3ff822a5832117674947ef798645d05a123726c2c955e41e2e2fbe4"
+          }
+        }
+      },
+      "reason": "These are the words of Shannon Bird, another candidate on the same page.",
+      "at": "2026-12-28T18:06:27.144Z"
     }
   ]
 }
