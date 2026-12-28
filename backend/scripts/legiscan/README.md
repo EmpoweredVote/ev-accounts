@@ -53,6 +53,8 @@ roster grows), `LEGISCAN_SESSIONS=current`.
   and job-health rule (k) never read them; `fetch.py` does, after the originals. The folders on the Mac stay where they are.
 - **The id registry, the name overrides and the journal votes (`openstates/supplements`) are there too** (2026-12-27), under
   `mac-copies/openstates/`: `cache_copies.py save | check | get`, list in `cache-copies.tsv`. Run `save` again after either file changes.
+  So is each converted Open States session (`session-<ST>-<id>`), as it was on the Mac: a rebuild may differ. After a new conversion:
+  `cache_copies.py save --only session-<ST>`; `restore session-<ST>-<id>` puts one back where the tools read it.
 - 🔴 **A refused save is never retried by downloading again** (that is the repeat download that got
   the key paused). Instead (migration CA_0576, `src/lib/legiscan/archive.ts`): the upload is tried up
   to 3 times for a brief failure (network, 5xx, 429); a ZIP still refused is kept in
