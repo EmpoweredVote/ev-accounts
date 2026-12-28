@@ -16,8 +16,8 @@
  * state house or senate seat the answer is therefore the start of the unbroken run in that CHAMBER, whatever the
  * district number was, when that run began more than MAX_GAP_DAYS before the run in `office_terms` (inside that
  * margin the two describe the same arrival and `office_terms` is the better dated).
- * - Only rows checked against the legislature's own record count (SERVICE_CHECKED). Rows known from Open States
- *   alone (AZ, CA and IN on 2026-12-28) are ignored until a migration checks them.
+ * - Only rows checked against the state's own record count (SERVICE_CHECKED). Rows known from Open States
+ *   alone are ignored until a migration checks them (AZ, CA and IN were checked by CA_0824).
  * - A service row with no start that ended before the stored date means earlier service on an unknown date: ''.
  *
  * ⚠ LIMIT: with no earlier row in either table, this can only return the current row's own start, and some
