@@ -25,6 +25,58 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3f876c97e4b4add6f033ae2bbaf784a1cf618dfb1c7338cdc5e4424126abd064",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/030724.pdf",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "passage": "El proceso de investigación incluirá, la entrevista a la pareja consensual y expareja consensual de la persona solicitante de una licencia de armas. Este requisito será uno compulsorio. Si la pareja o expareja consensual del solicitante se negare a ser entrevistada, así se hará constar como parte del expediente de investigación y, de ser posible, incluirá las razones para tal negativa. La negativa a entrevista por parte de la pareja o expareja consensual no se utilizará como una razón para denegar la licencia solicitada",
+      "instrument_id": "PR-PC-1671-2023",
+      "act": "yea",
+      "motion": "Votación Final, PC 1671",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "PR Senate, Votación Final, PC 1671, 2024-03-07: yea (tally 18–6; Senate roll call at votaciones.senado.evotepr.com). What it does: It makes an interview with the current or former partner of a person who asks for a gun license a required part of the check. A refusal to be interviewed could not be used to deny the license. The House and the Senate passed it; its author withdrew it on 2024-03-12.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ef25dbd97fe9ffe8cb47c5950f2d3bfabadeaf5508efea45452c66888e4a7efb",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/136779",
+      "date": "2023-06-30",
+      "date_precision": "day",
+      "passage": "El Elector que no muestre una identificación válida autorizada por esta Ley deberá acudir a la JIP o a las Oficinas que la Comisión indique para obtener su Tarjeta de Identificación Electoral. No se permitirá el voto de personas sin tarjeta de identificación válida",
+      "instrument_id": "PR-PC-4-2021",
+      "act": "yea",
+      "motion": "Votación Final, PC 4",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "PR Senate, Votación Final, PC 4, 2023-06-30: yea (tally 16–10; Senate roll call at votaciones.senado.evotepr.com). What it does: As passed on 2023-06-30 it changes many parts of the 2020 election code. A person without a valid ID card could not vote until they get one.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:25:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -126,6 +178,34 @@
       "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter identification"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:25:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)"
     }
   ]
 }

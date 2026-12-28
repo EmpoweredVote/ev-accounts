@@ -1,6 +1,137 @@
 {
   "politician_id": "8f06bf7f-3112-4a0f-b00c-a6ad23d87f4f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7fc7d6a9ae9e018326fd8710fd39a543954a1a2f4ae73aafc1d457d9fb96b3e0",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/129908",
+      "date": "2020-05-26",
+      "date_precision": "day",
+      "passage": "El Elector que no muestre una identificación válida autorizada por esta Ley votará en el colegio de “Añadidos a Mano”",
+      "instrument_id": "PR-PS-1314-2019",
+      "act": "yea",
+      "motion": "Votación Final, PS 1314",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "PR Senate, Votación Final, PS 1314, 2020-05-26: yea (tally 18–8; Senate roll call at votaciones.senado.evotepr.com). What it does: A whole new election code. Voters show a current photo ID at the polls; a voter without one votes at a separate station for people added by hand.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f3c34881ae1813c84b0e0dd89ec351a2f21d950590a299602254e1be88c3b20f",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/093019.pdf",
+      "date": "2019-09-30",
+      "date_precision": "day",
+      "passage": "La Oficina de Licencia de Armas, expedirá licencias de armas a todo peticionario que cumpla con los siguientes requisitos [...] reducir los costos asociados a poseer y portar un arma",
+      "instrument_id": "PR-PS-1050-2018",
+      "act": "yea",
+      "motion": "Votación Final, PS 1050",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "PR Senate, Votación Final, PS 1050, 2019-09-30: yea (tally 15–6; Senate roll call at votaciones.senado.evotepr.com). What it does: A new gun law in place of Law 404-2000. Its title says it lowers the costs of having and carrying a gun. It says that the police office will issue a license to everyone who meets the listed conditions, and one license covers having and carrying. A license is still required.",
+      "subjects": [
+        "gun licenses"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d1b9821c7766b9aa8aa94535a7535fe35a4569b117580848a43044c28537b9d7",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/135655",
+      "date": "2020-06-24",
+      "date_precision": "day",
+      "passage": "incurrirá en delito grave y convicta que fuere, será sancionada con pena de reclusión por un término fijo de diez (10) años",
+      "instrument_id": "PR-PS-1556-2020",
+      "act": "yea",
+      "motion": "Votación Final, PS 1556",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "PR Senate, Votación Final, PS 1556, 2020-06-24: yea (tally 21–6; Senate roll call at votaciones.senado.evotepr.com). What it does: It rewrites the sentences for several weapons crimes.",
+      "subjects": [
+        "gun licenses"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b6535d83b45ecfa08c6d319d687e51117ca2c78a568620f218dfc77dab1d1aa",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/127044",
+      "date": "2018-06-19",
+      "date_precision": "day",
+      "passage": "El Senado de Puerto Rico expresa su más enérgico repudio a la política de separación de familias inmigrantes ejecutada en la frontera entre los Estados Unidos y México bajo la denominada política migratoria de ‘cero tolerancia’; como también la denegación de asilo a víctimas de violencia doméstica",
+      "instrument_id": "PR-RS-800-2018",
+      "act": "yea",
+      "motion": "Votación Final, RS 800",
+      "gate_by_topic": {
+        "border-security": "near-unanimous"
+      },
+      "note": "PR Senate, Votación Final, RS 800, 2018-06-19: yea (tally 30–0; Senate roll call at votaciones.senado.evotepr.com). What it does: It rejects separating immigrant families at the border with Mexico and denying asylum to victims of domestic violence.",
+      "subjects": [
+        "asylum at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (border-security, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0efbf194214b8e77823d834bd2f6c9e919521ae1074d45ea7bd55187e7da9351",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/030719.pdf",
+      "date": "2019-03-07",
+      "date_precision": "day",
+      "passage": "ningún médico autorizado a ejercer la práctica de la medicina en Puerto Rico podrá realizar un aborto a menos que certifique por escrito que la mujer le dio su consentimiento informado [...] Ninguna persona natural o jurídica podrá operar un centro de terminación de embarazos, sin contar con la licencia expedida por el Departamento de Salud [...] Ningún médico con licencia para practicar medicina en Puerto Rico, podrá realizar un aborto de una menor no emancipada, a menos que el médico o agente del mismo, obtenga el consentimiento por escrito de la menor y de: (1) Padre o madre que ostente la patria potestad; o (2) El tutor o custodio legal de la menor [...] La menor embarazada puede solicitar, ante un tribunal de justicia, que un Juez emita una Resolución permitiéndole abortar",
+      "instrument_id": "PR-PS-950-2018",
+      "act": "yea",
+      "motion": "Votación Final, PS 950",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PR Senate, Votación Final, PS 950, 2019-03-07: yea (tally 20–9; Senate roll call at votaciones.senado.evotepr.com). What it does: As passed on 2019-03-07 it requires written, informed consent for an abortion and a license for abortion clinics, and it requires the consent of a parent or guardian, or a judge, for some minors. It sets no point in pregnancy when abortion becomes illegal.",
+      "subjects": [
+        "rules for abortion clinics and consent"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (abortion, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:45:00Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -191,6 +322,62 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter identification"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:40:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun licenses"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T15:40:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:40:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (border-security, 2026-12-28)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "rules for abortion clinics and consent"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:45:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (abortion, 2026-12-28)"
     }
   ]
 }

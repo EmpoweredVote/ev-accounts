@@ -502,6 +502,18 @@ describe('federal bills written without dots (2026-12-02)', () => {
     for (const r of ['Sponsored HR 1674 (2025).', 'Sponsored H.R. 1674 (2025).', 'Sponsored HJRES 44 (2023).', 'Sponsored H.J.Res. 44 (2023).', 'Sponsored SJRES 20 (2023).'])
       expect(ids({ ...good, reasoning: r }), r).not.toContain('record-no-instrument');
   });
+  it('reads a Puerto Rico bill in the Spanish form its own pages print (abortion, 2026-12-28)', () => {
+    const ids = (t: string) => extractInstrumentIdentifiers(t).map(canonicalizeInstrumentId);
+    expect(ids('P. de la C. 1084 8 DE NOVIEMBRE DE 2021 Presentado por la representante')).toEqual(['hb1084']);
+    expect(ids('Proyecto de la Cámara (PC1084)')).toEqual(['hb1084']);
+    expect(ids('El Proyecto del Senado 693 (segundo informe), es considerado')).toEqual(['sb693']);
+    expect(ids('P. del S. 693')).toEqual(['sb693']);
+    expect(ids('House Bill 1084')).toContain('hb1084');
+    // another chamber's bill of the same number is another bill, and a joint resolution is not a bill
+    expect(ids('P. del S. 1084')).not.toContain('hb1084');
+    expect(ids('R. C. de la C. 353')).toEqual([]);
+  });
+
   it('matches the Clerk vote line "S J RES 80" and a LegiScan US roll call of HJR38 (fossil-fuels fed-01, 2026-12-23)', () => {
     const clerk = [{ ...ev[0], source_url: 'https://clerk.house.gov/evs/2025/roll296.xml', snippet: 'House roll call 296 (2025), S J RES 80, On Passage: Craig (MN) voted Nay.' }];
     expect(ids({ ...good, source_urls: [clerk[0].source_url], reasoning: 'Voted No on S.J.Res. 80 (2025).' }, { evidence: clerk })).not.toContain('instrument-not-cited');

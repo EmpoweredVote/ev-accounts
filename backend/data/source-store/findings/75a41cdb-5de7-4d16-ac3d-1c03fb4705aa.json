@@ -24,6 +24,72 @@
           "sha256": "a7e7a5f5466e31210d0da8ce41ac48dfb3662c56804c74146535d03797ad1de9"
         }
       }
+    },
+    {
+      "id": "83e40eb40f8d6f8e107923852633f54f4186f3d3b24001bb0b1144c5e9b438dd",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/153973",
+      "date": "2025-02-27",
+      "date_precision": "day",
+      "passage": "Para enmendar el Artículo 2.1 de la Ley Núm. 54 de 15 de agosto de 1989, según enmendada, conocida como “Ley Para la Prevención e Intervención con la Violencia Doméstica”, a los fines de establecer que, en un caso de reincidencia, la parte promovida que posea armas de fuego, la suspensión de la licencia de poseer o portar será total sin derecho a revocarse; y para otros fines relacionados.",
+      "instrument_id": "PR-PC-365-2025",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 365 (PC 365), in the author list of the Legislature's bill site. What it does: The title says that a person in a repeat domestic violence case would lose their gun license for good.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "96c75dc1ee7577bbf7941cf543dd6db4734cccdcb064d5945450d74c6f36270b",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/159268",
+      "date": "2025-10-27",
+      "date_precision": "day",
+      "passage": "Para enmendar el Artículo 2.14 de la Ley 168-2019, según enmendada, conocida como “Ley de Armas de Puerto Rico de 2020”, a los fines de ampliar la vigencia de la licencia de armas a un periodo de cinco (5) años y atender disposiciones complementarias que garanticen la uniformidad, eficiencia administrativa y cumplimiento con las normas de seguridad aplicables; y para otros fines relacionados.",
+      "instrument_id": "PR-PC-950-2025",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 950 (PC 950), in the author list of the Legislature's bill site. What it does: The title says it would extend the life of a gun license to five years.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "395fe462b3bb2d6b150cbaff41fcc3feb0c499a9d407f52d7281360c40ad2dce",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/141404",
+      "date": "2022-05-27",
+      "date_precision": "day",
+      "passage": "El Elector que no muestre una identificación válida autorizada por esta Ley [votará en el colegio de “Añadidos a Mano”.] deberá acudir a la JIP o a las Oficinas que la Comisión indique para obtener su Tarjeta de Identificación Electoral.",
+      "instrument_id": "PR-PC-1379-2022",
+      "act": "sponsor",
+      "note": "Co-author of Puerto Rico House Bill 1379 (2021-2024): named as \"Martínez Soto\" on the cover page of the bill as filed on 2022-05-27; the Legislature's bill site lists only the first two authors and \"Miembros PPD\". What it does: It changes many parts of the election code. A voter without a valid ID would have to go and get an election ID card.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:40:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -203,6 +269,34 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter identification"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:40:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)"
     }
   ]
 }

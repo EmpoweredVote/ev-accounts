@@ -1,6 +1,29 @@
 {
   "politician_id": "19d8406f-a1eb-47ee-88a4-45b98dfba231",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c8b61765017a80895de2db5a26bbf4f729cc30f2ab2cc9e3d1a0941a86a25cc4",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/140665",
+      "date": "2022-02-15",
+      "date_precision": "day",
+      "passage": "A toda persona que se le autorice una licencia de armas, se le facilitará el acceso a una aplicación móvil (app) que contendrá la licencia de armas virtual del solicitante.",
+      "instrument_id": "PR-PC-1217-2022",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 1217 (PC 1217), in the author list of the Legislature's bill site. What it does: Gun license holders would also have a virtual license on a phone app.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -191,6 +214,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
     }
   ]
 }

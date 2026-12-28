@@ -24,6 +24,28 @@
           "sha256": "469feb3eee5f1b17aecb56dedf5b854ce17cce3a263c660f1c1b9ec74faa1846"
         }
       }
+    },
+    {
+      "id": "8ffa85c31161f14768a93886f6d5bc8bc01e9f9a84435534625df86e166253f1",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/135798",
+      "date": "2020-04-27",
+      "date_precision": "day",
+      "passage": "Se faculta al Gobierno de Puerto Rico a extender los términos de vigencia de toda licencia mientras persista una emergencia que impida los trámites necesarios para renovar las mismas.",
+      "instrument_id": "PR-PC-2490-2020",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 2490 (PC 2490), in the author list of the Legislature's bill site. What it does: The government could extend gun licenses while an emergency keeps people from renewing them.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -203,6 +225,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
     }
   ]
 }

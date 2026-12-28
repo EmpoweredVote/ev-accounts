@@ -24,6 +24,50 @@
           "sha256": "f347bdcb193072ab6daf7fb411b7e9fa5659460d581594ac3499ec10c27dff4e"
         }
       }
+    },
+    {
+      "id": "f02e5700f149d07815114ee9557011d285037a463759c5057967ba22cd02b958",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/143629",
+      "date": "2023-03-03",
+      "date_precision": "day",
+      "passage": "La compra de municiones no estará limitada, sin embargo, cuando una persona con licencia de armas adquiera sobre quinientas (500) municiones en un día, mil (1,000) en una semana o cinco mil (5,000) al año, el armero lo notificará a la Oficina de Licencia de Armas y la persona estará sujeta a revisiones de la Policía sobre el uso de dichas municiones",
+      "instrument_id": "PR-PC-1648-2023",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 1648 (PC 1648), in the author list of the Legislature's bill site. What it does: Gun shops would report a license holder who buys more than 500 rounds in a day, 1,000 in a week or 5,000 in a year, and the police could review the use. The text says that buying ammunition is not limited.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "38ef43d9139e0ef4846ab1ffed4ed27f9cba51b2b8de8997b060c5218fecf5eb",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/130181",
+      "date": "2019-06-12",
+      "date_precision": "day",
+      "passage": "una de las tarjetas de identificación autorizadas en el Artículo 5.13 de esta Ley, siempre que esté vigente. Si de esta verificación se corrobora la identidad del elector, éste deberá firmar o marcar en la línea o el récord electrónico donde aparece su nombre en la lista de electores y procederá a entintarse el dedo. El elector que no muestre una identificación válida autorizada por esta Ley, votará en el colegio de “Añadidos a Mano”",
+      "instrument_id": "PR-PC-2164-2019",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 2164 (PC 2164), in the author list of the Legislature's bill site. What it does: A whole new election code. Voters show a current photo ID at the polls; a voter without one votes at a separate station for people added by hand.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:25:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -221,6 +265,34 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter identification"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:25:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)"
     }
   ]
 }
