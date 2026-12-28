@@ -3,7 +3,7 @@ import csv, json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from earlier_offices import missing, words
+from earlier_offices import blind, missing, words
 
 PEOPLE = {'p1': 'Robert F. Onder, Jr.', 'p2': 'Mary E. Miller', 'p3': 'Robert Garcia', 'p4': 'W. Gregory Steube'}
 HOMES = {'p1': {'MO'}, 'p2': {'IL'}, 'p3': {'CA'}, 'p4': {'FL'}}
@@ -42,6 +42,14 @@ def test_an_absence_is_not_an_act():
     assert missing(PEOPLE, HOMES, {'MO-SCR-16-2021': bill({'name': 'Robert Onder', 'vote': 'absent'})}, set())[0] == []
 
 
+def test_a_roll_call_that_lists_only_linked_people_is_blind():
+    linked = {'name': 'Robert Onder', 'vote': 'yea', 'politician_id': 'p1'}
+    assert blind({'MO-SCR-16-2021': bill(linked)}) == [('MO-SCR-16-2021', '2021-04-20', 1, 29)]
+    assert blind({'MO-SCR-16-2021': bill(linked, {'name': 'Someone Unlinked', 'vote': 'nay'})}) == []
+    whole = bill(linked); whole['votes'][0].update(yes=1, no=0)
+    assert blind({'MO-SCR-16-2021': whole}) == []
+
+
 def test_exit_codes(tmp_path):
     s5, st = tmp_path / 's5', tmp_path / 'store'
     (st / 'instruments' / 'state').mkdir(parents=True); (st / 'findings').mkdir(); s5.mkdir()
@@ -54,5 +62,8 @@ def test_exit_codes(tmp_path):
     assert run() == 1
     (st / 'findings' / 'p1.json').write_text(json.dumps({'findings': [{'instrument_id': 'MO-SCR-16-2021', 'topic_keys': ['t']}]}))
     assert run() == 0
+    seen = bill({'name': 'Robert Onder', 'vote': 'yea', 'politician_id': 'p1'})
+    (st / 'instruments' / 'state' / 'MO-SCR-16-2021.json').write_text(json.dumps(seen))
+    assert run() == 3   # nothing found, and the roll call could not have shown it
     homes.write_text('politician_id\tstate\n')
     assert run() == 2

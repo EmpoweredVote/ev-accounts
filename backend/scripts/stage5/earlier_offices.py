@@ -15,7 +15,10 @@ Reads every bill with a rung in <stage5>/bill-table-<xx>.json, and its instrumen
 match when surname, first three letters of the given name and home state all agree and the name is not already filed to
 another person. A surname match with another given name is printed apart (nicknames, e.g. "Greg" for W. Gregory).
 Prints counts and every match; --out saves them. It writes no finding: copy the shape (tally, gate, motion) from the same
-roll call already in the store. Exit 0 nothing missing, 1 at least one act missing, 2 nothing could be read.
+roll call already in the store. Exit 0 nothing missing, 1 at least one act missing, 2 nothing could be read,
+3 nothing found but some roll calls could not show it: many instruments list only people already linked to our roster, so a
+person not linked then is not named there (education-library-books step 12, 2026-12-27: this tool found 0, the roll calls on
+disk named 18 people with a missing act). Printed as BLIND: compare those with the LegiScan / Open States files on disk.
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 import collections, csv, glob, json, re, unicodedata
@@ -59,6 +62,16 @@ def missing(people, homes, instruments, have):
     return acts, sorted(near)
 
 
+def blind(instruments):
+    """[(bill, date, listed, cast)]: roll calls that name fewer voters than voted and only people already linked. A missing person cannot show there."""
+    out = []
+    for bill, d in instruments.items():
+        for v in d.get('votes') or []:
+            m = [x for x in v.get('members') or [] if x.get('vote') in ('yea', 'nay')]; cast = (v.get('yes') or 0) + (v.get('no') or 0)
+            if len(m) < cast and all(x.get('politician_id') for x in m): out.append((bill, v.get('date'), len(m), cast))
+    return out
+
+
 def main():
     topic, s5, homes_f = (opt(f, required=True, usage=USAGE) for f in ('--topic', '--stage5', '--homes'))
     store, level, out = opt('--store', STORE), opt('--level', 'federal'), opt('--out')
@@ -82,7 +95,10 @@ def main():
     if out: json.dump(acts, open(out, 'w'), indent=1)
     print(f'{len(acts)} act(s) of {len({a["politician_id"] for a in acts})} people missing; {len(near)} surname-only; '
           f'read {len(inst)} state bills, {len(homes)} of {len(people)} people with a home state')
-    return 1 if acts else 0
+    dark = blind(inst)
+    for b, day, n, cast in dark: print(f'BLIND {b} | {day} | names {n} of {cast} voters, all already linked')
+    if dark: print(f'{len(dark)} roll call(s) cannot show a missing person: compare them with the full roll calls on disk before saying "nothing missing"')
+    return 1 if acts else 3 if dark else 0
 
 
 if __name__ == '__main__': sys.exit(main())

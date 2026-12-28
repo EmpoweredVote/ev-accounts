@@ -220,6 +220,10 @@ members (fossil-fuels: 152 acts from the database, 112 more from our own bill fi
 abortion, more placements than 130 searches did (18 of the 24 new placements). For governors, also read the bill pages for
 "Signed by Governor". Check each match for a namesake: office, place and years.
 
+🔴 **Exit 3 (`BLIND`) is not "nothing missing".** Many of our instruments list only people already linked to the roster, so a
+person not linked then cannot show there: the tool found 0 while the full roll calls named 18 people (education-library-books
+step 12). Compare each BLIND roll call with the LegiScan and Open States files on disk, for every level, not only federal.
+A batch of people from several states runs step 7 once per state (`local:fl,local:ut`); join the results before `--from 8`.
 🔴 **`earlier_offices.py` compares only with bills the store holds, so it cannot see a Congress nobody read.** Our federal bill tables start in 2017;
 `essentials.legislative_votes` holds House and Senate votes from 2003. On fossil-fuels (2026-12-27) the tool said 0 missing, and 18 House roll calls of 2006 to 2016
 still moved 13 people. For the whole career: list the topic's passage votes of the older Congresses by `politician_id`, read the bill words on govinfo, compare each
