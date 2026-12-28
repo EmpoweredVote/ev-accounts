@@ -94,6 +94,33 @@
         "fetched_at": "2026-12-26T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5d6ead0650b596a7bf5d2a62c22620caf17fc6f18cc21eec8e83810ba60f4464",
+      "kind": "record",
+      "url": "https://www.sfbos.org/sites/default/files/r0190-23.pdf",
+      "date": "2023-04-18",
+      "date_precision": "day",
+      "passage": "attempts to ban books has nearly doubled across the nation",
+      "act": "yea",
+      "motion": "San Francisco Board of Supervisors resolution 190-23 (File No. 230418) in support of digital libraries",
+      "local_record": true,
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "Voted yes, named in the roll call (11 to 0), on a resolution asking state and federal lawmakers to support digital rights for libraries. It mentions book bans as one reason some books are hard to find. It asks nothing about school libraries.",
+      "subjects": [
+        "digital libraries",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 write",
+        "fetched_at": "2026-12-28T08:36:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
