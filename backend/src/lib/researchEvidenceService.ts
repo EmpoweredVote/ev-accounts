@@ -171,7 +171,7 @@ export function buildReviewRowForInsert(args: {
 /** DE-326: a dropped quote was never named, and 17 people had a position with no quote. A re-run of the same batch also prints this. */
 function warnNotStored(politicianId: string, topicId: string, url: string, index: number): void {
   console.warn(`evidence NOT stored: politician ${politicianId}, topic ${topicId}, ${url} #${index}. A row with that page and index exists `
-    + '(this season, or an older one while the unique index has no season), or the season has no context row. Check that the season shows a quote.');
+    + 'for this season, or the season has no context row. Check that the season shows a quote.');
 }
 
 /**
@@ -180,9 +180,8 @@ function warnNotStored(politicianId: string, topicId: string, url: string, index
  *
  * Returns the number of rows ACTUALLY inserted (sum of rowCount), which can be fewer than
  * `rows.length`: a snippet already stored at that (page, snippet_index) is skipped by ON CONFLICT DO NOTHING, and each
- * skip is logged. DE-326: until the migration that adds season_id to uq_pce_pol_topic_url_idx is applied, a row of an OLDER
- * season also counts as "already stored", so the new season gets no quote. The inserts name no index on purpose: naming the
- * old column list fails (42P10) once the index has a season, and naming the new one fails before.
+ * skip is logged. DE-326: the index has the season since CA_0821, so an older season's row no longer
+ * blocks a new season's quote. The inserts name no index on purpose: the old column list fails with 42P10.
  *
  * Pass `db` (a transaction client) to write inside the caller's transaction; defaults to pool.
  *
