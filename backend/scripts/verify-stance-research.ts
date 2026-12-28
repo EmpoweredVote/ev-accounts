@@ -1120,9 +1120,9 @@ if (!APPLY) {
     + `stamped=${NAMED_SEASON ? 0 : batchPoliticianIds.length} errors=${errors.length}`,
   );
   if (snippetsInserted < snippetsAttempted) {
-    console.log(`  ${snippetsAttempted - snippetsInserted} snippet(s) were not inserted: the unique index on `
-      + 'politician_context_evidence (politician_id, topic_id, source_url, snippet_index) has no season column, '
-      + 'so a snippet already stored for that pair (from an earlier batch or season) was dropped as already present.');
+    console.log(`  ${snippetsAttempted - snippetsInserted} snippet(s) were not inserted; each one is named above `
+      + '("evidence NOT stored", or a party label or a menu). DE-326: until uq_pce_pol_topic_url_idx has a season, a quote is also '
+      + 'dropped when an older season stored that page. Run stage5/check-explained.ts ("no stored quote") before you go on.');
   }
   if (notInAdminQueue.length) {
     console.log(`  ${notInAdminQueue.length} row(s) saved as unresolved_politician are NOT in the admin queue — see the list above; rebuild the bundle with those people and re-run.`);
