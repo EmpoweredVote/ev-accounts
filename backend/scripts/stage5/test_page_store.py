@@ -192,7 +192,9 @@ class T(unittest.TestCase):
         self.assertTrue(lc.on_page('Keep it lit', 'Issues\n \u2022 Keep it lit!\nHome')); self.assertFalse(lc.on_page('Keep it lit', 'They say keep it lit no more')); self.assertFalse(lc.on_page('Lit', 'Lit\n'))
 
     def test_link_reads_a_pdf_of_two_columns(self):
-        import link_copies as lc
+        if not shutil.which('pdftotext'):   # the CI machine has none: a stand-in that prints this page as the real program does
+            f = self.file('bin/pdftotext', "#!/bin/sh\ncat >/dev/null\n[ \"$1\" = -layout ] && printf 'the lamp of the village    another speaker wants\\nmust stay lit all night    to sell it at the fair\\n' || printf 'the lamp of the village\\nmust stay lit all night\\n\\nanother speaker wants\\nto sell it at the fair\\n'\n")
+            os.chmod(f, 0o755); old = os.environ['PATH']; os.environ['PATH'] = os.path.dirname(f) + os.pathsep + old; self.addCleanup(os.environ.__setitem__, 'PATH', old)
         pdf = columns_pdf(['the lamp of the village', 'must stay lit all night'], ['another speaker wants', 'to sell it at the fair'])
         self.assertNotIn('village must stay', ' '.join(ps.page_text(pdf).split())); f = self.file('p1.txt', ps.page_text(pdf))
         with open(f[:-4] + '.pdf', 'wb') as h: h.write(pdf)

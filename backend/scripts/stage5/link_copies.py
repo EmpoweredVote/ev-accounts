@@ -66,7 +66,9 @@ def on_page(passage, text, ready=None):
 def readings(text): return [letters(flat(text)), letters(flat(clean(text)))]
 
 
-def by_column(pdf): return subprocess.run(['pdftotext', '-', '-'], input=pdf, capture_output=True).stdout.decode('utf-8', 'replace')
+def by_column(pdf):
+    try: return subprocess.run(['pdftotext', '-', '-'], input=pdf, capture_output=True).stdout.decode('utf-8', 'replace')
+    except FileNotFoundError: return ''   # as ps.page_text: without the program a PDF has no text here
 
 
 def look(job):
