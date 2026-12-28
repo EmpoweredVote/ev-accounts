@@ -50,7 +50,21 @@ TOPICS = {'s3-prep-voting-rights': (
     r'|stage5-r7/step8/stage5/|stage5-r7/(?:[^/]+/)+codes(?:-now)?/|stage5-r7/(?:words|amd27/blind|norung/blind)/'
     # saved bill texts the source store points at (saved_copy): bill_readers.py and bill_table.py open them; and the texts the bill-reader pilot reads
     r'|stage4-f/owed/raw/|stage5/raw/|stage5-r7/(?:bills|newstates|missed|rolls)/texts/|stage5-r7/missed/filed/|stage5-r7/unread27/(?:txt|raw)/'
-    r'|stage5-r7/(?:settle16|gov25|named24|gap11|step18)/txt/|stage5-r7/pages22/bills/|stage5/remaining-states/(?:oh/bills/text|ms/raw-bills)/')}
+    r'|stage5-r7/(?:settle16|gov25|named24|gap11|step18)/txt/|stage5-r7/pages22/bills/|stage5/remaining-states/(?:oh/bills/text|ms/raw-bills)/'),
+    's3-prep-gun-policy': (
+    # the Congress bill status files are public (govinfo.gov/bulkdata/BILLSTATUS); the rest are bulk rows of votes, many of them LegiScan records, made from the source store
+    r'stage5/congress/bulk[^/]*/|stage5/(?:recode-s107/sib|recode-s103/(?:index|new|final|acts)|recode-s98/acts|recode-s102/acts(?:-before)?|search-all/p31/votes-ak-id|(?:[^/]+/)*prefill/unmatched)\.json$',
+    # named by gun-policy-NEXT.md: whole folders, then single files
+    r'stage5/(?:ivoterguide|miss-test|more-local|more-local-rest|more-searches|search-all|write|pages-(?:opened|saved)[^/]*|ca/refused-pages-learnings'
+    r'|recode-s(?:91|92|109|111|112|113|114|116|117|119|120|121|122|123|125|126|127|128|129|131|132))/'
+    r'|stage5/recode-s\d+/(?:[A-Z][A-Z0-9-]*\.md|(?:to-code(?:-again)?|unread-federal-bills|extra-links|deferred|cand-final)\.json|point\.mts|miss\.py)$|stage5/recode-s76/tools/'
+    r'|stage5/summaries/(?:[^/]+$|(?:group-test|consistency-test|id-01|left-w1|s107-01|s78-02|s78-w2|s91-01|s93-01|tn-02)/)|stage5/fl/HANDOVER-B\.md$|stage5/ks/de82/'
+    # read by scripts of other topics, by the bill-reader tests and by the ladder checks
+    r'|stage5/(?:reread|waves|batches|code-briefs|checker-live-1|search-plan-[^/]+)/|stage5/[a-z]{2}/(?:desk/|codes-before-[^/]+/|(?:scope|usage-|bill-table-)[^/]*$)'
+    # every folder of coded results, and the blind checks
+    r'|stage5/(?:[^/]+/)*(?:[a-z]+-)?codes[^/]*/|stage5/(?:[^/]+/)*blind[^/]*/'
+    # saved bill texts and pages the source store points at (saved_copy)
+    r'|stage1/raw/|stage5/bills/|stage5/congress/texts/|stage5/recode-s(?:77|78|88)/texts/|stage5/recode-s98/(?:journal|pages)/|stage5/recode-s103/pages/|stage5/prior-law/raw/|stage5/summaries/tmp-nm/')}
 NOT_SECRET = {'EV_AUTO_EDITOR_ID'}
 
 
@@ -133,7 +147,7 @@ def save_piece(topic, folder, name, files, bad_values):
         if hit: raise RuntimeError(f'{f} holds the value of {hit[0]}: not stored')
     sha, k, size = cc.contents(cc.on_disk(files, folder))
     buf = io.BytesIO()
-    with zstd.open(buf, 'wb', level=9) as z, tarfile.open(fileobj=z, mode='w|', format=tarfile.PAX_FORMAT) as t:
+    with zstd.open(buf, 'wb', level=9) as z, tarfile.open(fileobj=z, mode='w|', format=tarfile.PAX_FORMAT, dereference=True) as t:   # dereference: a second name of one file gets its bytes too
         for f in files: t.add(f, str(f.relative_to(folder)), recursive=False)
     b = buf.getvalue(); parts = [b[i:i + cc.PART] for i in range(0, len(b), cc.PART)]
     for i, x in enumerate(parts): cc.ask('POST', place(topic, sha, i), x)

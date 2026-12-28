@@ -47,6 +47,13 @@ class T(unittest.TestCase):
         self.assertEqual(code, 1); self.assertIn('holds the value of KEY', said); self.assertNotIn('very-secret', said)
         self.go('free', 'topic', '--go'); self.assertTrue((self.f / 'stage5/write/undo.sql').exists())
 
+    def test_two_names_of_one_file_are_both_stored_with_their_bytes(self):
+        os.link(self.f / 'stage5/step1/x.json', self.f / 'stage5/step1/x2.json'); b = (self.f / 'stage5/step1/x.json').read_bytes()   # gun-policy, 2026-12-28: 10,734 such files
+        with mock.patch.object(c, 'BATCH', 10**6): self.assertEqual(self.go('save', 'topic')[0], 0)
+        self.go('free', 'topic', '--go'); self.assertFalse((self.f / 'stage5/step1/x2.json').exists())
+        for _, n in c.index(): self.go('restore', 'topic', n)
+        self.assertEqual([(self.f / 'stage5/step1' / n).read_bytes() for n in ('x.json', 'x2.json')], [b, b])
+
     def test_a_link_is_not_taken_as_the_topic(self):
         os.symlink(self.f, self.d / 'other')
         with self.assertRaises(SystemExit): self.go('save', 'other')
@@ -82,6 +89,20 @@ class T(unittest.TestCase):
         for n in ('TRAIL.md', 'stage5-r7/roster.tsv', 'stage5-r7/open17/w/a.txt', 'stage5-r7/open28/vr28-01.txt', 'stage5-r7/amd27/write2/backup/x.json', 'stage5-r7/step15/unread-pages.tsv', 'stage5-r7/winners21/people.json', 'stage5/write/mi-01/x.csv',
                   'stage5/write/w3-r24/fed-warner/x', 'stage5-r7/step8/stage5/codes/a.json', 'stage5-r7/pages22/write/codes-now/a.json', 'stage5-r7/sc28/write/work/codes/a.json', 'stage4-f/owed/raw/nc/x.html', 'stage5-r7/bills/texts/x.txt'): self.assertTrue(keep.search(n), n)
         for n in ('stage5/write/az-011/x', 'stage5/write/w3-r24/other/x', 'stage5-r7/blanks/work/a.json', 'stage5-r7/amd27/write/backup/x.json', 'stage5-r7/open170/x'): self.assertFalse(keep.search(n), n)
+
+    def test_the_rules_of_gun_policy(self):
+        out, keep = c.rules('s3-prep-gun-policy')
+        for n in ('stage5/legiscan/ds/ID-2168/x.json', 'stage5/legiscan/idmap.tsv', 'stage5/ca/openstates-pilot/ds/x', 'stage5/write/ak-s92/legiscan/pairs.csv', 'stage5/congress/bulk/BILLSTATUS-118-hr.zip', 'stage5/congress/bulk-2026-12-23/x.xml',
+                  'stage5/recode-s107/sib.json', 'stage5/recode-s103/index.json', 'stage5/recode-s98/acts.json', 'stage5/recode-s102/acts.json', 'stage5/recode-s102/acts-before.json', 'stage5/recode-s103/new.json',
+                  'stage5/prefill/unmatched.json', 'stage5/recode-s76/prefill/stage5/prefill/unmatched.json', 'stage5/search-all/p31/votes-ak-id.json'): self.assertTrue(out.search(n), n)
+        for n in ('stage5/congress/fed-gun-bills.json', 'stage5/congress/texts/US-HR-38-2017.htm', 'stage5/congress/bulky.json', 'stage5/recode-s107/point.mts', 'stage5/recode-s98/miss.py', 'stage5/recode-s103/pages/x.html', 'stage0/raw/rollcalls-state.json',
+                  'stage5/write/mi-01/legiscan-merge-log.json', 'stage5/co/no-legiscan-record.tsv', 'waiting.jsonl'): self.assertFalse(out.search(n), n)
+        for n in ('waiting.jsonl', 'stage5/roster.tsv', 'stage5/codes/a.json', 'stage5/blind-check/x', 'stage5/legiscan/texts/x.pdf',                                                          # every topic
+                  'stage5/search-all/p31/read/a.json', 'stage5/miss-test/pages/a.txt', 'stage5/recode-s125/news-page-votes.tsv', 'stage5/recode-s77/to-code.json', 'stage5/summaries/done.json', 'stage5/summaries/s93-01/x.jsonl',  # the start file
+                  'stage5/more-local-rest/p64/pages/a.txt', 'stage5/reread/windows.py', 'stage5/waves/ca-search-1/out/find-1.result.json', 'stage5/co/scope.tsv', 'stage5/ms/codes-before-d64/codes/a.json', 'stage5/hi/desk/leg-A.json',     # scripts of other topics
+                  'stage1/raw/T1-docs/x.pdf', 'stage5/congress/texts/x.htm', 'stage5/recode-s77/texts/x.txt', 'stage5/recode-s92/ak/x.pdf', 'stage5/prior-law/raw/x.pdf', 'stage5/recode-s98/journal/x.pdf', 'stage5/bills/MA-H-1.html',                                       # saved_copy
+                  'stage5/codes-aside-pa-02-held/a.json', 'stage5/recode-s91/old-codes/a.json'): self.assertTrue(keep.search(n), n)
+        for n in ('stage5/summaries/pr-all/x.jsonl', 'stage5/recode-s107/br/x.html', 'stage5/recode-s78/prefill/x.json', 'stage5/briefs/x.md', 'stage5/nd/pages/x.html', 'stage0/raw/x.pdf', 'stage5/congress/inst/x.json', 'stage5/recode-s1250/x'): self.assertFalse(keep.search(n), n)
 
 
 if __name__ == '__main__': unittest.main()
