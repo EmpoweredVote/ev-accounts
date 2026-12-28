@@ -189,11 +189,33 @@ Profile       Bryan Fish        Culver City Mayor
 
 When `designation_title` is null, output is byte-identical to today.
 
-⚠ `Profile.jsx` currently passes `pol.office_title` **raw** (lines 388, 400) while `Results.jsx`
-qualifies it through `qualifyLocalTitle`. **These two paths differ today.** Making them show the
-same string means routing the profile through the same helper — which is a visible change to
-profile titles beyond Culver City, and must be checked against the profile title tests
-(`Profile.termDates.test.js`, `Profile.seatTransition.test.js`) before it ships.
+#### The profile path — decided 2026-12-17: route it through the shared helper
+
+⚠ **Correcting an earlier reading of this file.** `Profile.jsx` lines 388 and 400 pass
+`pol.office_title` raw, but those feed `JudicialCompassSection` and `CompassCard` — they are
+*compass section headings*, not the profile's title line. **`Profile.jsx` does not render the
+title at all.** It hands the whole politician object to `PoliticianProfile` from
+`@empoweredvote/ev-ui` (line 114), which renders the title internally.
+
+That matters, because **an ev-ui tag push moves seven products.** Changing the title inside the
+component would make a Culver City mayoralty a seven-product release.
+
+**So compose in essentials, at the call site, and leave ev-ui alone.** Build the display title with
+`qualifyLocalTitle` plus the designation in `Profile.jsx`, and pass the composed string on the
+object given to `PoliticianProfile`. `Results.jsx` already composes with the same helper. One
+definition in `src/lib/localTitle.js`, two call sites that both use it, no ev-ui change, no tag
+push.
+
+⚠ This still changes profile titles **beyond Culver City**: a profile that reads "Council Member"
+today will read "Culver City Council Member" once it is qualified, because that is what
+`qualifyLocalTitle` does and what the browse row already shows. That is the point of "the same
+string in both places", and it is a deliberate, operator-approved consequence — not a side effect
+to be minimised. Check it against `Profile.termDates.test.js` and `Profile.seatTransition.test.js`
+before it ships, and expect snapshot churn.
+
+🔑 The codebase already anticipates this case. `Profile.jsx` carries the comment: *"A council
+member elected mayor has both"* — of `arrivingNote` and the seat transition. The mayor case was
+foreseen here; it just had nowhere to be stored.
 
 ### 7.5 Data (ev-accounts migration)
 
