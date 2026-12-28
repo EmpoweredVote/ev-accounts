@@ -2,6 +2,11 @@
 --
 -- @profile-decision: follow-up — Emily Tilton, Jamie Beck, Mallory Cook (Bangor School Committee)
 --
+-- @incumbency-decision: no-effect — no race in essentials.races is for any Bangor School Committee office, so no race's incumbent can move.
+--    Measured on production 2026-12-28, just after the apply: 9 people have held these 7 seats, and none of them has a
+--    race_candidates row. The one candidacy on the split record is House District 149 (is_incumbent = false), which is
+--    a different office and chamber from the school term that moved.
+--
 -- 1. TWO PEOPLE, ONE ROW. 26931a0b-1fef-4e37-9d6a-ea5a1dfeb279 was seeded as the Bangor School Committee member
 --    (migration 265). The 2026 House District 149 winner was then linked to it by name.
 --    legislature.maine.gov/house/MemberProfiles/Details/3191 (read 2026-12-28): Mallory A. Cook, residence South
