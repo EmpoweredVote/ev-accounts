@@ -346,6 +346,86 @@
         "fetched_at": "2026-12-27T20:26:24.247Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5a15cf1054d1aa5880080231b22207b538715be10e57a07d7837282f5919ccd9",
+      "kind": "own-words",
+      "url": "https://utahpolitics.news/podcast/s/special_session_with_bryan_schott/democrat_drew_howells_on_how_he_beat_ken_ivory_and_what_he_plans_to_do_next",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "passage": "Utah's current code blue is 18 degrees, uh, with wind chill, and I mean, that's the point at which people are dying.",
+      "note": "From the transcript of a podcast interview as representative-elect, on a planned bill to open emergency shelters at a higher temperature.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "53379f017a85156f871adeca905c499ab533dc36563dbccc7096eb5fd6835da1",
+      "kind": "own-words",
+      "url": "https://utahpolitics.news/podcast/s/special_session_with_bryan_schott/democrat_drew_howells_on_how_he_beat_ken_ivory_and_what_he_plans_to_do_next",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "passage": "We should set our code blue at the point of freezing when people start dying, when hypothermia, when, uh, frostbite kicks in.",
+      "note": "From the transcript of a podcast interview as representative-elect, on a planned bill to open emergency shelters at a higher temperature.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6607e763dd1ed1e15e867969efc53c22c080febee5e8ca638e052a0501c3431e",
+      "kind": "own-words",
+      "url": "https://utahpolitics.news/podcast/s/special_session_with_bryan_schott/democrat_drew_howells_on_how_he_beat_ken_ivory_and_what_he_plans_to_do_next",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "passage": "having the shelter is actually the fiscally responsible thing in the long term.",
+      "note": "From the transcript of a podcast interview as representative-elect, on a planned bill to open emergency shelters at a higher temperature.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f496d5a6df6704ee748a5d534c6cfa463def0a1c4dbe041f52e026f644a1adb1",
+      "kind": "own-words",
+      "url": "https://utahpolitics.news/podcast/s/special_session_with_bryan_schott/democrat_drew_howells_on_how_he_beat_ken_ivory_and_what_he_plans_to_do_next",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "passage": "We have the capability to take care of our unsheltered. We, we can f- we can find the budgets.",
+      "note": "From the transcript of a podcast interview as representative-elect, on a planned bill to open emergency shelters at a higher temperature.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -568,6 +648,21 @@
       "found": 1,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 4,
+      "at": "2026-12-28T17:20:16.124Z",
+      "by": "source-collector"
     }
   ]
 }

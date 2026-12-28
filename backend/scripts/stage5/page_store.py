@@ -350,6 +350,7 @@ class FolderStore:
             if not r['saved_on']: raise Refused('violates not-null constraint: saved_on')
             if r['usable'] and r['list'] != 'hand' and (r['robots'].startswith('bars') or 'vote411' in r['address']): raise Refused('violates saved_pages_closed_not_usable')
             assert r['file_sha256'] in F
+            if r['original_sha256'] and r['original_sha256'] not in F: raise Refused('violates foreign key constraint saved_pages_original_sha256_fkey')
             k = '|'.join((r['address'], r['file_sha256'], r['saved_on'])); old = P.get(k)
             if old: old.update(people=sorted({*old['people'], *r['people']}), topics=sorted({*old['topics'], *r['topics']}), usable=old['usable'] or r['usable'])
             else: P[k] = dict(r, id=k); fresh += 1

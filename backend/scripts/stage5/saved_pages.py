@@ -134,11 +134,11 @@ def deliver(root, research, new):
     """Send `new` (rows) and whatever waits. A store that does not answer: all of it waits. Returns 1 only for a refusal."""
     with Lock(root):
         old = waiting(root); todo = old + new; seen, keep, sent, refused = set(), [], 0, 0
-        todo = [r for r in todo if not ((k := (r['address'], r['file_sha256'], r['saved_on'])) in seen or seen.add(k))]
+        todo = [r for r in todo if not ((k := (r['address'], r['file_sha256'], r['saved_on'])) in seen or seen.add(k))]; old_n = len({(r['address'], r['file_sha256'], r['saved_on']) for r in old})
         def item(r):
             p = os.path.join(research, r['local_file']); f, b = ps.load(p, original_of(p))
             if f[0]['sha256'] != r['file_sha256']: raise ps.Refused(f"{r['local_file']} changed since it was saved")
-            return r, f, b
+            return dict(r, original_sha256=f[1]['sha256'] if len(f) > 1 else None), f, b   # the original may have been fetched again meanwhile: name the file that is sent
         i = 0; ask = [r for r in todo if r['robots'] == 'to ask']
         if ask:
             F = ps.Fetcher()
@@ -146,8 +146,8 @@ def deliver(root, research, new):
                 for r, a in zip(ask, ex.map(lambda r: F.allowed(r['address']), ask)): r.update(robots=a, usable=a.startswith('allowed'))
         try:
             store = ps.open_store()
-            for i in range(0, len(todo), 100):
-                part = todo[i:i + 100]
+            for i in [*range(0, old_n, 100), *range(old_n, len(todo), 100)]:   # what waits goes apart: a page that is refused each time must not slow the new ones
+                part = todo[i:min(i + 100, old_n) if i < old_n else i + 100]
                 try: sent += ps.send(store, [item(r) for r in part])
                 except (ps.Refused, OSError):   # one bad page must not hold the others: send this part page by page
                     for r in part:

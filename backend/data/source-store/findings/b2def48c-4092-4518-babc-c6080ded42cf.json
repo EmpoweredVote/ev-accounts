@@ -922,6 +922,47 @@
         "fetched_at": "2026-12-28T16:02:10.536Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2bfc96eab10c9e3c3c47943ecfc100d43702ea420e77fea1c4b04aa441d0203a",
+      "kind": "own-words",
+      "url": "https://cronkitenews.azpbs.org/2024/04/04/homeless-id-project-aims-to-end-homelessness/",
+      "date": "2024-04-04",
+      "date_precision": "day",
+      "passage": "These people are trying to get … into jobs and on with a productive life",
+      "note": "Said as a state representative and main sponsor of a bill to waive the fee for an identity card for people who have no address or live in a shelter.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.125Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5856e055a0e67c659826717d6e3b61efff0af2e02981af4cd3c6602c8b727ab1",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/56leg/2R/bills/HB2143P.pdf",
+      "date": "2024-01-05",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "House Bill 2143 (2024), Arizona",
+      "note": "First sponsor, as a state representative. The bill waives fees for a license or identity card for people who have no address or whose address is a homeless shelter.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.125Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1099,6 +1140,21 @@
       ],
       "found": 1,
       "at": "2026-12-28T16:02:10.536Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.125Z",
       "by": "source-collector"
     }
   ]

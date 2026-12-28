@@ -68,6 +68,46 @@
         "fetched_at": "2026-12-28T16:02:10.534Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f4224cfc8bc641a85e0f2defa0c32f21e78c73dd58668eb38211cdcdcacd90c7",
+      "kind": "own-words",
+      "url": "https://www.streetroots.org/?p=17083",
+      "date": "2026-05-13",
+      "date_precision": "day",
+      "passage": "Preventing homelessness is the most effective way to reduce homelessness. I will work with my colleagues in Salem to help working families by restoring programs that prevent evictions, like emergency rent assistance and relocation funding.",
+      "note": "Written answer to the 2026 questionnaire of Street Roots, as a candidate for the state house, on restoring money for eviction prevention and supportive housing that was cut in favor of more shelters.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.119Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "13a587c009133fb275537ef10d20dd6a271810f8b5976ec1c967d7e6af468bf2",
+      "kind": "own-words",
+      "url": "https://tammyfororegon.com/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Statewide rent control and protections for tenants will alleviate homelessness and drive down the cost to buy a home.",
+      "note": "Campaign website, on the Renters’ Bill of Rights, as a candidate for the state house. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.119Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -252,6 +292,21 @@
       ],
       "found": 3,
       "at": "2026-12-28T16:02:10.534Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.119Z",
       "by": "source-collector"
     }
   ]

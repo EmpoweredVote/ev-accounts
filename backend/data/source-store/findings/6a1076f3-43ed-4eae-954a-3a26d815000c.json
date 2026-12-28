@@ -667,6 +667,46 @@
           "sha256": "e0a946edfaa5280ddde76d695da5801912337a2355ea3ad71109f7af7261e3d2"
         }
       }
+    },
+    {
+      "id": "cc2628e33569b9f75cd6f8c02edd917fd00cc4377eaa7b3de4a45e3bc3225386",
+      "kind": "own-words",
+      "url": "https://www.rangemedia.co/jonathan-bingle-nicolette-ocheltree-6th-legislative-district/",
+      "date": "2026-05-15",
+      "date_precision": "day",
+      "passage": "Probably the glaring example is all the spending that we're doing on homelessness, right? It clearly and obviously has not been working.",
+      "note": "Interview in a Spokane news outlet, as a candidate for the state house, on state programs that should not be paid for.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.122Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0b35b248fb50fd14c39a52bb95e593df50687d77dc71c38606e89c6d65e46955",
+      "kind": "own-words",
+      "url": "https://www.rangemedia.co/jonathan-bingle-nicolette-ocheltree-6th-legislative-district/",
+      "date": "2026-05-15",
+      "date_precision": "day",
+      "passage": "It is just not a core governmental function. That level of charity belongs in the private area, not in the public.",
+      "note": "Same interview, on government spending on homelessness.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.122Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -893,6 +933,21 @@
       ],
       "found": 2,
       "at": "2026-12-28T16:02:10.533Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.122Z",
       "by": "source-collector"
     }
   ],

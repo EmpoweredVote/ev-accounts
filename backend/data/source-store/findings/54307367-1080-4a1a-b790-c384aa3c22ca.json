@@ -169,6 +169,86 @@
           "sha256": "915112f2f6ef41c81f61f13e2e4aa1bf5ed28e7046c96bc901271e3cb9bebeeb"
         }
       }
+    },
+    {
+      "id": "06169f34b2920ea6e9a54d0b5a442e5e7a64d0e70b5a2dd482a325f9924c5ebb",
+      "kind": "own-words",
+      "url": "https://www.votejaelynn.com/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We CAN house our communities. Housing is a human right, not a commodity. Decommodify housing. Land and housing belong in public, cooperative, and community-stewarded hands — not on the speculative private market in the hands of private equity.",
+      "note": "Campaign website, as a candidate for the state house. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.130Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "221557d5c60d3aab4f2499a9a2613baddc0f30ad7a9eed9b4cda21224dde5b91",
+      "kind": "own-words",
+      "url": "https://www.votejaelynn.com/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Her first project after stepping into leadership? Building a coalition that redirected $16 million public dollars from jail expansion into alternative solutions and permanent supportive housing for QT2BIPOC residents in partnership with the Chief Seattle Club.",
+      "note": "Campaign website, as a candidate for the state house. The page has no date. On work as head of an organization, the Lavender Rights Project.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.130Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aab0fc92a8ad263715569d72cc8c844f3445afb93964ba10d01856c5faa38be8",
+      "kind": "own-words",
+      "url": "https://www.officialhacksandwonks.com/jaelynn-scott-seeks-open-state-house-seat-in-seattles-37th-district/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I run, we run a permanent supportive housing facility. It is a home for many people with a beautiful culture built around - that's being built within the building - of folks that are loving and caring for each other. It's thriving, and people stay as long as they want. And it is publicly owned.",
+      "note": "From the transcript of a podcast interview, as a candidate for the state house. On the building the organization of the candidate runs.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.130Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e32871007df9cc6b641fb53b76b2350145ceb48694377bad9da8a7f8c4c154c8",
+      "kind": "own-words",
+      "url": "https://www.thestranger.com/news/community-organizer-jaelynn-scott-is-running-to-represent-the-37th-legislative-district-80502219/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "My approach would be, throw everything at it",
+      "note": "Interview in a Seattle paper, as a candidate for the state house. The article ties the words to building more permanent supportive housing with new tax money.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.130Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -364,6 +444,21 @@
       ],
       "found": 4,
       "at": "2026-12-28T16:02:10.533Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 4,
+      "at": "2026-12-28T17:20:16.130Z",
       "by": "source-collector"
     }
   ]

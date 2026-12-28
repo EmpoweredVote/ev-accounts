@@ -5310,6 +5310,26 @@
         "fetched_at": "2026-12-28T16:02:10.535Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8e8aa7c0fe6cbfcb06aebf0d0b83382d23e7d684438114b83403cd00ff7f5d1f",
+      "kind": "own-words",
+      "url": "https://missoulacurrent.com/california-fund-homelessness/",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "We must commit to ongoing funding, not just one-time funding,",
+      "note": "Said as a member of the state assembly on Assembly Bill 1165 of the same person, which would require the legislature to pay for housing and homelessness every year.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.123Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -5477,6 +5497,21 @@
       ],
       "found": 13,
       "at": "2026-12-28T16:02:10.535Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.123Z",
       "by": "source-collector"
     }
   ]

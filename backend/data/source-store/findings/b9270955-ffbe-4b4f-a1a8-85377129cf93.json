@@ -814,6 +814,67 @@
         "fetched_at": "2026-12-28T16:02:10.535Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b26a11df1ad972e208e51bde4adff24a73c63fda78b790e686085941eb77a2ae",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/grant-program-for-homeless-youth-services-advances",
+      "date": "2020-01-24",
+      "date_precision": "day",
+      "passage": "With nearly 10,000 vulnerable homeless youth across our state, it’s time for Colorado to put some skin in the game and finally fund the programs that we know will help,",
+      "note": "Statement as a state representative on House Bill 20-1122, a bill of the same person.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.133Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9c133304335a7e3ba30283fbfc77c7dcaf58ae2044a1c69006b588f24d32542c",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/grant-program-for-homeless-youth-services-advances",
+      "date": "2020-01-24",
+      "date_precision": "day",
+      "passage": "Our youth deserve access to the critical services, such as supportive housing and emergency shelters that we know can make a real dent in reducing the number of youth experiencing homelessness.",
+      "note": "Statement as a state representative on House Bill 20-1122, a bill of the same person.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.133Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e9ae75b39cf92c4690c9bf38a1274596148a949aa633abdc3d43a8bb831ba42a",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb20-1122",
+      "date": "2020-01-15",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "House Bill 20-1122 (2020), Colorado",
+      "note": "Prime sponsor, as a state representative. The bill would set up grants for services to young people who are homeless or at risk. It did not pass.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.133Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -986,6 +1047,21 @@
       ],
       "found": 4,
       "at": "2026-12-28T16:02:10.535Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 3,
+      "at": "2026-12-28T17:20:16.133Z",
       "by": "source-collector"
     }
   ]

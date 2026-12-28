@@ -677,6 +677,26 @@
           "sha256": "d08d19b432af311ae9b36f72f7ad8fd3aa5c200bc1da9aa66a38d9a93cd24f7a"
         }
       }
+    },
+    {
+      "id": "c6e64e4940ff737557eba75cf1d07c50ca6eefb8fdd700c8fc1416b64cc583ac",
+      "kind": "own-words",
+      "url": "https://marypeltola.com/priorities/veterans/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Mary will fight to reverse harmful DC cuts to food assistance and housing programs that veterans count on so that every veteran receives the benefits they’ve earned.",
+      "note": "Campaign website, priorities page on veterans, as a candidate for the U.S. Senate. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.118Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -864,6 +884,21 @@
       ],
       "found": 3,
       "at": "2026-12-28T16:02:10.534Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.118Z",
       "by": "source-collector"
     }
   ]

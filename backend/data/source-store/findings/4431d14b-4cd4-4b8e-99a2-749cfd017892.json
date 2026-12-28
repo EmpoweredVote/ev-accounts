@@ -166,6 +166,46 @@
           "sha256": "5bf258b207988db6572f4e14baed98207207a2b10d258953b55a324a20ba454d"
         }
       }
+    },
+    {
+      "id": "8818cf3ac29c307d9db5b52f09c2443a3e958b21ebfd4e6db80695fea87905cb",
+      "kind": "own-words",
+      "url": "https://www.jejunemagazine.com/home/melat-kiros-colorados-1st-congressional-district",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I'm the only candidate in this race calling for Housing First by name which is the only evidence-backed model that actually eradicates homelessness. It requires three things: no-strings-attached housing (you can't rebuild your life without stable shelter first), a federal commitment to building millions of new units, and bringing current residents into the development process so communities shape their own future. Finland did this and ended chronic homelessness. We can too.",
+      "note": "Interview in Jejune Magazine, as a candidate for the U.S. House. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.132Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "61847fb08b7284e1fc92502839ec2a0781c131ef784c18e7f8ffd7ad08887cd6",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Melat_Kiros",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Over 770,000 people experience homelessness on any given night in the U.S. while we sit idly by with the resources to end it ten-fold. When people have a place to call home, everything else becomes possible, it's time we prioritize housing as a basic human right.",
+      "note": "Campaign website, housing, as copied by Ballotpedia, as a candidate for the U.S. House. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.132Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -332,6 +372,21 @@
       ],
       "found": 3,
       "at": "2026-12-28T16:02:10.533Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.132Z",
       "by": "source-collector"
     }
   ]

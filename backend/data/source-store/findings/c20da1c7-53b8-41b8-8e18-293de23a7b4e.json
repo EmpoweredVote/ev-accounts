@@ -73,6 +73,26 @@
           "sha256": "99ec36cc278ee380d6083b9b6cfbd6697d5d577b2f9187915e05d9c2e5c24a61"
         }
       }
+    },
+    {
+      "id": "8371f81b6f13dd91a0d63eb1d1aea5d74b3983f32c3c269a72f32f1d10109621",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/pressrelease/rep-elect-ismael-luna-to-serve-as-vice-chair-of-the-assembly-committee-on-mental-health/",
+      "date": "2026-12-14",
+      "date_precision": "day",
+      "passage": "This work is personal. I was unhoused at 14. Today I work at a shelter, helping people find stable housing, and I see every day how much access to mental health care shapes someone’s stability, health, and future. Too many people are waiting for care they can’t afford or access.",
+      "note": "Own statement as representative-elect on becoming vice-chair of the assembly committee on mental health.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.118Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -236,6 +256,21 @@
       ],
       "found": 1,
       "at": "2026-12-28T16:02:10.532Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.118Z",
       "by": "source-collector"
     }
   ]

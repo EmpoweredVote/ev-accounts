@@ -171,6 +171,66 @@
           "sha256": "ba6a9e42b1cc06aed907048c4403f7b6df106d3064bbcfa9cdd9807180459641"
         }
       }
+    },
+    {
+      "id": "6ab97b96e828a305607095065877c7cb4bce4d5ddee16296283fadd6c555146d",
+      "kind": "own-words",
+      "url": "https://www.solvehomelessnessmt.org/press",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "When folks don’t have a warm place to stay, when they don’t have a shelter, when they don’t have access to someone to connect them with mental health services, [substance use disorder] treatment, etc., those costs are carried by our emergency rooms, by our EMS services, by our law enforcement, even by our jails …",
+      "note": "Said for the Montana Coalition to Solve Homelessness, in support of a state grant for groups that help homeless people. The page has no date; the year is our estimate.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "027c4babfa8f66f03b065130af4679d08ac64d072221b48167ee72555cfe7411",
+      "kind": "own-words",
+      "url": "https://www.mtpr.org/montana-news/2024-05-10/why-does-it-see-like-the-homeless-population-is-growing",
+      "date": "2024-05-10",
+      "date_precision": "day",
+      "passage": "Shelters are just struggling to keep up with providing for the first order needs that people need on a, you know, -30 degree night to make sure they're not freezing on the streets, and at the same time are trying to find ways to fund actual long term solutions to those problems, you know.",
+      "note": "Radio interview for the Montana Coalition to Solve Homelessness.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cfc42d9fe3ded80f520e4fb8a56b1f62a2e9e4c3e5edabf3b262c883ace741a9",
+      "kind": "own-words",
+      "url": "https://www.bozemandailychronicle.com/townnews/politics/zinke-should-be-scared-democrat-sam-forstag-smokejumper-and-union-leader-touts-working-class/article_cb835aa9-f75a-4440-9157-80781daec922.html",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "It gets pretty exhausting when you are fighting tooth and nail for $5 million for homeless shelters, and homelessness has doubled or tripled in every part of this state. We have an actual housing crisis.",
+      "note": "Interview, as a candidate for the U.S. House, on earlier work asking the legislature for money for shelters. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -347,6 +407,21 @@
       ],
       "found": 1,
       "at": "2026-12-28T16:02:10.533Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 3,
+      "at": "2026-12-28T17:20:16.124Z",
       "by": "source-collector"
     }
   ]

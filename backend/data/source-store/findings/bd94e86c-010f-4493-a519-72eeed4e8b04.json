@@ -137,6 +137,27 @@
           "sha256": "7a2221684746f42f22bac4af21f511a40d464e4d7eaf3c18dd750752bdb52abe"
         }
       }
+    },
+    {
+      "id": "69e5841ddcf4da61051185d9a489a34de04fe09dc424e9d2bdf4d8f16ad088c2",
+      "kind": "record",
+      "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=932&sy=2019&sortoption=&txtsessionyear=2019&txtbillnumber=SB84",
+      "date": "2019",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Senate Bill 84 (2019), New Hampshire",
+      "note": "One of the sponsors, as a state senator. The bill gives money to expand homeless services. It did not pass.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.129Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -281,6 +302,21 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.129Z",
+      "by": "source-collector"
     }
   ]
 }

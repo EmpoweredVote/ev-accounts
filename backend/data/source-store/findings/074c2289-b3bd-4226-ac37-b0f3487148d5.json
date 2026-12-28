@@ -24,6 +24,26 @@
           "sha256": "5c7777788145084b28ef22a6b2a4289da33ff9845b2af6033e107bcc81555793"
         }
       }
+    },
+    {
+      "id": "8953b26621cbc72dae2aba7fdb81ebba54a11499e16e529b44724ab0437337c9",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/wp-content/uploads/2021/03/2018_Senate_John-Drinkwater.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "By increasing the supply of multi-family housing and adhering to principles of smart growth that place value on access to public transportation, walkability, and strict requirements on affordability, we can help with the housing crisis.",
+      "note": "Answer in the 2018 questionnaire of Progressive Massachusetts as a candidate for the state senate. The question asks among other things \"How would you tackle homelessness?\".",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.115Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -179,6 +199,21 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.188Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.115Z",
       "by": "source-collector"
     }
   ]

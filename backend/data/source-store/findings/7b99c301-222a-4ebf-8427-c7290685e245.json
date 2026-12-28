@@ -72,6 +72,106 @@
           "sha256": "89d82d1f7e16bbbe1b87765ab1040cccd8d7d0841b3ecd2e602848efce4f172b"
         }
       }
+    },
+    {
+      "id": "866ab66dc901eda3ed4a4cadc0c930d73a329bcec8c2d58493d3dbf131f95cb4",
+      "kind": "own-words",
+      "url": "https://www.angela4congress.com/issues/issue-1",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Angela is fighting for a federal housing system that prioritizes people, not profit. That means moving away from short-term fixes and investing in long-term solutions that treat housing as a human right.",
+      "note": "Campaign website, housing page, as a candidate for the U.S. House. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7542bbe7f79e66c56d9a53aadcbac856ee3ae36e592cc13587057db6bb04ebbb",
+      "kind": "own-words",
+      "url": "https://www.angela4congress.com/issues/issue-1",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Angela supports fully funding and expanding the program so it becomes an entitlement available to every eligible household, not a lottery — alongside permanent, robust federal support for emergency rental assistance.",
+      "note": "Campaign website, housing page, as a candidate for the U.S. House. The page has no date. The program is the Housing Choice Voucher.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fa17f48777a64785eb0b7f7e44122b064b8fc59f2daf2d76c589065da1ce7a62",
+      "kind": "own-words",
+      "url": "https://www.angela4congress.com/issues/issue-1",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "National expansion of rapid rehousing programs addressing root causes, not just shelter: Mental health care, including trauma-informed therapy and substance use support Workforce development and job placement services Childcare and transportation assistance for families transitioning back into stable housing",
+      "note": "Campaign website, housing page, as a candidate for the U.S. House. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fe6a031fcaf94b287b8a1690bf9eb2718305d824e81bba322486e887f0f7718b",
+      "kind": "own-words",
+      "url": "https://www.angela4congress.com/issues/issue-1",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "A legally-enshrined right to housing, and a right to an attorney in eviction court",
+      "note": "Campaign website, housing page, as a candidate for the U.S. House. The page has no date. From a list of further federal steps.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "25286ce307b7d441d32698a3f8fa6702a9388a7d746e131f20ecf5f0f73b2376",
+      "kind": "own-words",
+      "url": "https://www.angela4congress.com/issues/issue-1",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Push back against criminalization of homelessness and laws that punish unhoused people for sleeping outside",
+      "note": "Campaign website, housing page, as a candidate for the U.S. House. The page has no date. From the part on preventing homelessness.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -246,6 +346,22 @@
       ],
       "found": 1,
       "at": "2026-12-28T16:02:10.533Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://www.localcandidates.org/politicians/angela-gonzales-torres/positions/1ca9b608-e30f-4d06-a0ed-38b5a80840ac Angela Gonzales-Torres on Housing Affordability (the site asks our tools to stay out)"
+      ],
+      "found": 5,
+      "at": "2026-12-28T17:20:16.124Z",
       "by": "source-collector"
     }
   ]
