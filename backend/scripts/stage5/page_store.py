@@ -73,7 +73,7 @@ def page_text(b):
         if isinstance(j, dict) and isinstance(j.get('text'), str): return j['text']
         return t
     if k == 'html':
-        t = re.sub(r'(?is)<(script|style|noscript)\b.*?</\1>', ' ', t)
+        t = re.sub(r'(?is)<(script|style|noscript)\b.*?</\1\s*>', ' ', t)
         t = html.unescape(re.sub(r'<[^>]+>', '\n', t))
     return t
 
