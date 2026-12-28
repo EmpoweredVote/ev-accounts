@@ -110,6 +110,11 @@ END $$;
 -- Keep if your migration touches a chamber's offices or its official_count. Substitute the
 -- chamber id. `official_count = 0` means "unset", so this guard refuses to run against one
 -- rather than reading the zero as a size.
+--
+-- A RETIRED seat is not counted: one that ended and was kept only for its term history, as when a
+-- council moves from at-large seats to districts (CC_0533 Palm Desert, CA_0769 Santa Clarita). All
+-- four conditions are needed; a NULL district alone also describes sitting members. This is
+-- RETIRED_SEAT_SQL from scripts/check-body-completeness.mjs, and its test fails if the two differ.
 DO $$
 DECLARE
   v_stated  int;
@@ -117,12 +122,23 @@ DECLARE
   v_people  int;
   v_chamber uuid := '00000000-0000-0000-0000-000000000000';  -- ← your chamber
 BEGIN
+  WITH seats AS (
+    SELECT o.id
+      FROM essentials.offices o
+     WHERE o.chamber_id = v_chamber
+       AND NOT (
+      o.district_id IS NULL
+      AND o.is_vacant IS NOT TRUE
+      AND EXISTS (SELECT 1 FROM essentials.office_terms rt WHERE rt.office_id = o.id)
+      AND NOT EXISTS (SELECT 1 FROM essentials.office_terms rt
+                       WHERE rt.office_id = o.id AND (rt.term_end IS NULL OR rt.term_end >= CURRENT_DATE)))
+  )
   SELECT ch.official_count,
-         (SELECT count(*) FROM essentials.offices o WHERE o.chamber_id = ch.id),
+         (SELECT count(*) FROM seats),
          (SELECT count(DISTINCT t.politician_id)
-            FROM essentials.offices o
-            JOIN essentials.office_terms t ON t.office_id = o.id
-           WHERE o.chamber_id = ch.id AND t.politician_id IS NOT NULL)
+            FROM seats s
+            JOIN essentials.office_terms t ON t.office_id = s.id
+           WHERE t.politician_id IS NOT NULL)
     INTO v_stated, v_offices, v_people
     FROM essentials.chambers ch WHERE ch.id = v_chamber;
 
