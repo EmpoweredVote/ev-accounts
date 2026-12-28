@@ -291,6 +291,27 @@
           "sha256": "d55c75687fc2cd2988beb739532e4f8164f1e5050716753df7c39b624a0cf51d"
         }
       }
+    },
+    {
+      "id": "d24b08aafcf6d47fea40fee8617e4aa6434160ebf0e7e6d531a9bb63189b9f2c",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/LGI/90/HF371.pdf",
+      "date": "2023-02-21",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "House File 371 (2023), Iowa",
+      "note": "One of seven sponsors, as a state representative. The bill pays for transitional housing for homeless veterans.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.121Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -465,6 +486,22 @@
       ],
       "found": 1,
       "at": "2026-12-28T16:02:10.532Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "not reviewed: a story of https://www.c-span.org/event/campaign-2026/us-senate-candidate-josh-turek-d-ia-tours-community-housing-initiative/448821 on www.c-span.org, the site asks our tools to stay out"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.121Z",
       "by": "source-collector"
     }
   ]

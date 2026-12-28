@@ -1,6 +1,27 @@
 {
   "politician_id": "e7dac0ac-f294-43b8-9eb0-f5be4022b4b2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e059bdea22b2faeb9110a462058856d9ed6a932325b3cf0965493bdf03ec4183",
+      "kind": "own-words",
+      "url": "https://www.springfieldcityclub.org/wp-content/uploads/pdf%20posts/October-22.pdf",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "prevent homelessness. Provide shelter for unhoused",
+      "note": "Candidate page of a Springfield civic club for a debate in October 2020, from an earlier run for the city council. The full point is \"Develop affordable housing to prevent homelessness. Provide shelter for unhoused residents\"; the page prints two columns side by side.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.116Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -159,6 +180,21 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.116Z",
+      "by": "source-collector"
     }
   ]
 }

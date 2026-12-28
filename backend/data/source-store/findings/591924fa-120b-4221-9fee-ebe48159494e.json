@@ -24,6 +24,26 @@
           "sha256": "6103490be75162233894ae22f7c357cc0e8b647cc1d881a5b6f0f94290adc33b"
         }
       }
+    },
+    {
+      "id": "a132b4076b51d40de135fb52f018039a068a3c6f89b0db5fd9cb3598d6fffa45",
+      "kind": "own-words",
+      "url": "https://www.bristforassembly.com/news/news-1",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "the state legislature has slashed funding for schools, gutted the DNR, and closed Veterans Homeless Shelters in Green Bay and Eau Claire.",
+      "note": "Campaign website, announcement as a candidate for the state assembly, on what the legislature has done. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.114Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -186,6 +206,21 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.114Z",
+      "by": "source-collector"
     }
   ]
 }

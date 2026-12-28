@@ -145,6 +145,86 @@
           "sha256": "b185e151eb635243e73f674400dd42c6f599a1d8c677d8ad5d77b872634ec117"
         }
       }
+    },
+    {
+      "id": "c52b39f5915e63b8621159a359d7ab494ebcaf05468d71b445183c22fa2537df",
+      "kind": "own-words",
+      "url": "https://lookouteugene-springfield.com/story/government-politics/2026/04/29/3-republicans-vie-for-senate-district-6-seat-after-incumbent-barred-from-running/",
+      "date": "2026-04-29",
+      "date_precision": "day",
+      "passage": "I would support real solutions for affordable housing, behavioral health services, addiction treatment along with diversion programs.",
+      "note": "Written answer to a newspaper as a candidate for the state senate, in a part headed \"Addressing housing and homelessness\".",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.116Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "61cce9626684f7b0c0d0d9d65d4aadc84736f96f8c0df657c246afb711a528c9",
+      "kind": "own-words",
+      "url": "https://lookouteugene-springfield.com/story/government-politics/2026/10/10/three-vie-to-succeed-cedric-hayden-representing-vast-rural-senate-district/",
+      "date": "2026-10-10",
+      "date_precision": "day",
+      "passage": "The argument being, if you’re making some of those investments to take care of people who need help, then you, as the city representing the general public who’s impacted by this, have the legal right and protection to also protect the interests of the general public",
+      "note": "Interview as a candidate for the state senate, on letting cities that spend a share of their budget on shelter and prevention out of the state law on sleeping outdoors.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.116Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7f15b3a5680983fb96a73a2689bd7fc806c0663026b39bd6dfd8662da890ecaf",
+      "kind": "own-words",
+      "url": "https://www.sweethomenews.com/expanded-responses-from-election-candidates-jack-tibbetts-and-angelita-sanchez/",
+      "date": "2026-10-21",
+      "date_precision": "day",
+      "passage": "I want to introduce legislation to remove HB 3115 completely, or make exemptions for small cities under 100,000 people, which don’t have the resources to meet the legal standards.",
+      "note": "Written answer to a newspaper as a candidate for the state senate, on House Bill 3115, the state law on local rules for sleeping outdoors.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.116Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d5b651d63ebd3a530d1ca1bbffde311cc715e6cb4507bbabe2b61802260de708",
+      "kind": "own-words",
+      "url": "https://www.sweethomenews.com/expanded-responses-from-election-candidates-jack-tibbetts-and-angelita-sanchez/",
+      "date": "2026-10-21",
+      "date_precision": "day",
+      "passage": "For cities larger than 100,000 people, who make investments in homeless prevention and behavioral health, they should be rewarded with the ability to move people creating a public nuisance to better balance the needs of the homeless person and the general public.",
+      "note": "Written answer to a newspaper as a candidate for the state senate, on House Bill 3115, the state law on local rules for sleeping outdoors.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.116Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -303,6 +383,21 @@
       ],
       "found": 3,
       "at": "2026-12-28T16:02:10.533Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 4,
+      "at": "2026-12-28T17:20:16.116Z",
       "by": "source-collector"
     }
   ]

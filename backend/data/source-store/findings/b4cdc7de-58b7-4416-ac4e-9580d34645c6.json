@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-27T17:38:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "83a0f0a5b64c295ab7b516144334b663ee24b35d74b3b8ad2548d85f135d6171",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Deken_Letinich",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "A story that has made a lasting impact on me was from a man in my district who, through a government assistance program designed for veterans, went from being homeless to a homeowner providing for his children and working at the VA.",
+      "note": "Answer to the 2026 survey of Ballotpedia, as a candidate for the state house. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.116Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -205,6 +225,21 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.116Z",
+      "by": "source-collector"
     }
   ]
 }

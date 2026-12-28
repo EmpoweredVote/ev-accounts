@@ -66,6 +66,26 @@
           "sha256": "997e07f9dcea67b034444f44b5c44ca917b52c2e44abef540b7d826dc0a9f944"
         }
       }
+    },
+    {
+      "id": "83da184692c242c23d5c7c721d1f77bfc2395c88d96b7042fa02332c44b8ce47",
+      "kind": "own-words",
+      "url": "https://www.myclallamcounty.com/2026/10/09/24th-district-house-candidates-clash-over-taxes-homelessness/",
+      "date": "2026-10-09",
+      "date_precision": "day",
+      "passage": "What I’ve seen, the data that I’ve seen says that housing first is what works the best. It prevents death. It ensures that people are getting their Maslow’s hierarchy of needs, right, their basic needs met. So if people don’t have that, then they can’t move off,",
+      "note": "Said at a candidate forum on a local radio station, as a candidate for the state house.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.118Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -269,6 +289,21 @@
       ],
       "found": 1,
       "at": "2026-12-28T16:02:10.534Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.118Z",
       "by": "source-collector"
     }
   ]

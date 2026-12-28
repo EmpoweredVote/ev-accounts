@@ -202,6 +202,27 @@
           "sha256": "10418343d1a234b1419fb46b959c218a5742dae061d9b28c5876edee2eb7b4b6"
         }
       }
+    },
+    {
+      "id": "a106f05fb3d07b0a5ad13393f482f5aca270bab8de592e20cca0f1c3aa68803b",
+      "kind": "record",
+      "url": "https://legiscan.com/OK/bill/SB1854/2024",
+      "date": "2024-04-22",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 1854 (2024), Oklahoma: House third reading",
+      "note": "Passed 77 to 18. The bill bans camps without permission on state land. The vote is from the roll call that LegiScan holds; the state’s vote page asks our tools to stay out.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.125Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -377,6 +398,22 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.201Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://www.oklegislature.gov/BillInfo.aspx?Bill=SB1854&Session=2400 Oklahoma House roll call on Senate Bill 1854 (2024) (the site asks our tools to stay out; LegiScan holds the vote)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.125Z",
       "by": "source-collector"
     }
   ]

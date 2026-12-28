@@ -99,6 +99,26 @@
           "sha256": "d8696f68661113cccdbb806500c6041529eb4e8e5bc7486d5c3fd349563374c0"
         }
       }
+    },
+    {
+      "id": "d82677ece08aaa4346eea5474491cdcd1c409dc712e47e875b3546ed12c01a8e",
+      "kind": "own-words",
+      "url": "https://columbiabasinherald.com/news/2026/oct/22/martinez-thompson-emphasize-affordability-local-control-in-13th-district-forum/",
+      "date": "2026-10-22",
+      "date_precision": "day",
+      "passage": "It was completely unsafe,",
+      "note": "Said at a candidate forum as a member of the Ellensburg City Council. The article says that it was about a proposal to put temporary shelters near a daycare.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.122Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -270,6 +290,21 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.122Z",
+      "by": "source-collector"
     }
   ]
 }

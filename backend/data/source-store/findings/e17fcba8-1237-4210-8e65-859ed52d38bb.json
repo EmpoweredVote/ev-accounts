@@ -450,6 +450,26 @@
         "fetched_at": "2026-12-28T06:27:34.047Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "11889082f36db016cc00e8957f72f7a1f61aaf902d5a5d3de4942d2f9f22119c",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/c-allison-russo/news/rep-russo-announces-245-million-in-funds-for-covid-19-related-relief-104785",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "These much needed funds will help address critical needs such as homelessness and foster care, in addition to providing aid to state agencies and programs responding to the pandemic.",
+      "note": "Statement as a state representative on state money during the pandemic, part of it for homelessness programs.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.116Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -596,6 +616,21 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.189Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.116Z",
       "by": "source-collector"
     }
   ]

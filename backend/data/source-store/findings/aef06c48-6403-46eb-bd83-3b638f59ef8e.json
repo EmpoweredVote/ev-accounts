@@ -180,6 +180,46 @@
           "sha256": "8a58a0c57194ca837cab43883eca8b97525afe6cd1f0bb8d08dfd65056c66f1b"
         }
       }
+    },
+    {
+      "id": "ebfb953d65eeb5524fa2029aa02ffb9f57e84fbdd92e7e4c1d3ccef98f1a7acd",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Richard_Ojeda",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "We have a great need for increased substance abuse prevention programs, homelessness and transitional housing services, and family support programs that will not only help these folks recover, but stop this vicious cycle of families having to depend on social welfare to meet their daily living needs and never being able to adequately provide for their families.",
+      "note": "Website of an earlier campaign for the U.S. House, in 2018, as copied by Ballotpedia. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.132Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "71a79414ee3c3852190bcbec96ca34bcedf556448f81cf571f4bcca0eaff37bb",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Richard_Ojeda",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "The homeless issue for veterans in this country is unacceptable. If a person dedicates years of their life to serve this nation, it is our responsibility to ensure that we do everything in our power to return the favor and serve them in their time of need. I will place a high priority on supporting homeless, medical, and elderly centers dedicated towards veterans in our district.",
+      "note": "Website of an earlier campaign for the U.S. House, in 2018, as copied by Ballotpedia. The page has no date. From the part on veterans.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.132Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -354,6 +394,21 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.213Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.132Z",
       "by": "source-collector"
     }
   ],

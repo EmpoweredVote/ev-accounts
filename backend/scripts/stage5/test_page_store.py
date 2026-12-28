@@ -92,6 +92,14 @@ class T(unittest.TestCase):
         open(bad, 'a').write('changed'); r = self.run_('sync')
         self.assertEqual(r.returncode, 1); self.assertIn('changed since it was saved', r.stderr); self.assertEqual([p['address'] for p in self.pages()], ['https://x.org/g'])
 
+    def test_a_waiting_page_whose_original_was_fetched_again_still_goes(self):
+        """2026-12-28: three such pages waited for hours; each save after them sent its first hundred pages one by one, with the lock held."""
+        r = self.run_('save', '--url', self.u + '/a', '--people', A, '--topic', 'lamps', store='down'); self.assertIn('1 waiting', r.stderr)
+        f = next(os.path.join(p, x) for p, _, L in os.walk(os.path.join(self.d, 'saved-pages')) for x in L if x.endswith('.html'))
+        with open(f, 'a') as h: h.write('<!-- another token -->')
+        r = self.run_('sync'); self.assertEqual(r.returncode, 0, r.stderr); p, = self.pages()
+        with open(f, 'rb') as h: self.assertEqual(p['original_sha256'], ps.sha(h.read()))
+
     def test_no_address_or_date_is_refused(self):
         f = self.file('p.txt', 'words')
         for url, date in (('', '2026-12-27'), ('x.org/a', '2026-12-27'), ('https://x.org', ''), ('https://x.org', 'today')):

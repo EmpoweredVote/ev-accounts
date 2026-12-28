@@ -120,6 +120,46 @@
           "sha256": "3a5bb9623eb447da4133e82ab53e6d05c5fd284e55119ad13ac4b3cec4cbb797"
         }
       }
+    },
+    {
+      "id": "ece323c7cb8ade3597e2f07258c6ed23c53f53865405dc76946690826003a4c7",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Eric_Jones_(California)",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Create Federal Workforce Pathways Fund job training, transitional employment, and local hiring pipelines to help people re-enter the workforce and regain independence.",
+      "note": "Campaign website, part on homelessness, as copied by Ballotpedia, as a candidate for the U.S. House. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.118Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4b660a78d637a1c108cb9ad5f8aa74e6ed1356c6aff44d0b36a1d15b2b289de2",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Eric_Jones_(California)",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We need a federal response that is both compassionate and effective: housing first, paired with mental health and substance use treatment, job pathways, and community support.",
+      "note": "Campaign website, part on homelessness, as copied by Ballotpedia, as a candidate for the U.S. House. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.118Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -290,6 +330,21 @@
       ],
       "found": 2,
       "at": "2026-12-28T16:02:10.531Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.118Z",
       "by": "source-collector"
     }
   ],

@@ -1,6 +1,27 @@
 {
   "politician_id": "e59efb92-0508-4dbf-872e-6e593bca167b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3b43ebdf2f37990914af4cbb14c8bce0933d12599af3a9f622aaeb4d95d6077a",
+      "kind": "own-words",
+      "url": "https://gardnermagazine.com/?p=39503",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "I think anything we can do to help one, the homeless situation that we have right now,but also just the general housing crisis that we have, not only in Gardner, not only in Worcester County, but in Massachusetts.",
+      "note": "Interview as mayor of Gardner. The page says that the mayor would be in favor of a tiny house village for homeless people. The page collects several years; the year is our estimate.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -148,6 +169,21 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.201Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.124Z",
       "by": "source-collector"
     }
   ]

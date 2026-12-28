@@ -1279,6 +1279,26 @@
         "fetched_at": "2026-12-28T16:02:10.536Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a2cb04d3ad93d2d81a00b558e2c7b231bfe188d3e7d8c772c1ee67206319e3b5",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/news/luria-backs-bill-helping-homeless-veterans-through-covid-19/",
+      "date": "2020-07-29",
+      "date_precision": "day",
+      "passage": "The Homeless Veterans Coronavirus Response Act takes steps to ensure our homeless veterans are safe, secure, and healthy during this health and economic crisis. We must expand services and swiftly pass this bill to protect those who have bravely served our country.",
+      "note": "Statement as a U.S. representative in support of H.R. 7105, more veterans’ services for homeless veterans during the pandemic.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1447,6 +1467,22 @@
       ],
       "found": 1,
       "at": "2026-12-28T16:02:10.536Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://luria.house.gov/media/press-releases/congresswoman-elaine-luria-fights-homeless-veterans-during-covid-19-pandemic Congresswoman Elaine Luria Fights for Homeless Veterans During COVID-19 Pandemic (the site asks our tools to stay out)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.124Z",
       "by": "source-collector"
     }
   ]

@@ -68,6 +68,26 @@
         "fetched_at": "2026-12-28T07:38:49.681Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "41a259d48082207da7d031979cb2565ecd2e7bff0fa59ffe8bb0451f78b48054",
+      "kind": "own-words",
+      "url": "https://iowastartingline.com/?p=48838",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "For us, being out there, talking to the public, talking to people who are receiving public grants and doing good work with it like this, caring for the homeless, for example, we can hear things that are going on in the grant receiving or grant writing process that maybe can help us remove friction points or help things move more smoothly",
+      "note": "Said as state auditor after a visit to a group that serves homeless people in Des Moines, on public grants.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.133Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -231,6 +251,21 @@
       ],
       "found": 1,
       "at": "2026-12-28T07:26:59.214Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.133Z",
       "by": "source-collector"
     }
   ]

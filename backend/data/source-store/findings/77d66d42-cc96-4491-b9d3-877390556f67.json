@@ -1063,6 +1063,86 @@
         "fetched_at": "2026-12-28T16:02:10.531Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "09342d9636f4276ea0e2a266a504d575f3450bdd65e5f60c8e4a786cb1d3f74e",
+      "kind": "own-words",
+      "url": "https://www.aclu-nm.org/gubernatorial-questionaire/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Yes. Treatment, stable housing, and supportive communities are more effective than criminalizing poverty, illness, or substance use disorder. My public-safety plan reinforces my belief that true safety cannot be built on enforcement alone. It calls for an Office of Community Safety to coordinate social workers and behavioral-health professionals; emphasizes treatment and recovery rather than incarceration; and explicitly backs a Housing First approach to homelessness. I would prioritize outpatient care, mobile clinics, crisis response, and diversion so people get help before they are pushed deeper into crisis or the criminal legal system.",
+      "note": "Written answer to the questionnaire of the ACLU of New Mexico as a candidate for governor, on treatment and stable housing compared with prison. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.130Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3a1278e36b16d721d7aa64f76a848fc6bb0a5cb75f44551a913e1b8a380fe321",
+      "kind": "own-words",
+      "url": "https://debhaaland.com/2026/02/haaland-gets-first-hand-look-at-efforts-to-address-homelessness-in-albuquerque/",
+      "date": "2026-02-19",
+      "date_precision": "day",
+      "passage": "As we tackle our state’s most pressing challenges, we must meet people where they are. I know what that’s like – I was lucky, when I was ready to get sober, I had family and support to do that. When I was trying to get a down payment together, my child and I had places to stay. As governor, I will work to lower the cost of housing so people don’t end up on the street in the first place, and expand rehabilitation and addiction services, so we can get a handle on homelessness in our state,",
+      "note": "Statement of the campaign for governor after a visit to homelessness programs in Albuquerque.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.130Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cddf4b0760cb73238947e894ce1dd8c30d383716252f4415d118dae09594ae85",
+      "kind": "own-words",
+      "url": "https://debhaaland.com/2026/02/haaland-gets-first-hand-look-at-efforts-to-address-homelessness-in-albuquerque/",
+      "date": "2026-02-19",
+      "date_precision": "day",
+      "passage": "As governor, Haaland’s vision includes using the new behavioral health fund to expand wrap-around services like the program that UNM Street Medicine and Albuquerque Community Safety Department administer, increasing the stock of affordable housing, and getting illegal drugs off the streets by targeting drug runners and organized crime.",
+      "note": "Same statement of the campaign, on the plans as governor.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.130Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0f6017725d05fb89ff55a05046004c7247e831b592d4796ddcbf1894c81cdd13",
+      "kind": "own-words",
+      "url": "https://debhaaland.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Launch a full throttle operation to deliver mental health and homelessness assistance to New Mexicans in need.",
+      "note": "Campaign website, health care priorities, as a candidate for governor. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.130Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1209,6 +1289,22 @@
       ],
       "found": 5,
       "at": "2026-12-28T16:02:10.531Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://newmexicosun.com/deb-haaland-tours-emergency-homeless-shelter-outlines-housing-priorities-for-new-mexico Deb Haaland tours emergency homeless shelter, outlines housing priorities for New Mexico - New Mexico Sun (the site asks our tools to stay out)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T17:20:16.130Z",
       "by": "source-collector"
     }
   ]

@@ -219,6 +219,46 @@
           "sha256": "f7f94be00ea3a30aabc01c15875ef9393b43c9d85a6a04c48a6137f703515e88"
         }
       }
+    },
+    {
+      "id": "ea55e2ad81cc2dd8a4a5cbf059c0a8f6a503e2e0702420dfb501864bf56641c6",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/lora-wondolowski-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I agree that the motel system was overly expensive, but there wasn’t an adequate plan in place to accommodate the increased need. It was hugely problematic when neighbors in housing situations had to vacate so quickly. Many were forced to move away from friends, family, and other support systems. The stricter rules penalized vulnerable families, including refugees and migrants, by forcing them into stricter eligibility requirements.",
+      "note": "Answer in the 2026 questionnaire of Progressive Massachusetts, as a candidate for the state house, on the state’s response to the lack of shelter places. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.125Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4c05487c14cc9a0fae9bd87c20a46a850bfa2f35f406b81714f74e198a857991",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/lora-wondolowski-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I have met with our police chief and other officers about ICE, less policing of the unhoused community, trans protection, and other issues.",
+      "note": "Answer in the 2026 questionnaire of Progressive Massachusetts, as a candidate for the state house, on work on community safety. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.125Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -389,6 +429,21 @@
       ],
       "found": 2,
       "at": "2026-12-28T16:02:10.531Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.125Z",
       "by": "source-collector"
     }
   ]

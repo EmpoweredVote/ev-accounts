@@ -1337,6 +1337,66 @@
         "fetched_at": "2026-12-28T16:02:10.536Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2457255f3996890f83291015e7d45fe102633ce13622dfa1ade3336229ca2627",
+      "kind": "own-words",
+      "url": "https://www.mainesenate.org/?p=15477",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "passage": "Housing is so often the basis of a person or family’s overall health and wellbeing. The eviction process can be incredibly traumatic for tenants, as they lose not just a place to live, but often their food, their clothes, their furniture and even their children’s toys. LD 1508 will help make sure tenants know their legal rights, and that they have the same level of legal representation as their landlords when they’re facing eviction,",
+      "note": "Statement as a state senator and sponsor of LD 1508, \"An Act To Reduce Homelessness by Reducing Evictions\". It was made when the senate passed the bill.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.131Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b9b363b3449f02bcb1c786a885af8279a03b52bf3b8e883c8e764b179f74d8b1",
+      "kind": "own-words",
+      "url": "https://www.mainesenate.org/?p=15454",
+      "date": "2021-06-14",
+      "date_precision": "day",
+      "passage": "LD 1508 incorporates some of the lessons learned from the pandemic. Further, I am grateful that MaineHousing is partnering with Pine Tree Legal Assistance to provide funding so tenants who need help remaining housed have access to legal assistance, understand their rights and the eviction process, and if eligible, receive rental assistance.",
+      "note": "Statement as a state senator and sponsor of LD 1508, \"An Act To Reduce Homelessness by Reducing Evictions\". ",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.131Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e0708aaa0afe125fa9153423092290131e90ddd363c628a1e93ef8f818e663bb",
+      "kind": "own-words",
+      "url": "https://www.mainesenate.org/sen-carney-bill-to-help-prevent-avoidable-evictions-signed-into-law/",
+      "date": "2021-06-23",
+      "date_precision": "day",
+      "passage": "When a tenant is facing an eviction, we should make sure they know their rights and have sound legal advice to help them navigate the process and hopefully come to an agreement with their landlord,",
+      "note": "Statement as a state senator and sponsor of LD 1508, \"An Act To Reduce Homelessness by Reducing Evictions\". It was made when the bill became law.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.131Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1508,6 +1568,22 @@
       ],
       "found": 2,
       "at": "2026-12-28T16:02:10.536Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://legislature.maine.gov/LawMakerWeb/summary.asp?paper=HP1121&SessionID=14 Maine LD 1508 (2021), bill page (the site asks our tools to stay out)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T17:20:16.131Z",
       "by": "source-collector"
     }
   ]

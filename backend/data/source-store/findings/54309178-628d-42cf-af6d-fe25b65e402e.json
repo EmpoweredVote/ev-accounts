@@ -98,6 +98,48 @@
           "sha256": "f4a7462427b413e097ff99429abd489aebf696f47d3973bcb31faca809223464"
         }
       }
+    },
+    {
+      "id": "073374b349e179777c0614439087f330ae61bf246a9aa38d42e1616d108911da",
+      "kind": "record",
+      "url": "https://nebraskalegislature.gov/bills/view_votes.php?KeyID=7869",
+      "date": "2022-03-23",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Legislative Bill 1073 (2022), Nebraska: final reading",
+      "note": "Passed 26 to 15. The bill requires the governor to apply for federal emergency rental assistance.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.115Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fe87721515d2b40cfb025835b149155a1402643768096dd31f60a23f0eb80a26",
+      "kind": "record",
+      "url": "https://update.legislature.ne.gov/?p=33728",
+      "date": "2021",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Legislative Bill 424 (2021), Nebraska",
+      "note": "Introduced the bill as a state senator. It would create a state department to lead programs on housing and homelessness.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.115Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -242,6 +284,21 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.188Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.115Z",
       "by": "source-collector"
     }
   ]

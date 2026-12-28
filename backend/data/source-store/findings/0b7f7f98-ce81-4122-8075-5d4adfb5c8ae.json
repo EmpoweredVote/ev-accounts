@@ -96,6 +96,26 @@
           "sha256": "c6e58be410652bd5d71c04d7c2f13d0ca1a02cb6f49bd3e5b802b880734f6a99"
         }
       }
+    },
+    {
+      "id": "8fde4757fd8473a66aeb6fa4f2044de3e194eaf3d6784ad8849bcf6ee1713d20",
+      "kind": "own-words",
+      "url": "https://www.streetroots.org/news-stories/2026/05/13/whos-running-for-a-seat-in-the-oregon-house-of-representatives/",
+      "date": "2026-05-13",
+      "date_precision": "day",
+      "passage": "I do not support criminalizing homelessness. I do support programs that address both the housing crisis and the public health crisis inherent to homelessness. That’s everything from Oxford houses and non-profits like Father’s Heart & Love One to helping Clackamas County & regional cities start a crisis response program like Lane County’s Cahoots.",
+      "note": "Written answer to the 2026 questionnaire of Street Roots, as a candidate for the state house, on repealing the state law on local rules for sleeping outdoors.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.120Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -260,6 +280,21 @@
       ],
       "found": 3,
       "at": "2026-12-28T16:02:10.535Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.120Z",
       "by": "source-collector"
     }
   ]

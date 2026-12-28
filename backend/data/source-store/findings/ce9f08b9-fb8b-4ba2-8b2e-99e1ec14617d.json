@@ -431,6 +431,86 @@
           "sha256": "bd3da1e0575280cd4b17afd9df4d26b521ab4d9d5099d9307e5429438d6d319f"
         }
       }
+    },
+    {
+      "id": "74aed5821f952e6431572b2ae107e902188ae7bc68bd962a607c467d777dedd8",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/2012/02/20/news/lepage-helps-break-ground-for-new-waterville-homeless-shelter/",
+      "date": "2012-02-20",
+      "date_precision": "day",
+      "passage": "I’ll tell you, the only way to eradicate [homelessness] is you got to understand it and you need to find ways to get them jobs, get them educated, getting them the skills and getting them the help,",
+      "note": "Said as governor of Maine at the start of building work on a homeless shelter in Waterville.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.120Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bcae8bde26f885bdeeca2f64a9d5e3be4b9b0840529391df87e5139951992709",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/2012/02/20/news/lepage-helps-break-ground-for-new-waterville-homeless-shelter/",
+      "date": "2012-02-20",
+      "date_precision": "day",
+      "passage": "Because a lot of people who find themselves homeless are homeless because they probably have some medical issues. Sometimes it’s mental issues. Once they’re treated, they’re stabilized, believe me … a lot of them are working, very proud and great contributors.",
+      "note": "Said as governor of Maine at the same event.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.120Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "42369840d746715a4ec1c6df1555756df54b3b018455f99d1b88a99d1ea0f81a",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/2012/10/08/news/mid-maine/lepage-helps-open-waterville-homeless-shelter/",
+      "date": "2012-10-08",
+      "date_precision": "day",
+      "passage": "It will not be resolved at the federal level. We’re trying to be everything to everybody at the federal level, but this is how it gets done. It gets done with contributions, hard work, volunteerism and just community working together to solve a problem.",
+      "note": "Said as governor of Maine at the opening of the homeless shelter in Waterville, on who should deal with homelessness.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.120Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bc9c278f387bc69d9d9fc6745f2dba7245683d0b446eeadd50c68d61dff11595",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/2012/10/08/news/mid-maine/lepage-helps-open-waterville-homeless-shelter/",
+      "date": "2012-10-08",
+      "date_precision": "day",
+      "passage": "Homelessness will only be resolved at the local level,",
+      "note": "Said as governor of Maine at the same opening.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.120Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -574,6 +654,21 @@
       ],
       "found": 2,
       "at": "2026-12-28T07:26:59.194Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 4,
+      "at": "2026-12-28T17:20:16.120Z",
       "by": "source-collector"
     }
   ]

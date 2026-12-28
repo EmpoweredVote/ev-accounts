@@ -147,6 +147,48 @@
         "fetched_at": "2026-12-28T07:26:59.191Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b623926da8c08a6653920b3f7f4833539c837ee8866b82f2c111cec93bbfbbd0",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1462984",
+      "date": "2026-04-15",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 211 (2026), Louisiana: House final passage",
+      "note": "Passed the House. The bill makes camping on public property without permission a crime and sets up a court program that offers homeless people treatment instead.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.118Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ea6ffb237aeb51fa449e17a18d4e555d31c4a607ed41fcb2aefc3d16b2eccc05",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1478833",
+      "date": "2026-05-29",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 211 (2026), Louisiana: House agrees to the Senate changes",
+      "note": "Passed 72 to 28 and became Act 788. See the vote of April 15 for what the bill does.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.118Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -308,6 +350,21 @@
       ],
       "found": 1,
       "at": "2026-12-28T07:26:59.191Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.118Z",
       "by": "source-collector"
     }
   ]

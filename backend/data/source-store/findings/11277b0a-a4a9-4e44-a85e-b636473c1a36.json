@@ -146,6 +146,26 @@
           "sha256": "bd023c95999fadc21245b1baff175e4142466a74bc6b1afc50bca115aa20e09a"
         }
       }
+    },
+    {
+      "id": "c1418b660521ce992736d3765a964822987fbbfb81fa5d77e5298ebd4e07421c",
+      "kind": "own-words",
+      "url": "https://janellestelson.com/priorities/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Every member of Congress from Pennsylvania EXCEPT Scott Perry voted to help house homeless veterans.",
+      "note": "Campaign website, priorities page on veterans, as a candidate for the U.S. House. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.120Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -289,6 +309,21 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.194Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.120Z",
       "by": "source-collector"
     }
   ]

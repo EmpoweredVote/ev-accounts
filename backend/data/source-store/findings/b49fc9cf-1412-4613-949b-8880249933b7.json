@@ -218,6 +218,26 @@
           "sha256": "b5d23bd8c98d6aa0a5703f98b00e36324a90626eb0568fa8c3bbedb5d290fd40"
         }
       }
+    },
+    {
+      "id": "a9ac654d1bef431e54b033ff91b9c3003b9e4e647cdab55f4e1526b51eb32ed8",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/lisa-lopez-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "She did the right thing, but could have better communicated with municipal leaders, promoting better cooperation and collaboration with affected communities.",
+      "note": "Answer in the 2026 questionnaire of Progressive Massachusetts, as a candidate for the state house, on the governor’s response to the lack of shelter places. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.117Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -386,6 +406,21 @@
       ],
       "found": 2,
       "at": "2026-12-28T16:02:10.531Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.117Z",
       "by": "source-collector"
     }
   ]

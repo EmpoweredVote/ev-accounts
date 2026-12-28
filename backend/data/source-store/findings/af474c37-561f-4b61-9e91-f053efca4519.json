@@ -244,6 +244,46 @@
           "sha256": "073a9505c385844e4f95662eeb9dd8b75f20faba8c85d60208ff379ec8446111"
         }
       }
+    },
+    {
+      "id": "e75852f71d4245a228a2c2e250b4cde5fd97e62d39b3d8b13b35551fc1522ef8",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/background",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Led efforts to establish Safe Stay communities, expand and support the HART response team, and build a transitional shelter to open in 2026. Declared a State of Emergency on Homelessness.",
+      "note": "Campaign website, page on the record as a member of the Vancouver City Council, as a candidate for the state house. The page has no date. Safe Stay communities are staffed sites with small shelters.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.114Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "67b15c4fec17ccb99a512912897587ff300841e914a9192d9a97fdeed5e66735",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/background",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Passed Vancouver’s first B&O tax to raise needed revenue for a shelter while protecting small and micro businesses.",
+      "note": "Campaign website, page on the record as a member of the Vancouver City Council, as a candidate for the state house. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.114Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -443,6 +483,22 @@
       ],
       "found": 1,
       "at": "2026-12-28T16:02:10.532Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://www.columbian.com/news/2025/oct/17/harless-gray-differ-on-homelessness-public-safety-as-they-vie-for-a-seat-on-vancouver-city-council/ Harless, Gray differ on homelessness, public safety as they vie for a seat on Vancouver City Council - The Columbian (the site asks our tools to stay out)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.114Z",
       "by": "source-collector"
     }
   ]

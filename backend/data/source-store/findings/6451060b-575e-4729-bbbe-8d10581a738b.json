@@ -480,6 +480,27 @@
           "sha256": "55b3e0495471a3d6a5d12c97be4db5f5c3faec27b2bebcbbddfdfb1091006633"
         }
       }
+    },
+    {
+      "id": "17fa22c8c0c7cd5b387dcbba191c47acc08f2c605dc82fa9361919ca2c0f1408",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/55leg/1R/bills/HB2631P.pdf",
+      "date": "2021",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "House Bill 2631 (2021), Arizona",
+      "note": "First sponsor, as a state representative. The bill pays for emergency shelter beds for older people.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.125Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -633,6 +654,21 @@
       ],
       "found": 0,
       "at": "2026-12-28T07:26:59.202Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.125Z",
       "by": "source-collector"
     }
   ]

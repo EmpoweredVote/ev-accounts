@@ -220,6 +220,26 @@
           "sha256": "45d1c405737f113bb5dc531ce6978ff730cfe471442ab2c7724cfd32f5fae64f"
         }
       }
+    },
+    {
+      "id": "16bc6a668dcde28cde6ca00229e82a76ce9b8e0c5296e551698df42500310c16",
+      "kind": "own-words",
+      "url": "https://wewill2026.com/platform/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Ending homelessness requires more affordable housing, as well as rapid rehousing, transitional housing, and permanent supportive housing. I support a “Housing First” approach, because having housing is the essential condition to rebuild a stable life.",
+      "note": "Campaign website, platform, part \"End homelessness\", as a candidate for the U.S. House. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.127Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -368,6 +388,21 @@
       ],
       "found": 1,
       "at": "2026-12-28T07:26:59.205Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.127Z",
       "by": "source-collector"
     }
   ]
