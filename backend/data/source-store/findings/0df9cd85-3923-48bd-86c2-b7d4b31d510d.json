@@ -1033,6 +1033,56 @@
         "fetched_at": "2026-12-24T15:56:57.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "45fc08bf6606aa4b519375b7b11de4109a5783232562553ff59e7c035aa511f1",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/85017?SessionId=130",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1435-2026",
+      "act": "nay",
+      "motion": "House Government Committee Action (DP)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ House, House Government Committee Action (DP), 2026-03-11: nay (tally 4–3); census gate: none. A committee vote, not a vote of the full chamber.",
+      "subjects": [
+        "sexually explicit material in schools and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on file (education-library-books step 25)",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3e573fad56193970789ae911e776028041296b276ac34e675176392d7f91d0d6",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/85184?SessionId=130",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1567-2026",
+      "act": "nay",
+      "motion": "House Government Committee Action (DP)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ House, House Government Committee Action (DP), 2026-03-11: nay (tally 4–3); census gate: none. A committee vote, not a vote of the full chamber.",
+      "subjects": [
+        "sexually explicit material and government bodies"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on file (education-library-books step 25)",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

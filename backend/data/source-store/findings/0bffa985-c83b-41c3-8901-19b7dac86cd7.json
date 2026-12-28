@@ -208,6 +208,31 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c1ebea01e15d5baabe81e7c75f31930d204a8719672d1764fd2150dd67c58638",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "2025-05-21",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "yea",
+      "motion": "House Committee: Do pass",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR House, House Committee: Do pass, 2025-05-21: yea (tally 4–3); census gate: none. A committee vote, not a vote of the full chamber. The roll call on passage in the House, 2025-06-09, lists this member as absent.",
+      "subjects": [
+        "school library books and textbooks"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on file (education-library-books step 25)",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

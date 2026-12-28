@@ -131,6 +131,31 @@
         "fetched_at": "2026-12-28T07:26:59.201Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cd70a578392e30ba481c9459f2f5ed52a9bd09bc1fe90d7e04d735e2f7ef4b0c",
+      "kind": "record",
+      "url": "http://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2F&file=372.pdf&ddBienniumSession=2023%2F2023R",
+      "date": "2023-03-28",
+      "date_precision": "day",
+      "instrument_id": "AR-SB-81-2023",
+      "act": "yea",
+      "motion": "Read the third time and passed.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AR Senate, Read the third time and passed., 2023-03-28: yea (tally 24–5); census gate: none.",
+      "subjects": [
+        "Furnishing harmful items to a minor; challenges to library materials"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States copy on disk (education-library-books step 25)",
+        "fetched_at": "2026-12-28T22:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

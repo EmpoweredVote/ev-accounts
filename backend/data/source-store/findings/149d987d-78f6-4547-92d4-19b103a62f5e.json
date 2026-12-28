@@ -669,6 +669,31 @@
           "sha256": "d8f2105bd9a4640e03a52f43c867b99e68139303b6b155636592f451e57aa7bb"
         }
       }
+    },
+    {
+      "id": "6b83254b54579fe802d4a21ef17c4db25e96728372ae3bbde67eb9ceb1d4f7cf",
+      "kind": "record",
+      "url": "https://pub.njleg.state.nj.us/Bills/2024/A3500/3446_U1.PDF",
+      "date": "2024-10-28",
+      "date_precision": "day",
+      "instrument_id": "NJ-A-3446-2024",
+      "act": "yea",
+      "motion": "3RDG FINAL PASSAGE",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NJ Senate, 3RDG FINAL PASSAGE, 2024-10-28: yea (tally 25–14); census gate: none.",
+      "subjects": [
+        "Freedom to Read Act"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States copy on disk (education-library-books step 25)",
+        "fetched_at": "2026-12-28T22:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

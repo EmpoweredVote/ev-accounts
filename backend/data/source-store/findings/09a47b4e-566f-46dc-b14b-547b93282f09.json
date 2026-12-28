@@ -660,6 +660,31 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "c8943704814cac735d2bfb5a3f5503fcc3db2a25c7210a792c26ae10f353e021",
+      "kind": "record",
+      "url": "https://legislation.nysenate.gov/pdf/bills/2023/S6350B",
+      "date": "2024-05-30",
+      "date_precision": "day",
+      "instrument_id": "NY-S-6350-2023",
+      "act": "yea",
+      "motion": "Floor Vote - Version: B",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NY Senate, Floor Vote - Version: B, 2024-05-30: yea (tally 53–4); census gate: near-unanimous.",
+      "subjects": [
+        "School library collections and access to a wide array of materials"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States copy on disk (education-library-books step 25)",
+        "fetched_at": "2026-12-28T22:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

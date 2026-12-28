@@ -294,6 +294,31 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "78932e444e3de2b17b26a0d4edf6c67a0842fa6d19e29f7921459c15b4088972",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2026/1106/ByCategory",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "instrument_id": "FL-S-1106-2026",
+      "act": "yea",
+      "motion": "Senate Judiciary",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL Senate, Senate Judiciary, 2026-02-10: yea (tally 8–3); census gate: none. A committee vote, not a vote of the full chamber.",
+      "subjects": [
+        "the words \"Judea and Samaria\" in state documents and school books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on file (education-library-books step 25)",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -434,6 +434,31 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b7ad9bec3fcda17ea652c651288aa7b51fe822575e30b689c3f4e87324a16632",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1583",
+      "date": "2024-03",
+      "date_precision": "month",
+      "instrument_id": "OR-SB-1583-2024",
+      "act": "nay",
+      "motion": "House Committee: Heard and Reported Out",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR House, House Committee: Heard and Reported Out, 2024-03: nay (tally 4–3); census gate: none. A committee vote, not a vote of the full chamber.",
+      "subjects": [
+        "school library books and textbooks"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on file (education-library-books step 25)",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

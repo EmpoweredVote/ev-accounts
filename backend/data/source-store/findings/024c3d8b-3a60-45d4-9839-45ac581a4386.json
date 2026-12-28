@@ -196,6 +196,31 @@
           "sha256": "7038394b35c25b7f667774ae24cb51feb70130c22b18424120d554011dc36a44"
         }
       }
+    },
+    {
+      "id": "6cfaeedf0179c70e1abf38e510b6b1a3c8fccf04e7b5250102488155f6e199bf",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59932",
+      "date": "2022-03-28",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "yea",
+      "motion": "Reconsider: House Vote #780",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA House, Reconsider: House Vote #780, 2022-03-28: yea (tally 59–91); census gate: none. A motion to reconsider the bill, three days after the House passed it on 2022-03-25 (97–61). The roll call on passage lists this member as absent. It is a vote on taking the bill up again, not on the bill itself.",
+      "subjects": [
+        "complaints about material harmful to minors in schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on file (education-library-books step 25)",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
