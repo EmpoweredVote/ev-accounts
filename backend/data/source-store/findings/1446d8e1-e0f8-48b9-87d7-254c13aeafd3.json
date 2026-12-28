@@ -48,6 +48,26 @@
           "sha256": "7d192708d5a72f2088c79c6e51bb7439fded46b9adf247c1211cab4b5d0258df"
         }
       }
+    },
+    {
+      "id": "c88767ace001b549375dd7a09a02e16e3a3c505353400ba62ee847625ab2091f",
+      "kind": "own-words",
+      "url": "https://robsand.com/issues/accountability-for-all/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "In the general elections, Iowans can use approval voting: vote for as many of the candidates have earned your support and whoever has the most support, wins.",
+      "note": "Campaign website as a candidate for governor, on elections in Iowa. Approval voting is another method: voters mark every candidate they approve of and do not rank them. The page does not name ranked-choice voting and has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "ranked-choice-voting winners step 3, npm run page -- save",
+        "fetched_at": "2026-12-28T07:38:49.681Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
