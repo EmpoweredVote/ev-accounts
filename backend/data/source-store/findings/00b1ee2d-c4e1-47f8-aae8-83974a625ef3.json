@@ -1319,6 +1319,56 @@
           "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
         }
       }
+    },
+    {
+      "id": "0feb4e74b1d1ab6b11139a675d332f83a5e60b85fa899f19bbc2b4f585978a32",
+      "kind": "record",
+      "url": "https://www.capitol.tn.gov/Bills/113/Bill/SB1059.pdf",
+      "date": "2023-04-10",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1059-2023",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: as Amended Third Consideration 4/10/2023",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: as Amended Third Consideration 4/10/2023, 2023-04-10: yea (tally 24–4); census gate: none.",
+      "subjects": [
+        "SB 1059 (2023-2024 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 17, Part 9, r"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4e20107cc6345fc1584745ec051fa595a2f6bc0670422f7f814b25c6ee0f54e7",
+      "kind": "record",
+      "url": "https://capitol.tn.gov/Bills/114/Bill/SB1112.pdf",
+      "date": "2025-03-24",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1112-2025",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: Motion to Adopt 3/24/2025 Passed",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: Motion to Adopt 3/24/2025 Passed, 2025-03-24: yea (tally 32–0); census gate: near-unanimous.",
+      "subjects": [
+        "SB 1112 (2025-2026 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 49, relative to school ma"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

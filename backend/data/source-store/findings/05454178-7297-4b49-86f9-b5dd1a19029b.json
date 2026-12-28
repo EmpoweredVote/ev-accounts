@@ -535,6 +535,31 @@
           "sha256": "dabd86caeeaadc58ac38cc122d387c19849927b8f2f47bae42e7e7b9c8f6d845"
         }
       }
+    },
+    {
+      "id": "a820eb57535c33edb6822125e479488bcbfa8eed0d638048236dc5a7e67e2000",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1069/ByCategory",
+      "date": "2023-05-03",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1069-2023",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#3",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#3, 2023-05-03: yea (tally 27–12); census gate: none.",
+      "subjects": [
+        "HB 1069 (2023 Florida Regular Session): Education"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -865,6 +865,56 @@
         "fetched_at": "2026-12-28T05:03:29.520Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e0fc21e5762daf804b2864b8e91546698bf4b051a2b016b380bb8a811b7cc2a5",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/H0710/",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "instrument_id": "ID-H-710-2024",
+      "act": "signed",
+      "motion": "signed into law as governor, chapter 327",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: signed by the governor on 2024-04-10.",
+      "subjects": [
+        "material harmful to minors in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the bill's own history in the legislature data set on disk (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e75368396b874809b759fc3ceacd37371f376eb1138874c26be5abb7f3b809bb",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1448/",
+      "date": "2026-04-10",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1448-2026",
+      "act": "signed",
+      "motion": "signed into law as governor, chapter 343",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: signed by the governor on 2026-04-10.",
+      "subjects": [
+        "material schools and public libraries may not give minors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the bill's own history in the legislature data set on disk (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

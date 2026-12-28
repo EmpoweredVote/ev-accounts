@@ -880,6 +880,81 @@
         "fetched_at": "2026-12-27T01:50:42Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b2f4689e8f9285b435559fc0cde9d2462a5077518fd24ea0a4f5a1a5cd046ca0",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/H0666/",
+      "date": "2022-03-07",
+      "date_precision": "day",
+      "instrument_id": "ID-H-666-2022",
+      "act": "yea",
+      "motion": "Rules Suspended: Ayes 67 Nays 0 Abs/Excd 3, read in f",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, Rules Suspended: Ayes 67 Nays 0 Abs/Excd 3, read in f, 2022-03-07: yea (tally 51–14); census gate: none.",
+      "subjects": [
+        "H 666 (2022 Idaho Regular Session): MINORS – Amends existing law to remove a provision regarding an affirmative defense "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "42902661d04ba6406cdb9e7152777e7136c6154058c1467ad99cf03961ec6b54",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/HR023/",
+      "date": "2022-03-25",
+      "date_precision": "day",
+      "instrument_id": "ID-HR-23-2022",
+      "act": "yea",
+      "motion": "House Rules Suspended: Ayes 53 Nays 1 Abs/Excd 16, read in f",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, House Rules Suspended: Ayes 53 Nays 1 Abs/Excd 16, read in f, 2022-03-25: yea (tally 57–7); census gate: none.",
+      "subjects": [
+        "HR 23 (2022 Idaho Regular Session): LIBRARIES – States findings of the House of Representatives, affirms the House’s com"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2ae19831b91f68123477cfba723931b838653859607be3e0cd48b32a765e2a08",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1448/",
+      "date": "2026-04-02",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1448-2026",
+      "act": "yea",
+      "motion": "House Rules Suspended: Ayes 62 Nays 0 Abs/Excd 8, read in fu",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, House Rules Suspended: Ayes 62 Nays 0 Abs/Excd 8, read in fu, 2026-04-02: yea (tally 54–11); census gate: none.",
+      "subjects": [
+        "material schools and public libraries may not give minors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

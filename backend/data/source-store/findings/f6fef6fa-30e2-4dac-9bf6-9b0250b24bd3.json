@@ -1354,6 +1354,84 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5e1e1f2ddb7c303b519ec91f83a48142c477a299c7fa47127e7d592d9ea6e982",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280085256",
+      "date": "2023-06-13",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-123-2023",
+      "act": "nay",
+      "motion": "Acc Maj Ought Not To Pass Rep RC #192",
+      "against_bill": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ME House, Acc Maj Ought Not To Pass Rep RC #192, 2023-06-13: nay (tally 77–65); census gate: none. A Yea on this motion is a vote against the bill; a Nay is a vote for it.",
+      "subjects": [
+        "LD 123 (2023-2024 Maine Regular Session): An Act to Eliminate the Educational Purposes Exception to the Prohibition on t"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "568fcc5e5c4f0dee5510b3daddfb12d9b553810e9166d9dae493ee76e4d216b7",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280098062",
+      "date": "2025-05-29",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1395-2025",
+      "act": "nay",
+      "motion": "Accept Majority Ought Not To Pass Report RC #254",
+      "against_bill": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ME Senate, Accept Majority Ought Not To Pass Report RC #254, 2025-05-29: nay (tally 20–15); census gate: none. A Yea on this motion is a vote against the bill; a Nay is a vote for it.",
+      "subjects": [
+        "LD 1395 (2025-2026 Maine Regular Session): An Act Regarding Human Trafficking Prevention Instruction and Dissemination o"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bfdde3ea210acfff0106bc5aada8e4d18a2cf06e89a1e2c0f6df097538bb9204",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280087047",
+      "date": "2023-06-12",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1008-2023",
+      "act": "nay",
+      "motion": "House Committee or not placed (the bill's record was not read): ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ME House, House Committee or not placed (the bill's record was not read): ACC MAJ OUGHT NOT TO PASS REP, 2023-06-12: nay (tally 79–64); census gate: none. A Yea on this motion is a vote against the bill; a Nay is a vote for it.",
+      "subjects": [
+        "ratings for school library books, and limits by school level"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -910,6 +910,56 @@
         "fetched_at": "2026-12-28T05:16:36.474Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "041e9912b31268fbafefe6a634a276333e71cac31c601eb9655fc15a4dec3b11",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0374.html",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-374-2022",
+      "act": "signed",
+      "motion": "signed into law as governor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: signed by the governor on 2022-03-24.",
+      "subjects": [
+        "sensitive materials in schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the bill's own history in the legislature data set on disk (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "058449af6cf8bb60b31ab8ef88b31d03b23172cf4f951f99cc930aff8dc06576",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2024/bills/static/HB0029.html",
+      "date": "2024-03-18",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-29-2024",
+      "act": "signed",
+      "motion": "signed into law as governor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: signed by the governor on 2024-03-18.",
+      "subjects": [
+        "sensitive materials in schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the bill's own history in the legislature data set on disk (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -955,6 +955,56 @@
           "sha256": "adba568db80c95b2f4e7011480a86274222057ffbb3fee201f611105236f37c0"
         }
       }
+    },
+    {
+      "id": "586831f5d2d9df6da7e7de5b8bbda1a091f907e533aec692973dc9749f854380",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/85017?SessionId=130",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1435-2026",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2026-02-24: nay (tally 16–11); census gate: none.",
+      "subjects": [
+        "SB 1435 (2026 Arizona Regular Session): Schools; libraries; explicit materials; training"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7fb907dcd0227bcbf84dd28733a4099260b31450ca2ed8155403bb91abb8f66e",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/85184?SessionId=130",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1567-2026",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2026-02-24: nay (tally 16–11); census gate: none.",
+      "subjects": [
+        "SB 1567 (2026 Arizona Regular Session): Sexually explicit materials; government; prohibition"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

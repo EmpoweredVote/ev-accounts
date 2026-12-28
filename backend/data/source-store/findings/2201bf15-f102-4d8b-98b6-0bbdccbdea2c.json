@@ -387,6 +387,55 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f3659dd3eaa875fb01d33a09ea8e5430667d8e85b356a11624ffd79d2425d153",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2026/31/ByCategory",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "instrument_id": "FL-H-31-2026",
+      "act": "yea",
+      "motion": "House Passage, Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, House Passage, Third Reading, 2026-02-11: yea (tally 92–14); census gate: none.",
+      "subjects": [
+        "H 31 (2026 Florida Regular Session): Recognizing Judea and Samaria"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8fd97f5933f8ca9fadbb7f4a371e75dec6a23bb5e967df0eb505eeb6e7c690b1",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2026/31/ByCategory",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "FL-H-31-2026",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "H 31 (2026 Florida Regular Session): Recognizing Judea and Samaria"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

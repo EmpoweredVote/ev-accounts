@@ -213,6 +213,31 @@
         "fetched_at": "2026-12-27T16:57:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4266929ea07c4d6102abe754c037ebf3783ac2e1bfb7db1d11a3b9d60011245a",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1448/",
+      "date": "2026-04-02",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1448-2026",
+      "act": "yea",
+      "motion": "House Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, House Third Reading, 2026-04-02: yea (tally 54–11); census gate: none.",
+      "subjects": [
+        "material schools and public libraries may not give minors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

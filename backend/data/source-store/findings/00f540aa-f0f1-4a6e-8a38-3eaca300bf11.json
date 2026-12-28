@@ -264,6 +264,31 @@
           "sha256": "702354680827e4575a634cbd00f4c18a3b6a57aeffe2e50724636f41c83eb709"
         }
       }
+    },
+    {
+      "id": "9985789a0e4dc211cc316545a20fcaba09eac29a8d819ab0515db2e66ac0e973",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69803",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-74-2025",
+      "act": "nay",
+      "motion": "Senate Senate Vote #125 - 2025-2026 Regular Session",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Senate Senate Vote #125 - 2025-2026 Regular Session, 2025-03-03: nay (tally 32–23); census gate: none. The vote was on an earlier version than the final text.",
+      "subjects": [
+        "SB 74 (2025-2026 Georgia Regular Session): Harmful Materials to Minors; exemption for libraries and librarians from the "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

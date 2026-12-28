@@ -826,6 +826,32 @@
           "sha256": "98c2ada75b0b8cb3156e79db3be087e0f10a754cd511a6a9783a9c7c8d8e898f"
         }
       }
+    },
+    {
+      "id": "b69126b9390150fa7ce0623054b195a0a8d0b94502e04dafea1297bf35e258fd",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280098062",
+      "date": "2025-05-29",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1395-2025",
+      "act": "yea",
+      "motion": "Accept Majority Ought Not To Pass Report RC #254",
+      "against_bill": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ME Senate, Accept Majority Ought Not To Pass Report RC #254, 2025-05-29: yea (tally 20–15); census gate: none. A Yea on this motion is a vote against the bill; a Nay is a vote for it.",
+      "subjects": [
+        "LD 1395 (2025-2026 Maine Regular Session): An Act Regarding Human Trafficking Prevention Instruction and Dissemination o"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
