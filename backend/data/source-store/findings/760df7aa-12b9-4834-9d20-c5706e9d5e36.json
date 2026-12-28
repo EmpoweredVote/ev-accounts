@@ -223,6 +223,31 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "23cd994cabe187c2752e4d9b99985a624bc28ef3f3e33755b2d97b6e800e0a0f",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025/1692/ByCategory",
+      "date": "2025-03-18",
+      "date_precision": "day",
+      "instrument_id": "FL-S-1692-2025",
+      "act": "nay",
+      "motion": "Senate Criminal Justice",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL Senate, Senate Criminal Justice, 2025-03-18: nay (tally 6–3); census gate: none. A committee vote, not a vote of the full chamber.",
+      "subjects": [
+        "objections to school materials, including library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on file (education-library-books step 25)",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
