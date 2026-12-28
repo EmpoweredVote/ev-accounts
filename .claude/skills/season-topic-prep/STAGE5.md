@@ -1564,6 +1564,11 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    starts; the text comes from the Legislature's bulk file. Fossil-fuels step 49 fetched one such page by mistake.
    (k) **A stored U.S. Senate vote can be older than the official record.** A senator may change a vote days later (vote 28 of 2012-03-08
    was changed on 2012-03-13). Before such a vote decides anything, compare it with the senate.gov XML of the roll call.
+   (l) **`page save` says "not readable" for an archived copy: that is a refusal, not a fault of the archive.** A copy answers to the robots
+   file of the site it came from, and an old site that no longer answers stays closed. Do not fetch the copy with curl. List it for a
+   session with a person present. Fossil-fuels step 50 fetched one such page by mistake.
+   (m) **Take our own header lines off a page a person saved** ("Opened: ..., <name> present") before it goes into `<batch>/pages/`: the
+   evidence step copied that line, with a staff name, into a row meant for the draft (fossil-fuels step 50; caught before the write).
 1. **Draw the sample.** List the topic's own-words-only seats: codes with outcome `seated` and
    `evidence_basis: own-words`, and every seat at a level in the profile's `own_words_levels`. Hash a seed and record it in `stage5/blind-check/seed.txt` before you draw, as in
    Stage 1. Then draw at least 30, or every one if there are fewer. Record the drawn ids in the same file.
