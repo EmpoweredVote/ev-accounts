@@ -234,6 +234,13 @@ describe('a governor\'s signature on a saved official page', () => {
     expect(printsSignature(H5595.replace('Signed by', 'Returned by'), '2026-08-10')).toBe(false);
     expect(printsSignature(H5595.replace('Executive Signed', 'Senate Not signed'), '2026-08-10')).toBe(false);
   });
+  it("reads Utah's history row: the day, then Governor Signed", () => {
+    const HB374 = "3/14/2022 House/ to Governor Executive Branch - Governor 3/24/2022 Governor Signed Lieutenant Governor's office for filing";
+    expect(printsSignature(HB374, '2022-03-24')).toBe(true);
+    expect(printsSignature(HB374, '2022-03-14')).toBe(false);
+    expect(printsSignature(HB374.replace('Governor Signed', 'Governor Vetoed'), '2022-03-24')).toBe(false);
+    expect(printsSignature(HB374.replace('Governor Signed', 'Lieutenant Governor Signed'), '2022-03-24')).toBe(false);
+  });
   it.each([
     ['a governor of another state', { terms: [{ state: 'TX', start: '2019-01-07', end: null }] }, 'governor-then'],
     ['someone who took office later', { terms: [{ state: 'ID', start: '2024-03-28', end: null }] }, 'governor-then'],
