@@ -1492,49 +1492,6 @@
         "fetched_at": "2026-12-28T16:00:00.000Z",
         "method": "api"
       }
-    },
-    {
-      "id": "bb2e88080d59923ce1b09bbebe96255d0b7685d9971c9202020467fce1c4a877",
-      "kind": "own-words",
-      "url": "https://www.penbaypilot.com/node/258191",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "My view is that book-banning at any public library is wrong. It cuts off access to information, knowledge, and diverse experiences, and it restricts free thought—kind of the opposite of what learning is all about.",
-      "note": "Penbay Pilot candidate questionnaire, answer on book-banning in public school libraries.",
-      "subjects": [
-        "school library books",
-        "book bans"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "education-library-books Stage 5 step 17 search",
-        "fetched_at": "2026-12-28T08:46:51.194Z",
-        "method": "curl"
-      }
-    },
-    {
-      "id": "bbe015d2e858531d87ad3cb6ce1c951fefd02b74b552ec0dc000d21e0f1707a6",
-      "kind": "own-words",
-      "url": "https://www.penbaypilot.com/node/258191",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "I trust our educators and librarians to make informed decisions (in partnership with parents) and to recommend books that 1) are age-appropriate for each grade level, and 2) uphold the mission statements and core values that we’ve established for our schools.",
-      "note": "Penbay Pilot candidate questionnaire, same answer on school library books, librarians and parents.",
-      "subjects": [
-        "school library books",
-        "librarians",
-        "age limits"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "education-library-books Stage 5 step 17 search",
-        "fetched_at": "2026-12-28T08:46:51.194Z",
-        "method": "curl"
-      }
     }
   ],
   "searches": [
@@ -1617,7 +1574,7 @@
         "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
         "blocked: https://www.foxnews.com/media/library-attacked-community-carrying-harmful-book-opposing-trans-agenda-hate-speech (NOT OPENED bars Claude by name)"
       ],
-      "found": 2,
+      "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
     }

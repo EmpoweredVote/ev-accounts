@@ -1855,7 +1855,11 @@ cannot confirm (`below-threshold`), in this order:
      is read, and then only the matching lines are read; every picture is paid for in full. (Chris Andrews, 2026-12-26. It
      replaces the rule to keep a picture of each quote, made when pictures were the only record and showed headlines.)
    - Before leaving a page with words, check by script that each copied quote stands in the saved text, next to the speaker's
-     name or under the question it answers. A page with several people's answers needs the name above that answer, not only on the page (2026-12-28: a Virginia page, two candidates). A quote that fails this check stays off the voter page. Keep a picture as proof
+     name or under the question it answers. A page with several people's answers needs the name above that answer, not only on the page (2026-12-28: a Virginia page, two candidates).
+     🔴 Run `python3 -I scripts/stage5/name_on_page.py <quotes.json>` on every quote before the blind readers. It lists a quote whose
+     person is not on the page by first name and surname together, or is named only far below it. Open each page it lists: nicknames
+     and the Congressional Record ("Ms. CHU") are harmless. On 2026-12-28 five people held another person's words; two were in the
+     draft, both passed by two blind readers. A clean list is not proof: another name can stand between the person's and the quote. A quote that fails this check stays off the voter page. Keep a picture as proof
      only where the words are inside an image.
    - **Save the whole page, not only this topic's lines,** and add it to the store for all topics (`npm run page -- save --manifest`,
      [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages"). A questionnaire answers many topics: store each answer under its own.
