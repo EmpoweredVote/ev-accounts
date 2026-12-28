@@ -168,14 +168,21 @@ export function buildReviewRowForInsert(args: {
   };
 }
 
+/** DE-326: a dropped quote was never named, and 17 people had a position with no quote. A re-run of the same batch also prints this. */
+function warnNotStored(politicianId: string, topicId: string, url: string, index: number): void {
+  console.warn(`evidence NOT stored: politician ${politicianId}, topic ${topicId}, ${url} #${index}. A row with that page and index exists `
+    + '(this season, or an older one while the unique index has no season), or the season has no context row. Check that the season shows a quote.');
+}
+
 /**
- * Accumulate evidence for a (politician, topic) — upserts each snippet, deduped
- * by the unique index on (politician_id, topic_id, source_url, snippet_index).
+ * Accumulate evidence for a (politician, topic) — inserts each snippet once, deduped by the table's unique index.
  * Never deletes existing rows; safe to re-run with the same or updated batches.
  *
  * Returns the number of rows ACTUALLY inserted (sum of rowCount), which can be fewer than
- * `rows.length`: that unique index has no season column, so a snippet already stored for the
- * pair (from any earlier batch or season) is skipped by ON CONFLICT DO NOTHING.
+ * `rows.length`: a snippet already stored at that (page, snippet_index) is skipped by ON CONFLICT DO NOTHING, and each
+ * skip is logged. DE-326: until the migration that adds season_id to uq_pce_pol_topic_url_idx is applied, a row of an OLDER
+ * season also counts as "already stored", so the new season gets no quote. The inserts name no index on purpose: naming the
+ * old column list fails (42P10) once the index has a season, and naming the new one fails before.
  *
  * Pass `db` (a transaction client) to write inside the caller's transaction; defaults to pool.
  *
@@ -219,7 +226,7 @@ export async function accumulateEvidence(
          SELECT $1, $2, c.season_id, $3, $4, $5, $6${dated.vals}
            FROM inform.politician_context c
           WHERE c.politician_id = $1 AND c.topic_id = $2 AND c.season_id = $${params.length + 1}::uuid
-         ON CONFLICT (politician_id, topic_id, source_url, snippet_index) DO NOTHING`,
+         ON CONFLICT DO NOTHING`,
         [...params, opts.seasonId],
       )
       : await runner.query(
@@ -235,9 +242,10 @@ export async function accumulateEvidence(
         WHERE c.politician_id = $1 AND c.topic_id = $2
         ORDER BY s.number DESC
         LIMIT 1
-       ON CONFLICT (politician_id, topic_id, source_url, snippet_index) DO NOTHING`,
+       ON CONFLICT DO NOTHING`,
       params,
     );
+    if (res.rowCount === 0) warnNotStored(r.politician_id, r.topic_id, r.source_url, r.snippet_index);
     inserted += res.rowCount ?? 0;
   }
   return inserted;
@@ -960,18 +968,19 @@ export async function resolveResearchReview(
     for (const url of cleanedHumanVerifiedUrls) {
       if (draftSeasonId) {
         // A DRAFT-season row: the evidence attaches to that season's own context row.
-        await client.query(
+        const put = await client.query(
           `INSERT INTO inform.politician_context_evidence
              (politician_id, topic_id, season_id, source_url, snippet, snippet_index, batch_id)
            SELECT $1, $2, c.season_id, $3, $4, 0, $5
              FROM inform.politician_context c
             WHERE c.politician_id = $1 AND c.topic_id = $2 AND c.season_id = $6::uuid
-           ON CONFLICT (politician_id, topic_id, source_url, snippet_index) DO NOTHING`,
+           ON CONFLICT DO NOTHING`,
           [politicianId, topicId, url, humanSnippet.get(url), batchId, draftSeasonId],
         );
+        if (put.rowCount === 0) warnNotStored(politicianId, topicId, url, 0);
         continue;
       }
-      await client.query(
+      const put = await client.query(
         // Same season derivation as accumulateEvidence above.
         `INSERT INTO inform.politician_context_evidence
            (politician_id, topic_id, season_id, source_url, snippet, snippet_index, batch_id)
@@ -981,9 +990,10 @@ export async function resolveResearchReview(
           WHERE c.politician_id = $1 AND c.topic_id = $2
           ORDER BY s.number DESC
           LIMIT 1
-         ON CONFLICT (politician_id, topic_id, source_url, snippet_index) DO NOTHING`,
+         ON CONFLICT DO NOTHING`,
         [politicianId, topicId, url, humanSnippet.get(url), batchId],
       );
+      if (put.rowCount === 0) warnNotStored(politicianId, topicId, url, 0);
     }
 
     // I5: only a row still pending may be resolved. The status check above ran before this

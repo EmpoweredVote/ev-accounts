@@ -144,7 +144,7 @@ export interface ApplyRefreshArgs {
 /**
  * Write one refresh, in one transaction on `c`. Throws (after ROLLBACK) when the value, the stored reasoning or the
  * summary guard no longer match what was planned. Returns how many evidence rows were inserted (an insert can be
- * dropped by the unique index on (politician_id, topic_id, source_url, snippet_index), which has no season column).
+ * dropped by the table's unique index; accumulateEvidence names each one it did not store, DE-326).
  */
 export async function applyRefresh(c: Client, a: ApplyRefreshArgs): Promise<{ inserted: number; attempted: number }> {
   const { plan } = a;
