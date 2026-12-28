@@ -258,6 +258,13 @@ class T(unittest.TestCase):
         lost = self.file(w + f"pages/{name(self.u + '/lost')}.txt", '200\nA page the store never got.'); self.assertEqual(go(), 1, 'in the map, not in the store'); os.remove(lost)
         self.file(w + 'pages/' + 'ab' * 12 + '.txt', '200\nNot in the map.'); self.assertEqual(go(), 1)
 
+    def test_a_congressional_record_page_is_known_by_its_name(self):
+        """The same Record page fetched twice differs by a few bytes; 17 such files kept a topic's check red (2026-12-28)."""
+        import page_scan
+        u, d = 'govinfo.gov/content/pkg/CREC-2014-09-09/html/', 's3-prep-lamps/stage5/pages/'
+        known, other, plain = d + 'CREC-2014-09-09-pt1-PgS5409.htm', d + 'CREC-2014-09-09-pt1-PgS5410.htm', d + 'index.htm'
+        self.assertEqual(page_scan.mapped_copies(self.d, [known, other, plain], {u + 'CREC-2014-09-09-pt1-PgS5409.htm', 'a.org/index.htm'}), {known})
+
     def test_check_asks_for_its_own_topic_first(self):
         import page_scan, saved_pages; asked = []
         class S(ps.FolderStore):

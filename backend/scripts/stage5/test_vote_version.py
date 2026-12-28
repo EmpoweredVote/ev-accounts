@@ -31,3 +31,15 @@ def test_two_chambers_and_no_amendment_vote_on_file_is_only_a_possible_change():
 
 def test_a_single_chamber_is_never_flagged():
     assert v.moved(bill('enrolled', SD[0])) == []
+
+
+GA = bill('enrolled', ('2021-03-08', 'GA Senate', 'Passage By Substitute'), ('2022-03-25', 'GA House', 'Passage'), ('2022-03-30', 'GA Senate', 'Agree To House Substitute'))
+
+
+def test_a_person_who_voted_only_the_first_time_is_listed():
+    assert v.earlier_only(GA, {'a': {'2021-03-08'}, 'b': {'2021-03-08', '2022-03-30'}, 'c': {'2022-03-25'}, 'd': {'2022-03-30'}}) == [('GA Senate', '2021-03-08', '2022-03-30', ['a'])]
+
+
+def test_two_readings_in_one_chamber_are_the_same_text_for_this_check():
+    b = bill('enrolled', ('2023-02-08', 'SC House', '2nd reading'), ('2023-02-09', 'SC House', '3rd reading'), ('2023-05-01', 'SC Senate', '3rd reading'))
+    assert v.earlier_only(b, {'a': {'2023-02-08'}}) == []

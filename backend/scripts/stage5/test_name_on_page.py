@@ -36,3 +36,31 @@ def test_a_passage_that_is_not_in_the_file_is_never_a_pass():
 def test_the_question_a_guide_repeats_does_not_hide_the_answer():
     guide = 'Ann Bell Should books be limited? Yes. ' + 'More words here. ' * 60 + 'Mamie Locke, 69 Should books be limited? No. Allow librarians to do their jobs.'
     assert n.check('Mamie E. Locke', 'Should books be limited? No. Allow librarians to do their jobs.', guide)[0] is None
+
+
+RECORD = ("[[Page S2197]] Mr. SCHUMER. Very soon, Mr. President, AI will reshape life. I yield the floor.\n The ACTING PRESIDENT pro tempore. The majority "
+          "whip.\n Mr. DURBIN. Mr. President, I want to follow the remarks of the majority leader. These book bans are\n\n[[Page S2199]]\n\nan affront. "
+          "Ms. GARCIA of Texas. Mr. Speaker, we must put books over bans. Mr. McCONNELL. I object to the bill.")
+
+
+def test_the_record_words_of_the_next_speaker_are_not_this_persons():
+    words = 'These book bans are an affront.'
+    assert n.record_speaker('Chuck Schumer', words, RECORD) == ('WRONG SPEAKER', 'DURBIN')
+    assert n.record_speaker('Richard Durbin', words, RECORD)[0] is None
+    assert n.record_speaker('Chuck Schumer', 'AI will reshape life.', RECORD)[0] is None
+
+
+def test_the_record_prints_a_state_and_mixed_case_names():
+    assert n.record_speaker('Sylvia Garcia', 'we must put books over bans', RECORD)[0] is None
+    assert n.record_speaker('Mitch McConnell', 'I object to the bill.', RECORD)[0] is None
+    assert n.record_speaker('Sylvia Garcia', 'I object to the bill.', RECORD) == ('WRONG SPEAKER', 'McCONNELL')
+    assert n.record_speaker('Jenniffer González-Colón', 'secure our borders', 'Mr. KATKO. I yield. Miss GONZÁLEZ-COLÓN of Puerto Rico. Let us secure our borders.')[0] is None
+    assert n.record_speaker('Sylvia Garcia', 'words that are not there', RECORD)[0] == 'NO QUOTE'
+
+
+def test_main_uses_the_speaker_check_on_a_record_page(tmp_path, capsys):
+    import json
+    page = tmp_path / 'p.htm'; page.write_text(RECORD); quotes = tmp_path / 'q.json'
+    quotes.write_text(json.dumps([{'name': 'Chuck Schumer', 'passage': 'These book bans are an affront.', 'file': str(page), 'url': 'https://www.govinfo.gov/content/pkg/CREC-2023-06-22/html/x.htm'}]))
+    assert n.main([str(quotes)]) == 1
+    assert 'WRONG SPEAKER\tChuck Schumer\tDURBIN' in capsys.readouterr().out

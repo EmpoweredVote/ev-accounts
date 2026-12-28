@@ -42,9 +42,11 @@ def topic_files(research, topic):
 
 def mapped_copies(research, rels, keys):
     """The files of `rels` that are working copies: a search script writes pages/<first 24 of sha256(address)>.txt from a saved page and
-    lists the addresses in pagemap.json beside that folder. Known only when the store has that very address."""
-    maps, out = {}, set()
+    lists the addresses in pagemap.json beside that folder. Known only when the store has that very address. A Congressional Record page
+    keeps its own name (CREC-2014-09-09-pt1-PgS5409.htm), which no other page has: known when the store has a page of that name."""
+    maps, out = {}, set(); record = {k.rsplit('/', 1)[-1] for k in keys if '/CREC-' in k}
     for rel in rels:
+        if os.path.basename(rel) in record: out.add(rel); continue
         top = os.path.dirname(os.path.dirname(rel))
         if top not in maps:
             try:
