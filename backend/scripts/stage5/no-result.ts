@@ -13,6 +13,7 @@
  *   searched   the store records a search of their own words for this topic and season, and no reason is on file
  *   unsearched no search, no reason
  * --tracker writes everybody without a result who was searched, for the tracker page ("searched, result not written yet").
+ * It keeps the people the file already names who still have no result: older searches are not all in the store.
  * Reads the database and the store. Exit 0: everybody is leaving or has a reason. Exit 1: the others are named. Exit 2: nothing checked.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -39,6 +40,12 @@ export function groupOf(p: { lost: boolean; reason: string | undefined; searched
   if (p.reason) return 'reason';
   if (p.lost) return 'leaving';
   return p.searched ? 'searched' : 'unsearched';
+}
+
+/** Who the tracker page may call searched: today's searched people, and those its file already names who still have no result. */
+export function trackerIds(left: { politician_id: string; searched: boolean }[], before: string[]): string[] {
+  const kept = new Set(before);
+  return left.filter((r) => r.searched || kept.has(r.politician_id)).map((r) => r.politician_id).sort();
 }
 
 export function parseReasons(text: string): Map<string, string> {
@@ -85,7 +92,10 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   console.log(`${topic}: ${roster.length} on today's roster, ${left.length} without a result: ${n('leaving')} leaving, ${n('reason')} with a reason on file, ${n('searched')} searched without a reason, ${n('unsearched')} neither`);
   if (val('--out')) writeFileSync(val('--out')!, ['group\tpolitician_id\tname\toffice\tstate\tlevel\tsearched', ...left.map((r) => [r.group, r.politician_id, r.full_name, r.office ?? '', r.state ?? '', r.level, r.searched].join('\t'))].join('\n') + '\n');
   if (val('--tracker')) {
-    writeFileSync(val('--tracker')!, JSON.stringify({ _readme: "Officials a finished search batch covered, from the source store. Only these may be called 'searched' on the page; anyone else without a result is 'no result yet'.", asOf: new Date().toISOString().slice(0, 10), ids: left.filter((r) => r.searched).map((r) => r.politician_id).sort() }));
+    const file = val('--tracker')!, before: string[] = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')).ids ?? [] : [];
+    const ids = trackerIds(left, before);
+    console.log(`tracker: ${ids.length} searched without a result (${left.filter((r) => r.searched).length} from the store, the rest already in the file)`);
+    writeFileSync(file, JSON.stringify({ _readme: "Officials a finished search batch covered, from the source store. Only these may be called 'searched' on the page; anyone else without a result is 'no result yet'.", asOf: new Date().toISOString().slice(0, 10), ids }));
   }
   const open = left.filter((r) => r.group === 'searched' || r.group === 'unsearched');
   for (const r of open.slice(0, 40)) console.log(`  NO REASON  ${r.politician_id}  ${r.full_name} (${r.state ?? 'US'}, ${r.office ?? ''}) ${r.group}`);
