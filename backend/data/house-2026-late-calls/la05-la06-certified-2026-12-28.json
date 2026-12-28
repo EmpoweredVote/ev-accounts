@@ -1,0 +1,366 @@
+{
+  "read_on": "2026-12-28",
+  "used_by": "CC_0624",
+  "louisiana_secretary_of_state": {
+    "urls": [
+      "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/RacesCandidates_Multiparish.htm",
+      "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/Votes_Multiparish.htm",
+      "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261212/RacesCandidates_Multiparish.htm",
+      "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261212/Votes_Multiparish.htm"
+    ],
+    "official_flag": "ElectionDates.htm carries ResultsOfficial = 1 for both 11/03/2026 and 12/12/2026",
+    "november_3": [
+      {
+        "raceID": "70199",
+        "title": "U. S. Representative -- 5th Congressional District",
+        "precincts": "791 of 791",
+        "candidates": [
+          {
+            "name": "Stewart Cathey, Jr. (REP)",
+            "votes": 28168,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "Misti Cordell (REP)",
+            "votes": 33371,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "Oscar \"Omar\" Dantzler (REP)",
+            "votes": 2233,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "Michael Echols (REP)",
+            "votes": 32905,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "\"Gabe\" Firment (REP)",
+            "votes": 39126,
+            "outcome": "Runoff"
+          },
+          {
+            "name": "Austin Magee (REP)",
+            "votes": 7910,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "Dan McKay (DEM)",
+            "votes": 16051,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "Patricia \"Pat\" Moore (DEM)",
+            "votes": 40786,
+            "outcome": "Runoff"
+          },
+          {
+            "name": "Antonio Wilson (DEM)",
+            "votes": 27373,
+            "outcome": "Defeated"
+          }
+        ]
+      },
+      {
+        "raceID": "70200",
+        "title": "U. S. Representative -- 6th Congressional District",
+        "precincts": "541 of 541",
+        "candidates": [
+          {
+            "name": "Monique Appeaning (REP)",
+            "votes": 8139,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "Chauna Banks (DEM)",
+            "votes": 51004,
+            "outcome": "Runoff"
+          },
+          {
+            "name": "Rufus Craig (LBT)",
+            "votes": 3478,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "Larry Davis III (REP)",
+            "votes": 11388,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "\"Rick\" Edmonds (REP)",
+            "votes": 49420,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "Patrick \"Pat\" Forbes (DEM)",
+            "votes": 23869,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "Lindsay \"Rubia\" Garcia (DEM)",
+            "votes": 33632,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "Michael Mebruer (REP)",
+            "votes": 3167,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "Blake Miguez (REP)",
+            "votes": 50376,
+            "outcome": "Runoff"
+          },
+          {
+            "name": "Stephen Wagley (REP)",
+            "votes": 28239,
+            "outcome": "Defeated"
+          }
+        ]
+      }
+    ],
+    "december_12_runoff": [
+      {
+        "raceID": "71423",
+        "title": "U. S. Representative -- 5th Congressional District",
+        "precincts": "791 of 791",
+        "candidates": [
+          {
+            "name": "\"Gabe\" Firment (REP)",
+            "votes": 83500,
+            "outcome": "Elected"
+          },
+          {
+            "name": "Patricia \"Pat\" Moore (DEM)",
+            "votes": 60719,
+            "outcome": "Defeated"
+          }
+        ]
+      },
+      {
+        "raceID": "71424",
+        "title": "U. S. Representative -- 6th Congressional District",
+        "precincts": "541 of 541",
+        "candidates": [
+          {
+            "name": "Chauna Banks (DEM)",
+            "votes": 62126,
+            "outcome": "Defeated"
+          },
+          {
+            "name": "Blake Miguez (REP)",
+            "votes": 80176,
+            "outcome": "Elected"
+          }
+        ]
+      }
+    ]
+  },
+  "ap": {
+    "url": "https://interactives.apelections.org/election-results/data-live/{2026-11-03,2026-12-12}/results/national/{metadata,progress}.json",
+    "november_3": [
+      {
+        "raceID": "20261103LA20560",
+        "tabulationStatus": "Vote Certified",
+        "raceCallStatus": "Runoff",
+        "isCertified": true,
+        "resultsType": "certified",
+        "lastUpdated": "2026-11-25T16:47:48.700000Z",
+        "candidates": [
+          {
+            "candidateID": "72453",
+            "name": "Patricia Moore",
+            "voteCount": 40786,
+            "votePct": 17.89,
+            "winner": "R",
+            "calledAt": "2026-11-04T05:46:10.665Z"
+          },
+          {
+            "candidateID": "72460",
+            "name": "Gabe Firment",
+            "voteCount": 39126,
+            "votePct": 17.17,
+            "winner": "R",
+            "calledAt": "2026-11-04T05:46:26.772Z"
+          },
+          {
+            "candidateID": "172911",
+            "name": "Misti Cordell",
+            "voteCount": 33371,
+            "votePct": 14.64
+          },
+          {
+            "candidateID": "178736",
+            "name": "Michael Echols",
+            "voteCount": 32905,
+            "votePct": 14.44
+          },
+          {
+            "candidateID": "72421",
+            "name": "Stewart Cathey",
+            "voteCount": 28168,
+            "votePct": 12.36
+          },
+          {
+            "candidateID": "178737",
+            "name": "Antonio Wilson",
+            "voteCount": 27373,
+            "votePct": 12.01
+          },
+          {
+            "candidateID": "172909",
+            "name": "Dan McKay",
+            "voteCount": 16051,
+            "votePct": 7.04
+          },
+          {
+            "candidateID": "172912",
+            "name": "Austin Magee",
+            "voteCount": 7910,
+            "votePct": 3.47
+          },
+          {
+            "candidateID": "67930",
+            "name": "Oscar Dantzler",
+            "voteCount": 2233,
+            "votePct": 0.98
+          }
+        ]
+      },
+      {
+        "raceID": "20261103LA20561",
+        "tabulationStatus": "Vote Certified",
+        "raceCallStatus": "Runoff",
+        "isCertified": true,
+        "resultsType": "certified",
+        "lastUpdated": "2026-11-25T16:47:47.968000Z",
+        "candidates": [
+          {
+            "candidateID": "72526",
+            "name": "Chauna Banks",
+            "voteCount": 51004,
+            "votePct": 19.41,
+            "winner": "R",
+            "calledAt": "2026-11-09T19:07:12.152Z"
+          },
+          {
+            "candidateID": "72403",
+            "name": "Blake Miguez",
+            "voteCount": 50376,
+            "votePct": 19.18,
+            "winner": "R",
+            "calledAt": "2026-11-09T19:07:32.705Z"
+          },
+          {
+            "candidateID": "72378",
+            "name": "Rick Edmonds",
+            "voteCount": 49420,
+            "votePct": 18.81
+          },
+          {
+            "candidateID": "172908",
+            "name": "Lindsay Garcia",
+            "voteCount": 33632,
+            "votePct": 12.8
+          },
+          {
+            "candidateID": "178739",
+            "name": "Stephen Wagley",
+            "voteCount": 28239,
+            "votePct": 10.75
+          },
+          {
+            "candidateID": "178738",
+            "name": "Patrick Forbes",
+            "voteCount": 23869,
+            "votePct": 9.09
+          },
+          {
+            "candidateID": "172915",
+            "name": "Larry Davis",
+            "voteCount": 11388,
+            "votePct": 4.33
+          },
+          {
+            "candidateID": "72537",
+            "name": "Monique Appeaning",
+            "voteCount": 8139,
+            "votePct": 3.1
+          },
+          {
+            "candidateID": "50640",
+            "name": "Rufus Craig",
+            "voteCount": 3478,
+            "votePct": 1.32
+          },
+          {
+            "candidateID": "172913",
+            "name": "Michael Mebruer",
+            "voteCount": 3167,
+            "votePct": 1.21
+          }
+        ]
+      }
+    ],
+    "december_12_runoff": [
+      {
+        "raceID": "20261212LA85224",
+        "tabulationStatus": "Vote Certified",
+        "raceCallStatus": "Called",
+        "isCertified": true,
+        "resultsType": "certified",
+        "lastUpdated": "2026-12-28T16:20:55.172000Z",
+        "candidates": [
+          {
+            "candidateID": "72460",
+            "name": "Gabe Firment",
+            "voteCount": 83500,
+            "votePct": 57.9,
+            "winner": "X",
+            "calledAt": "2026-12-13T03:03:09.804Z"
+          },
+          {
+            "candidateID": "72453",
+            "name": "Patricia Moore",
+            "voteCount": 60719,
+            "votePct": 42.1
+          }
+        ]
+      },
+      {
+        "raceID": "20261212LA85225",
+        "tabulationStatus": "Vote Certified",
+        "raceCallStatus": "Called",
+        "isCertified": true,
+        "resultsType": "certified",
+        "lastUpdated": "2026-12-28T16:20:55.201000Z",
+        "candidates": [
+          {
+            "candidateID": "72403",
+            "name": "Blake Miguez",
+            "voteCount": 80176,
+            "votePct": 56.34,
+            "winner": "X",
+            "calledAt": "2026-12-13T03:09:29.271Z"
+          },
+          {
+            "candidateID": "72526",
+            "name": "Chauna Banks",
+            "voteCount": 62126,
+            "votePct": 43.66
+          }
+        ]
+      }
+    ]
+  },
+  "house_clerk": {
+    "member_list": "https://clerk.house.gov/xml/lists/MemberData.xml, published 2026-12-03: LA05 Letlow, LA06 Fields",
+    "vacancies": "https://clerk.house.gov/Members/ViewVacancies, read 2026-12-28: no Louisiana vacancy"
+  },
+  "press": [
+    "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment",
+    "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/"
+  ],
+  "not_established": "No election contest was found in a news search; court records were not checked. No source read gives the day Cleo Fields takes the state Senate seat won on 2026-12-12."
+}
