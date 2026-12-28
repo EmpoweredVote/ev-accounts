@@ -1,6 +1,6 @@
 {
   "_comment": "Reviewed pairs for check-duplicate-people.mjs. The gate fails on any pair NOT listed here. Set verdict to different_people (quiet for ever) or same_person (needs a merge migration) and add a note naming the source you checked. \"unreviewed\" is the backlog and should only shrink. split = the seated row holds nothing while the same-named unseated row holds the compass answers or the candidacies (voter-visible harm).",
-  "_updated": "2026-12-06",
+  "_updated": "2026-12-28",
   "pairs": {
     "00482c08-b86e-4a7c-b5b8-27c9038f8fb5|f4f88028-b420-4279-be23-47de511ef541": {
       "names": "Cynthia Hernandez ~ Cynthia Hernandez",
@@ -141,6 +141,16 @@
       "split": false,
       "verdict": "different_people",
       "note": "Different people, 2026-11-29 (CC_0549 review). Warren County prosecuting attorney (CC_0545) and Union County council at-large (CC_0545): different counties."
+    },
+    "26931a0b-1fef-4e37-9d6a-ea5a1dfeb279|b7d0f3a2-5c41-4e8e-9a63-1f0c2d7e8a11": {
+      "names": "Mallory Cook ~ Mallory Cook",
+      "state": "me",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "DIFFERENT PEOPLE, recorded 2026-12-28 from the evidence in the CA_0819 header, which split them. 26931a0b is Mallory A. Cook, Maine House District 149, residence South Berwick, York County, on the South Berwick Town Council 2017-2026 (legislature.maine.gov/house/MemberProfiles/Details/3191). b7d0f3a2 is the Bangor School Committee member elected 2025-11-04, who \"has lived in Bangor for nine years\" (bangordailynews.com 2025-10-09). They were one row until CA_0819; do not merge them again."
     },
     "28a5f098-7f90-4fa9-af7e-c034d49cb538|8bfb459b-9823-4b0d-81f4-49cb97831a80": {
       "names": "Robert Garcia ~ Robert Garcia",
@@ -382,6 +392,16 @@
       "verdict": "different_people",
       "note": "Different people, 2026-12-05. 88216292 is Lynwood USD trustee Maria G. Lopez (mylusd.org: \"Maria G. Lopez - Vice President\"; RR/CC Nov 2024: \"*MARIA G. LÓPEZ ... Lynwood Unified\"). dd088bfc is Long Beach USD District 1 member Maria Isabel López (lbschools.net: \"Maria Isabel López serves District 1\"; RR/CC Nov 2022, LBUSD District 001: \"MARIA ISABEL LOPEZ ... LAKEWOOD, CA 90712\"). Different middle names, districts and elections."
     },
+    "8b253307-7d21-5a64-8660-ebf104ed0d95|9e65a60c-4016-44f5-a830-c8562f08a7ac": {
+      "names": "James Burns ~ James Mikell \"Mike\" Burns",
+      "state": "sc",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "DIFFERENT PEOPLE, checked 2026-12-06 against both SC Legislature member pages (fetched directly, not summarised). James Burns (8b253307, seated by CA_0546) is Senator, District 15 - York County: born March 29, 1983, car dealer, Rock Hill, Rock Hill School Board trustee, married Jennifer Wallace Burns, no prior House service (scstatehouse.gov/member.php?code=0230113610, sha256 5c8fea4b7bfc...). James Mikell \"Mike\" Burns (9e65a60c) is Representative, District 17 - Greenville County: born June 9, 1952 in Columbia, businessman, Tigerville, married Anne Marie Park, \"House of Representatives, March 12, 2013 - Present\" (scstatehouse.gov/member.php?code=0257954515, sha256 adc8f76518fc...). The House list for the 2027-2028 session still shows him in District 17. Nobody moved House -> Senate: no merge, and House 17 is not vacant."
+    },
     "949199d0-3c83-5f6f-9f1c-4401f6da5abd|db6db0c9-2eb5-474f-bb91-ca6ac9750dbf": {
       "names": "Elizabeth Jones ~ Elizabeth L Jones",
       "state": "in",
@@ -458,7 +478,7 @@
       "why": [
         "NAME_STATE"
       ],
-      "split": true,
+      "split": false,
       "verdict": "different_people",
       "note": "DIFFERENT PEOPLE, checked 2026-10-20 (CC_0269). Bill Brown is the elected Sheriff-Coroner of Santa Barbara County. William Brown Jr. is a candidate for California State Senate District 12 (Central Valley) created from the SOS certified general-election list. Geometry: Santa Barbara County against SD-12 returns ST_Intersects = TRUE but an area share of 0.0% -- they touch along a boundary line and share no territory; control SD-19 returns false/0.0%. A sheriff of a county that lies wholly outside the district is not that district's senate candidate, and the suffix on the candidate's name points the same way. NOTE THE TRAP: the boolean said yes, the area said no -- read the area share, never ST_Intersects alone."
     },
@@ -471,16 +491,6 @@
       "split": false,
       "verdict": "different_people",
       "note": "Different people, checked 2026-10-21. FEC H6CO06165 is CLARK, JASON, Republican, Colorado District 06, first filed 2026-06-13 (api.open.fec.gov/v1/candidate/H6CO06165). Jason Clark (d71c4160) is on the CO 2026 general ballot for U.S. Representative District 6 and holds the confirmed link. Lawrence Kyle Clark (ce8aef29, created by CC_0276) is on the same ballot for District 7; FEC has no Clark filing for CO-07. His fec_house link is a needs_research surname guess (score 0.6, written 2026-10-21 06:03) and is wrong: do not confirm it."
-    },
-    "8b253307-7d21-5a64-8660-ebf104ed0d95|9e65a60c-4016-44f5-a830-c8562f08a7ac": {
-      "names": "James Burns ~ James Mikell \"Mike\" Burns",
-      "state": "sc",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "different_people",
-      "note": "DIFFERENT PEOPLE, checked 2026-12-06 against both SC Legislature member pages (fetched directly, not summarised). James Burns (8b253307, seated by CA_0546) is Senator, District 15 - York County: born March 29, 1983, car dealer, Rock Hill, Rock Hill School Board trustee, married Jennifer Wallace Burns, no prior House service (scstatehouse.gov/member.php?code=0230113610, sha256 5c8fea4b7bfc...). James Mikell \"Mike\" Burns (9e65a60c) is Representative, District 17 - Greenville County: born June 9, 1952 in Columbia, businessman, Tigerville, married Anne Marie Park, \"House of Representatives, March 12, 2013 - Present\" (scstatehouse.gov/member.php?code=0257954515, sha256 adc8f76518fc...). The House list for the 2027-2028 session still shows him in District 17. Nobody moved House -> Senate: no merge, and House 17 is not vacant."
     }
   }
 }

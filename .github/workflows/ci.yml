@@ -524,6 +524,15 @@ jobs:
         env:
           BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
 
+      # --- duplicate pair decision -----------------------------------------------------------------
+      # A migration that lowers the duplicate-name guard records its pair in the reviewed list. The live
+      # check (`duplicate people`) cannot run on a PR, so CA_0819 went red only after merge.
+      - name: duplicate pair decisions
+        if: ${{ !cancelled() }}
+        run: node backend/scripts/check-duplicate-pair-decisions.mjs
+        env:
+          BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
+
       # --- cal-access predicate tripwire -----------------------------------------------------------
       # `confirm-cal-access.ts` matched Cal-Access committees on the LAST SPACE-DELIMITED TOKEN of
       # full_name, ignoring last_name: "Gracey Van Der Mark" -> "mark" claimed 391 committees. It was
