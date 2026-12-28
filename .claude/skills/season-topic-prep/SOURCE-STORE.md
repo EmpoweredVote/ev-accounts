@@ -207,7 +207,8 @@ a voter guide questionnaire asks about ten topics at once.
   left was, for 98 quotes of border-security (2026-12-27; no placement changed): words of the speaker left out without "[…]", or two
   passages in the wrong order (correct the passage to the page's words; the id changes, so carry it into the code files); a scanned
   PDF (read its pictures, save the text beside the PDF); a meeting page of our own (save the transcript from
-  accounts-api, `/api/meetings/<id>/transcript`, under the page's address); a page that refuses us (a person opens it).
+  accounts-api, `/api/meetings/<id>/transcript`, under the page's address); a page that refuses us (a person opens it;
+  pasting the text into the chat is enough, no download is needed: save it as a `.txt` with who opened it, through `save --manifest`).
 - **A page you saved in the browser is two files with one name:** `.html`, the whole page as it came (the proof), and `.txt`, its text with
   `Address:` and `Opened:` lines (for reading). For a PDF keep the PDF and the `.txt`. No screenshots: they cannot be
   searched and cost tokens at every look. Files stay in the topic's research folder, never in the repo: the repo is public,

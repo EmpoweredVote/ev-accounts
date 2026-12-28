@@ -1840,7 +1840,14 @@ cannot confirm (`below-threshold`), in this order:
      sentence the cited article left out.
    - Page gone or site expired: first look for the same title on the same site. A redesign moves every page at once: one member's site
      went from `/posts/` to `/media/press-releases/`, and all six cited pages were there (2026-12-27; one address had changed a letter
-     too, so read the site's own list). See the quoted words on the new page, then change the link. Not there: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that
+     too, so read the site's own list). See the quoted words on the new page, then change the link. Not there: try its archive.org copy once.
+     House sites have a title search: `/media/press-releases?title=<two or three words>`. In the new addresses "u-s" is "us" and
+     "gottheimers" is "gottheimer-s".
+     🔴 One dead link often means that the whole site moved: open the others. If so, search the findings of **every topic** for that site and move them all in one go. Asked
+     for 5 links, we found 12 more, one the only source of a placed person (2026-12-27). A new link gives an own-words finding or a record a new
+     id: carry it into `codes`, `codes-final` and `coded-summaries` of each topic, and change the draft's `sources` and stored quotes in
+     one transaction with an undo test. When no text changes, no batch and no text checks are needed.
+   - Page behind a sign-in: search once for the person's own words on a site that
      is free to read (an official's own news room first), before closing the row.
    - A blanket yes from the runner covers opening and reading. It never covers a name that is not on the paper.
 9. **Rows that ask to confirm a name.** Look in our own database first (`legislative_bill_cosponsors`,
