@@ -111,6 +111,9 @@ a jurisdiction; `steward who` runs on session start and shows every claim.
   this branch touched** (a whole-repo diff would report everyone else's merges); stash count
   unchanged (pass `STASH_BASELINE=<n>`; stashes are shared and usually someone else's); and
   nothing untracked that exists **nowhere else**.
+  - ⚠ **`content-differs` right after your PR merged can be another session's later edit of the same file.** Never force it.
+    In your own worktree run `git merge origin/master` and run the check again: if everything landed, it now exits 0
+    (2026-12-27, `SOURCE-STORE.md`). If it still differs, something did not land.
   - ⚠ **"Untracked count is zero" can never be true here** — every worktree carries
     `node_modules` and a `.env` copy. The check asks what the rule *means*: `node_modules` is
     regenerable, and a `.env` is a copy **only once it has been byte-compared**. An unverified

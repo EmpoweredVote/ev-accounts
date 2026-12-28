@@ -1238,6 +1238,13 @@ them, then code the person again or add the words to `seen_finding_ids`.
 none: two were dropped as "lead only", one waited for an older page, one was on no list. Look first for a second record of
 the same person: one of the four was already in the draft under the name with a first initial.
 
+🔴 **Then account for everybody without a result**: `npx tsx --env-file=.env scripts/stage5/no-result.ts --topic <key>
+--reasons <stage5>/no-result-reasons.tsv --out <tsv>`. It starts from today's roster, takes off the results and the people whose
+seat somebody else won, and names everyone left without a reason on file (one line each: the page we could not read, a court
+office, leaving). Never quote "N people have no result" from one step's list. Fossil fuels closed on "about 470"; the
+roster said 913, and ten who stay in office were on no list. Judged, nine of them got a result (2026-12-27). Run it
+**before** the working files go to private storage: the lists it needs had to be brought back.
+
 It also names the people who are coded but not in the draft. 🔴 **Before a topic closes, each of them needs a reason on
 file**: on the left-out list, or waiting for one named page. On abortion (2026-12-26), 14 people held for a former name,
 a bare surname or a closed old page had waited two days behind a count nobody opened. Six of them had also never been

@@ -1,0 +1,95 @@
+/**
+ * no-result: who on TODAY's roster has no result on a topic, and is there a reason on file for each of them? Run it before a
+ * topic closes (STAGE5 step 7). check-explained.ts starts from the people WITH a result or a code file, so it cannot see these.
+ *
+ *   npx tsx --env-file=.env scripts/stage5/no-result.ts --topic <key> [--reasons <tsv>] [--tracker <s3-tracker>/searched/<key>.json] [--out <tsv>]
+ *
+ * Fossil fuels, 2026-12-27: the notes said "about 470 people have no result"; the tracker page said 913. The 470 was one
+ * step's own list. Ten officials who stay in office were on no list; judged, eight got a result and a ninth soon after.
+ *
+ *   leaving    somebody else won the seat in the last 120 days, and this person won no seat: not written (ruling 2026-11-04)
+ *   reason     the reasons file has a line for the person: <politician_id> TAB <reason>. One line each; "a page we could not
+ *              read" names the page. An office the topic is not asked of (courts, education boards) is a reason too
+ *   searched   the store records a search of their own words for this topic and season, and no reason is on file
+ *   unsearched no search, no reason
+ * --tracker writes everybody without a result who was searched, for the tracker page ("searched, result not written yet").
+ * Reads the database and the store. Exit 0: everybody is leaving or has a reason. Exit 1: the others are named. Exit 2: nothing checked.
+ */
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+export type Group = 'leaving' | 'reason' | 'searched' | 'unsearched';
+export type Search = { topic_key?: string; season?: number; subjects?: string[] };
+
+/** A search of the person's own words. A look at roll calls or sponsor lists alone is not one. */
+export function ownWordsSearch(searches: Search[], topic: string, season: number): boolean {
+  return searches.some((s) => s.topic_key === topic && s.season === season
+    && !(s.subjects?.length && s.subjects.every((x) => x === 'roll calls' || x === 'sponsor lists')));
+}
+
+/** Seats somebody else took: as many winners on file as the race has seats, and none of them is the person. */
+export function seatLost(id: string, officeId: string | null, winners: { office_id: string; politician_id: string | null; seats: number }[], won: Set<string>): boolean {
+  if (won.has(id) || !officeId) return false;
+  const here = winners.filter((w) => w.office_id === officeId);
+  return here.length > 0 && here.length >= Math.max(1, ...here.map((w) => w.seats));
+}
+
+export function groupOf(p: { lost: boolean; reason: string | undefined; searched: boolean }): Group {
+  if (p.reason) return 'reason';
+  if (p.lost) return 'leaving';
+  return p.searched ? 'searched' : 'unsearched';
+}
+
+export function parseReasons(text: string): Map<string, string> {
+  const m = new Map<string, string>();
+  text.split('\n').forEach((l, i) => {
+    if (!l.trim() || l.startsWith('politician_id')) return;
+    const [id, ...rest] = l.split('\t');
+    const why = rest.join(' ').trim();
+    if (!/^[0-9a-f-]{36}$/.test(id) || !why) throw new Error(`reasons line ${i + 1}: needs a politician_id, a tab and a reason`);
+    m.set(id, why);
+  });
+  return m;
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const args = process.argv.slice(2), known = ['--topic', '--reasons', '--tracker', '--out'];
+  const val = (k: string) => { const i = args.indexOf(k); return i < 0 ? undefined : args[i + 1]; };
+  const bad = args.filter((a, i) => (i % 2 ? a.startsWith('--') : !known.includes(a)));
+  const topic = val('--topic');
+  if (bad.length || args.length % 2 || !topic) { console.error(`no-result.ts --topic <key> [--reasons <tsv>] [--tracker <json>] [--out <tsv>]${bad.length ? `; not understood: ${bad.join(' ')}` : ''}`); process.exit(2); }
+  const { topicId, draftSeasonId } = await import('./batch-db.js');
+  const { pool } = await import('../../src/lib/db.js');
+  const { loadRoster } = await import('../lib/stage5Roster.js');
+  const { storePaths } = await import('../lib/sourceStore.js');
+  const reasons = val('--reasons') ? parseReasons(readFileSync(val('--reasons')!, 'utf8')) : new Map<string, string>();
+  const seasonId = await draftSeasonId(), tid = await topicId(topic);
+  const season = Number(/\d+/.exec((await pool.query('select name from inform.seasons where id = $1', [seasonId])).rows[0]?.name ?? '')?.[0]);
+  const roster = await loadRoster((s: string, p?: unknown[]) => pool.query(s, p as never), topic, () => {});
+  const have = new Set((await pool.query('select politician_id::text p from inform.topic_research_outcomes where topic_id = $1 and season_id = $2', [tid, seasonId])).rows.map((r) => r.p as string));
+  const winners = (await pool.query(`select r.office_id::text office_id, rc.politician_id::text politician_id, coalesce(r.seats, 1)::int seats
+      from essentials.race_candidates rc join essentials.races r on r.id = rc.race_id join essentials.elections e on e.id = r.election_id
+     where rc.result = 'won' and e.election_type <> 'primary' and e.election_date <= current_date and e.election_date >= current_date - 120`)).rows;
+  await pool.end();
+  if (!roster.length || !have.size || !season) { console.error(`${topic}: roster ${roster.length}, results ${have.size}, season ${season}: nothing was checked`); process.exit(2); }
+  const won = new Set<string>(winners.filter((w) => w.politician_id).map((w) => w.politician_id));
+  const store = storePaths(join(fileURLToPath(new URL('../../', import.meta.url)), 'data', 'source-store'));
+  const left = roster.filter((r) => !have.has(r.politician_id)).map((r) => {
+    const f = store.findings(r.politician_id);
+    const searched = existsSync(f) && ownWordsSearch(JSON.parse(readFileSync(f, 'utf8')).searches ?? [], topic, season);
+    const lost = r.leaving === 'yes' || seatLost(r.politician_id, r.office_id, winners, won);
+    return { ...r, searched, group: groupOf({ lost, reason: reasons.get(r.politician_id), searched }) };
+  });
+  const n = (g: Group) => left.filter((r) => r.group === g).length;
+  console.log(`${topic}: ${roster.length} on today's roster, ${left.length} without a result: ${n('leaving')} leaving, ${n('reason')} with a reason on file, ${n('searched')} searched without a reason, ${n('unsearched')} neither`);
+  if (val('--out')) writeFileSync(val('--out')!, ['group\tpolitician_id\tname\toffice\tstate\tlevel\tsearched', ...left.map((r) => [r.group, r.politician_id, r.full_name, r.office ?? '', r.state ?? '', r.level, r.searched].join('\t'))].join('\n') + '\n');
+  if (val('--tracker')) {
+    writeFileSync(val('--tracker')!, JSON.stringify({ _readme: "Officials a finished search batch covered, from the source store. Only these may be called 'searched' on the page; anyone else without a result is 'no result yet'.", asOf: new Date().toISOString().slice(0, 10), ids: left.filter((r) => r.searched).map((r) => r.politician_id).sort() }));
+  }
+  const open = left.filter((r) => r.group === 'searched' || r.group === 'unsearched');
+  for (const r of open.slice(0, 40)) console.log(`  NO REASON  ${r.politician_id}  ${r.full_name} (${r.state ?? 'US'}, ${r.office ?? ''}) ${r.group}`);
+  if (open.length > 40) console.log(`  and ${open.length - 40} more: --out <tsv> writes them all`);
+  console.log(open.length ? 'NOT DONE: give each of them a result or a reason' : 'OK: everybody without a result is leaving or has a reason');
+  process.exit(open.length ? 1 : 0);
+}
