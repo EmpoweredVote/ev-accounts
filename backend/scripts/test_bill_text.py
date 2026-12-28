@@ -1,6 +1,6 @@
 """Tests for bill_text.py: a folder store and a local web server, never production or a state site.
    python3 -I scripts/test_bill_text.py        (each test's defect was put in on purpose and seen failing, 2026-12-22)"""
-import http.server, json, os, sys, tempfile, threading, time, unittest
+import http.server, json, os, sys, tempfile, threading, time, unittest, unittest.mock
 
 os.environ['BILL_TEXT_RESEARCH'] = tempfile.mkdtemp()   # no datasets, no federal files: only what a test plants
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,10 +24,13 @@ PAGES = {
 }
 
 
+ROBOTS = {'body': 'User-agent: *\nDisallow: /private/\n'}
+
+
 class H(http.server.BaseHTTPRequestHandler):
     hits = []
     def do_GET(self):
-        if self.path == '/robots.txt': code, body = 200, 'User-agent: *\nDisallow: /private/\n'
+        if self.path == '/robots.txt': code, body = 200, ROBOTS['body']
         else: H.hits.append(self.path); time.sleep(.15); code, body = PAGES.get(self.path, (404, 'none'))
         b = body.encode(); self.send_response(code); self.send_header('Content-Type', 'text/plain' if 'robots' in self.path else 'text/html'); self.send_header('Content-Length', str(len(b))); self.end_headers(); self.wfile.write(b)
     def log_message(self, *a): pass
@@ -412,6 +415,17 @@ class T(unittest.TestCase):
         self.plant(cand('/private/x'))
         with self.assertRaisesRegex(bt.Stop, 'robots'): bt.get(self.s, self.ID)
         self.assertEqual(H.hits, [])
+
+    def test_a_site_that_bars_claude_by_name_is_not_asked(self):   # akleg.gov, 2026-12-27: open to everybody, closed to ClaudeBot; two Alaska bills were fetched
+        self.plant(cand('/plain'))
+        with unittest.mock.patch.dict(ROBOTS, body='User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nDisallow: /\n'), unittest.mock.patch.dict(bt._robots, clear=True):
+            with self.assertRaisesRegex(bt.Stop, 'robots.*Claude by name'): bt.get(self.s, self.ID)
+        self.assertEqual(H.hits, []); self.assertEqual(self.s.refusal(BASE + '/plain')['kind'], 'robots')
+
+    def test_a_site_that_bars_only_other_robots_is_asked(self):
+        self.plant(cand('/plain'))
+        with unittest.mock.patch.dict(ROBOTS, body='User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nDisallow: /\n'), unittest.mock.patch.dict(bt._robots, clear=True): bt.get(self.s, self.ID)
+        self.assertEqual(H.hits, ['/plain'])
 
     def test_pennsylvania_printings_go_by_printer_number(self):   # Open States lists the newest first, undated, all "Introduced" (2026-12-24)
         u = 'https://www.palegis.us/legislation/bills/text/PDF/2019/0/SB0694/PN'

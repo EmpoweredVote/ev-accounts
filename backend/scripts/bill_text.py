@@ -29,6 +29,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); BACKEND = os.path.dirname(HER
 sys.path[:0] = [os.path.join(HERE, 'stage5'), os.path.join(HERE, 'lib')]
 import bill_readers as br, marks_reach, official_text as ot  # noqa: E402
 import legiscan_counted as lc  # noqa: E402
+from page_store import robots_answer, robots_groups  # noqa: E402
 
 RESEARCH = os.environ.get('BILL_TEXT_RESEARCH') or os.path.expanduser('~/Documents/GitHub/.planning/research')
 DATASETS = [os.path.join(RESEARCH, 'legiscan-cache/datasets'), os.path.join(RESEARCH, 'legiscan-cache/datasets-openstates'), os.path.join(RESEARCH, 's3-prep-gun-policy/stage5/legiscan/ds')]
@@ -492,12 +493,17 @@ def http_get(url, extra_ok=()):
         code, eff = p.stdout.split(' ', 1); return int(code), open(t.name, 'rb').read(), eff
 
 
-def robots_ok(url):
+def robots_no(url):
+    """Why this address is closed to us, or None. Our own name, and Claude's: a file may let everybody in and shut ClaudeBot out
+    (akleg.gov, 2026-12-27: this tool had fetched two Alaska bills). The second reading is the one `npm run page` uses."""
     p = urllib.parse.urlsplit(url); root = f'{p.scheme}://{p.netloc}'
     if root not in _robots:
-        rp = urllib.robotparser.RobotFileParser(); code, body, _ = http_get(root + '/robots.txt')
-        rp.parse(body.decode('utf-8', 'replace').splitlines() if code == 200 and file_type(body) == 'txt' else []); _robots[root] = rp
-    return _robots[root].can_fetch(UA, url)
+        rp = urllib.robotparser.RobotFileParser(); code, body, _ = http_get(root + '/robots.txt'); ok = code == 200 and file_type(body) == 'txt'
+        rp.parse(body.decode('utf-8', 'replace').splitlines() if ok else [])
+        _robots[root] = rp, robots_groups('200', body.decode('utf-8', 'replace')) if ok else []
+    rp, groups = _robots[root]
+    if robots_answer(groups, url) == 'bars Claude by name': return f"{p.hostname}'s robots.txt bars Claude by name: open the page with a person present, then `put` the saved file"
+    return None if rp.can_fetch(UA, url) else f"{p.hostname}'s robots.txt does not allow this address"
 
 
 def fetch(c, t):
@@ -513,7 +519,7 @@ def fetch(c, t):
             r = subprocess.run(['npx', 'tsx', '--env-file=.env', 'scripts/stage5/iga-pdf.ts', url, o, f"{c['start']}{'ss' + c['special'] if c['special'] else ''}", f"{c['kind']}{c['number'].zfill(4)}"], cwd=BACKEND, capture_output=True, text=True)
             if r.returncode == 0: return open(o, 'rb').read(), 'state-api', 'MyIGA API', url
             raise Stop('Indiana API: ' + (r.stderr.strip().splitlines() or ['no answer'])[-1][:200] + '; nothing recorded')
-    if not robots_ok(url): raise Refusal('robots', f"{host}'s robots.txt does not allow this address")
+    if no := robots_no(url): raise Refusal('robots', no)
     code, body, eff = http_get(url)
     if code in (401, 403, 429, 451): raise Refusal('blocked', f'HTTP {code}')
     if code in (404, 410): raise Refusal('not-found', f'HTTP {code}')
