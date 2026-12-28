@@ -1,6 +1,29 @@
 {
   "politician_id": "fd95642a-669d-4f5e-afee-551cd2750fd0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d3c1e651840b2f41d414aed9d401c7368ab6fe532b64149dd075f23d59993236",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/160482",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "passage": "Para ordenar al Superintendente de la Policía de Puerto Rico a establecer un mecanismo de acceso limitado al Sistema REAL+ a favor del Departamento de Salud, con el único propósito de corroborar si un solicitante o poseedor de licencia de cannabis medicinal posee licencia de armas de fuego vigente; ordenar al Secretario de Salud a proveer a la Policía de Puerto Rico acceso limitado al Registro de Pacientes y Licencias de Cannabis Medicinal vigentes; disponer que dicho acceso será exclusivamente para fines de verificación previa a la expedición o renovación de licencias cuando las disposiciones legales resulten excluyentes entre sí; disponer para la protección de datos; y para otros fines relacionados.",
+      "instrument_id": "PR-RCC-294-2026",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Joint Resolution 294 (RCC 294), in the author list of the Legislature's bill site. What it does: The title says the police and the Health Department would share limited records, to check whether a person has both a medical cannabis license and a gun license.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -191,6 +214,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
     }
   ]
 }

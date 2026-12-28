@@ -1,6 +1,29 @@
 {
   "politician_id": "160666d9-6cb7-4732-9321-579b01ad7ce5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "395fe462b3bb2d6b150cbaff41fcc3feb0c499a9d407f52d7281360c40ad2dce",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/141404",
+      "date": "2022-05-27",
+      "date_precision": "day",
+      "passage": "El Elector que no muestre una identificación válida autorizada por esta Ley [votará en el colegio de “Añadidos a Mano”.] deberá acudir a la JIP o a las Oficinas que la Comisión indique para obtener su Tarjeta de Identificación Electoral.",
+      "instrument_id": "PR-PC-1379-2022",
+      "act": "sponsor",
+      "note": "Co-author of Puerto Rico House Bill 1379 (2021-2024): named as \"Fourquet Cordero\" on the cover page of the bill as filed on 2022-05-27; the Legislature's bill site lists only the first two authors and \"Miembros PPD\". What it does: It changes many parts of the election code. A voter without a valid ID would have to go and get an election ID card.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:40:00Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -191,6 +214,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter identification"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:40:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)"
     }
   ]
 }

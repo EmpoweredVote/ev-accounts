@@ -1,6 +1,28 @@
 {
   "politician_id": "27b019ff-125a-473c-9a64-40233ce81968",
-  "findings": [],
+  "findings": [
+    {
+      "id": "41a5f7d280b4dd20af27de2d8428d428d259db69520dfb7c5d7e749407a988b5",
+      "kind": "own-words",
+      "url": "https://riversiderecord.org/palm-desert-council-discusses-draft-ordinance-prohibiting-firearms-at-city-hall/",
+      "date": "2024-10-10",
+      "date_precision": "day",
+      "passage": "“In my opinion, if we pass this ordinance, it would have a negative or deleterious effect on law abiding citizens, because they’re the only ones who would honor this rule,” Trubee said. “You’re effectively disarming people who have gotten CCWs. “CCWs are not acquired in order for people to commit offensive acts, they’re typically acquired for people who want to have a form of self defense,” he continued. “And I believe that if we were to pass this ordinance, it would actually tip the scales in favor of people who would want to commit violent crimes.”",
+      "note": "Said as a Palm Desert council member at the council study session of 2024-10-10, on a draft city ordinance to prohibit possessing firearms at City Hall, including by people with permits to carry a concealed weapon (CCW). The city's own recording of the session holds the same words. The council did not go on with the draft.",
+      "subjects": [
+        "guns in city hall",
+        "concealed-carry permit holders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late-additions step 4, gun-policy",
+        "fetched_at": "2026-12-28T16:00:02Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -101,6 +123,19 @@
       "found": 0,
       "at": "2026-12-28T12:19:46.219Z",
       "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun ban at City Hall"
+      ],
+      "places": [
+        "one saved news page of 2024-10-21; council minutes and captions of the study sessions of 2024-09-12 and 2024-10-10; agendas of 156 council meetings from 2023 to 2026 (the draft did not come back)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:00:02Z",
+      "by": "late-additions step 4, gun-policy"
     }
   ]
 }

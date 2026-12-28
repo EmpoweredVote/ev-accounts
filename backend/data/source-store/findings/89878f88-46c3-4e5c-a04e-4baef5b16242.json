@@ -48,6 +48,50 @@
           "sha256": "a7e7a5f5466e31210d0da8ce41ac48dfb3662c56804c74146535d03797ad1de9"
         }
       }
+    },
+    {
+      "id": "7eacd7fcd46d053eccd3c0c86982510b91ac40fc06cac9f0f66c04e867b6bebe",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/141319",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "passage": "se le podrá expedir una licencia de armas sin necesidad de haber cumplido los veintiún (21) años de edad, siempre y cuando sea mayor de dieciocho (18) años y muestre documentación de ser integrante de dicho Negociado de la Policía o del Cuerpo de la Policía Municipal",
+      "instrument_id": "PR-PC-1355-2022",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 1355 (PC 1355), in the author list of the Legislature's bill site. What it does: Municipal police officers aged 18 to 20 could get a gun license.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a5ff59a6cc77d2140e3898ef34e8570e0af8fbc957c5f00e8156c6af81711195",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/145210",
+      "date": "2023-10-11",
+      "date_precision": "day",
+      "passage": "Será Elector de Puerto Rico toda persona extranjera domiciliada en Puerto Rico que tenga permiso de residencia legal permanente emitido por el gobierno de Estados Unidos de América [...] deberá presentar la tarjeta de residencia permanente emitida por el gobierno de Estados Unidos de América y se identificará como residente legal permanente",
+      "instrument_id": "PR-PC-1891-2023",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 1891 (PC 1891), in the author list of the Legislature's bill site. What it does: It lets lawful permanent residents who live in Puerto Rico register and vote, with their residence card as proof.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:25:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -227,6 +271,34 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter identification"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:25:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)"
     }
   ]
 }

@@ -43,6 +43,72 @@
         "fetched_at": "2026-12-25T00:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2bab2025ae1f692b23bd51f11e861fb74c3363f655ff75c46fac99e8ab5fef00",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/osl/SUTRA/anejos/140178/PC1084.docx",
+      "date": "2021-11-08",
+      "date_precision": "day",
+      "passage": "Artículo 5.- Prohibición de realizar un aborto cuando el latido cardiaco fetal es detectable Salvo cuando sea aplicable algunas de las excepciones establecidas en el Artículo 6 de esta Ley, se prohíbe a todo médico realizar o inducir un aborto a una mujer embarazada cuando este detecte el latido cardiaco fetal del no nacido, de conformidad con el examen requerido en el Artículo 4 de esta Ley, o cuando por cualquier razón el médico no realice dicho examen. Un médico no violenta las disposiciones de este Artículo si al momento del examen no detecta un latido cardiaco fetal. Artículo 6.- Excepciones Si al momento de realizar el examen requerido por Artículo 4 de esta Ley, el médico detecta un latido cardiaco fetal, no podrá realizar un aborto salvo en aquellas circunstancias en que este determine que, de conformidad con el estándar de la mejor práctica de la medicina, la continuación del embarazo representaría un peligro para la vida o la salud de la madre.",
+      "instrument_id": "PR-PC-1084-2021",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 1084 (PC 1084), in the author list of the Legislature's bill site. What it does: It bars a doctor from performing an abortion once a fetal heartbeat is detected. The one printed exception is danger to the life or health of the mother; there is none for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (abortion, 2026-12-28)",
+        "fetched_at": "2026-12-28T14:52:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "122091eadf7222edd125782f838a5828e9654cfadf243c431f148b7e06bbc634",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/141515",
+      "date": "2022-06-25",
+      "date_precision": "day",
+      "passage": "Por su parte, toda persona que permita, induzca o practique un aborto será sancionada con pena de reclusión por un término fijo de noventa y nueve (99) años. No incurrirá en responsabilidad penal la persona que cometa los actos mencionados en los párrafos anteriores, cuando concurran la totalidad de los siguientes requisitos: (a) La persona que comete dichos actos está autorizada para ejercer la medicina en Puerto Rico de conformidad con las disposiciones de la Ley Núm. 139 del 1 de agosto de 2018, según enmendada, conocida como “Ley de la Junta de Licenciamiento y Disciplina Médica” o cualquier otra ley que en el futuro se apruebe con el fin de regular la praactica de la medicina en la jurisdicción de Puerto Rico; (b) La persona que comete dichos actos posee una certificación como especialista en la rama de ginecología y obstetricia emitido por una autoridad competente; (c) Que, en efecto, el aborto sea la única alternativa para salvar la vida de la mujer embarazada debido a complicaciones físicas acaecidas durante el embarazo o condiciones físicas preexistentes, o debido a una enfermedad mental que represente un riesgo inminente para la vida de la mujer embarazada;",
+      "instrument_id": "PR-PC-1407-2022",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 1407 (PC 1407), in the author list of the Legislature's bill site. What it does: It sets a fixed 99-year prison sentence for abortion at any stage. The one printed exception is an abortion as the only way to save the life of the pregnant woman. It was filed and withdrawn by its author on the same day, 2022-06-25.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (abortion, 2026-12-28)",
+        "fetched_at": "2026-12-28T14:52:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8ca5a27047d79a47d285e9dd32a0abc3af2d5fb16300798b44deff5d2a74405c",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/155849",
+      "date": "2025-05-12",
+      "date_precision": "day",
+      "passage": "Para enmendar el Artículo 2.02 de la Ley 168-2019, según enmendada, conocida como “Ley de Armas de Puerto Rico de 2020”, a los fines de prohibir expresamente que las personas que solicitan licencias de armas tengan licencia de Cannabis Medicinal, requerir la presentación del resultado de una prueba de dopaje, establecer los procesos a seguir en caso de resultados positivos, requerir al Departamento de Salud que brinde acceso al Negociado de la Policía de Puerto Rico para que corroboren si un solicitante de licencia de armas mantiene una licencia de Cannabis Medicinal; y para otros fines relacionados.",
+      "instrument_id": "PR-PC-651-2025",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 651 (PC 651), in the author list of the Legislature's bill site. What it does: The title says that people with a medical cannabis license could not get a gun license, and that applicants would show a drug test.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -230,6 +296,34 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T14:52:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (abortion, 2026-12-28)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
     }
   ]
 }

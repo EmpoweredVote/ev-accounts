@@ -1,6 +1,29 @@
 {
   "politician_id": "7c7655bc-8d3a-48b5-b6f7-0d9ae5aabc50",
-  "findings": [],
+  "findings": [
+    {
+      "id": "48f1df1b307efee142628360c8c4086a73a198f4b42f4c018710a14bfb022f3b",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/161555",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "Para añadir un nuevo Artículo 6.25 y reenumerar los Artículos 6.25 y 6.26 como los Artículos 6.26 y 6.27 del Capítulo VI de la Ley Núm. 168-2019, según enmendada, conocida como “Ley de Armas de Puerto Rico de 2020” y para otros fines relacionados.",
+      "instrument_id": "PR-PC-1324-2026",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 1324 (PC 1324), in the author list of the Legislature's bill site. What it does: The title says it adds a new article to the gun law, and does not say what the article does.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -191,6 +214,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
     }
   ]
 }

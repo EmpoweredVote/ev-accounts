@@ -24,6 +24,28 @@
           "sha256": "4eaffd7550ddc01fc203960046cf65ef5d97933c44d7ebb7bf94fa3c135b91f8"
         }
       }
+    },
+    {
+      "id": "c5ebc8a80c8031f874b91c6997c478dd918ea5e7745edf111a35deea9592077a",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/137361",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "se autoriza a que mientras imparte el curso conducente a la certificación de uso y manejo, el instructor certificado pueda facilitar las armas y municiones registradas a su nombre a los peticionarios de una licencia de armas",
+      "instrument_id": "PR-PC-382-2021",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 382 (PC 382), in the author list of the Legislature's bill site. What it does: Many technical changes to the gun law; instructors could lend a gun to a license applicant during training.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -216,6 +238,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
     }
   ]
 }

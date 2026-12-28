@@ -1,6 +1,29 @@
 {
   "politician_id": "eff0e804-96bb-4cdc-b9cb-9534c6b59a95",
-  "findings": [],
+  "findings": [
+    {
+      "id": "17ef1e6f6701cf8174ee53e7f18133f5d60fd3c3435bcb63fdc61a5fd2ea546d",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/152906",
+      "date": "2025-01-13",
+      "date_precision": "day",
+      "passage": "Para enmendar el segundo párrafo del Artículo 2.1 de la Ley Núm. 54, de 15 de agosto de 1989, según enmendada, conocida como “Ley Para la Prevención e Intervención con la Violencia Doméstica”, a los fines de disponer que en los casos en que se verifique que contra el peticionado han sido expedidas dos o más órdenes de protección por violación a esta Ley, se anulará su licencia de poseer o portar cualquier arma de fuego y se prohibirá la posibilidad de una nueva expedición futura; y para otros fines relacionados.",
+      "instrument_id": "PR-PC-203-2025",
+      "act": "sponsor",
+      "note": "Author or co-author of Puerto Rico House Bill 203 (PC 203), in the author list of the Legislature's bill site. What it does: The title says that a person with two or more domestic violence protection orders against them would lose their gun license.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -191,6 +214,20 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
     }
   ]
 }
