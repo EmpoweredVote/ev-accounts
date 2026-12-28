@@ -167,6 +167,26 @@
           "sha256": "8267579b1f9d2b8848536439fa75ae11e473b33e12a0f16fb36f792dd6e0fbfe"
         }
       }
+    },
+    {
+      "id": "eb7dba37b1d0049328c7ecf3db712e8a1a7e28459d744b6c21f53143454f4326",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/cpac-panelist",
+      "date": "2021-02-26",
+      "date_precision": "day",
+      "passage": "The reason that people stormed the Capitol was because they felt hopeless because of a rigged election. That's where mobs happen,",
+      "note": "Said on a panel on mob violence at the Conservative Political Action Conference, as a former Speaker of the Oklahoma House, about January 6, 2021. Quoted in full by Raw Story.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 68, npm run page -- save",
+        "fetched_at": "2026-12-28T05:14:56.374Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
