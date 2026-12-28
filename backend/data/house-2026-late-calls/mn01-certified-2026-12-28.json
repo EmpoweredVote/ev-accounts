@@ -1,0 +1,34 @@
+{
+  "read_on": "2026-12-28",
+  "used_by": "CC_0623",
+  "minnesota_secretary_of_state": {
+    "url": "https://electionresultsfiles.sos.mn.gov/20261103/ushouse.txt",
+    "last_modified": "Wed, 09 Dec 2026 14:17:24 GMT",
+    "sha256": "22df06a31dfb5af66df5a405ce2373c9f6cefdeef130a5f901825d4246b89764",
+    "lines": [
+      "MN;;;0104;U.S. Representative District 1;1;0401;Jake Johnson;;;DFL;750;750;163154;49.99;326382",
+      "MN;;;0104;U.S. Representative District 1;1;0302;Brad Finstad;;;R;750;750;162837;49.89;326382",
+      "MN;;;0104;U.S. Representative District 1;1;9901;WRITE-IN;;;WI;750;750;391;0.12;326382"
+    ]
+  },
+  "ap": {
+    "url": "https://interactives.apelections.org/election-results/data-live/2026-11-03/results/national/{metadata,progress}.json",
+    "raceID": "20261103MN24007",
+    "tabulationStatus": "Vote Certified",
+    "raceCallStatus": "Called",
+    "isCertified": true,
+    "resultsType": "certified",
+    "lastUpdated": "2026-12-09T21:09:28.611000Z",
+    "candidates": [
+      { "candidateID": "177170", "name": "Jake Johnson", "voteCount": 163154, "votePct": 49.99, "winner": "X", "calledAt": "2026-12-04T00:54:52.133Z" },
+      { "candidateID": "55192", "name": "Brad Finstad", "voteCount": 162837, "votePct": 49.89, "incumbent": true },
+      { "candidateID": "100008", "name": "Total Write-ins", "voteCount": 391, "votePct": 0.12 }
+    ]
+  },
+  "press": [
+    "https://www.fox9.com/news/minnesotas-1st-congressional-district-finstad-concedes-paving-way-johnson-victory-dec-8-2026",
+    "https://minneapolimedia.town.news/g/coon-rapids-mn/n/400429/minneapolimedia-news-minnesota-certifies-closely-contested-election",
+    "https://www.kttc.com/2026/12/04/olmsted-county-accounts-largest-vote-change-first-district-recount/"
+  ],
+  "not_read": "The Secretary of State's website (www.sos.mn.gov) served a captcha, so its own notice of the 2026-12-08 State Canvassing Board meeting was not opened."
+}
