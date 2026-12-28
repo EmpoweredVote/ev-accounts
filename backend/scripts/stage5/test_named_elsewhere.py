@@ -52,6 +52,26 @@ class NamedElsewhere(unittest.TestCase):
             os.makedirs(d + '/empty')
             self.assertNotEqual(0, run(d + '/empty').returncode)
 
+    def test_a_nickname_on_a_page_opened_for_the_person(self):
+        # library books, 2026-12-28: our list had the full first name, the page the search had opened had the nickname
+        text = 'x ' * 300 + 'Answers from Bill Example 1. homeless people. Answers from Thu Nguyen homeless'
+        self.assertEqual({}, look(text, ['William A. Example']))
+        self.assertIn('Bill Example', ne.surname_hits(ne.plain(text), W, 'William A. Example', 4500)[0][1])
+        self.assertEqual([], ne.surname_hits(ne.plain(text), W, 'Ann Exam', 4500))
+
+    def test_command_reads_the_opened_pages_for_the_surname(self):
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(d + '/r/t/pages')
+            with open(d + '/r/t/pages/a.txt', 'w') as f: f.write('Answers from Bill Example: homeless')
+            with open(d + '/p.tsv', 'w') as f: f.write('politician_id\tfull_name\n1\tWilliam A. Example\n')
+            for name, page in (('good', 't/pages/a.txt'), ('gone', 't/pages/none.txt')):
+                with open(f'{d}/{name}.tsv', 'w') as f: f.write(f'politician_id\tfile\n1\t{page}\n')
+            run = lambda o: subprocess.run([sys.executable, HERE + '/named_elsewhere.py', '--words', 'homeless', '--people', d + '/p.tsv',
+                                            '--opened', o, '--research', d + '/r', '--out', d + '/o.json'], capture_output=True, text=True)
+            self.assertEqual(0, run(d + '/good.tsv').returncode)
+            with open(d + '/o.json') as f: self.assertEqual([('1', True)], [(x['politician_id'], x['surname_only']) for x in json.load(f)])
+            self.assertNotEqual(0, run(d + '/gone.tsv').returncode)
+
 
 if __name__ == '__main__':
     unittest.main()
