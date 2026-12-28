@@ -1253,6 +1253,48 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "46def33be4c52655b8c78d4fec6c9b266d6ae01afbaf572dda52143b1e4cf9a9",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280098539&chamber=Senate&serialnumber=637",
+      "date": "2025-06-18",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "LD 1666 (2025), Maine: Senate enactment",
+      "note": "Passed the Senate 21 to 14. The bill puts ranked-choice voting in general and special elections for governor, state senator and state representative.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c7e954df65d4d1485ebbb5d22f03477b4b4a54d8fe5747c1af41972d70edc08e",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280078265&chamber=Senate&serialnumber=229",
+      "date": "2021-06-07",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "LD 202 (2021), Maine: Senate vote to accept the committee report \"ought to pass as amended\"",
+      "note": "Accepted 21 to 12. The amendment to the state constitution says votes \"must involve in any election involving 3 or more candidates the ranking of candidates in order of preference\", for governor and the state legislature.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.048Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1382,6 +1424,20 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:27:34.048Z",
+      "by": "source-collector"
     }
   ]
 }

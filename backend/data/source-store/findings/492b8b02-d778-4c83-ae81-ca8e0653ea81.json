@@ -141,7 +141,35 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-24T23:43:57.494Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f7f94be00ea3a30aabc01c15875ef9393b43c9d85a6a04c48a6137f703515e88",
+          "sha256": "f7f94be00ea3a30aabc01c15875ef9393b43c9d85a6a04c48a6137f703515e88"
+        }
+      }
+    },
+    {
+      "id": "607af42cf5a01333463963af50e2cb853689a84ee2c08e4f10cb85dad033b0aa",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/lora-wondolowski-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Would you support legislation to allow cities and towns to adopt ranked choice voting in local elections? YES",
+      "note": "Answer in the written 2026 candidate questionnaire of Progressive Massachusetts, as a candidate for the state legislature. The passage holds the printed question and the answer, YES.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.045Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f7f94be00ea3a30aabc01c15875ef9393b43c9d85a6a04c48a6137f703515e88",
+          "sha256": "f7f94be00ea3a30aabc01c15875ef9393b43c9d85a6a04c48a6137f703515e88"
+        }
       }
     }
   ],
@@ -271,6 +299,20 @@
       "found": 1,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.045Z",
+      "by": "source-collector"
     }
   ]
 }

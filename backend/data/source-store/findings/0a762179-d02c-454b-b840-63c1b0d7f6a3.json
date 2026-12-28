@@ -73,6 +73,30 @@
           "sha256": "704c28231f4189bfe70fddf94f65351f585ebacdaf027e71c8f2986545e6f53c"
         }
       }
+    },
+    {
+      "id": "55965905b0da95628d50baf6787288e9a28eced1a67bd05305d8007bedbe740a",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/georgia-secretary-of-state-democrats-atlanta-press-club-debate-wpzwkv/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I'm in favor of ranked choice voting for the economics of it. I believe there's fairness in it",
+      "note": "Primary debate of the Atlanta Press Club as a candidate for secretary of state, from the transcript. The moderator, not Reynolds, asked: \"would you support, oppose or remain neutral on extending ranked choice voting to municipal or statewide elections?\"",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6c4198cb6e4746dcb7a5422905ceaad4160c91e94c9449e7fc027401b74278ff",
+          "sha256": "6c4198cb6e4746dcb7a5422905ceaad4160c91e94c9449e7fc027401b74278ff"
+        }
+      }
     }
   ],
   "searches": [
@@ -227,6 +251,20 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
     }
   ]
 }

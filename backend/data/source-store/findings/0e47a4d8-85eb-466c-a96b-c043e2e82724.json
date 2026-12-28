@@ -144,6 +144,30 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "700fb0d2698b78d06df4c1129701ac3fff99d5d2021eeb4b2f43a5370f375db9",
+      "kind": "own-words",
+      "url": "https://rankmivote.org/supporters/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Ranked Choice Voting is a more democratic way of voting that gives meaningful choices to voters, increases turnout in elections, and encourages collaboration and consensus over pointing fingers and passing blame.",
+      "note": "Statement on the website of a group that asks for ranked-choice voting in Michigan. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9224a3c491a5010934b8c55403680a23a43c531f65d75570f7026c56743bc0b7",
+          "sha256": "9224a3c491a5010934b8c55403680a23a43c531f65d75570f7026c56743bc0b7"
+        }
+      }
     }
   ],
   "searches": [
@@ -267,6 +291,20 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
     }
   ]
 }

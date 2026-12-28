@@ -5391,6 +5391,48 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "d47f596ee22f65a45469b25128564d03003fd28161a72d474a6737602aca5624",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/SB1288/id/561009",
+      "date": "2016-08-24",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 1288 (2016), California: Senate concurrence",
+      "note": "Passed the Senate 26 to 12. The bill would let cities, counties and school bodies adopt ranked-choice voting with the approval of their voters. The bill says: \"A municipal legislative body may submit to the registered voters an ordinance providing for the election of an officer of the city by ranked choice voting.\"",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "908654241baf2dd7fa8654f860f02db778ca41b60857af4ef4fc4c87dc587304",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/SB212/id/892926",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 212 (2019), California: Senate concurrence",
+      "note": "Passed the Senate 29 to 9. The bill would let cities, counties and school bodies adopt ranked-choice voting with the approval of their voters. The bill says: \"A municipal legislative body may submit to the registered voters an ordinance providing for the election of an officer of the city by ranked choice voting.\"",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -5534,6 +5576,20 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
     }
   ]
 }

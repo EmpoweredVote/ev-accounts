@@ -429,6 +429,27 @@
         "fetched_at": "2026-12-24T05:37:09.622Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "77ac4b0fcbe031e1531f598013a582f2b14ba8448b52f77d39b2562a7fddcbad",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb63/votes",
+      "date": "2026-02-25",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Senate Bill 63 (2025), Ohio: House passage",
+      "note": "Passed the House 65 to 27. A vote against a ban. The bill says: \"Except as otherwise permitted under Article X or Article XVIII, Ohio Constitution, no election shall be conducted in this state\" using ranked-choice voting; it also holds back state money from places that use it.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -547,6 +568,20 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -165,7 +165,107 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-24T23:42:51.844Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0ac6aa1b8cf8837f3d3cb27cc58e007d5c67af603c521b138853a3810c8a9a43",
+          "sha256": "0ac6aa1b8cf8837f3d3cb27cc58e007d5c67af603c521b138853a3810c8a9a43"
+        }
+      }
+    },
+    {
+      "id": "978925a692b03dee68980bee57c235c0dc5059faee027e670588f239f289beb0",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/persis-yu-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Would you support legislation to allow cities and towns to adopt ranked choice voting in local elections? YES",
+      "note": "Answer in the written 2026 candidate questionnaire of Progressive Massachusetts, as a candidate for the state legislature. The passage holds the printed question and the answer, YES.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0ac6aa1b8cf8837f3d3cb27cc58e007d5c67af603c521b138853a3810c8a9a43",
+          "sha256": "0ac6aa1b8cf8837f3d3cb27cc58e007d5c67af603c521b138853a3810c8a9a43"
+        }
+      }
+    },
+    {
+      "id": "b8478c23f210f3d3c96d14df1b1cd13561a1e27fa56ce438fec8c81edb319db2",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/persis-yu-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Work to bring ranked choice voting to communities across Massachusetts to end the problem of vote splitting, and ensure that our elected officials truly reflect the vibrancy and diversity of our community",
+      "note": "Same questionnaire, in the list of what the candidate will do as a senator.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0ac6aa1b8cf8837f3d3cb27cc58e007d5c67af603c521b138853a3810c8a9a43",
+          "sha256": "0ac6aa1b8cf8837f3d3cb27cc58e007d5c67af603c521b138853a3810c8a9a43"
+        }
+      }
+    },
+    {
+      "id": "33fb61f2586dced246846f408ab90ed3254f86a9974232f2e147bbba6b92a5c5",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/persis-yu-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "This is why I have been a long-time supporter of election reforms such as ranked choice voting and public campaign financing.",
+      "note": "Same questionnaire, on challenging incumbents.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0ac6aa1b8cf8837f3d3cb27cc58e007d5c67af603c521b138853a3810c8a9a43",
+          "sha256": "0ac6aa1b8cf8837f3d3cb27cc58e007d5c67af603c521b138853a3810c8a9a43"
+        }
+      }
+    },
+    {
+      "id": "c09a78029570a821bafde977602f270ca680861fe445b3237ec00e3dac06058f",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/persis-yu-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I was a volunteer organizer with the Ranked Choice Boston campaign",
+      "note": "Same questionnaire, on work done for access to voting. The campaign asked for ranked-choice voting in Boston city elections.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0ac6aa1b8cf8837f3d3cb27cc58e007d5c67af603c521b138853a3810c8a9a43",
+          "sha256": "0ac6aa1b8cf8837f3d3cb27cc58e007d5c67af603c521b138853a3810c8a9a43"
+        }
       }
     }
   ],
@@ -302,6 +402,20 @@
       "found": 1,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 4,
+      "at": "2026-12-28T06:27:34.046Z",
+      "by": "source-collector"
     }
   ]
 }
