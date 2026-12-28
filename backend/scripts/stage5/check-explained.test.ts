@@ -135,6 +135,11 @@ describe('wordsNotStored', () => {
   it('passes when the quoted words are stored, whatever the quotation marks and punctuation', () => {
     expect(wordsNotStored(row(['District 2 Senator P.O. Box 40402', 'It simply would have banned pornography in schools, using the language in Washington law']))).toBe(false);
   });
+  it('passes when the stored passage starts a word later than the quotation (ranked-choice-voting, 2026-12-28)', () => {
+    const r = { reasoning: 'He said: "So, I\'m not a big fan of it. The fact that it\'s so confusing to a person who pays attention suggests a change".' };
+    expect(wordsNotStored(row(["I'm not a big fan of it. The fact that it's so confusing to a person who pays"], r))).toBe(false);
+    expect(wordsNotStored(row(["He is a big fan of baseball and of the people who pay for it"], r))).toBe(true);
+  });
   it('leaves alone votes, blanks, texts that quote nothing, and people with no stored quote (a fault of its own)', () => {
     expect(wordsNotStored(row(['Official record: voted Yea.'], { statement: false }))).toBe(false);
     expect(wordsNotStored(row(['footer'], { outcome: 'doesnt-fit' }))).toBe(false);

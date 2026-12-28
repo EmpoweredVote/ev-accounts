@@ -4,7 +4,7 @@ Three things keep a topic open: a page that waits for the store, a line of the t
 file in the topic's folders, saved since the store exists, that no saved page explains (a script or a person saved it another
 way, so nobody knows its address). Older files without an address are counted and do not block: they were there before the rule.
 The folder rules are those of the scan that built pages.tsv (person-pages/common.py)."""
-import datetime, os, re, sys
+import datetime, hashlib, json, os, re, sys
 import page_store as ps
 
 SAME = {'library': 'education-library-books', '2020-presidential-election': '2020-election', 'fossil-fuel-policy': 'fossil-fuels'}
@@ -40,6 +40,21 @@ def topic_files(research, topic):
                 if is_page(rel): yield rel
 
 
+def mapped_copies(research, rels, keys):
+    """The files of `rels` that are working copies: a search script writes pages/<first 24 of sha256(address)>.txt from a saved page and
+    lists the addresses in pagemap.json beside that folder. Known only when the store has that very address."""
+    maps, out = {}, set()
+    for rel in rels:
+        top = os.path.dirname(os.path.dirname(rel))
+        if top not in maps:
+            try:
+                with open(os.path.join(research, top, 'pagemap.json'), encoding='utf-8') as f: urls = list(json.load(f))
+            except (OSError, ValueError): urls = []
+            maps[top] = {hashlib.sha256(u.encode()).hexdigest()[:24] for u in urls if ps.address_key(u) in keys}
+        if os.path.splitext(os.path.basename(rel))[0] in maps[top]: out.add(rel)
+    return out
+
+
 def check(root, research, topic, wait, missing_lines, store, since, words=lambda c: re.findall(r'[^\s,]+', c)):
     held = store.held(topic)   # this topic's rows only: the whole index is 115,000 rows, and nine checks at once lost their connections (2026-12-27)
     of_topic = lambda h: [(k, r) for k, r in missing_lines(root, h) if topic in words(r['topic'])]
@@ -61,8 +76,9 @@ def check(root, research, topic, wait, missing_lines, store, since, words=lambda
         with open(os.path.join(research, rel), 'rb') as f: shas[rel] = ps.sha(f.read())
     have = store.known_files(sorted(set(shas.values()))) if shas else set()
     new = [r for r in new if shas[r] not in have]
+    copies = mapped_copies(research, new, {h[0] for h in held}); new = [r for r in new if r not in copies]
     print(f'{topic}: {n} page files in its folders; {len(waits)} wait for the store, {len(lines)} list lines are not in the store, '
-          f'{len(new)} files saved since {since} have no saved page; {old} older files are in no list (kept on this computer only)')
+          f'{len(new)} files saved since {since} have no saved page; {old} older files are in no list (kept on this computer only)' + (f'; {len(copies)} are working copies of pages in the store' if copies else ''))
     for r in waits[:10]: print('  WAITS    ', r['address'])
     for _, r in lines[:10]: print('  NOT SENT ', r['address'], r['file'])
     for r in new[:10]: print('  NO ADDRESS', r)

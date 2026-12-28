@@ -960,6 +960,31 @@
         "fetched_at": "2026-12-28T16:00:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5a3cce450152b17403e567c32abad3d963d81278d496c6afc999ed1843957234",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2021/bills/static/HB0075.html",
+      "date": "2021-03-16",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-75-2021",
+      "act": "signed",
+      "note": "Governor signed Utah HB 75 on 2021-03-16, printed in the bill history. The bill widened the pilot project in which cities may choose ranked-choice voting.",
+      "subjects": [
+        "cities may choose ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "saved_pages.py (ranked-choice-voting closing check)",
+        "fetched_at": "2026-12-28T08:21:48.461Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ranked-choice-voting/5fc85eb0fde0eec3.2026-12-28.html",
+          "sha256": "33297f6714c74f08fc4283a908365a1764e7c961d5531236f44b3399da647184"
+        }
+      }
     }
   ],
   "searches": [
