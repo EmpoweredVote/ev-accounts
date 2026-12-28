@@ -291,6 +291,54 @@
           "sha256": "72f1d60e93e928c901b05e3e9e4013a4cec8ac157571550ecf492459be43b9fc"
         }
       }
+    },
+    {
+      "id": "277f74c780ac176a17197d5e69f4043a0b0751b45360236fd07370b150f9dc79",
+      "kind": "own-words",
+      "url": "https://mainebeacon.com/election-pandemic-conspiracies-proliferate-on-maine-talk-radio/",
+      "date": "2020-11-13",
+      "date_precision": "day",
+      "passage": "I tell you, this is clearly a stolen election. I think 70 million [Trump voters] all recognize that too many votes were illegitimate votes. People have voted more than once,",
+      "note": "Said on WGAN radio as a former governor, quoted by Maine Beacon. The words in square brackets are the site's.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/30b6c42df298e1e9fdf875b8049ebc7494c82880432df97c7fc7e9a14b1bc969",
+          "sha256": "30b6c42df298e1e9fdf875b8049ebc7494c82880432df97c7fc7e9a14b1bc969"
+        }
+      }
+    },
+    {
+      "id": "22d06278c0d33e055e6bf2f1b4f4868734eb18ef6cd76df5edb13ad8952be903",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/politics/2022/10/04/democrat-governor-janet-mills-maine-residents-dont-need-voter-id/amp/",
+      "date": "2022-10-04",
+      "date_precision": "day",
+      "passage": "I’ve never rejected any election, including the 2020 presidential election. And I think that’s an absurd question, quite frankly.",
+      "note": "Answer in a debate as a candidate for governor, quoted by Breitbart. The moderators had asked whether they would accept the results of the race for governor.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b9ad22290b22c3014618ec1baff524d158aecc6c00f3fb189fef5633ff1ebaa9",
+          "sha256": "b9ad22290b22c3014618ec1baff524d158aecc6c00f3fb189fef5633ff1ebaa9"
+        }
+      }
     }
   ],
   "searches": [
@@ -373,6 +421,20 @@
       "found": 1,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
     }
   ]
 }

@@ -750,6 +750,32 @@
         "fetched_at": "2026-12-27T17:08:14.558Z",
         "method": "api"
       }
+    },
+    {
+      "id": "04800cb7a2283b29d2d6782d8f7234433ef62f29f433e0b99ac23913a54fc05f",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163379/20201210144443769_Texas%20v.%20Pennsylvania%20-%20Motion%20and%20Br.%20of%20Amici%20DC%20et%20al.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "296, 309 (1921), by nullifying millions of lawful votes and voiding the result of a free and fair election.",
+      "act": "signed",
+      "motion": "Signed: Motion for Leave to File and Brief for the District of Columbia and 22 States and Territories as Amici Curiae in Support of Defendants",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/cbb47c23c82f2d5f4763556f1bfea6a88c7027b1e9c15bb76ea8ecb9f6ea8308",
+          "sha256": "cbb47c23c82f2d5f4763556f1bfea6a88c7027b1e9c15bb76ea8ecb9f6ea8308"
+        }
+      }
     }
   ],
   "searches": [
@@ -865,6 +891,20 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
     }
   ]
 }

@@ -73,6 +73,54 @@
           "sha256": "94a9555753c1aa94585848aa2e719fb678473ae478552acb2c222d2b27628edf"
         }
       }
+    },
+    {
+      "id": "97b50789c32cd219cd41ccdc7701341fa28b6e01c7084f52f49b521f6a8e133f",
+      "kind": "own-words",
+      "url": "https://www.votebeat.org/national/2026/10/30/nebraska-secretary-state-scott-petersen-mail-early-voting-restrictions/",
+      "date": "2026-10-30",
+      "date_precision": "day",
+      "passage": "I think there’s a lot there,",
+      "note": "Answer to Votebeat as a candidate for secretary of state, asked whether the 2020 election was stolen. The site says in its own words that the candidate wavered and acknowledged there is not enough evidence at this time to prove it.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:43:20.888Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e6e4c4762bbea92869d2a2baf73524c2215663a79f582f8c1af9350286cdd80a",
+          "sha256": "e6e4c4762bbea92869d2a2baf73524c2215663a79f582f8c1af9350286cdd80a"
+        }
+      }
+    },
+    {
+      "id": "18367d05bbf20ed2051ca49b5f4820e906c724291cf6086088b4dc7364843d8f",
+      "kind": "own-words",
+      "url": "https://www.votebeat.org/national/2026/10/30/nebraska-secretary-state-scott-petersen-mail-early-voting-restrictions/",
+      "date": "2026-10-30",
+      "date_precision": "day",
+      "passage": "But there’s enough there that we should absolutely ask those questions and have better systems for sure.",
+      "note": "Later part of the same answer. Answer to Votebeat as a candidate for secretary of state, asked whether the 2020 election was stolen. The site says in its own words that the candidate wavered and acknowledged there is not enough evidence at this time to prove it.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:43:20.888Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e6e4c4762bbea92869d2a2baf73524c2215663a79f582f8c1af9350286cdd80a",
+          "sha256": "e6e4c4762bbea92869d2a2baf73524c2215663a79f582f8c1af9350286cdd80a"
+        }
+      }
     }
   ],
   "searches": [
@@ -184,6 +232,20 @@
       "found": 1,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T03:43:20.888Z",
+      "by": "2020-election step 66 (pages and papers on file)"
     }
   ]
 }

@@ -485,6 +485,30 @@
           "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
         }
       }
+    },
+    {
+      "id": "5197f1af823c41d815167b864df35226cc915b937aea46224ece1cdd68c9f85b",
+      "kind": "own-words",
+      "url": "https://alaskapublic.org/2022/07/07/just-answers-alaskas-us-house-candidates-on-the-election-of-president-biden",
+      "date": "2022-07-07",
+      "date_precision": "day",
+      "passage": "There is no question that Joe Biden won the 2020 presidential election fair and square.",
+      "note": "Written answer as a candidate for the U.S. House to Alaska Public Media, which asked every candidate: Did Joe Biden win the 2020 presidential election fair and square?",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.332Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/56c7da3321b1cc018f2fff6602b443bdcc8be240ac69efc783b04ba06f97fddb",
+          "sha256": "56c7da3321b1cc018f2fff6602b443bdcc8be240ac69efc783b04ba06f97fddb"
+        }
+      }
     }
   ],
   "searches": [
@@ -584,6 +608,20 @@
       "found": 0,
       "at": "2026-12-27T05:45:00Z",
       "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T03:42:04.332Z",
+      "by": "2020-election step 66 (pages and papers on file)"
     }
   ]
 }

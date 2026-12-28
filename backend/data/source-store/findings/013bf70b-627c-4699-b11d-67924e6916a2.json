@@ -983,6 +983,30 @@
           "sha256": "f07009e822df27247da2a1d13959e1017f3293ba5b17563e8d12a5df1214aa10"
         }
       }
+    },
+    {
+      "id": "259cb76fa4e8778ce3f36f01ccfad31228a4f18f41e2d633e657aff2e7996d06",
+      "kind": "own-words",
+      "url": "https://pasenate.com/philadelphia-progressive-electeds-issue-joint-public-statement-on-the-january-6-insurrection-and-the-challenge-to-democracy-in-pennsylvania-and-across-the-united-states/",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "They were led by Donald Trump and his enablers across this country, including a sitting Pennsylvania state senator who joined the insurrection and seven Pennsylvania congress members who voted to overturn the presidential election.",
+      "note": "Joint statement of seven Philadelphia officials on the attack on the U.S. Capitol, signed as a state representative.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a832881793589f83f898062e47c56ff0fdb15534d3da06f485986a6c0c0024e4",
+          "sha256": "a832881793589f83f898062e47c56ff0fdb15534d3da06f485986a6c0c0024e4"
+        }
+      }
     }
   ],
   "searches": [
@@ -1132,6 +1156,20 @@
       "found": 0,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
     }
   ]
 }
