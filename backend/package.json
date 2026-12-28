@@ -38,6 +38,7 @@
     "typecheck": "tsc --noEmit",
     "source-store": "tsx scripts/source-store.ts",
     "page": "python3 -W ignore scripts/stage5/saved_pages.py",
+    "session": "python3 -I -W ignore scripts/legiscan/sessions.py",
     "bill-text": "python3 -I scripts/bill_text.py",
     "import:pilot-sources": "tsx scripts/import-pilot-sources.ts",
     "check:migrations": "node scripts/check-migration-numbers.mjs",
