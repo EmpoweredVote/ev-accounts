@@ -1758,8 +1758,10 @@ cannot confirm (`below-threshold`), in this order:
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
    speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
    was read with the runner on that date, then `done --result words`. Other results: `nothing`, `not-them`, `closed`, `gone`.
-   A site that bars our tools stays barred at save time too: the fetchers refuse it before any request
-   (`scripts/lib/barredSites.ts` and `scripts/stage5/_barred.py`; add a new barred site to both). Put the text from the
+   A site that bars our tools stays barred at save time too: the fetchers refuse it before any request. They read each site's
+   robots file for Claude's own names, archived copies included (2026-12-27), and the verifier then reports `robots_disallowed`:
+   that is this list's work, never a broken link. `REFUSED_FROM` in `scripts/lib/barredSites.ts` and `scripts/stage5/_barred.py` holds the
+   sites where the store refuses a new finding that no person saved; add a site with today's date, and older findings stay valid and counted. Put the text from the
    saved page in `<batch>/pages`, and count the quote check in the token estimate.
 6. **Code, write and explain** these people as any others: two blind readers, never the person who opened the page. Our
    checker cannot fetch the page again, so a placement goes through `approve-batch.ts --hand-checked`. That flag says a

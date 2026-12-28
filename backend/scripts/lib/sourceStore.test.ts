@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import {
-  DeadEndSchema, InstrumentSchema, JurisdictionSchema, PersonSourcesSchema, appendDeadEnd, barredSiteProblems, storePaths, upsertInstrument, upsertPerson, validateStore,
+  DeadEndSchema, InstrumentSchema, JurisdictionSchema, PersonSourcesSchema, appendDeadEnd, barredSiteProblems, storePaths, toolFetchedBacklog, upsertInstrument, upsertPerson, validateStore,
   mergeStore, topicListHash,
   FindingSchema, PersonFindingsSchema, findingId, upsertFindings, mergeFindings, searchedFor, LawSchema,
   type Law,
@@ -186,6 +186,18 @@ describe('validateStore', () => {
     expect(put('https://ivoterguide.com/candidate/1/race/2/election/3', late, 'hand-saved')).toEqual([]);
     expect(put('https://ivoterguide.com/candidate/1/race/2/election/3', '2026-11-05T00:00:00.000Z', 'webfetch')).toEqual([]);
     expect(put('https://notivoterguide.com/a', late, 'webfetch')).toEqual([]);
+  });
+  it('akleg.gov: a tool\'s finding from before the tools asked for Claude\'s names stays valid and is counted; a new one is refused', () => {
+    const put = (at: string, method: string) => {
+      const f = { kind: 'own-words' as const, url: 'https://www.akleg.gov/basis/Bill/Detail/31?Root=HB302', date: '2020', date_precision: 'year' as const, passage: 'No new limits.', note: 'n', subjects: ['guns'], topic_keys: ['gun-policy'], provenance: { ...prov(at), method } };
+      rmSync(root, { recursive: true, force: true });
+      upsertFindings(root, { politician_id: PID, findings: [{ id: findingId(f), ...f }], searches: [] } as unknown as PersonFindings);
+      return [validateStore(root).length, toolFetchedBacklog(root).find((b) => b.host === 'akleg.gov')?.findings ?? 0];
+    };
+    expect(put('2026-12-27T18:22:00Z', 'curl')).toEqual([0, 1]);
+    expect(put('2026-12-29T00:00:00Z', 'curl')).toEqual([1, 0]);
+    expect(put('2026-12-29T00:00:00Z', 'hand-saved')).toEqual([0, 0]);
+    expect(put('2026-12-29T00:00:00Z', 'api')).toEqual([0, 0]); // the data came from Open States; the address is only the citation
   });
   it('no finding in the repo store cites a site that bars our tools without a page a person saved', () => {
     const repo = join(__dirname, '..', '..', 'data', 'source-store');

@@ -239,17 +239,14 @@ function compileRule(allow: boolean, value: string): RobotsRule | null {
   return { allow, specificity, test: (path) => rx.test(path) };
 }
 
-/**
- * Parse robots.txt and return the rule set that applies to `token`. Picks the
- * most specific matching user-agent group (an exact/prefix token match beats the
- * `*` group); returns `[]` when no group applies, i.e. fully allowed.
- */
-export function parseRobotsForAgent(txt: string, token: string): RobotsRule[] {
-  const tok = token.toLowerCase();
+type RobotsGroup = { agents: string[]; rules: RobotsRule[] };
+
+/** The groups of a robots.txt: who each one names, and its rules. */
+function parseRobotsGroups(txt: string): RobotsGroup[] {
   // Group lines by their governing user-agent(s). Consecutive User-agent lines
   // share the following rules.
-  const groups: { agents: string[]; rules: RobotsRule[] }[] = [];
-  let current: { agents: string[]; rules: RobotsRule[] } | null = null;
+  const groups: RobotsGroup[] = [];
+  let current: RobotsGroup | null = null;
   let expectingAgent = false;
 
   for (const raw of txt.split(/\r?\n/)) {
@@ -275,6 +272,17 @@ export function parseRobotsForAgent(txt: string, token: string): RobotsRule[] {
     }
     // Other fields (Sitemap, Crawl-delay, …) are ignored.
   }
+  return groups;
+}
+
+/**
+ * Parse robots.txt and return the rule set that applies to `token`. Picks the
+ * most specific matching user-agent group (an exact/prefix token match beats the
+ * `*` group); returns `[]` when no group applies, i.e. fully allowed.
+ */
+export function parseRobotsForAgent(txt: string, token: string): RobotsRule[] {
+  const tok = token.toLowerCase();
+  const groups = parseRobotsGroups(txt);
 
   // A group matches our token if any of its agents is `*` or a prefix of the
   // token (case-insensitive), e.g. `empoweredvotebot` or `empoweredvote`.
@@ -302,8 +310,16 @@ export function isPathAllowed(rules: RobotsRule[], path: string): boolean {
   return best ? best.allow : true; // no rule matched → allowed
 }
 
+/**
+ * The names a site uses to keep Claude out. Claude runs our research tools, so a site that lets EmpoweredVoteBot in and
+ * bars one of these is not opened by them (akleg.gov, 2026-12-27). The same list as CLAUDE in scripts/stage5/page_store.py.
+ */
+export const CLAUDE_ROBOT_NAMES = ['claudebot', 'anthropic-ai', 'claude-web', 'claude-user', 'claude-searchbot'] as const;
+
 interface RobotsCacheEntry {
   rules: RobotsRule[];
+  /** The rules of each group that names Claude; every one of them must let us in. */
+  claude: RobotsRule[][];
   expires: number;
 }
 const robotsCache = new Map<string, RobotsCacheEntry>();
@@ -352,19 +368,43 @@ export async function robotsAllows(url: string): Promise<boolean> {
     return true; // not a URL we can reason about — don't block
   }
 
-  const now = Date.now();
-  let entry = robotsCache.get(origin);
-  if (!entry || entry.expires <= now) {
-    const got = await fetchRobotsRules(origin);
-    const rules = got === null ? (KNOWN_DISALLOW_HOSTS.has(new URL(origin).hostname) ? [DISALLOW_ALL] : []) : got;
-    entry = { rules, expires: now + ROBOTS_TTL_MS };
-    robotsCache.set(origin, entry);
-  }
-  return isPathAllowed(entry.rules, path);
+  return isPathAllowed((await robotsEntry(origin)).rules, path);
 }
 
-/** The parsed rules, [] when the site has no robots file (404/410), or null when it could not be read. */
-async function fetchRobotsRules(origin: string): Promise<RobotsRule[] | null> {
+/** One request for robots.txt per site and half hour, for both questions: may our bot read it, and does it bar Claude? */
+async function robotsEntry(origin: string): Promise<RobotsCacheEntry> {
+  const now = Date.now();
+  const held = robotsCache.get(origin);
+  if (held && held.expires > now) return held;
+  const got = await fetchRobotsRules(origin);
+  const entry: RobotsCacheEntry = {
+    ...(got ?? { rules: KNOWN_DISALLOW_HOSTS.has(new URL(origin).hostname) ? [DISALLOW_ALL] : [], claude: [] }),
+    expires: now + ROBOTS_TTL_MS,
+  };
+  robotsCache.set(origin, entry);
+  return entry;
+}
+
+/**
+ * Does the site's robots.txt bar Claude by name from this address? A copy at archive.org answers to the rules of the site
+ * it was taken from. Only a rule that was read counts: a robots.txt that does not answer names nobody (page_store.py is
+ * stricter there and opens nothing).
+ */
+export async function robotsBarsClaude(url: string): Promise<boolean> {
+  const original = /^https?:\/\/web\.archive\.org\/web\/[^/]+\/(.+)$/i.exec(url.trim())?.[1];
+  const sites = [url.trim(), ...(original ? [/^https?:\/\//i.test(original) ? original : 'http://' + original] : [])];
+  for (const site of sites) {
+    let u: URL;
+    try { u = new URL(site); } catch { continue; }
+    if (u.protocol !== 'http:' && u.protocol !== 'https:') continue;
+    const { claude } = await robotsEntry(u.origin);
+    if (claude.some((rules) => !isPathAllowed(rules, u.pathname + u.search))) return true;
+  }
+  return false;
+}
+
+/** The parsed rules, no rules when the site has no robots file (404/410), or null when it could not be read. */
+async function fetchRobotsRules(origin: string): Promise<Omit<RobotsCacheEntry, 'expires'> | null> {
   try {
     // fetchWithHostTrust: the global fetch, except for a host that leaves out a middle certificate (hostTrust.ts)
     const res = await fetchWithHostTrust(origin + '/robots.txt', {
@@ -374,17 +414,35 @@ async function fetchRobotsRules(origin: string): Promise<RobotsRule[] | null> {
     });
     // 404/410 → no robots file → no restrictions. Any other non-2xx → could not read it (null): the
     // caller fails open, except for a known-disallow host.
-    if (res.status === 404 || res.status === 410) return [];
+    if (res.status === 404 || res.status === 410) return { rules: [], claude: [] };
     if (!res.ok) return null;
     const body = await decodeHtmlBody(res);
-    return parseRobotsForAgent(body, EMPOWERED_VOTE_UA_TOKEN);
+    return {
+      rules: parseRobotsForAgent(body, EMPOWERED_VOTE_UA_TOKEN),
+      claude: parseRobotsGroups(body).filter((g) => g.agents.some((a) => (CLAUDE_ROBOT_NAMES as readonly string[]).includes(a))).map((g) => g.rules),
+    };
   } catch {
     return null; // unreachable / timeout → could not read it
   }
 }
 
+/** The site bars Claude by name: refused before any request, and its archived copies too. */
+export class ClaudeBarredError extends RobotsDisallowedError {
+  constructor(url: string) {
+    super(url);
+    this.message = 'robots_disallowed: ' + url + ' is on a site that bars Claude by name';
+    this.name = 'ClaudeBarredError';
+  }
+}
+
+/** A redirect may end on a site that bars Claude: then the text is not used. A fake Response (tests) has an empty url. */
+async function refuseBarredLanding(res: Response, url: string, barsClaude: (url: string) => Promise<boolean>): Promise<void> {
+  const end = res.url || url;
+  if (new URL(end).origin !== new URL(url).origin && (await barsClaude(end))) throw new ClaudeBarredError(end);
+}
+
 /** Tier 1 — plain HTTP fetch + strip. Throws on network error / non-2xx. */
-export async function fetchViaHttp(url: string): Promise<string> {
+export async function fetchViaHttp(url: string, barsClaude: (url: string) => Promise<boolean> = async () => false): Promise<string> {
   const res = await fetchWithHostTrust(url, {
     redirect: 'follow',
     signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
@@ -395,6 +453,7 @@ export async function fetchViaHttp(url: string): Promise<string> {
     },
   });
   if (!res.ok) throw new Error('HTTP ' + res.status);
+  await refuseBarredLanding(res, url, barsClaude);
   const ctype = res.headers.get('content-type') ?? '';
   const buf = new Uint8Array(await res.arrayBuffer());
   // A PDF is extracted to text, never decoded as one: its bytes are not text (2026-10-07: a 7 MB
@@ -658,7 +717,7 @@ type RawLiveResult = RawHtmlPage | { robotsDisallowed: true };
  */
 export async function fetchRawHtmlViaHttp(
   url: string,
-  deps: { fetchImpl?: FetchLike; robotsAllows?: (url: string) => Promise<boolean> } = {},
+  deps: { fetchImpl?: FetchLike; robotsAllows?: (url: string) => Promise<boolean>; barsClaude?: (url: string) => Promise<boolean> } = {},
 ): Promise<RawLiveResult> {
   const fetchImpl: FetchLike = deps.fetchImpl ?? fetch;
   const allowed = deps.robotsAllows ?? robotsAllows;
@@ -674,6 +733,7 @@ export async function fetchRawHtmlViaHttp(
   if (!res.ok) throw new Error('HTTP ' + res.status);
   // A fake Response (tests) has an empty url; treat that as "not redirected".
   const finalUrl = res.url || url;
+  await refuseBarredLanding(res, url, deps.barsClaude ?? robotsBarsClaude);
   if (new URL(finalUrl).origin !== new URL(url).origin && !(await allowed(finalUrl))) {
     return { robotsDisallowed: true };
   }
@@ -685,6 +745,8 @@ export async function fetchRawHtmlViaHttp(
 /** Injectable tiers for {@link fetchRawHtml}. Defaults are the real network paths. */
 export interface RawHtmlFetchDeps {
   robotsAllows?: (url: string) => Promise<boolean>;
+  /** Does the site bar Claude by name? Then neither the page nor an archived copy is asked for. */
+  barsClaude?: (url: string) => Promise<boolean>;
   httpFetch?: (url: string) => Promise<RawLiveResult>;
   wayback?: (url: string) => Promise<RawHtmlPage | null>;
 }
@@ -699,7 +761,8 @@ export interface RawHtmlFetchDeps {
  */
 export async function fetchRawHtml(url: string, deps: RawHtmlFetchDeps = {}): Promise<RawHtmlPage> {
   const allowed = deps.robotsAllows ?? robotsAllows;
-  const httpFetch = deps.httpFetch ?? ((u: string) => fetchRawHtmlViaHttp(u, { robotsAllows: allowed }));
+  const barsClaude = deps.barsClaude ?? robotsBarsClaude;
+  const httpFetch = deps.httpFetch ?? ((u: string) => fetchRawHtmlViaHttp(u, { robotsAllows: allowed, barsClaude }));
   const wayback = deps.wayback ?? ((u: string) => fetchRawHtmlViaWayback(u));
 
   const archiveOrRefuse = async (): Promise<RawHtmlPage> => {
@@ -712,6 +775,7 @@ export async function fetchRawHtml(url: string, deps: RawHtmlFetchDeps = {}): Pr
     throw new RobotsDisallowedError(url);
   };
 
+  if (await barsClaude(url)) throw new ClaudeBarredError(url);
   if (!(await allowed(url))) return archiveOrRefuse();
 
   const candidates: RawHtmlPage[] = [];
@@ -722,7 +786,7 @@ export async function fetchRawHtml(url: string, deps: RawHtmlFetchDeps = {}): Pr
     if (htmlLooksReal(live.html)) return live;
     if (live.html) candidates.push(live);
   } catch (e) {
-    if (e instanceof NotHtmlError) throw e;
+    if (e instanceof NotHtmlError || e instanceof ClaudeBarredError) throw e;
     liveFailure = (e as Error).message;
   }
 
@@ -754,6 +818,11 @@ export interface VerificationFetchSession {
 export interface VerificationFetchDeps {
   /** robots.txt gate — is EmpoweredVoteBot allowed to fetch this URL live? */
   robotsAllows?: (url: string) => Promise<boolean>;
+  /**
+   * Does the site's robots.txt bar Claude by name (default {@link robotsBarsClaude})? Then nothing is asked for, live or
+   * archived. The official API tiers come first: they are no visit to the site.
+   */
+  barsClaude?: (url: string) => Promise<boolean>;
   /** Tier 1 — plain HTTP fetch. */
   httpFetch?: (url: string) => Promise<string>;
   /** Tier 3 — Wayback snapshot (archive, not a live-site fetch). */
@@ -796,7 +865,8 @@ export function createVerificationFetchSession(
   deps: VerificationFetchDeps = {},
 ): VerificationFetchSession {
   const allowed = deps.robotsAllows ?? robotsAllows;
-  const httpFetch = deps.httpFetch ?? fetchViaHttp;
+  const barsClaude = deps.barsClaude ?? robotsBarsClaude;
+  const httpFetch = deps.httpFetch ?? ((u: string) => fetchViaHttp(u, barsClaude));
   // Once the archive still answers 429 after every wait, it is refusing us ("suspected abusive bot traffic"): the rest
   // of this session asks it for nothing more, neither cited copies nor the tier 3 look-up.
   let archiveClosed = deps.archiveClosed ?? false;
@@ -845,6 +915,8 @@ export function createVerificationFetchSession(
         }
       }
 
+      if (await barsClaude(url)) throw new ClaudeBarredError(url);
+
       // Tier 0 — respect robots.txt. If EmpoweredVoteBot is disallowed we do NOT
       // fetch the live site: go straight to the archived snapshot, and if there
       // is none, surface a distinct robots_disallowed outcome (not url_broken).
@@ -889,6 +961,7 @@ export function createVerificationFetchSession(
           try {
             return await httpFetch(url);
           } catch (e) {
+            if (e instanceof ClaudeBarredError) throw e;
             const wait = (e as Error).message === 'HTTP 429' ? waits.shift() : undefined;
             if (wait === undefined && (e as Error).message === 'HTTP 429') archiveClosed = true;
             if (wait === undefined) throw new Error('archived copy not read: ' + (e as Error).message + ' for ' + url, { cause: e });
@@ -902,7 +975,8 @@ export function createVerificationFetchSession(
         const t = await httpFetch(url);
         if (looksLikeRealPage(t)) return t;
         if (t) candidates.push(t);
-      } catch {
+      } catch (e) {
+        if (e instanceof ClaudeBarredError) throw e;
         /* fall through */
       }
 
@@ -927,9 +1001,12 @@ export function createVerificationFetchSession(
   };
 }
 
-/** One-shot ladder fetch (opens + closes its own session). For single-URL callers. */
+/**
+ * One-shot ladder fetch (opens + closes its own session). For single-URL callers: the server's discovery service, which asks
+ * robots.txt for EmpoweredVoteBot only, as before 2026-12-27. Claude's names were added for the research tools.
+ */
 export async function fetchForVerification(url: string): Promise<string> {
-  const session = createVerificationFetchSession();
+  const session = createVerificationFetchSession({ barsClaude: async () => false });
   try {
     return await session.fetch(url);
   } finally {

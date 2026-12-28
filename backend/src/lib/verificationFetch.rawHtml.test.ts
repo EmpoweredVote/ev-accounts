@@ -22,7 +22,7 @@ describe('fetchRawHtml — the raw-HTML ladder', () => {
   it('returns the live HTML UNCONVERTED (markup intact) when the live page is real', async () => {
     let waybackCalls = 0;
     const page = await fetchRawHtml(URL_, {
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => live(billHtml('live')),
       wayback: async () => { waybackCalls++; return null; },
     });
@@ -33,7 +33,7 @@ describe('fetchRawHtml — the raw-HTML ladder', () => {
 
   it('falls back to the Wayback raw capture when the live fetch fails', async () => {
     const page = await fetchRawHtml(URL_, {
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => { throw new Error('HTTP 403'); },
       wayback: async () => archived(billHtml('archived')),
     });
@@ -43,7 +43,7 @@ describe('fetchRawHtml — the raw-HTML ladder', () => {
 
   it('falls back to Wayback when the live page is a challenge shell', async () => {
     const page = await fetchRawHtml(URL_, {
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => live('<html><body>Just a moment… checking your browser</body></html>'),
       wayback: async () => archived(billHtml('archived')),
     });
@@ -53,7 +53,7 @@ describe('fetchRawHtml — the raw-HTML ladder', () => {
   it('never touches the live site when robots disallows, and serves the archive', async () => {
     let httpCalls = 0;
     const page = await fetchRawHtml(URL_, {
-      robotsAllows: async () => false,
+      barsClaude: async () => false, robotsAllows: async () => false,
       httpFetch: async () => { httpCalls++; return live(billHtml('live')); },
       wayback: async () => archived(billHtml('archived')),
     });
@@ -63,7 +63,7 @@ describe('fetchRawHtml — the raw-HTML ladder', () => {
 
   it('throws RobotsDisallowedError when robots disallows and there is no archived copy', async () => {
     await expect(fetchRawHtml(URL_, {
-      robotsAllows: async () => false,
+      barsClaude: async () => false, robotsAllows: async () => false,
       httpFetch: async () => live(billHtml('live')),
       wayback: async () => null,
     })).rejects.toBeInstanceOf(RobotsDisallowedError);
@@ -71,7 +71,7 @@ describe('fetchRawHtml — the raw-HTML ladder', () => {
 
   it('treats a robots refusal on the redirect target like a refusal on the URL', async () => {
     await expect(fetchRawHtml(URL_, {
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => ({ robotsDisallowed: true }),
       wayback: async () => null,
     })).rejects.toBeInstanceOf(RobotsDisallowedError);
@@ -80,7 +80,7 @@ describe('fetchRawHtml — the raw-HTML ladder', () => {
   it('stops on a non-HTML live page — an archived PDF is still a PDF', async () => {
     let waybackCalls = 0;
     await expect(fetchRawHtml(URL_, {
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => { throw new NotHtmlError(URL_, 'application/pdf'); },
       wayback: async () => { waybackCalls++; return archived(billHtml('archived')); },
     })).rejects.toBeInstanceOf(NotHtmlError);
@@ -89,7 +89,7 @@ describe('fetchRawHtml — the raw-HTML ladder', () => {
 
   it('names the live failure when every tier fails', async () => {
     await expect(fetchRawHtml(URL_, {
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => { throw new Error('HTTP 404'); },
       wayback: async () => null,
     })).rejects.toThrow('HTTP 404 (no archived copy)');
@@ -97,7 +97,7 @@ describe('fetchRawHtml — the raw-HTML ladder', () => {
 
   it('returns the longer thin page best-effort when neither tier is real', async () => {
     const page = await fetchRawHtml(URL_, {
-      robotsAllows: async () => true,
+      barsClaude: async () => false, robotsAllows: async () => true,
       httpFetch: async () => live('<p>short</p>'),
       wayback: async () => archived('<p>a little longer text</p>'),
     });
@@ -110,18 +110,18 @@ describe('fetchRawHtmlViaHttp', () => {
     new Response(body, { status, headers: { 'content-type': ctype } });
 
   it('returns the body unconverted for an HTML response', async () => {
-    const out = await fetchRawHtmlViaHttp(URL_, { fetchImpl: async () => res(billHtml('x'), 'text/html; charset=utf-8'), robotsAllows: async () => true });
+    const out = await fetchRawHtmlViaHttp(URL_, { fetchImpl: async () => res(billHtml('x'), 'text/html; charset=utf-8'), barsClaude: async () => false, robotsAllows: async () => true });
     expect(out).toMatchObject({ via: 'live' });
     expect((out as RawHtmlPage).html).toContain('<strike>');
   });
 
   it('throws NotHtmlError for a non-HTML body', async () => {
-    await expect(fetchRawHtmlViaHttp(URL_, { fetchImpl: async () => res('%PDF-1.7', 'application/pdf'), robotsAllows: async () => true }))
+    await expect(fetchRawHtmlViaHttp(URL_, { fetchImpl: async () => res('%PDF-1.7', 'application/pdf'), barsClaude: async () => false, robotsAllows: async () => true }))
       .rejects.toBeInstanceOf(NotHtmlError);
   });
 
   it('throws HTTP <status> on a non-2xx', async () => {
-    await expect(fetchRawHtmlViaHttp(URL_, { fetchImpl: async () => res('', 'text/html', 503), robotsAllows: async () => true }))
+    await expect(fetchRawHtmlViaHttp(URL_, { fetchImpl: async () => res('', 'text/html', 503), barsClaude: async () => false, robotsAllows: async () => true }))
       .rejects.toThrow('HTTP 503');
   });
 
@@ -131,7 +131,7 @@ describe('fetchRawHtmlViaHttp', () => {
     const asked: string[] = [];
     const out = await fetchRawHtmlViaHttp(URL_, {
       fetchImpl: async () => redirected,
-      robotsAllows: async (u) => { asked.push(u); return false; },
+      barsClaude: async () => false, robotsAllows: async (u) => { asked.push(u); return false; },
     });
     expect(out).toEqual({ robotsDisallowed: true });
     expect(asked).toEqual(['https://other.example/HB1.htm']);

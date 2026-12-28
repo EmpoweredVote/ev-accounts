@@ -209,6 +209,8 @@ a voter guide questionnaire asks about ten topics at once.
   PDF (read its pictures, save the text beside the PDF); a meeting page of our own (save the transcript from
   accounts-api, `/api/meetings/<id>/transcript`, under the page's address); a page that refuses us (a person opens it;
   pasting the text into the chat is enough, no download is needed: save it as a `.txt` with who opened it, through `save --manifest`).
+  "Under four words, too short to prove by script" is no fault: read the words on the copy, or store the whole sentence. With `--people`
+  the list covers every topic of those people, so read the topic column before you call it your topic's gap (abortion, 2026-12-27).
 - **A page you saved in the browser is two files with one name:** `.html`, the whole page as it came (the proof), and `.txt`, its text with
   `Address:` and `Opened:` lines (for reading). For a PDF keep the PDF and the `.txt`. No screenshots: they cannot be
   searched and cost tokens at every look. Files stay in the topic's research folder, never in the repo: the repo is public,
