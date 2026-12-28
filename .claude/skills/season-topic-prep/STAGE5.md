@@ -186,6 +186,10 @@ Members with no politician id land in `stage5/prefill/unmatched.json`. Match the
 (official member lists, never surname alone), set the ids on the instruments, and run the pre-fill again; it adds
 only what is new.
 
+**A person added after the census** (gun policy step 72): read the `skipped` list, then compare the person's findings with
+every stored roll call of each bill. `gates.tsv` can name an early vote as a chamber's last one: California's vote on a
+bill's first text (2015, consent calendar) stood in for the vote on the final text (2016, concurrence), the opposite way.
+
 **`--from-table` (federal votes; leave it out when the census has no `US-` instrument).** It also reads the
 roster's federal roll calls on the census bills from `essentials.legislative_votes` (read only; roster ids with a
 bioguide id), takes findings from the table, and checks each hand-listed vote against it, by politician id, never by
